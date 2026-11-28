@@ -137,6 +137,9 @@ olympusscanlation|olympusscanlation|false|1.5.5
 flamecomics|flamecomics|false|1.5.5
 theduckwebcomics|theduckwebcomics|false|1.5.5
 yawaspi-ja|yawaspi-ja|false|1.5.5
+hivetoons|hivetoons|false|1.5.5
+mangabox-ja|mangabox-ja|false|1.5.5
+mangareadorg|mangareadorg|false|1.5.5
 eighteenmanhua|eighteenmanhua|true|1.6.1
 creativecomic|creativecomic|false|1.5.5
 kanman|kanman|false|1.4.1

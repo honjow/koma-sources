@@ -1,0 +1,422 @@
+{
+  "icon": "icon.png",
+  "homepage": "https://www.mangaread.org",
+  "nsfw": false,
+  "contentRating": "safe",
+  "minAppVersion": "1.5.5",
+  "useSearchForFilters": true,
+  "localizedNames": {
+    "zh-Hans": "MangaRead.org",
+    "zh-Hant": "MangaRead.org",
+    "en": "MangaRead.org",
+    "ja": "MangaRead.org",
+    "ko": "MangaRead.org"
+  },
+  "localization": {
+    "version": 1,
+    "defaultLocale": "en",
+    "messages": {
+      "error.invalid_request": {
+        "zh-Hans": "请求参数无效。",
+        "zh-Hant": "請求參數無效。",
+        "en": "The request is invalid.",
+        "ja": "リクエストが正しくありません。",
+        "ko": "요청이 올바르지 않습니다."
+      },
+      "error.forbidden": {
+        "zh-Hans": "原站拒绝了请求，请检查原网页。",
+        "zh-Hant": "原站拒絕了請求，請檢查原網頁。",
+        "en": "The site refused this request. Check the original page.",
+        "ja": "サイトがリクエストを拒否しました。元のページをご確認ください。",
+        "ko": "사이트에서 요청을 거부했습니다. 원본 페이지를 확인해 주세요."
+      },
+      "error.not_found": {
+        "zh-Hans": "原站未提供此内容。",
+        "zh-Hant": "原站未提供此內容。",
+        "en": "This content was not found on the site.",
+        "ja": "サイトにこのコンテンツがありません。",
+        "ko": "사이트에서 콘텐츠를 찾을 수 없습니다."
+      },
+      "error.rate_limit": {
+        "zh-Hans": "请求过于频繁，请稍后重试。",
+        "zh-Hant": "請求過於頻繁，請稍後重試。",
+        "en": "Too many requests. Try again later.",
+        "ja": "リクエストが多すぎます。しばらくしてからお試しください。",
+        "ko": "요청이 너무 많습니다. 잠시 후 다시 시도해 주세요."
+      },
+      "error.network_error": {
+        "zh-Hans": "原站请求未完成，请稍后重试。",
+        "zh-Hant": "原站請求未完成，請稍後重試。",
+        "en": "The site request failed. Try again later.",
+        "ja": "サイトへの接続に失敗しました。しばらくしてからお試しください。",
+        "ko": "사이트에 연결하지 못했습니다. 잠시 후 다시 시도해 주세요."
+      },
+      "error.parse_error": {
+        "zh-Hans": "原站页面结构发生变化，暂时无法读取。",
+        "zh-Hant": "原站頁面結構發生變化，暫時無法讀取。",
+        "en": "The site layout has changed and cannot be read at present.",
+        "ja": "サイトの構造が変わったため、現在読み込めません。",
+        "ko": "사이트 구조가 변경되어 현재 읽을 수 없습니다."
+      },
+      "error.chapter_unavailable": {
+        "zh-Hans": "原站未提供本话图片。",
+        "zh-Hant": "原站未提供本話圖片。",
+        "en": "No images are available for this chapter.",
+        "ja": "この話の画像がありません。",
+        "ko": "이 회차의 이미지가 없습니다."
+      },
+      "error.chapter_locked": {
+        "zh-Hans": "原站暂未向匿名读者开放本话，请查看原网页。",
+        "zh-Hant": "原站暫未向匿名讀者開放本話，請查看原網頁。",
+        "en": "This chapter is not available to anonymous readers. Check the original page.",
+        "ja": "この話はログインせずに読めません。元のページをご確認ください。",
+        "ko": "이 회차는 비로그인 상태에서 읽을 수 없습니다. 원본 페이지를 확인해 주세요."
+      },
+      "error.auth_required": {
+        "zh-Hans": "请先在原站登录。",
+        "zh-Hant": "請先在原站登入。",
+        "en": "Sign in on the original site first.",
+        "ja": "先に元のサイトでログインしてください。",
+        "ko": "먼저 원본 사이트에 로그인해 주세요."
+      },
+      "error.cancelled": {
+        "zh-Hans": "请求已取消。",
+        "zh-Hant": "請求已取消。",
+        "en": "The request was cancelled.",
+        "ja": "リクエストをキャンセルしました。",
+        "ko": "요청이 취소되었습니다."
+      },
+      "error.result_too_large": {
+        "zh-Hans": "原站返回的内容过大，无法完整载入。",
+        "zh-Hant": "原站傳回的內容過大，無法完整載入。",
+        "en": "The site response is too large to load in full.",
+        "ja": "応答が大きすぎるため、全体を読み込めません。",
+        "ko": "사이트 응답이 너무 커서 전체를 불러올 수 없습니다."
+      },
+      "error.internal_error": {
+        "zh-Hans": "处理失败，请重试。",
+        "zh-Hant": "處理失敗，請重試。",
+        "en": "Processing failed. Please try again.",
+        "ja": "処理に失敗しました。もう一度お試しください。",
+        "ko": "처리하지 못했습니다. 다시 시도해 주세요."
+      },
+      "error.unsupported": {
+        "zh-Hans": "此书源不提供该功能。",
+        "zh-Hant": "此書源不提供該功能。",
+        "en": "This source does not provide this feature.",
+        "ja": "このソースでは利用できない機能です。",
+        "ko": "이 소스에서 제공하지 않는 기능입니다."
+      },
+      "error.unavailable": {
+        "zh-Hans": "暂时无法获取此内容。",
+        "zh-Hant": "暫時無法取得此內容。",
+        "en": "This content is temporarily unavailable.",
+        "ja": "現在このコンテンツを取得できません。",
+        "ko": "현재 이 콘텐츠를 불러올 수 없습니다."
+      },
+      "error.server_error": {
+        "zh-Hans": "暂时无法提供此内容。",
+        "zh-Hant": "暫時無法提供此內容。",
+        "en": "This content is unavailable.",
+        "ja": "このコンテンツは利用できません。",
+        "ko": "이 콘텐츠를 이용할 수 없습니다."
+      },
+      "error.http_error": {
+        "zh-Hans": "暂时无法提供此内容。",
+        "zh-Hant": "暫時無法提供此內容。",
+        "en": "This content is unavailable.",
+        "ja": "このコンテンツは利用できません。",
+        "ko": "이 콘텐츠를 이용할 수 없습니다."
+      },
+      "error.challenge_required": {
+        "zh-Hans": "暂时无法提供此内容。",
+        "zh-Hant": "暫時無法提供此內容。",
+        "en": "This content is unavailable.",
+        "ja": "このコンテンツは利用できません。",
+        "ko": "이 콘텐츠를 이용할 수 없습니다."
+      },
+      "error.client_error": {
+        "zh-Hans": "原站返回了无法读取的响应。",
+        "zh-Hant": "原站傳回了無法讀取的回應。",
+        "en": "The site returned a response that could not be read.",
+        "ja": "サイトから読み取れない応答が返されました。",
+        "ko": "사이트에서 읽을 수 없는 응답을 반환했습니다."
+      },
+      "listing.popular": {
+        "zh-Hans": "热门",
+        "zh-Hant": "熱門",
+        "en": "Popular",
+        "ja": "人気",
+        "ko": "인기"
+      },
+      "listing.latest": {
+        "zh-Hans": "最新更新",
+        "zh-Hant": "最新更新",
+        "en": "Latest updates",
+        "ja": "最新更新",
+        "ko": "최신 업데이트"
+      },
+      "filter.any": {
+        "zh-Hans": "不限",
+        "zh-Hant": "不限",
+        "en": "Any",
+        "ja": "指定なし",
+        "ko": "전체"
+      },
+      "filter.genre": {
+        "zh-Hans": "题材",
+        "zh-Hant": "題材",
+        "en": "Genre",
+        "ja": "ジャンル",
+        "ko": "장르"
+      },
+      "filter.status": {
+        "zh-Hans": "连载状态",
+        "zh-Hant": "連載狀態",
+        "en": "Publication status",
+        "ja": "連載状況",
+        "ko": "연재 상태"
+      },
+      "filter.ongoing": {
+        "zh-Hans": "连载中",
+        "zh-Hant": "連載中",
+        "en": "Ongoing",
+        "ja": "連載中",
+        "ko": "연재 중"
+      },
+      "filter.completed": {
+        "zh-Hans": "已完结",
+        "zh-Hant": "已完結",
+        "en": "Completed",
+        "ja": "完結",
+        "ko": "완결"
+      },
+      "filter.hiatus": {
+        "zh-Hans": "暂停更新",
+        "zh-Hant": "暫停更新",
+        "en": "On hiatus",
+        "ja": "休載中",
+        "ko": "휴재 중"
+      },
+      "filter.order": {
+        "zh-Hans": "排序",
+        "zh-Hant": "排序",
+        "en": "Sort order",
+        "ja": "並び順",
+        "ko": "정렬"
+      },
+      "filter.action": {
+        "zh-Hans": "动作",
+        "zh-Hant": "動作",
+        "en": "Action",
+        "ja": "アクション",
+        "ko": "액션"
+      },
+      "filter.fantasy": {
+        "zh-Hans": "奇幻",
+        "zh-Hant": "奇幻",
+        "en": "Fantasy",
+        "ja": "ファンタジー",
+        "ko": "판타지"
+      },
+      "filter.drama": {
+        "zh-Hans": "剧情",
+        "zh-Hant": "劇情",
+        "en": "Drama",
+        "ja": "ドラマ",
+        "ko": "드라마"
+      },
+      "filter.shounen": {
+        "zh-Hans": "少年漫画",
+        "zh-Hant": "少年漫畫",
+        "en": "Shounen",
+        "ja": "少年漫画",
+        "ko": "소년 만화"
+      },
+      "filter.murim": {
+        "zh-Hans": "武侠",
+        "zh-Hant": "武俠",
+        "en": "Martial arts",
+        "ja": "武侠",
+        "ko": "무협"
+      },
+      "filter.adventure": {
+        "zh-Hans": "冒险",
+        "zh-Hant": "冒險",
+        "en": "Adventure",
+        "ja": "冒険",
+        "ko": "모험"
+      },
+      "filter.comedy": {
+        "zh-Hans": "喜剧",
+        "zh-Hant": "喜劇",
+        "en": "Comedy",
+        "ja": "コメディ",
+        "ko": "코미디"
+      },
+      "filter.romance": {
+        "zh-Hans": "恋爱",
+        "zh-Hant": "戀愛",
+        "en": "Romance",
+        "ja": "恋愛",
+        "ko": "로맨스"
+      },
+      "filter.scifi": {
+        "zh-Hans": "科幻",
+        "zh-Hant": "科幻",
+        "en": "Science fiction",
+        "ja": "SF",
+        "ko": "SF"
+      },
+      "filter.popular": {
+        "zh-Hans": "人气顺序",
+        "zh-Hant": "人氣順序",
+        "en": "Popularity",
+        "ja": "人気順",
+        "ko": "인기순"
+      },
+      "filter.latest": {
+        "zh-Hans": "更新顺序",
+        "zh-Hant": "更新順序",
+        "en": "Latest updates",
+        "ja": "更新順",
+        "ko": "업데이트순"
+      },
+      "filter.az": {
+        "zh-Hans": "标题 A–Z",
+        "zh-Hant": "標題 A–Z",
+        "en": "Title A–Z",
+        "ja": "タイトル昇順",
+        "ko": "제목 오름차순"
+      },
+      "filter.za": {
+        "zh-Hans": "标题 Z–A",
+        "zh-Hant": "標題 Z–A",
+        "en": "Title Z–A",
+        "ja": "タイトル降順",
+        "ko": "제목 내림차순"
+      },
+      "filter.catalog": {
+        "zh-Hans": "书目范围",
+        "zh-Hant": "書目範圍",
+        "en": "Catalog",
+        "ja": "作品の範囲",
+        "ko": "작품 범위"
+      },
+      "filter.ranking": {
+        "zh-Hans": "热门榜",
+        "zh-Hant": "熱門榜",
+        "en": "Ranking",
+        "ja": "人気ランキング",
+        "ko": "인기 순위"
+      },
+      "filter.arrivals": {
+        "zh-Hans": "新作",
+        "zh-Hant": "新作",
+        "en": "New arrivals",
+        "ja": "新着作品",
+        "ko": "신작"
+      },
+      "filter.all": {
+        "zh-Hans": "全部漫画",
+        "zh-Hant": "全部漫畫",
+        "en": "All comics",
+        "ja": "すべての漫画",
+        "ko": "전체 만화"
+      },
+      "chapter.number": {
+        "zh-Hans": "第 {number} 话",
+        "zh-Hant": "第 {number} 話",
+        "en": "Chapter {number}",
+        "ja": "第{number}話",
+        "ko": "{number}화"
+      },
+      "error.host_feature_required": {
+        "zh-Hans": "当前宿主不支持此图片还原方式。",
+        "zh-Hant": "目前宿主不支援此圖片還原方式。",
+        "en": "This host does not support the required image decoder.",
+        "ja": "このホストは必要な画像復元に対応していません。",
+        "ko": "현재 호스트에서 필요한 이미지 복원을 지원하지 않습니다."
+      },
+      "source.description": {
+        "zh-Hans": "MangaRead.org 的英语漫画书库，收录《Dragon Ball》《One Piece》及多部韩国连载漫画。本源排除成人标记与色情题材，仅保留图像漫画。",
+        "zh-Hant": "MangaRead.org 的英語漫畫書庫，收錄《Dragon Ball》《One Piece》及多部韓國連載漫畫。本源排除成人標記與色情題材，僅保留圖像漫畫。",
+        "en": "MangaRead.org’s English library includes Dragon Ball and One Piece alongside translated Korean serials. This edition excludes adult-marked works, erotic genres and prose novels.",
+        "ja": "MangaRead.orgの英語漫画ライブラリー。『Dragon Ball』『One Piece』や韓国の連載漫画を掲載。成人向けの指定や性的なジャンル、小説は除外します。",
+        "ko": "Dragon Ball, One Piece와 여러 한국 연재 만화의 영어판을 제공하는 MangaRead.org입니다. 성인 표시 작품, 성적 장르, 소설은 제외합니다."
+      },
+      "filter.provider": {
+        "zh-Hans": "原站顺序",
+        "zh-Hant": "原站順序",
+        "en": "Site order",
+        "ja": "サイトの順序",
+        "ko": "원본 사이트 순서"
+      },
+      "chapter.untitled": {
+        "zh-Hans": "未命名章节",
+        "zh-Hant": "未命名章節",
+        "en": "Untitled chapter",
+        "ja": "タイトル未設定のエピソード",
+        "ko": "제목 없는 회차"
+      }
+    }
+  },
+  "presentation": {
+    "version": 1,
+    "texts": {
+      "name": {
+        "zh-Hans": "MangaRead.org",
+        "zh-Hant": "MangaRead.org",
+        "en": "MangaRead.org",
+        "ja": "MangaRead.org",
+        "ko": "MangaRead.org"
+      },
+      "description": {
+        "zh-Hans": "MangaRead.org 的英语漫画书库，收录《Dragon Ball》《One Piece》及多部韩国连载漫画。本源排除成人标记与色情题材，仅保留图像漫画。",
+        "zh-Hant": "MangaRead.org 的英語漫畫書庫，收錄《Dragon Ball》《One Piece》及多部韓國連載漫畫。本源排除成人標記與色情題材，僅保留圖像漫畫。",
+        "en": "MangaRead.org’s English library includes Dragon Ball and One Piece alongside translated Korean serials. This edition excludes adult-marked works, erotic genres and prose novels.",
+        "ja": "MangaRead.orgの英語漫画ライブラリー。『Dragon Ball』『One Piece』や韓国の連載漫画を掲載。成人向けの指定や性的なジャンル、小説は除外します。",
+        "ko": "Dragon Ball, One Piece와 여러 한국 연재 만화의 영어판을 제공하는 MangaRead.org입니다. 성인 표시 작품, 성적 장르, 소설은 제외합니다."
+      }
+    }
+  },
+  "requestLimits": [
+    {
+      "group": "mangareadorg-site",
+      "hosts": [
+        "www.mangaread.org"
+      ],
+      "permits": 2,
+      "periodMs": 2000
+    }
+  ],
+  "identity": {
+    "mihon": {
+      "sourceIds": [
+        "2681651342533848540"
+      ],
+      "work": {
+        "pathPrefix": "/manga/",
+        "idPrefix": "",
+        "pathSuffix": "/"
+      },
+      "chapter": {
+        "pathPrefix": "/manga/",
+        "idPrefix": "",
+        "pathSuffix": "/"
+      },
+      "samePageOrder": true
+    }
+  },
+  "assetProvenance": {
+    "icon": {
+      "url": "https://www.mangaread.org/wp-content/uploads/2017/10/log1.png",
+      "originalSize": [
+        1039,
+        197
+      ],
+      "originalSha256": "08cd67cfbdca54b5106d65d95496a30c795524b14161e9e575e42ff42faceba8",
+      "processing": "Extract the complete independent 197x197 M emblem from the official 1039x197 header logo without resampling; matches the official favicon identity. No redraw, upscaling, white removal or added mask."
+    }
+  }
+}

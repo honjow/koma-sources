@@ -2137,6 +2137,16 @@ dependencies = [
 ]
 
 [[package]]
+name = "koma_hivetoons_source"
+version = "0.1.0"
+dependencies = [
+ "dlmalloc",
+ "koma_source_sdk",
+ "serde_json",
+ "url",
+]
+
+[[package]]
 name = "koma_hko_weather_family_zh_hant_source"
 version = "0.1.4"
 dependencies = [
@@ -2458,6 +2468,16 @@ dependencies = [
 ]
 
 [[package]]
+name = "koma_mangabox_ja_source"
+version = "0.1.0"
+dependencies = [
+ "dlmalloc",
+ "koma_source_sdk",
+ "serde_json",
+ "url",
+]
+
+[[package]]
 name = "koma_mangabz_source"
 version = "0.1.19"
 dependencies = [
@@ -2500,6 +2520,16 @@ name = "koma_mangapluscreators_en_source"
 version = "0.1.10"
 dependencies = [
  "koma_source_sdk",
+]
+
+[[package]]
+name = "koma_mangareadorg_source"
+version = "0.1.0"
+dependencies = [
+ "dlmalloc",
+ "koma_source_sdk",
+ "serde_json",
+ "url",
 ]
 
 [[package]]
