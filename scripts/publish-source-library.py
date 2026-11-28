@@ -17,6 +17,12 @@ from urllib.parse import quote
 from urllib.request import Request, urlopen
 
 TAGS = ("source-library-a", "source-library-b")
+ARCHIVE_TAG = "source-delivery-archives"
+ARCHIVE_SUFFIX = "-delivery.zip"
+ARCHIVE_NOTES = (
+    "Koma source delivery bundles with license and attribution files. "
+    "For installing or updating in Koma, use the latest source library release."
+)
 DOCUMENTS = ("index.json", "repo.json", "catalogue.json")
 ASSET_NAME = re.compile(r"[A-Za-z0-9][A-Za-z0-9._-]{0,239}\Z")
 DIGEST = re.compile(r"sha256:[a-f0-9]{64}\Z")
@@ -175,7 +181,10 @@ def source_assets(dist):
             if name in expected:
                 raise ValueError(f"Duplicate build asset: {name}")
             expected[name] = File.read(path)
-    return expected
+    archives = {name: file for name, file in expected.items() if name.endswith(ARCHIVE_SUFFIX)}
+    for name in archives:
+        del expected[name]
+    return expected, archives
 
 
 def records(path):
@@ -279,6 +288,66 @@ def verify(assets, wanted):
         raise RuntimeError(f"Missing or mismatched release assets: {', '.join(missing[:12])}")
 
 
+def publish_delivery_archive(api, sha, archives, legacy_releases, root):
+    legacy = []
+    for release, assets in legacy_releases:
+        if release is not None and release["tag_name"] in TAGS:
+            legacy.extend((release, asset) for name, asset in assets.items()
+                          if name.endswith(ARCHIVE_SUFFIX) and asset["state"] == "uploaded")
+    if not archives and not legacy:
+        return legacy
+
+    archive_release = api.slot(ARCHIVE_TAG, sha)
+    existing = api.assets(archive_release)
+    wanted = {}
+
+    def plan(name, file, read):
+        def conflicts(candidate):
+            known = wanted.get(candidate)
+            if known is not None:
+                return (known.size, known.digest) != (file.size, file.digest)
+            asset = existing.get(candidate)
+            return asset is not None and asset["state"] == "uploaded" and not matches(asset, file)
+
+        if conflicts(name):
+            stem = name.removesuffix(ARCHIVE_SUFFIX)
+            name = asset_name(f"{stem}-{file.digest[7:31]}{ARCHIVE_SUFFIX}")
+        if conflicts(name):
+            raise RuntimeError(f"Conflicting delivery archive: {name}")
+        if name not in wanted:
+            wanted[name] = file if matches(existing.get(name), file) else read()
+
+    for name, file in archives.items():
+        plan(name, file, lambda: file)
+    for release, asset in legacy:
+        digest = asset.get("digest") or ""
+        if not DIGEST.fullmatch(digest):
+            raise RuntimeError(f"Unverifiable legacy delivery bundle: {asset['name']}")
+        snapshot = root / release["tag_name"]
+        snapshot.mkdir(exist_ok=True)
+        file = File(snapshot / asset["name"], asset["size"], digest)
+        # Reuse the build output or a confirmed archived copy before downloading
+        # legacy versions. Each legacy name can denote different bytes in A and B.
+        plan(asset["name"], file, lambda: api.download(release, asset, snapshot))
+
+    if len(existing.keys() | wanted.keys()) > ASSET_LIMIT:
+        raise RuntimeError("Delivery archive is full. Subscription releases were left intact.")
+    staging = root / "delivery-upload"
+    staging.mkdir()
+    print(f"Publishing {len(wanted)} delivery bundles to {ARCHIVE_TAG}.", flush=True)
+    upload_missing(api, archive_release, existing, wanted, staging)
+    verify(api.assets(archive_release), wanted)
+    if archive_release["draft"]:
+        api.request("PATCH", f"/releases/{archive_release['id']}", {
+            "name": "Koma source delivery archives", "body": ARCHIVE_NOTES,
+            "draft": False, "make_latest": "false",
+        })
+    public = api.request("GET", f"/releases/tags/{ARCHIVE_TAG}")
+    if public["id"] != archive_release["id"] or public["draft"]:
+        raise RuntimeError("Verified delivery archive is not public.")
+    return legacy
+
+
 def publish(api, sha, branch, dist):
     branch_path = "/git/ref/heads/" + quote(branch, safe="/")
     title = f"Koma source library ({sha[:8]})"
@@ -290,11 +359,8 @@ def publish(api, sha, branch, dist):
         print(f"Skipping superseded revision {sha}.")
         return
     active = api.latest()
-    if active and active["tag_name"] in TAGS and active["body"] == f"{NOTES}\n\nRevision: {sha}":
-        print(f"Revision {sha} already published.")
-        return
     tag = TAGS[1] if active and active["tag_name"] == TAGS[0] else TAGS[0]
-    files = source_assets(dist)
+    files, archives = source_assets(dist)
     active_assets = api.assets(active) if active else {}
 
     with tempfile.TemporaryDirectory(prefix="koma-source-release-") as temp:
@@ -306,7 +372,24 @@ def publish(api, sha, branch, dist):
         docs_dir = root / "documents"
         docs_dir.mkdir()
         previous, by_source = previous_paths(api, active, active_assets, previous_dir)
-        if active and active["tag_name"] in TAGS:
+        release = api.slot(tag, sha)
+        existing = api.assets(release)
+        legacy = publish_delivery_archive(api, sha, archives, (
+            (active, active_assets), (release, existing),
+        ), root)
+        if not current() or (api.latest() or {}).get("id") != (active or {}).get("id"):
+            print("Publication baseline changed before removing archived bundles.")
+            return
+        # Prune only the slot being staged, after its bundles are public in the
+        # archive. The active slot remains available for rollback until promotion.
+        staged_bundles = [asset for old_release, asset in legacy if old_release["id"] == release["id"]]
+        for asset in staged_bundles:
+            api.remove(asset)
+            existing.pop(asset["name"])
+        if staged_bundles:
+            print(f"Moved {len(staged_bundles)} delivery attachments out of {tag}.", flush=True)
+        active_has_bundles = any(name.endswith(ARCHIVE_SUFFIX) for name in active_assets)
+        if active and active["tag_name"] in TAGS and not active_has_bundles:
             index = records(dist / "index.json")
             names = choose_names(files, previous, active_assets, by_source, index)
             docs = write_documents(dist, docs_dir, index, files, names)
@@ -315,8 +398,6 @@ def publish(api, sha, branch, dist):
                 print(f"No changes to the {len(files)} source assets or the public index. Nothing to upload.")
                 return
 
-        release = api.slot(tag, sha)
-        existing = api.assets(release)
         index = records(dist / "index.json")
         names = choose_names(files, previous, existing, by_source, index)
         docs = write_documents(dist, docs_dir, index, files, names)
