@@ -747,6 +747,42 @@ fn search_page_number(path: &[u8], prefix: &[u8]) -> Result<usize, &'static str>
     path.strip_prefix(prefix).and_then(number).filter(|n| *n > 0)
         .ok_or("invalid search pagination")
 }
+fn desktop_list_has_more(root: &Node, path: &[u8], prefix: &[u8], pn: usize, search: bool) -> Result<bool, OperationError> {
+    let mut next_buf = [0; 1024];
+    let mut current_buf = [0; 1024];
+    let mut terminal_buf = [0; 1024];
+    let pager = root.select(b"#Pagination, .NewPages")?;
+    let current = pagination_control(&pager, b"a.on", &mut current_buf)?
+        .ok_or("pagination current missing")?;
+    let terminal = pagination_control(&pager, b"a.end", &mut terminal_buf)?
+        .ok_or("pagination terminal missing")?;
+    let next = pagination_control(&pager, b"a.next", &mut next_buf)?;
+    let (current_page, terminal_page, next_page) = if !search {
+        (page_number(current, prefix)?, page_number(terminal, prefix)?,
+         next.map(|p| page_number(p, prefix)).transpose()?)
+    } else {
+        // Search controls must stay on the exact requested query route.
+        let digits = path.rsplit(|c| *c == b'/').next().ok_or("invalid request")?.len();
+        let mut decoded_prefix = [0; 8192];
+        let prefix = url_decode(&path[..path.len() - digits], &mut decoded_prefix)?;
+        (search_page_number(current, prefix)?, search_page_number(terminal, prefix)?,
+         next.map(|p| search_page_number(p, prefix)).transpose()?)
+    };
+    if current_page != pn || terminal_page < pn {
+        return Err("pagination current mismatch".into());
+    }
+    // The next page can also be the last page. Its relation to the current
+    // page, rather than equality with the terminal link, determines continuation.
+    Ok(match next_page {
+        Some(target) if pn < terminal_page
+            && target == pn.checked_add(1).ok_or("invalid pagination number")?
+            && target <= terminal_page => true,
+        Some(target) if pn == terminal_page && target == pn => false,
+        None if pn == terminal_page => false,
+        _ => return Err("pagination target mismatch".into()),
+    })
+}
+
 fn list(r: &[u8], search: bool) -> Result<usize, OperationError> {
     let pn = page(r)?;
     let mut path = [0; 8192];
@@ -789,69 +825,52 @@ fn list(r: &[u8], search: bool) -> Result<usize, OperationError> {
     if root.select(b"#code-div").is_ok() {
         return Err("permission denied".into());
     }
-    let nodes = Nodes::get(&root, b".common-comic-item")?;
-    if nodes.n == 0 {
+    let mobile = root.select(b"ul.catagory-list").is_ok();
+    let nodes = Nodes::get(&root, if mobile {
+        b".catagory-list > li.comic-item"
+    } else {
+        b".common-comic-item"
+    })?;
+    if nodes.n == 0 && !mobile {
         return Err("listing structure missing".into());
     }
-    let mut next_buf = [0; 1024];
-    let mut current_buf = [0; 1024];
-    let mut terminal_buf = [0; 1024];
-    let pager = root.select(b"#Pagination, .NewPages")?;
-    let current = pagination_control(&pager, b"a.on", &mut current_buf)?
-        .ok_or("pagination current missing")?;
-    let terminal = pagination_control(&pager, b"a.end", &mut terminal_buf)?
-        .ok_or("pagination terminal missing")?;
-    let next = pagination_control(&pager, b"a.next", &mut next_buf)?;
-    let (current_page, terminal_page, next_page) = if !search {
-        (page_number(current, &prefix[..plen])?, page_number(terminal, &prefix[..plen])?,
-         next.map(|p| page_number(p, &prefix[..plen])).transpose()?)
+    let has_more = if mobile {
+        // The phone template uses "Load more" instead of a numbered pager.
+        // Its existing page route returns an empty list at the end.
+        nodes.n > 0 && root.select(b".getmore").is_ok()
     } else {
-        // Search controls must stay on the exact requested query route.
-        let digits = path[..n].rsplit(|c| *c == b'/').next().ok_or("invalid request")?.len();
-        let mut decoded_prefix = [0; 8192];
-        let prefix = url_decode(&path[..n - digits], &mut decoded_prefix)?;
-        (search_page_number(current, prefix)?, search_page_number(terminal, prefix)?,
-         next.map(|p| search_page_number(p, prefix)).transpose()?)
+        desktop_list_has_more(&root, &path[..n], &prefix[..plen], pn, search)?
     };
-    if current_page != pn || terminal_page < pn {
-        return Err("pagination current mismatch".into());
-    }
-    // The next page can also be the last page. Its relation to the current
-    // page, rather than equality with the terminal link, determines continuation.
-    let has_more = match next_page {
-        Some(target) if pn < terminal_page
-            && target == pn.checked_add(1).ok_or("invalid pagination number")?
-            && target <= terminal_page => true,
-        Some(target) if pn == terminal_page && target == pn => false,
-        None if pn == terminal_page => false,
-        _ => return Err("pagination target mismatch".into()),
-    };
-    if nodes.n == 0 && has_more {
-        return Err("empty page has next cursor".into());
-    }
     let b = payload_buf();
     let mut n = 0;
     bytes(b, &mut n, b"{\"items\":[")?;
     for i in 0..nodes.n {
         let card = selected(&nodes, i);
         let mut text = [0; 4096];
-        let title = card
-            .select(b".comic__title > :first-child")?
-            .text(&mut text)?;
+        let title_link = if mobile {
+            card.select(b"a[href*='/comic/']")?
+        } else {
+            card.select(b".comic__title > :first-child")?
+        };
+        let title = if mobile { card.select(b".comic-name")?.text(&mut text)? } else { title_link.text(&mut text)? };
         if title.is_empty() {
             return Err("empty manga title".into());
         }
         let mut href = [0; 1024];
-        let slug = manga_slug(
-            card.select(b".comic__title > :first-child")?
-                .attr(b"href", &mut href)?,
-        )?;
+        let slug = manga_slug(title_link.attr(b"href", &mut href)?)?;
         let mut src = [0; 8192];
         let mut abs = [0; 8192];
-        let cover = absolute(
-            card.select(b"img")?.attr(b"data-original", &mut src)?,
-            &mut abs,
-        )?;
+        let image = card.select(b"img")?;
+        let cover_path = if mobile {
+            let mut attr = b"data-original".as_slice();
+            if image.optional_attr(attr, &mut src)?.is_none() {
+                attr = b"data-src";
+            }
+            image.attr(attr, &mut src)?
+        } else {
+            image.attr(b"data-original", &mut src)?
+        };
+        let cover = absolute(cover_path, &mut abs)?;
         if i > 0 {
             bytes(b, &mut n, b",")?;
         }
@@ -883,13 +902,25 @@ fn list(r: &[u8], search: bool) -> Result<usize, OperationError> {
     }
     Ok(n)
 }
+fn mobile_detail_cover<'a>(owner: &Node, src: &mut [u8], abs: &'a mut [u8]) -> Result<Option<&'a [u8]>, &'static str> {
+    let Ok(image) = owner.select(b"img") else { return Ok(None) };
+    for attr in [b"data-src".as_slice(), b"data-original", b"src"] {
+        if let Some(candidate) = image.optional_attr(attr, src)? {
+            if !candidate.starts_with(b"data:") {
+                return absolute(candidate, abs).map(Some);
+            }
+        }
+    }
+    Ok(None)
+}
 fn detail(r: &[u8]) -> Result<usize, OperationError> {
     let (id, slug) = manga_identity(r)?;
     let mut path = [0; 1024];
     let root = fetch(detail_path(slug, &mut path)?,r)?;
-    let owner = root.select(b".de-info__box")?;
+    let mobile = root.select(b"body.p-detail").is_ok();
+    let owner = root.select(if mobile { b".comic-info-box" } else { b".de-info__box" })?;
     let mut text = [0; 32768];
-    let title = owner.select(b".comic-title")?.text(&mut text)?;
+    let title = owner.select(if mobile { b".comic-info .comic-name" } else { b".comic-title" })?.text(&mut text)?;
     if title.is_empty() {
         return Err("empty manga title".into());
     }
@@ -901,17 +932,31 @@ fn detail(r: &[u8]) -> Result<usize, OperationError> {
     q(b, &mut n, title)?;
     let mut src = [0; 8192];
     let mut abs = [0; 8192];
-    let cover = absolute(owner.select(b"img")?.attr(b"src", &mut src)?, &mut abs)?;
-    bytes(b, &mut n, b",\"cover\":{\"kind\":\"url\",\"url\":")?;
-    q(b, &mut n, cover)?;
-    bytes(b, &mut n, b"},\"contentRating\":\"unknown\",\"authors\":[")?;
-    let author = owner.select(b".name")?.text(&mut text)?;
-    if author.is_empty() {
-        return Err("empty author".into());
+    let cover = if mobile {
+        mobile_detail_cover(&owner, &mut src, &mut abs)?
+    } else {
+        Some(absolute(owner.select(b"img")?.attr(b"src", &mut src)?, &mut abs)?)
+    };
+    if let Some(cover) = cover {
+        bytes(b, &mut n, b",\"cover\":{\"kind\":\"url\",\"url\":")?;
+        q(b, &mut n, cover)?;
+        bytes(b, &mut n, b"}")?;
     }
-    q(b, &mut n, author)?;
+    bytes(b, &mut n, b",\"contentRating\":\"unknown\",\"authors\":[")?;
+    let author_node = owner.select(if mobile { b".au-name" } else { b".name" });
+    if let Ok(node) = author_node {
+        let author = node.text(&mut text)?;
+        if !author.is_empty() {
+            q(b, &mut n, author)?;
+        } else if !mobile {
+            return Err("empty author".into());
+        }
+    } else if !mobile {
+        return Err("required HTML node missing".into());
+    }
     bytes(b, &mut n, b"],\"tags\":[")?;
-    let tags = Nodes::get(&owner, b".comic-status a")?;
+    let tag_selector: &[u8] = if mobile { b".comic-tags a" } else { b".comic-status a" };
+    let tags = Nodes::get(&owner, tag_selector)?;
     for i in 0..tags.n {
         if i > 0 {
             bytes(b, &mut n, b",")?;
@@ -923,7 +968,12 @@ fn detail(r: &[u8]) -> Result<usize, OperationError> {
         q(b, &mut n, t)?;
     }
     bytes(b, &mut n, b"],\"status\":\"unknown\",\"summary\":")?;
-    q(b, &mut n, owner.select(b".intro-total")?.text(&mut text)?)?;
+    let summary_selector: &[u8] = if mobile { b".detail-intro .comic-intro" } else { b".de-info__box .intro-total" };
+    match root.select(summary_selector) {
+        Ok(node) => q(b, &mut n, node.text(&mut text)?)?,
+        Err(_) if mobile => q(b, &mut n, b"")?,
+        Err(e) => return Err(e.into()),
+    }
     let mut page_url = [0; 2048];
     let mut page_len = 0;
     bytes(&mut page_url, &mut page_len, BASE)?;
@@ -953,15 +1003,22 @@ fn chapters(r: &[u8]) -> Result<usize, OperationError> {
     let (id, slug) = manga_identity(r)?;
     let mut path = [0; 1024];
     let root = fetch(detail_path(slug, &mut path)?,r)?;
-    let _owner = root.select(b".chapter__list-box")?;
-    let nodes = Nodes::get(&root, b".chapter__list-box > li > :first-child")?;
+    let mobile = root.select(b"body.p-detail").is_ok();
+    let nodes = Nodes::get(&root, if mobile {
+        b".catalog-list .chapter-item a[href*='/chapter/']"
+    } else {
+        b".chapter__list-box > li > :first-child"
+    })?;
     if nodes.n == 0 {
         return Err("chapter structure missing".into());
     }
     let b = payload_buf();
     let mut n = 0;
     bytes(b, &mut n, b"{\"chapters\":[")?;
-    for (index, i) in (0..nodes.n).rev().enumerate() {
+    for index in 0..nodes.n {
+        // The desktop DOM starts at the earliest chapter. The mobile DOM
+        // starts with the latest one, even for entries hidden by "Show more".
+        let i = if mobile { index } else { nodes.n - 1 - index };
         let a = selected(&nodes, i);
         let mut href = [0; 1024];
         let cp = chapter_path(a.attr(b"href", &mut href)?)?;
@@ -997,7 +1054,15 @@ fn chapters(r: &[u8]) -> Result<usize, OperationError> {
 fn pages(r: &[u8]) -> Result<usize, OperationError> {
     let cp = chapter_id(r)?;
     let root = fetch(cp,r)?;
-    let nodes = Nodes::get(&root, b"img[data-original]")?;
+    // The mobile template puts the real images in chapter rows. Its
+    // standalone data-original image is a loading placeholder.
+    let mobile = root.select(b"body.p-read").is_ok();
+    let (selector, attribute): (&[u8], &[u8]) = if mobile {
+        (b".comic-list > li.comic-page > img[src]", b"src")
+    } else {
+        (b"img[data-original]", b"data-original")
+    };
+    let nodes = Nodes::get(&root, selector)?;
     if nodes.n == 0 {
         return Err("page structure missing".into());
     }
@@ -1014,7 +1079,7 @@ fn pages(r: &[u8]) -> Result<usize, OperationError> {
         let img = selected(&nodes, i);
         let mut src = [0; 8192];
         let mut abs = [0; 8192];
-        let url = absolute(img.attr(b"data-original", &mut src)?, &mut abs)?;
+        let url = absolute(img.attr(attribute, &mut src)?, &mut abs)?;
         if i > 0 {
             bytes(b, &mut n, b",")?;
         }

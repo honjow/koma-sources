@@ -1,10 +1,10 @@
-# 漫画屋 0.1.8
+# 漫画屋 0.1.18
 
 ## 书源简介
 
 漫画屋收录日本、港台、韩国及欧美漫画，包含连载与完结作品。
 
-源身份 `com.manhuawu.koma`，主页 `https://www.mhua5.com/`；参考 Keiyoushi 固定 revision `10f06eb833af5990bc5470c84c5e93edc159ad4e` 的 Manhuawu / MCCMSWeb / KeiSource，Apache-2.0。源级分级为 SAFE，单部作品的内容分级未知。标准构建：`bash build.sh --source manhuawu`，最低宿主版本 0.1.0。
+源身份 `com.manhuawu.koma`，主页 `https://www.mhua5.com/`；参考 Keiyoushi 固定 revision `10f06eb833af5990bc5470c84c5e93edc159ad4e` 的 Manhuawu / MCCMSWeb / KeiSource，Apache-2.0。源级分级为 SAFE，单部作品的内容分级未知。标准构建：`bash build.sh --source manhuawu`，最低宿主版本 1.4.2。
 
 ## 身份和目录
 
@@ -18,13 +18,8 @@
 
 仅当宿主明确返回 `accessSignal=challenge_required` 且 HTTP 状态为 401、403 或 503 时返回挑战；普通 403 不推断验证。宿主声明 `source_http_challenge_cause_v1` 时附带因果请求标记并返回对应标识，旧宿主保留原请求；验证窗口仅允许 `https://www.mhua5.com`，由宿主处理原请求回流。
 
-当前首页请求仍返回 HTTP 403，站点安全验证未通过，尚未取得首页列表；因果接线不代表站点可用性已经恢复。
+## 网页会话与页面模板
 
-## 0.1.15 候选
+验证窗口使用带 Android 10 标记的兼容 User-Agent。站点返回内容后，宿主可交还已渲染文档，后续获准的同源 GET 也能复用会话。
 
-验证页达到列表、详情、章节或正文的现有内容标志后，按原请求交还已渲染文档。
-后续获准的同源 GET 可复用已验证的 WebView 会话，限定在 `https://www.mhua5.com`。
-最低 Koma 1.4.2。现有 UA、HTTP 请求和普通 403 的处理保持原样。
-候选用于验证后原生重试仍为 403 的情形，仍待真机确认。
-
-2026-11-19 0.1.15 237 已具名验证热门 403 打开网页验证，随后自动关闭，原生列表显示实际作品。
+桌面和手机模板分别解析列表、详情、章节和正文。手机列表通过加载更多入口继续分页。手机阅读页从章节图片行按站点顺序取图，页底的加载图不属于正文。

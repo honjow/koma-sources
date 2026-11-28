@@ -2571,7 +2571,7 @@ dependencies = [
 
 [[package]]
 name = "koma_manhuawu_source"
-version = "0.1.17"
+version = "0.1.18"
 dependencies = [
  "koma_source_sdk",
 ]
