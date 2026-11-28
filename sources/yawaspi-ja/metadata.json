@@ -1,0 +1,390 @@
+{
+  "icon": "icon.png",
+  "homepage": "https://yawaspi.com",
+  "nsfw": false,
+  "contentRating": "safe",
+  "minAppVersion": "1.5.5",
+  "useSearchForFilters": true,
+  "localizedNames": {
+    "zh-Hans": "やわらかスピリッツ",
+    "zh-Hant": "やわらかスピリッツ",
+    "en": "Yawaraka Spirits",
+    "ja": "やわらかスピリッツ",
+    "ko": "やわらかスピリッツ"
+  },
+  "localization": {
+    "version": 1,
+    "defaultLocale": "en",
+    "messages": {
+      "error.invalid_request": {
+        "zh-Hans": "请求参数无效。",
+        "zh-Hant": "請求參數無效。",
+        "en": "The request is invalid.",
+        "ja": "リクエストが正しくありません。",
+        "ko": "요청이 올바르지 않습니다."
+      },
+      "error.forbidden": {
+        "zh-Hans": "原站拒绝了请求，请检查原网页。",
+        "zh-Hant": "原站拒絕了請求，請檢查原網頁。",
+        "en": "The site refused this request. Check the original page.",
+        "ja": "サイトがリクエストを拒否しました。元のページをご確認ください。",
+        "ko": "사이트에서 요청을 거부했습니다. 원본 페이지를 확인해 주세요."
+      },
+      "error.not_found": {
+        "zh-Hans": "原站未提供此内容。",
+        "zh-Hant": "原站未提供此內容。",
+        "en": "This content was not found on the site.",
+        "ja": "サイトにこのコンテンツがありません。",
+        "ko": "사이트에서 콘텐츠를 찾을 수 없습니다."
+      },
+      "error.rate_limit": {
+        "zh-Hans": "请求过于频繁，请稍后重试。",
+        "zh-Hant": "請求過於頻繁，請稍後重試。",
+        "en": "Too many requests. Try again later.",
+        "ja": "リクエストが多すぎます。しばらくしてからお試しください。",
+        "ko": "요청이 너무 많습니다. 잠시 후 다시 시도해 주세요."
+      },
+      "error.network_error": {
+        "zh-Hans": "原站请求未完成，请稍后重试。",
+        "zh-Hant": "原站請求未完成，請稍後重試。",
+        "en": "The site request failed. Try again later.",
+        "ja": "サイトへの接続に失敗しました。しばらくしてからお試しください。",
+        "ko": "사이트에 연결하지 못했습니다. 잠시 후 다시 시도해 주세요."
+      },
+      "error.parse_error": {
+        "zh-Hans": "原站页面结构发生变化，暂时无法读取。",
+        "zh-Hant": "原站頁面結構發生變化，暫時無法讀取。",
+        "en": "The site layout has changed and cannot be read at present.",
+        "ja": "サイトの構造が変わったため、現在読み込めません。",
+        "ko": "사이트 구조가 변경되어 현재 읽을 수 없습니다."
+      },
+      "error.chapter_unavailable": {
+        "zh-Hans": "原站未提供本话图片。",
+        "zh-Hant": "原站未提供本話圖片。",
+        "en": "No images are available for this chapter.",
+        "ja": "この話の画像がありません。",
+        "ko": "이 회차의 이미지가 없습니다."
+      },
+      "error.chapter_locked": {
+        "zh-Hans": "原站要求先确认内容提示，请打开原网页查看。",
+        "zh-Hant": "原站要求先確認內容提示，請開啟原網頁查看。",
+        "en": "The site requires a content-warning confirmation. Open the original page to review it.",
+        "ja": "サイトで内容の警告への確認が必要です。元のページをご確認ください。",
+        "ko": "사이트의 콘텐츠 경고 확인이 필요합니다. 원본 페이지를 열어 확인해 주세요."
+      },
+      "error.auth_required": {
+        "zh-Hans": "请先在原站登录。",
+        "zh-Hant": "請先在原站登入。",
+        "en": "Sign in on the original site first.",
+        "ja": "先に元のサイトでログインしてください。",
+        "ko": "먼저 원본 사이트에 로그인해 주세요."
+      },
+      "error.cancelled": {
+        "zh-Hans": "请求已取消。",
+        "zh-Hant": "請求已取消。",
+        "en": "The request was cancelled.",
+        "ja": "リクエストをキャンセルしました。",
+        "ko": "요청이 취소되었습니다."
+      },
+      "error.result_too_large": {
+        "zh-Hans": "原站返回的内容过大，无法完整载入。",
+        "zh-Hant": "原站傳回的內容過大，無法完整載入。",
+        "en": "The site response is too large to load in full.",
+        "ja": "応答が大きすぎるため、全体を読み込めません。",
+        "ko": "사이트 응답이 너무 커서 전체를 불러올 수 없습니다."
+      },
+      "error.internal_error": {
+        "zh-Hans": "处理失败，请重试。",
+        "zh-Hant": "處理失敗，請重試。",
+        "en": "Processing failed. Please try again.",
+        "ja": "処理に失敗しました。もう一度お試しください。",
+        "ko": "처리하지 못했습니다. 다시 시도해 주세요."
+      },
+      "error.unsupported": {
+        "zh-Hans": "此书源不提供该功能。",
+        "zh-Hant": "此書源不提供該功能。",
+        "en": "This source does not provide this feature.",
+        "ja": "このソースでは利用できない機能です。",
+        "ko": "이 소스에서 제공하지 않는 기능입니다."
+      },
+      "error.unavailable": {
+        "zh-Hans": "暂时无法获取此内容。",
+        "zh-Hant": "暫時無法取得此內容。",
+        "en": "This content is temporarily unavailable.",
+        "ja": "現在このコンテンツを取得できません。",
+        "ko": "현재 이 콘텐츠를 불러올 수 없습니다."
+      },
+      "error.server_error": {
+        "zh-Hans": "暂时无法提供此内容。",
+        "zh-Hant": "暫時無法提供此內容。",
+        "en": "This content is unavailable.",
+        "ja": "このコンテンツは利用できません。",
+        "ko": "이 콘텐츠를 이용할 수 없습니다."
+      },
+      "error.http_error": {
+        "zh-Hans": "暂时无法提供此内容。",
+        "zh-Hant": "暫時無法提供此內容。",
+        "en": "This content is unavailable.",
+        "ja": "このコンテンツは利用できません。",
+        "ko": "이 콘텐츠를 이용할 수 없습니다."
+      },
+      "error.challenge_required": {
+        "zh-Hans": "暂时无法提供此内容。",
+        "zh-Hant": "暫時無法提供此內容。",
+        "en": "This content is unavailable.",
+        "ja": "このコンテンツは利用できません。",
+        "ko": "이 콘텐츠를 이용할 수 없습니다."
+      },
+      "listing.popular": {
+        "zh-Hans": "连载目录",
+        "zh-Hant": "連載目錄",
+        "en": "Series catalog",
+        "ja": "連載作品",
+        "ko": "연재작 목록"
+      },
+      "listing.latest": {
+        "zh-Hans": "最新更新",
+        "zh-Hant": "最新更新",
+        "en": "Latest updates",
+        "ja": "最近の更新",
+        "ko": "최신 업데이트"
+      },
+      "filter.any": {
+        "zh-Hans": "不限",
+        "zh-Hant": "不限",
+        "en": "Any",
+        "ja": "指定なし",
+        "ko": "전체"
+      },
+      "filter.genre": {
+        "zh-Hans": "题材",
+        "zh-Hant": "題材",
+        "en": "Genre",
+        "ja": "ジャンル",
+        "ko": "장르"
+      },
+      "filter.status": {
+        "zh-Hans": "连载状态",
+        "zh-Hant": "連載狀態",
+        "en": "Publication status",
+        "ja": "連載状況",
+        "ko": "연재 상태"
+      },
+      "filter.ongoing": {
+        "zh-Hans": "连载中",
+        "zh-Hant": "連載中",
+        "en": "Ongoing",
+        "ja": "連載中",
+        "ko": "연재 중"
+      },
+      "filter.completed": {
+        "zh-Hans": "已完结",
+        "zh-Hant": "已完結",
+        "en": "Completed",
+        "ja": "完結",
+        "ko": "완결"
+      },
+      "filter.hiatus": {
+        "zh-Hans": "休刊中",
+        "zh-Hant": "休刊中",
+        "en": "On hiatus",
+        "ja": "休載中",
+        "ko": "휴재 중"
+      },
+      "filter.cancelled": {
+        "zh-Hans": "已停更",
+        "zh-Hant": "已停更",
+        "en": "Discontinued",
+        "ja": "更新終了",
+        "ko": "연재 중단"
+      },
+      "filter.action": {
+        "zh-Hans": "动作",
+        "zh-Hant": "動作",
+        "en": "Action",
+        "ja": "アクション",
+        "ko": "액션"
+      },
+      "filter.fantasy": {
+        "zh-Hans": "奇幻",
+        "zh-Hant": "奇幻",
+        "en": "Fantasy",
+        "ja": "ファンタジー",
+        "ko": "판타지"
+      },
+      "filter.adventure": {
+        "zh-Hans": "冒险",
+        "zh-Hant": "冒險",
+        "en": "Adventure",
+        "ja": "冒険",
+        "ko": "모험"
+      },
+      "filter.comedy": {
+        "zh-Hans": "喜剧",
+        "zh-Hant": "喜劇",
+        "en": "Comedy",
+        "ja": "コメディ",
+        "ko": "코미디"
+      },
+      "filter.romance": {
+        "zh-Hans": "爱情",
+        "zh-Hant": "愛情",
+        "en": "Romance",
+        "ja": "恋愛",
+        "ko": "로맨스"
+      },
+      "filter.category": {
+        "zh-Hans": "分类",
+        "zh-Hant": "分類",
+        "en": "Category",
+        "ja": "分類",
+        "ko": "분류"
+      },
+      "filter.series": {
+        "zh-Hans": "连载漫画池",
+        "zh-Hant": "連載漫畫池",
+        "en": "Series pools",
+        "ja": "漫画シリーズ",
+        "ko": "연재 만화 모음"
+      },
+      "filter.collection": {
+        "zh-Hans": "插画集合",
+        "zh-Hant": "插畫集合",
+        "en": "Illustration collections",
+        "ja": "イラスト集",
+        "ko": "일러스트 모음"
+      },
+      "filter.tag": {
+        "zh-Hans": "标签（一个）",
+        "zh-Hant": "標籤（一個）",
+        "en": "Tag (one)",
+        "ja": "タグ（1つ）",
+        "ko": "태그 1개"
+      },
+      "filter.order": {
+        "zh-Hans": "排序",
+        "zh-Hant": "排序",
+        "en": "Order",
+        "ja": "並び順",
+        "ko": "정렬"
+      },
+      "filter.updated": {
+        "zh-Hans": "活跃更新",
+        "zh-Hant": "活躍更新",
+        "en": "Recently updated",
+        "ja": "更新順",
+        "ko": "업데이트순"
+      },
+      "filter.created": {
+        "zh-Hans": "新建画集",
+        "zh-Hant": "新建畫集",
+        "en": "New pools",
+        "ja": "作成順",
+        "ko": "새 모음순"
+      },
+      "filter.count": {
+        "zh-Hans": "图片数量",
+        "zh-Hant": "圖片數量",
+        "en": "Image count",
+        "ja": "画像数",
+        "ko": "이미지 수"
+      },
+      "filter.serialized": {
+        "zh-Hans": "连载中",
+        "zh-Hant": "連載中",
+        "en": "Ongoing series",
+        "ja": "連載作品",
+        "ko": "연재 중"
+      },
+      "filter.archive": {
+        "zh-Hans": "完结档案",
+        "zh-Hant": "完結檔案",
+        "en": "Completed archive",
+        "ja": "過去の作品",
+        "ko": "완결 보관함"
+      },
+      "filter.oneshot": {
+        "zh-Hans": "短篇漫画",
+        "zh-Hant": "短篇漫畫",
+        "en": "One-shots",
+        "ja": "読み切り",
+        "ko": "단편 만화"
+      },
+      "chapter.gallery": {
+        "zh-Hans": "完整画集",
+        "zh-Hant": "完整畫集",
+        "en": "Complete collection",
+        "ja": "画集全体",
+        "ko": "전체 모음"
+      },
+      "chapter.number": {
+        "zh-Hans": "第{number}话",
+        "zh-Hant": "第{number}話",
+        "en": "Chapter {number}",
+        "ja": "第{number}話",
+        "ko": "{number}화"
+      },
+      "details.collection": {
+        "zh-Hans": "{name}；共{count}张全年龄静态图。",
+        "zh-Hant": "{name}；共{count}張全年齡靜態圖。",
+        "en": "{name}: {count} General-rated still images.",
+        "ja": "{name}：全年齢向けの静止画像{count}枚。",
+        "ko": "{name}: 전체 이용가 정지 이미지 {count}장."
+      },
+      "source.description": {
+        "zh-Hans": "小学馆日语网络漫画杂志「やわらかスピリッツ」，收录《異世界失格》等原创连载。本源只提供原站公开链接的章节，排除明确标注成人或情色的作品卡片。",
+        "zh-Hant": "小學館日語網路漫畫雜誌「やわらかスピリッツ」，收錄《異世界失格》等原創連載。本源只提供原站公開連結的章節，排除明確標註成人或情色的作品卡片。",
+        "en": "Shogakukan’s Japanese web manga magazine Yawaraka Spirits includes 異世界失格 (No Longer Allowed in Another World). Only publicly linked chapters are offered; explicitly adult-labelled cards are excluded.",
+        "ja": "小学館の無料WEB漫画サイト「やわらかスピリッツ」。『異世界失格』などのオリジナル連載を掲載。公開リンクのある話だけを扱い、成人向け・性的内容が明示された作品は除外します。",
+        "ko": "異世界失格 등 오리지널 연재작을 제공하는 쇼가쿠칸의 일본어 웹 만화 잡지 Yawaraka Spirits입니다. 원본 사이트에 공개된 회차만 제공하며, 성인·선정적 콘텐츠로 명시된 작품은 제외합니다。"
+      },
+      "error.client_error": {
+        "zh-Hans": "原站返回了无法读取的响应。",
+        "zh-Hant": "原站傳回了無法讀取的回應。",
+        "en": "The site returned a response that could not be read.",
+        "ja": "サイトから読み取れない応答が返されました。",
+        "ko": "사이트에서 읽을 수 없는 응답을 반환했습니다."
+      }
+    }
+  },
+  "presentation": {
+    "version": 1,
+    "texts": {
+      "name": {
+        "zh-Hans": "やわらかスピリッツ",
+        "zh-Hant": "やわらかスピリッツ",
+        "en": "Yawaraka Spirits",
+        "ja": "やわらかスピリッツ",
+        "ko": "やわらかスピリッツ"
+      },
+      "description": {
+        "zh-Hans": "小学馆日语网络漫画杂志「やわらかスピリッツ」，收录《異世界失格》等原创连载。本源只提供原站公开链接的章节，排除明确标注成人或情色的作品卡片。",
+        "zh-Hant": "小學館日語網路漫畫雜誌「やわらかスピリッツ」，收錄《異世界失格》等原創連載。本源只提供原站公開連結的章節，排除明確標註成人或情色的作品卡片。",
+        "en": "Shogakukan’s Japanese web manga magazine Yawaraka Spirits includes 異世界失格 (No Longer Allowed in Another World). Only publicly linked chapters are offered; explicitly adult-labelled cards are excluded.",
+        "ja": "小学館の無料WEB漫画サイト「やわらかスピリッツ」。『異世界失格』などのオリジナル連載を掲載。公開リンクのある話だけを扱い、成人向け・性的内容が明示された作品は除外します。",
+        "ko": "異世界失格 등 오리지널 연재작을 제공하는 쇼가쿠칸의 일본어 웹 만화 잡지 Yawaraka Spirits입니다. 원본 사이트에 공개된 회차만 제공하며, 성인·선정적 콘텐츠로 명시된 작품은 제외합니다。"
+      }
+    }
+  },
+  "requestLimits": [
+    {
+      "group": "yawaspi-ja-site",
+      "permits": 2,
+      "periodMs": 1000,
+      "hosts": [
+        "yawaspi.com"
+      ]
+    }
+  ],
+  "assetProvenance": {
+    "icon": {
+      "url": "https://yawaspi.com/touchicon.png",
+      "originalSize": [
+        700,
+        700
+      ],
+      "originalSha256": "9dc0d53c43da3efafee378a27b26939224f722cea0ff42ca4f705b3e9a2c9608",
+      "processing": "Official native-resolution image saved as RGBA PNG; no upscaling, redraw, mask, shadow or global white removal."
+    }
+  }
+}

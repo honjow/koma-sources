@@ -8,6 +8,9 @@
 
 | 图标 | 目录 | 名称 | 备注 |
 |---|---|---|---|
+| <img src="flamecomics/icon.png" width="24" alt=""> | flamecomics | Flame Comics | 英语图像漫画，人气和最新目录；排除纯小说及成人标记。 |
+| <img src="theduckwebcomics/icon.png" width="24" alt=""> | theduckwebcomics | The Duck（全年龄漫画） | 固定 Everyone 分级的原创漫画目录，近期更新与完整按需页表。 |
+| <img src="yawaspi-ja/icon.png" width="24" alt=""> | yawaspi-ja | やわらかスピリッツ | 小学館官方连载、过往作品和短篇；仅原站公开阅读话。 |
 | <img src="bh3/icon.png" width="24" alt=""> | bh3 | 崩坏3 IP站 | 《崩坏3》IP站的官方漫画，按独立故事篇章收录。 |
 | <img src="fgo-zh/icon.png" width="24" alt=""> | fgo-zh | 从漫画了解！Fate/Grand Order | 仅收录第一系列 |
 | <img src="huanta-zh/icon.webp" width="24" alt=""> | huanta-zh | 幻塔官方中文漫画 | 每篇保留完整原图，评级未确认 |

@@ -1,0 +1,497 @@
+{
+  "icon": "icon.png",
+  "homepage": "https://www.theduckwebcomics.com",
+  "nsfw": false,
+  "contentRating": "safe",
+  "minAppVersion": "1.5.5",
+  "useSearchForFilters": true,
+  "localizedNames": {
+    "zh-Hans": "The Duck（全年龄漫画）",
+    "zh-Hant": "The Duck（全年齡漫畫）",
+    "en": "The Duck Webcomics (Everyone)",
+    "ja": "The Duck（全年齢漫画）",
+    "ko": "The Duck (전체 이용가 만화)"
+  },
+  "localization": {
+    "version": 1,
+    "defaultLocale": "en",
+    "messages": {
+      "error.invalid_request": {
+        "zh-Hans": "请求参数无效。",
+        "zh-Hant": "請求參數無效。",
+        "en": "The request is invalid.",
+        "ja": "リクエストが正しくありません。",
+        "ko": "요청이 올바르지 않습니다."
+      },
+      "error.forbidden": {
+        "zh-Hans": "原站拒绝了请求，请检查原网页。",
+        "zh-Hant": "原站拒絕了請求，請檢查原網頁。",
+        "en": "The site refused this request. Check the original page.",
+        "ja": "サイトがリクエストを拒否しました。元のページをご確認ください。",
+        "ko": "사이트에서 요청을 거부했습니다. 원본 페이지를 확인해 주세요."
+      },
+      "error.not_found": {
+        "zh-Hans": "原站未提供此内容。",
+        "zh-Hant": "原站未提供此內容。",
+        "en": "This content was not found on the site.",
+        "ja": "サイトにこのコンテンツがありません。",
+        "ko": "사이트에서 콘텐츠를 찾을 수 없습니다."
+      },
+      "error.rate_limit": {
+        "zh-Hans": "请求过于频繁，请稍后重试。",
+        "zh-Hant": "請求過於頻繁，請稍後重試。",
+        "en": "Too many requests. Try again later.",
+        "ja": "リクエストが多すぎます。しばらくしてからお試しください。",
+        "ko": "요청이 너무 많습니다. 잠시 후 다시 시도해 주세요."
+      },
+      "error.network_error": {
+        "zh-Hans": "原站请求未完成，请稍后重试。",
+        "zh-Hant": "原站請求未完成，請稍後重試。",
+        "en": "The site request failed. Try again later.",
+        "ja": "サイトへの接続に失敗しました。しばらくしてからお試しください。",
+        "ko": "사이트에 연결하지 못했습니다. 잠시 후 다시 시도해 주세요."
+      },
+      "error.parse_error": {
+        "zh-Hans": "原站页面结构发生变化，暂时无法读取。",
+        "zh-Hant": "原站頁面結構發生變化，暫時無法讀取。",
+        "en": "The site layout has changed and cannot be read at present.",
+        "ja": "サイトの構造が変わったため、現在読み込めません。",
+        "ko": "사이트 구조가 변경되어 현재 읽을 수 없습니다."
+      },
+      "error.chapter_unavailable": {
+        "zh-Hans": "原站未提供本话图片。",
+        "zh-Hant": "原站未提供本話圖片。",
+        "en": "No images are available for this chapter.",
+        "ja": "この話の画像がありません。",
+        "ko": "이 회차의 이미지가 없습니다."
+      },
+      "error.chapter_locked": {
+        "zh-Hans": "原站要求先确认内容提示，请打开原网页查看。",
+        "zh-Hant": "原站要求先確認內容提示，請開啟原網頁查看。",
+        "en": "The site requires a content-warning confirmation. Open the original page to review it.",
+        "ja": "サイトで内容の警告への確認が必要です。元のページをご確認ください。",
+        "ko": "사이트의 콘텐츠 경고 확인이 필요합니다. 원본 페이지를 열어 확인해 주세요."
+      },
+      "error.auth_required": {
+        "zh-Hans": "请先在原站登录。",
+        "zh-Hant": "請先在原站登入。",
+        "en": "Sign in on the original site first.",
+        "ja": "先に元のサイトでログインしてください。",
+        "ko": "먼저 원본 사이트에 로그인해 주세요."
+      },
+      "error.cancelled": {
+        "zh-Hans": "请求已取消。",
+        "zh-Hant": "請求已取消。",
+        "en": "The request was cancelled.",
+        "ja": "リクエストをキャンセルしました。",
+        "ko": "요청이 취소되었습니다."
+      },
+      "error.result_too_large": {
+        "zh-Hans": "原站返回的内容过大，无法完整载入。",
+        "zh-Hant": "原站傳回的內容過大，無法完整載入。",
+        "en": "The site response is too large to load in full.",
+        "ja": "応答が大きすぎるため、全体を読み込めません。",
+        "ko": "사이트 응답이 너무 커서 전체를 불러올 수 없습니다."
+      },
+      "error.internal_error": {
+        "zh-Hans": "处理失败，请重试。",
+        "zh-Hant": "處理失敗，請重試。",
+        "en": "Processing failed. Please try again.",
+        "ja": "処理に失敗しました。もう一度お試しください。",
+        "ko": "처리하지 못했습니다. 다시 시도해 주세요."
+      },
+      "error.unsupported": {
+        "zh-Hans": "此书源不提供该功能。",
+        "zh-Hant": "此書源不提供該功能。",
+        "en": "This source does not provide this feature.",
+        "ja": "このソースでは利用できない機能です。",
+        "ko": "이 소스에서 제공하지 않는 기능입니다."
+      },
+      "error.unavailable": {
+        "zh-Hans": "暂时无法获取此内容。",
+        "zh-Hant": "暫時無法取得此內容。",
+        "en": "This content is temporarily unavailable.",
+        "ja": "現在このコンテンツを取得できません。",
+        "ko": "현재 이 콘텐츠를 불러올 수 없습니다."
+      },
+      "error.server_error": {
+        "zh-Hans": "暂时无法提供此内容。",
+        "zh-Hant": "暫時無法提供此內容。",
+        "en": "This content is unavailable.",
+        "ja": "このコンテンツは利用できません。",
+        "ko": "이 콘텐츠를 이용할 수 없습니다."
+      },
+      "error.http_error": {
+        "zh-Hans": "暂时无法提供此内容。",
+        "zh-Hant": "暫時無法提供此內容。",
+        "en": "This content is unavailable.",
+        "ja": "このコンテンツは利用できません。",
+        "ko": "이 콘텐츠를 이용할 수 없습니다."
+      },
+      "error.challenge_required": {
+        "zh-Hans": "暂时无法提供此内容。",
+        "zh-Hant": "暫時無法提供此內容。",
+        "en": "This content is unavailable.",
+        "ja": "このコンテンツは利用できません。",
+        "ko": "이 콘텐츠를 이용할 수 없습니다."
+      },
+      "source.description": {
+        "zh-Hans": "The Duck 的全年龄原创网络漫画，收录 Jorgear 的《Adam the Martian》等连载；按站内目录与近期更新浏览，保留作者、作品简介和完整章节页表。",
+        "zh-Hant": "The Duck 的全年齡原創網路漫畫，收錄 Jorgear 的《Adam the Martian》等連載；按站內目錄與近期更新瀏覽，保留作者、作品簡介和完整章節頁表。",
+        "en": "Original webcomics rated Everyone on The Duck, including Jorgear’s Adam the Martian. Browse the site catalog and recent updates, with creator credits, descriptions and complete chapter page tables.",
+        "ja": "The Duckの全年齢向けオリジナル漫画。Jorgearの『Adam the Martian』などを、サイトの作品一覧や最近の更新から探せます。作者情報と紹介文、各章の完全なページ一覧を収録。",
+        "ko": "Jorgear의 Adam the Martian 등 The Duck에서 Everyone으로 분류한 오리지널 웹 만화를 제공합니다. 작품 목록과 최근 업데이트를 둘러보고 작가 정보, 소개, 전체 챕터 페이지 목록을 확인할 수 있습니다."
+      },
+      "listing.popular": {
+        "zh-Hans": "作品目录",
+        "zh-Hant": "作品目錄",
+        "en": "Comic catalog",
+        "ja": "作品一覧",
+        "ko": "작품 목록"
+      },
+      "listing.latest": {
+        "zh-Hans": "今日更新",
+        "zh-Hant": "今日更新",
+        "en": "Updated today",
+        "ja": "本日の更新",
+        "ko": "오늘 업데이트"
+      },
+      "filter.any": {
+        "zh-Hans": "不限",
+        "zh-Hant": "不限",
+        "en": "Any",
+        "ja": "指定なし",
+        "ko": "전체"
+      },
+      "filter.type": {
+        "zh-Hans": "作品形式",
+        "zh-Hant": "作品形式",
+        "en": "Comic type",
+        "ja": "作品形式",
+        "ko": "작품 형식"
+      },
+      "filter.strip": {
+        "zh-Hans": "条漫",
+        "zh-Hant": "條漫",
+        "en": "Comic strip",
+        "ja": "コミックストリップ",
+        "ko": "짧은 만화"
+      },
+      "filter.story": {
+        "zh-Hans": "故事漫画",
+        "zh-Hant": "故事漫畫",
+        "en": "Comic book / story",
+        "ja": "ストーリー漫画",
+        "ko": "스토리 만화"
+      },
+      "filter.tone": {
+        "zh-Hans": "风格基调",
+        "zh-Hant": "風格基調",
+        "en": "Tone",
+        "ja": "作風",
+        "ko": "작품 분위기"
+      },
+      "filter.comedy": {
+        "zh-Hans": "喜剧",
+        "zh-Hant": "喜劇",
+        "en": "Comedy",
+        "ja": "コメディ",
+        "ko": "코미디"
+      },
+      "filter.drama": {
+        "zh-Hans": "剧情",
+        "zh-Hant": "劇情",
+        "en": "Drama",
+        "ja": "ドラマ",
+        "ko": "드라마"
+      },
+      "filter.other": {
+        "zh-Hans": "其他",
+        "zh-Hant": "其他",
+        "en": "Other",
+        "ja": "その他",
+        "ko": "기타"
+      },
+      "filter.genre": {
+        "zh-Hans": "题材",
+        "zh-Hant": "題材",
+        "en": "Genre",
+        "ja": "ジャンル",
+        "ko": "장르"
+      },
+      "filter.fantasy": {
+        "zh-Hans": "奇幻",
+        "zh-Hant": "奇幻",
+        "en": "Fantasy",
+        "ja": "ファンタジー",
+        "ko": "판타지"
+      },
+      "filter.parody": {
+        "zh-Hans": "戏仿",
+        "zh-Hant": "戲仿",
+        "en": "Parody",
+        "ja": "パロディ",
+        "ko": "패러디"
+      },
+      "filter.life": {
+        "zh-Hans": "日常生活",
+        "zh-Hant": "日常生活",
+        "en": "Real life",
+        "ja": "日常",
+        "ko": "일상"
+      },
+      "filter.scifi": {
+        "zh-Hans": "科幻",
+        "zh-Hant": "科幻",
+        "en": "Science fiction",
+        "ja": "SF",
+        "ko": "SF"
+      },
+      "filter.horror": {
+        "zh-Hans": "恐怖",
+        "zh-Hant": "恐怖",
+        "en": "Horror",
+        "ja": "ホラー",
+        "ko": "공포"
+      },
+      "filter.abstract": {
+        "zh-Hans": "抽象",
+        "zh-Hant": "抽象",
+        "en": "Abstract",
+        "ja": "抽象",
+        "ko": "추상"
+      },
+      "filter.adventure": {
+        "zh-Hans": "冒险",
+        "zh-Hant": "冒險",
+        "en": "Adventure",
+        "ja": "冒険",
+        "ko": "모험"
+      },
+      "filter.noir": {
+        "zh-Hans": "黑色故事",
+        "zh-Hant": "黑色故事",
+        "en": "Noir",
+        "ja": "ノワール",
+        "ko": "누아르"
+      },
+      "filter.political": {
+        "zh-Hans": "政治",
+        "zh-Hant": "政治",
+        "en": "Political",
+        "ja": "政治",
+        "ko": "정치"
+      },
+      "filter.spiritual": {
+        "zh-Hans": "精神与信仰",
+        "zh-Hant": "精神與信仰",
+        "en": "Spiritual",
+        "ja": "精神・信仰",
+        "ko": "정신과 신앙"
+      },
+      "filter.romance": {
+        "zh-Hans": "恋爱",
+        "zh-Hant": "戀愛",
+        "en": "Romance",
+        "ja": "恋愛",
+        "ko": "로맨스"
+      },
+      "filter.superhero": {
+        "zh-Hans": "超级英雄",
+        "zh-Hant": "超級英雄",
+        "en": "Superhero",
+        "ja": "スーパーヒーロー",
+        "ko": "슈퍼히어로"
+      },
+      "filter.western": {
+        "zh-Hans": "西部",
+        "zh-Hant": "西部",
+        "en": "Western",
+        "ja": "西部劇",
+        "ko": "서부극"
+      },
+      "filter.mystery": {
+        "zh-Hans": "悬疑",
+        "zh-Hant": "懸疑",
+        "en": "Mystery",
+        "ja": "ミステリー",
+        "ko": "미스터리"
+      },
+      "filter.war": {
+        "zh-Hans": "战争",
+        "zh-Hant": "戰爭",
+        "en": "War",
+        "ja": "戦争",
+        "ko": "전쟁"
+      },
+      "filter.tribute": {
+        "zh-Hans": "致敬",
+        "zh-Hant": "致敬",
+        "en": "Tribute",
+        "ja": "トリビュート",
+        "ko": "헌정"
+      },
+      "filter.style": {
+        "zh-Hans": "画风",
+        "zh-Hant": "畫風",
+        "en": "Art style",
+        "ja": "画風",
+        "ko": "그림체"
+      },
+      "filter.cartoon": {
+        "zh-Hans": "卡通",
+        "zh-Hant": "卡通",
+        "en": "Cartoon",
+        "ja": "カートゥーン",
+        "ko": "카툰"
+      },
+      "filter.american": {
+        "zh-Hans": "美漫",
+        "zh-Hant": "美漫",
+        "en": "American",
+        "ja": "アメリカンコミック",
+        "ko": "미국 만화"
+      },
+      "filter.manga": {
+        "zh-Hans": "日漫风格",
+        "zh-Hant": "日漫畫風",
+        "en": "Manga",
+        "ja": "日本漫画風",
+        "ko": "일본 만화풍"
+      },
+      "filter.realism": {
+        "zh-Hans": "写实",
+        "zh-Hant": "寫實",
+        "en": "Realism",
+        "ja": "写実",
+        "ko": "사실주의"
+      },
+      "filter.sprite": {
+        "zh-Hans": "像素素材",
+        "zh-Hant": "像素素材",
+        "en": "Sprite",
+        "ja": "スプライト",
+        "ko": "스프라이트"
+      },
+      "filter.sketch": {
+        "zh-Hans": "素描",
+        "zh-Hant": "素描",
+        "en": "Sketch",
+        "ja": "スケッチ",
+        "ko": "스케치"
+      },
+      "filter.experimental": {
+        "zh-Hans": "实验风格",
+        "zh-Hant": "實驗風格",
+        "en": "Experimental",
+        "ja": "実験的",
+        "ko": "실험적"
+      },
+      "filter.photographic": {
+        "zh-Hans": "摄影漫画",
+        "zh-Hant": "攝影漫畫",
+        "en": "Photographic",
+        "ja": "写真漫画",
+        "ko": "사진 만화"
+      },
+      "filter.stick": {
+        "zh-Hans": "火柴人",
+        "zh-Hant": "火柴人",
+        "en": "Stick figure",
+        "ja": "棒人間",
+        "ko": "졸라맨"
+      },
+      "filter.update": {
+        "zh-Hans": "更新时间",
+        "zh-Hant": "更新時間",
+        "en": "Last update",
+        "ja": "最終更新",
+        "ko": "최근 업데이트"
+      },
+      "filter.today": {
+        "zh-Hans": "今天",
+        "zh-Hant": "今天",
+        "en": "Today",
+        "ja": "今日",
+        "ko": "오늘"
+      },
+      "filter.week": {
+        "zh-Hans": "最近一周",
+        "zh-Hant": "最近一週",
+        "en": "Last week",
+        "ja": "過去1週間",
+        "ko": "최근 일주일"
+      },
+      "filter.month": {
+        "zh-Hans": "最近一月",
+        "zh-Hant": "最近一個月",
+        "en": "Last month",
+        "ja": "過去1か月",
+        "ko": "최근 한 달"
+      },
+      "error.client_error": {
+        "zh-Hans": "原站返回了无法读取的响应。",
+        "zh-Hant": "原站傳回了無法讀取的回應。",
+        "en": "The site returned a response that could not be read.",
+        "ja": "サイトから読み取れない応答が返されました。",
+        "ko": "사이트에서 읽을 수 없는 응답을 반환했습니다."
+      }
+    }
+  },
+  "presentation": {
+    "version": 1,
+    "texts": {
+      "name": {
+        "zh-Hans": "The Duck（全年龄漫画）",
+        "zh-Hant": "The Duck（全年齡漫畫）",
+        "en": "The Duck Webcomics (Everyone)",
+        "ja": "The Duck（全年齢漫画）",
+        "ko": "The Duck (전체 이용가 만화)"
+      },
+      "description": {
+        "zh-Hans": "The Duck 的全年龄原创网络漫画，收录 Jorgear 的《Adam the Martian》等连载；按站内目录与近期更新浏览，保留作者、作品简介和完整章节页表。",
+        "zh-Hant": "The Duck 的全年齡原創網路漫畫，收錄 Jorgear 的《Adam the Martian》等連載；按站內目錄與近期更新瀏覽，保留作者、作品簡介和完整章節頁表。",
+        "en": "Original webcomics rated Everyone on The Duck, including Jorgear’s Adam the Martian. Browse the site catalog and recent updates, with creator credits, descriptions and complete chapter page tables.",
+        "ja": "The Duckの全年齢向けオリジナル漫画。Jorgearの『Adam the Martian』などを、サイトの作品一覧や最近の更新から探せます。作者情報と紹介文、各章の完全なページ一覧を収録。",
+        "ko": "Jorgear의 Adam the Martian 등 The Duck에서 Everyone으로 분류한 오리지널 웹 만화를 제공합니다. 작품 목록과 최근 업데이트를 둘러보고 작가 정보, 소개, 전체 챕터 페이지 목록을 확인할 수 있습니다."
+      }
+    }
+  },
+  "requestLimits": [
+    {
+      "group": "duck-site",
+      "permits": 2,
+      "periodMs": 2000,
+      "hosts": [
+        "www.theduckwebcomics.com"
+      ]
+    }
+  ],
+  "assetProvenance": {
+    "icon": {
+      "url": "https://www.theduckwebcomics.com/static/images/egg-logo.png",
+      "originalSize": [
+        186,
+        140
+      ],
+      "originalSha256": "accb277d56f52e0c87106be3d610d62ccda83fdb42007664ff2c5ad6f69654f7",
+      "processing": "Official native logo centered unchanged on 186x186 transparent canvas. No enlargement, cropping, redraw, mask, white removal or shadow."
+    }
+  },
+  "identity": {
+    "mihon": {
+      "sourceIds": [
+        "5361143498571709507"
+      ],
+      "work": {
+        "pathPrefix": "/",
+        "idPrefix": ""
+      },
+      "chapter": {
+        "pathPrefix": "/",
+        "idPrefix": ""
+      },
+      "samePageOrder": true
+    }
+  }
+}
