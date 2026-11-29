@@ -14,6 +14,9 @@
 | <img src="hivetoons/icon.png" width="24" alt=""> | hivetoons | Hive Toon | 英语动作、奇幻与武侠韩漫；按原站人气、更新、题材与状态组织。 |
 | <img src="mangabox-ja/icon.png" width="24" alt=""> | mangabox-ja | MangaBox | 日本官方原创漫画平台；仅公开非成人漫画话，复用随包XOR还原。 |
 | <img src="mangareadorg/icon.png" width="24" alt=""> | mangareadorg | MangaRead.org | 英语漫画与韩漫目录；排除成人标记、色情题材及纯小说。 |
+| <img src="ganma-ja/icon.png" width="24" alt=""> | ganma-ja | GANMA! | 日本原创漫画，公开话、人气榜与星期更新。 |
+| <img src="voyceme/icon.png" width="24" alt=""> | voyceme | Voyce.Me Originals | 英语平台原创漫画，保守遵循访客阅读范围。 |
+| <img src="webcomics-en/icon.png" width="24" alt=""> | webcomics-en | WebComics | 英语动作、奇幻、喜剧与科幻精选，公开章节。 |
 | <img src="bh3/icon.png" width="24" alt=""> | bh3 | 崩坏3 IP站 | 《崩坏3》IP站的官方漫画，按独立故事篇章收录。 |
 | <img src="fgo-zh/icon.png" width="24" alt=""> | fgo-zh | 从漫画了解！Fate/Grand Order | 仅收录第一系列 |
 | <img src="huanta-zh/icon.webp" width="24" alt=""> | huanta-zh | 幻塔官方中文漫画 | 每篇保留完整原图，评级未确认 |

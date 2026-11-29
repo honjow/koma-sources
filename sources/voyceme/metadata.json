@@ -1,0 +1,409 @@
+{
+  "icon": "icon.png",
+  "nsfw": false,
+  "contentRating": "safe",
+  "minAppVersion": "1.5.5",
+  "useSearchForFilters": true,
+  "homepage": "https://www.voyce.me",
+  "localizedNames": {
+    "zh-Hans": "Voyce.Me（原创漫画）",
+    "zh-Hant": "Voyce.Me（原創漫畫）",
+    "en": "Voyce.Me (Originals)",
+    "ja": "Voyce.Me（オリジナル）",
+    "ko": "Voyce.Me (오리지널)"
+  },
+  "localization": {
+    "version": 1,
+    "defaultLocale": "en",
+    "messages": {
+      "error.invalid_request": {
+        "zh-Hans": "请求参数无效。",
+        "zh-Hant": "請求參數無效。",
+        "en": "The request is invalid.",
+        "ja": "リクエストが正しくありません。",
+        "ko": "요청이 올바르지 않습니다."
+      },
+      "error.forbidden": {
+        "zh-Hans": "原站拒绝了请求，请检查原网页。",
+        "zh-Hant": "原站拒絕了請求，請檢查原網頁。",
+        "en": "The site refused this request. Check the original page.",
+        "ja": "サイトがリクエストを拒否しました。元のページをご確認ください。",
+        "ko": "사이트에서 요청을 거부했습니다. 원본 페이지를 확인해 주세요."
+      },
+      "error.not_found": {
+        "zh-Hans": "原站未提供此内容。",
+        "zh-Hant": "原站未提供此內容。",
+        "en": "This content was not found on the site.",
+        "ja": "サイトにこのコンテンツがありません。",
+        "ko": "사이트에서 콘텐츠를 찾을 수 없습니다."
+      },
+      "error.rate_limit": {
+        "zh-Hans": "请求过于频繁，请稍后重试。",
+        "zh-Hant": "請求過於頻繁，請稍後重試。",
+        "en": "Too many requests. Try again later.",
+        "ja": "リクエストが多すぎます。しばらくしてからお試しください。",
+        "ko": "요청이 너무 많습니다. 잠시 후 다시 시도해 주세요."
+      },
+      "error.network_error": {
+        "zh-Hans": "原站请求未完成，请稍后重试。",
+        "zh-Hant": "原站請求未完成，請稍後重試。",
+        "en": "The site request failed. Try again later.",
+        "ja": "サイトへの接続に失敗しました。しばらくしてからお試しください。",
+        "ko": "사이트에 연결하지 못했습니다. 잠시 후 다시 시도해 주세요."
+      },
+      "error.parse_error": {
+        "zh-Hans": "原站页面结构发生变化，暂时无法读取。",
+        "zh-Hant": "原站頁面結構發生變化，暫時無法讀取。",
+        "en": "The site layout has changed and cannot be read at present.",
+        "ja": "サイトの構造が変わったため、現在読み込めません。",
+        "ko": "사이트 구조가 변경되어 현재 읽을 수 없습니다."
+      },
+      "error.chapter_unavailable": {
+        "zh-Hans": "原站未提供本话图片。",
+        "zh-Hant": "原站未提供本話圖片。",
+        "en": "No images are available for this chapter.",
+        "ja": "この話の画像がありません。",
+        "ko": "이 회차의 이미지가 없습니다."
+      },
+      "error.chapter_locked": {
+        "zh-Hans": "原站暂未向匿名读者开放本话，请查看原网页。",
+        "zh-Hant": "原站暫未向匿名讀者開放本話，請查看原網頁。",
+        "en": "This chapter is not available to anonymous readers. Check the original page.",
+        "ja": "この話はログインせずに読めません。元のページをご確認ください。",
+        "ko": "이 회차는 비로그인 상태에서 읽을 수 없습니다. 원본 페이지를 확인해 주세요."
+      },
+      "error.auth_required": {
+        "zh-Hans": "请先在原站登录。",
+        "zh-Hant": "請先在原站登入。",
+        "en": "Sign in on the original site first.",
+        "ja": "先に元のサイトでログインしてください。",
+        "ko": "먼저 원본 사이트에 로그인해 주세요."
+      },
+      "error.cancelled": {
+        "zh-Hans": "请求已取消。",
+        "zh-Hant": "請求已取消。",
+        "en": "The request was cancelled.",
+        "ja": "リクエストをキャンセルしました。",
+        "ko": "요청이 취소되었습니다."
+      },
+      "error.result_too_large": {
+        "zh-Hans": "原站返回的内容过大，无法完整载入。",
+        "zh-Hant": "原站傳回的內容過大，無法完整載入。",
+        "en": "The site response is too large to load in full.",
+        "ja": "応答が大きすぎるため、全体を読み込めません。",
+        "ko": "사이트 응답이 너무 커서 전체를 불러올 수 없습니다."
+      },
+      "error.internal_error": {
+        "zh-Hans": "处理失败，请重试。",
+        "zh-Hant": "處理失敗，請重試。",
+        "en": "Processing failed. Please try again.",
+        "ja": "処理に失敗しました。もう一度お試しください。",
+        "ko": "처리하지 못했습니다. 다시 시도해 주세요."
+      },
+      "error.unsupported": {
+        "zh-Hans": "此书源不提供该功能。",
+        "zh-Hant": "此書源不提供該功能。",
+        "en": "This source does not provide this feature.",
+        "ja": "このソースでは利用できない機能です。",
+        "ko": "이 소스에서 제공하지 않는 기능입니다."
+      },
+      "error.unavailable": {
+        "zh-Hans": "暂时无法获取此内容。",
+        "zh-Hant": "暫時無法取得此內容。",
+        "en": "This content is temporarily unavailable.",
+        "ja": "現在このコンテンツを取得できません。",
+        "ko": "현재 이 콘텐츠를 불러올 수 없습니다."
+      },
+      "error.server_error": {
+        "zh-Hans": "暂时无法提供此内容。",
+        "zh-Hant": "暫時無法提供此內容。",
+        "en": "This content is unavailable.",
+        "ja": "このコンテンツは利用できません。",
+        "ko": "이 콘텐츠를 이용할 수 없습니다."
+      },
+      "error.http_error": {
+        "zh-Hans": "暂时无法提供此内容。",
+        "zh-Hant": "暫時無法提供此內容。",
+        "en": "This content is unavailable.",
+        "ja": "このコンテンツは利用できません。",
+        "ko": "이 콘텐츠를 이용할 수 없습니다."
+      },
+      "error.challenge_required": {
+        "zh-Hans": "暂时无法提供此内容。",
+        "zh-Hant": "暫時無法提供此內容。",
+        "en": "This content is unavailable.",
+        "ja": "このコンテンツは利用できません。",
+        "ko": "이 콘텐츠를 이용할 수 없습니다."
+      },
+      "error.client_error": {
+        "zh-Hans": "原站返回了无法读取的响应。",
+        "zh-Hant": "原站傳回了無法讀取的回應。",
+        "en": "The site returned a response that could not be read.",
+        "ja": "サイトから読み取れない応答が返されました。",
+        "ko": "사이트에서 읽을 수 없는 응답을 반환했습니다."
+      },
+      "listing.popular": {
+        "zh-Hans": "热门",
+        "zh-Hant": "熱門",
+        "en": "Popular",
+        "ja": "人気",
+        "ko": "인기"
+      },
+      "listing.latest": {
+        "zh-Hans": "最新更新",
+        "zh-Hant": "最新更新",
+        "en": "Latest updates",
+        "ja": "最新更新",
+        "ko": "최신 업데이트"
+      },
+      "chapter.number": {
+        "zh-Hans": "第 {number} 话",
+        "zh-Hant": "第 {number} 話",
+        "en": "Chapter {number}",
+        "ja": "第{number}話",
+        "ko": "{number}화"
+      },
+      "error.host_feature_required": {
+        "zh-Hans": "宿主缺少此功能所需的运行时能力。",
+        "zh-Hant": "宿主缺少此功能所需的執行階段能力。",
+        "en": "The host does not support the runtime feature required here.",
+        "ja": "この操作に必要なランタイム機能に対応していません。",
+        "ko": "이 작업에 필요한 런타임 기능을 지원하지 않습니다."
+      },
+      "chapter.untitled": {
+        "zh-Hans": "未命名章节",
+        "zh-Hant": "未命名章節",
+        "en": "Untitled chapter",
+        "ja": "タイトル未設定のエピソード",
+        "ko": "제목 없는 회차"
+      },
+      "filter.any": {
+        "zh-Hans": "不限",
+        "zh-Hant": "不限",
+        "en": "Any",
+        "ja": "指定なし",
+        "ko": "전체"
+      },
+      "filter.catalog": {
+        "zh-Hans": "书目范围",
+        "zh-Hant": "書目範圍",
+        "en": "Catalog",
+        "ja": "作品の範囲",
+        "ko": "작품 범위"
+      },
+      "filter.all": {
+        "zh-Hans": "全部作品",
+        "zh-Hant": "全部作品",
+        "en": "All titles",
+        "ja": "すべての作品",
+        "ko": "전체 작품"
+      },
+      "filter.ranking": {
+        "zh-Hans": "人气榜",
+        "zh-Hant": "人氣榜",
+        "en": "Ranking",
+        "ja": "人気ランキング",
+        "ko": "인기 순위"
+      },
+      "filter.finished": {
+        "zh-Hans": "完结作品",
+        "zh-Hant": "完結作品",
+        "en": "Completed titles",
+        "ja": "完結作品",
+        "ko": "완결 작품"
+      },
+      "filter.genre": {
+        "zh-Hans": "题材",
+        "zh-Hant": "題材",
+        "en": "Genre",
+        "ja": "ジャンル",
+        "ko": "장르"
+      },
+      "filter.action": {
+        "zh-Hans": "动作",
+        "zh-Hant": "動作",
+        "en": "Action",
+        "ja": "アクション",
+        "ko": "액션"
+      },
+      "filter.fantasy": {
+        "zh-Hans": "奇幻",
+        "zh-Hant": "奇幻",
+        "en": "Fantasy",
+        "ja": "ファンタジー",
+        "ko": "판타지"
+      },
+      "filter.romance": {
+        "zh-Hans": "恋爱",
+        "zh-Hant": "戀愛",
+        "en": "Romance",
+        "ja": "恋愛",
+        "ko": "로맨스"
+      },
+      "filter.status": {
+        "zh-Hans": "连载状态",
+        "zh-Hant": "連載狀態",
+        "en": "Status",
+        "ja": "連載状況",
+        "ko": "연재 상태"
+      },
+      "filter.ongoing": {
+        "zh-Hans": "连载中",
+        "zh-Hant": "連載中",
+        "en": "Ongoing",
+        "ja": "連載中",
+        "ko": "연재 중"
+      },
+      "filter.completed": {
+        "zh-Hans": "已完结",
+        "zh-Hant": "已完結",
+        "en": "Completed",
+        "ja": "完結",
+        "ko": "완결"
+      },
+      "filter.order": {
+        "zh-Hans": "排序",
+        "zh-Hant": "排序",
+        "en": "Sort",
+        "ja": "並び順",
+        "ko": "정렬"
+      },
+      "filter.popular": {
+        "zh-Hans": "人气",
+        "zh-Hant": "人氣",
+        "en": "Popularity",
+        "ja": "人気順",
+        "ko": "인기순"
+      },
+      "filter.latest": {
+        "zh-Hans": "最近更新",
+        "zh-Hant": "最近更新",
+        "en": "Recently updated",
+        "ja": "更新順",
+        "ko": "최근 업데이트순"
+      },
+      "filter.day": {
+        "zh-Hans": "更新日",
+        "zh-Hant": "更新日",
+        "en": "Update day",
+        "ja": "更新曜日",
+        "ko": "업데이트 요일"
+      },
+      "filter.MONDAY": {
+        "zh-Hans": "周一",
+        "zh-Hant": "週一",
+        "en": "Monday",
+        "ja": "月曜日",
+        "ko": "월요일"
+      },
+      "filter.TUESDAY": {
+        "zh-Hans": "周二",
+        "zh-Hant": "週二",
+        "en": "Tuesday",
+        "ja": "火曜日",
+        "ko": "화요일"
+      },
+      "filter.WEDNESDAY": {
+        "zh-Hans": "周三",
+        "zh-Hant": "週三",
+        "en": "Wednesday",
+        "ja": "水曜日",
+        "ko": "수요일"
+      },
+      "filter.THURSDAY": {
+        "zh-Hans": "周四",
+        "zh-Hant": "週四",
+        "en": "Thursday",
+        "ja": "木曜日",
+        "ko": "목요일"
+      },
+      "filter.FRIDAY": {
+        "zh-Hans": "周五",
+        "zh-Hant": "週五",
+        "en": "Friday",
+        "ja": "金曜日",
+        "ko": "금요일"
+      },
+      "filter.SATURDAY": {
+        "zh-Hans": "周六",
+        "zh-Hant": "週六",
+        "en": "Saturday",
+        "ja": "土曜日",
+        "ko": "토요일"
+      },
+      "filter.SUNDAY": {
+        "zh-Hans": "周日",
+        "zh-Hant": "週日",
+        "en": "Sunday",
+        "ja": "日曜日",
+        "ko": "일요일"
+      },
+      "source.description": {
+        "zh-Hans": "Voyce.Me 的英语原创漫画专区，包含《The Mad Gate》《God Game》等奇幻动作连载。本源聚焦平台 Originals，排除小说、明确成人内容；匿名阅读限无锁的前 8 个条目。",
+        "zh-Hant": "Voyce.Me 的英語原創漫畫專區，包含《The Mad Gate》《God Game》等奇幻動作連載。本源聚焦平台 Originals，排除小說、明確成人內容；匿名閱讀限無鎖的前 8 個條目。",
+        "en": "Voyce.Me Originals features English-language serials such as The Mad Gate and God Game. This edition focuses on the platform’s original comics, excludes prose novels and explicit adult content, and limits guest reading to the first eight unlocked entries.",
+        "ja": "『The Mad Gate』『God Game』など、英語のオリジナル漫画を掲載するVoyce.Me。プラットフォームのOriginalsを対象とし、小説と明示的な成人向け作品を除外。ゲストで読める範囲は、ロックされていない最初の8話です。",
+        "ko": "The Mad Gate, God Game 등 영어 오리지널 만화를 제공하는 Voyce.Me입니다. 플랫폼의 Originals 작품을 중심으로 하며 소설과 명시적인 성인 콘텐츠는 제외합니다. 비로그인 열람은 잠기지 않은 첫 8개 회차로 제한됩니다."
+      },
+      "chapter.limited": {
+        "zh-Hans": "[访客范围外]",
+        "zh-Hant": "[訪客範圍外]",
+        "en": "[Outside guest access]",
+        "ja": "[ゲスト対象外]",
+        "ko": "[비로그인 열람 범위 밖]"
+      }
+    }
+  },
+  "presentation": {
+    "version": 1,
+    "texts": {
+      "name": {
+        "zh-Hans": "Voyce.Me（原创漫画）",
+        "zh-Hant": "Voyce.Me（原創漫畫）",
+        "en": "Voyce.Me (Originals)",
+        "ja": "Voyce.Me（オリジナル）",
+        "ko": "Voyce.Me (오리지널)"
+      },
+      "description": {
+        "zh-Hans": "Voyce.Me 的英语原创漫画专区，包含《The Mad Gate》《God Game》等奇幻动作连载。本源聚焦平台 Originals，排除小说、明确成人内容；匿名阅读限无锁的前 8 个条目。",
+        "zh-Hant": "Voyce.Me 的英語原創漫畫專區，包含《The Mad Gate》《God Game》等奇幻動作連載。本源聚焦平台 Originals，排除小說、明確成人內容；匿名閱讀限無鎖的前 8 個條目。",
+        "en": "Voyce.Me Originals features English-language serials such as The Mad Gate and God Game. This edition focuses on the platform’s original comics, excludes prose novels and explicit adult content, and limits guest reading to the first eight unlocked entries.",
+        "ja": "『The Mad Gate』『God Game』など、英語のオリジナル漫画を掲載するVoyce.Me。プラットフォームのOriginalsを対象とし、小説と明示的な成人向け作品を除外。ゲストで読める範囲は、ロックされていない最初の8話です。",
+        "ko": "The Mad Gate, God Game 등 영어 오리지널 만화를 제공하는 Voyce.Me입니다. 플랫폼의 Originals 작품을 중심으로 하며 소설과 명시적인 성인 콘텐츠는 제외합니다. 비로그인 열람은 잠기지 않은 첫 8개 회차로 제한됩니다."
+      }
+    }
+  },
+  "requestLimits": [
+    {
+      "group": "voyceme-api",
+      "hosts": [
+        "hasura.voyce.me"
+      ],
+      "permits": 1,
+      "periodMs": 1000
+    }
+  ],
+  "identity": {
+    "mihon": {
+      "sourceIds": [
+        "4815322300278778429"
+      ],
+      "work": {
+        "pathPrefix": "/series/",
+        "idPrefix": "",
+        "pathSuffix": "/"
+      }
+    }
+  },
+  "assetProvenance": {
+    "icon": {
+      "url": "https://cdn.voyce.me/system/icons/vm-image.png",
+      "originalSize": [
+        148,
+        148
+      ],
+      "originalSha256": "a0769c43a06897e93349a23f8dad9515148e8b7304f5c9e6fb4f9a47f31777f3",
+      "processing": "Remove the official dark matte by reversing its native antialias blend, preserve the sampled official red VM mark, crop transparent exterior and center at native resolution. No redraw or upscaling."
+    }
+  }
+}

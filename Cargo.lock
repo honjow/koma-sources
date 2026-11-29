@@ -1898,6 +1898,16 @@ dependencies = [
 ]
 
 [[package]]
+name = "koma_ganma_ja_source"
+version = "0.1.0"
+dependencies = [
+ "dlmalloc",
+ "koma_source_sdk",
+ "serde_json",
+ "url",
+]
+
+[[package]]
 name = "koma_genshin_zh_source"
 version = "0.1.4"
 dependencies = [
@@ -3236,6 +3246,26 @@ name = "koma_vomic_source"
 version = "0.1.1"
 dependencies = [
  "base64 0.22.1",
+ "dlmalloc",
+ "koma_source_sdk",
+ "serde_json",
+ "url",
+]
+
+[[package]]
+name = "koma_voyceme_source"
+version = "0.1.0"
+dependencies = [
+ "dlmalloc",
+ "koma_source_sdk",
+ "serde_json",
+ "url",
+]
+
+[[package]]
+name = "koma_webcomics_en_source"
+version = "0.1.0"
+dependencies = [
  "dlmalloc",
  "koma_source_sdk",
  "serde_json",
