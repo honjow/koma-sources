@@ -148,6 +148,9 @@ webkomph|webkomph|false|1.5.5
 daysneo-ja|daysneo-ja|false|1.5.5
 jumprookie-ja|jumprookie-ja|false|1.5.5
 namicomi-bg|namicomi-bg|false|1.5.5
+mangashinchan-ja|mangashinchan-ja|false|1.5.5
+comicessay-ja|comicessay-ja|false|1.5.5
+namicomi-hu|namicomi-hu|false|1.5.5
 eighteenmanhua|eighteenmanhua|true|1.6.1
 creativecomic|creativecomic|false|1.5.5
 kanman|kanman|false|1.4.1

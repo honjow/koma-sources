@@ -1,0 +1,5 @@
+Copyright 2026 Koma source contributors.
+Public SpeedBinb F-format protocol and coordinate calculations compared with
+Keiyoushi extensions-source 8d597e1bdbb0d9d961d941128703eaeb4bc8d1e3,
+lib/speedbinb/src/keiyoushi/lib/speedbinb/descrambler/PtBinbDescrambler.kt.
+Apache-2.0. No authentication, access-control bypass or content key is included.

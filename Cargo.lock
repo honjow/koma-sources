@@ -1439,6 +1439,16 @@ dependencies = [
 ]
 
 [[package]]
+name = "koma_comicessay_ja_source"
+version = "0.1.0"
+dependencies = [
+ "dlmalloc",
+ "koma_source_sdk",
+ "serde_json",
+ "url",
+]
+
+[[package]]
 name = "koma_comicfury_all_source"
 version = "0.1.0"
 dependencies = [
@@ -2573,6 +2583,16 @@ dependencies = [
 ]
 
 [[package]]
+name = "koma_mangashinchan_ja_source"
+version = "0.1.0"
+dependencies = [
+ "dlmalloc",
+ "koma_source_sdk",
+ "serde_json",
+ "url",
+]
+
+[[package]]
 name = "koma_mangataro_en_source"
 version = "0.1.0"
 dependencies = [
@@ -2829,6 +2849,16 @@ name = "koma_namicomi_fr_source"
 version = "0.1.0"
 dependencies = [
  "koma_source_sdk",
+]
+
+[[package]]
+name = "koma_namicomi_hu_source"
+version = "0.1.0"
+dependencies = [
+ "dlmalloc",
+ "koma_source_sdk",
+ "serde_json",
+ "url",
 ]
 
 [[package]]
@@ -3117,6 +3147,14 @@ name = "koma_scitechvista_zh_hant_source"
 version = "0.1.5"
 dependencies = [
  "koma_source_sdk",
+]
+
+[[package]]
+name = "koma_shinchan_speedbinb_processor"
+version = "0.1.0"
+dependencies = [
+ "dlmalloc",
+ "serde_json",
 ]
 
 [[package]]
