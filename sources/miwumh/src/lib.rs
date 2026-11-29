@@ -13,9 +13,11 @@ use koma_source_sdk::{
     http::{CallError, Client, Request, RequestSpec, RequireSuccess, ResponseKind},
     image_headers::{ImageHeaders, SiteRelation},
     json_utils::request_page_number,
+    list_info::HOST_FEATURE as LIST_INFO_FEATURE,
     runtime::Context,
     session::SessionRef,
     source::{SourceCapabilities, SourceInfo},
+    source_protocol::feature,
 };
 use serde_json::{json, Value};
 use url::Url;
@@ -277,8 +279,39 @@ fn listing_page(path: &str, page: usize) -> Result<Url> {
     site_url(&format!("{path}page/{page}/"))
 }
 
-fn catalogue(url: &Url, page: usize) -> Result<Value> {
+fn card_text(card: &Node, selector: &str) -> Option<String> {
+    let text = card.one(selector)?.text().ok()?;
+    let text = text.trim();
+    (!text.is_empty() && text.len() <= 512).then(|| text.to_string())
+}
+
+fn catalogue_list_info(card: &Node) -> Vec<Value> {
+    let mut info = Vec::new();
+    // Standard catalogue cards and the custom search template advertise the
+    // latest chapter. Ranking cards currently provide a rating only.
+    if let Some(chapter) = card_text(
+        card,
+        "a.btn-link[href*='/manhwa/'], .list-chapter .chapter a, .mkjp-sr__latest a",
+    ) {
+        info.push(json!({"type":"text","label":"最新","text":chapter}));
+    }
+    if let Some(score) = card_text(card, ".total_votes, .mkjp-sr__rating, .mkjp-rk__rating") {
+        if score.parse::<f32>().is_ok_and(|value| value.is_finite() && value > 0.0) {
+            info.push(json!({"type":"text","label":"评分","text":score}));
+        }
+    }
+    let status = card_text(card, ".mkjp-sr__status");
+    let genre = card_text(card, ".mkjp-sr__genre");
+    let metadata = status.into_iter().chain(genre).collect::<Vec<_>>().join(" · ");
+    if !metadata.is_empty() && metadata.len() <= 512 {
+        info.push(json!({"type":"text","text":metadata}));
+    }
+    info
+}
+
+fn catalogue(url: &Url, page: usize, request: &[u8]) -> Result<Value> {
     let doc = document(url)?;
+    let with_summary = feature(request, LIST_INFO_FEATURE);
     let mut items = Vec::new();
     for card in doc.all(".page-item-detail.manga, article.mkjp-sr__item, .mkjp-rk__card")? {
         let Some(anchor) = card.one(".post-title a, .mkjp-sr__title a, .mkjp-rk__name a") else {
@@ -298,10 +331,10 @@ fn catalogue(url: &Url, page: usize) -> Result<Value> {
                 item["cover"] = image_descriptor(&cover);
             }
         }
-        if let Some(latest) = card.one(".list-chapter .chapter a, .mkjp-sr__latest a") {
-            let title = latest.text()?;
-            if !title.trim().is_empty() {
-                item["listInfo"] = json!([{"type":"text","text":title.trim()}]);
+        if with_summary {
+            let info = catalogue_list_info(&card);
+            if !info.is_empty() {
+                item["listInfo"] = Value::Array(info);
             }
         }
         items.push(item);
@@ -514,7 +547,7 @@ fn dispatch(op: &str, request: &[u8]) -> Result<Value> {
                 .iter()
                 .find(|(name, _, _)| *name == id)
                 .ok_or("invalid_request")?;
-            catalogue(&listing_page(path, page)?, page)
+            catalogue(&listing_page(path, page)?, page, request)
         }
         "search" => {
             let query = args["query"].as_str().unwrap_or("").trim();
@@ -535,7 +568,7 @@ fn dispatch(op: &str, request: &[u8]) -> Result<Value> {
             url.query_pairs_mut()
                 .append_pair("s", query)
                 .append_pair("post_type", "wp-manga");
-            catalogue(&url, page)
+            catalogue(&url, page, request)
         }
         "get_manga" => details(requested_work(args)?),
         "get_pages" => pages(args, request),
