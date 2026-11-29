@@ -1,0 +1,718 @@
+{
+  "id": "com.jumprookie.ja.koma",
+  "sourceId": "com.jumprookie.ja.koma",
+  "name": "ジャンプルーキー！",
+  "version": "0.1.0",
+  "language": "ja",
+  "homepage": "https://rookie.shonenjump.com",
+  "nsfw": false,
+  "contentRating": "safe",
+  "minAppVersion": "1.5.5",
+  "icon": "icon.png",
+  "localizedNames": {
+    "zh-Hans": "少年 Jump Rookie!（日语）",
+    "zh-Hant": "少年 Jump Rookie!（日語）",
+    "en": "Jump Rookie! (Japanese)",
+    "ja": "ジャンプルーキー！",
+    "ko": "점프 루키! (일본어)"
+  },
+  "localization": {
+    "version": 1,
+    "defaultLocale": "en",
+    "messages": {
+      "error.invalid_request": {
+        "zh-Hans": "请求参数无效。",
+        "zh-Hant": "請求參數無效。",
+        "en": "The request is invalid.",
+        "ja": "リクエストが正しくありません。",
+        "ko": "요청이 올바르지 않습니다."
+      },
+      "error.forbidden": {
+        "zh-Hans": "原站拒绝了请求，请检查原网页。",
+        "zh-Hant": "原站拒絕了請求，請檢查原網頁。",
+        "en": "The site refused this request. Check the original page.",
+        "ja": "サイトがリクエストを拒否しました。元のページをご確認ください。",
+        "ko": "사이트에서 요청을 거부했습니다. 원본 페이지를 확인해 주세요."
+      },
+      "error.not_found": {
+        "zh-Hans": "原站未提供此内容。",
+        "zh-Hant": "原站未提供此內容。",
+        "en": "This content was not found on the site.",
+        "ja": "サイトにこのコンテンツがありません。",
+        "ko": "사이트에서 콘텐츠를 찾을 수 없습니다."
+      },
+      "error.rate_limit": {
+        "zh-Hans": "请求过于频繁，请稍后重试。",
+        "zh-Hant": "請求過於頻繁，請稍後重試。",
+        "en": "Too many requests. Try again later.",
+        "ja": "リクエストが多すぎます。しばらくしてからお試しください。",
+        "ko": "요청이 너무 많습니다. 잠시 후 다시 시도해 주세요."
+      },
+      "error.network_error": {
+        "zh-Hans": "原站请求未完成，请稍后重试。",
+        "zh-Hant": "原站請求未完成，請稍後重試。",
+        "en": "The site request failed. Try again later.",
+        "ja": "サイトへの接続に失敗しました。しばらくしてからお試しください。",
+        "ko": "사이트에 연결하지 못했습니다. 잠시 후 다시 시도해 주세요."
+      },
+      "error.parse_error": {
+        "zh-Hans": "原站页面结构发生变化，暂时无法读取。",
+        "zh-Hant": "原站頁面結構發生變化，暫時無法讀取。",
+        "en": "The site layout has changed and cannot be read at present.",
+        "ja": "サイトの構造が変わったため、現在読み込めません。",
+        "ko": "사이트 구조가 변경되어 현재 읽을 수 없습니다."
+      },
+      "error.chapter_unavailable": {
+        "zh-Hans": "原站未提供本话图片。",
+        "zh-Hant": "原站未提供本話圖片。",
+        "en": "No images are available for this chapter.",
+        "ja": "この話の画像がありません。",
+        "ko": "이 회차의 이미지가 없습니다."
+      },
+      "error.chapter_locked": {
+        "zh-Hans": "原站暂未向匿名读者开放本话，请查看原网页。",
+        "zh-Hant": "原站暫未向匿名讀者開放本話，請查看原網頁。",
+        "en": "This chapter is not available to anonymous readers. Check the original page.",
+        "ja": "この話はログインせずに読めません。元のページをご確認ください。",
+        "ko": "이 회차는 비로그인 상태에서 읽을 수 없습니다. 원본 페이지를 확인해 주세요."
+      },
+      "error.auth_required": {
+        "zh-Hans": "请先在原站登录。",
+        "zh-Hant": "請先在原站登入。",
+        "en": "Sign in on the original site first.",
+        "ja": "先に元のサイトでログインしてください。",
+        "ko": "먼저 원본 사이트에 로그인해 주세요."
+      },
+      "error.cancelled": {
+        "zh-Hans": "请求已取消。",
+        "zh-Hant": "請求已取消。",
+        "en": "The request was cancelled.",
+        "ja": "リクエストをキャンセルしました。",
+        "ko": "요청이 취소되었습니다."
+      },
+      "error.result_too_large": {
+        "zh-Hans": "原站返回的内容过大，无法完整载入。",
+        "zh-Hant": "原站傳回的內容過大，無法完整載入。",
+        "en": "The site response is too large to load in full.",
+        "ja": "応答が大きすぎるため、全体を読み込めません。",
+        "ko": "사이트 응답이 너무 커서 전체를 불러올 수 없습니다."
+      },
+      "error.internal_error": {
+        "zh-Hans": "处理失败，请重试。",
+        "zh-Hant": "處理失敗，請重試。",
+        "en": "Processing failed. Please try again.",
+        "ja": "処理に失敗しました。もう一度お試しください。",
+        "ko": "처리하지 못했습니다. 다시 시도해 주세요."
+      },
+      "error.unsupported": {
+        "zh-Hans": "此书源不提供该功能。",
+        "zh-Hant": "此書源不提供該功能。",
+        "en": "This source does not provide this feature.",
+        "ja": "このソースでは利用できない機能です。",
+        "ko": "이 소스에서 제공하지 않는 기능입니다."
+      },
+      "error.unavailable": {
+        "zh-Hans": "暂时无法获取此内容。",
+        "zh-Hant": "暫時無法取得此內容。",
+        "en": "This content is temporarily unavailable.",
+        "ja": "現在このコンテンツを取得できません。",
+        "ko": "현재 이 콘텐츠를 불러올 수 없습니다."
+      },
+      "error.server_error": {
+        "zh-Hans": "暂时无法提供此内容。",
+        "zh-Hant": "暫時無法提供此內容。",
+        "en": "This content is unavailable.",
+        "ja": "このコンテンツは利用できません。",
+        "ko": "이 콘텐츠를 이용할 수 없습니다."
+      },
+      "error.http_error": {
+        "zh-Hans": "暂时无法提供此内容。",
+        "zh-Hant": "暫時無法提供此內容。",
+        "en": "This content is unavailable.",
+        "ja": "このコンテンツは利用できません。",
+        "ko": "이 콘텐츠를 이용할 수 없습니다."
+      },
+      "error.challenge_required": {
+        "zh-Hans": "暂时无法提供此内容。",
+        "zh-Hant": "暫時無法提供此內容。",
+        "en": "This content is unavailable.",
+        "ja": "このコンテンツは利用できません。",
+        "ko": "이 콘텐츠를 이용할 수 없습니다."
+      },
+      "error.client_error": {
+        "zh-Hans": "原站返回了无法读取的响应。",
+        "zh-Hant": "原站傳回了無法讀取的回應。",
+        "en": "The site returned a response that could not be read.",
+        "ja": "サイトから読み取れない応答が返されました。",
+        "ko": "사이트에서 읽을 수 없는 응답을 반환했습니다."
+      },
+      "error.host_feature_required": {
+        "zh-Hans": "宿主缺少此功能所需的运行时能力。",
+        "zh-Hant": "宿主缺少此功能所需的執行階段能力。",
+        "en": "The host does not support the runtime feature required here.",
+        "ja": "この操作に必要なランタイム機能に対応していません。",
+        "ko": "이 작업에 필요한 런타임 기능을 지원하지 않습니다."
+      },
+      "filter.all": {
+        "zh-Hans": "全部作品",
+        "zh-Hant": "全部作品",
+        "en": "All titles",
+        "ja": "すべての作品",
+        "ko": "전체 작품"
+      },
+      "listing.popular": {
+        "zh-Hans": "热门",
+        "zh-Hant": "熱門",
+        "en": "Popular",
+        "ja": "人気作品",
+        "ko": "인기"
+      },
+      "listing.latest": {
+        "zh-Hans": "最新更新",
+        "zh-Hant": "最新更新",
+        "en": "Latest updates",
+        "ja": "最新更新",
+        "ko": "최근 업데이트"
+      },
+      "filter.genre": {
+        "zh-Hans": "题材",
+        "zh-Hant": "題材",
+        "en": "Genre",
+        "ja": "ジャンル",
+        "ko": "장르"
+      },
+      "filter.ranking": {
+        "zh-Hans": "排行榜",
+        "zh-Hant": "排行榜",
+        "en": "Ranking",
+        "ja": "ランキング",
+        "ko": "순위"
+      },
+      "filter.status": {
+        "zh-Hans": "连载状态",
+        "zh-Hant": "連載狀態",
+        "en": "Publication status",
+        "ja": "連載状況",
+        "ko": "연재 상태"
+      },
+      "filter.themes": {
+        "zh-Hans": "创作者标签（全部匹配）",
+        "zh-Hant": "創作者標籤（全部符合）",
+        "en": "Creator tags (match all)",
+        "ja": "投稿者タグ（すべて一致）",
+        "ko": "작가 태그 (모두 일치)"
+      },
+      "filter.sort": {
+        "zh-Hans": "排序",
+        "zh-Hant": "排序",
+        "en": "Sort by",
+        "ja": "並び順",
+        "ko": "정렬 기준"
+      },
+      "filter.direction": {
+        "zh-Hans": "排序方向",
+        "zh-Hant": "排序方向",
+        "en": "Sort direction",
+        "ja": "並び順の方向",
+        "ko": "정렬 방향"
+      },
+      "status.ongoing": {
+        "zh-Hans": "连载中",
+        "zh-Hant": "連載中",
+        "en": "Ongoing",
+        "ja": "連載中",
+        "ko": "연재 중"
+      },
+      "status.completed": {
+        "zh-Hans": "已完结",
+        "zh-Hant": "已完結",
+        "en": "Completed",
+        "ja": "完結",
+        "ko": "완결"
+      },
+      "status.hiatus": {
+        "zh-Hans": "休载中",
+        "zh-Hant": "休載中",
+        "en": "On hiatus",
+        "ja": "休載中",
+        "ko": "휴재 중"
+      },
+      "status.cancelled": {
+        "zh-Hans": "已终止",
+        "zh-Hant": "已終止",
+        "en": "Cancelled",
+        "ja": "連載中止",
+        "ko": "연재 중단"
+      },
+      "genre.fantasy": {
+        "zh-Hans": "奇幻",
+        "zh-Hant": "奇幻",
+        "en": "Fantasy",
+        "ja": "ファンタジー",
+        "ko": "판타지"
+      },
+      "genre.romance": {
+        "zh-Hans": "恋爱喜剧",
+        "zh-Hant": "戀愛喜劇",
+        "en": "Romantic comedy",
+        "ja": "恋愛・ラブコメ",
+        "ko": "로맨틱 코미디"
+      },
+      "genre.action": {
+        "zh-Hans": "战斗与动作",
+        "zh-Hant": "戰鬥與動作",
+        "en": "Action and battles",
+        "ja": "バトル・アクション",
+        "ko": "액션·배틀"
+      },
+      "genre.sports": {
+        "zh-Hans": "体育",
+        "zh-Hant": "體育",
+        "en": "Sports",
+        "ja": "スポーツ",
+        "ko": "스포츠"
+      },
+      "genre.school": {
+        "zh-Hans": "校园与体育",
+        "zh-Hant": "校園與體育",
+        "en": "School and sports",
+        "ja": "学園・スポーツ",
+        "ko": "학원·스포츠"
+      },
+      "genre.delinquent": {
+        "zh-Hans": "不良少年与格斗",
+        "zh-Hant": "不良少年與格鬥",
+        "en": "Delinquents and fighting",
+        "ja": "ヤンキー・喧嘩",
+        "ko": "불량 청소년·격투"
+      },
+      "genre.horror": {
+        "zh-Hans": "恐怖",
+        "zh-Hant": "恐怖",
+        "en": "Horror",
+        "ja": "ホラー",
+        "ko": "공포"
+      },
+      "genre.mystery": {
+        "zh-Hans": "悬疑与恐怖",
+        "zh-Hant": "懸疑與恐怖",
+        "en": "Mystery and horror",
+        "ja": "ミステリー・ホラー",
+        "ko": "미스터리·공포"
+      },
+      "genre.history": {
+        "zh-Hans": "历史",
+        "zh-Hant": "歷史",
+        "en": "Historical",
+        "ja": "歴史",
+        "ko": "역사"
+      },
+      "genre.scifi": {
+        "zh-Hans": "科幻",
+        "zh-Hant": "科幻",
+        "en": "Science fiction",
+        "ja": "SF",
+        "ko": "SF"
+      },
+      "genre.comedy": {
+        "zh-Hans": "搞笑",
+        "zh-Hant": "搞笑",
+        "en": "Comedy",
+        "ja": "ギャグ・コメディ",
+        "ko": "코미디"
+      },
+      "genre.essay": {
+        "zh-Hans": "随笔漫画",
+        "zh-Hant": "隨筆漫畫",
+        "en": "Comic essays",
+        "ja": "エッセイコミック",
+        "ko": "에세이 만화"
+      },
+      "genre.nonfiction": {
+        "zh-Hans": "纪实",
+        "zh-Hant": "紀實",
+        "en": "Nonfiction",
+        "ja": "ノンフィクション",
+        "ko": "논픽션"
+      },
+      "genre.work": {
+        "zh-Hans": "职场",
+        "zh-Hant": "職場",
+        "en": "Workplace",
+        "ja": "職業もの",
+        "ko": "직장"
+      },
+      "genre.bl": {
+        "zh-Hans": "男生恋爱",
+        "zh-Hant": "男生戀愛",
+        "en": "Boys’ love",
+        "ja": "BL",
+        "ko": "보이즈 러브"
+      },
+      "genre.yuri": {
+        "zh-Hans": "女生恋爱",
+        "zh-Hant": "女生戀愛",
+        "en": "Girls’ love",
+        "ja": "百合",
+        "ko": "걸즈 러브"
+      },
+      "genre.daily": {
+        "zh-Hans": "日常",
+        "zh-Hant": "日常",
+        "en": "Slice of life",
+        "ja": "日常系",
+        "ko": "일상"
+      },
+      "genre.other": {
+        "zh-Hans": "其他",
+        "zh-Hant": "其他",
+        "en": "Other",
+        "ja": "その他",
+        "ko": "기타"
+      },
+      "rank.all": {
+        "zh-Hans": "总榜",
+        "zh-Hant": "總榜",
+        "en": "All time",
+        "ja": "累計",
+        "ko": "전체 기간"
+      },
+      "rank.year": {
+        "zh-Hans": "年度榜",
+        "zh-Hant": "年度榜",
+        "en": "Yearly",
+        "ja": "年間",
+        "ko": "연간"
+      },
+      "rank.month": {
+        "zh-Hans": "月榜",
+        "zh-Hant": "月榜",
+        "en": "Monthly",
+        "ja": "月間",
+        "ko": "월간"
+      },
+      "rank.week": {
+        "zh-Hans": "周榜",
+        "zh-Hant": "週榜",
+        "en": "Weekly",
+        "ja": "週間",
+        "ko": "주간"
+      },
+      "rank.new": {
+        "zh-Hans": "新作",
+        "zh-Hant": "新作",
+        "en": "New arrivals",
+        "ja": "新着",
+        "ko": "신작"
+      },
+      "rank.featured": {
+        "zh-Hans": "编辑推荐",
+        "zh-Hant": "編輯推薦",
+        "en": "Featured",
+        "ja": "オススメ",
+        "ko": "추천"
+      },
+      "sort.views": {
+        "zh-Hans": "浏览量",
+        "zh-Hant": "瀏覽量",
+        "en": "Views",
+        "ja": "閲覧数",
+        "ko": "조회수"
+      },
+      "sort.new": {
+        "zh-Hans": "发表时间",
+        "zh-Hant": "發表時間",
+        "en": "Publication date",
+        "ja": "公開日",
+        "ko": "공개일"
+      },
+      "sort.follows": {
+        "zh-Hans": "关注数",
+        "zh-Hant": "追蹤數",
+        "en": "Followers",
+        "ja": "フォロー数",
+        "ko": "팔로워 수"
+      },
+      "sort.chapters": {
+        "zh-Hans": "章节数",
+        "zh-Hant": "章節數",
+        "en": "Chapter count",
+        "ja": "話数",
+        "ko": "회차 수"
+      },
+      "sort.rating": {
+        "zh-Hans": "评分",
+        "zh-Hant": "評分",
+        "en": "Rating",
+        "ja": "評価",
+        "ko": "평점"
+      },
+      "sort.desc": {
+        "zh-Hans": "从高到低／从新到旧",
+        "zh-Hant": "由高至低／由新至舊",
+        "en": "Descending / newest first",
+        "ja": "降順・新しい順",
+        "ko": "내림차순·최신순"
+      },
+      "sort.asc": {
+        "zh-Hans": "从低到高／从旧到新",
+        "zh-Hant": "由低至高／由舊至新",
+        "en": "Ascending / oldest first",
+        "ja": "昇順・古い順",
+        "ko": "오름차순·오래된순"
+      },
+      "setting.quality": {
+        "zh-Hans": "正文图片质量",
+        "zh-Hant": "正文圖片品質",
+        "en": "Page image quality",
+        "ja": "本文画像の画質",
+        "ko": "본문 이미지 화질"
+      },
+      "setting.locked": {
+        "zh-Hans": "显示需登录或付费的章节",
+        "zh-Hant": "顯示需登入或付費的章節",
+        "en": "Show account-only or paid chapters",
+        "ja": "ログイン・購入が必要な話を表示",
+        "ko": "로그인·결제가 필요한 회차 표시"
+      },
+      "quality.medium": {
+        "zh-Hans": "标准（1440px）",
+        "zh-Hant": "標準（1440px）",
+        "en": "Standard (1440px)",
+        "ja": "標準（1440px）",
+        "ko": "표준 (1440px)"
+      },
+      "quality.high": {
+        "zh-Hans": "高清（2160px）",
+        "zh-Hant": "高畫質（2160px）",
+        "en": "High (2160px)",
+        "ja": "高画質（2160px）",
+        "ko": "고화질 (2160px)"
+      },
+      "quality.source": {
+        "zh-Hans": "原图",
+        "zh-Hant": "原圖",
+        "en": "Original",
+        "ja": "原寸",
+        "ko": "원본"
+      },
+      "quality.low": {
+        "zh-Hans": "省流量（720px）",
+        "zh-Hant": "節省流量（720px）",
+        "en": "Data saver (720px)",
+        "ja": "データ節約（720px）",
+        "ko": "데이터 절약 (720px)"
+      },
+      "theme.hike": {
+        "zh-Hans": "HIKE UP",
+        "zh-Hant": "HIKE UP",
+        "en": "HIKE UP",
+        "ja": "HIKE UP",
+        "ko": "HIKE UP"
+      },
+      "theme.seinen": {
+        "zh-Hans": "面向青年杂志",
+        "zh-Hant": "面向青年雜誌",
+        "en": "For seinen magazines",
+        "ja": "青年誌志望",
+        "ko": "청년 잡지 지망"
+      },
+      "theme.josei": {
+        "zh-Hans": "面向女性杂志",
+        "zh-Hant": "面向女性雜誌",
+        "en": "For women’s magazines",
+        "ja": "女性誌志望",
+        "ko": "여성 잡지 지망"
+      },
+      "theme.shonen": {
+        "zh-Hans": "面向少年杂志",
+        "zh-Hant": "面向少年雜誌",
+        "en": "For shōnen magazines",
+        "ja": "少年誌志望",
+        "ko": "소년 잡지 지망"
+      },
+      "theme.shojo": {
+        "zh-Hans": "面向少女杂志",
+        "zh-Hant": "面向少女雜誌",
+        "en": "For shōjo magazines",
+        "ja": "少女漫画志望",
+        "ko": "소녀 잡지 지망"
+      },
+      "theme.beginner": {
+        "zh-Hans": "漫画新人",
+        "zh-Hant": "漫畫新人",
+        "en": "New to manga creation",
+        "ja": "漫画歴浅め",
+        "ko": "만화 창작 입문"
+      },
+      "theme.debut": {
+        "zh-Hans": "已出道",
+        "zh-Hant": "已出道",
+        "en": "Already debuted",
+        "ja": "デビュー済み",
+        "ko": "데뷔 작가"
+      },
+      "theme.heisei": {
+        "zh-Hans": "平成时期出生",
+        "zh-Hant": "平成時期出生",
+        "en": "Born in the Heisei era",
+        "ja": "平成生まれ",
+        "ko": "헤이세이 시대 출생"
+      },
+      "theme.minor": {
+        "zh-Hans": "未成年创作者",
+        "zh-Hant": "未成年創作者",
+        "en": "Creator under 18",
+        "ja": "未成年",
+        "ko": "미성년 창작자"
+      },
+      "theme.pro": {
+        "zh-Hans": "希望成为职业漫画家",
+        "zh-Hant": "希望成為職業漫畫家",
+        "en": "Aspiring professional",
+        "ja": "プロ志望",
+        "ko": "프로 지망"
+      },
+      "theme.advice": {
+        "zh-Hans": "希望获得建议",
+        "zh-Hant": "希望獲得建議",
+        "en": "Seeking feedback",
+        "ja": "アドバイス希望",
+        "ko": "조언 희망"
+      },
+      "theme.assistant": {
+        "zh-Hans": "希望担任助手",
+        "zh-Hant": "希望擔任助手",
+        "en": "Seeking assistant work",
+        "ja": "アシスタント希望",
+        "ko": "어시스턴트 지망"
+      },
+      "theme.writer": {
+        "zh-Hans": "希望担任原作者",
+        "zh-Hant": "希望擔任原作者",
+        "en": "Aspiring story writer",
+        "ja": "原作者志望",
+        "ko": "원작자 지망"
+      },
+      "theme.artist": {
+        "zh-Hans": "希望担任作画",
+        "zh-Hant": "希望擔任作畫",
+        "en": "Aspiring artist",
+        "ja": "作画志望",
+        "ko": "작화가 지망"
+      },
+      "theme.first": {
+        "zh-Hans": "首次投稿 DAYS NEO",
+        "zh-Hant": "首次投稿 DAYS NEO",
+        "en": "First DAYS NEO submission",
+        "ja": "NEO初投稿",
+        "ko": "DAYS NEO 첫 투고"
+      },
+      "theme.vertical": {
+        "zh-Hans": "纵向条漫",
+        "zh-Hant": "縱向條漫",
+        "en": "Vertical comics",
+        "ja": "タテ読み",
+        "ko": "세로 스크롤"
+      },
+      "theme.yonkoma": {
+        "zh-Hans": "四格漫画",
+        "zh-Hant": "四格漫畫",
+        "en": "Four-panel comics",
+        "ja": "４コマ",
+        "ko": "4컷 만화"
+      },
+      "source.description": {
+        "zh-Hans": "集英社的原创漫画投稿平台，收录《18歳の友人に追いつく話》《縁起》等作品。可查看公开热门精选、最新投稿及题材推荐。",
+        "zh-Hant": "集英社的原創漫畫投稿平台，收錄《18歳の友人に追いつく話》《縁起》等作品。可瀏覽公開熱門精選、最新投稿與題材推薦。",
+        "en": "Shueisha’s Jump Rookie! publishes creator-submitted manga such as 18歳の友人に追いつく話 and 縁起. Browse the public popularity showcase, new submissions and genre recommendations.",
+        "ja": "集英社のマンガ投稿サイト。『18歳の友人に追いつく話』『縁起』などの作品を掲載。人気作品の紹介、新着投稿、ジャンル別のおすすめを読めます。",
+        "ko": "集英社의 창작 만화 투고 플랫폼으로 《18歳の友人に追いつく話》, 《縁起》 등을 제공합니다. 공개 인기작, 새 투고작과 장르별 추천을 둘러볼 수 있습니다."
+      },
+      "source.name": {
+        "zh-Hans": "少年 Jump Rookie!（日语）",
+        "zh-Hant": "少年 Jump Rookie!（日語）",
+        "en": "Jump Rookie! (Japanese)",
+        "ja": "ジャンプルーキー！",
+        "ko": "점프 루키! (일본어)"
+      },
+      "error.permission_denied": {
+        "zh-Hans": "本源仅提供原站公开的非成人漫画。",
+        "zh-Hant": "本源僅提供原站公開的非成人漫畫。",
+        "en": "This source only includes public, non-adult comics.",
+        "ja": "このソースでは一般向けの公開マンガのみを提供します。",
+        "ko": "이 소스는 공개된 비성인 만화만 제공합니다."
+      },
+      "source.author": {
+        "zh-Hans": "Koma 书源贡献者",
+        "zh-Hant": "Koma 書源貢獻者",
+        "en": "Koma source contributors",
+        "ja": "Koma ソース開発メンバー",
+        "ko": "Koma 소스 기여자"
+      }
+    }
+  },
+  "presentation": {
+    "version": 1,
+    "texts": {
+      "name": {
+        "zh-Hans": "少年 Jump Rookie!（日语）",
+        "zh-Hant": "少年 Jump Rookie!（日語）",
+        "en": "Jump Rookie! (Japanese)",
+        "ja": "ジャンプルーキー！",
+        "ko": "점프 루키! (일본어)"
+      },
+      "description": {
+        "zh-Hans": "集英社的原创漫画投稿平台，收录《18歳の友人に追いつく話》《縁起》等作品。可查看公开热门精选、最新投稿及题材推荐。",
+        "zh-Hant": "集英社的原創漫畫投稿平台，收錄《18歳の友人に追いつく話》《縁起》等作品。可瀏覽公開熱門精選、最新投稿與題材推薦。",
+        "en": "Shueisha’s Jump Rookie! publishes creator-submitted manga such as 18歳の友人に追いつく話 and 縁起. Browse the public popularity showcase, new submissions and genre recommendations.",
+        "ja": "集英社のマンガ投稿サイト。『18歳の友人に追いつく話』『縁起』などの作品を掲載。人気作品の紹介、新着投稿、ジャンル別のおすすめを読めます。",
+        "ko": "集英社의 창작 만화 투고 플랫폼으로 《18歳の友人に追いつく話》, 《縁起》 등을 제공합니다. 공개 인기작, 새 투고작과 장르별 추천을 둘러볼 수 있습니다."
+      },
+      "author": {
+        "zh-Hans": "Koma 书源贡献者",
+        "zh-Hant": "Koma 書源貢獻者",
+        "en": "Koma source contributors",
+        "ja": "Koma ソース開発メンバー",
+        "ko": "Koma 소스 기여자"
+      }
+    }
+  },
+  "useSearchForFilters": true,
+  "identity": {
+    "mihon": {
+      "sourceIds": [
+        "4194563020378281165"
+      ],
+      "work": {
+        "pathPrefix": "/series/",
+        "idPrefix": ""
+      },
+      "chapter": {
+        "pathPrefix": "/series/",
+        "idPrefix": ""
+      }
+    }
+  },
+  "requestLimits": [
+    {
+      "group": "jumprookie-ja-catalog",
+      "hosts": [
+        "rookie.shonenjump.com"
+      ],
+      "permits": 1,
+      "periodMs": 500
+    }
+  ],
+  "assetProvenance": {
+    "icon": {
+      "url": "https://cdn.rookie.shonenjump.com/images/core/icon.png?M-vu7sHeT94F",
+      "originalSha256": "7793cf72010cb2320770e9b01776155fd49f39a6ea574602a5afe0ef9bd11280",
+      "processing": "Preserve original official 180px artwork, convert to RGBA PNG without resizing, drawing, shadow, or rounded mask.",
+      "originalSize": [
+        180,
+        180
+      ]
+    }
+  }
+}

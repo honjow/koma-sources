@@ -145,6 +145,9 @@ voyceme|voyceme|false|1.5.5
 webcomics-en|webcomics-en|false|1.5.5
 mangameets-ja|mangameets-ja|false|1.5.5
 webkomph|webkomph|false|1.5.5
+daysneo-ja|daysneo-ja|false|1.5.5
+jumprookie-ja|jumprookie-ja|false|1.5.5
+namicomi-bg|namicomi-bg|false|1.5.5
 eighteenmanhua|eighteenmanhua|true|1.6.1
 creativecomic|creativecomic|false|1.5.5
 kanman|kanman|false|1.4.1
