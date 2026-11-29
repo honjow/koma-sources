@@ -1738,6 +1738,16 @@ dependencies = [
 ]
 
 [[package]]
+name = "koma_dbmultiverse_en_source"
+version = "0.1.0"
+dependencies = [
+ "dlmalloc",
+ "koma_source_sdk",
+ "serde_json",
+ "url",
+]
+
+[[package]]
 name = "koma_dbmultiverse_zh_source"
 version = "0.1.7"
 dependencies = [
@@ -3256,6 +3266,16 @@ dependencies = [
 ]
 
 [[package]]
+name = "koma_swordscomic_en_source"
+version = "0.1.0"
+dependencies = [
+ "dlmalloc",
+ "koma_source_sdk",
+ "serde_json",
+ "url",
+]
+
+[[package]]
 name = "koma_tapastic_source"
 version = "0.1.5"
 dependencies = [
@@ -3614,6 +3634,16 @@ name = "koma_zerobyw_source"
 version = "0.1.14"
 dependencies = [
  "koma_source_sdk",
+]
+
+[[package]]
+name = "koma_zerosumonline_ja_source"
+version = "0.1.0"
+dependencies = [
+ "dlmalloc",
+ "koma_source_sdk",
+ "serde_json",
+ "url",
 ]
 
 [[package]]

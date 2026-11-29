@@ -28,6 +28,9 @@
 | <img src="comicnettai-ja/icon.png" width="24" alt=""> | comicnettai-ja | COMIC熱帯 | 光文社官方网络漫画平台，公开漫画与精选连载（支持 Publus 拼图还原）。 |
 | <img src="comicpolaris-ja/icon.png" width="24" alt=""> | comicpolaris-ja | COMICポラリス | Flex Comix 官方漫画平台，保留品牌内公开免费话（支持 ptimg 拼图还原）。 |
 | <img src="namicomi-es-419/icon.png" width="24" alt=""> | namicomi-es-419 | NamiComi（拉美西班牙语） | NamiComi 拉美西语全年龄漫画分区，支持状态筛选与公开章节。 |
+| <img src="zerosumonline-ja/icon.png" width="24" alt=""> | zerosumonline-ja | ゼロサムオンライン | 一迅社官方漫画平台，收录公开免费话及完整作品目录。 |
+| <img src="swordscomic-en/icon.png" width="24" alt=""> | swordscomic-en | Swords Comic | Matthew Wills 原创奇幻搞笑短漫官方完整归档。 |
+| <img src="dbmultiverse-en/icon.png" width="24" alt=""> | dbmultiverse-en | Dragon Ball Multiverse（英语） | DB Multiverse 官方英语主线与彩色版公开章节。 |
 | <img src="bh3/icon.png" width="24" alt=""> | bh3 | 崩坏3 IP站 | 《崩坏3》IP站的官方漫画，按独立故事篇章收录。 |
 | <img src="fgo-zh/icon.png" width="24" alt=""> | fgo-zh | 从漫画了解！Fate/Grand Order | 仅收录第一系列 |
 | <img src="huanta-zh/icon.webp" width="24" alt=""> | huanta-zh | 幻塔官方中文漫画 | 每篇保留完整原图，评级未确认 |
