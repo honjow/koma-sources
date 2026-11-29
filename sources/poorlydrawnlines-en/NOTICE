@@ -1,0 +1,6 @@
+Poorly Drawn Lines Koma source
+Copyright 2026 Koma source contributors.
+
+Adapter code is Apache-2.0. Comics and official brand assets remain property of their creators and respective rights holders, and are not relicensed. The fixed Keiyoushi snapshot has no dedicated extension for this site; first-party public HTML/WordPress routes are authoritative. SDK glue follows existing Koma adapters.
+
+Protocol cross-checks: Keiyoushi extensions-source 8d597e1bdbb0d9d961d941128703eaeb4bc8d1e3, Hiveworks.kt and SandraAndWoo.kt (Apache-2.0), as detailed in README.md. No upstream brand asset is included; icons were obtained directly from publisher sites.

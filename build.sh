@@ -160,6 +160,9 @@ dbmultiverse-en|dbmultiverse-en|false|1.5.5
 saizensen-ja|saizensen-ja|false|1.5.5
 schlockmercenary-en|schlockmercenary-en|false|1.5.5
 foxtrot-en|foxtrot-en|false|1.5.5
+namesake-en|namesake-en|false|1.5.5
+poorlydrawnlines-en|poorlydrawnlines-en|false|1.5.5
+buttersafe-en|buttersafe-en|false|1.5.5
 eighteenmanhua|eighteenmanhua|true|1.6.1
 creativecomic|creativecomic|false|1.5.5
 kanman|kanman|false|1.4.1
