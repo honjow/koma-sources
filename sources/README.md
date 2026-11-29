@@ -43,6 +43,9 @@
 | <img src="litterboxcomics-en/icon.png" width="24" alt=""> | litterboxcomics-en | Litterbox Comics | Francesca 家庭育儿与宠物日常讽刺短漫公开归档，支持标题搜索与分类筛选。 |
 | <img src="monkeyuser-en/icon.png" width="24" alt=""> | monkeyuser-en | MonkeyUser | 程序员与工程日常幽默条漫官方公开归档，支持标题与标签检索。 |
 | <img src="docrat-en/icon.png" width="24" alt=""> | docrat-en | Doctor Cat | 神经科医生猫幽默四格连载全量公开归档，支持标题搜索与年份筛选。 |
+| <img src="gunnerkrigg-en/icon.png" width="24" alt=""> | gunnerkrigg-en | Gunnerkrigg Court | Tom Siddell 奇幻科幻长篇全量官方公开连载（103 章），支持章节排序与连载状态筛选。 |
+| <img src="sleeplessdomain-en/icon.png" width="24" alt=""> | sleeplessdomain-en | Sleepless Domain | Mary Cagle 魔法少女悬疑长篇官方公开连载（含插话与完整章节列表）。 |
+| <img src="turnoff-en/icon.png" width="24" alt=""> | turnoff-en | turnoff.us | Daniel Stori 程序员与系统开发短篇漫官方公开归档，支持空词多排序与关键词搜索。 |
 | <img src="bh3/icon.png" width="24" alt=""> | bh3 | 崩坏3 IP站 | 《崩坏3》IP站的官方漫画，按独立故事篇章收录。 |
 | <img src="fgo-zh/icon.png" width="24" alt=""> | fgo-zh | 从漫画了解！Fate/Grand Order | 仅收录第一系列 |
 | <img src="huanta-zh/icon.webp" width="24" alt=""> | huanta-zh | 幻塔官方中文漫画 | 每篇保留完整原图，评级未确认 |

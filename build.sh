@@ -169,6 +169,9 @@ savagechickens-en|savagechickens-en|false|1.5.5
 litterboxcomics-en|litterboxcomics-en|false|1.5.5
 monkeyuser-en|monkeyuser-en|false|1.5.5
 docrat-en|docrat-en|false|1.5.5
+gunnerkrigg-en|gunnerkrigg-en|false|1.5.5
+sleeplessdomain-en|sleeplessdomain-en|false|1.5.5
+turnoff-en|turnoff-en|false|1.5.5
 eighteenmanhua|eighteenmanhua|true|1.6.1
 creativecomic|creativecomic|false|1.5.5
 kanman|kanman|false|1.4.1

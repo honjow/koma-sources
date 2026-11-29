@@ -2130,6 +2130,16 @@ dependencies = [
 ]
 
 [[package]]
+name = "koma_gunnerkrigg_en_source"
+version = "0.1.0"
+dependencies = [
+ "dlmalloc",
+ "koma_source_sdk",
+ "serde_json",
+ "url",
+]
+
+[[package]]
 name = "koma_hanabi_tile_processor"
 version = "0.1.0"
 dependencies = [
@@ -3354,6 +3364,16 @@ dependencies = [
 ]
 
 [[package]]
+name = "koma_sleeplessdomain_en_source"
+version = "0.1.0"
+dependencies = [
+ "dlmalloc",
+ "koma_source_sdk",
+ "serde_json",
+ "url",
+]
+
+[[package]]
 name = "koma_smbc_en_source"
 version = "0.1.0"
 dependencies = [
@@ -3472,6 +3492,16 @@ dependencies = [
  "dlmalloc",
  "koma_source_sdk",
  "serde_core",
+ "serde_json",
+ "url",
+]
+
+[[package]]
+name = "koma_turnoff_en_source"
+version = "0.1.0"
+dependencies = [
+ "dlmalloc",
+ "koma_source_sdk",
  "serde_json",
  "url",
 ]
