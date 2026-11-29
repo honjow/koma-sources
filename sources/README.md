@@ -37,6 +37,9 @@
 | <img src="namesake-en/icon.png" width="24" alt=""> | namesake-en | Namesake | Isabelle Melançon 与 Megan Lavey-Heaton 奇幻童话漫官方完整公开档案。 |
 | <img src="poorlydrawnlines-en/icon.png" width="24" alt=""> | poorlydrawnlines-en | Poorly Drawn Lines | Reza Farazmand 官方荒诞四格漫画完整公开档案与年份筛选。 |
 | <img src="buttersafe-en/icon.png" width="24" alt=""> | buttersafe-en | Buttersafe | Alex Culang 与 Raynato Castro 荒诞短漫官方公开档案与年份筛选。 |
+| <img src="riceboy-en/icon.png" width="24" alt=""> | riceboy-en | Rice-Boy.com | Evan Dahm 官网四部奇幻长篇（Rice Boy / Order of Tales / Vattu / 3rd Voice）官方公开档案。 |
+| <img src="badmachinery-en/icon.png" width="24" alt=""> | badmachinery-en | Bad Machinery | John Allison 经典探案长篇 21 部公开故事及原作者附言归档。 |
+| <img src="savagechickens-en/icon.png" width="24" alt=""> | savagechickens-en | Savage Chickens | Doug Savage 经典便笺幽默短漫公开归档（排除新闻/非全年龄内容），支持年份与分类筛选。 |
 | <img src="bh3/icon.png" width="24" alt=""> | bh3 | 崩坏3 IP站 | 《崩坏3》IP站的官方漫画，按独立故事篇章收录。 |
 | <img src="fgo-zh/icon.png" width="24" alt=""> | fgo-zh | 从漫画了解！Fate/Grand Order | 仅收录第一系列 |
 | <img src="huanta-zh/icon.webp" width="24" alt=""> | huanta-zh | 幻塔官方中文漫画 | 每篇保留完整原图，评级未确认 |

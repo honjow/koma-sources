@@ -1256,6 +1256,16 @@ dependencies = [
 ]
 
 [[package]]
+name = "koma_badmachinery_en_source"
+version = "0.1.0"
+dependencies = [
+ "dlmalloc",
+ "koma_source_sdk",
+ "serde_json",
+ "url",
+]
+
+[[package]]
 name = "koma_bakamh_source"
 version = "0.1.4"
 dependencies = [
@@ -3195,6 +3205,16 @@ dependencies = [
 ]
 
 [[package]]
+name = "koma_riceboy_en_source"
+version = "0.1.0"
+dependencies = [
+ "dlmalloc",
+ "koma_source_sdk",
+ "serde_json",
+ "url",
+]
+
+[[package]]
 name = "koma_roumanwu_source"
 version = "0.1.1"
 dependencies = [
@@ -3234,6 +3254,16 @@ dependencies = [
 
 [[package]]
 name = "koma_saizensen_ja_source"
+version = "0.1.0"
+dependencies = [
+ "dlmalloc",
+ "koma_source_sdk",
+ "serde_json",
+ "url",
+]
+
+[[package]]
+name = "koma_savagechickens_en_source"
 version = "0.1.0"
 dependencies = [
  "dlmalloc",
