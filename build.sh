@@ -157,6 +157,9 @@ namicomi-es-419|namicomi-es-419|false|1.5.5
 zerosumonline-ja|zerosumonline-ja|false|1.5.5
 swordscomic-en|swordscomic-en|false|1.5.5
 dbmultiverse-en|dbmultiverse-en|false|1.5.5
+saizensen-ja|saizensen-ja|false|1.5.5
+schlockmercenary-en|schlockmercenary-en|false|1.5.5
+foxtrot-en|foxtrot-en|false|1.5.5
 eighteenmanhua|eighteenmanhua|true|1.6.1
 creativecomic|creativecomic|false|1.5.5
 kanman|kanman|false|1.4.1

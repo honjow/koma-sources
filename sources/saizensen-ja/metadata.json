@@ -1,0 +1,296 @@
+{
+  "id": "com.saizensen.ja.koma",
+  "sourceId": "com.saizensen.ja.koma",
+  "name": "最前線コミックス",
+  "version": "0.1.0",
+  "language": "ja",
+  "homepage": "https://sai-zen-sen.jp",
+  "nsfw": false,
+  "contentRating": "safe",
+  "minAppVersion": "1.5.5",
+  "icon": "icon.png",
+  "localizedNames": {
+    "zh-Hans": "最前线漫画",
+    "zh-Hant": "最前線漫畫",
+    "en": "Sai-Zen-Sen Comics",
+    "ja": "最前線コミックス",
+    "ko": "최전선 코믹스"
+  },
+  "presentation": {
+    "version": 1,
+    "texts": {
+      "name": {
+        "zh-Hans": "最前线漫画",
+        "zh-Hant": "最前線漫畫",
+        "en": "Sai-Zen-Sen Comics",
+        "ja": "最前線コミックス",
+        "ko": "최전선 코믹스"
+      },
+      "description": {
+        "zh-Hans": "星海社「最前线」漫画区提供《空之境界》《月之珊瑚》等作品的官方公开篇章；本源限定六部漫画，不收录小说、ツイ4 或站外书店内容。",
+        "zh-Hant": "星海社「最前線」漫畫區提供《空之境界》《月之珊瑚》等作品的官方公開篇章；本源限定六部漫畫，不收錄小說、ツイ4 或站外書店內容。",
+        "en": "Seikaisha’s Sai-Zen-Sen offers official manga adaptations including The Garden of Sinners and Tsuki no Sango. This edition covers six manga series and their publicly linked episodes, excluding prose fiction, Twi4 and external stores.",
+        "ja": "星海社「最前線」の『空の境界』『月の珊瑚』など、6作品の漫画と公式に公開中の話を収録。小説、ツイ4、外部書店は対象に含みません。",
+        "ko": "세이카이샤 「최전선」의 『공의 경계』, 『달의 산호』 등 만화 여섯 작품에서 공식 공개 회차를 제공합니다. 소설, 트위4와 외부 서점은 포함하지 않습니다."
+      }
+    }
+  },
+  "localization": {
+    "version": 1,
+    "defaultLocale": "en",
+    "messages": {
+      "error.invalid_request": {
+        "zh-Hans": "请求参数无效。",
+        "zh-Hant": "請求參數無效。",
+        "en": "The request is invalid.",
+        "ja": "リクエストが正しくありません。",
+        "ko": "요청이 올바르지 않습니다."
+      },
+      "error.forbidden": {
+        "zh-Hans": "原站拒绝了请求，请检查原网页。",
+        "zh-Hant": "原站拒絕了請求，請檢查原網頁。",
+        "en": "The site refused this request. Check the original page.",
+        "ja": "サイトがリクエストを拒否しました。元のページをご確認ください。",
+        "ko": "사이트에서 요청을 거부했습니다. 원본 페이지를 확인해 주세요."
+      },
+      "error.not_found": {
+        "zh-Hans": "原站未提供此内容。",
+        "zh-Hant": "原站未提供此內容。",
+        "en": "This content was not found on the site.",
+        "ja": "サイトにこのコンテンツがありません。",
+        "ko": "사이트에서 콘텐츠를 찾을 수 없습니다."
+      },
+      "error.rate_limit": {
+        "zh-Hans": "请求过于频繁，请稍后重试。",
+        "zh-Hant": "請求過於頻繁，請稍後重試。",
+        "en": "Too many requests. Try again later.",
+        "ja": "リクエストが多すぎます。しばらくしてからお試しください。",
+        "ko": "요청이 너무 많습니다. 잠시 후 다시 시도해 주세요."
+      },
+      "error.network_error": {
+        "zh-Hans": "原站请求未完成，请稍后重试。",
+        "zh-Hant": "原站請求未完成，請稍後重試。",
+        "en": "The site request failed. Try again later.",
+        "ja": "サイトへの接続に失敗しました。しばらくしてからお試しください。",
+        "ko": "사이트에 연결하지 못했습니다. 잠시 후 다시 시도해 주세요."
+      },
+      "error.parse_error": {
+        "zh-Hans": "原站页面结构发生变化，暂时无法读取。",
+        "zh-Hant": "原站頁面結構發生變化，暫時無法讀取。",
+        "en": "The site layout has changed and cannot be read at present.",
+        "ja": "サイトの構造が変わったため、現在読み込めません。",
+        "ko": "사이트 구조가 변경되어 현재 읽을 수 없습니다."
+      },
+      "error.chapter_unavailable": {
+        "zh-Hans": "原站未提供本话图片。",
+        "zh-Hant": "原站未提供本話圖片。",
+        "en": "No images are available for this chapter.",
+        "ja": "この話の画像がありません。",
+        "ko": "이 회차의 이미지가 없습니다."
+      },
+      "error.chapter_locked": {
+        "zh-Hans": "原站暂未向匿名读者开放本话，请查看原网页。",
+        "zh-Hant": "原站暫未向匿名讀者開放本話，請查看原網頁。",
+        "en": "This chapter is not available to anonymous readers. Check the original page.",
+        "ja": "この話はログインせずに読めません。元のページをご確認ください。",
+        "ko": "이 회차는 비로그인 상태에서 읽을 수 없습니다. 원본 페이지를 확인해 주세요."
+      },
+      "error.auth_required": {
+        "zh-Hans": "请先在原站登录。",
+        "zh-Hant": "請先在原站登入。",
+        "en": "Sign in on the original site first.",
+        "ja": "先に元のサイトでログインしてください。",
+        "ko": "먼저 원본 사이트에 로그인해 주세요."
+      },
+      "error.cancelled": {
+        "zh-Hans": "请求已取消。",
+        "zh-Hant": "請求已取消。",
+        "en": "The request was cancelled.",
+        "ja": "リクエストをキャンセルしました。",
+        "ko": "요청이 취소되었습니다."
+      },
+      "error.result_too_large": {
+        "zh-Hans": "原站返回的内容过大，无法完整载入。",
+        "zh-Hant": "原站傳回的內容過大，無法完整載入。",
+        "en": "The site response is too large to load in full.",
+        "ja": "応答が大きすぎるため、全体を読み込めません。",
+        "ko": "사이트 응답이 너무 커서 전체를 불러올 수 없습니다."
+      },
+      "error.internal_error": {
+        "zh-Hans": "处理失败，请重试。",
+        "zh-Hant": "處理失敗，請重試。",
+        "en": "Processing failed. Please try again.",
+        "ja": "処理に失敗しました。もう一度お試しください。",
+        "ko": "처리하지 못했습니다. 다시 시도해 주세요."
+      },
+      "error.unsupported": {
+        "zh-Hans": "此书源不提供该功能。",
+        "zh-Hant": "此書源不提供該功能。",
+        "en": "This source does not provide this feature.",
+        "ja": "このソースでは利用できない機能です。",
+        "ko": "이 소스에서 제공하지 않는 기능입니다."
+      },
+      "error.unavailable": {
+        "zh-Hans": "暂时无法获取此内容。",
+        "zh-Hant": "暫時無法取得此內容。",
+        "en": "This content is temporarily unavailable.",
+        "ja": "現在このコンテンツを取得できません。",
+        "ko": "현재 이 콘텐츠를 불러올 수 없습니다."
+      },
+      "error.server_error": {
+        "zh-Hans": "暂时无法提供此内容。",
+        "zh-Hant": "暫時無法提供此內容。",
+        "en": "This content is unavailable.",
+        "ja": "このコンテンツは利用できません。",
+        "ko": "이 콘텐츠를 이용할 수 없습니다."
+      },
+      "error.http_error": {
+        "zh-Hans": "暂时无法提供此内容。",
+        "zh-Hant": "暫時無法提供此內容。",
+        "en": "This content is unavailable.",
+        "ja": "このコンテンツは利用できません。",
+        "ko": "이 콘텐츠를 이용할 수 없습니다."
+      },
+      "error.challenge_required": {
+        "zh-Hans": "暂时无法提供此内容。",
+        "zh-Hant": "暫時無法提供此內容。",
+        "en": "This content is unavailable.",
+        "ja": "このコンテンツは利用できません。",
+        "ko": "이 콘텐츠를 이용할 수 없습니다."
+      },
+      "error.client_error": {
+        "zh-Hans": "原站返回了无法读取的响应。",
+        "zh-Hant": "原站傳回了無法讀取的回應。",
+        "en": "The site returned a response that could not be read.",
+        "ja": "サイトから読み取れない応答が返されました。",
+        "ko": "사이트에서 읽을 수 없는 응답을 반환했습니다."
+      },
+      "error.host_feature_required": {
+        "zh-Hans": "宿主缺少此功能所需的运行时能力。",
+        "zh-Hant": "宿主缺少此功能所需的執行階段能力。",
+        "en": "The host does not support the runtime feature required here.",
+        "ja": "この操作に必要なランタイム機能に対応していません。",
+        "ko": "이 작업에 필요한 런타임 기능을 지원하지 않습니다."
+      },
+      "error.permission_denied": {
+        "zh-Hans": "本源仅提供原站公开的非成人漫画。",
+        "zh-Hant": "本源僅提供原站公開的非成人漫畫。",
+        "en": "This source only includes public, non-adult comics.",
+        "ja": "このソースでは一般向けの公開マンガのみを提供します。",
+        "ko": "이 소스는 공개된 비성인 만화만 제공합니다."
+      },
+      "listing.catalog": {
+        "zh-Hans": "作品目录",
+        "zh-Hant": "作品目錄",
+        "en": "All comics",
+        "ja": "作品一覧",
+        "ko": "작품 목록"
+      },
+      "listing.updated": {
+        "zh-Hans": "最近更新",
+        "zh-Hant": "最近更新",
+        "en": "Recently updated",
+        "ja": "最近の更新",
+        "ko": "최근 업데이트"
+      },
+      "setting.chapter_order": {
+        "zh-Hans": "章节显示顺序",
+        "zh-Hant": "章節顯示順序",
+        "en": "Chapter display order",
+        "ja": "話の表示順",
+        "ko": "회차 표시 순서"
+      },
+      "sort.asc": {
+        "zh-Hans": "从旧到新",
+        "zh-Hant": "從舊到新",
+        "en": "Oldest first",
+        "ja": "古い順",
+        "ko": "오래된 순"
+      },
+      "sort.desc": {
+        "zh-Hans": "从新到旧",
+        "zh-Hant": "從新到舊",
+        "en": "Newest first",
+        "ja": "新しい順",
+        "ko": "최신순"
+      },
+      "filter.sort": {
+        "zh-Hans": "排序",
+        "zh-Hant": "排序",
+        "en": "Sort by",
+        "ja": "並び順",
+        "ko": "정렬"
+      },
+      "sort.date": {
+        "zh-Hans": "最近更新",
+        "zh-Hant": "最近更新",
+        "en": "Recently updated",
+        "ja": "更新が新しい順",
+        "ko": "최근 업데이트순"
+      },
+      "sort.title": {
+        "zh-Hans": "作品名",
+        "zh-Hant": "作品名",
+        "en": "Title",
+        "ja": "作品名順",
+        "ko": "제목순"
+      },
+      "sort.author": {
+        "zh-Hans": "作者名",
+        "zh-Hant": "作者名",
+        "en": "Author",
+        "ja": "著者名順",
+        "ko": "작가순"
+      },
+      "source.name": {
+        "zh-Hans": "最前线漫画",
+        "zh-Hant": "最前線漫畫",
+        "en": "Sai-Zen-Sen Comics",
+        "ja": "最前線コミックス",
+        "ko": "최전선 코믹스"
+      },
+      "source.description": {
+        "zh-Hans": "星海社「最前线」漫画区提供《空之境界》《月之珊瑚》等作品的官方公开篇章；本源限定六部漫画，不收录小说、ツイ4 或站外书店内容。",
+        "zh-Hant": "星海社「最前線」漫畫區提供《空之境界》《月之珊瑚》等作品的官方公開篇章；本源限定六部漫畫，不收錄小說、ツイ4 或站外書店內容。",
+        "en": "Seikaisha’s Sai-Zen-Sen offers official manga adaptations including The Garden of Sinners and Tsuki no Sango. This edition covers six manga series and their publicly linked episodes, excluding prose fiction, Twi4 and external stores.",
+        "ja": "星海社「最前線」の『空の境界』『月の珊瑚』など、6作品の漫画と公式に公開中の話を収録。小説、ツイ4、外部書店は対象に含みません。",
+        "ko": "세이카이샤 「최전선」의 『공의 경계』, 『달의 산호』 등 만화 여섯 작품에서 공식 공개 회차를 제공합니다. 소설, 트위4와 외부 서점은 포함하지 않습니다."
+      },
+      "sort.site": {
+        "zh-Hans": "官网顺序",
+        "zh-Hant": "官網順序",
+        "en": "Site order",
+        "ja": "サイト掲載順",
+        "ko": "사이트 순서"
+      }
+    }
+  },
+  "requestLimits": [
+    {
+      "group": "saizensen-ja-site",
+      "hosts": [
+        "sai-zen-sen.jp"
+      ],
+      "permits": 1,
+      "periodMs": 500
+    }
+  ],
+  "useSearchForFilters": true,
+  "assetProvenance": {
+    "icon": {
+      "sourceUrl": "https://sai-zen-sen.jp/webclip.png",
+      "originalFile": "assets/icon-original.png",
+      "originalDimensions": [
+        144,
+        144
+      ],
+      "originalSha256": "627062b18bf232e977c26d6f4f109452e294742d06f44d096894ce03d4cd42aa",
+      "outputDimensions": [
+        144,
+        144
+      ],
+      "outputSha256": "3bc43d7eeafd360c5425c056e5707bf915b130146c0192297d575e8f90a5a3f9",
+      "processing": "保留官方图形与填色，转RGBA。方形原件保持原生大小；长条标识仅等比缩小至最大512px并透明居中，不放大、不裁切、不重绘、不加阴影/圆角。"
+    }
+  }
+}

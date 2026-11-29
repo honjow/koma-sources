@@ -1,0 +1,6 @@
+最前線コミックス Koma source
+Copyright 2026 Koma source contributors
+
+Source code is licensed under Apache-2.0. Website content, comics, characters and official brand assets remain the property of 星海社 / SEIKAISHA and their respective rights holders; they are not relicensed by this source.
+
+Protocol references: Keiyoushi extensions-source fixed commit 8d597e1bdbb0d9d961d941128703eaeb4bc8d1e3 (Apache-2.0), as detailed in README.md. Sai-Zen-Sen has no dedicated extension in that tree; its first-party public HTML is the actual protocol authority.

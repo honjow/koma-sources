@@ -1930,6 +1930,16 @@ dependencies = [
 ]
 
 [[package]]
+name = "koma_foxtrot_en_source"
+version = "0.1.0"
+dependencies = [
+ "dlmalloc",
+ "koma_source_sdk",
+ "serde_json",
+ "url",
+]
+
+[[package]]
 name = "koma_ftvhunter_source"
 version = "0.1.0"
 dependencies = [
@@ -3186,6 +3196,26 @@ dependencies = [
  "aes",
  "base64 0.22.1",
  "cbc",
+ "dlmalloc",
+ "koma_source_sdk",
+ "serde_json",
+ "url",
+]
+
+[[package]]
+name = "koma_saizensen_ja_source"
+version = "0.1.0"
+dependencies = [
+ "dlmalloc",
+ "koma_source_sdk",
+ "serde_json",
+ "url",
+]
+
+[[package]]
+name = "koma_schlockmercenary_en_source"
+version = "0.1.0"
+dependencies = [
  "dlmalloc",
  "koma_source_sdk",
  "serde_json",

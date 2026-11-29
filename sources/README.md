@@ -31,6 +31,9 @@
 | <img src="zerosumonline-ja/icon.png" width="24" alt=""> | zerosumonline-ja | ゼロサムオンライン | 一迅社官方漫画平台，收录公开免费话及完整作品目录。 |
 | <img src="swordscomic-en/icon.png" width="24" alt=""> | swordscomic-en | Swords Comic | Matthew Wills 原创奇幻搞笑短漫官方完整归档。 |
 | <img src="dbmultiverse-en/icon.png" width="24" alt=""> | dbmultiverse-en | Dragon Ball Multiverse（英语） | DB Multiverse 官方英语主线与彩色版公开章节。 |
+| <img src="saizensen-ja/icon.png" width="24" alt=""> | saizensen-ja | 最前线漫画 | 星海社最前線漫画公开区作品与免费章节（不含 Twi4）。 |
+| <img src="schlockmercenary-en/icon.png" width="24" alt=""> | schlockmercenary-en | Schlock Mercenary | Howard Tayler 完结科幻喜剧二十卷日刊官方档案。 |
+| <img src="foxtrot-en/icon.png" width="24" alt=""> | foxtrot-en | FoxTrot | Bill Amend 官方每日/周日漫画归档与年份筛选。 |
 | <img src="bh3/icon.png" width="24" alt=""> | bh3 | 崩坏3 IP站 | 《崩坏3》IP站的官方漫画，按独立故事篇章收录。 |
 | <img src="fgo-zh/icon.png" width="24" alt=""> | fgo-zh | 从漫画了解！Fate/Grand Order | 仅收录第一系列 |
 | <img src="huanta-zh/icon.webp" width="24" alt=""> | huanta-zh | 幻塔官方中文漫画 | 每篇保留完整原图，评级未确认 |
