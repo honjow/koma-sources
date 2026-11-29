@@ -151,6 +151,9 @@ namicomi-bg|namicomi-bg|false|1.5.5
 mangashinchan-ja|mangashinchan-ja|false|1.5.5
 comicessay-ja|comicessay-ja|false|1.5.5
 namicomi-hu|namicomi-hu|false|1.5.5
+comicnettai-ja|comicnettai-ja|false|1.5.5
+comicpolaris-ja|comicpolaris-ja|false|1.5.5
+namicomi-es-419|namicomi-es-419|false|1.5.5
 eighteenmanhua|eighteenmanhua|true|1.6.1
 creativecomic|creativecomic|false|1.5.5
 kanman|kanman|false|1.4.1

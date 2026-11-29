@@ -1,0 +1,474 @@
+{
+  "id": "com.comicpolaris.ja.koma",
+  "sourceId": "com.comicpolaris.ja.koma",
+  "name": "COMICポラリス",
+  "version": "0.1.0",
+  "language": "ja",
+  "homepage": "https://kirapo.jp/polaris",
+  "nsfw": false,
+  "contentRating": "safe",
+  "minAppVersion": "1.5.5",
+  "icon": "icon.png",
+  "localizedNames": {
+    "zh-Hans": "COMICポラリス",
+    "zh-Hant": "COMICポラリス",
+    "en": "COMICポラリス",
+    "ja": "COMICポラリス",
+    "ko": "COMICポラリス"
+  },
+  "localization": {
+    "version": 1,
+    "defaultLocale": "en",
+    "messages": {
+      "error.invalid_request": {
+        "zh-Hans": "请求参数无效。",
+        "zh-Hant": "請求參數無效。",
+        "en": "The request is invalid.",
+        "ja": "リクエストが正しくありません。",
+        "ko": "요청이 올바르지 않습니다."
+      },
+      "error.forbidden": {
+        "zh-Hans": "原站拒绝了请求，请检查原网页。",
+        "zh-Hant": "原站拒絕了請求，請檢查原網頁。",
+        "en": "The site refused this request. Check the original page.",
+        "ja": "サイトがリクエストを拒否しました。元のページをご確認ください。",
+        "ko": "사이트에서 요청을 거부했습니다. 원본 페이지를 확인해 주세요."
+      },
+      "error.not_found": {
+        "zh-Hans": "原站未提供此内容。",
+        "zh-Hant": "原站未提供此內容。",
+        "en": "This content was not found on the site.",
+        "ja": "サイトにこのコンテンツがありません。",
+        "ko": "사이트에서 콘텐츠를 찾을 수 없습니다."
+      },
+      "error.rate_limit": {
+        "zh-Hans": "请求过于频繁，请稍后重试。",
+        "zh-Hant": "請求過於頻繁，請稍後重試。",
+        "en": "Too many requests. Try again later.",
+        "ja": "リクエストが多すぎます。しばらくしてからお試しください。",
+        "ko": "요청이 너무 많습니다. 잠시 후 다시 시도해 주세요."
+      },
+      "error.network_error": {
+        "zh-Hans": "原站请求未完成，请稍后重试。",
+        "zh-Hant": "原站請求未完成，請稍後重試。",
+        "en": "The site request failed. Try again later.",
+        "ja": "サイトへの接続に失敗しました。しばらくしてからお試しください。",
+        "ko": "사이트에 연결하지 못했습니다. 잠시 후 다시 시도해 주세요."
+      },
+      "error.parse_error": {
+        "zh-Hans": "原站页面结构发生变化，暂时无法读取。",
+        "zh-Hant": "原站頁面結構發生變化，暫時無法讀取。",
+        "en": "The site layout has changed and cannot be read at present.",
+        "ja": "サイトの構造が変わったため、現在読み込めません。",
+        "ko": "사이트 구조가 변경되어 현재 읽을 수 없습니다."
+      },
+      "error.chapter_unavailable": {
+        "zh-Hans": "原站未提供本话图片。",
+        "zh-Hant": "原站未提供本話圖片。",
+        "en": "No images are available for this chapter.",
+        "ja": "この話の画像がありません。",
+        "ko": "이 회차의 이미지가 없습니다."
+      },
+      "error.chapter_locked": {
+        "zh-Hans": "原站暂未向匿名读者开放本话，请查看原网页。",
+        "zh-Hant": "原站暫未向匿名讀者開放本話，請查看原網頁。",
+        "en": "This chapter is not available to anonymous readers. Check the original page.",
+        "ja": "この話はログインせずに読めません。元のページをご確認ください。",
+        "ko": "이 회차는 비로그인 상태에서 읽을 수 없습니다. 원본 페이지를 확인해 주세요."
+      },
+      "error.auth_required": {
+        "zh-Hans": "请先在原站登录。",
+        "zh-Hant": "請先在原站登入。",
+        "en": "Sign in on the original site first.",
+        "ja": "先に元のサイトでログインしてください。",
+        "ko": "먼저 원본 사이트에 로그인해 주세요."
+      },
+      "error.cancelled": {
+        "zh-Hans": "请求已取消。",
+        "zh-Hant": "請求已取消。",
+        "en": "The request was cancelled.",
+        "ja": "リクエストをキャンセルしました。",
+        "ko": "요청이 취소되었습니다."
+      },
+      "error.result_too_large": {
+        "zh-Hans": "原站返回的内容过大，无法完整载入。",
+        "zh-Hant": "原站傳回的內容過大，無法完整載入。",
+        "en": "The site response is too large to load in full.",
+        "ja": "応答が大きすぎるため、全体を読み込めません。",
+        "ko": "사이트 응답이 너무 커서 전체를 불러올 수 없습니다."
+      },
+      "error.internal_error": {
+        "zh-Hans": "处理失败，请重试。",
+        "zh-Hant": "處理失敗，請重試。",
+        "en": "Processing failed. Please try again.",
+        "ja": "処理に失敗しました。もう一度お試しください。",
+        "ko": "처리하지 못했습니다. 다시 시도해 주세요."
+      },
+      "error.unsupported": {
+        "zh-Hans": "此书源不提供该功能。",
+        "zh-Hant": "此書源不提供該功能。",
+        "en": "This source does not provide this feature.",
+        "ja": "このソースでは利用できない機能です。",
+        "ko": "이 소스에서 제공하지 않는 기능입니다."
+      },
+      "error.unavailable": {
+        "zh-Hans": "暂时无法获取此内容。",
+        "zh-Hant": "暫時無法取得此內容。",
+        "en": "This content is temporarily unavailable.",
+        "ja": "現在このコンテンツを取得できません。",
+        "ko": "현재 이 콘텐츠를 불러올 수 없습니다."
+      },
+      "error.server_error": {
+        "zh-Hans": "暂时无法提供此内容。",
+        "zh-Hant": "暫時無法提供此內容。",
+        "en": "This content is unavailable.",
+        "ja": "このコンテンツは利用できません。",
+        "ko": "이 콘텐츠를 이용할 수 없습니다."
+      },
+      "error.http_error": {
+        "zh-Hans": "暂时无法提供此内容。",
+        "zh-Hant": "暫時無法提供此內容。",
+        "en": "This content is unavailable.",
+        "ja": "このコンテンツは利用できません。",
+        "ko": "이 콘텐츠를 이용할 수 없습니다."
+      },
+      "error.challenge_required": {
+        "zh-Hans": "暂时无法提供此内容。",
+        "zh-Hant": "暫時無法提供此內容。",
+        "en": "This content is unavailable.",
+        "ja": "このコンテンツは利用できません。",
+        "ko": "이 콘텐츠를 이용할 수 없습니다."
+      },
+      "error.client_error": {
+        "zh-Hans": "原站返回了无法读取的响应。",
+        "zh-Hant": "原站傳回了無法讀取的回應。",
+        "en": "The site returned a response that could not be read.",
+        "ja": "サイトから読み取れない応答が返されました。",
+        "ko": "사이트에서 읽을 수 없는 응답을 반환했습니다."
+      },
+      "error.host_feature_required": {
+        "zh-Hans": "宿主缺少此功能所需的运行时能力。",
+        "zh-Hant": "宿主缺少此功能所需的執行階段能力。",
+        "en": "The host does not support the runtime feature required here.",
+        "ja": "この操作に必要なランタイム機能に対応していません。",
+        "ko": "이 작업에 필요한 런타임 기능을 지원하지 않습니다."
+      },
+      "filter.all": {
+        "zh-Hans": "全部作品",
+        "zh-Hant": "全部作品",
+        "en": "All titles",
+        "ja": "すべての作品",
+        "ko": "전체 작품"
+      },
+      "sort.desc": {
+        "zh-Hans": "从新到旧",
+        "zh-Hant": "從新到舊",
+        "en": "Newest first",
+        "ja": "新しい順",
+        "ko": "최신순"
+      },
+      "sort.asc": {
+        "zh-Hans": "从旧到新",
+        "zh-Hant": "從舊到新",
+        "en": "Oldest first",
+        "ja": "古い順",
+        "ko": "오래된순"
+      },
+      "error.permission_denied": {
+        "zh-Hans": "本源仅提供原站公开的非成人漫画。",
+        "zh-Hant": "本源僅提供原站公開的非成人漫畫。",
+        "en": "This source only includes public, non-adult comics.",
+        "ja": "このソースでは一般向けの公開マンガのみを提供します。",
+        "ko": "이 소스는 공개된 비성인 만화만 제공합니다."
+      },
+      "source.author": {
+        "zh-Hans": "Koma 书源贡献者",
+        "zh-Hant": "Koma 書源貢獻者",
+        "en": "Koma source contributors",
+        "ja": "Koma ソース開発メンバー",
+        "ko": "Koma 소스 기여자"
+      },
+      "setting.chapter_order": {
+        "zh-Hans": "章节显示顺序",
+        "zh-Hant": "章節顯示順序",
+        "en": "Chapter order",
+        "ja": "エピソードの表示順",
+        "ko": "회차 표시 순서"
+      },
+      "source.name": {
+        "zh-Hans": "COMICポラリス",
+        "zh-Hant": "COMICポラリス",
+        "en": "COMICポラリス",
+        "ja": "COMICポラリス",
+        "ko": "COMICポラリス"
+      },
+      "source.description": {
+        "zh-Hans": "フレックスコミックス旗下 COMIC ポラリス，连载《同居人はひざ、時々、頭のうえ。》《おじさんはカワイイものがお好き。》等细腻日常漫画。本源仅收录「きらポ」门户中的ポラリス品牌及其公开章节，不含其他品牌。",
+        "zh-Hant": "フレックスコミックス旗下 COMIC ポラリス，連載《同居人はひざ、時々、頭のうえ。》《おじさんはカワイイものがお好き。》等細膩日常漫畫。本源僅收錄「きらポ」入口中的ポラリス品牌與公開章節，不含其他品牌。",
+        "en": "Flex Comix’s COMIC Polaris publishes character-driven manga including 同居人はひざ、時々、頭のうえ。 and おじさんはカワイイものがお好き。. This edition covers the Polaris label on Kiraboshi Portal and its public episodes, excluding the portal’s other labels.",
+        "ja": "フレックスコミックスの COMICポラリス。『同居人はひざ、時々、頭のうえ。』『おじさんはカワイイものがお好き。』などの作品を連載。本ソースは「きらポ」のポラリス作品と公開中のエピソードのみを収録し、他レーベルは含みません。",
+        "ko": "플렉스 코믹스의 COMIC Polaris에서 『同居人はひざ、時々、頭のうえ。』와 『おじさんはカワイイものがお好き。』 같은 섬세한 일상 만화를 만날 수 있습니다. 키라포 포털의 Polaris 작품과 공개 회차만 제공하며 다른 레이블은 포함하지 않습니다."
+      },
+      "listing.popular": {
+        "zh-Hans": "作品目录",
+        "zh-Hant": "作品目錄",
+        "en": "Catalogue",
+        "ja": "作品一覧",
+        "ko": "작품 목록"
+      },
+      "listing.latest": {
+        "zh-Hans": "近期更新",
+        "zh-Hant": "近期更新",
+        "en": "Recent updates",
+        "ja": "最近の更新",
+        "ko": "최근 업데이트"
+      },
+      "filter.genre": {
+        "zh-Hans": "生活主题",
+        "zh-Hant": "生活主題",
+        "en": "Topic",
+        "ja": "テーマ",
+        "ko": "주제"
+      },
+      "filter.period": {
+        "zh-Hans": "更新时间",
+        "zh-Hant": "更新時間",
+        "en": "Update window",
+        "ja": "更新期間",
+        "ko": "업데이트 기간"
+      },
+      "period.all": {
+        "zh-Hans": "不限时间",
+        "zh-Hant": "不限時間",
+        "en": "Any time",
+        "ja": "すべての期間",
+        "ko": "전체 기간"
+      },
+      "period.week": {
+        "zh-Hans": "近七天",
+        "zh-Hant": "近七天",
+        "en": "Last seven days",
+        "ja": "直近7日間",
+        "ko": "최근 7일"
+      },
+      "genre.diet": {
+        "zh-Hans": "减重与健康",
+        "zh-Hant": "減重與健康",
+        "en": "Diet and wellness",
+        "ja": "ダイエット",
+        "ko": "다이어트·건강"
+      },
+      "genre.otaku": {
+        "zh-Hans": "御宅文化",
+        "zh-Hant": "御宅文化",
+        "en": "Otaku culture",
+        "ja": "オタク",
+        "ko": "오타쿠 문화"
+      },
+      "genre.daily": {
+        "zh-Hans": "日常生活",
+        "zh-Hant": "日常生活",
+        "en": "Everyday life",
+        "ja": "日常",
+        "ko": "일상"
+      },
+      "genre.food": {
+        "zh-Hans": "美食",
+        "zh-Hant": "美食",
+        "en": "Food",
+        "ja": "グルメ",
+        "ko": "음식"
+      },
+      "genre.life": {
+        "zh-Hans": "生活方式",
+        "zh-Hant": "生活方式",
+        "en": "Ways of living",
+        "ja": "生き方",
+        "ko": "삶의 방식"
+      },
+      "genre.hobby": {
+        "zh-Hans": "兴趣与实用",
+        "zh-Hant": "興趣與實用",
+        "en": "Hobbies and practical tips",
+        "ja": "趣味・実用",
+        "ko": "취미·실용"
+      },
+      "genre.travel": {
+        "zh-Hans": "旅行",
+        "zh-Hant": "旅行",
+        "en": "Travel",
+        "ja": "旅行",
+        "ko": "여행"
+      },
+      "genre.award": {
+        "zh-Hans": "新人奖作品",
+        "zh-Hant": "新人獎作品",
+        "en": "Newcomer award works",
+        "ja": "新人賞",
+        "ko": "신인상 작품"
+      },
+      "genre.animal": {
+        "zh-Hans": "动物",
+        "zh-Hant": "動物",
+        "en": "Animals",
+        "ja": "動物",
+        "ko": "동물"
+      },
+      "genre.sns": {
+        "zh-Hans": "社交平台漫画",
+        "zh-Hant": "社群平台漫畫",
+        "en": "Social-media comics",
+        "ja": "SNS",
+        "ko": "소셜 미디어 만화"
+      },
+      "genre.parenting": {
+        "zh-Hans": "育儿",
+        "zh-Hant": "育兒",
+        "en": "Parenting",
+        "ja": "子育て",
+        "ko": "육아"
+      },
+      "genre.cat": {
+        "zh-Hans": "猫",
+        "zh-Hant": "貓",
+        "en": "Cats",
+        "ja": "猫",
+        "ko": "고양이"
+      },
+      "genre.tatiikanai": {
+        "zh-Hans": "《立ち行かないわたしたち》系列",
+        "zh-Hant": "《立ち行かないわたしたち》系列",
+        "en": "Tachiikanai Watashitachi series",
+        "ja": "シリーズ立ち行かないわたしたち",
+        "ko": "《立ち行かないわたしたち》 시리즈"
+      },
+      "genre.character": {
+        "zh-Hans": "角色漫画",
+        "zh-Hant": "角色漫畫",
+        "en": "Character comics",
+        "ja": "キャラもの",
+        "ko": "캐릭터 만화"
+      },
+      "genre.love": {
+        "zh-Hans": "恋爱故事",
+        "zh-Hant": "戀愛故事",
+        "en": "Romance",
+        "ja": "恋愛",
+        "ko": "연애"
+      },
+      "genre.comedy": {
+        "zh-Hans": "喜剧",
+        "zh-Hant": "喜劇",
+        "en": "Comedy",
+        "ja": "コメディ",
+        "ko": "코미디"
+      },
+      "filter.range": {
+        "zh-Hans": "收录范围",
+        "zh-Hant": "收錄範圍",
+        "en": "Catalogue scope",
+        "ja": "表示範囲",
+        "ko": "표시 범위"
+      },
+      "range.all": {
+        "zh-Hans": "完整目录",
+        "zh-Hant": "完整目錄",
+        "en": "Full catalogue",
+        "ja": "全作品",
+        "ko": "전체 목록"
+      },
+      "range.recent": {
+        "zh-Hans": "首页近期更新",
+        "zh-Hant": "首頁近期更新",
+        "en": "Recent homepage updates",
+        "ja": "トップページの最近の更新",
+        "ko": "홈페이지 최근 업데이트"
+      },
+      "filter.order": {
+        "zh-Hans": "目录排序",
+        "zh-Hant": "目錄排序",
+        "en": "Catalogue order",
+        "ja": "作品の並び順",
+        "ko": "작품 정렬"
+      },
+      "sort.site": {
+        "zh-Hans": "原站顺序",
+        "zh-Hant": "原站順序",
+        "en": "Site order",
+        "ja": "サイト順",
+        "ko": "사이트 순서"
+      },
+      "sort.title": {
+        "zh-Hans": "标题顺序",
+        "zh-Hant": "標題順序",
+        "en": "Title",
+        "ja": "タイトル順",
+        "ko": "제목순"
+      }
+    }
+  },
+  "presentation": {
+    "version": 1,
+    "texts": {
+      "name": {
+        "zh-Hans": "COMICポラリス",
+        "zh-Hant": "COMICポラリス",
+        "en": "COMICポラリス",
+        "ja": "COMICポラリス",
+        "ko": "COMICポラリス"
+      },
+      "description": {
+        "zh-Hans": "フレックスコミックス旗下 COMIC ポラリス，连载《同居人はひざ、時々、頭のうえ。》《おじさんはカワイイものがお好き。》等细腻日常漫画。本源仅收录「きらポ」门户中的ポラリス品牌及其公开章节，不含其他品牌。",
+        "zh-Hant": "フレックスコミックス旗下 COMIC ポラリス，連載《同居人はひざ、時々、頭のうえ。》《おじさんはカワイイものがお好き。》等細膩日常漫畫。本源僅收錄「きらポ」入口中的ポラリス品牌與公開章節，不含其他品牌。",
+        "en": "Flex Comix’s COMIC Polaris publishes character-driven manga including 同居人はひざ、時々、頭のうえ。 and おじさんはカワイイものがお好き。. This edition covers the Polaris label on Kiraboshi Portal and its public episodes, excluding the portal’s other labels.",
+        "ja": "フレックスコミックスの COMICポラリス。『同居人はひざ、時々、頭のうえ。』『おじさんはカワイイものがお好き。』などの作品を連載。本ソースは「きらポ」のポラリス作品と公開中のエピソードのみを収録し、他レーベルは含みません。",
+        "ko": "플렉스 코믹스의 COMIC Polaris에서 『同居人はひざ、時々、頭のうえ。』와 『おじさんはカワイイものがお好き。』 같은 섬세한 일상 만화를 만날 수 있습니다. 키라포 포털의 Polaris 작품과 공개 회차만 제공하며 다른 레이블은 포함하지 않습니다."
+      }
+    }
+  },
+  "useSearchForFilters": true,
+  "assetProvenance": {
+    "icon": {
+      "sourceUrl": "https://kirapo.jp/img/apple-touch-icon.png",
+      "originalFile": "assets/icon-original.png",
+      "originalDimensions": [
+        180,
+        180
+      ],
+      "originalSha256": "f87aac723c7e1d4111bb1d0da96e60f924d70f86ee4f7e5d6ee399c199534b29",
+      "processing": "官网原生 180×180 PNG 保持原尺寸，转存 RGBA PNG；未放大、重绘、加底板、阴影或圆角。 图标是新版「きらポ」官网 Apple Touch Icon，代表包含 COMICポラリス的官方门户；未冒充独立旧版品牌图标。",
+      "outputDimensions": [
+        180,
+        180
+      ],
+      "outputSha256": "a32a002ae258e216a5562e7b5b59b4f03d662a439ae247e827f1d4ca2774c2d0"
+    }
+  },
+  "requestLimits": [
+    {
+      "group": "comicpolaris-ja-site",
+      "hosts": [
+        "kirapo.jp"
+      ],
+      "permits": 1,
+      "periodMs": 350
+    }
+  ],
+  "identity": {
+    "mihon": {
+      "sourceIds": [
+        "7760875295931980663"
+      ],
+      "work": {
+        "pathPrefix": "/polaris/titles/",
+        "idPrefix": "polaris:"
+      }
+    }
+  },
+  "requiredImageDecodes": [
+    "wasm_image_v1"
+  ],
+  "wasmBuild": {
+    "imageProcessorCrate": "koma_polaris_ptimg_processor"
+  }
+}

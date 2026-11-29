@@ -25,6 +25,9 @@
 | <img src="mangashinchan-ja/icon.png" width="24" alt=""> | mangashinchan-ja | 漫画蜡笔小新（官方） | 双叶社官方《蜡笔小新》漫画平台，按日更新公开免费话（含 SpeedBinb 拼图还原）。 |
 | <img src="comicessay-ja/icon.png" width="24" alt=""> | comicessay-ja | Comic Essay 剧场 | KADOKAWA 官方生活题材网络漫画平台，支持多分类、更新窗口与公开阅读。 |
 | <img src="namicomi-hu/icon.png" width="24" alt=""> | namicomi-hu | NamiComi（匈牙利语） | NamiComi 匈牙利语全年龄漫画分区，支持状态筛选与公开章节。 |
+| <img src="comicnettai-ja/icon.png" width="24" alt=""> | comicnettai-ja | COMIC熱帯 | 光文社官方网络漫画平台，公开漫画与精选连载（支持 Publus 拼图还原）。 |
+| <img src="comicpolaris-ja/icon.png" width="24" alt=""> | comicpolaris-ja | COMICポラリス | Flex Comix 官方漫画平台，保留品牌内公开免费话（支持 ptimg 拼图还原）。 |
+| <img src="namicomi-es-419/icon.png" width="24" alt=""> | namicomi-es-419 | NamiComi（拉美西班牙语） | NamiComi 拉美西语全年龄漫画分区，支持状态筛选与公开章节。 |
 | <img src="bh3/icon.png" width="24" alt=""> | bh3 | 崩坏3 IP站 | 《崩坏3》IP站的官方漫画，按独立故事篇章收录。 |
 | <img src="fgo-zh/icon.png" width="24" alt=""> | fgo-zh | 从漫画了解！Fate/Grand Order | 仅收录第一系列 |
 | <img src="huanta-zh/icon.webp" width="24" alt=""> | huanta-zh | 幻塔官方中文漫画 | 每篇保留完整原图，评级未确认 |

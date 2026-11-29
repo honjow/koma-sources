@@ -1,0 +1,16 @@
+[package]
+name = "koma_namicomi_es_419_source"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+crate-type = ["cdylib"]
+# The no_std WASM entry uses the SDK panic handler; native regression tests
+# exercise the production projection module through tests/projection.rs.
+test = false
+
+[dependencies]
+koma_source_sdk = { path = "../../sdk" }
+dlmalloc = { version = "0.2", features = ["global"] }
+serde_json = { version = "1", default-features = false, features = ["alloc"] }
+url = { version = "2", default-features = false }

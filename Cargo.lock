@@ -1597,7 +1597,29 @@ dependencies = [
 ]
 
 [[package]]
+name = "koma_comicnettai_ja_source"
+version = "0.1.0"
+dependencies = [
+ "base64 0.22.1",
+ "dlmalloc",
+ "koma_source_sdk",
+ "serde_json",
+ "url",
+]
+
+[[package]]
 name = "koma_comicogyaaa_ja_source"
+version = "0.1.0"
+dependencies = [
+ "base64 0.22.1",
+ "dlmalloc",
+ "koma_source_sdk",
+ "serde_json",
+ "url",
+]
+
+[[package]]
+name = "koma_comicpolaris_ja_source"
 version = "0.1.0"
 dependencies = [
  "base64 0.22.1",
@@ -2838,6 +2860,16 @@ dependencies = [
 ]
 
 [[package]]
+name = "koma_namicomi_es_419_source"
+version = "0.1.0"
+dependencies = [
+ "dlmalloc",
+ "koma_source_sdk",
+ "serde_json",
+ "url",
+]
+
+[[package]]
 name = "koma_namicomi_es_source"
 version = "0.1.0"
 dependencies = [
@@ -3068,6 +3100,14 @@ dependencies = [
  "koma_source_sdk",
  "serde_json",
  "url",
+]
+
+[[package]]
+name = "koma_polaris_ptimg_processor"
+version = "0.1.0"
+dependencies = [
+ "dlmalloc",
+ "serde_json",
 ]
 
 [[package]]
