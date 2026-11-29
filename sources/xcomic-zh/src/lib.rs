@@ -26,7 +26,7 @@ use koma_source_sdk::{
 const SOURCE_INFO: SourceInfo = SourceInfo {
     id: "com.xcomic.zh.koma",
     name: "XCOMIC",
-    version: "0.1.18",
+    version: env!("CARGO_PKG_VERSION"),
     api_version: "0.2",
     language: "zh",
     author: "Koma",
@@ -1170,11 +1170,13 @@ fn emit_manga(
             let scaled = (value * 10.0 + 0.5) as i32;
             let int_str = (scaled / 10).to_string();
             let sb = scratch_b();
-            let mut n = 0;
+            let prefix = "★ ".as_bytes();
+            sb[..prefix.len()].copy_from_slice(prefix);
+            let mut n = prefix.len();
             for &c in int_str.as_bytes() { sb[n] = c; n += 1; }
             sb[n] = b'.'; n += 1;
             sb[n] = b'0' + (scaled % 10) as u8; n += 1;
-            entries[count] = koma_source_sdk::list_info::ListInfo::Text { text: &sb[..n], label: Some(b"\xe8\xaf\x84\xe5\x88\x86") };
+            entries[count] = koma_source_sdk::list_info::ListInfo::Text { text: &sb[..n], label: None };
             count += 1;
         }
         if let Some((raw, _)) = numeric(member(title, b"total_reviews")?).ok().flatten() {

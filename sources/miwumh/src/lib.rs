@@ -297,7 +297,7 @@ fn catalogue_list_info(card: &Node) -> Vec<Value> {
     }
     if let Some(score) = card_text(card, ".total_votes, .mkjp-sr__rating, .mkjp-rk__rating") {
         if score.parse::<f32>().is_ok_and(|value| value.is_finite() && value > 0.0) {
-            info.push(json!({"type":"text","label":"评分","text":score}));
+            info.push(json!({"type":"text","text":format!("★ {score}")}));
         }
     }
     let status = card_text(card, ".mkjp-sr__status");

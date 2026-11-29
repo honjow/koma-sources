@@ -2747,7 +2747,7 @@ dependencies = [
 
 [[package]]
 name = "koma_miwumh_source"
-version = "0.1.7"
+version = "0.1.8"
 dependencies = [
  "dlmalloc",
  "koma_source_sdk",
@@ -3432,7 +3432,7 @@ dependencies = [
 
 [[package]]
 name = "koma_xcomic_zh_hant_source"
-version = "0.1.20"
+version = "0.1.21"
 dependencies = [
  "dlmalloc",
  "koma_source_sdk",
@@ -3442,7 +3442,7 @@ dependencies = [
 
 [[package]]
 name = "koma_xcomic_zh_source"
-version = "0.1.18"
+version = "0.1.19"
 dependencies = [
  "dlmalloc",
  "koma_source_sdk",
