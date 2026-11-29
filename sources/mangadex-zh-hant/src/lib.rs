@@ -763,33 +763,7 @@ fn card(b: &mut [u8], n: &mut usize, v: &[u8], expected: Option<&[u8]>, quality:
         }
     }
     bytes(b, n, b"]")?;
-    // Optional list card summary: the author name is embedded in the
-    // relationship and shown only when the host negotiates the list-info
-    // feature. The API carries JSON escapes; decode them before the
-    // list-info encoder re-escapes. Legacy output stays byte-identical.
-    if let Some(name_raw) = first_author_name(v)? {
-        if let Ok(name) = koma_source_sdk::plain_text::decode_json_content(name_raw, scratch_b()) {
-            let _ = koma_source_sdk::list_info::append(
-                b, n, req,
-                &[koma_source_sdk::list_info::ListInfo::Text { text: name, label: Some(b"\xe4\xbd\x9c\xe8\x80\x85") }],
-            );
-        }
-    }
     bytes(b, n, b"}")
-}
-// First author relationship name (JSON-escaped bytes, quotes stripped), if any.
-fn first_author_name(v: &[u8]) -> Result<Option<&[u8]>, E> {
-    let mut rels = Array::new(required(v, b"relationships")?)?;
-    while let Some(rel) = rels.next()? {
-        if text(rel, b"type")? == b"author" {
-            if let Some(attrs) = member(rel, b"attributes")? {
-                if let Some(name) = member(attrs, b"name")? {
-                    return Ok(Some(quoted(name)?));
-                }
-            }
-        }
-    }
-    Ok(None)
 }
 // The author is only requested from the API when the host negotiates the
 // list-info feature, so un-negotiated listings keep their original empty

@@ -293,7 +293,7 @@ fn catalogue_list_info(card: &Node) -> Vec<Value> {
         card,
         "a.btn-link[href*='/manhwa/'], .list-chapter .chapter a, .mkjp-sr__latest a",
     ) {
-        info.push(json!({"type":"text","label":"最新","text":chapter}));
+        info.push(json!({"type":"text","text":format!("▤ {chapter}")}));
     }
     if let Some(score) = card_text(card, ".total_votes, .mkjp-sr__rating, .mkjp-rk__rating") {
         if score.parse::<f32>().is_ok_and(|value| value.is_finite() && value > 0.0) {

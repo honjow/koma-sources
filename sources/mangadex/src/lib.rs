@@ -210,6 +210,64 @@ fn append_api_string(dst: &mut [u8], cursor: &mut usize, raw: &[u8]) -> bool {
     write_bytes(dst, cursor, raw)
 }
 
+fn include_list_info(req: &[u8]) -> bool {
+    koma_source_sdk::source_protocol::feature(req, koma_source_sdk::list_info::HOST_FEATURE)
+}
+
+// Use the host's normal fallback so the author does not hide status or tags.
+// Legacy hosts keep their original authors/status fields and request shape.
+fn append_catalogue_metadata(
+    out: &mut [u8],
+    n: &mut usize,
+    obj: &[u8],
+    status: &[u8],
+    req: &[u8],
+) -> bool {
+    let enhanced = include_list_info(req);
+    if !write_bytes(out, n, br#""},"authors":["#) {
+        return false;
+    }
+    if enhanced {
+        if let Some(author) = relationship_string(obj, b"author", b"name") {
+            if !(write_bytes(out, n, b"\"") && append_api_string(out, n, author)
+                && write_bytes(out, n, b"\""))
+            {
+                return false;
+            }
+        }
+    }
+    if !(write_bytes(out, n, br#"],"status":""#) && append_api_string(out, n, status)
+        && write_bytes(out, n, br#"","contentRating":"unknown","sourceTags":["mangadex"]"#))
+    {
+        return false;
+    }
+    if enhanced {
+        return write_bytes(out, n, b",\"tags\":[")
+            && append_api_tags(out, n, api_attributes(obj))
+            && write_bytes(out, n, b"]");
+    }
+    true
+}
+
+fn append_api_tags(out: &mut [u8], n: &mut usize, attributes: &[u8]) -> bool {
+    if let Some(mut tags) = api_array(attributes, b"tags") {
+        let mut count = 0;
+        while let Some(tag) = tags.next_object() {
+            let Some(name) = json_object_member(api_attributes(tag), b"name")
+                .and_then(|value| api_string(value, b"en"))
+            else { continue };
+            if (count > 0 && !write_bytes(out, n, b","))
+                || !(write_bytes(out, n, b"\"") && append_api_string(out, n, name)
+                    && write_bytes(out, n, b"\""))
+            {
+                return false;
+            }
+            count += 1;
+        }
+    }
+    true
+}
+
 fn fetch_json(url_bytes: &[u8]) -> Result<&'static [u8], FetchError> {
     fetch_json_into(url_bytes, json_buf())
 }
@@ -441,24 +499,8 @@ fn run_search(req: &[u8]) -> u32 {
         } else {
             if !write_bytes(payload, &mut c, b"none.jpg") { return write_error("search", "internal_error", "overflow"); }
         }
-        let ok2 = write_bytes(payload, &mut c, br#""},"authors":[],"status":""#)
-            && append_api_string(payload, &mut c, status)
-            && write_bytes(payload, &mut c, br#"","contentRating":"unknown","sourceTags":["mangadex"]"#);
-        if !ok2 { return write_error("search", "internal_error", "overflow"); }
-        // Optional list card summary: the author name is embedded in the
-        // relationship, so it is shown only when the host negotiates the
-        // list-info feature. Legacy (un-negotiated) output stays byte-identical.
-        // The API carries JSON escapes (e.g. \uXXXX for non-ASCII); decode them
-        // before handing plain text to the list-info encoder, which re-escapes.
-        if let Some(author_raw) = relationship_string(obj, b"author", b"name") {
-            if let Ok(author) = decode_json_content(author_raw, scratch_b()) {
-                let _ = koma_source_sdk::list_info::append(
-                    payload,
-                    &mut c,
-                    req,
-                    &[koma_source_sdk::list_info::ListInfo::Text { text: author, label: Some(b"\xe4\xbd\x9c\xe8\x80\x85") }],
-                );
-            }
+        if !append_catalogue_metadata(payload, &mut c, obj, status, req) {
+            return write_error("search", "internal_error", "overflow");
         }
         if !write_bytes(payload, &mut c, b"}") { return write_error("search", "internal_error", "overflow"); }
         written += 1;
@@ -586,21 +628,8 @@ fn run_get_manga(req: &[u8]) -> u32 {
         && append_api_string(payload, &mut c, content_rating)
         && write_bytes(payload, &mut c, br#"","language":"en","tags":["#);
     if !ok4 { return write_error("get_manga", "internal_error", "overflow"); }
-    // Extract tag names from tags array
-    if let Some(mut tag_iter) = api_array(attributes, b"tags") {
-        let mut tag_count = 0usize;
-        while let Some(tag_obj) = tag_iter.next_object() {
-            if let Some(name) = json_object_member(api_attributes(tag_obj), b"name").and_then(|name| api_string(name, b"en")) {
-                if tag_count > 0 {
-                    if !write_bytes(payload, &mut c, b",") { return write_error("get_manga", "internal_error", "overflow"); }
-                }
-                let ok_string = write_bytes(payload, &mut c, b"\"")
-                    && append_api_string(payload, &mut c, name)
-                    && write_bytes(payload, &mut c, b"\"");
-        if !ok_string { return write_error("get_manga", "internal_error", "overflow"); }
-                tag_count += 1;
-            }
-        }
+    if !append_api_tags(payload, &mut c, attributes) {
+        return write_error("get_manga", "internal_error", "overflow");
     }
     if !write_bytes(payload, &mut c, br#"],"links":[{"kind":"source","url":"https://mangadex.org/title/"#) {
         return write_error("get_manga", "internal_error", "overflow");
@@ -1438,22 +1467,8 @@ fn run_get_manga_list(req: &[u8]) -> u32 {
         } else {
             if !write_bytes(payload, &mut c, b"none.jpg") { return write_error("get_manga_list", "internal_error", "overflow"); }
         }
-        let ok2 = write_bytes(payload, &mut c, br#""},"authors":[],"status":""#)
-            && append_api_string(payload, &mut c, st)
-            && write_bytes(payload, &mut c, br#"","contentRating":"unknown","sourceTags":["mangadex"]"#);
-        if !ok2 { return write_error("get_manga_list", "internal_error", "overflow"); }
-        // Optional list card summary: author name from the relationship, shown
-        // only when the host negotiates the list-info feature. The API carries
-        // JSON escapes; decode them before the list-info encoder re-escapes.
-        if let Some(author_raw) = relationship_string(obj, b"author", b"name") {
-            if let Ok(author) = decode_json_content(author_raw, scratch_b()) {
-                let _ = koma_source_sdk::list_info::append(
-                    payload,
-                    &mut c,
-                    req,
-                    &[koma_source_sdk::list_info::ListInfo::Text { text: author, label: Some(b"\xe4\xbd\x9c\xe8\x80\x85") }],
-                );
-            }
+        if !append_catalogue_metadata(payload, &mut c, obj, st, req) {
+            return write_error("get_manga_list", "internal_error", "overflow");
         }
         if !write_bytes(payload, &mut c, b"}") { return write_error("get_manga_list", "internal_error", "overflow"); }
         written += 1;

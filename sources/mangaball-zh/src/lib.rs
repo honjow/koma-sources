@@ -767,7 +767,7 @@ fn string_array(o: &[u8], key: &[u8], b: &mut [u8], n: &mut usize) -> Result<(),
     }
     bytes(b, n, b"]")
 }
-fn emit_manga(o: &[u8], b: &mut [u8], n: &mut usize, detail: bool) -> Result<(), &'static str> {
+fn emit_manga(o: &[u8], b: &mut [u8], n: &mut usize, detail: bool, list_request: Option<&[u8]>) -> Result<(), &'static str> {
     let mut ib = [0; 32];
     let id = text(o, b"id", &mut ib)?;
     if !id_valid(id) {
@@ -841,6 +841,37 @@ fn emit_manga(o: &[u8], b: &mut [u8], n: &mut usize, detail: bool) -> Result<(),
         )?;
         bytes(b, n, id)?;
         bytes(b, n, b"\"}]")?;
+    } else if list_request.is_some_and(|req| host_feature(req, koma_source_sdk::list_info::HOST_FEATURE)) {
+        // The directory already includes the full rating, authors, status and tags.
+        // Publish them through the normal card fields to keep their localization.
+        if let Some(ratings) = json_object_member(o, b"ratings") {
+            if uint(ratings, b"total_rating").is_ok_and(|count| count > 0) {
+                if let Some(score) = json_object_member(ratings, b"rating_average") {
+                    let score = score.trim_ascii();
+                    let valid = core::str::from_utf8(score).ok().and_then(|s| s.parse::<f64>().ok())
+                        .is_some_and(|value| value.is_finite() && value > 0.0);
+                    if valid && score.len() <= 32 {
+                        bytes(b, n, b",\"subtitle\":\"")?;
+                        bytes(b, n, "★ ".as_bytes())?;
+                        bytes(b, n, score)?;
+                        bytes(b, n, b"\"")?;
+                    }
+                }
+            }
+        }
+        for (provider_field, card_field) in [
+            (b"author".as_slice(), b",\"authors\":".as_slice()),
+            (b"tags".as_slice(), b",\"tags\":".as_slice()),
+        ] {
+            let start = *n;
+            if bytes(b, n, card_field).and_then(|_| string_array(o, provider_field, b, n)).is_err() {
+                *n = start;
+            }
+        }
+        if let Some(status @ (b"ongoing" | b"completed" | b"hiatus" | b"cancelled")) = string(o, b"status") {
+            bytes(b, n, b",\"status\":")?;
+            q(b, n, status)?;
+        }
     }
     bytes(b, n, b"}")
 }
@@ -928,7 +959,7 @@ fn list(r: &[u8], search: bool) -> Result<usize, &'static str> {
         if i > 0 {
             bytes(b, &mut n, b",")?;
         }
-        emit_manga(o, b, &mut n, false)?;
+        emit_manga(o, b, &mut n, false, Some(r))?;
     }
     bytes(b, &mut n, b"],\"page\":{\"hasMore\":")?;
     bytes(b, &mut n, if p < total { b"true" } else { b"false" })?;
@@ -959,7 +990,7 @@ fn detail(r: &[u8]) -> Result<usize, &'static str> {
     let b = payload_buf();
     let mut n = 0;
     bytes(b, &mut n, b"{\"manga\":")?;
-    emit_manga(o, b, &mut n, true)?;
+    emit_manga(o, b, &mut n, true, None)?;
     bytes(b, &mut n, b"}")?;
     Ok(n)
 }

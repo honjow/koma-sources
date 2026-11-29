@@ -1182,8 +1182,10 @@ fn emit_manga(
             entries[count] = koma_source_sdk::list_info::ListInfo::Text { text: &sb[..n], label: None };
             count += 1;
         }
+        let reviews;
         if let Some((raw, _)) = numeric(member(title, b"total_reviews")?).ok().flatten() {
-            entries[count] = koma_source_sdk::list_info::ListInfo::Text { text: raw, label: Some(b"\xe8\xaf\x84\xe4\xbb\xb7") };
+            reviews = alloc::format!("✎ {}", core::str::from_utf8(raw).map_err(|_| "invalid review count")?);
+            entries[count] = koma_source_sdk::list_info::ListInfo::Text { text: reviews.as_bytes(), label: None };
             count += 1;
         }
         if count > 0 {

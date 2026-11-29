@@ -1007,9 +1007,18 @@ fn book(p: &mut [u8], c: &mut usize, i: usize, detail: bool, list_request: Optio
     // author's existing fallback when adding the publication date and division.
     if let Some(request) = list_request {
         use koma_source_sdk::list_info::{self, ListInfo};
+        let date = unsafe { &DATES[i][..DATE_LEN[i]] }.trim_ascii();
+        let prefix = "◷ ".as_bytes();
+        let mut date_summary = [0u8; 512];
+        let mut date_len = 0;
+        if !date.is_empty() && date.len() <= date_summary.len() - prefix.len() {
+            date_summary[..prefix.len()].copy_from_slice(prefix);
+            date_len = prefix.len() + date.len();
+            date_summary[prefix.len()..date_len].copy_from_slice(date);
+        }
         let fields: [(&[u8], Option<&[u8]>); 3] = [
             (unsafe { &AUTHORS[i][..AL[i]] }, None),
-            (unsafe { &DATES[i][..DATE_LEN[i]] }, Some("刊登日期".as_bytes())),
+            (&date_summary[..date_len], None),
             (unsafe { &DIVISIONS[i][..DL[i]] }, Some("學校／組別".as_bytes())),
         ];
         let mut entries = [ListInfo::Text { text: b"", label: None }; 3];

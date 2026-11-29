@@ -137,7 +137,7 @@ fn utc_timestamp(seconds: i64) -> Option<String> {
     ))
 }
 
-fn card(row: &Value, chosen: usize, req: &[u8]) -> Result<Value> {
+fn card(row: &Value, chosen: usize, req: &[u8], in_catalogue: bool) -> Result<Value> {
     let id = row["id"].as_u64().ok_or("parse_error")?.to_string();
     let title = row["title"].as_str().ok_or("parse_error")?;
     let mut card = json!({"id":id,"title":title,"language":"zh-Hans",
@@ -171,12 +171,26 @@ fn card(row: &Value, chosen: usize, req: &[u8]) -> Result<Value> {
         || summary.to_string(),
         |date| format!("更新时间：{date}\n\n{summary}")
     ));
-    // Optional list summary: the listing row already carries the update time.
-    // Only surface it when the host negotiates the feature; otherwise the item
-    // bytes stay unchanged.
+    // Daily updates carry the chapter's publication time in mopen_time.
+    // Use the subtitle slot so the existing authors, status and tags stay visible.
     if koma_source_sdk::source_protocol::feature(req, koma_source_sdk::list_info::HOST_FEATURE) {
-        if let Some(date) = &date {
-            card["listInfo"] = json!([{"type":"text","label":"更新","text":date}]);
+        if !in_catalogue {
+            if let Some(date) = &date {
+                card["listInfo"] = json!([{"type":"text","label":"更新","text":date}]);
+            }
+            return Ok(card);
+        }
+        let chapter = row["last_chapter_title"].as_str().map(str::trim).filter(|value| !value.is_empty());
+        let update = date.as_deref().or_else(|| row["mopen_time"].as_str())
+            .map(str::trim).filter(|value| !value.is_empty());
+        let subtitle = match (chapter, update) {
+            (Some(chapter), Some(update)) => format!("▤ {chapter} · ◷ {update}"),
+            (Some(chapter), None) => format!("▤ {chapter}"),
+            (None, Some(update)) => format!("◷ {update}"),
+            (None, None) => String::new(),
+        };
+        if !subtitle.is_empty() && subtitle.len() <= 512 {
+            card["subtitle"] = json!(subtitle);
         }
     }
     Ok(card)
@@ -269,7 +283,7 @@ fn list(input: &Value, request: &[u8], search: bool) -> Result<Value> {
     };
     let items = rows
         .iter()
-        .map(|row| card(row, chosen, request))
+        .map(|row| card(row, chosen, request, true))
         .collect::<Result<Vec<_>>>()?;
     Ok(port::items(
         items,
@@ -299,7 +313,7 @@ fn details(input: &Value, request: &[u8]) -> Result<Value> {
         .iter()
         .find(|row| row["id"].as_u64() == id.parse::<u64>().ok())
         .ok_or("not_found")?;
-    Ok(json!({"manga":card(manga,chosen,request)?}))
+    Ok(json!({"manga":card(manga,chosen,request,false)?}))
 }
 
 fn run_get_chapters(request: &[u8]) -> ChapterResult<'static, &'static str> {

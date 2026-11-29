@@ -274,13 +274,6 @@
         "en": "Chapter",
         "ja": "単話",
         "ko": "단일 회차"
-      },
-      "list.update": {
-        "zh-Hans": "最近章节",
-        "zh-Hant": "最近章節",
-        "en": "Latest chapter",
-        "ja": "最新話",
-        "ko": "최신 회차"
       }
     }
   }

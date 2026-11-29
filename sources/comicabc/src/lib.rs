@@ -16,7 +16,7 @@ const BASE: &[u8] = b"https://www.8comic.com";
 const READER: &[u8] = b"https://articles.onemoreplace.tw";
 const UA:&[u8]=b"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36";
 const MOBILE_UA: &[u8] = UA;
-const SOURCE_INFO:SourceInfo=SourceInfo{id:"com.comicabc.koma",name:"無限動漫",version:"0.1.16",api_version:"0.2",language:"zh",author:"Koma",description:"無限動漫（8comic）的连载漫画栏目。本源只收录漫画，动画内容不在范围内。",content_rating:"safe"};
+const SOURCE_INFO:SourceInfo=SourceInfo{id:"com.comicabc.koma",name:"無限動漫",version:env!("CARGO_PKG_VERSION"),api_version:"0.2",language:"zh",author:"Koma",description:"無限動漫（8comic）的连载漫画栏目。本源只收录漫画，动画内容不在范围内。",content_rating:"safe"};
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {
     search: true,
     manga_detail: true,
@@ -453,7 +453,7 @@ fn list(r: &[u8], op: &str) -> u32 {
     // The site uses article cards in listings and linked cards in search.
     let modern_root = b"main.comic-updates[data-update-version='1']";
     let modern_selector: &[u8] = if query.is_empty() {
-        b"main.comic-updates article.cu-card a.cu-cover"
+        b"main.comic-updates article.cu-card"
     } else {
         b"main.comic-search-results a.cu-card"
     };
@@ -489,8 +489,16 @@ fn list(r: &[u8], op: &str) -> u32 {
     if !write_bytes(out, &mut n, br#"{"items":["#) {
         return source_error(op, "internal_error", "overflow");
     }
+    let mut written = 0usize;
     for i in 0..nodes.len {
-        let node = nodes.at(i);
+        let card = nodes.at(i);
+        let cover_node = if modern && query.is_empty() {
+            let Ok(anchor) = html_select(card, b"a.cu-cover") else { continue };
+            Some(Doc(anchor))
+        } else {
+            None
+        };
+        let node = cover_node.as_ref().map_or(card, |anchor| anchor.0);
         let mut h = [0; 512];
         let mut t = [0; 4096];
         let mut c = [0; 4096];
@@ -520,7 +528,7 @@ fn list(r: &[u8], op: &str) -> u32 {
             Some(x) => x,
             None => return source_error(op, "parse_error", "unsupported cover"),
         };
-        if i > 0 && !write_bytes(out, &mut n, b",") {
+        if written > 0 && !write_bytes(out, &mut n, b",") {
             return source_error(op, "internal_error", "overflow");
         }
         if !(write_bytes(out, &mut n, br#"{"id":"comicabc:manga:"#)
@@ -532,11 +540,43 @@ fn list(r: &[u8], op: &str) -> u32 {
             && write_bytes(
                 out,
                 &mut n,
-                br#"},"authors":[],"status":"unknown","contentRating":"safe"}"#,
+                br#"},"authors":[],"status":"unknown","contentRating":"safe""#,
             ))
         {
             return source_error(op, "internal_error", "overflow");
         }
+        if koma_source_sdk::source_protocol::feature(r, koma_source_sdk::list_info::HOST_FEATURE) {
+            use koma_source_sdk::list_info::{self, ListInfo};
+            let mut buffers = [[0u8; 512]; 2];
+            let fields: [(&[u8], &[u8]); 2] = [
+                (b".cu-range, .cat2_list_epsstatus .badge", "▤ ".as_bytes()),
+                (b".cu-info time, .cat2_list_date", "◷ ".as_bytes()),
+            ];
+            let mut entries = [ListInfo::Text { text: b"", label: None }; 2];
+            let mut count = 0;
+            let mut raw = [0u8; 512];
+            for (buffer, (selector, prefix)) in buffers.iter_mut().zip(fields) {
+                if let Some(text) = child_text(card, selector, &mut raw)
+                    .filter(|text| !text.is_empty() && text.len() <= 512 - prefix.len())
+                {
+                    let length = prefix.len() + text.len();
+                    buffer[..prefix.len()].copy_from_slice(prefix);
+                    buffer[prefix.len()..length].copy_from_slice(text);
+                    entries[count] = ListInfo::Text { text: &buffer[..length], label: None };
+                    count += 1;
+                }
+            }
+            if count > 0 {
+                let _ = list_info::append(out, &mut n, r, &entries[..count]);
+            }
+        }
+        if !write_bytes(out, &mut n, b"}") {
+            return source_error(op, "internal_error", "overflow");
+        }
+        written += 1;
+    }
+    if written == 0 && query.is_empty() {
+        return source_error(op, "parse_error", "missing public catalogue");
     }
     let more = has(d.0, b"div.pager a span.mdi-skip-next");
     if !tail(out, &mut n, more, page) {

@@ -135,7 +135,7 @@ fn card(node: &Node, req: &[u8]) -> Result<Value> {
         if let Some(ch) = node.one("p.chapter > a") {
             if let Ok(t) = ch.text() {
                 if !t.is_empty() {
-                    row["listInfo"] = json!([{"type":"text","label":"最新","text":t}]);
+                    row["listInfo"] = json!([{"type":"text","text":format!("▤ {t}")}]);
                 }
             }
         }

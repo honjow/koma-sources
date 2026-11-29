@@ -1338,7 +1338,7 @@ dependencies = [
 
 [[package]]
 name = "koma_boylove_source"
-version = "0.1.2"
+version = "0.1.3"
 dependencies = [
  "dlmalloc",
  "koma_source_sdk",
@@ -1389,7 +1389,7 @@ dependencies = [
 
 [[package]]
 name = "koma_comicabc_source"
-version = "0.1.16"
+version = "0.1.17"
 dependencies = [
  "koma_source_sdk",
 ]
@@ -1766,7 +1766,7 @@ dependencies = [
 
 [[package]]
 name = "koma_dynasty_en_source"
-version = "0.1.1"
+version = "0.1.2"
 dependencies = [
  "dlmalloc",
  "koma_source_sdk",
@@ -2061,7 +2061,7 @@ dependencies = [
 
 [[package]]
 name = "koma_hanabimanga_source"
-version = "0.1.1"
+version = "0.1.2"
 dependencies = [
  "dlmalloc",
  "koma_source_sdk",
@@ -2143,7 +2143,7 @@ dependencies = [
 
 [[package]]
 name = "koma_hikarinagi_source"
-version = "0.1.2"
+version = "0.1.3"
 dependencies = [
  "aes",
  "base64 0.22.1",
@@ -2281,7 +2281,7 @@ dependencies = [
 
 [[package]]
 name = "koma_jisumanhua_source"
-version = "0.1.3"
+version = "0.1.4"
 dependencies = [
  "dlmalloc",
  "koma_source_sdk",
@@ -2491,7 +2491,7 @@ dependencies = [
 
 [[package]]
 name = "koma_mangaball_zh_source"
-version = "0.1.11"
+version = "0.1.12"
 dependencies = [
  "dlmalloc",
  "koma_source_sdk",
@@ -2516,21 +2516,21 @@ dependencies = [
 
 [[package]]
 name = "koma_mangadex_source"
-version = "0.1.31"
+version = "0.1.32"
 dependencies = [
  "koma_source_sdk",
 ]
 
 [[package]]
 name = "koma_mangadex_zh_hans_source"
-version = "0.1.18"
+version = "0.1.19"
 dependencies = [
  "koma_source_sdk",
 ]
 
 [[package]]
 name = "koma_mangadex_zh_hant_source"
-version = "0.1.18"
+version = "0.1.19"
 dependencies = [
  "koma_source_sdk",
 ]
@@ -2747,7 +2747,7 @@ dependencies = [
 
 [[package]]
 name = "koma_miwumh_source"
-version = "0.1.8"
+version = "0.1.9"
 dependencies = [
  "dlmalloc",
  "koma_source_sdk",
@@ -3114,7 +3114,7 @@ dependencies = [
 
 [[package]]
 name = "koma_scitechvista_zh_hant_source"
-version = "0.1.4"
+version = "0.1.5"
 dependencies = [
  "koma_source_sdk",
 ]
@@ -3432,7 +3432,7 @@ dependencies = [
 
 [[package]]
 name = "koma_xcomic_zh_hant_source"
-version = "0.1.21"
+version = "0.1.22"
 dependencies = [
  "dlmalloc",
  "koma_source_sdk",
@@ -3442,7 +3442,7 @@ dependencies = [
 
 [[package]]
 name = "koma_xcomic_zh_source"
-version = "0.1.19"
+version = "0.1.20"
 dependencies = [
  "dlmalloc",
  "koma_source_sdk",

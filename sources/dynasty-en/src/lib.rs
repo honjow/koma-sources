@@ -251,7 +251,6 @@ fn set_summary(
     card["authors"] = json!(authors);
     card["tags"] = json!(tags);
     if source_protocol::feature(request, b"source_manga_list_info_v1") {
-        let label = Labels::new(METADATA, request)?.text("list.update", "Latest chapter")?;
         let display_tags: Vec<_> = tags
             .iter()
             .copied()
@@ -259,8 +258,8 @@ fn set_summary(
             .take(8)
             .collect();
         let mut info = Vec::new();
-        if !update.trim().is_empty() && update.len() <= 512 && update != card["title"] {
-            info.push(json!({"type":"text","label":label,"text":update}));
+        if !update.trim().is_empty() && update.len() <= 512 - "▤ ".len() && update != card["title"] {
+            info.push(json!({"type":"text","text":format!("▤ {update}")}));
         }
         if !display_tags.is_empty() {
             info.push(json!({"type":"tags","items":display_tags}));

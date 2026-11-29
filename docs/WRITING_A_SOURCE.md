@@ -329,7 +329,7 @@ You build response JSON in `payload_buf()` using `write_bytes` and `append_json_
 每个列表 item 可在协商 `source_manga_list_info_v1` 后带有序 `listInfo`，最多3项：
 `{"type":"text","text":"第123话","label":"更新"}`（label可省）或
 `{"type":"tags","items":["冒险","奇幻"]}`。均为纯文本，不传HTML或宿主样式。
-简短且含义明确的 Unicode 符号或 emoji 可以直接用于正文，例如 `★ 4.8`。保留原数值和单位，符号含义容易混淆时保留文字说明。
+摘要优先使用含义明确的单色文本字符，例如 `★ 4.8` 表示评分、`✎ 409` 表示评测篇数、`▤ 第 83 話` 表示最新章、`◷ 2026-11-29` 表示日期。保留原数值和单位。符号容易混淆时保留文字说明，emoji 仅用于确有识别收益的场景。
 SDK公开 `list_info::ListInfo` 和 `list_info::append(dst, cursor, request, entries)`；
 在当前 item 的闭合花括号前调用。无 feature 时不写字段；协商后显式传空 entries
 写 `listInfo:[]`，表示源主动关闭旧字段摘要；不调用helper才表示缺省fallback。

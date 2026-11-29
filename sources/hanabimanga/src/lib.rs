@@ -172,7 +172,7 @@ fn card(row: &Value, req: &[u8]) -> Result<Value> {
             .map(str::trim)
             .filter(|s| !s.is_empty())
         {
-            result["listInfo"] = json!([{"type":"text","label":"最新","text":lc}]);
+            result["listInfo"] = json!([{"type":"text","text":format!("▤ {lc}")}]);
         }
     }
     Ok(result)

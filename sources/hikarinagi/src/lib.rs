@@ -191,7 +191,7 @@ fn card(item: &Value, req: &[u8]) -> Result<Value> {
             .filter(|s| !s.is_empty())
         {
             manga["listInfo"] =
-                json!([{"type":"text","label":"最新","text":stamp}]);
+                json!([{"type":"text","text":format!("◷ {stamp}")}]);
         }
     }
     Ok(manga)
