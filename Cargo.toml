@@ -121,6 +121,8 @@ members = [
   "sources/ganma-ja",
   "sources/voyceme",
   "sources/webcomics-en",
+  "sources/mangameets-ja",
+  "sources/webkomph",
   "sources/eighteenmanhua",
   "image-processors/ccc-page",
   "image-processors/hikarinagi-page",

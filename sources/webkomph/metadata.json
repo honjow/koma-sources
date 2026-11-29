@@ -1,0 +1,439 @@
+{
+  "icon": "icon.png",
+  "nsfw": false,
+  "contentRating": "mixed",
+  "minAppVersion": "1.5.5",
+  "useSearchForFilters": true,
+  "homepage": "https://webkomph.com",
+  "localizedNames": {
+    "zh-Hans": "WebKom（菲律宾漫画）",
+    "zh-Hant": "WebKom（菲律賓漫畫）",
+    "en": "WebKom (Philippine comics)",
+    "ja": "WebKom",
+    "ko": "WebKom (필리핀 만화)"
+  },
+  "localization": {
+    "version": 1,
+    "defaultLocale": "en",
+    "messages": {
+      "error.invalid_request": {
+        "zh-Hans": "请求参数无效。",
+        "zh-Hant": "請求參數無效。",
+        "en": "The request is invalid.",
+        "ja": "リクエストが正しくありません。",
+        "ko": "요청이 올바르지 않습니다."
+      },
+      "error.forbidden": {
+        "zh-Hans": "原站拒绝了请求，请检查原网页。",
+        "zh-Hant": "原站拒絕了請求，請檢查原網頁。",
+        "en": "The site refused this request. Check the original page.",
+        "ja": "サイトがリクエストを拒否しました。元のページをご確認ください。",
+        "ko": "사이트에서 요청을 거부했습니다. 원본 페이지를 확인해 주세요."
+      },
+      "error.not_found": {
+        "zh-Hans": "原站未提供此内容。",
+        "zh-Hant": "原站未提供此內容。",
+        "en": "This content was not found on the site.",
+        "ja": "サイトにこのコンテンツがありません。",
+        "ko": "사이트에서 콘텐츠를 찾을 수 없습니다."
+      },
+      "error.rate_limit": {
+        "zh-Hans": "请求过于频繁，请稍后重试。",
+        "zh-Hant": "請求過於頻繁，請稍後重試。",
+        "en": "Too many requests. Try again later.",
+        "ja": "リクエストが多すぎます。しばらくしてからお試しください。",
+        "ko": "요청이 너무 많습니다. 잠시 후 다시 시도해 주세요."
+      },
+      "error.network_error": {
+        "zh-Hans": "原站请求未完成，请稍后重试。",
+        "zh-Hant": "原站請求未完成，請稍後重試。",
+        "en": "The site request failed. Try again later.",
+        "ja": "サイトへの接続に失敗しました。しばらくしてからお試しください。",
+        "ko": "사이트에 연결하지 못했습니다. 잠시 후 다시 시도해 주세요."
+      },
+      "error.parse_error": {
+        "zh-Hans": "原站页面结构发生变化，暂时无法读取。",
+        "zh-Hant": "原站頁面結構發生變化，暫時無法讀取。",
+        "en": "The site layout has changed and cannot be read at present.",
+        "ja": "サイトの構造が変わったため、現在読み込めません。",
+        "ko": "사이트 구조가 변경되어 현재 읽을 수 없습니다."
+      },
+      "error.chapter_unavailable": {
+        "zh-Hans": "原站未提供本话图片。",
+        "zh-Hant": "原站未提供本話圖片。",
+        "en": "No images are available for this chapter.",
+        "ja": "この話の画像がありません。",
+        "ko": "이 회차의 이미지가 없습니다."
+      },
+      "error.chapter_locked": {
+        "zh-Hans": "原站暂未向匿名读者开放本话，请查看原网页。",
+        "zh-Hant": "原站暫未向匿名讀者開放本話，請查看原網頁。",
+        "en": "This chapter is not available to anonymous readers. Check the original page.",
+        "ja": "この話はログインせずに読めません。元のページをご確認ください。",
+        "ko": "이 회차는 비로그인 상태에서 읽을 수 없습니다. 원본 페이지를 확인해 주세요."
+      },
+      "error.auth_required": {
+        "zh-Hans": "请先在原站登录。",
+        "zh-Hant": "請先在原站登入。",
+        "en": "Sign in on the original site first.",
+        "ja": "先に元のサイトでログインしてください。",
+        "ko": "먼저 원본 사이트에 로그인해 주세요."
+      },
+      "error.cancelled": {
+        "zh-Hans": "请求已取消。",
+        "zh-Hant": "請求已取消。",
+        "en": "The request was cancelled.",
+        "ja": "リクエストをキャンセルしました。",
+        "ko": "요청이 취소되었습니다."
+      },
+      "error.result_too_large": {
+        "zh-Hans": "原站返回的内容过大，无法完整载入。",
+        "zh-Hant": "原站傳回的內容過大，無法完整載入。",
+        "en": "The site response is too large to load in full.",
+        "ja": "応答が大きすぎるため、全体を読み込めません。",
+        "ko": "사이트 응답이 너무 커서 전체를 불러올 수 없습니다."
+      },
+      "error.internal_error": {
+        "zh-Hans": "处理失败，请重试。",
+        "zh-Hant": "處理失敗，請重試。",
+        "en": "Processing failed. Please try again.",
+        "ja": "処理に失敗しました。もう一度お試しください。",
+        "ko": "처리하지 못했습니다. 다시 시도해 주세요."
+      },
+      "error.unsupported": {
+        "zh-Hans": "此书源不提供该功能。",
+        "zh-Hant": "此書源不提供該功能。",
+        "en": "This source does not provide this feature.",
+        "ja": "このソースでは利用できない機能です。",
+        "ko": "이 소스에서 제공하지 않는 기능입니다."
+      },
+      "error.unavailable": {
+        "zh-Hans": "暂时无法获取此内容。",
+        "zh-Hant": "暫時無法取得此內容。",
+        "en": "This content is temporarily unavailable.",
+        "ja": "現在このコンテンツを取得できません。",
+        "ko": "현재 이 콘텐츠를 불러올 수 없습니다."
+      },
+      "error.server_error": {
+        "zh-Hans": "暂时无法提供此内容。",
+        "zh-Hant": "暫時無法提供此內容。",
+        "en": "This content is unavailable.",
+        "ja": "このコンテンツは利用できません。",
+        "ko": "이 콘텐츠를 이용할 수 없습니다."
+      },
+      "error.http_error": {
+        "zh-Hans": "暂时无法提供此内容。",
+        "zh-Hant": "暫時無法提供此內容。",
+        "en": "This content is unavailable.",
+        "ja": "このコンテンツは利用できません。",
+        "ko": "이 콘텐츠를 이용할 수 없습니다."
+      },
+      "error.challenge_required": {
+        "zh-Hans": "暂时无法提供此内容。",
+        "zh-Hant": "暫時無法提供此內容。",
+        "en": "This content is unavailable.",
+        "ja": "このコンテンツは利用できません。",
+        "ko": "이 콘텐츠를 이용할 수 없습니다."
+      },
+      "error.client_error": {
+        "zh-Hans": "原站返回了无法读取的响应。",
+        "zh-Hant": "原站傳回了無法讀取的回應。",
+        "en": "The site returned a response that could not be read.",
+        "ja": "サイトから読み取れない応答が返されました。",
+        "ko": "사이트에서 읽을 수 없는 응답을 반환했습니다."
+      },
+      "error.host_feature_required": {
+        "zh-Hans": "宿主缺少此功能所需的运行时能力。",
+        "zh-Hant": "宿主缺少此功能所需的執行階段能力。",
+        "en": "The host does not support the runtime feature required here.",
+        "ja": "この操作に必要なランタイム機能に対応していません。",
+        "ko": "이 작업에 필요한 런타임 기능을 지원하지 않습니다."
+      },
+      "chapter.untitled": {
+        "zh-Hans": "未命名章节",
+        "zh-Hant": "未命名章節",
+        "en": "Untitled chapter",
+        "ja": "タイトル未設定のエピソード",
+        "ko": "제목 없는 회차"
+      },
+      "filter.all": {
+        "zh-Hans": "全部作品",
+        "zh-Hant": "全部作品",
+        "en": "All titles",
+        "ja": "すべての作品",
+        "ko": "전체 작품"
+      },
+      "filter.genre": {
+        "zh-Hans": "题材",
+        "zh-Hant": "題材",
+        "en": "Genre",
+        "ja": "ジャンル",
+        "ko": "장르"
+      },
+      "filter.order": {
+        "zh-Hans": "排序",
+        "zh-Hant": "排序",
+        "en": "Sort",
+        "ja": "並び順",
+        "ko": "정렬"
+      },
+      "filter.popular": {
+        "zh-Hans": "人气",
+        "zh-Hant": "人氣",
+        "en": "Popularity",
+        "ja": "人気順",
+        "ko": "인기순"
+      },
+      "filter.latest": {
+        "zh-Hans": "最近更新",
+        "zh-Hant": "最近更新",
+        "en": "Recently updated",
+        "ja": "更新順",
+        "ko": "최근 업데이트순"
+      },
+      "setting.hide_locked": {
+        "zh-Hans": "隐藏锁定章节",
+        "zh-Hant": "隱藏鎖定章節",
+        "en": "Hide locked chapters",
+        "ja": "ロックされた話を非表示",
+        "ko": "잠긴 회차 숨기기"
+      },
+      "chapter.locked": {
+        "zh-Hans": "[锁定]",
+        "zh-Hant": "[鎖定]",
+        "en": "[Locked]",
+        "ja": "[ロック]",
+        "ko": "[잠김]"
+      },
+      "listing.popular": {
+        "zh-Hans": "热门",
+        "zh-Hant": "熱門",
+        "en": "Popular",
+        "ja": "人気作品",
+        "ko": "인기"
+      },
+      "listing.latest": {
+        "zh-Hans": "最新作品",
+        "zh-Hant": "最新作品",
+        "en": "New titles",
+        "ja": "新着作品",
+        "ko": "신작"
+      },
+      "filter.category": {
+        "zh-Hans": "分类",
+        "zh-Hant": "分類",
+        "en": "Category",
+        "ja": "カテゴリ",
+        "ko": "카테고리"
+      },
+      "filter.tag": {
+        "zh-Hans": "标签",
+        "zh-Hant": "標籤",
+        "en": "Tag",
+        "ja": "タグ",
+        "ko": "태그"
+      },
+      "filter.action": {
+        "zh-Hans": "动作战斗",
+        "zh-Hant": "動作戰鬥",
+        "en": "Action",
+        "ja": "アクション・バトル",
+        "ko": "액션"
+      },
+      "filter.romance": {
+        "zh-Hans": "恋爱",
+        "zh-Hant": "戀愛",
+        "en": "Romance",
+        "ja": "恋愛",
+        "ko": "로맨스"
+      },
+      "filter.fantasy": {
+        "zh-Hans": "奇幻与科幻",
+        "zh-Hant": "奇幻與科幻",
+        "en": "Fantasy & sci-fi",
+        "ja": "ファンタジー・SF",
+        "ko": "판타지·SF"
+      },
+      "filter.comedy": {
+        "zh-Hans": "喜剧",
+        "zh-Hant": "喜劇",
+        "en": "Comedy",
+        "ja": "ギャグ・コメディ",
+        "ko": "코미디"
+      },
+      "filter.daily": {
+        "zh-Hans": "日常生活",
+        "zh-Hant": "日常生活",
+        "en": "Slice of life",
+        "ja": "日常",
+        "ko": "일상"
+      },
+      "filter.animals": {
+        "zh-Hans": "动物",
+        "zh-Hant": "動物",
+        "en": "Animals",
+        "ja": "動物",
+        "ko": "동물"
+      },
+      "filter.food": {
+        "zh-Hans": "美食",
+        "zh-Hant": "美食",
+        "en": "Food",
+        "ja": "グルメ",
+        "ko": "음식"
+      },
+      "filter.essay": {
+        "zh-Hans": "随笔纪实",
+        "zh-Hant": "隨筆紀實",
+        "en": "Essays & nonfiction",
+        "ja": "エッセイ・ノンフィクション",
+        "ko": "에세이·논픽션"
+      },
+      "filter.total": {
+        "zh-Hans": "总浏览量",
+        "zh-Hant": "總瀏覽量",
+        "en": "Total views",
+        "ja": "累計閲覧数",
+        "ko": "누적 조회수"
+      },
+      "filter.likes": {
+        "zh-Hans": "喜欢数",
+        "zh-Hant": "喜歡數",
+        "en": "Likes",
+        "ja": "スキ！数",
+        "ko": "좋아요 수"
+      },
+      "filter.editor": {
+        "zh-Hans": "编辑关注数",
+        "zh-Hant": "編輯關注數",
+        "en": "Editor requests",
+        "ja": "担当希望数",
+        "ko": "편집자 관심 수"
+      },
+      "filter.unknown": {
+        "zh-Hans": "未标明",
+        "zh-Hant": "未標明",
+        "en": "Not specified",
+        "ja": "記載なし",
+        "ko": "표기 없음"
+      },
+      "source.description": {
+        "zh-Hans": "菲律宾原创漫画平台，兼有英语与他加禄语作品，如 The Mob Prince 与 Unladylike。本源只收录公开漫画区，排除小说、视频、成人题材与需登录确认的章节。",
+        "zh-Hant": "菲律賓原創漫畫平台，兼有英語與他加祿語作品，如 The Mob Prince 與 Unladylike。本源只收錄公開漫畫區，排除小說、影片、成人題材及需登入確認的章節。",
+        "en": "Philippine creator-owned comics in English and Tagalog, including The Mob Prince and Unladylike. This edition covers public comics, excluding prose, videos, adult genres and episodes requiring a login confirmation.",
+        "ja": "『The Mob Prince』『Unladylike』など、英語とタガログ語のフィリピン発オリジナルマンガを掲載。公開マンガのみを扱い、小説・動画・成人向けジャンル・ログイン確認が必要な話は含みません。",
+        "ko": "The Mob Prince, Unladylike 등 영어와 타갈로그어로 연재되는 필리핀 창작 만화 플랫폼입니다. 공개 만화만 다루며 소설, 영상, 성인 장르와 로그인 확인이 필요한 회차는 제외합니다."
+      },
+      "genre.youth": {
+        "zh-Hans": "青春友情",
+        "zh-Hant": "青春友情",
+        "en": "Youth & friendship",
+        "ja": "青春・友情",
+        "ko": "청춘·우정"
+      },
+      "genre.horror": {
+        "zh-Hans": "悬疑与恐怖",
+        "zh-Hant": "懸疑與恐怖",
+        "en": "Mystery & horror",
+        "ja": "ホラー・ミステリー",
+        "ko": "미스터리·공포"
+      },
+      "genre.sports": {
+        "zh-Hans": "运动",
+        "zh-Hant": "運動",
+        "en": "Sports",
+        "ja": "スポーツ",
+        "ko": "스포츠"
+      },
+      "genre.family": {
+        "zh-Hans": "家庭与婚姻",
+        "zh-Hant": "家庭與婚姻",
+        "en": "Family & marriage",
+        "ja": "家族・結婚",
+        "ko": "가족·결혼"
+      },
+      "genre.bl": {
+        "zh-Hans": "男生恋爱",
+        "zh-Hant": "男生戀愛",
+        "en": "Boys’ love",
+        "ja": "BL",
+        "ko": "보이즈 러브"
+      },
+      "genre.yuri": {
+        "zh-Hans": "女生恋爱",
+        "zh-Hant": "女生戀愛",
+        "en": "Girls’ love",
+        "ja": "百合",
+        "ko": "걸즈 러브"
+      },
+      "genre.work": {
+        "zh-Hans": "职场",
+        "zh-Hant": "職場",
+        "en": "Workplace",
+        "ja": "お仕事",
+        "ko": "직장"
+      },
+      "genre.history": {
+        "zh-Hans": "历史",
+        "zh-Hant": "歷史",
+        "en": "History",
+        "ja": "歴史",
+        "ko": "역사"
+      },
+      "genre.other": {
+        "zh-Hans": "其他",
+        "zh-Hant": "其他",
+        "en": "Other",
+        "ja": "その他",
+        "ko": "기타"
+      },
+      "genre.human": {
+        "zh-Hans": "人生故事",
+        "zh-Hant": "人生故事",
+        "en": "Human drama",
+        "ja": "ヒューマンドラマ",
+        "ko": "휴먼 드라마"
+      }
+    }
+  },
+  "presentation": {
+    "version": 1,
+    "texts": {
+      "name": {
+        "zh-Hans": "WebKom（菲律宾漫画）",
+        "zh-Hant": "WebKom（菲律賓漫畫）",
+        "en": "WebKom (Philippine comics)",
+        "ja": "WebKom",
+        "ko": "WebKom (필리핀 만화)"
+      },
+      "description": {
+        "zh-Hans": "菲律宾原创漫画平台，兼有英语与他加禄语作品，如 The Mob Prince 与 Unladylike。本源只收录公开漫画区，排除小说、视频、成人题材与需登录确认的章节。",
+        "zh-Hant": "菲律賓原創漫畫平台，兼有英語與他加祿語作品，如 The Mob Prince 與 Unladylike。本源只收錄公開漫畫區，排除小說、影片、成人題材及需登入確認的章節。",
+        "en": "Philippine creator-owned comics in English and Tagalog, including The Mob Prince and Unladylike. This edition covers public comics, excluding prose, videos, adult genres and episodes requiring a login confirmation.",
+        "ja": "『The Mob Prince』『Unladylike』など、英語とタガログ語のフィリピン発オリジナルマンガを掲載。公開マンガのみを扱い、小説・動画・成人向けジャンル・ログイン確認が必要な話は含みません。",
+        "ko": "The Mob Prince, Unladylike 등 영어와 타갈로그어로 연재되는 필리핀 창작 만화 플랫폼입니다. 공개 만화만 다루며 소설, 영상, 성인 장르와 로그인 확인이 필요한 회차는 제외합니다."
+      }
+    }
+  },
+  "requestLimits": [
+    {
+      "group": "webkomph-api",
+      "hosts": [
+        "webkomph.com"
+      ],
+      "permits": 1,
+      "periodMs": 800
+    }
+  ],
+  "assetProvenance": {
+    "icon": {
+      "url": "https://webkomph.com/apple-touch-icon.png",
+      "originalSize": [
+        180,
+        180
+      ],
+      "originalSha256": "298c16872fb778aa507f4c41c1828dd32e477134331b5578189a4fdbe5160c67",
+      "processing": "Lossless RGBA conversion of the official transparent180 PNG; retain the complete WK mark and its official rays. No crop, redraw or upscaling."
+    }
+  }
+}
