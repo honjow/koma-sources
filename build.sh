@@ -166,6 +166,9 @@ buttersafe-en|buttersafe-en|false|1.5.5
 riceboy-en|riceboy-en|false|1.5.5
 badmachinery-en|badmachinery-en|false|1.5.5
 savagechickens-en|savagechickens-en|false|1.5.5
+litterboxcomics-en|litterboxcomics-en|false|1.5.5
+monkeyuser-en|monkeyuser-en|false|1.5.5
+docrat-en|docrat-en|false|1.5.5
 eighteenmanhua|eighteenmanhua|true|1.6.1
 creativecomic|creativecomic|false|1.5.5
 kanman|kanman|false|1.4.1

@@ -1792,6 +1792,16 @@ dependencies = [
 ]
 
 [[package]]
+name = "koma_docrat_en_source"
+version = "0.1.0"
+dependencies = [
+ "dlmalloc",
+ "koma_source_sdk",
+ "serde_json",
+ "url",
+]
+
+[[package]]
 name = "koma_dogemanga_source"
 version = "0.1.3"
 dependencies = [
@@ -2498,6 +2508,16 @@ dependencies = [
 ]
 
 [[package]]
+name = "koma_litterboxcomics_en_source"
+version = "0.1.0"
+dependencies = [
+ "dlmalloc",
+ "koma_source_sdk",
+ "serde_json",
+ "url",
+]
+
+[[package]]
 name = "koma_lol_zh_source"
 version = "0.1.2"
 dependencies = [
@@ -2842,6 +2862,16 @@ name = "koma_mixflavor_life_zh_hant_source"
 version = "0.1.6"
 dependencies = [
  "koma_source_sdk",
+]
+
+[[package]]
+name = "koma_monkeyuser_en_source"
+version = "0.1.0"
+dependencies = [
+ "dlmalloc",
+ "koma_source_sdk",
+ "serde_json",
+ "url",
 ]
 
 [[package]]
