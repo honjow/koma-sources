@@ -76,6 +76,9 @@
 | <img src="witchy-en/icon.png" width="24" alt=""> | witchy-en | Witchy | Ariel Slamet Ries 奇幻成长网漫公开六章正篇（6 章 417 页），支持检索与跨章续读。 |
 | <img src="housepets-en/icon.png" width="24" alt=""> | housepets-en | Housepets! | Rick Griffin 拟人宠物日常幽默长篇条漫官方静态归档全集（2034 篇），支持检索与续读。 |
 | <img src="howtobeawerewolf-en/icon.png" width="24" alt=""> | howtobeawerewolf-en | How to Be a Werewolf | Shawn Lenore 狼人奇幻冒险网漫正篇及番外（15 单元 1102 页），支持检索与跨章续读。 |
+| <img src="fantuanmanhua-zh-hant/icon.png" width="24" alt=""> | fantuanmanhua-zh-hant | 飯糰漫畫 | 繁体中文原创漫画，收录免费公开连载与完结作品（如《奶奶回來了！》《要不要考慮喜歡我》），支持排名、更新、检索与连载状态筛选。 |
+| <img src="propsops-th/icon.png" width="24" alt=""> | propsops-th | Props&Ops Cosplay Site | 泰国漫展与舞台 Cosplay 真人摄影档案（含 Maruya 等历年活动），支持活动/摄影者检索与年份筛选。 |
+| <img src="comocosplay-ja/icon.png" width="24" alt=""> | comocosplay-ja | ComoCosplay | 日本 Cosplayer こも 的公开真人 Cosplay 摄影档案，支持角色检索与作品分类筛选。 |
 | <img src="bh3/icon.png" width="24" alt=""> | bh3 | 崩坏3 IP站 | 《崩坏3》IP站的官方漫画，按独立故事篇章收录。 |
 | <img src="fgo-zh/icon.png" width="24" alt=""> | fgo-zh | 从漫画了解！Fate/Grand Order | 仅收录第一系列 |
 | <img src="huanta-zh/icon.webp" width="24" alt=""> | huanta-zh | 幻塔官方中文漫画 | 每篇保留完整原图，评级未确认 |

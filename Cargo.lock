@@ -1754,6 +1754,16 @@ dependencies = [
 ]
 
 [[package]]
+name = "koma_comocosplay_ja_source"
+version = "0.1.0"
+dependencies = [
+ "dlmalloc",
+ "koma_source_sdk",
+ "serde_json",
+ "url",
+]
+
+[[package]]
 name = "koma_copper_en_source"
 version = "0.1.0"
 dependencies = [
@@ -1966,6 +1976,16 @@ dependencies = [
 
 [[package]]
 name = "koma_exocomics_en_source"
+version = "0.1.0"
+dependencies = [
+ "dlmalloc",
+ "koma_source_sdk",
+ "serde_json",
+ "url",
+]
+
+[[package]]
+name = "koma_fantuanmanhua_zh_hant_source"
 version = "0.1.0"
 dependencies = [
  "dlmalloc",
@@ -3392,6 +3412,16 @@ dependencies = [
 
 [[package]]
 name = "koma_poorlydrawnlines_en_source"
+version = "0.1.0"
+dependencies = [
+ "dlmalloc",
+ "koma_source_sdk",
+ "serde_json",
+ "url",
+]
+
+[[package]]
+name = "koma_propsops_th_source"
 version = "0.1.0"
 dependencies = [
  "dlmalloc",
