@@ -214,6 +214,9 @@ nozlan-en|nozlan-en|false|1.5.5
 tatamicomic-zh|tatamicomic-zh|false|1.5.5
 chinacos-ja|chinacos-ja|false|1.5.5
 manylemons-en|manylemons-en|false|1.5.5
+tntb-comics-zh-hant|tntb-comics-zh-hant|false|1.5.5
+worldcosplaysummit-ja|worldcosplaysummit-ja|false|1.5.5
+dragonconphotos-en|dragonconphotos-en|false|1.5.5
 eighteenmanhua|eighteenmanhua|true|1.6.1
 creativecomic|creativecomic|false|1.5.5
 kanman|kanman|false|1.4.1

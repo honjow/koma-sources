@@ -88,6 +88,9 @@
 | <img src="tatamicomic-zh/icon.png" width="24" alt=""> | tatamicomic-zh | 四畳半漫画馆 | 简体中文翻译组漫画站（收录连载汉化与短篇作品，如《在梦见小镇相见吧》《Levius》），支持栏目检索。 |
 | <img src="chinacos-ja/icon.png" width="24" alt=""> | chinacos-ja | 中華コスプレ大会 | 日本燕赵园官方中华风 Cosplay 大会摄影图库，支持历届与区域大会筛选及分页浏览。 |
 | <img src="manylemons-en/icon.png" width="24" alt=""> | manylemons-en | ManyLemons | 英国漫展活动公开真人摄影档案（收录 AnimeCon、MegaCon 等多分组活动），支持排序切换与检索。 |
+| <img src="tntb-comics-zh-hant/icon.png" width="24" alt=""> | tntb-comics-zh-hant | 臺南財稅漫畫展 | 繁体中文官方税务宣导漫画展归档，收录113–114年社会组与高中职组四格与主题漫画。 |
+| <img src="worldcosplaysummit-ja/icon.png" width="24" alt=""> | worldcosplaysummit-ja | 世界コスプレサミット公式アーカイブ | 世界 Cosplay Summit 官网公开历史档案，收录 2016–2018 年百支参赛代表队真人摄影。 |
+| <img src="dragonconphotos-en/icon.png" width="24" alt=""> | dragonconphotos-en | Dragon Con Photos · Adventures in Atlanta | Dragon Con 专题真人 Cosplay 现场摄影档案，收录 2023–2026 年高清图文画廊。 |
 | <img src="bh3/icon.png" width="24" alt=""> | bh3 | 崩坏3 IP站 | 《崩坏3》IP站的官方漫画，按独立故事篇章收录。 |
 | <img src="fgo-zh/icon.png" width="24" alt=""> | fgo-zh | 从漫画了解！Fate/Grand Order | 仅收录第一系列 |
 | <img src="huanta-zh/icon.webp" width="24" alt=""> | huanta-zh | 幻塔官方中文漫画 | 每篇保留完整原图，评级未确认 |

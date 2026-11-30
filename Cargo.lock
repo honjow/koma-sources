@@ -1956,6 +1956,16 @@ dependencies = [
 ]
 
 [[package]]
+name = "koma_dragonconphotos_en_source"
+version = "0.1.0"
+dependencies = [
+ "dlmalloc",
+ "koma_source_sdk",
+ "serde_json",
+ "url",
+]
+
+[[package]]
 name = "koma_dumanwu_source"
 version = "0.1.2"
 dependencies = [
@@ -3848,6 +3858,16 @@ dependencies = [
 ]
 
 [[package]]
+name = "koma_tntb_comics_zh_hant_source"
+version = "0.1.0"
+dependencies = [
+ "dlmalloc",
+ "koma_source_sdk",
+ "serde_json",
+ "url",
+]
+
+[[package]]
 name = "koma_tonarinoyoungjump_ja_source"
 version = "0.1.0"
 dependencies = [
@@ -4051,6 +4071,16 @@ dependencies = [
 [[package]]
 name = "koma_woaimanhua_source"
 version = "0.1.3"
+dependencies = [
+ "dlmalloc",
+ "koma_source_sdk",
+ "serde_json",
+ "url",
+]
+
+[[package]]
+name = "koma_worldcosplaysummit_ja_source"
+version = "0.1.0"
 dependencies = [
  "dlmalloc",
  "koma_source_sdk",
