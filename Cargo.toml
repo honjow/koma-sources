@@ -352,4 +352,7 @@ members = [
   "sources/gnncosplay-zh-hant",
   "sources/ghostgirlproductions-en",
   "sources/socalcosplayphotog-en",
+  "sources/nlpistorybook-zh-hant",
+  "sources/cosplayphoto-fr",
+  "sources/blackowlstudio-fr",
 ]
