@@ -85,6 +85,9 @@
 | <img src="acgnip-zh-hant/icon.png" width="24" alt=""> | acgnip-zh-hant | ACGNIP | 繁体中文港漫连载站（收录《封神紀》《拳皇14》等公开漫画），支持连载状态筛选与检索。 |
 | <img src="zerostudio-zh-hant/icon.png" width="24" alt=""> | zerostudio-zh-hant | 0% Studio 漫畫書架 | 繁体中文公开漫画书架（收录《星座宮神話》《三國演義》等），按页解析原图，支持状态筛选与检索。 |
 | <img src="nozlan-en/icon.png" width="24" alt=""> | nozlan-en | NoZLan | 真人漫展与专题 Cosplay 摄影档案（含 Ibaricon 等多分页活动），支持栏目与国家筛选及检索。 |
+| <img src="tatamicomic-zh/icon.png" width="24" alt=""> | tatamicomic-zh | 四畳半漫画馆 | 简体中文翻译组漫画站（收录连载汉化与短篇作品，如《在梦见小镇相见吧》《Levius》），支持栏目检索。 |
+| <img src="chinacos-ja/icon.png" width="24" alt=""> | chinacos-ja | 中華コスプレ大会 | 日本燕赵园官方中华风 Cosplay 大会摄影图库，支持历届与区域大会筛选及分页浏览。 |
+| <img src="manylemons-en/icon.png" width="24" alt=""> | manylemons-en | ManyLemons | 英国漫展活动公开真人摄影档案（收录 AnimeCon、MegaCon 等多分组活动），支持排序切换与检索。 |
 | <img src="bh3/icon.png" width="24" alt=""> | bh3 | 崩坏3 IP站 | 《崩坏3》IP站的官方漫画，按独立故事篇章收录。 |
 | <img src="fgo-zh/icon.png" width="24" alt=""> | fgo-zh | 从漫画了解！Fate/Grand Order | 仅收录第一系列 |
 | <img src="huanta-zh/icon.webp" width="24" alt=""> | huanta-zh | 幻塔官方中文漫画 | 每篇保留完整原图，评级未确认 |
