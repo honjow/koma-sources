@@ -1256,6 +1256,16 @@ dependencies = [
 ]
 
 [[package]]
+name = "koma_atomicrobo_en_source"
+version = "0.1.0"
+dependencies = [
+ "dlmalloc",
+ "koma_source_sdk",
+ "serde_json",
+ "url",
+]
+
+[[package]]
 name = "koma_badmachinery_en_source"
 version = "0.1.0"
 dependencies = [
@@ -3507,6 +3517,16 @@ dependencies = [
 ]
 
 [[package]]
+name = "koma_teadragonsociety_en_source"
+version = "0.1.0"
+dependencies = [
+ "dlmalloc",
+ "koma_source_sdk",
+ "serde_json",
+ "url",
+]
+
+[[package]]
 name = "koma_tencentcomics_source"
 version = "0.1.8"
 dependencies = [
@@ -3741,6 +3761,16 @@ dependencies = [
 [[package]]
 name = "koma_woaimanhua_source"
 version = "0.1.3"
+dependencies = [
+ "dlmalloc",
+ "koma_source_sdk",
+ "serde_json",
+ "url",
+]
+
+[[package]]
+name = "koma_wormworldsaga_en_source"
+version = "0.1.0"
 dependencies = [
  "dlmalloc",
  "koma_source_sdk",

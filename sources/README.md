@@ -55,6 +55,9 @@
 | <img src="harpygee-en/icon.png" width="24" alt=""> | harpygee-en | Harpy Gee | Brianne Drouhard 全彩奇幻冒险漫画全量官方归档（8 章 913 页），支持状态筛选与章节排序。 |
 | <img src="diggercomic-en/icon.png" width="24" alt=""> | diggercomic-en | Digger | Ursula Vernon 雨果奖奇幻冒险长篇全量官方归档（12 章 770 页），支持状态筛选与章节排序。 |
 | <img src="zenpencils-en/icon.png" width="24" alt=""> | zenpencils-en | Zen Pencils | Gavin Aung Than 名言插画漫画归档（217 篇非成人条漫），支持关键词检索与顺序切换。 |
+| <img src="wormworldsaga-en/icon.png" width="24" alt=""> | wormworldsaga-en | The Wormworld Saga | Daniel Lieske 全彩长篇数字绘本连载官网正篇（14 章 2481 张有序切图），支持检索与章序切换。 |
+| <img src="teadragonsociety-en/icon.png" width="24" alt=""> | teadragonsociety-en | The Tea Dragon Society | K. O'Neill 奇幻温情全年龄网漫初代故事全集（4 章 50 页），支持筛选、排序与续读。 |
+| <img src="atomicrobo-en/icon.png" width="24" alt=""> | atomicrobo-en | Atomic Robo | Tesladyne 科幻冒险正传系列归档（17 卷 93 期），支持多列表分页、状态筛选与章节排序。 |
 | <img src="bh3/icon.png" width="24" alt=""> | bh3 | 崩坏3 IP站 | 《崩坏3》IP站的官方漫画，按独立故事篇章收录。 |
 | <img src="fgo-zh/icon.png" width="24" alt=""> | fgo-zh | 从漫画了解！Fate/Grand Order | 仅收录第一系列 |
 | <img src="huanta-zh/icon.webp" width="24" alt=""> | huanta-zh | 幻塔官方中文漫画 | 每篇保留完整原图，评级未确认 |

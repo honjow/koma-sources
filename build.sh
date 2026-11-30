@@ -181,6 +181,9 @@ phdcomics-en|phdcomics-en|false|1.5.5
 harpygee-en|harpygee-en|false|1.5.5
 diggercomic-en|diggercomic-en|false|1.5.5
 zenpencils-en|zenpencils-en|false|1.5.5
+wormworldsaga-en|wormworldsaga-en|false|1.5.5
+teadragonsociety-en|teadragonsociety-en|false|1.5.5
+atomicrobo-en|atomicrobo-en|false|1.5.5
 eighteenmanhua|eighteenmanhua|true|1.6.1
 creativecomic|creativecomic|false|1.5.5
 kanman|kanman|false|1.4.1
