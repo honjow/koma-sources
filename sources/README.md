@@ -67,6 +67,9 @@
 | <img src="thepropertyofhate-en/icon.png" width="24" alt=""> | thepropertyofhate-en | The Property of Hate | Sarah Jolley 原创奇幻手绘网漫全量正篇（35 章 669 页），支持检索与章序切换。 |
 | <img src="journeyupstream-en/icon.png" width="24" alt=""> | journeyupstream-en | Journey Upstream | Kiki / Jeyrol 狼群奇幻水彩网漫全量正篇（47 个更新批次 258 页），支持检索与续读。 |
 | <img src="standstillstaysilent-en/icon.png" width="24" alt=""> | standstillstaysilent-en | Stand Still. Stay Silent | Minna Sundberg 北欧末日奇幻网漫两部完整正篇（40 章 1534 页），支持检索与完结筛选。 |
+| <img src="lackadaisy-en/icon.png" width="24" alt=""> | lackadaisy-en | Lackadaisy | Tracy J. Butler 禁酒令时期猫拟人犯罪剧情漫画公开三卷正篇（3 卷 174 页），支持检索与跨卷续读。 |
+| <img src="sakana-en/icon.png" width="24" alt=""> | sakana-en | Sakana | Mad Rupert 筑地鱼市日常幽默网漫公开主线（3 卷首与 26 章共 680 页），支持检索与章序切换。 |
+| <img src="blindsprings-en/icon.png" width="24" alt=""> | blindsprings-en | Blindsprings | Kadi Fedoruk 森林精灵奇幻全彩网漫公开正篇及二部序章（9 单元 405 页），支持检索与跨章续读。 |
 | <img src="bh3/icon.png" width="24" alt=""> | bh3 | 崩坏3 IP站 | 《崩坏3》IP站的官方漫画，按独立故事篇章收录。 |
 | <img src="fgo-zh/icon.png" width="24" alt=""> | fgo-zh | 从漫画了解！Fate/Grand Order | 仅收录第一系列 |
 | <img src="huanta-zh/icon.webp" width="24" alt=""> | huanta-zh | 幻塔官方中文漫画 | 每篇保留完整原图，评级未确认 |
