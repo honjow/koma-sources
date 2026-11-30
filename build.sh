@@ -208,6 +208,9 @@ comocosplay-ja|comocosplay-ja|false|1.5.5
 metamanga-zh-hant|metamanga-zh-hant|false|1.5.5
 acosta-ja|acosta-ja|false|1.5.5
 cosplaymode-ja|cosplaymode-ja|false|1.5.5
+acgnip-zh-hant|acgnip-zh-hant|false|1.5.5
+zerostudio-zh-hant|zerostudio-zh-hant|false|1.5.5
+nozlan-en|nozlan-en|false|1.5.5
 eighteenmanhua|eighteenmanhua|true|1.6.1
 creativecomic|creativecomic|false|1.5.5
 kanman|kanman|false|1.4.1

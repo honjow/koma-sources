@@ -82,6 +82,9 @@
 | <img src="metamanga-zh-hant/icon.png" width="24" alt=""> | metamanga-zh-hant | 漫界 | 繁体中文原创漫画，收录站方公开青少年与青年向连载及短篇版本，支持题材与形式筛选。 |
 | <img src="acosta-ja/icon.png" width="24" alt=""> | acosta-ja | acosta! | 日本 acosta! 官方漫展活动真人摄影档案，按摄影师分组收录新旧活动照片，支持地区筛选与检索。 |
 | <img src="cosplaymode-ja/icon.png" width="24" alt=""> | cosplaymode-ja | COSPLAY MODE | 日本 COSPLAY MODE 官方 Snap 活动摄影栏目，收录漫展 Cosplay 真人照片，支持年份筛选与检索。 |
+| <img src="acgnip-zh-hant/icon.png" width="24" alt=""> | acgnip-zh-hant | ACGNIP | 繁体中文港漫连载站（收录《封神紀》《拳皇14》等公开漫画），支持连载状态筛选与检索。 |
+| <img src="zerostudio-zh-hant/icon.png" width="24" alt=""> | zerostudio-zh-hant | 0% Studio 漫畫書架 | 繁体中文公开漫画书架（收录《星座宮神話》《三國演義》等），按页解析原图，支持状态筛选与检索。 |
+| <img src="nozlan-en/icon.png" width="24" alt=""> | nozlan-en | NoZLan | 真人漫展与专题 Cosplay 摄影档案（含 Ibaricon 等多分页活动），支持栏目与国家筛选及检索。 |
 | <img src="bh3/icon.png" width="24" alt=""> | bh3 | 崩坏3 IP站 | 《崩坏3》IP站的官方漫画，按独立故事篇章收录。 |
 | <img src="fgo-zh/icon.png" width="24" alt=""> | fgo-zh | 从漫画了解！Fate/Grand Order | 仅收录第一系列 |
 | <img src="huanta-zh/icon.webp" width="24" alt=""> | huanta-zh | 幻塔官方中文漫画 | 每篇保留完整原图，评级未确认 |
