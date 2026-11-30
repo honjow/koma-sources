@@ -235,6 +235,9 @@ socalcosplayphotog-en|socalcosplayphotog-en|false|1.5.5
 nlpistorybook-zh-hant|nlpistorybook-zh-hant|false|1.5.5
 cosplayphoto-fr|cosplayphoto-fr|false|1.5.5
 blackowlstudio-fr|blackowlstudio-fr|false|1.5.5
+gamerskycosplay-zh-hans|gamerskycosplay-zh-hans|false|1.5.5
+pixelatedimages-en|pixelatedimages-en|false|1.5.5
+animecinemaclub-en|animecinemaclub-en|false|1.5.5
 eighteenmanhua|eighteenmanhua|true|1.6.1
 creativecomic|creativecomic|false|1.5.5
 kanman|kanman|false|1.4.1

@@ -355,4 +355,7 @@ members = [
   "sources/nlpistorybook-zh-hant",
   "sources/cosplayphoto-fr",
   "sources/blackowlstudio-fr",
+  "sources/gamerskycosplay-zh-hans",
+  "sources/pixelatedimages-en",
+  "sources/animecinemaclub-en",
 ]
