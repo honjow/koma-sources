@@ -2489,6 +2489,16 @@ dependencies = [
 ]
 
 [[package]]
+name = "koma_journeyupstream_en_source"
+version = "0.1.0"
+dependencies = [
+ "dlmalloc",
+ "koma_source_sdk",
+ "serde_json",
+ "url",
+]
+
+[[package]]
 name = "koma_joymiihub_source"
 version = "0.1.0"
 dependencies = [
@@ -3535,6 +3545,16 @@ name = "koma_source_sdk"
 version = "0.2.0"
 
 [[package]]
+name = "koma_standstillstaysilent_en_source"
+version = "0.1.0"
+dependencies = [
+ "dlmalloc",
+ "koma_source_sdk",
+ "serde_json",
+ "url",
+]
+
+[[package]]
 name = "koma_sundaywebevery_ja_source"
 version = "0.1.0"
 dependencies = [
@@ -3602,6 +3622,16 @@ dependencies = [
 
 [[package]]
 name = "koma_theduckwebcomics_source"
+version = "0.1.0"
+dependencies = [
+ "dlmalloc",
+ "koma_source_sdk",
+ "serde_json",
+ "url",
+]
+
+[[package]]
+name = "koma_thepropertyofhate_en_source"
 version = "0.1.0"
 dependencies = [
  "dlmalloc",

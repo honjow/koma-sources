@@ -64,6 +64,9 @@
 | <img src="ozyandmillie-en/icon.png" width="24" alt=""> | ozyandmillie-en | Ozy and Millie | Dana Simpson 经典全年龄动物幽默条漫全量官网归档（1998–2008 年 11 个年度 2231 篇）。 |
 | <img src="monsterpulse-en/icon.png" width="24" alt=""> | monsterpulse-en | Monster Pulse | Magnolia Porter Siddell 奇幻少年连载正篇全集（40 章 1428 页），支持检索与章序切换。 |
 | <img src="checkplease-en/icon.png" width="24" alt=""> | checkplease-en | Check, Please! | Ngozi Ukazu 大学冰球与烘焙青春网漫四学年公开正篇（96 帖），支持检索与续读。 |
+| <img src="thepropertyofhate-en/icon.png" width="24" alt=""> | thepropertyofhate-en | The Property of Hate | Sarah Jolley 原创奇幻手绘网漫全量正篇（35 章 669 页），支持检索与章序切换。 |
+| <img src="journeyupstream-en/icon.png" width="24" alt=""> | journeyupstream-en | Journey Upstream | Kiki / Jeyrol 狼群奇幻水彩网漫全量正篇（47 个更新批次 258 页），支持检索与续读。 |
+| <img src="standstillstaysilent-en/icon.png" width="24" alt=""> | standstillstaysilent-en | Stand Still. Stay Silent | Minna Sundberg 北欧末日奇幻网漫两部完整正篇（40 章 1534 页），支持检索与完结筛选。 |
 | <img src="bh3/icon.png" width="24" alt=""> | bh3 | 崩坏3 IP站 | 《崩坏3》IP站的官方漫画，按独立故事篇章收录。 |
 | <img src="fgo-zh/icon.png" width="24" alt=""> | fgo-zh | 从漫画了解！Fate/Grand Order | 仅收录第一系列 |
 | <img src="huanta-zh/icon.webp" width="24" alt=""> | huanta-zh | 幻塔官方中文漫画 | 每篇保留完整原图，评级未确认 |

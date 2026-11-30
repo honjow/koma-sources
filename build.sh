@@ -190,6 +190,9 @@ superherogirl-en|superherogirl-en|false|1.5.5
 ozyandmillie-en|ozyandmillie-en|false|1.5.5
 monsterpulse-en|monsterpulse-en|false|1.5.5
 checkplease-en|checkplease-en|false|1.5.5
+thepropertyofhate-en|thepropertyofhate-en|false|1.5.5
+journeyupstream-en|journeyupstream-en|false|1.5.5
+standstillstaysilent-en|standstillstaysilent-en|false|1.5.5
 eighteenmanhua|eighteenmanhua|true|1.6.1
 creativecomic|creativecomic|false|1.5.5
 kanman|kanman|false|1.4.1
