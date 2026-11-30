@@ -94,6 +94,9 @@
 | <img src="familycouncil-zh-hant/icon.png" width="24" alt=""> | familycouncil-zh-hant | 開心家庭網絡・連環漫畫 | 繁体中文香港家庭议会公开连环漫画，收录36篇家庭生活图文短篇，支持排序与搜索。 |
 | <img src="cospix-en/icon.png" width="24" alt=""> | cospix-en | Cospix | Cosplay 社区公开相簿摄影档案，支持稳定目录浏览、站内检索与高清照片阅读。 |
 | <img src="g33khq-cosplay-en/icon.png" width="24" alt=""> | g33khq-cosplay-en | G33K-HQ Cosplay Galleries | 欧美漫展专题 Cosplay 真人现场摄影档案（收录 Fanime、GalaxyCon 等高清图文图集）。 |
+| <img src="ipteencomic-zh-hans/icon.png" width="24" alt=""> | ipteencomic-zh-hans | 知识产权Teen地・漫画系列 | 简体中文香港知识产权署官方漫画系列，收录76篇教育漫画，支持三系列筛选与检索。 |
+| <img src="plusultraphotos-en/icon.png" width="24" alt=""> | plusultraphotos-en | Plus Ultra Event Photos | 欧美漫展专题摄影与官方派对图库（Awesome Con、AnimeNYC 等多摄影师分章高清写真）。 |
+| <img src="upcomingconsphotos-en/icon.png" width="24" alt=""> | upcomingconsphotos-en | UpcomingCons Convention Photos | 漫展公开活动摄影图库（收录 Anime Midwest、Meta Con 等现场图集）。 |
 | <img src="bh3/icon.png" width="24" alt=""> | bh3 | 崩坏3 IP站 | 《崩坏3》IP站的官方漫画，按独立故事篇章收录。 |
 | <img src="fgo-zh/icon.png" width="24" alt=""> | fgo-zh | 从漫画了解！Fate/Grand Order | 仅收录第一系列 |
 | <img src="huanta-zh/icon.webp" width="24" alt=""> | huanta-zh | 幻塔官方中文漫画 | 每篇保留完整原图，评级未确认 |

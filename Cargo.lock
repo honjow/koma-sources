@@ -2555,6 +2555,16 @@ dependencies = [
 ]
 
 [[package]]
+name = "koma_ipteencomic_zh_hans_source"
+version = "0.1.0"
+dependencies = [
+ "dlmalloc",
+ "koma_source_sdk",
+ "serde_json",
+ "url",
+]
+
+[[package]]
 name = "koma_iqiyi_source"
 version = "0.1.6"
 dependencies = [
@@ -3513,6 +3523,16 @@ dependencies = [
 ]
 
 [[package]]
+name = "koma_plusultraphotos_en_source"
+version = "0.1.0"
+dependencies = [
+ "dlmalloc",
+ "koma_source_sdk",
+ "serde_json",
+ "url",
+]
+
+[[package]]
 name = "koma_polaris_ptimg_processor"
 version = "0.1.0"
 dependencies = [
@@ -3938,6 +3958,16 @@ dependencies = [
 
 [[package]]
 name = "koma_twi4_ja_source"
+version = "0.1.0"
+dependencies = [
+ "dlmalloc",
+ "koma_source_sdk",
+ "serde_json",
+ "url",
+]
+
+[[package]]
+name = "koma_upcomingconsphotos_en_source"
 version = "0.1.0"
 dependencies = [
  "dlmalloc",
