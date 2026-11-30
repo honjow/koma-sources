@@ -229,6 +229,9 @@ skvcosplay-de|skvcosplay-de|false|1.5.5
 skywingknights-en|skywingknights-en|false|1.5.5
 smojcosplay-en|smojcosplay-en|false|1.5.5
 woodenkatphoto-en|woodenkatphoto-en|false|1.5.5
+gnncosplay-zh-hant|gnncosplay-zh-hant|false|1.5.5
+ghostgirlproductions-en|ghostgirlproductions-en|false|1.5.5
+socalcosplayphotog-en|socalcosplayphotog-en|false|1.5.5
 eighteenmanhua|eighteenmanhua|true|1.6.1
 creativecomic|creativecomic|false|1.5.5
 kanman|kanman|false|1.4.1

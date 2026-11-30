@@ -2207,6 +2207,16 @@ dependencies = [
 ]
 
 [[package]]
+name = "koma_ghostgirlproductions_en_source"
+version = "0.1.0"
+dependencies = [
+ "dlmalloc",
+ "koma_source_sdk",
+ "serde_json",
+ "url",
+]
+
+[[package]]
 name = "koma_gigaviewer_tile_processor"
 version = "0.1.0"
 
@@ -2313,6 +2323,16 @@ name = "koma_globalcomix_zh_hans_source"
 version = "0.1.9"
 dependencies = [
  "koma_source_sdk",
+]
+
+[[package]]
+name = "koma_gnncosplay_zh_hant_source"
+version = "0.1.0"
+dependencies = [
+ "dlmalloc",
+ "koma_source_sdk",
+ "serde_json",
+ "url",
 ]
 
 [[package]]
@@ -3808,6 +3828,16 @@ name = "koma_soc_zh_source"
 version = "0.1.2"
 dependencies = [
  "koma_source_sdk",
+]
+
+[[package]]
+name = "koma_socalcosplayphotog_en_source"
+version = "0.1.0"
+dependencies = [
+ "dlmalloc",
+ "koma_source_sdk",
+ "serde_json",
+ "url",
 ]
 
 [[package]]
