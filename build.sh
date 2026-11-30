@@ -196,6 +196,9 @@ standstillstaysilent-en|standstillstaysilent-en|false|1.5.5
 lackadaisy-en|lackadaisy-en|false|1.5.5
 sakana-en|sakana-en|false|1.5.5
 blindsprings-en|blindsprings-en|false|1.5.5
+daughterofthelilies-en|daughterofthelilies-en|false|1.5.5
+strays-en|strays-en|false|1.5.5
+thegamercat-en|thegamercat-en|false|1.5.5
 eighteenmanhua|eighteenmanhua|true|1.6.1
 creativecomic|creativecomic|false|1.5.5
 kanman|kanman|false|1.4.1

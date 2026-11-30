@@ -1808,6 +1808,16 @@ dependencies = [
 ]
 
 [[package]]
+name = "koma_daughterofthelilies_en_source"
+version = "0.1.0"
+dependencies = [
+ "dlmalloc",
+ "koma_source_sdk",
+ "serde_json",
+ "url",
+]
+
+[[package]]
 name = "koma_daysneo_ja_source"
 version = "0.1.0"
 dependencies = [
@@ -3585,6 +3595,16 @@ dependencies = [
 ]
 
 [[package]]
+name = "koma_strays_en_source"
+version = "0.1.0"
+dependencies = [
+ "dlmalloc",
+ "koma_source_sdk",
+ "serde_json",
+ "url",
+]
+
+[[package]]
 name = "koma_sundaywebevery_ja_source"
 version = "0.1.0"
 dependencies = [
@@ -3652,6 +3672,16 @@ dependencies = [
 
 [[package]]
 name = "koma_theduckwebcomics_source"
+version = "0.1.0"
+dependencies = [
+ "dlmalloc",
+ "koma_source_sdk",
+ "serde_json",
+ "url",
+]
+
+[[package]]
+name = "koma_thegamercat_en_source"
 version = "0.1.0"
 dependencies = [
  "dlmalloc",

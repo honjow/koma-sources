@@ -70,6 +70,9 @@
 | <img src="lackadaisy-en/icon.png" width="24" alt=""> | lackadaisy-en | Lackadaisy | Tracy J. Butler 禁酒令时期猫拟人犯罪剧情漫画公开三卷正篇（3 卷 174 页），支持检索与跨卷续读。 |
 | <img src="sakana-en/icon.png" width="24" alt=""> | sakana-en | Sakana | Mad Rupert 筑地鱼市日常幽默网漫公开主线（3 卷首与 26 章共 680 页），支持检索与章序切换。 |
 | <img src="blindsprings-en/icon.png" width="24" alt=""> | blindsprings-en | Blindsprings | Kadi Fedoruk 森林精灵奇幻全彩网漫公开正篇及二部序章（9 单元 405 页），支持检索与跨章续读。 |
+| <img src="daughterofthelilies-en/icon.png" width="24" alt=""> | daughterofthelilies-en | Daughter of the Lilies | Meg Syverud 与 Jessica “Yoko” Weaver 西幻奇幻网漫两部正篇（15 单元 424 页），支持检索与章序切换。 |
+| <img src="strays-en/icon.png" width="24" alt=""> | strays-en | Strays | Samantha Whitten 与 Stacey Pefferkorn 奇幻冒险网漫三卷及尾声全集（19 单元 400 页），支持检索与完结筛选。 |
+| <img src="thegamercat-en/icon.png" width="24" alt=""> | thegamercat-en | The GaMERCaT | Samantha Whitten 游戏日常条漫公开全集（311 篇），支持检索与零冗余跨篇预载。 |
 | <img src="bh3/icon.png" width="24" alt=""> | bh3 | 崩坏3 IP站 | 《崩坏3》IP站的官方漫画，按独立故事篇章收录。 |
 | <img src="fgo-zh/icon.png" width="24" alt=""> | fgo-zh | 从漫画了解！Fate/Grand Order | 仅收录第一系列 |
 | <img src="huanta-zh/icon.webp" width="24" alt=""> | huanta-zh | 幻塔官方中文漫画 | 每篇保留完整原图，评级未确认 |
