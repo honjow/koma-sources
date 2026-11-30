@@ -187,6 +187,9 @@ atomicrobo-en|atomicrobo-en|false|1.5.5
 copper-en|copper-en|false|1.5.5
 scurry-en|scurry-en|false|1.5.5
 superherogirl-en|superherogirl-en|false|1.5.5
+ozyandmillie-en|ozyandmillie-en|false|1.5.5
+monsterpulse-en|monsterpulse-en|false|1.5.5
+checkplease-en|checkplease-en|false|1.5.5
 eighteenmanhua|eighteenmanhua|true|1.6.1
 creativecomic|creativecomic|false|1.5.5
 kanman|kanman|false|1.4.1
