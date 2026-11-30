@@ -52,6 +52,9 @@
 | <img src="exocomics-en/icon.png" width="24" alt=""> | exocomics-en | Extra Ordinary | Li Chen 幽默日常短篇漫公开归档（773 篇，直链缩略图），支持正倒序切换与关键词检索。 |
 | <img src="kiwiblitz-en/icon.png" width="24" alt=""> | kiwiblitz-en | Kiwi Blitz | Mary Cagle 科幻冒险长篇全量官方公开连载（27 个 Track），支持状态筛选与章节排序。 |
 | <img src="phdcomics-en/icon.png" width="24" alt=""> | phdcomics-en | PHD Comics | Jorge Cham 经典校园与学术生活讽刺条漫归档（1997–2018 年 22 个年度章节）。 |
+| <img src="harpygee-en/icon.png" width="24" alt=""> | harpygee-en | Harpy Gee | Brianne Drouhard 全彩奇幻冒险漫画全量官方归档（8 章 913 页），支持状态筛选与章节排序。 |
+| <img src="diggercomic-en/icon.png" width="24" alt=""> | diggercomic-en | Digger | Ursula Vernon 雨果奖奇幻冒险长篇全量官方归档（12 章 770 页），支持状态筛选与章节排序。 |
+| <img src="zenpencils-en/icon.png" width="24" alt=""> | zenpencils-en | Zen Pencils | Gavin Aung Than 名言插画漫画归档（217 篇非成人条漫），支持关键词检索与顺序切换。 |
 | <img src="bh3/icon.png" width="24" alt=""> | bh3 | 崩坏3 IP站 | 《崩坏3》IP站的官方漫画，按独立故事篇章收录。 |
 | <img src="fgo-zh/icon.png" width="24" alt=""> | fgo-zh | 从漫画了解！Fate/Grand Order | 仅收录第一系列 |
 | <img src="huanta-zh/icon.webp" width="24" alt=""> | huanta-zh | 幻塔官方中文漫画 | 每篇保留完整原图，评级未确认 |

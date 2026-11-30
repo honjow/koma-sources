@@ -1795,6 +1795,16 @@ dependencies = [
 ]
 
 [[package]]
+name = "koma_diggercomic_en_source"
+version = "0.1.0"
+dependencies = [
+ "dlmalloc",
+ "koma_source_sdk",
+ "serde_json",
+ "url",
+]
+
+[[package]]
 name = "koma_digimonweb_zh_source"
 version = "0.1.2"
 dependencies = [
@@ -2213,6 +2223,16 @@ name = "koma_happymh_source"
 version = "0.1.9"
 dependencies = [
  "koma_source_sdk",
+]
+
+[[package]]
+name = "koma_harpygee_en_source"
+version = "0.1.0"
+dependencies = [
+ "dlmalloc",
+ "koma_source_sdk",
+ "serde_json",
+ "url",
 ]
 
 [[package]]
@@ -3837,6 +3857,16 @@ name = "koma_zazhimi_source"
 version = "0.1.6"
 dependencies = [
  "koma_source_sdk",
+]
+
+[[package]]
+name = "koma_zenpencils_en_source"
+version = "0.1.0"
+dependencies = [
+ "dlmalloc",
+ "koma_source_sdk",
+ "serde_json",
+ "url",
 ]
 
 [[package]]
