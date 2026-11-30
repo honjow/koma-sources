@@ -79,6 +79,9 @@
 | <img src="fantuanmanhua-zh-hant/icon.png" width="24" alt=""> | fantuanmanhua-zh-hant | 飯糰漫畫 | 繁体中文原创漫画，收录免费公开连载与完结作品（如《奶奶回來了！》《要不要考慮喜歡我》），支持排名、更新、检索与连载状态筛选。 |
 | <img src="propsops-th/icon.png" width="24" alt=""> | propsops-th | Props&Ops Cosplay Site | 泰国漫展与舞台 Cosplay 真人摄影档案（含 Maruya 等历年活动），支持活动/摄影者检索与年份筛选。 |
 | <img src="comocosplay-ja/icon.png" width="24" alt=""> | comocosplay-ja | ComoCosplay | 日本 Cosplayer こも 的公开真人 Cosplay 摄影档案，支持角色检索与作品分类筛选。 |
+| <img src="metamanga-zh-hant/icon.png" width="24" alt=""> | metamanga-zh-hant | 漫界 | 繁体中文原创漫画，收录站方公开青少年与青年向连载及短篇版本，支持题材与形式筛选。 |
+| <img src="acosta-ja/icon.png" width="24" alt=""> | acosta-ja | acosta! | 日本 acosta! 官方漫展活动真人摄影档案，按摄影师分组收录新旧活动照片，支持地区筛选与检索。 |
+| <img src="cosplaymode-ja/icon.png" width="24" alt=""> | cosplaymode-ja | COSPLAY MODE | 日本 COSPLAY MODE 官方 Snap 活动摄影栏目，收录漫展 Cosplay 真人照片，支持年份筛选与检索。 |
 | <img src="bh3/icon.png" width="24" alt=""> | bh3 | 崩坏3 IP站 | 《崩坏3》IP站的官方漫画，按独立故事篇章收录。 |
 | <img src="fgo-zh/icon.png" width="24" alt=""> | fgo-zh | 从漫画了解！Fate/Grand Order | 仅收录第一系列 |
 | <img src="huanta-zh/icon.webp" width="24" alt=""> | huanta-zh | 幻塔官方中文漫画 | 每篇保留完整原图，评级未确认 |

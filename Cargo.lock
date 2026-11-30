@@ -1239,6 +1239,16 @@ dependencies = [
 ]
 
 [[package]]
+name = "koma_acosta_ja_source"
+version = "0.1.0"
+dependencies = [
+ "dlmalloc",
+ "koma_source_sdk",
+ "serde_json",
+ "url",
+]
+
+[[package]]
 name = "koma_aralosbd_fr_source"
 version = "0.1.0"
 dependencies = [
@@ -1782,6 +1792,16 @@ dependencies = [
  "percent-encoding",
  "regex",
  "serde",
+ "serde_json",
+ "url",
+]
+
+[[package]]
+name = "koma_cosplaymode_ja_source"
+version = "0.1.0"
+dependencies = [
+ "dlmalloc",
+ "koma_source_sdk",
  "serde_json",
  "url",
 ]
@@ -2968,6 +2988,16 @@ dependencies = [
 
 [[package]]
 name = "koma_meitulu_source"
+version = "0.1.0"
+dependencies = [
+ "dlmalloc",
+ "koma_source_sdk",
+ "serde_json",
+ "url",
+]
+
+[[package]]
+name = "koma_metamanga_zh_hant_source"
 version = "0.1.0"
 dependencies = [
  "dlmalloc",

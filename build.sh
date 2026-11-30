@@ -205,6 +205,9 @@ howtobeawerewolf-en|howtobeawerewolf-en|false|1.5.5
 fantuanmanhua-zh-hant|fantuanmanhua-zh-hant|false|1.5.5
 propsops-th|propsops-th|false|1.5.5
 comocosplay-ja|comocosplay-ja|false|1.5.5
+metamanga-zh-hant|metamanga-zh-hant|false|1.5.5
+acosta-ja|acosta-ja|false|1.5.5
+cosplaymode-ja|cosplaymode-ja|false|1.5.5
 eighteenmanhua|eighteenmanhua|true|1.6.1
 creativecomic|creativecomic|false|1.5.5
 kanman|kanman|false|1.4.1
