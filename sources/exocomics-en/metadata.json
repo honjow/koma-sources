@@ -1,0 +1,282 @@
+{
+  "id": "com.exocomics.en.koma",
+  "sourceId": "com.exocomics.en.koma",
+  "name": "Extra Ordinary",
+  "version": "0.1.0",
+  "language": "en",
+  "homepage": "https://www.exocomics.com",
+  "author": "Koma source contributors",
+  "nsfw": false,
+  "contentRating": "safe",
+  "minAppVersion": "1.5.5",
+  "icon": "icon.png",
+  "useSearchForFilters": true,
+  "requestLimits": [
+    {
+      "group": "exocomics-en-site",
+      "hosts": [
+        "www.exocomics.com"
+      ],
+      "permits": 4,
+      "periodMs": 500
+    }
+  ],
+  "localizedNames": {
+    "zh-Hans": "Extra Ordinary",
+    "zh-Hant": "Extra Ordinary",
+    "en": "Extra Ordinary",
+    "ja": "Extra Ordinary",
+    "ko": "Extra Ordinary"
+  },
+  "presentation": {
+    "version": 1,
+    "texts": {
+      "name": {
+        "zh-Hans": "Extra Ordinary",
+        "zh-Hant": "Extra Ordinary",
+        "en": "Extra Ordinary",
+        "ja": "Extra Ordinary",
+        "ko": "Extra Ordinary"
+      },
+      "description": {
+        "zh-Hans": "新西兰漫画家 Li Chen 的短篇漫画。她和猫咪 Shoelace 常出现在漫画里，小动物和荒诞日常也是这套连载的主角。",
+        "zh-Hant": "紐西蘭漫畫家 Li Chen 的短篇漫畫。她和貓咪 Shoelace 常出現在漫畫裡，小動物和荒誕日常也是這套連載的主角。",
+        "en": "New Zealand cartoonist Li Chen draws comic strips about everyday absurdities, little animals, and life with her cat Shoelace.",
+        "ja": "ニュージーランドの漫画家 Li Chen によるカラー短編。愛猫シューレースや小さな動物たちが、少し不思議な日常を繰り広げます。",
+        "ko": "뉴질랜드 만화가 리 첸의 단편 만화. 반려묘 슈레이스와 작은 동물들이 등장하는 엉뚱한 일상을 그립니다."
+      }
+    }
+  },
+  "localization": {
+    "version": 1,
+    "defaultLocale": "en",
+    "messages": {
+      "error.invalid_request": {
+        "zh-Hans": "请求参数无效。",
+        "zh-Hant": "請求參數無效。",
+        "en": "The request is invalid.",
+        "ja": "リクエストが正しくありません。",
+        "ko": "요청이 올바르지 않습니다."
+      },
+      "error.forbidden": {
+        "zh-Hans": "网站拒绝了此次访问。",
+        "zh-Hant": "網站拒絕了這次存取。",
+        "en": "The website refused this request.",
+        "ja": "サイトがアクセスを拒否しました。",
+        "ko": "사이트에서 접근을 거부했습니다."
+      },
+      "error.not_found": {
+        "zh-Hans": "原站未提供此内容。",
+        "zh-Hant": "原站未提供此內容。",
+        "en": "This content was not found on the site.",
+        "ja": "サイトにこのコンテンツがありません。",
+        "ko": "사이트에서 콘텐츠를 찾을 수 없습니다."
+      },
+      "error.rate_limit": {
+        "zh-Hans": "请求过于频繁，请稍后重试。",
+        "zh-Hant": "請求過於頻繁，請稍後重試。",
+        "en": "Too many requests. Try again later.",
+        "ja": "リクエストが多すぎます。しばらくしてからお試しください。",
+        "ko": "요청이 너무 많습니다. 잠시 후 다시 시도해 주세요."
+      },
+      "error.network_error": {
+        "zh-Hans": "原站请求未完成，请稍后重试。",
+        "zh-Hant": "原站請求未完成，請稍後重試。",
+        "en": "The site request failed. Try again later.",
+        "ja": "サイトへの接続に失敗しました。しばらくしてからお試しください。",
+        "ko": "사이트에 연결하지 못했습니다. 잠시 후 다시 시도해 주세요."
+      },
+      "error.parse_error": {
+        "zh-Hans": "原站页面结构发生变化，暂时无法读取。",
+        "zh-Hant": "原站頁面結構發生變化，暫時無法讀取。",
+        "en": "The site layout has changed and cannot be read at present.",
+        "ja": "サイトの構造が変わったため、現在読み込めません。",
+        "ko": "사이트 구조가 변경되어 현재 읽을 수 없습니다."
+      },
+      "error.chapter_unavailable": {
+        "zh-Hans": "该章节目前没有可读取的漫画页。",
+        "zh-Hant": "此章節目前沒有可讀取的漫畫頁。",
+        "en": "No readable comic pages are available for this chapter.",
+        "ja": "この話には現在読める漫画ページがありません。",
+        "ko": "현재 이 회차에서 읽을 수 있는 만화 페이지가 없습니다."
+      },
+      "error.chapter_locked": {
+        "zh-Hans": "原站暂未向匿名读者开放本话，请查看原网页。",
+        "zh-Hant": "原站暫未向匿名讀者開放本話，請查看原網頁。",
+        "en": "This chapter is not available to anonymous readers. Check the original page.",
+        "ja": "この話はログインせずに読めません。元のページをご確認ください。",
+        "ko": "이 회차는 비로그인 상태에서 읽을 수 없습니다. 원본 페이지를 확인해 주세요."
+      },
+      "error.auth_required": {
+        "zh-Hans": "该内容需要登录，本书源仅提供公开漫画。",
+        "zh-Hant": "此內容需要登入，本書源僅提供公開漫畫。",
+        "en": "This content requires sign-in; this source only includes public comics.",
+        "ja": "このコンテンツはログインが必要です。本ソースは公開漫画のみを扱います。",
+        "ko": "로그인이 필요한 콘텐츠입니다. 이 소스는 공개 만화만 제공합니다."
+      },
+      "error.cancelled": {
+        "zh-Hans": "操作已取消。",
+        "zh-Hant": "操作已取消。",
+        "en": "The operation was cancelled.",
+        "ja": "操作をキャンセルしました。",
+        "ko": "작업이 취소되었습니다."
+      },
+      "error.result_too_large": {
+        "zh-Hans": "网站返回的数据超出书源处理范围。",
+        "zh-Hant": "網站傳回的資料超出書源處理範圍。",
+        "en": "The website returned more data than the source can process.",
+        "ja": "サイトのデータ量が処理上限を超えています。",
+        "ko": "사이트 응답이 처리 가능한 크기를 초과했습니다."
+      },
+      "error.internal_error": {
+        "zh-Hans": "书源暂时无法处理此请求。",
+        "zh-Hant": "書源暫時無法處理此請求。",
+        "en": "The source could not process this request.",
+        "ja": "このリクエストを処理できませんでした。",
+        "ko": "이 요청을 처리하지 못했습니다."
+      },
+      "error.unsupported": {
+        "zh-Hans": "该书源不支持此操作。",
+        "zh-Hant": "此書源不支援這項操作。",
+        "en": "This operation is not supported by this source.",
+        "ja": "この操作には対応していません。",
+        "ko": "이 소스에서 지원하지 않는 작업입니다."
+      },
+      "error.unavailable": {
+        "zh-Hans": "暂时无法获取此内容。",
+        "zh-Hant": "暫時無法取得此內容。",
+        "en": "This content is temporarily unavailable.",
+        "ja": "現在このコンテンツを取得できません。",
+        "ko": "현재 이 콘텐츠를 불러올 수 없습니다."
+      },
+      "error.server_error": {
+        "zh-Hans": "暂时无法提供此内容。",
+        "zh-Hant": "暫時無法提供此內容。",
+        "en": "This content is unavailable.",
+        "ja": "このコンテンツは利用できません。",
+        "ko": "이 콘텐츠를 이용할 수 없습니다."
+      },
+      "error.http_error": {
+        "zh-Hans": "暂时无法提供此内容。",
+        "zh-Hant": "暫時無法提供此內容。",
+        "en": "This content is unavailable.",
+        "ja": "このコンテンツは利用できません。",
+        "ko": "이 콘텐츠를 이용할 수 없습니다."
+      },
+      "error.challenge_required": {
+        "zh-Hans": "网站要求额外验证，当前无法直接访问。",
+        "zh-Hant": "網站要求額外驗證，目前無法直接存取。",
+        "en": "The website requires additional verification and cannot be accessed directly.",
+        "ja": "サイトで追加の認証が必要なため、直接アクセスできません。",
+        "ko": "사이트에서 추가 인증을 요구하여 직접 접근할 수 없습니다."
+      },
+      "error.client_error": {
+        "zh-Hans": "原站返回了无法读取的响应。",
+        "zh-Hant": "原站傳回了無法讀取的回應。",
+        "en": "The site returned a response that could not be read.",
+        "ja": "サイトから読み取れない応答が返されました。",
+        "ko": "사이트에서 읽을 수 없는 응답을 반환했습니다."
+      },
+      "error.host_feature_required": {
+        "zh-Hans": "宿主缺少此功能所需的运行时能力。",
+        "zh-Hant": "宿主缺少此功能所需的執行階段能力。",
+        "en": "The host does not support the runtime feature required here.",
+        "ja": "この操作に必要なランタイム機能に対応していません。",
+        "ko": "이 작업에 필요한 런타임 기능을 지원하지 않습니다."
+      },
+      "error.permission_denied": {
+        "zh-Hans": "当前内容不允许公开访问。",
+        "zh-Hant": "目前內容不允許公開存取。",
+        "en": "This content is not available for public access.",
+        "ja": "このコンテンツは一般公開されていません。",
+        "ko": "공개 접근이 허용되지 않은 콘텐츠입니다."
+      },
+      "listing.latest": {
+        "zh-Hans": "最新漫画",
+        "zh-Hant": "最新漫畫",
+        "en": "Latest comics",
+        "ja": "新着の漫画",
+        "ko": "최신 만화"
+      },
+      "listing.archive": {
+        "zh-Hans": "作品归档",
+        "zh-Hant": "作品歸檔",
+        "en": "Comic archive",
+        "ja": "アーカイブ",
+        "ko": "만화 아카이브"
+      },
+      "filter.order": {
+        "zh-Hans": "排序",
+        "zh-Hant": "排序",
+        "en": "Sort order",
+        "ja": "並び順",
+        "ko": "정렬"
+      },
+      "filter.all": {
+        "zh-Hans": "全部",
+        "zh-Hant": "全部",
+        "en": "All",
+        "ja": "すべて",
+        "ko": "전체"
+      },
+      "sort.newest": {
+        "zh-Hans": "从新到旧",
+        "zh-Hant": "由新到舊",
+        "en": "Newest first",
+        "ja": "新しい順",
+        "ko": "최신순"
+      },
+      "sort.oldest": {
+        "zh-Hans": "从旧到新",
+        "zh-Hant": "由舊到新",
+        "en": "Oldest first",
+        "ja": "古い順",
+        "ko": "오래된순"
+      },
+      "sort.title": {
+        "zh-Hans": "书名顺序",
+        "zh-Hant": "書名順序",
+        "en": "Title A–Z",
+        "ja": "タイトル順",
+        "ko": "제목순"
+      },
+      "listing.catalog": {
+        "zh-Hans": "作品目录",
+        "zh-Hant": "作品目錄",
+        "en": "Works",
+        "ja": "作品一覧",
+        "ko": "작품 목록"
+      },
+      "filter.status": {
+        "zh-Hans": "连载状态",
+        "zh-Hant": "連載狀態",
+        "en": "Status",
+        "ja": "連載状況",
+        "ko": "연재 상태"
+      },
+      "source.description": {
+        "zh-Hans": "新西兰漫画家 Li Chen 的短篇漫画。她和猫咪 Shoelace 常出现在漫画里，小动物和荒诞日常也是这套连载的主角。",
+        "zh-Hant": "紐西蘭漫畫家 Li Chen 的短篇漫畫。她和貓咪 Shoelace 常出現在漫畫裡，小動物和荒誕日常也是這套連載的主角。",
+        "en": "New Zealand cartoonist Li Chen draws comic strips about everyday absurdities, little animals, and life with her cat Shoelace.",
+        "ja": "ニュージーランドの漫画家 Li Chen によるカラー短編。愛猫シューレースや小さな動物たちが、少し不思議な日常を繰り広げます。",
+        "ko": "뉴질랜드 만화가 리 첸의 단편 만화. 반려묘 슈레이스와 작은 동물들이 등장하는 엉뚱한 일상을 그립니다."
+      }
+    }
+  },
+  "assetProvenance": {
+    "icon": {
+      "sourceUrl": "https://www.exocomics.com/img/bg/header@2x.jpg",
+      "originalDimensions": [
+        1800,
+        435
+      ],
+      "originalSha256": "a3e8e7e0f960644c46a277646b7041281342cc7821b64d2c21871e7ecd95a971",
+      "outputDimensions": [
+        463,
+        463
+      ],
+      "outputSha256": "fdc8bbf6777a31e22edd27540eebcea7512f9fa5d8283bc57d35b06695058931",
+      "processing": "剪出官网两倍像素页头中招牌的完整双行手写字标 (400, 137, 855, 309)。只清理切边上不属于字标的相邻插图，保留招牌原有纸面和字的像素，再在透明方图居中。"
+    }
+  }
+}

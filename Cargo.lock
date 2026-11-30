@@ -1905,6 +1905,16 @@ dependencies = [
 ]
 
 [[package]]
+name = "koma_exocomics_en_source"
+version = "0.1.0"
+dependencies = [
+ "dlmalloc",
+ "koma_source_sdk",
+ "serde_json",
+ "url",
+]
+
+[[package]]
 name = "koma_favcomic_source"
 version = "0.1.0"
 dependencies = [
@@ -2490,6 +2500,16 @@ dependencies = [
  "dlmalloc",
  "koma_source_sdk",
  "serde_json",
+]
+
+[[package]]
+name = "koma_kiwiblitz_en_source"
+version = "0.1.0"
+dependencies = [
+ "dlmalloc",
+ "koma_source_sdk",
+ "serde_json",
+ "url",
 ]
 
 [[package]]
@@ -3191,6 +3211,16 @@ name = "koma_pgr_zh_source"
 version = "0.1.5"
 dependencies = [
  "koma_source_sdk",
+]
+
+[[package]]
+name = "koma_phdcomics_en_source"
+version = "0.1.0"
+dependencies = [
+ "dlmalloc",
+ "koma_source_sdk",
+ "serde_json",
+ "url",
 ]
 
 [[package]]

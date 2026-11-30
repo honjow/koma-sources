@@ -49,6 +49,9 @@
 | <img src="loadingartist-en/icon.png" width="24" alt=""> | loadingartist-en | Loading Artist | Gregor Czaykowski 公开幽默条漫归档（581 篇，直链缩略图），支持空词排序与关键词搜索。 |
 | <img src="birdandmoon-en/icon.png" width="24" alt=""> | birdandmoon-en | Bird and Moon | Rosemary Mosco 自然与动物科普漫画公开归档（176 篇，含多图篇），支持排序与搜索。 |
 | <img src="cucumberquest-en/icon.png" width="24" alt=""> | cucumberquest-en | Cucumber Quest | Gigi D.G. 奇幻冒险长篇全量官方公开连载（10 段 851 页，按需解析），支持状态筛选与章节排序。 |
+| <img src="exocomics-en/icon.png" width="24" alt=""> | exocomics-en | Extra Ordinary | Li Chen 幽默日常短篇漫公开归档（773 篇，直链缩略图），支持正倒序切换与关键词检索。 |
+| <img src="kiwiblitz-en/icon.png" width="24" alt=""> | kiwiblitz-en | Kiwi Blitz | Mary Cagle 科幻冒险长篇全量官方公开连载（27 个 Track），支持状态筛选与章节排序。 |
+| <img src="phdcomics-en/icon.png" width="24" alt=""> | phdcomics-en | PHD Comics | Jorge Cham 经典校园与学术生活讽刺条漫归档（1997–2018 年 22 个年度章节）。 |
 | <img src="bh3/icon.png" width="24" alt=""> | bh3 | 崩坏3 IP站 | 《崩坏3》IP站的官方漫画，按独立故事篇章收录。 |
 | <img src="fgo-zh/icon.png" width="24" alt=""> | fgo-zh | 从漫画了解！Fate/Grand Order | 仅收录第一系列 |
 | <img src="huanta-zh/icon.webp" width="24" alt=""> | huanta-zh | 幻塔官方中文漫画 | 每篇保留完整原图，评级未确认 |
