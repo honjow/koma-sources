@@ -3764,6 +3764,16 @@ dependencies = [
 ]
 
 [[package]]
+name = "koma_skywingknights_en_source"
+version = "0.1.0"
+dependencies = [
+ "dlmalloc",
+ "koma_source_sdk",
+ "serde_json",
+ "url",
+]
+
+[[package]]
 name = "koma_sleeplessdomain_en_source"
 version = "0.1.0"
 dependencies = [
@@ -3775,6 +3785,16 @@ dependencies = [
 
 [[package]]
 name = "koma_smbc_en_source"
+version = "0.1.0"
+dependencies = [
+ "dlmalloc",
+ "koma_source_sdk",
+ "serde_json",
+ "url",
+]
+
+[[package]]
+name = "koma_smojcosplay_en_source"
 version = "0.1.0"
 dependencies = [
  "dlmalloc",
@@ -4161,6 +4181,16 @@ dependencies = [
 [[package]]
 name = "koma_woaimanhua_source"
 version = "0.1.4"
+dependencies = [
+ "dlmalloc",
+ "koma_source_sdk",
+ "serde_json",
+ "url",
+]
+
+[[package]]
+name = "koma_woodenkatphoto_en_source"
+version = "0.1.0"
 dependencies = [
  "dlmalloc",
  "koma_source_sdk",
