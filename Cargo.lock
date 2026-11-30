@@ -1218,6 +1218,16 @@ dependencies = [
 ]
 
 [[package]]
+name = "koma_17173cosplay_zh_hans_source"
+version = "0.1.0"
+dependencies = [
+ "dlmalloc",
+ "koma_source_sdk",
+ "serde_json",
+ "url",
+]
+
+[[package]]
 name = "koma_acgn_source"
 version = "0.1.5"
 dependencies = [
@@ -2127,6 +2137,16 @@ dependencies = [
 
 [[package]]
 name = "koma_femjoyhunter_source"
+version = "0.1.0"
+dependencies = [
+ "dlmalloc",
+ "koma_source_sdk",
+ "serde_json",
+ "url",
+]
+
+[[package]]
+name = "koma_fetistov_en_source"
 version = "0.1.0"
 dependencies = [
  "dlmalloc",
@@ -3809,6 +3829,16 @@ dependencies = [
 
 [[package]]
 name = "koma_shonenjumpplus_ja_source"
+version = "0.1.0"
+dependencies = [
+ "dlmalloc",
+ "koma_source_sdk",
+ "serde_json",
+ "url",
+]
+
+[[package]]
+name = "koma_shunkan_en_source"
 version = "0.1.0"
 dependencies = [
  "dlmalloc",

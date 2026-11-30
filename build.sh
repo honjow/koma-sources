@@ -238,6 +238,9 @@ blackowlstudio-fr|blackowlstudio-fr|false|1.5.5
 gamerskycosplay-zh-hans|gamerskycosplay-zh-hans|false|1.5.5
 pixelatedimages-en|pixelatedimages-en|false|1.5.5
 animecinemaclub-en|animecinemaclub-en|false|1.5.5
+17173cosplay-zh-hans|17173cosplay-zh-hans|false|1.5.5
+fetistov-en|fetistov-en|false|1.5.5
+shunkan-en|shunkan-en|false|1.5.5
 eighteenmanhua|eighteenmanhua|true|1.6.1
 creativecomic|creativecomic|false|1.5.5
 kanman|kanman|false|1.4.1
