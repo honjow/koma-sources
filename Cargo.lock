@@ -1734,6 +1734,16 @@ dependencies = [
 ]
 
 [[package]]
+name = "koma_copper_en_source"
+version = "0.1.0"
+dependencies = [
+ "dlmalloc",
+ "koma_source_sdk",
+ "serde_json",
+ "url",
+]
+
+[[package]]
 name = "koma_copymanga_source"
 version = "0.1.10"
 dependencies = [
@@ -3420,6 +3430,16 @@ dependencies = [
 ]
 
 [[package]]
+name = "koma_scurry_en_source"
+version = "0.1.0"
+dependencies = [
+ "dlmalloc",
+ "koma_source_sdk",
+ "serde_json",
+ "url",
+]
+
+[[package]]
 name = "koma_shinchan_speedbinb_processor"
 version = "0.1.0"
 dependencies = [
@@ -3489,6 +3509,16 @@ name = "koma_sundaywebevery_ja_source"
 version = "0.1.0"
 dependencies = [
  "base64 0.22.1",
+ "dlmalloc",
+ "koma_source_sdk",
+ "serde_json",
+ "url",
+]
+
+[[package]]
+name = "koma_superherogirl_en_source"
+version = "0.1.0"
+dependencies = [
  "dlmalloc",
  "koma_source_sdk",
  "serde_json",

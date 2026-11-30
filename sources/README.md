@@ -58,6 +58,9 @@
 | <img src="wormworldsaga-en/icon.png" width="24" alt=""> | wormworldsaga-en | The Wormworld Saga | Daniel Lieske 全彩长篇数字绘本连载官网正篇（14 章 2481 张有序切图），支持检索与章序切换。 |
 | <img src="teadragonsociety-en/icon.png" width="24" alt=""> | teadragonsociety-en | The Tea Dragon Society | K. O'Neill 奇幻温情全年龄网漫初代故事全集（4 章 50 页），支持筛选、排序与续读。 |
 | <img src="atomicrobo-en/icon.png" width="24" alt=""> | atomicrobo-en | Atomic Robo | Tesladyne 科幻冒险正传系列归档（17 卷 93 期），支持多列表分页、状态筛选与章节排序。 |
+| <img src="copper-en/icon.png" width="24" alt=""> | copper-en | Copper | Kazu Kibuishi 全彩幻想小男孩与小狗画廊故事（44 篇完整归档），支持检索与章序切换。 |
+| <img src="scurry-en/icon.png" width="24" alt=""> | scurry-en | Scurry | Mac Smith 动物末日冒险全彩长篇官网正篇（291 贴含 10 个 Episode 开篇），支持多图序阅读。 |
+| <img src="superherogirl-en/icon.png" width="24" alt=""> | superherogirl-en | The Adventures of Superhero Girl | Faith Erin Hicks 艾斯纳奖全年龄黑白幽默超级英雄四格归档（100 篇）。 |
 | <img src="bh3/icon.png" width="24" alt=""> | bh3 | 崩坏3 IP站 | 《崩坏3》IP站的官方漫画，按独立故事篇章收录。 |
 | <img src="fgo-zh/icon.png" width="24" alt=""> | fgo-zh | 从漫画了解！Fate/Grand Order | 仅收录第一系列 |
 | <img src="huanta-zh/icon.webp" width="24" alt=""> | huanta-zh | 幻塔官方中文漫画 | 每篇保留完整原图，评级未确认 |
