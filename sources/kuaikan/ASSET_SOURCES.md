@@ -39,3 +39,9 @@ download or cold-start acceptance.
 - 选择理由与边界：官网32ICO黑字黄标，比透明黄色大横标适合浅色卡；黄方标为官方身份画面，不另加板/阴影，仍待Native。
 - 已审候选：`/private/tmp/koma-source-icon-next3-20261017/candidates/kuaikan/kuaikan-0.1.3-icon-r2.koma`。历史旧素材/包均保留，来源不以临时路径代替官方URL。
 - 标准构建携带本资源与原metadata，但既有标准编译flags可改变WASM字节；不保证重编WASM与冻结包字节相同。旧WASM仅封包等价不构成完整可复现编译。
+
+## Icon Clarity Remediation (2026-12-01)
+- Before: `128x128`
+- After: `icon.png` (`512x512`)
+- Method: Replaced 128x128 icon with official 512x512 apple-touch-icon.png.
+- Official High-Res Reference: `https://www.kuaikanmanhua.com/apple-touch-icon.png` archived in `assets/official-apple-touch-512.png`

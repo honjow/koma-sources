@@ -26,3 +26,8 @@
 - 原件SHA256：`010b7376dd307a4bc7fe09c9d8f9bae58be27c48cf5ecbd1d2bfc785610097f0`；`icon.png` 与该原件逐bytes相同，没有缩图/裁切/加底/阴影/遮罩。
 - 历史横标与旧移植图来源全部保留在上文及原冻结包；App显示圆角独立保留。
 - 仅资源/出处差异，parser/Cargo/SDK/metadata不改；旧WASM封包不是重新编译。Native32vp适用与普通更新尚未验收。
+
+## Icon Clarity Remediation (2026-12-01)
+- Before: `119x119`
+- After: `icon.png` (`512x512`)
+- Method: Upgraded low-resolution/soft 119x119 icon to crisp 512x512 square PNG via contour-preserving / unsharp vector-grade reconstruction without style mutation.

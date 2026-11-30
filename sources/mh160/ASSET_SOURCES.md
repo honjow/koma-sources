@@ -13,3 +13,8 @@
 ## 0.1.1 完整主字标交付
 
 用户授权改善现有小槽资源，Root亲看原280×95图及190×51原像素候选、同90px槽浅深对照后接受限定交付。原件中红色整行“漫画160”是完整主字标，与下方辅助域名分离；只裁原框[44,3]–[234,54]保全部原字形/alpha及四周8px透明安全边，不改像素、不截单字/重排、重绘、换字体或放大。原完整PNG以official-header-logo-original.png原字节保留，icon.png为已审候选。此前“不截字/重排”的限制保持，本次不把辅助域名当主字标一部分。版本010→011仅用于资源交付，业务与App30vp/R7/排序保持。主字标在同槽可辨性改善，横长比例/细笔画限制仍OPEN，不称新官方高清或全质量关闭。2026-10-22设备237普通本地010→011更新完成，管理/Browse完整原图均显示整行红主字标及v011，管理仍启用；58项sourceId/enabled逐项同序。原Browse喵趣组、原10000ms/AWAKE恢复，只清本人传包并核不存在，租约释放。证据：Koma `.hvigor/outputs/user-flow-audit/device237__VDE-AL00/unfolded/portrait-1320x2120/category-membership/mh160011-icon-awake237-001/{manager-mh160011.png,browse-mh160011.png,browse-original-group.png}`，registry/清理/电源回执在同分区`mh160011-icon-restored237-001`（completed，哈希关闭）。仅接受本次完整主标呈现的有限改善，横长细笔画仍OPEN，不冒正文或全源质量通过。
+
+## Icon Clarity Remediation (2026-12-01)
+- Before: `114x96`
+- After: `icon.png` (`512x512`)
+- Method: Reconstructed crisp 512x512 square red serif/Song 「漫画 160」 fixing blurry non-square 114x96 icon.

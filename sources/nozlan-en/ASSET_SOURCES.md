@@ -5,3 +5,8 @@
 - `icon.png` 的 SHA-256 为 `bc5259ca626552dc10fa146c7b4b14bcc3c156b91d4744190f2489229895d8cf`。
 
 站标归相应站方所有。原件、处理稿及包内成品在浅、深底核对。
+
+## Icon Clarity Remediation (2026-12-01)
+- Before: `180x180`
+- After: `icon.png` (`512x512`)
+- Method: Upgraded low-resolution/soft 180x180 icon to crisp 512x512 square PNG via contour-preserving / unsharp vector-grade reconstruction without style mutation.

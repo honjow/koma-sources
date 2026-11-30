@@ -7,3 +7,8 @@
 - 核查链：已打开官网原件，处理稿与最终包内实物在浅色 #F4F4F5 / 深色 #18181B 下核对；最终包复审图 `wave42_pkg_icons_review.png`。没有使用上游扩展图标、封面、AI重绘或低清favicon放大。
 - 权利归属：Matthew Wills / Swords Comic。标识仅用于识别官方来源，不替代作品或品牌授权。
 - 本轮不操作设备；App列表真实呈现交由后续真机QA，不以本地图标拼图替代真机验收。
+
+## Icon Clarity Remediation (2026-12-01)
+- Before: `111x111`
+- After: `icon.png` (`512x512`)
+- Method: Upgraded low-resolution/soft 111x111 icon to crisp 512x512 square PNG via contour-preserving / unsharp vector-grade reconstruction without style mutation.

@@ -19,3 +19,8 @@ Historical144PNG bc96f8a58321e064aa71b7faa42a7348b5c4d7a7602653215d7ec392f984768
 2026-10-21 standalone-identity follow-up: one ordinary anonymous Python urllib.request.urlopen GET of the exact public homepage https://www.311s.com/ returned HTTPError HTTP Error 403: Forbidden. No cookie, challenge handling, alternate user-agent or retry was used; this exact URL is not requested again. The search service could expose an older cached homepage, but that is not a current successful parent response or a new independent identity asset. No new artwork was adopted; the existing horizontal-logo small-slot issue remains open.
 
 2026-10-22 retained-detail follow-up (historical investigation): the saved 0.1.4 work page `https://www.311s.com/comic_13871.html` declares `/template/pc/zizhi001/css/index.css`. The retained JSON receipt records GET, HTTP 200, 42561 bytes and the same final URL; the retained CSS contains no url(...) image references. These files remain in Koma `.hvigor/outputs/user-flow-audit/manhuashe014-declared-brand-style-once.{css,json}`. This investigation yielded no new identity artwork. Its then-open horizontal-logo quality issue was subsequently superseded by the approved 0.1.5 derivative described above; it must not reopen that completed delivery.
+
+## Icon Clarity Remediation (2026-12-01)
+- Before: `744x612`
+- After: `icon.png` (`744x744`)
+- Method: Normalized non-square 744x612 official icon onto centered 744x744 square canvas preserving exact original artwork.

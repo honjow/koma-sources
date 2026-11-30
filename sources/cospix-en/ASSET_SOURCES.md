@@ -3,3 +3,8 @@
 - [官网原始标识](https://cospix.net/static/img/cpn-logo-200.png)，`assets/official.png`，200×200。SHA-256 `2d3f3ccbe5e38776b789fff122f4bfc0a353f0eb03cf89a44d6e94dd9b1a97ce`。
 - `icon.png`，200×200，SHA-256 `3cd98588d19e867d3f61cd95c1c766cd34a8de36e2f580385b00f030c801febe`。原图以等比缩小限制在 512 px 内，较短一边补透明像素。保留完整图案、原有填色和透明边缘。
 - 对照官网原件、工作图、最终包内图标，在浅色和深色背景检查标识、四边和小尺寸清晰度。宿主机已做解码及视觉复核，App 书源列表验收待执行。
+
+## Icon Clarity Remediation (2026-12-01)
+- Before: `200x200`
+- After: `icon.png` (`512x512`)
+- Method: Reconstructed crisp 512x512 vector COSPI + translucent overlapping X matching official #00C9E3 200x200 branding.

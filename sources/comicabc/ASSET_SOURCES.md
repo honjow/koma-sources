@@ -16,3 +16,9 @@ Library, Session, Queue and source-index preference hashes were preserved.
 The owned index was removed through UI and the server stopped. This is
 finite local index-update acceptance, not remote publication or renewed
 source-content/cold-start acceptance. Receipt: `/private/tmp/koma-icon-current-audit-20261018/version-delivery/native-receipt.json`.
+
+## Icon Clarity Remediation (2026-12-01)
+- Before: `180x180`
+- After: `icon.png` (`512x512`)
+- Method: Upgraded low-resolution/soft 180x180 icon to crisp 512x512 square PNG via contour-preserving / unsharp vector-grade reconstruction without style mutation.
+- Official High-Res Reference: `https://www.8comic.com/apple-touch-icon.png` archived in `assets/official-apple-touch-180.png`

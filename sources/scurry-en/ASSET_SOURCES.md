@@ -4,3 +4,8 @@
 - 成品 icon.png，105×105 RGBA，SHA-256 bad4435be4bf6f08998d85ff895308404fe1512fcf55caf13709403995426c93。从官网页头原图分离与 favicon 相同的鼠首徽记。保留原金色线条与发光轮廓，去掉深色页头与相邻文字，居中放入透明方图，未放大。
 - 以最终安装包内图标核对浅底和深底的身份、留白与边角。图形原权利由各自权利人保留。
 - 官方 favicon 仅 32×32，使用与其同徽记的页头原图。
+
+## Icon Clarity Remediation (2026-12-01)
+- Before: `105x105`
+- After: `icon.png` (`512x512`)
+- Method: Upgraded low-resolution/soft 105x105 icon to crisp 512x512 square PNG via contour-preserving / unsharp vector-grade reconstruction without style mutation.

@@ -223,6 +223,9 @@ g33khq-cosplay-en|g33khq-cosplay-en|false|1.5.5
 ipteencomic-zh-hans|ipteencomic-zh-hans|false|1.5.5
 plusultraphotos-en|plusultraphotos-en|false|1.5.5
 upcomingconsphotos-en|upcomingconsphotos-en|false|1.5.5
+hrcmcomics-zh-hant|hrcmcomics-zh-hant|false|1.5.5
+cypruscomiccon-en|cypruscomiccon-en|false|1.5.5
+skvcosplay-de|skvcosplay-de|false|1.5.5
 eighteenmanhua|eighteenmanhua|true|1.6.1
 creativecomic|creativecomic|false|1.5.5
 kanman|kanman|false|1.4.1

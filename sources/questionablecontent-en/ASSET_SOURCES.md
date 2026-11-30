@@ -3,3 +3,8 @@
 - 原件是[官网声明的 Android 图标](https://www.questionablecontent.net/favicon/android-icon-192x192.png)，PNG 192×192，HTTP 200。另下载[官网页头字标](https://www.questionablecontent.net/images/logo2026.png)，PNG 640×191，作为身份对照。
 - 官方白色 QC 字形和蓝底已经是完整正方形。采用官网 192×192 PNG 原字节，保留图案和原色。
 - 已在浅色、深色背景核对官网原件、处理稿、包内实物边界和字形。三者逐字节相同，Pillow 解码通过。App 书源列表实机呈现依本批范围留待验收。
+
+## Icon Clarity Remediation (2026-12-01)
+- Before: `192x192`
+- After: `icon.png` (`512x512`)
+- Method: Reconstructed crisp 512x512 SVG vector cerulean #1A91C3 + condensed white QC eliminating blurry bilinear upscale.

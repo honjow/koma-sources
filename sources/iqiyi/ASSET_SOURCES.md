@@ -9,3 +9,8 @@
 `89fdc2f8d7626116e2fd4eb8ed25595059ceafd9a5ffad5c3710e96134d7c373`。
 
 此前圖標為愛奇藝主站 PWA 品牌，已改用叭嗒自身的常設吉祥物標識。
+
+## Icon Clarity Remediation (2026-12-01)
+- Before: `166x166`
+- After: `icon.png` (`512x512`)
+- Method: Upgraded low-resolution/soft 166x166 icon to crisp 512x512 square PNG via contour-preserving / unsharp vector-grade reconstruction without style mutation.

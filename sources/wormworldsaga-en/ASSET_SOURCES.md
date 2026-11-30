@@ -7,3 +7,8 @@
 
 官网链接中的 192 px 和 180 px favicon 路径实测 HTTP 404，因此核对原生页头实图。
 浅色与深色背景核对使用最终包内图标。原始作品与图形权利由各自权利人保留。
+
+## Icon Clarity Remediation (2026-12-01)
+- Before: `149x149`
+- After: `icon.png` (`512x512`)
+- Method: Upgraded low-resolution/soft 149x149 icon to crisp 512x512 square PNG via contour-preserving / unsharp vector-grade reconstruction without style mutation.

@@ -1270,7 +1270,7 @@ dependencies = [
 
 [[package]]
 name = "koma_asmhentai_zh_source"
-version = "0.1.9"
+version = "0.1.10"
 dependencies = [
  "koma_source_sdk",
 ]
@@ -1318,7 +1318,7 @@ dependencies = [
 
 [[package]]
 name = "koma_bh3_source"
-version = "0.1.5"
+version = "0.1.6"
 dependencies = [
  "koma_source_sdk",
 ]
@@ -1398,7 +1398,7 @@ dependencies = [
 
 [[package]]
 name = "koma_boylove_source"
-version = "0.1.3"
+version = "0.1.4"
 dependencies = [
  "dlmalloc",
  "koma_source_sdk",
@@ -1409,7 +1409,7 @@ dependencies = [
 
 [[package]]
 name = "koma_budingmanhua_source"
-version = "0.1.2"
+version = "0.1.3"
 dependencies = [
  "dlmalloc",
  "koma_source_sdk",
@@ -1419,7 +1419,7 @@ dependencies = [
 
 [[package]]
 name = "koma_buondua_source"
-version = "0.1.4"
+version = "0.1.5"
 dependencies = [
  "koma_source_sdk",
 ]
@@ -1462,7 +1462,7 @@ dependencies = [
 
 [[package]]
 name = "koma_chinacos_ja_source"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "dlmalloc",
  "koma_source_sdk",
@@ -1479,7 +1479,7 @@ dependencies = [
 
 [[package]]
 name = "koma_comicabc_source"
-version = "0.1.17"
+version = "0.1.18"
 dependencies = [
  "koma_source_sdk",
 ]
@@ -1805,7 +1805,7 @@ dependencies = [
 
 [[package]]
 name = "koma_copymanga_source"
-version = "0.1.10"
+version = "0.1.11"
 dependencies = [
  "dlmalloc",
  "koma_source_sdk",
@@ -1818,7 +1818,7 @@ dependencies = [
 
 [[package]]
 name = "koma_cospix_en_source"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "dlmalloc",
  "koma_source_sdk",
@@ -1868,6 +1868,16 @@ dependencies = [
 ]
 
 [[package]]
+name = "koma_cypruscomiccon_en_source"
+version = "0.1.0"
+dependencies = [
+ "dlmalloc",
+ "koma_source_sdk",
+ "serde_json",
+ "url",
+]
+
+[[package]]
 name = "koma_daughterofthelilies_en_source"
 version = "0.1.0"
 dependencies = [
@@ -1889,7 +1899,7 @@ dependencies = [
 
 [[package]]
 name = "koma_dbmultiverse_en_source"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "dlmalloc",
  "koma_source_sdk",
@@ -1899,7 +1909,7 @@ dependencies = [
 
 [[package]]
 name = "koma_dbmultiverse_zh_source"
-version = "0.1.7"
+version = "0.1.8"
 dependencies = [
  "koma_source_sdk",
 ]
@@ -1943,7 +1953,7 @@ dependencies = [
 
 [[package]]
 name = "koma_dogemanga_source"
-version = "0.1.3"
+version = "0.1.4"
 dependencies = [
  "dlmalloc",
  "koma_source_sdk",
@@ -1953,7 +1963,7 @@ dependencies = [
 
 [[package]]
 name = "koma_dongmanmanhua_source"
-version = "0.1.9"
+version = "0.1.10"
 dependencies = [
  "koma_source_sdk",
 ]
@@ -1988,7 +1998,7 @@ dependencies = [
 
 [[package]]
 name = "koma_dynasty_en_source"
-version = "0.1.2"
+version = "0.1.3"
 dependencies = [
  "dlmalloc",
  "koma_source_sdk",
@@ -2046,7 +2056,7 @@ dependencies = [
 
 [[package]]
 name = "koma_familycouncil_zh_hant_source"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "dlmalloc",
  "koma_source_sdk",
@@ -2171,7 +2181,7 @@ dependencies = [
 
 [[package]]
 name = "koma_ganganonline_ja_source"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "dlmalloc",
  "koma_source_sdk",
@@ -2363,7 +2373,7 @@ dependencies = [
 
 [[package]]
 name = "koma_hanman18_source"
-version = "0.1.8"
+version = "0.1.9"
 dependencies = [
  "koma_source_sdk",
 ]
@@ -2419,7 +2429,7 @@ dependencies = [
 
 [[package]]
 name = "koma_hentaihand_zh_source"
-version = "0.1.5"
+version = "0.1.6"
 dependencies = [
  "koma_source_sdk",
 ]
@@ -2435,7 +2445,7 @@ dependencies = [
 
 [[package]]
 name = "koma_hikarinagi_source"
-version = "0.1.3"
+version = "0.1.4"
 dependencies = [
  "aes",
  "base64 0.22.1",
@@ -2474,7 +2484,7 @@ dependencies = [
 
 [[package]]
 name = "koma_housepets_en_source"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "dlmalloc",
  "koma_source_sdk",
@@ -2484,6 +2494,16 @@ dependencies = [
 
 [[package]]
 name = "koma_howtobeawerewolf_en_source"
+version = "0.1.0"
+dependencies = [
+ "dlmalloc",
+ "koma_source_sdk",
+ "serde_json",
+ "url",
+]
+
+[[package]]
+name = "koma_hrcmcomics_zh_hant_source"
 version = "0.1.0"
 dependencies = [
  "dlmalloc",
@@ -2522,7 +2542,7 @@ dependencies = [
 
 [[package]]
 name = "koma_ikanmh_source"
-version = "0.1.3"
+version = "0.1.4"
 dependencies = [
  "dlmalloc",
  "koma_source_sdk",
@@ -2566,7 +2586,7 @@ dependencies = [
 
 [[package]]
 name = "koma_iqiyi_source"
-version = "0.1.6"
+version = "0.1.7"
 dependencies = [
  "koma_source_sdk",
 ]
@@ -2580,7 +2600,7 @@ dependencies = [
 
 [[package]]
 name = "koma_jcomic_source"
-version = "0.1.1"
+version = "0.1.2"
 dependencies = [
  "base64 0.22.1",
  "dlmalloc",
@@ -2591,7 +2611,7 @@ dependencies = [
 
 [[package]]
 name = "koma_jinmantiantang_source"
-version = "0.1.11"
+version = "0.1.12"
 dependencies = [
  "aes",
  "base64 0.22.1",
@@ -2705,7 +2725,7 @@ dependencies = [
 
 [[package]]
 name = "koma_kiutaku_source"
-version = "0.1.2"
+version = "0.1.3"
 dependencies = [
  "dlmalloc",
  "koma_source_sdk",
@@ -2734,7 +2754,7 @@ dependencies = [
 
 [[package]]
 name = "koma_kuaikan_source"
-version = "0.1.13"
+version = "0.1.14"
 dependencies = [
  "koma_source_sdk",
 ]
@@ -2752,7 +2772,7 @@ dependencies = [
 
 [[package]]
 name = "koma_lackadaisy_en_source"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "dlmalloc",
  "koma_source_sdk",
@@ -2806,7 +2826,7 @@ dependencies = [
 
 [[package]]
 name = "koma_longjm_source"
-version = "0.1.5"
+version = "0.1.6"
 dependencies = [
  "koma_source_sdk",
 ]
@@ -2846,7 +2866,7 @@ dependencies = [
 
 [[package]]
 name = "koma_majsoul_zh_source"
-version = "0.1.2"
+version = "0.1.3"
 dependencies = [
  "koma_source_sdk",
 ]
@@ -2871,7 +2891,7 @@ dependencies = [
 
 [[package]]
 name = "koma_mangabox_ja_source"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "dlmalloc",
  "koma_source_sdk",
@@ -2909,7 +2929,7 @@ dependencies = [
 
 [[package]]
 name = "koma_mangameets_ja_source"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "dlmalloc",
  "koma_source_sdk",
@@ -2999,7 +3019,7 @@ dependencies = [
 
 [[package]]
 name = "koma_manhuamanga_source"
-version = "0.1.1"
+version = "0.1.2"
 dependencies = [
  "dlmalloc",
  "koma_source_sdk",
@@ -3016,14 +3036,14 @@ dependencies = [
 
 [[package]]
 name = "koma_manhuashe_source"
-version = "0.1.17"
+version = "0.1.18"
 dependencies = [
  "koma_source_sdk",
 ]
 
 [[package]]
 name = "koma_manhuawu_source"
-version = "0.1.18"
+version = "0.1.19"
 dependencies = [
  "koma_source_sdk",
 ]
@@ -3058,7 +3078,7 @@ dependencies = [
 
 [[package]]
 name = "koma_manylemons_en_source"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "dlmalloc",
  "koma_source_sdk",
@@ -3078,7 +3098,7 @@ dependencies = [
 
 [[package]]
 name = "koma_metamanga_zh_hant_source"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "dlmalloc",
  "koma_source_sdk",
@@ -3098,28 +3118,28 @@ dependencies = [
 
 [[package]]
 name = "koma_mh1234_source"
-version = "0.1.16"
+version = "0.1.17"
 dependencies = [
  "koma_source_sdk",
 ]
 
 [[package]]
 name = "koma_mh160_source"
-version = "0.1.14"
+version = "0.1.15"
 dependencies = [
  "koma_source_sdk",
 ]
 
 [[package]]
 name = "koma_miaoqu_source"
-version = "0.1.9"
+version = "0.1.10"
 dependencies = [
  "koma_source_sdk",
 ]
 
 [[package]]
 name = "koma_mikagogo_source"
-version = "0.1.2"
+version = "0.1.3"
 dependencies = [
  "dlmalloc",
  "koma_source_sdk",
@@ -3129,7 +3149,7 @@ dependencies = [
 
 [[package]]
 name = "koma_misskon_source"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "dlmalloc",
  "koma_source_sdk",
@@ -3193,7 +3213,7 @@ dependencies = [
 
 [[package]]
 name = "koma_nakedpics_source"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "dlmalloc",
  "koma_source_sdk",
@@ -3203,7 +3223,7 @@ dependencies = [
 
 [[package]]
 name = "koma_namepara_zh_hant_source"
-version = "0.1.5"
+version = "0.1.6"
 dependencies = [
  "koma_source_sdk",
 ]
@@ -3348,7 +3368,7 @@ dependencies = [
 
 [[package]]
 name = "koma_navercomic_ko_source"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "dlmalloc",
  "koma_source_sdk",
@@ -3358,7 +3378,7 @@ dependencies = [
 
 [[package]]
 name = "koma_nhentaito_zh_source"
-version = "0.1.10"
+version = "0.1.11"
 dependencies = [
  "koma_source_sdk",
 ]
@@ -3389,7 +3409,7 @@ dependencies = [
 
 [[package]]
 name = "koma_novelcool_source"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "dlmalloc",
  "koma_source_sdk",
@@ -3406,7 +3426,7 @@ dependencies = [
 
 [[package]]
 name = "koma_nozlan_en_source"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "dlmalloc",
  "koma_source_sdk",
@@ -3451,7 +3471,7 @@ dependencies = [
 
 [[package]]
 name = "koma_ozyandmillie_en_source"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "dlmalloc",
  "koma_source_sdk",
@@ -3468,7 +3488,7 @@ dependencies = [
 
 [[package]]
 name = "koma_peppercarrot_source"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "dlmalloc",
  "koma_source_sdk",
@@ -3485,7 +3505,7 @@ dependencies = [
 
 [[package]]
 name = "koma_phdcomics_en_source"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "dlmalloc",
  "koma_source_sdk",
@@ -3524,7 +3544,7 @@ dependencies = [
 
 [[package]]
 name = "koma_plusultraphotos_en_source"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "dlmalloc",
  "koma_source_sdk",
@@ -3569,7 +3589,7 @@ dependencies = [
 
 [[package]]
 name = "koma_questionablecontent_en_source"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "dlmalloc",
  "koma_source_sdk",
@@ -3579,7 +3599,7 @@ dependencies = [
 
 [[package]]
 name = "koma_relamanhua_source"
-version = "0.1.2"
+version = "0.1.3"
 dependencies = [
  "dlmalloc",
  "koma_source_sdk",
@@ -3596,7 +3616,7 @@ dependencies = [
 
 [[package]]
 name = "koma_riceboy_en_source"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "dlmalloc",
  "koma_source_sdk",
@@ -3644,7 +3664,7 @@ dependencies = [
 
 [[package]]
 name = "koma_saizensen_ja_source"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "dlmalloc",
  "koma_source_sdk",
@@ -3664,7 +3684,7 @@ dependencies = [
 
 [[package]]
 name = "koma_savagechickens_en_source"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "dlmalloc",
  "koma_source_sdk",
@@ -3691,7 +3711,7 @@ dependencies = [
 
 [[package]]
 name = "koma_scurry_en_source"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "dlmalloc",
  "koma_source_sdk",
@@ -3719,7 +3739,7 @@ dependencies = [
 
 [[package]]
 name = "koma_simplyhentai_zh_source"
-version = "0.1.11"
+version = "0.1.12"
 dependencies = [
  "koma_source_sdk",
 ]
@@ -3731,6 +3751,16 @@ dependencies = [
  "aes",
  "cbc",
  "koma_source_sdk",
+]
+
+[[package]]
+name = "koma_skvcosplay_de_source"
+version = "0.1.0"
+dependencies = [
+ "dlmalloc",
+ "koma_source_sdk",
+ "serde_json",
+ "url",
 ]
 
 [[package]]
@@ -3766,7 +3796,7 @@ version = "0.2.0"
 
 [[package]]
 name = "koma_standstillstaysilent_en_source"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "dlmalloc",
  "koma_source_sdk",
@@ -3776,7 +3806,7 @@ dependencies = [
 
 [[package]]
 name = "koma_strays_en_source"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "dlmalloc",
  "koma_source_sdk",
@@ -3797,7 +3827,7 @@ dependencies = [
 
 [[package]]
 name = "koma_superherogirl_en_source"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "dlmalloc",
  "koma_source_sdk",
@@ -3807,7 +3837,7 @@ dependencies = [
 
 [[package]]
 name = "koma_swordscomic_en_source"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "dlmalloc",
  "koma_source_sdk",
@@ -3848,7 +3878,7 @@ dependencies = [
 
 [[package]]
 name = "koma_tencentcomics_source"
-version = "0.1.8"
+version = "0.1.9"
 dependencies = [
  "koma_source_sdk",
 ]
@@ -3872,7 +3902,7 @@ dependencies = [
 
 [[package]]
 name = "koma_thegamercat_en_source"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "dlmalloc",
  "koma_source_sdk",
@@ -3892,7 +3922,7 @@ dependencies = [
 
 [[package]]
 name = "koma_tibiucomics_source"
-version = "0.1.3"
+version = "0.1.4"
 dependencies = [
  "dlmalloc",
  "koma_source_sdk",
@@ -3958,7 +3988,7 @@ dependencies = [
 
 [[package]]
 name = "koma_twi4_ja_source"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "dlmalloc",
  "koma_source_sdk",
@@ -3968,7 +3998,7 @@ dependencies = [
 
 [[package]]
 name = "koma_upcomingconsphotos_en_source"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "dlmalloc",
  "koma_source_sdk",
@@ -4002,7 +4032,7 @@ dependencies = [
 
 [[package]]
 name = "koma_voyceme_source"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "dlmalloc",
  "koma_source_sdk",
@@ -4022,7 +4052,7 @@ dependencies = [
 
 [[package]]
 name = "koma_webkomph_source"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "dlmalloc",
  "koma_source_sdk",
@@ -4130,7 +4160,7 @@ dependencies = [
 
 [[package]]
 name = "koma_woaimanhua_source"
-version = "0.1.3"
+version = "0.1.4"
 dependencies = [
  "dlmalloc",
  "koma_source_sdk",
@@ -4150,7 +4180,7 @@ dependencies = [
 
 [[package]]
 name = "koma_wormworldsaga_en_source"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "dlmalloc",
  "koma_source_sdk",
@@ -4201,7 +4231,7 @@ dependencies = [
 
 [[package]]
 name = "koma_xiutaku_source"
-version = "0.1.6"
+version = "0.1.7"
 dependencies = [
  "dlmalloc",
  "koma_source_sdk",
@@ -4227,7 +4257,7 @@ dependencies = [
 
 [[package]]
 name = "koma_xsnvshen_source"
-version = "0.1.2"
+version = "0.1.3"
 dependencies = [
  "dlmalloc",
  "koma_source_sdk",
@@ -4247,7 +4277,7 @@ dependencies = [
 
 [[package]]
 name = "koma_yiqiqimanhua_source"
-version = "0.1.1"
+version = "0.1.2"
 dependencies = [
  "dlmalloc",
  "koma_source_sdk",
@@ -4271,7 +4301,7 @@ dependencies = [
 
 [[package]]
 name = "koma_zenpencils_en_source"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "dlmalloc",
  "koma_source_sdk",
@@ -4281,7 +4311,7 @@ dependencies = [
 
 [[package]]
 name = "koma_zerobyw_source"
-version = "0.1.14"
+version = "0.1.15"
 dependencies = [
  "koma_source_sdk",
 ]

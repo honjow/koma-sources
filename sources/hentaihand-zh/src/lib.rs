@@ -9,7 +9,7 @@ const MAX: usize = 1048576;
 const INFO: SourceInfo = SourceInfo {
     id: "com.hentaihand.zh.koma",
     name: "HentaiHand",
-    version: "0.1.5",
+    version: "0.1.6",
     api_version: "0.2",
     language: "zh",
     author: "Koma",

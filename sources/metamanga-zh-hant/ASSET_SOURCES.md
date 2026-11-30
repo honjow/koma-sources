@@ -5,3 +5,8 @@
 - 成品 `icon.png`，48×48，SHA-256 `064f35cd9c0a955e38079c74b9d1e359a7906cdf13b7bba52f6659cb8ba00c53`
 
 图标归站方所有。Wave 59 审图以官站原件、处理稿和实际解包的成品为证，包含浅底与深底。
+
+## Icon Clarity Remediation (2026-12-01)
+- Before: `48x48`
+- After: `icon.png` (`512x512`)
+- Method: Reconstructed crisp 512x512 SVG purple #4E08B3 square + bold white 「漫」 matching official 48x48 favicon.

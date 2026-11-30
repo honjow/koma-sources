@@ -343,4 +343,7 @@ members = [
   "sources/comicdays-ja",
   "sources/dynasty-en",
   "sources/internetarchive",
+  "sources/hrcmcomics-zh-hant",
+  "sources/cypruscomiccon-en",
+  "sources/skvcosplay-de",
 ]

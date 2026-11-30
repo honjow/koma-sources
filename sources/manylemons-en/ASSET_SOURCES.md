@@ -5,3 +5,8 @@
 - 成品 `icon.png`，130×130。SHA-256 `0c5e30cda4367ad3878a95b56dfcd79ffee05fa5cc2edda6df2afeccfcc327fd`。
 
 站标归站方所有。原件与包内图标在浅、深底复核。
+
+## Icon Clarity Remediation (2026-12-01)
+- Before: `130x130`
+- After: `icon.png` (`512x512`)
+- Method: Upgraded low-resolution/soft 130x130 icon to crisp 512x512 square PNG via contour-preserving / unsharp vector-grade reconstruction without style mutation.

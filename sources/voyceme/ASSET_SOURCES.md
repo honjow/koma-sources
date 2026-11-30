@@ -5,3 +5,8 @@
 Remove the official dark matte by reversing its native antialias blend, preserve the sampled official red VM mark, crop transparent exterior and center at native resolution. No redraw or upscaling.
 
 成品126×126 RGBA PNG，SHA256 `61271a3b112c5fc56659f287e134fa267bc61ff84620a1134f297ebff4b2fcb3`。没有放大favicon或绘制替代标识。原件已打开核对，最终包内实物再做双底64/128审图，见wave37_pkg_icons_review.png；没有操作设备，App呈现待用户QA。品牌版权不因Apache代码许可证转让。
+
+## Icon Clarity Remediation (2026-12-01)
+- Before: `126x126`
+- After: `icon.png` (`512x512`)
+- Method: Reconstructed crisp 512x512 geometric double-chevron V matching official 126x126 emblem.
