@@ -1313,6 +1313,16 @@ dependencies = [
 ]
 
 [[package]]
+name = "koma_birdandmoon_en_source"
+version = "0.1.0"
+dependencies = [
+ "dlmalloc",
+ "koma_source_sdk",
+ "serde_json",
+ "url",
+]
+
+[[package]]
 name = "koma_bluearchive_zh_source"
 version = "0.1.3"
 dependencies = [
@@ -1744,6 +1754,16 @@ dependencies = [
  "koma_source_sdk",
  "serde_json",
  "sha2",
+ "url",
+]
+
+[[package]]
+name = "koma_cucumberquest_en_source"
+version = "0.1.0"
+dependencies = [
+ "dlmalloc",
+ "koma_source_sdk",
+ "serde_json",
  "url",
 ]
 
@@ -2519,6 +2539,16 @@ dependencies = [
 
 [[package]]
 name = "koma_litterboxcomics_en_source"
+version = "0.1.0"
+dependencies = [
+ "dlmalloc",
+ "koma_source_sdk",
+ "serde_json",
+ "url",
+]
+
+[[package]]
+name = "koma_loadingartist_en_source"
 version = "0.1.0"
 dependencies = [
  "dlmalloc",

@@ -46,6 +46,9 @@
 | <img src="gunnerkrigg-en/icon.png" width="24" alt=""> | gunnerkrigg-en | Gunnerkrigg Court | Tom Siddell 奇幻科幻长篇全量官方公开连载（103 章），支持章节排序与连载状态筛选。 |
 | <img src="sleeplessdomain-en/icon.png" width="24" alt=""> | sleeplessdomain-en | Sleepless Domain | Mary Cagle 魔法少女悬疑长篇官方公开连载（含插话与完整章节列表）。 |
 | <img src="turnoff-en/icon.png" width="24" alt=""> | turnoff-en | turnoff.us | Daniel Stori 程序员与系统开发短篇漫官方公开归档，支持空词多排序与关键词搜索。 |
+| <img src="loadingartist-en/icon.png" width="24" alt=""> | loadingartist-en | Loading Artist | Gregor Czaykowski 公开幽默条漫归档（581 篇，直链缩略图），支持空词排序与关键词搜索。 |
+| <img src="birdandmoon-en/icon.png" width="24" alt=""> | birdandmoon-en | Bird and Moon | Rosemary Mosco 自然与动物科普漫画公开归档（176 篇，含多图篇），支持排序与搜索。 |
+| <img src="cucumberquest-en/icon.png" width="24" alt=""> | cucumberquest-en | Cucumber Quest | Gigi D.G. 奇幻冒险长篇全量官方公开连载（10 段 851 页，按需解析），支持状态筛选与章节排序。 |
 | <img src="bh3/icon.png" width="24" alt=""> | bh3 | 崩坏3 IP站 | 《崩坏3》IP站的官方漫画，按独立故事篇章收录。 |
 | <img src="fgo-zh/icon.png" width="24" alt=""> | fgo-zh | 从漫画了解！Fate/Grand Order | 仅收录第一系列 |
 | <img src="huanta-zh/icon.webp" width="24" alt=""> | huanta-zh | 幻塔官方中文漫画 | 每篇保留完整原图，评级未确认 |

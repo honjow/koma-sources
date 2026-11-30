@@ -172,6 +172,9 @@ docrat-en|docrat-en|false|1.5.5
 gunnerkrigg-en|gunnerkrigg-en|false|1.5.5
 sleeplessdomain-en|sleeplessdomain-en|false|1.5.5
 turnoff-en|turnoff-en|false|1.5.5
+loadingartist-en|loadingartist-en|false|1.5.5
+birdandmoon-en|birdandmoon-en|false|1.5.5
+cucumberquest-en|cucumberquest-en|false|1.5.5
 eighteenmanhua|eighteenmanhua|true|1.6.1
 creativecomic|creativecomic|false|1.5.5
 kanman|kanman|false|1.4.1
