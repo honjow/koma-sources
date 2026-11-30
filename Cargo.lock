@@ -1817,6 +1817,16 @@ dependencies = [
 ]
 
 [[package]]
+name = "koma_cospix_en_source"
+version = "0.1.0"
+dependencies = [
+ "dlmalloc",
+ "koma_source_sdk",
+ "serde_json",
+ "url",
+]
+
+[[package]]
 name = "koma_cosplaymode_ja_source"
 version = "0.1.0"
 dependencies = [
@@ -2035,6 +2045,16 @@ dependencies = [
 ]
 
 [[package]]
+name = "koma_familycouncil_zh_hant_source"
+version = "0.1.0"
+dependencies = [
+ "dlmalloc",
+ "koma_source_sdk",
+ "serde_json",
+ "url",
+]
+
+[[package]]
 name = "koma_fantuanmanhua_zh_hant_source"
 version = "0.1.0"
 dependencies = [
@@ -2131,6 +2151,16 @@ dependencies = [
 
 [[package]]
 name = "koma_ftvhunter_source"
+version = "0.1.0"
+dependencies = [
+ "dlmalloc",
+ "koma_source_sdk",
+ "serde_json",
+ "url",
+]
+
+[[package]]
+name = "koma_g33khq_cosplay_en_source"
 version = "0.1.0"
 dependencies = [
  "dlmalloc",

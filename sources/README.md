@@ -91,6 +91,9 @@
 | <img src="tntb-comics-zh-hant/icon.png" width="24" alt=""> | tntb-comics-zh-hant | 臺南財稅漫畫展 | 繁体中文官方税务宣导漫画展归档，收录113–114年社会组与高中职组四格与主题漫画。 |
 | <img src="worldcosplaysummit-ja/icon.png" width="24" alt=""> | worldcosplaysummit-ja | 世界コスプレサミット公式アーカイブ | 世界 Cosplay Summit 官网公开历史档案，收录 2016–2018 年百支参赛代表队真人摄影。 |
 | <img src="dragonconphotos-en/icon.png" width="24" alt=""> | dragonconphotos-en | Dragon Con Photos · Adventures in Atlanta | Dragon Con 专题真人 Cosplay 现场摄影档案，收录 2023–2026 年高清图文画廊。 |
+| <img src="familycouncil-zh-hant/icon.png" width="24" alt=""> | familycouncil-zh-hant | 開心家庭網絡・連環漫畫 | 繁体中文香港家庭议会公开连环漫画，收录36篇家庭生活图文短篇，支持排序与搜索。 |
+| <img src="cospix-en/icon.png" width="24" alt=""> | cospix-en | Cospix | Cosplay 社区公开相簿摄影档案，支持稳定目录浏览、站内检索与高清照片阅读。 |
+| <img src="g33khq-cosplay-en/icon.png" width="24" alt=""> | g33khq-cosplay-en | G33K-HQ Cosplay Galleries | 欧美漫展专题 Cosplay 真人现场摄影档案（收录 Fanime、GalaxyCon 等高清图文图集）。 |
 | <img src="bh3/icon.png" width="24" alt=""> | bh3 | 崩坏3 IP站 | 《崩坏3》IP站的官方漫画，按独立故事篇章收录。 |
 | <img src="fgo-zh/icon.png" width="24" alt=""> | fgo-zh | 从漫画了解！Fate/Grand Order | 仅收录第一系列 |
 | <img src="huanta-zh/icon.webp" width="24" alt=""> | huanta-zh | 幻塔官方中文漫画 | 每篇保留完整原图，评级未确认 |

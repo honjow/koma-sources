@@ -217,6 +217,9 @@ manylemons-en|manylemons-en|false|1.5.5
 tntb-comics-zh-hant|tntb-comics-zh-hant|false|1.5.5
 worldcosplaysummit-ja|worldcosplaysummit-ja|false|1.5.5
 dragonconphotos-en|dragonconphotos-en|false|1.5.5
+familycouncil-zh-hant|familycouncil-zh-hant|false|1.5.5
+cospix-en|cospix-en|false|1.5.5
+g33khq-cosplay-en|g33khq-cosplay-en|false|1.5.5
 eighteenmanhua|eighteenmanhua|true|1.6.1
 creativecomic|creativecomic|false|1.5.5
 kanman|kanman|false|1.4.1
