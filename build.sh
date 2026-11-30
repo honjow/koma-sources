@@ -199,6 +199,9 @@ blindsprings-en|blindsprings-en|false|1.5.5
 daughterofthelilies-en|daughterofthelilies-en|false|1.5.5
 strays-en|strays-en|false|1.5.5
 thegamercat-en|thegamercat-en|false|1.5.5
+witchy-en|witchy-en|false|1.5.5
+housepets-en|housepets-en|false|1.5.5
+howtobeawerewolf-en|howtobeawerewolf-en|false|1.5.5
 eighteenmanhua|eighteenmanhua|true|1.6.1
 creativecomic|creativecomic|false|1.5.5
 kanman|kanman|false|1.4.1
@@ -340,39 +343,39 @@ internetarchive|internetarchive|false|0.1.0
 SOURCE_APP_VERSION_RE='^(0|[1-9][0-9]{0,8})\.(0|[1-9][0-9]{0,8})\.(0|[1-9][0-9]{0,8})$'
 
 source_names() {
-  printf '%s\n' "$SOURCE_ENTRIES" | while IFS='|' read -r name _dir _nsfw _min_app_version; do
+  while IFS='|' read -r name _dir _nsfw _min_app_version; do
     [[ -n "$name" ]] && printf '%s\n' "$name"
-  done
+  done <<< "$SOURCE_ENTRIES"
 }
 
 source_crate_dir() {
   local target="$1"
-  printf '%s\n' "$SOURCE_ENTRIES" | while IFS='|' read -r name dir _nsfw _min_app_version; do
+  while IFS='|' read -r name dir _nsfw _min_app_version; do
     if [[ "$name" == "$target" ]]; then
       printf '%s\n' "$dir"
       return 0
     fi
-  done
+  done <<< "$SOURCE_ENTRIES"
 }
 
 source_nsfw() {
   local target="$1"
-  printf '%s\n' "$SOURCE_ENTRIES" | while IFS='|' read -r name _dir nsfw _min_app_version; do
+  while IFS='|' read -r name _dir nsfw _min_app_version; do
     if [[ "$name" == "$target" ]]; then
       printf '%s\n' "$nsfw"
       return 0
     fi
-  done
+  done <<< "$SOURCE_ENTRIES"
 }
 
 source_min_app_version() {
   local target="$1"
-  printf '%s\n' "$SOURCE_ENTRIES" | while IFS='|' read -r name _dir _nsfw min_app_version; do
+  while IFS='|' read -r name _dir _nsfw min_app_version; do
     if [[ "$name" == "$target" ]]; then
       printf '%s\n' "$min_app_version"
       return 0
     fi
-  done
+  done <<< "$SOURCE_ENTRIES"
 }
 
 selected_source_names() {

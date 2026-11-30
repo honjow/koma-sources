@@ -73,6 +73,9 @@
 | <img src="daughterofthelilies-en/icon.png" width="24" alt=""> | daughterofthelilies-en | Daughter of the Lilies | Meg Syverud 与 Jessica “Yoko” Weaver 西幻奇幻网漫两部正篇（15 单元 424 页），支持检索与章序切换。 |
 | <img src="strays-en/icon.png" width="24" alt=""> | strays-en | Strays | Samantha Whitten 与 Stacey Pefferkorn 奇幻冒险网漫三卷及尾声全集（19 单元 400 页），支持检索与完结筛选。 |
 | <img src="thegamercat-en/icon.png" width="24" alt=""> | thegamercat-en | The GaMERCaT | Samantha Whitten 游戏日常条漫公开全集（311 篇），支持检索与零冗余跨篇预载。 |
+| <img src="witchy-en/icon.png" width="24" alt=""> | witchy-en | Witchy | Ariel Slamet Ries 奇幻成长网漫公开六章正篇（6 章 417 页），支持检索与跨章续读。 |
+| <img src="housepets-en/icon.png" width="24" alt=""> | housepets-en | Housepets! | Rick Griffin 拟人宠物日常幽默长篇条漫官方静态归档全集（2034 篇），支持检索与续读。 |
+| <img src="howtobeawerewolf-en/icon.png" width="24" alt=""> | howtobeawerewolf-en | How to Be a Werewolf | Shawn Lenore 狼人奇幻冒险网漫正篇及番外（15 单元 1102 页），支持检索与跨章续读。 |
 | <img src="bh3/icon.png" width="24" alt=""> | bh3 | 崩坏3 IP站 | 《崩坏3》IP站的官方漫画，按独立故事篇章收录。 |
 | <img src="fgo-zh/icon.png" width="24" alt=""> | fgo-zh | 从漫画了解！Fate/Grand Order | 仅收录第一系列 |
 | <img src="huanta-zh/icon.webp" width="24" alt=""> | huanta-zh | 幻塔官方中文漫画 | 每篇保留完整原图，评级未确认 |
