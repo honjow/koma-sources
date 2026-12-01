@@ -376,4 +376,7 @@ members = [
   "sources/aimanga-zh-hans",
   "sources/martinwongphoto-en",
   "sources/ichigokitty-en",
+  "sources/torchcomics-ja",
+  "sources/animatetimescosplay-ja",
+  "sources/comicmeteor-ja",
 ]

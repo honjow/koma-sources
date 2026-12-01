@@ -256,6 +256,9 @@ spookyelectric-en|spookyelectric-en|false|1.5.5
 aimanga-zh-hans|aimanga-zh-hans|false|1.5.5
 martinwongphoto-en|martinwongphoto-en|false|1.5.5
 ichigokitty-en|ichigokitty-en|false|1.5.5
+torchcomics-ja|torchcomics-ja|false|1.5.5
+animatetimescosplay-ja|animatetimescosplay-ja|false|1.5.5
+comicmeteor-ja|comicmeteor-ja|false|1.5.5
 eighteenmanhua|eighteenmanhua|true|1.6.1
 creativecomic|creativecomic|false|1.5.5
 kanman|kanman|false|1.4.1
