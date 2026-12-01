@@ -262,6 +262,9 @@ comicmeteor-ja|comicmeteor-ja|false|1.5.5
 mangano-ja|mangano-ja|false|1.5.5
 baobua|baobua|true|1.5.5
 insidegamescosplay-ja|insidegamescosplay-ja|false|1.5.5
+smacmag|smacmag|false|1.5.5
+animeanimecosplay-ja|animeanimecosplay-ja|false|1.5.5
+wpbgravure-ja|wpbgravure-ja|true|1.5.5
 eighteenmanhua|eighteenmanhua|true|1.6.1
 creativecomic|creativecomic|false|1.5.5
 kanman|kanman|false|1.4.1
