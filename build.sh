@@ -247,6 +247,9 @@ nijiophotography-en|nijiophotography-en|false|1.5.5
 sheziscience-zh-hant|sheziscience-zh-hant|false|1.5.5
 akitoscosplay-zh-hant|akitoscosplay-zh-hant|false|1.5.5
 jeffjenkinsphoto-en|jeffjenkinsphoto-en|false|1.5.5
+adamscottphoto-en|adamscottphoto-en|false|1.5.5
+thevariant-en|thevariant-en|false|1.5.5
+fandomspotlite-en|fandomspotlite-en|false|1.5.5
 eighteenmanhua|eighteenmanhua|true|1.6.1
 creativecomic|creativecomic|false|1.5.5
 kanman|kanman|false|1.4.1

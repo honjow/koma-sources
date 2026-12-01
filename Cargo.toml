@@ -367,4 +367,7 @@ members = [
   "sources/sheziscience-zh-hant",
   "sources/akitoscosplay-zh-hant",
   "sources/jeffjenkinsphoto-en",
+  "sources/adamscottphoto-en",
+  "sources/thevariant-en",
+  "sources/fandomspotlite-en",
 ]
