@@ -388,4 +388,7 @@ members = [
   "sources/girlsnews-ja",
   "sources/entamenext-ja",
   "sources/wwschannel-ja",
+  "sources/comicporta-ja",
+  "sources/animefreakscosplay-ja",
+  "sources/dengekicosplay-ja",
 ]

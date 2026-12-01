@@ -268,6 +268,9 @@ wpbgravure-ja|wpbgravure-ja|true|1.5.5
 girlsnews-ja|girlsnews-ja|false|1.5.5
 entamenext-ja|entamenext-ja|false|1.5.5
 wwschannel-ja|wwschannel-ja|false|1.5.5
+comicporta-ja|comicporta-ja|false|1.5.5
+animefreakscosplay-ja|animefreakscosplay-ja|false|1.5.5
+dengekicosplay-ja|dengekicosplay-ja|false|1.5.5
 eighteenmanhua|eighteenmanhua|true|1.6.1
 creativecomic|creativecomic|false|1.5.5
 kanman|kanman|false|1.4.1
