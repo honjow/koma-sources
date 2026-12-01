@@ -385,4 +385,7 @@ members = [
   "sources/smacmag",
   "sources/animeanimecosplay-ja",
   "sources/wpbgravure-ja",
+  "sources/girlsnews-ja",
+  "sources/entamenext-ja",
+  "sources/wwschannel-ja",
 ]

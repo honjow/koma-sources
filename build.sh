@@ -265,6 +265,9 @@ insidegamescosplay-ja|insidegamescosplay-ja|false|1.5.5
 smacmag|smacmag|false|1.5.5
 animeanimecosplay-ja|animeanimecosplay-ja|false|1.5.5
 wpbgravure-ja|wpbgravure-ja|true|1.5.5
+girlsnews-ja|girlsnews-ja|false|1.5.5
+entamenext-ja|entamenext-ja|false|1.5.5
+wwschannel-ja|wwschannel-ja|false|1.5.5
 eighteenmanhua|eighteenmanhua|true|1.6.1
 creativecomic|creativecomic|false|1.5.5
 kanman|kanman|false|1.4.1

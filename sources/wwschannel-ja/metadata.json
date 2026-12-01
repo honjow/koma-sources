@@ -1,0 +1,331 @@
+{
+  "id": "com.wwschannel.ja.koma",
+  "name": "WWSチャンネル",
+  "homepage": "https://www.wws-channel.com/",
+  "language": "ja",
+  "author": "Koma source contributors",
+  "version": "0.1.0",
+  "minAppVersion": "1.5.5",
+  "icon": "icon.png",
+  "nsfw": false,
+  "contentRating": "suggestive",
+  "useSearchForFilters": false,
+  "requestLimits": [
+    {
+      "group": "wwschannel-ja-public",
+      "hosts": [
+        "www.wws-channel.com",
+        "pub-6e6736ba37d64d4aa5ae63b074884090.r2.dev"
+      ],
+      "permits": 4,
+      "periodMs": 750
+    }
+  ],
+  "localization": {
+    "version": 1,
+    "defaultLocale": "en",
+    "messages": {
+      "error.invalid_request": {
+        "zh-Hans": "请求参数无效。",
+        "zh-Hant": "請求參數無效。",
+        "en": "The request is invalid.",
+        "ja": "リクエストが正しくありません。",
+        "ko": "요청이 올바르지 않습니다."
+      },
+      "error.forbidden": {
+        "zh-Hans": "网站拒绝了此次访问。",
+        "zh-Hant": "網站拒絕了這次存取。",
+        "en": "The website refused this request.",
+        "ja": "サイトがアクセスを拒否しました。",
+        "ko": "사이트에서 접근을 거부했습니다."
+      },
+      "error.not_found": {
+        "zh-Hans": "原站未提供此内容。",
+        "zh-Hant": "原站未提供此內容。",
+        "en": "This content was not found on the site.",
+        "ja": "サイトにこのコンテンツがありません。",
+        "ko": "사이트에서 콘텐츠를 찾을 수 없습니다."
+      },
+      "error.rate_limit": {
+        "zh-Hans": "请求过于频繁，请稍后重试。",
+        "zh-Hant": "請求過於頻繁，請稍後重試。",
+        "en": "Too many requests. Try again later.",
+        "ja": "リクエストが多すぎます。しばらくしてからお試しください。",
+        "ko": "요청이 너무 많습니다. 잠시 후 다시 시도해 주세요."
+      },
+      "error.network_error": {
+        "zh-Hans": "原站请求未完成，请稍后重试。",
+        "zh-Hant": "原站請求未完成，請稍後重試。",
+        "en": "The site request failed. Try again later.",
+        "ja": "サイトへの接続に失敗しました。しばらくしてからお試しください。",
+        "ko": "사이트에 연결하지 못했습니다. 잠시 후 다시 시도해 주세요."
+      },
+      "error.parse_error": {
+        "zh-Hans": "原站页面结构发生变化，暂时无法读取。",
+        "zh-Hant": "原站頁面結構發生變化，暫時無法讀取。",
+        "en": "The site layout has changed and cannot be read at present.",
+        "ja": "サイトの構造が変わったため、現在読み込めません。",
+        "ko": "사이트 구조가 변경되어 현재 읽을 수 없습니다."
+      },
+      "error.chapter_unavailable": {
+        "zh-Hans": "该章节目前没有可读取的漫画页。",
+        "zh-Hant": "此章節目前沒有可讀取的漫畫頁。",
+        "en": "No readable comic pages are available for this chapter.",
+        "ja": "この話には現在読める漫画ページがありません。",
+        "ko": "현재 이 회차에서 읽을 수 있는 만화 페이지가 없습니다."
+      },
+      "error.chapter_locked": {
+        "zh-Hans": "原站暂未向匿名读者开放本话，请查看原网页。",
+        "zh-Hant": "原站暫未向匿名讀者開放本話，請查看原網頁。",
+        "en": "This chapter is not available to anonymous readers. Check the original page.",
+        "ja": "この話はログインせずに読めません。元のページをご確認ください。",
+        "ko": "이 회차는 비로그인 상태에서 읽을 수 없습니다. 원본 페이지를 확인해 주세요."
+      },
+      "error.auth_required": {
+        "zh-Hans": "该内容需要登录，本书源仅提供公开漫画。",
+        "zh-Hant": "此內容需要登入，本書源僅提供公開漫畫。",
+        "en": "This content requires sign-in; this source only includes public comics.",
+        "ja": "このコンテンツはログインが必要です。本ソースは公開漫画のみを扱います。",
+        "ko": "로그인이 필요한 콘텐츠입니다. 이 소스는 공개 만화만 제공합니다."
+      },
+      "error.cancelled": {
+        "zh-Hans": "操作已取消。",
+        "zh-Hant": "操作已取消。",
+        "en": "The operation was cancelled.",
+        "ja": "操作をキャンセルしました。",
+        "ko": "작업이 취소되었습니다."
+      },
+      "error.result_too_large": {
+        "zh-Hans": "网站返回的数据超出书源处理范围。",
+        "zh-Hant": "網站傳回的資料超出書源處理範圍。",
+        "en": "The website returned more data than the source can process.",
+        "ja": "サイトのデータ量が処理上限を超えています。",
+        "ko": "사이트 응답이 처리 가능한 크기를 초과했습니다."
+      },
+      "error.internal_error": {
+        "zh-Hans": "书源暂时无法处理此请求。",
+        "zh-Hant": "書源暫時無法處理此請求。",
+        "en": "The source could not process this request.",
+        "ja": "このリクエストを処理できませんでした。",
+        "ko": "이 요청을 처리하지 못했습니다."
+      },
+      "error.unsupported": {
+        "zh-Hans": "该书源不支持此操作。",
+        "zh-Hant": "此書源不支援這項操作。",
+        "en": "This operation is not supported by this source.",
+        "ja": "この操作には対応していません。",
+        "ko": "이 소스에서 지원하지 않는 작업입니다."
+      },
+      "error.unavailable": {
+        "zh-Hans": "暂时无法获取此内容。",
+        "zh-Hant": "暫時無法取得此內容。",
+        "en": "This content is temporarily unavailable.",
+        "ja": "現在このコンテンツを取得できません。",
+        "ko": "현재 이 콘텐츠를 불러올 수 없습니다."
+      },
+      "error.server_error": {
+        "zh-Hans": "暂时无法提供此内容。",
+        "zh-Hant": "暫時無法提供此內容。",
+        "en": "This content is unavailable.",
+        "ja": "このコンテンツは利用できません。",
+        "ko": "이 콘텐츠를 이용할 수 없습니다."
+      },
+      "error.http_error": {
+        "zh-Hans": "暂时无法提供此内容。",
+        "zh-Hant": "暫時無法提供此內容。",
+        "en": "This content is unavailable.",
+        "ja": "このコンテンツは利用できません。",
+        "ko": "이 콘텐츠를 이용할 수 없습니다."
+      },
+      "error.challenge_required": {
+        "zh-Hans": "网站要求额外验证，当前无法直接访问。",
+        "zh-Hant": "網站要求額外驗證，目前無法直接存取。",
+        "en": "The website requires additional verification and cannot be accessed directly.",
+        "ja": "サイトで追加の認証が必要なため、直接アクセスできません。",
+        "ko": "사이트에서 추가 인증을 요구하여 직접 접근할 수 없습니다."
+      },
+      "error.client_error": {
+        "zh-Hans": "原站返回了无法读取的响应。",
+        "zh-Hant": "原站傳回了無法讀取的回應。",
+        "en": "The site returned a response that could not be read.",
+        "ja": "サイトから読み取れない応答が返されました。",
+        "ko": "사이트에서 읽을 수 없는 응답을 반환했습니다."
+      },
+      "error.host_feature_required": {
+        "zh-Hans": "宿主缺少此功能所需的运行时能力。",
+        "zh-Hant": "宿主缺少此功能所需的執行階段能力。",
+        "en": "The host does not support the runtime feature required here.",
+        "ja": "この操作に必要なランタイム機能に対応していません。",
+        "ko": "이 작업에 필요한 런타임 기능을 지원하지 않습니다."
+      },
+      "error.permission_denied": {
+        "zh-Hans": "当前内容不允许公开访问。",
+        "zh-Hant": "目前內容不允許公開存取。",
+        "en": "This content is not available for public access.",
+        "ja": "このコンテンツは一般公開されていません。",
+        "ko": "공개 접근이 허용되지 않은 콘텐츠입니다."
+      },
+      "listing.latest": {
+        "zh-Hans": "最近更新",
+        "zh-Hant": "最近更新",
+        "en": "Latest",
+        "ja": "新着",
+        "ko": "최신"
+      },
+      "listing.music2": {
+        "zh-Hans": "音乐",
+        "zh-Hant": "音樂",
+        "en": "Music",
+        "ja": "音楽",
+        "ko": "음악"
+      },
+      "listing.girls2": {
+        "zh-Hans": "偶像",
+        "zh-Hant": "偶像",
+        "en": "Idols",
+        "ja": "アイドル",
+        "ko": "아이돌"
+      },
+      "listing.fashion2": {
+        "zh-Hans": "时尚",
+        "zh-Hant": "時尚",
+        "en": "Fashion",
+        "ja": "ファッション",
+        "ko": "패션"
+      },
+      "listing.gourmet2": {
+        "zh-Hans": "美食",
+        "zh-Hant": "美食",
+        "en": "Food",
+        "ja": "グルメ",
+        "ko": "미식"
+      },
+      "listing.interview2": {
+        "zh-Hans": "采访",
+        "zh-Hant": "專訪",
+        "en": "Interviews",
+        "ja": "インタビュー",
+        "ko": "인터뷰"
+      },
+      "listing.town_spot": {
+        "zh-Hans": "城市与景点",
+        "zh-Hant": "城市與景點",
+        "en": "Places",
+        "ja": "タウン・スポット",
+        "ko": "명소"
+      },
+      "listing.influencer": {
+        "zh-Hans": "网红",
+        "zh-Hant": "網紅",
+        "en": "Influencers",
+        "ja": "インフルエンサー",
+        "ko": "인플루언서"
+      },
+      "listing.sports": {
+        "zh-Hans": "体育",
+        "zh-Hant": "體育",
+        "en": "Sports",
+        "ja": "スポーツ",
+        "ko": "스포츠"
+      },
+      "listing.cinema": {
+        "zh-Hans": "电影",
+        "zh-Hant": "電影",
+        "en": "Film",
+        "ja": "映画",
+        "ko": "영화"
+      },
+      "listing.miss-con": {
+        "zh-Hans": "选美",
+        "zh-Hant": "選美",
+        "en": "Pageants",
+        "ja": "ミスコン",
+        "ko": "미인 대회"
+      },
+      "listing.tv": {
+        "zh-Hans": "电视",
+        "zh-Hant": "電視",
+        "en": "Television",
+        "ja": "テレビ",
+        "ko": "텔레비전"
+      },
+      "listing.radio": {
+        "zh-Hans": "广播",
+        "zh-Hant": "廣播",
+        "en": "Radio",
+        "ja": "ラジオ",
+        "ko": "라디오"
+      },
+      "listing.magazine_book": {
+        "zh-Hans": "杂志与书籍",
+        "zh-Hant": "雜誌與書籍",
+        "en": "Magazines and books",
+        "ja": "雑誌・書籍",
+        "ko": "잡지·도서"
+      },
+      "listing.news2": {
+        "zh-Hans": "娱乐",
+        "zh-Hant": "娛樂",
+        "en": "Entertainment",
+        "ja": "芸能",
+        "ko": "연예"
+      },
+      "listing.lifestyle": {
+        "zh-Hans": "生活方式",
+        "zh-Hant": "生活方式",
+        "en": "Lifestyle",
+        "ja": "ライフスタイル",
+        "ko": "라이프스타일"
+      },
+      "listing.business": {
+        "zh-Hans": "商业",
+        "zh-Hant": "商業",
+        "en": "Business",
+        "ja": "ビジネス",
+        "ko": "비즈니스"
+      },
+      "listing.cosplayer": {
+        "zh-Hans": "Cosplay",
+        "zh-Hant": "Cosplay",
+        "en": "Cosplay",
+        "ja": "コスプレイヤー",
+        "ko": "코스프레"
+      },
+      "home.pickup": {
+        "zh-Hans": "编辑精选",
+        "zh-Hant": "編輯精選",
+        "en": "Editor’s picks",
+        "ja": "PICK UP",
+        "ko": "편집부 추천"
+      },
+      "filter.category": {
+        "zh-Hans": "搜索栏目",
+        "zh-Hant": "搜尋欄目",
+        "en": "Search category",
+        "ja": "検索カテゴリ",
+        "ko": "검색 분류"
+      },
+      "filter.all": {
+        "zh-Hans": "全部",
+        "zh-Hant": "全部",
+        "en": "All",
+        "ja": "すべて",
+        "ko": "전체"
+      },
+      "source.name": {
+        "zh-Hans": "WWS频道",
+        "zh-Hant": "WWS頻道",
+        "en": "WWS Channel",
+        "ja": "WWSチャンネル",
+        "ko": "WWS 채널"
+      },
+      "source.description": {
+        "zh-Hans": "WWSチャンネル的日本时尚、偶像、Cosplay 与活动公开图片。",
+        "zh-Hant": "WWSチャンネル的日本時尚、偶像、Cosplay 與活動公開圖片。",
+        "en": "Public Japanese entertainment, fashion, cosplay and event photography from WWS Channel.",
+        "ja": "WWSチャンネルによるファッション、アイドル、コスプレ、イベントの公開写真。",
+        "ko": "WWS 채널의 일본 패션, 아이돌, 코스프레, 이벤트 공개 사진."
+      }
+    }
+  }
+}
