@@ -370,4 +370,7 @@ members = [
   "sources/adamscottphoto-en",
   "sources/thevariant-en",
   "sources/fandomspotlite-en",
+  "sources/abukuma-zh-hant",
+  "sources/aruepc-zh-hant",
+  "sources/spookyelectric-en",
 ]
