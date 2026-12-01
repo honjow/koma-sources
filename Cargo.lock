@@ -1228,6 +1228,16 @@ dependencies = [
 ]
 
 [[package]]
+name = "koma_4gamerscosplay_zh_hant_source"
+version = "0.1.0"
+dependencies = [
+ "dlmalloc",
+ "koma_source_sdk",
+ "serde_json",
+ "url",
+]
+
+[[package]]
 name = "koma_acgn_source"
 version = "0.1.5"
 dependencies = [
@@ -3084,6 +3094,16 @@ dependencies = [
 ]
 
 [[package]]
+name = "koma_manhuacube_zh_hans_source"
+version = "0.1.0"
+dependencies = [
+ "dlmalloc",
+ "koma_source_sdk",
+ "serde_json",
+ "url",
+]
+
+[[package]]
 name = "koma_manhuadui_source"
 version = "0.1.8"
 dependencies = [
@@ -3472,6 +3492,16 @@ dependencies = [
 
 [[package]]
 name = "koma_nicovideoseiga_ja_source"
+version = "0.1.0"
+dependencies = [
+ "dlmalloc",
+ "koma_source_sdk",
+ "serde_json",
+ "url",
+]
+
+[[package]]
+name = "koma_nijiophotography_en_source"
 version = "0.1.0"
 dependencies = [
  "dlmalloc",
