@@ -12,6 +12,8 @@ use alloc::{
 use koma_source_sdk::{
     chapters::{Chapter, ChapterNumber, ChapterResponse, ChapterResult},
     json_utils::request_page_number,
+    localization::Catalog,
+    runtime::Context,
     source::{SourceCapabilities, SourceInfo},
     source_protocol,
 };
@@ -24,6 +26,7 @@ mod port_support;
 use port_support::{self as port, Node, Result};
 
 const BASE: &str = "https://www.177pica.com/";
+const METADATA: &[u8] = include_bytes!("../metadata.json");
 const CATEGORIES: &[(&str, &str, &str)] = &[
     ("30", "中文成人H漫畫", "html/category/tt"),
     ("24", "日文成人H漫畫", "html/category/jj"),
@@ -40,7 +43,8 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "177漫畫收錄中文與日文成人漫畫、全彩 CG 圖集，包含純圖無字畫集；每篇圖集整冊閱讀。",
+    description:
+        "177漫畫收錄中文與日文成人漫畫、全彩 CG 圖集，包含純圖無字畫集；每篇圖集整冊閱讀。",
     content_rating: "nsfw",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {
@@ -63,6 +67,47 @@ koma_source_sdk::koma_source_buffers! {
     payload: 1024*1024, http_out: 4*1024*1024, body: 3*1024*1024, http_req: 8192, scratch: 8192,
 }
 koma_source_sdk::koma_source_helpers!();
+
+fn label(request: &[u8], key: &str, fallback: &str) -> String {
+    let mut buf = [0u8; 256];
+    Catalog::from_metadata(METADATA)
+        .and_then(|catalog| {
+            catalog
+                .text(&Context::from_request(request), key, fallback, &mut buf)
+                .map(String::from)
+        })
+        .unwrap_or_else(|_| fallback.to_string())
+}
+
+fn category_label(request: &[u8], id: &str, fallback: &str) -> String {
+    label(request, &format!("category.{id}"), fallback)
+}
+
+fn listings(request: &[u8]) -> Value {
+    let mut list = vec![
+        json!({
+            "id": "latest",
+            "name": label(request, "listing.latest", "最近更新"),
+            "supportsPaging": true,
+            "supportsFilters": false,
+        }),
+        json!({
+            "id": "popular",
+            "name": label(request, "listing.popular", "熱門排行"),
+            "supportsPaging": false,
+            "supportsFilters": false,
+        }),
+    ];
+    for (id, fallback, _) in CATEGORIES {
+        list.push(json!({
+            "id": format!("cat:{id}"),
+            "name": category_label(request, id, fallback),
+            "supportsPaging": true,
+            "supportsFilters": false,
+        }));
+    }
+    json!({ "listings": list })
+}
 
 fn post_id(id: &str) -> Result<&str> {
     if !id.is_empty() && id.len() <= 20 && id.bytes().all(|byte| byte.is_ascii_digit()) {
@@ -175,7 +220,12 @@ fn popular() -> Result<Value> {
     Ok(port::items(items, None))
 }
 
-fn browse(args: &Value, request: &[u8], search: bool) -> Result<Value> {
+fn browse(
+    args: &Value,
+    request: &[u8],
+    search: bool,
+    preset_category: Option<&(&str, &str, &str)>,
+) -> Result<Value> {
     let query = if search {
         args["query"].as_str().unwrap_or("").trim()
     } else {
@@ -199,7 +249,7 @@ fn browse(args: &Value, request: &[u8], search: bool) -> Result<Value> {
             Some(_) => return Err("invalid_request"),
         }
     } else {
-        None
+        preset_category
     };
     let page = request_page_number(request);
     let path = if query.is_empty() {
@@ -281,15 +331,24 @@ fn details(id: &str) -> Result<Value> {
 }
 
 fn filters(request: &[u8]) -> Value {
-    let mut options = vec![("", "全部")];
-    options.extend(CATEGORIES.iter().map(|(id, label, _)| (*id, *label)));
-    let filter_search = source_protocol::feature(request, b"source_filter_scope_header_v1")
-        && source_protocol::feature(request, b"source_filter_search_without_query_v1");
-    let mut filter = port::select("category", "分類", "search", &options);
-    if !filter_search {
+    let all = label(request, "filter.all", "全部");
+    let localized: Vec<(&str, String)> = CATEGORIES
+        .iter()
+        .map(|(id, fallback, _)| (*id, category_label(request, id, fallback)))
+        .collect();
+    let mut options: Vec<(&str, &str)> = vec![("", all.as_str())];
+    options.extend(localized.iter().map(|(id, text)| (*id, text.as_str())));
+    let filter_scope = source_protocol::feature(request, b"source_filter_scope_header_v1");
+    let mut filter = port::select(
+        "category",
+        &label(request, "filter.category", "分類"),
+        "search",
+        &options,
+    );
+    if !filter_scope {
         filter.as_object_mut().unwrap().remove("scope");
     }
-    json!({"filters":[filter],"useSearchForFilters":filter_search})
+    json!({"filters":[filter],"useSearchForFilters":false})
 }
 
 fn run_get_chapters(request: &[u8]) -> ChapterResult<'static, &'static str> {
@@ -331,11 +390,18 @@ fn dispatch(operation: &str, request: &[u8]) -> Result<Value> {
     let input = port::input(request)?;
     let args = &input["args"];
     match operation {
-        "get_listings" => Ok(port::listing_list(true, false, false)),
+        "get_listings" => Ok(listings(request)),
         "get_manga_list" if args["listingId"] == "popular" => popular(),
-        "get_manga_list" if args["listingId"] == "latest" => browse(args, request, false),
-        "get_manga_list" => Err("invalid_request"),
-        "search" => browse(args, request, true),
+        "get_manga_list" if args["listingId"] == "latest" => browse(args, request, false, None),
+        "get_manga_list" => {
+            let category = args["listingId"]
+                .as_str()
+                .and_then(|id| id.strip_prefix("cat:"))
+                .and_then(|cat_id| CATEGORIES.iter().find(|(id, _, _)| *id == cat_id))
+                .ok_or("invalid_request")?;
+            browse(args, request, false, Some(category))
+        }
+        "search" => browse(args, request, true, None),
         "get_filters" => Ok(filters(request)),
         "get_manga" => Ok(json!({"manga":details(identity(args, "mangaId", "manga:")?)?})),
         "get_pages" => pages(args),

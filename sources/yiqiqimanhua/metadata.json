@@ -20,6 +20,76 @@
         "zh-Hant": "177漫畫收錄中文與日文成人漫畫、全彩 CG 圖集，包含純圖無字畫集；每篇圖集整冊閱讀。",
         "zh-Hans": "177漫画收录中文与日文成人漫画、全彩 CG 图集，包含纯图无字画集；每篇图集整册阅读。",
         "en": "Chinese and Japanese adult comic galleries and full-color CG albums on 177, including text-free collections."
+      },
+      "listing.popular": {
+        "zh-Hant": "熱門排行",
+        "zh-Hans": "热门排行",
+        "en": "Popular Ranking",
+        "ja": "人気ランキング",
+        "ko": "인기 순위"
+      },
+      "listing.latest": {
+        "zh-Hant": "最近更新",
+        "zh-Hans": "最近更新",
+        "en": "Latest",
+        "ja": "新着",
+        "ko": "최신"
+      },
+      "category.30": {
+        "zh-Hant": "中文成人H漫畫",
+        "zh-Hans": "中文成人H漫画",
+        "en": "Chinese Adult Manga",
+        "ja": "中国語成人コミック",
+        "ko": "중국어 성인 만화"
+      },
+      "category.24": {
+        "zh-Hant": "日文成人H漫畫",
+        "zh-Hans": "日文成人H漫画",
+        "en": "Japanese Adult Manga",
+        "ja": "日本語成人コミック",
+        "ko": "일본어 성인 만화"
+      },
+      "category.32": {
+        "zh-Hant": "全彩CG",
+        "zh-Hans": "全彩CG",
+        "en": "Full Color CG",
+        "ja": "フルカラーCG",
+        "ko": "풀컬러 CG"
+      },
+      "category.36": {
+        "zh-Hant": "全彩CG（中文全彩）",
+        "zh-Hans": "全彩CG（中文全彩）",
+        "en": "Full Color CG (Chinese)",
+        "ja": "フルカラーCG（中国語）",
+        "ko": "풀컬러 CG (중국어)"
+      },
+      "category.37": {
+        "zh-Hant": "全彩CG（日文全彩）",
+        "zh-Hans": "全彩CG（日文全彩）",
+        "en": "Full Color CG (Japanese)",
+        "ja": "フルカラーCG（日本語）",
+        "ko": "풀컬러 CG (일본어)"
+      },
+      "category.35": {
+        "zh-Hant": "全彩CG（純圖無字）",
+        "zh-Hans": "全彩CG（纯图无字）",
+        "en": "Full Color CG (Textless)",
+        "ja": "フルカラーCG（文字なし）",
+        "ko": "풀컬러 CG (무자막)"
+      },
+      "filter.all": {
+        "zh-Hant": "全部",
+        "zh-Hans": "全部",
+        "en": "All",
+        "ja": "すべて",
+        "ko": "전체"
+      },
+      "filter.category": {
+        "zh-Hant": "分類",
+        "zh-Hans": "分类",
+        "en": "Category",
+        "ja": "カテゴリ",
+        "ko": "카테고리"
       }
     }
   }
