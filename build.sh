@@ -244,6 +244,9 @@ shunkan-en|shunkan-en|false|1.5.5
 manhuacube-zh-hans|manhuacube-zh-hans|false|1.5.5
 4gamerscosplay-zh-hant|4gamerscosplay-zh-hant|true|1.5.5
 nijiophotography-en|nijiophotography-en|false|1.5.5
+sheziscience-zh-hant|sheziscience-zh-hant|false|1.5.5
+akitoscosplay-zh-hant|akitoscosplay-zh-hant|false|1.5.5
+jeffjenkinsphoto-en|jeffjenkinsphoto-en|false|1.5.5
 eighteenmanhua|eighteenmanhua|true|1.6.1
 creativecomic|creativecomic|false|1.5.5
 kanman|kanman|false|1.4.1
