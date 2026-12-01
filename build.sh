@@ -259,6 +259,9 @@ ichigokitty-en|ichigokitty-en|false|1.5.5
 torchcomics-ja|torchcomics-ja|false|1.5.5
 animatetimescosplay-ja|animatetimescosplay-ja|false|1.5.5
 comicmeteor-ja|comicmeteor-ja|false|1.5.5
+mangano-ja|mangano-ja|false|1.5.5
+baobua|baobua|true|1.5.5
+insidegamescosplay-ja|insidegamescosplay-ja|false|1.5.5
 eighteenmanhua|eighteenmanhua|true|1.6.1
 creativecomic|creativecomic|false|1.5.5
 kanman|kanman|false|1.4.1

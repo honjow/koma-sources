@@ -379,4 +379,7 @@ members = [
   "sources/torchcomics-ja",
   "sources/animatetimescosplay-ja",
   "sources/comicmeteor-ja",
+  "sources/mangano-ja",
+  "sources/baobua",
+  "sources/insidegamescosplay-ja",
 ]
