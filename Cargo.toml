@@ -373,4 +373,7 @@ members = [
   "sources/abukuma-zh-hant",
   "sources/aruepc-zh-hant",
   "sources/spookyelectric-en",
+  "sources/aimanga-zh-hans",
+  "sources/martinwongphoto-en",
+  "sources/ichigokitty-en",
 ]

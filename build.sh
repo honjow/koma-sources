@@ -253,6 +253,9 @@ fandomspotlite-en|fandomspotlite-en|false|1.5.5
 abukuma-zh-hant|abukuma-zh-hant|false|1.5.5
 aruepc-zh-hant|aruepc-zh-hant|true|1.5.5
 spookyelectric-en|spookyelectric-en|false|1.5.5
+aimanga-zh-hans|aimanga-zh-hans|false|1.5.5
+martinwongphoto-en|martinwongphoto-en|false|1.5.5
+ichigokitty-en|ichigokitty-en|false|1.5.5
 eighteenmanhua|eighteenmanhua|true|1.6.1
 creativecomic|creativecomic|false|1.5.5
 kanman|kanman|false|1.4.1
