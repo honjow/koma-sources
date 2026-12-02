@@ -181,7 +181,12 @@ fn comic(id: u64, columns: &str) -> Result<Value> {
     let mut url = port::absolute(API, "/rest/v1/comics")?;
     url.query_pairs_mut()
         .extend_pairs([("id", format!("eq.{id}").as_str()), ("select", columns)]);
-    let mut payload = api(url, None)?;
+    let mut payload = match api(url.clone(), None) {
+        // A transient catalogue 5xx should not hide a work's entire directory.
+        // This is an idempotent lookup; one retry leaves auth and quota results intact.
+        Err("server_error") => api(url, None)?,
+        result => result?,
+    };
     let rows = payload.as_array_mut().ok_or("parse_error")?;
     if rows.len() != 1 {
         return Err("not_found");
