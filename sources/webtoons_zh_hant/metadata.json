@@ -7,6 +7,26 @@
   "comments": {"version": 1, "scopes": ["chapter"]},
   "homepage": "https://www.webtoons.com",
   "chapterOrder": "newest_first",
+  "localizedDescriptions": {
+    "zh-Hans": "繁体中文条漫平台，能读到《看脸时代》《全知读者视角》等韩漫译作，也有台湾原创和 CANVAS 创作者投稿。",
+    "zh-Hant": "繁體中文條漫平台，能讀到《看臉時代》《全知讀者視角》等韓漫譯作，也有台灣原創和 CANVAS 創作者投稿。",
+    "en": "WEBTOON's Traditional Chinese catalogue combines Korean series in translation, such as Lookism and Omniscient Reader, with Taiwanese originals and creator-published CANVAS series.",
+    "ja": "LINE WEBTOON の繁体字中国語版。『外見至上主義』『全知的な読者の視点から』などの韓国縦読み連載に加え、台湾オリジナルや CANVAS 投稿作も楽しめます。",
+    "ko": "LINE WEBTOON 번체 중국어 플랫폼으로, 《외모지상주의》《전지적 독자 시점》 같은 한국 웹툰 번역작은 물론 대만 오리지널과 CANVAS 창작 연재작도 함께 볼 수 있습니다."
+  },
+  "presentation": {
+    "version": 1,
+    "defaultLocale": "zh-Hant",
+    "texts": {
+      "description": {
+        "zh-Hans": "繁体中文条漫平台，能读到《看脸时代》《全知读者视角》等韩漫译作，也有台湾原创和 CANVAS 创作者投稿。",
+        "zh-Hant": "繁體中文條漫平台，能讀到《看臉時代》《全知讀者視角》等韓漫譯作，也有台灣原創和 CANVAS 創作者投稿。",
+        "en": "WEBTOON's Traditional Chinese catalogue combines Korean series in translation, such as Lookism and Omniscient Reader, with Taiwanese originals and creator-published CANVAS series.",
+        "ja": "LINE WEBTOON の繁体字中国語版。『外見至上主義』『全知的な読者の視点から』などの韓国縦読み連載に加え、台湾オリジナルや CANVAS 投稿作も楽しめます。",
+        "ko": "LINE WEBTOON 번체 중국어 플랫폼으로, 《외모지상주의》《전지적 독자 시점》 같은 한국 웹툰 번역작은 물론 대만 오리지널과 CANVAS 창작 연재작도 함께 볼 수 있습니다."
+      }
+    }
+  },
   "localization": {
     "version": 1,
     "defaultLocale": "zh-Hant",
@@ -14,7 +34,9 @@
       "source.description": {
         "zh-Hans": "繁体中文条漫平台，能读到《看脸时代》《全知读者视角》等韩漫译作，也有台湾原创和 CANVAS 创作者投稿。",
         "zh-Hant": "繁體中文條漫平台，能讀到《看臉時代》《全知讀者視角》等韓漫譯作，也有台灣原創和 CANVAS 創作者投稿。",
-        "en": "WEBTOON's Traditional Chinese catalogue combines Korean series in translation, such as Lookism and Omniscient Reader, with Taiwanese originals and creator-published CANVAS series."
+        "en": "WEBTOON's Traditional Chinese catalogue combines Korean series in translation, such as Lookism and Omniscient Reader, with Taiwanese originals and creator-published CANVAS series.",
+        "ja": "LINE WEBTOON の繁体字中国語版。『外見至上主義』『全知的な読者の視点から』などの韓国縦読み連載に加え、台湾オリジナルや CANVAS 投稿作も楽しめます。",
+        "ko": "LINE WEBTOON 번체 중국어 플랫폼으로, 《외모지상주의》《전지적 독자 시점》 같은 한국 웹툰 번역작은 물론 대만 오리지널과 CANVAS 창작 연재작도 함께 볼 수 있습니다."
       }
     }
   }

@@ -1419,7 +1419,7 @@ fn run_get_image_request(r: &[u8]) -> u32 {
     execute("get_image_request", image_request(r))
 }
 fn run_get_listings(r: &[u8]) -> u32 {
-    let p = if clock_supported(r) { "{\"listings\":[{\"id\":\"popular\",\"name\":\"熱門\",\"supportsPaging\":true},{\"id\":\"latest\",\"name\":\"最新\",\"supportsPaging\":false}]}" } else { "{\"listings\":[{\"id\":\"popular\",\"name\":\"熱門\",\"supportsPaging\":true}]}" }.as_bytes();
+    let p = if clock_supported(r) { "{\"listings\":[{\"id\":\"popular\",\"name\":\"熱門\",\"supportsPaging\":true,\"supportsFilters\":false},{\"id\":\"latest\",\"name\":\"最新\",\"supportsPaging\":false,\"supportsFilters\":false}]}" } else { "{\"listings\":[{\"id\":\"popular\",\"name\":\"熱門\",\"supportsPaging\":true,\"supportsFilters\":false}]}" }.as_bytes();
     payload_buf()[..p.len()].copy_from_slice(p);
     write_success_payload("get_listings", p.len())
 }
@@ -1427,7 +1427,11 @@ fn run_get_home(_: &[u8]) -> u32 {
     write_error("get_home", "unsupported", "home unsupported")
 }
 fn run_get_filters(r: &[u8]) -> u32 {
-    let data=if empty_filter_search_supported(r) { r#"{"useSearchForFilters":true,"filters":[{"id":"searchType","name":"搜尋類型","type":"select","scope":"search","default":"all","options":[{"value":"all","label":"全部"},{"value":"originals","label":"原創作品"},{"value":"canvas","label":"投稿作品"}]}]}"#.as_bytes() } else if search_filter_supported(r) { r#"{"filters":[{"id":"searchType","name":"搜尋類型","type":"select","scope":"search","default":"all","options":[{"value":"all","label":"全部"},{"value":"originals","label":"原創作品"},{"value":"canvas","label":"投稿作品"}]}]}"#.as_bytes() } else { br#"{"filters":[]}"#.as_slice() };
+    let data = if search_filter_supported(r) {
+        r#"{"useSearchForFilters":false,"filters":[{"id":"searchType","name":"搜尋類型","type":"select","scope":"search","default":"all","options":[{"value":"all","label":"全部"},{"value":"originals","label":"原創作品"},{"value":"canvas","label":"投稿作品"}]}]}"#.as_bytes()
+    } else {
+        br#"{"useSearchForFilters":false,"filters":[]}"#.as_slice()
+    };
     payload_buf()[..data.len()].copy_from_slice(data);write_success_payload("get_filters",data.len())
 }
 fn run_get_settings(r: &[u8]) -> u32 {
