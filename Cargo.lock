@@ -1385,7 +1385,7 @@ dependencies = [
 
 [[package]]
 name = "koma_bilimanga_source"
-version = "0.1.18"
+version = "0.1.19"
 dependencies = [
  "dlmalloc",
  "koma_source_sdk",
@@ -2473,7 +2473,7 @@ dependencies = [
 
 [[package]]
 name = "koma_hanabimanga_source"
-version = "0.1.4"
+version = "0.1.5"
 dependencies = [
  "dlmalloc",
  "koma_source_sdk",

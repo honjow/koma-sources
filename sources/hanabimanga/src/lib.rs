@@ -389,55 +389,111 @@ fn reader_json(url: &Url, referer: &str) -> Result<Value> {
     let size = source_protocol::body(envelope, body_buf())?;
     serde_json::from_slice(&body_buf()[..size]).map_err(|_| "parse_error")
 }
-fn pages(input: &Value) -> Result<Value> {
-    let args = &input["args"];
-    let stable = args["chapterId"].as_str().ok_or("invalid_request")?;
-    let (cid, chapter, idx) = chapter_identity(stable)?;
-    if args["mangaId"]
-        .as_str()
-        .is_some_and(|v| numeric(v) != Ok(cid))
-    {
-        return Err("invalid_request");
-    }
+const READER_BATCH_SIZE: usize = 30;
+const MAX_READER_PAGES: usize = 2000;
+const DEFERRED_READER_PAGE: &str = "koma-hanabi-page:";
+
+fn enhanced_images(input: &Value) -> bool {
+    input["settings"]["enhanced"] == true || input["settings"]["enhanced"] == "true"
+}
+
+fn reader_batch(
+    (cid, chapter, idx): (u64, u64, u64),
+    from: usize,
+    limit: usize,
+    enhanced: bool,
+) -> Result<(usize, Value)> {
     let mut url = port::absolute(WEB, &format!("/api/reader/comic/{cid}/chapter-{idx}"))?;
-    if matches!(input["settings"]["enhanced"], Value::Bool(true))
-        || input["settings"]["enhanced"] == "true"
-    {
+    url.query_pairs_mut()
+        .append_pair("from", &from.to_string())
+        .append_pair("limit", &limit.to_string());
+    if enhanced {
         url.query_pairs_mut().append_pair("quality", "hd");
     }
-    let referer = format!("{WEB}/zh-CN/comic/{cid}/chapter-{idx}");
-    // Use the provider's browser reader. The website keeps quota, login and
-    // purchase checks, and returns its own URLs and optional tile ticket.
+    let referer = format!("{WEB}/zh-CN/comic/{cid}/chapter-{idx}?chapterId={chapter}");
     let response = reader_json(&url, &referer)?;
     if response["chapter"]["comicId"].as_u64() != Some(cid)
         || response["chapter"]["chapterId"].as_u64() != Some(chapter)
     {
         return Err("chapter_unavailable");
     }
-    let ticket = config(&response)?;
-    let list = response["pages"].as_array().ok_or("parse_error")?;
-    if list.is_empty() {
+    let total = response["chapter"]["totalPages"]
+        .as_u64()
+        .and_then(|count| usize::try_from(count).ok())
+        .filter(|&count| count <= MAX_READER_PAGES)
+        .ok_or("parse_error")?;
+    if from >= total {
         return Err("chapter_unavailable");
     }
-    if response["chapter"]["totalPages"].as_u64() != Some(list.len() as u64) {
+    Ok((total, response))
+}
+
+fn reader_image_url(row: &Value, ticket: Option<&str>) -> Result<Url> {
+    let mut url = port::absolute(WEB, row["url"].as_str().ok_or("parse_error")?)?;
+    url.set_fragment(ticket);
+    Ok(url)
+}
+
+fn pages(input: &Value) -> Result<Value> {
+    let args = &input["args"];
+    let stable = args["chapterId"].as_str().ok_or("invalid_request")?;
+    let key @ (cid, _, idx) = chapter_identity(stable)?;
+    if args["mangaId"]
+        .as_str()
+        .is_some_and(|v| numeric(v) != Ok(cid))
+    {
+        return Err("invalid_request");
+    }
+    let (total, response) = reader_batch(key, 0, READER_BATCH_SIZE, enhanced_images(input))?;
+    let ticket = config(&response)?;
+    let list = response["pages"].as_array().ok_or("parse_error")?;
+    if list.is_empty() || list.len() > total {
         return Err("parse_error");
     }
-    let pages = list
-        .iter()
-        .enumerate()
-        .map(|(index, row)| {
-            if row["index"].as_u64() != Some(index as u64) {
-                return Err("parse_error");
-            }
-            let mut url = port::absolute(WEB, row["url"].as_str().ok_or("parse_error")?)?;
-            url.set_fragment(ticket.as_deref());
-            Ok(port::page(index, stable, url))
-        })
-        .collect::<Result<Vec<_>>>()?;
+    let mut pages = Vec::with_capacity(total);
+    for (index, row) in list.iter().enumerate() {
+        if row["index"].as_u64() != Some(index as u64) {
+            return Err("parse_error");
+        }
+        pages.push(port::page(index, stable, reader_image_url(row, ticket.as_deref())?));
+    }
+    // Only fetch the first batch on entry. The reader and downloader resolve
+    // the rest via their ordinary per-page request and retry paths.
+    let mut locator = port::absolute(WEB, &format!("/zh-CN/comic/{cid}/chapter-{idx}"))?;
+    for index in list.len()..total {
+        locator.set_fragment(Some(&format!("{DEFERRED_READER_PAGE}{stable}:{index}")));
+        pages.push(port::page(index, stable, locator.clone()));
+    }
     Ok(json!({"pages":pages}))
 }
+
+fn resolve_deferred_reader_image(url: &Url, page: &str, enhanced: bool) -> Result<Url> {
+    let (stable, index) = page.rsplit_once(':').ok_or("invalid_request")?;
+    let key @ (cid, _, idx) = chapter_identity(stable)?;
+    let index = index.parse::<usize>().map_err(|_| "invalid_request")?;
+    if url.origin() != port::absolute(WEB, "/")?.origin()
+        || url.path() != format!("/zh-CN/comic/{cid}/chapter-{idx}")
+        || index >= MAX_READER_PAGES
+    {
+        return Err("invalid_request");
+    }
+    // The public reader serves aligned windows of 30. Request the same window
+    // as the website, then resolve just the requested reader page.
+    let from = index / READER_BATCH_SIZE * READER_BATCH_SIZE;
+    let (_, response) = reader_batch(key, from, READER_BATCH_SIZE, enhanced)?;
+    let rows = response["pages"].as_array().ok_or("parse_error")?;
+    let row = rows
+        .iter()
+        .find(|row| row["index"].as_u64() == Some(index as u64))
+        .ok_or("parse_error")?;
+    reader_image_url(row, config(&response)?.as_deref())
+}
+
 fn image(input: &Value) -> Result<Value> {
     let mut url = port::absolute(WEB, input["args"]["url"].as_str().ok_or("invalid_request")?)?;
+    if let Some(page) = url.fragment().and_then(|fragment| fragment.strip_prefix(DEFERRED_READER_PAGE)) {
+        url = resolve_deferred_reader_image(&url, page, enhanced_images(input))?;
+    }
     let ticket = url.fragment().map(str::to_string);
     url.set_fragment(None);
     let mut result = json!({"url":url.as_str(),"headers":{}});

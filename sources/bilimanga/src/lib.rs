@@ -1112,6 +1112,38 @@ fn navigation_target<'a>(body: &'a [u8], marker: &[u8], mid: &[u8]) -> R<&'a [u8
     valid_chapter(&body[start..end], mid).map_err(|_| "chapter_navigation_missing")
 }
 
+fn restore_reader_order(images: &mut [i32], body: &[u8]) -> R<()> {
+    const FIXED_PAGES: usize = 5;
+    let Some(tail) = images.get_mut(FIXED_PAGES..) else {
+        return Ok(());
+    };
+    if tail.len() < 2 {
+        return Ok(());
+    }
+
+    let params_start = find_subslice(body, b"ReadParams=").ok_or("parse_error")?;
+    let params = &body[params_start..];
+    let params = &params[..find_subslice(params, b"</script>").unwrap_or(params.len())];
+    let key = b"chapterid:'";
+    let seed_start = find_subslice(params, key).ok_or("parse_error")? + key.len();
+    let seed = params[seed_start..].split(|byte| *byte == b'\'').next().unwrap_or_default();
+    let chapter_id = positive(seed).map_err(|_| "parse_error")? as u64;
+
+    // The website leaves the first five images alone and shuffles the rest by
+    // chapter ID. Invert those swaps before assigning the page IDs and indices.
+    // Keiyoushi BiliManga PageOrder.kt (78dc5df) documents the same permutation.
+    let mut swaps = [0u16; 8192];
+    let mut state = chapter_id * 533 + 373;
+    for i in (1..tail.len()).rev() {
+        state = (state * 9302 + 49397) % 233280;
+        swaps[i] = (state * (i as u64 + 1) / 233280) as u16;
+    }
+    for (i, &j) in swaps[..tail.len()].iter().enumerate().skip(1) {
+        tail.swap(i, usize::from(j));
+    }
+    Ok(())
+}
+
 fn pages(r: &[u8]) -> R<usize> {
     require_request_policy(r)?;
     let a = args(r);
@@ -1142,8 +1174,10 @@ fn pages(r: &[u8]) -> R<usize> {
     };
     let filename = reader_path.rsplit(|byte| *byte == b'/').next().ok_or("invalid_request")?;
     let resolved_chapter = chapter_filename(filename)?;
-    let d = fetch(reader_path)?;
-    let images = Nodes::get(&d, b".imagecontent")?;
+    let (_, size) = fetch_document(reader_path, DocumentRequest::Direct)?;
+    let body = &body_buf()[..size];
+    let d = parse_document(body)?;
+    let mut images = Nodes::get(&d, b".imagecontent")?;
     if images.n == 0 {
         if let Ok(content) = d.select(b"#acontentz") {
             let mut notice = [0; 8192];
@@ -1154,6 +1188,7 @@ fn pages(r: &[u8]) -> R<usize> {
         }
         return Err("parse_error");
     }
+    restore_reader_order(&mut images.ids[..images.n], body)?;
     let out = payload_buf();
     let mut n = 0;
     w(out, &mut n, b"{\"pages\":[")?;
