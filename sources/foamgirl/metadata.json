@@ -10,11 +10,11 @@
     "ko": "FoamGirl"
   },
   "localizedDescriptions": {
-    "zh-Hans": "亚洲写真与角色扮演图集，收录日本写真和中国摄影工作室作品。",
-    "zh-Hant": "亞洲寫真與角色扮演圖集，收錄日本寫真和中國攝影工作室作品。",
-    "en": "Asian photo sets and cosplay galleries, including Japanese gravure and Chinese studio shoots.",
-    "ja": "日本のグラビアや中国のスタジオ撮影など、アジアの写真集とコスプレを収録。",
-    "ko": "일본 그라비아와 중국 스튜디오 촬영을 비롯한 아시아 화보와 코스프레 사진을 모았습니다."
+    "zh-Hans": "以国内各大老牌写真机构（秀人网、推女郎、波萝社、尤果网、美媛馆、模范学院等）完整套图见长，同时涵盖日韩泰人像与 Cosplay。",
+    "zh-Hant": "以國內各大老牌寫真機構（秀人網、推女郎、波蘿社、尤果網、美媛館、模範學院等）完整套圖見長，同時涵蓋日韓泰人像與 Cosplay。",
+    "en": "Known for extensive Chinese studio collections (XiuRen, TuiGirl, Bololi, UGirls, MyGirl, MFStar) alongside Japanese, Korean, Thai glamour and cosplay sets.",
+    "ja": "秀人網・推女郎・波蘿社・尤果網など中華圏の定番フォトスタジオ作品が充実した写真集サイト。日韓タイのグラビアやコスプレも揃っています。",
+    "ko": "슈런왕(XiuRen)·투이걸·볼롤리·유걸 등 중화권 대표 스튜디오 화보가 방대하며, 일본·한국·태국 화보와 코스프레도 함께 볼 수 있습니다."
   },
   "requestLimits": [
     {
@@ -66,11 +66,11 @@
         "ko": "FoamGirl"
       },
       "source.description": {
-        "zh-Hans": "亚洲写真与角色扮演图集，收录日本写真和中国摄影工作室作品。",
-        "zh-Hant": "亞洲寫真與角色扮演圖集，收錄日本寫真和中國攝影工作室作品。",
-        "en": "Asian photo sets and cosplay galleries, including Japanese gravure and Chinese studio shoots.",
-        "ja": "日本のグラビアや中国のスタジオ撮影など、アジアの写真集とコスプレを収録。",
-        "ko": "일본 그라비아와 중국 스튜디오 촬영을 비롯한 아시아 화보와 코스프레 사진을 모았습니다."
+        "zh-Hans": "以国内各大老牌写真机构（秀人网、推女郎、波萝社、尤果网、美媛馆、模范学院等）完整套图见长，同时涵盖日韩泰人像与 Cosplay。",
+        "zh-Hant": "以國內各大老牌寫真機構（秀人網、推女郎、波蘿社、尤果網、美媛館、模範學院等）完整套圖見長，同時涵蓋日韓泰人像與 Cosplay。",
+        "en": "Known for extensive Chinese studio collections (XiuRen, TuiGirl, Bololi, UGirls, MyGirl, MFStar) alongside Japanese, Korean, Thai glamour and cosplay sets.",
+        "ja": "秀人網・推女郎・波蘿社・尤果網など中華圏の定番フォトスタジオ作品が充実した写真集サイト。日韓タイのグラビアやコスプレも揃っています。",
+        "ko": "슈런왕(XiuRen)·투이걸·볼롤리·유걸 등 중화권 대표 스튜디오 화보가 방대하며, 일본·한국·태국 화보와 코스프레도 함께 볼 수 있습니다."
       },
       "listing.latest": {
         "zh-Hans": "最新相册",

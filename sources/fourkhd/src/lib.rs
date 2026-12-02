@@ -33,14 +33,19 @@ static ALLOCATOR: dlmalloc::GlobalDlmalloc = dlmalloc::GlobalDlmalloc;
 const SITE: &str = "https://www.4khd.com";
 const LANGUAGE: &str = "all";
 const METADATA: &[u8] = include_bytes!("../metadata.json");
-const SOURCE_INFO: SourceInfo = info("com.fourkhd.koma", "4KHD",
-    "An Asian photo gallery archive with Korean magazine and studio sets, Chinese photography and cosplay, using the site's full-size gallery images.");
+const SOURCE_INFO: SourceInfo = info(
+    "com.fourkhd.koma",
+    "4KHD",
+    "4K ultra-HD Asian photo archive focused on full-size original releases, featuring Korean model subscription sets, gravure magazines, Chinese portraits and cosplay. Contains adult content.",
+);
 const SOURCE_CAPS: SourceCapabilities = CAPS;
 const LISTINGS: &[(&str, bool, bool)] = &[
-    ("latest", true, true),
-    ("modified", true, true),
+    ("latest", true, false),
+    ("modified", true, false),
+    ("popular", true, false),
     ("photo", true, false),
     ("cosplay", true, false),
+    ("bare", true, false),
 ];
 const CATEGORIES: &[(&str, &str)] = &[
     ("3", "photo"),
@@ -191,9 +196,11 @@ fn browse(args: &Value, search: bool, request: &[u8]) -> Result<Value> {
     }
     let (orderby, category) = match listing {
         "latest" => ("date", category),
-        "modified" | "popular" => ("modified", category),
+        "modified" => ("modified", category),
+        "popular" => ("date", "21"),
         "photo" => ("date", "3"),
         "cosplay" => ("date", "4"),
+        "bare" => ("date", "26"),
         _ => return Err("invalid_request"),
     };
     if let Ok(url) = Url::parse(query) {
@@ -234,7 +241,12 @@ fn filters(_: &Value, _: &[u8], labels: &Labels<'_>) -> Result<Value> {
     for (value, id) in CATEGORIES {
         categories.push(option(value, &visible_name(labels, "listing", id)?));
     }
-    Ok(json!({"filters":[select_filter(labels,"category",categories,true)?]}))
+    let mut cat = select_filter(labels, "category", categories, true)?;
+    cat["scope"] = json!("search");
+    Ok(json!({
+        "useSearchForFilters": false,
+        "filters": [cat]
+    }))
 }
 
 koma_source_sdk::koma_source_exports!("fourkhd", typed_chapters, write_chapter_failure);

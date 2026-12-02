@@ -154,14 +154,13 @@ fn run_get_listings(r: &[u8]) -> u32 {
     output(
         r,
         "get_listings",
-        (move || {
+        (|| {
             port::input(r)?;
-            let mut rows = alloc::vec![
-                json!({"id":"popular","kind":"popular","name":label(r,POPULAR_KEY)?,"supportsPaging":true,"supportsFilters":true})
+            let rows = alloc::vec![
+                json!({"id":"ero-cosplay","kind":"popular","name":label(r,POPULAR_KEY)?,"supportsPaging":true,"supportsFilters":false}),
+                json!({"id":"sexy-set","kind":"custom","name":label(r,"filter.sexy_set")?,"supportsPaging":true,"supportsFilters":false}),
+                json!({"id":"nude","kind":"custom","name":label(r,"filter.nude")?,"supportsPaging":true,"supportsFilters":false}),
             ];
-            if HAS_LATEST {
-                rows.push(json!({"id":"latest","kind":"latest","name":label(r,"listing.latest")?,"supportsPaging":true,"supportsFilters":true}))
-            }
             Ok(json!({"listings":rows}))
         })(),
     )
@@ -318,8 +317,15 @@ fn detail(id: &str, d: &Node) -> Result<Value> {
 fn browse(v: &Value, search: bool) -> Result<Value> {
     let n = page(v)?;
     let args = &v["args"];
-    if !search && !matches!(args["listingId"].as_str(), None | Some("popular")) {
-        return Err("unsupported");
+    let listing_cat = if !search {
+        match args["listingId"].as_str() {
+            None | Some("popular") | Some("ero-cosplay") => "ero-cosplay",
+            Some("sexy-set") => "sexy-set",
+            Some("nude") => "nude",
+            _ => return Err("unsupported"),
+        }
+    } else {
+        ""
     };
     let mut u = Url::parse(BASE).map_err(|_| "internal_error")?;
     let query = if search {
@@ -330,6 +336,8 @@ fn browse(v: &Value, search: bool) -> Result<Value> {
     if !query.is_empty() {
         u.set_path(&format!("/page/{n}"));
         u.query_pairs_mut().append_pair("s", query);
+    } else if !search {
+        u.set_path(&format!("/category/{listing_cat}/page/{n}"));
     } else {
         let f = &args["filters"];
         let category = f["category"].as_str().unwrap_or("");
@@ -388,7 +396,24 @@ fn browse(v: &Value, search: bool) -> Result<Value> {
     ))
 }
 fn filters(r: &[u8]) -> Result<Value> {
-    Ok(
-        json!({"filters":[select_filter(r,"category","filter.category",&[("","filter.any"),("ero-cosplay","filter.ero_cosplay"),("nude","filter.nude"),("sexy-set","filter.sexy_set")],"")?,{"id":"tag","type":"text","name":label(r,"filter.tag")?}]}),
-    )
+    let mut cat = select_filter(
+        r,
+        "category",
+        "filter.category",
+        &[
+            ("", "filter.any"),
+            ("ero-cosplay", "filter.ero_cosplay"),
+            ("nude", "filter.nude"),
+            ("sexy-set", "filter.sexy_set"),
+        ],
+        "",
+    )?;
+    cat["scope"] = json!("search");
+    Ok(json!({
+        "useSearchForFilters": false,
+        "filters": [
+            cat,
+            {"id":"tag","type":"text","scope":"search","name":label(r,"filter.tag")?}
+        ]
+    }))
 }

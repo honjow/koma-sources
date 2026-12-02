@@ -18,4 +18,112 @@
       }
     }
   },
-"homepage":"https://cosplaytele.com","chapterOrder":"newest_first"}
+  "homepage": "https://cosplaytele.com",
+  "chapterOrder": "newest_first",
+  "localizedDescriptions": {
+    "zh-Hans": "专注 ACG 二次元角色扮演的高产 Cosplay 写真站，紧跟热门动漫与游戏新作角色，涵盖常规、性感与全裸三大尺度，含成人向内容。",
+    "zh-Hant": "專注 ACG 二次元角色扮演的高產 Cosplay 寫真站，緊跟熱門動漫與遊戲新作角色，涵蓋常規、性感與全裸三大尺度，含成人向內容。",
+    "en": "Prolific ACG cosplay photo archive keeping pace with trending anime and game characters across regular, ero and nude styles. Contains adult content.",
+    "ja": "話題のアニメ・ゲームキャラクターをいち早く網羅する高更新コスプレ写真集サイト。通常からセクシー・ヌードまで幅広く収録（成人向け含む）。",
+    "ko": "인기 애니메이션과 게임 캐릭터를 발 빠르게 다루는 코스프레 전문 화보 사이트로, 일반·섹시·누드 스타일까지 폭넓게 제공합니다(성인용 포함)."
+  },
+  "localizedNames": {
+    "zh-Hans": "CosplayTele",
+    "zh-Hant": "CosplayTele",
+    "en": "CosplayTele",
+    "ja": "CosplayTele",
+    "ko": "CosplayTele"
+  },
+  "icon": "icon.png",
+  "nsfw": true,
+  "contentRating": "nsfw",
+  "minAppVersion": "1.5.5",
+  "localization": {
+    "version": 1,
+    "defaultLocale": "en",
+    "messages": {
+      "source.description": {
+        "zh-Hans": "专注 ACG 二次元角色扮演的高产 Cosplay 写真站，紧跟热门动漫与游戏新作角色，涵盖常规、性感与全裸三大尺度，含成人向内容。",
+        "zh-Hant": "專注 ACG 二次元角色扮演的高產 Cosplay 寫真站，緊跟熱門動漫與遊戲新作角色，涵蓋常規、性感與全裸三大尺度，含成人向內容。",
+        "en": "Prolific ACG cosplay photo archive keeping pace with trending anime and game characters across regular, ero and nude styles. Contains adult content.",
+        "ja": "話題のアニメ・ゲームキャラクターをいち早く網羅する高更新コスプレ写真集サイト。通常からセクシー・ヌードまで幅広く収録（成人向け含む）。",
+        "ko": "인기 애니메이션과 게임 캐릭터를 발 빠르게 다루는 코스프레 전문 화보 사이트로, 일반·섹시·누드 스타일까지 폭넓게 제공합니다(성인용 포함)."
+      },
+      "source.name": {
+        "zh-Hans": "CosplayTele",
+        "zh-Hant": "CosplayTele",
+        "en": "CosplayTele",
+        "ja": "CosplayTele",
+        "ko": "CosplayTele"
+      },
+      "listing.popular": {
+        "zh-Hans": "热门图集",
+        "zh-Hant": "熱門圖集",
+        "en": "Popular",
+        "ja": "人気",
+        "ko": "인기"
+      },
+      "listing.latest": {
+        "zh-Hans": "最新更新",
+        "zh-Hant": "最新更新",
+        "en": "Latest",
+        "ja": "新着",
+        "ko": "최신"
+      },
+      "listing.cosplay": {
+        "zh-Hans": "常规 Cosplay",
+        "zh-Hant": "一般 Cosplay",
+        "en": "Cosplay",
+        "ja": "コスプレ",
+        "ko": "코스프레"
+      },
+      "listing.cosplay_ero": {
+        "zh-Hans": "性感 Cosplay",
+        "zh-Hant": "性感 Cosplay",
+        "en": "Cosplay Ero",
+        "ja": "セクシーコスプレ",
+        "ko": "섹시 코스프레"
+      },
+      "listing.cosplay_nude": {
+        "zh-Hans": "全裸 Cosplay",
+        "zh-Hant": "全裸 Cosplay",
+        "en": "Cosplay Nude",
+        "ja": "ヌードコスプレ",
+        "ko": "누드 코스프레"
+      },
+      "filter.all": {
+        "zh-Hans": "全部",
+        "zh-Hant": "全部",
+        "en": "All",
+        "ja": "すべて",
+        "ko": "전체"
+      },
+      "filter.category": {
+        "zh-Hans": "分类",
+        "zh-Hant": "分類",
+        "en": "Category",
+        "ja": "カテゴリ",
+        "ko": "분류"
+      }
+    }
+  },
+  "presentation": {
+    "version": 1,
+    "texts": {
+      "name": {
+        "zh-Hans": "CosplayTele",
+        "zh-Hant": "CosplayTele",
+        "en": "CosplayTele",
+        "ja": "CosplayTele",
+        "ko": "CosplayTele"
+      },
+      "description": {
+        "zh-Hans": "专注 ACG 二次元角色扮演的高产 Cosplay 写真站，紧跟热门动漫与游戏新作角色，涵盖常规、性感与全裸三大尺度，含成人向内容。",
+        "zh-Hant": "專注 ACG 二次元角色扮演的高產 Cosplay 寫真站，緊跟熱門動漫與遊戲新作角色，涵蓋常規、性感與全裸三大尺度，含成人向內容。",
+        "en": "Prolific ACG cosplay photo archive keeping pace with trending anime and game characters across regular, ero and nude styles. Contains adult content.",
+        "ja": "話題のアニメ・ゲームキャラクターをいち早く網羅する高更新コスプレ写真集サイト。通常からセクシー・ヌードまで幅広く収録（成人向け含む）。",
+        "ko": "인기 애니메이션과 게임 캐릭터를 발 빠르게 다루는 코스프레 전문 화보 사이트로, 일반·섹시·누드 스타일까지 폭넓게 제공합니다(성인용 포함)."
+      }
+    }
+  }
+}

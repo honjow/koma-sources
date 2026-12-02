@@ -36,12 +36,15 @@ static ALLOCATOR: dlmalloc::GlobalDlmalloc = dlmalloc::GlobalDlmalloc;
 const SITE: &str = "https://everia.club";
 const LANGUAGE: &str = "all";
 const METADATA: &[u8] = include_bytes!("../metadata.json");
-const SOURCE_INFO: SourceInfo = info("com.everiaclub.koma", "Everia.club",
-    "An Asian photobook archive with Japanese gravure magazines, Korean and Thai photo sets, Chinese photography and cosplay.");
+const SOURCE_INFO: SourceInfo = info(
+    "com.everiaclub.koma",
+    "Everia.club",
+    "A go-to Asian photobook archive prized for Japanese magazine digital gravure (FRIDAY, FLASH, Weekly Playboy) and idol sets, alongside Korean, Thai, Chinese shoots and cosplay.",
+);
 const SOURCE_CAPS: SourceCapabilities = CAPS;
 
 const LISTINGS: &[(&str, bool, bool)] = &[
-    ("latest", true, true),
+    ("latest", true, false),
     ("popular", false, false),
     ("japan", true, false),
     ("korea", true, false),
@@ -390,7 +393,9 @@ fn filters(args: &Value, req: &[u8], labels: &Labels<'_>) -> Result<Value> {
     for (value, id) in CATEGORIES {
         categories.push(option(value, &visible_name(labels, "listing", id)?));
     }
-    let mut filters = vec![select_filter(labels, "category", categories, true)?];
+    let mut cat = select_filter(labels, "category", categories, true)?;
+    cat["scope"] = json!("search");
+    let mut filters = vec![cat];
     let lazy = source_protocol::feature(req, b"source_filter_fetching_v1");
     let tri = source_protocol::feature(req, b"source_filter_tristate_v1");
     let fetch = lazy && args["fetchFilterData"] == true;
@@ -410,7 +415,7 @@ fn filters(args: &Value, req: &[u8], labels: &Labels<'_>) -> Result<Value> {
         tags.extend(TAGS.iter().map(|(id, name)| option(id, name)));
     }
     if tri {
-        let mut filter = json!({"type":"tristate","id":"tags","default":[],
+        let mut filter = json!({"type":"tristate","id":"tags","scope":"search","default":[],
             "name":visible_name(labels,"filter","tags")?,
             "description":visible_name(labels,"filter","tags_hint")?});
         if fetch || !lazy {
@@ -419,10 +424,14 @@ fn filters(args: &Value, req: &[u8], labels: &Labels<'_>) -> Result<Value> {
         filters.push(filter);
     } else {
         tags.insert(0, option("", &any));
-        filters.push(select_filter(labels, "tag", tags.clone(), false)?);
-        filters.push(select_filter(labels, "exclude_tag", tags, false)?);
+        let mut tag_filter = select_filter(labels, "tag", tags.clone(), false)?;
+        tag_filter["scope"] = json!("search");
+        let mut exclude_filter = select_filter(labels, "exclude_tag", tags, false)?;
+        exclude_filter["scope"] = json!("search");
+        filters.push(tag_filter);
+        filters.push(exclude_filter);
     }
-    Ok(json!({"filters":filters,"supportsFilterFetching":lazy}))
+    Ok(json!({"filters":filters,"useSearchForFilters":false,"supportsFilterFetching":lazy}))
 }
 
 koma_source_sdk::koma_source_exports!("everiaclub", typed_chapters, write_chapter_failure);

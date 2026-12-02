@@ -1479,7 +1479,7 @@ dependencies = [
 
 [[package]]
 name = "koma_buondua_source"
-version = "0.1.5"
+version = "0.1.6"
 dependencies = [
  "koma_source_sdk",
 ]
@@ -1908,7 +1908,7 @@ dependencies = [
 
 [[package]]
 name = "koma_cosplaytele_source"
-version = "0.1.1"
+version = "0.1.2"
 dependencies = [
  "koma_source_sdk",
 ]
@@ -2099,7 +2099,7 @@ dependencies = [
 
 [[package]]
 name = "koma_everiaclub_source"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "dlmalloc",
  "koma_source_sdk",
@@ -2221,7 +2221,7 @@ dependencies = [
 
 [[package]]
 name = "koma_foamgirl_source"
-version = "0.1.1"
+version = "0.1.2"
 dependencies = [
  "dlmalloc",
  "koma_source_sdk",
@@ -2231,7 +2231,7 @@ dependencies = [
 
 [[package]]
 name = "koma_fourkhd_source"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "dlmalloc",
  "koma_source_sdk",
@@ -2780,7 +2780,7 @@ dependencies = [
 
 [[package]]
 name = "koma_jjcos_source"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "dlmalloc",
  "koma_source_sdk",
@@ -3289,7 +3289,7 @@ dependencies = [
 
 [[package]]
 name = "koma_misskon_source"
-version = "0.1.1"
+version = "0.1.2"
 dependencies = [
  "dlmalloc",
  "koma_source_sdk",
@@ -3299,7 +3299,7 @@ dependencies = [
 
 [[package]]
 name = "koma_mitaku_source"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "dlmalloc",
  "koma_source_sdk",
@@ -3353,7 +3353,7 @@ dependencies = [
 
 [[package]]
 name = "koma_nakedpics_source"
-version = "0.1.1"
+version = "0.1.2"
 dependencies = [
  "dlmalloc",
  "koma_source_sdk",

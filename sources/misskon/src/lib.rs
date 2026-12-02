@@ -36,7 +36,7 @@ const METADATA: &[u8] = include_bytes!("../metadata.json");
 const SOURCE_INFO: koma_source_sdk::source::SourceInfo = info(
     "com.misskon.koma",
     "MissKon",
-    "Asian photo galleries with cosplay and studio sets, official view rankings and photo tags.",
+    "Daily-updated high-quality Asian glamour archive featuring Korean labels like MAXIM, SWEETBOX and ArtGravia, popular cosplayers and AI-enhanced sets. Contains adult content.",
 );
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {
     image_request: true,
@@ -44,7 +44,7 @@ const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {
 };
 const LISTINGS: &[(&str, bool, bool)] = &[
     ("popular", false, false),
-    ("latest", true, true),
+    ("latest", true, false),
     ("cosplay", true, false),
     ("jp", true, false),
 ];
@@ -228,10 +228,14 @@ fn filters(_: &Value, _: &[u8], labels: &Labels<'_>) -> Result<Value> {
     }
     let mut tags = vec![option("", &any)];
     tags.extend(TAGS.iter().map(|(id, brand)| option(id, brand)));
-    Ok(json!({"filters":[
-        select_filter(labels, "category", categories, true)?,
-        select_filter(labels, "tag", tags, true)?
-    ]}))
+    let mut cat_filter = select_filter(labels, "category", categories, true)?;
+    cat_filter["scope"] = json!("search");
+    let mut tag_filter = select_filter(labels, "tag", tags, true)?;
+    tag_filter["scope"] = json!("search");
+    Ok(json!({
+        "useSearchForFilters": false,
+        "filters": [cat_filter, tag_filter]
+    }))
 }
 
 fn pictures(document: &Node) -> Result<Vec<Url>> {

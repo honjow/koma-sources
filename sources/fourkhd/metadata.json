@@ -10,11 +10,11 @@
     "ko": "4KHD"
   },
   "localizedDescriptions": {
-    "zh-Hans": "亚洲写真图集，收录韩国杂志与摄影机构写真、华人写真和角色扮演，提供原站相册大图。",
-    "zh-Hant": "亞洲寫真圖集，收錄韓國雜誌與攝影機構寫真、華人寫真和角色扮演，提供原站相簿大圖。",
-    "en": "An Asian photo gallery archive with Korean magazine and studio sets, Chinese photography and cosplay, using the site's full-size gallery images.",
-    "ja": "韓国の雑誌・スタジオの写真集、中華圏の写真やコスプレを収録し、サイト掲載の大きな画像を閲覧できます。",
-    "ko": "한국 잡지와 스튜디오 화보, 중화권 사진과 코스프레를 모은 아시아 화보 아카이브로 사이트의 큰 이미지를 제공합니다."
+    "zh-Hans": "主打 4K 原画级超清大图的亚洲写真站，重点收录韩国人气模特订阅套图、韩国杂志与写真厂牌，以及华语人像与 Cosplay，含成人向内容。",
+    "zh-Hant": "主打 4K 原畫級超高畫質大圖的亞洲寫真站，重點收錄韓國人氣模特兒訂閱套圖、韓國雜誌與寫真廠牌，以及華語人像與 Cosplay，含成人向內容。",
+    "en": "4K ultra-HD Asian photo archive focused on full-size original releases, featuring Korean model subscription sets, gravure magazines, Chinese portraits and cosplay. Contains adult content.",
+    "ja": "4K級の超高画質オリジナル写真にこだわるアジア写真集サイト。韓国人気モデルの限定セットやグラビア誌、中華圏ポートレート・コスプレを収録（成人向け含む）。",
+    "ko": "4K급 초고화질 원본 사진에 특화된 아시아 화보 사이트로, 한국 인기 모델 구독 화보와 잡지, 중화권 인물 사진과 코스프레를 제공합니다(성인용 포함)."
   },
   "requestLimits": [
     {
@@ -39,11 +39,11 @@
         "ko": "4KHD"
       },
       "source.description": {
-        "zh-Hans": "亚洲写真图集，收录韩国杂志与摄影机构写真、华人写真和角色扮演，提供原站相册大图。",
-        "zh-Hant": "亞洲寫真圖集，收錄韓國雜誌與攝影機構寫真、華人寫真和角色扮演，提供原站相簿大圖。",
-        "en": "An Asian photo gallery archive with Korean magazine and studio sets, Chinese photography and cosplay, using the site's full-size gallery images.",
-        "ja": "韓国の雑誌・スタジオの写真集、中華圏の写真やコスプレを収録し、サイト掲載の大きな画像を閲覧できます。",
-        "ko": "한국 잡지와 스튜디오 화보, 중화권 사진과 코스프레를 모은 아시아 화보 아카이브로 사이트의 큰 이미지를 제공합니다."
+        "zh-Hans": "主打 4K 原画级超清大图的亚洲写真站，重点收录韩国人气模特订阅套图、韩国杂志与写真厂牌，以及华语人像与 Cosplay，含成人向内容。",
+        "zh-Hant": "主打 4K 原畫級超高畫質大圖的亞洲寫真站，重點收錄韓國人氣模特兒訂閱套圖、韓國雜誌與寫真廠牌，以及華語人像與 Cosplay，含成人向內容。",
+        "en": "4K ultra-HD Asian photo archive focused on full-size original releases, featuring Korean model subscription sets, gravure magazines, Chinese portraits and cosplay. Contains adult content.",
+        "ja": "4K級の超高画質オリジナル写真にこだわるアジア写真集サイト。韓国人気モデルの限定セットやグラビア誌、中華圏ポートレート・コスプレを収録（成人向け含む）。",
+        "ko": "4K급 초고화질 원본 사진에 특화된 아시아 화보 사이트로, 한국 인기 모델 구독 화보와 잡지, 중화권 인물 사진과 코스프레를 제공합니다(성인용 포함)."
       },
       "listing.latest": {
         "zh-Hans": "最新发布",

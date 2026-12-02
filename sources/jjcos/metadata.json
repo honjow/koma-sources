@@ -10,11 +10,11 @@
     "ko": "JJCOS"
   },
   "localizedDescriptions": {
-    "zh-Hans": "角色扮演图集与日韩写真，按模特、刊物等归档，含成人分类。",
-    "zh-Hant": "角色扮演圖集與日韓寫真，依模特兒、刊物等歸檔，含成人分類。",
-    "en": "Cosplay collections and Japanese and Korean photo sets organized by performer and publication. Includes an R18 archive.",
-    "ja": "コスプレや日本・韓国の写真集をモデルや掲載誌ごとに収録。成人向けカテゴリもあります。",
-    "ko": "코스프레와 일본·한국 화보를 출연자와 출판물별로 모았습니다. 성인 카테고리가 있습니다."
+    "zh-Hans": "精选动漫游戏 Cosplay 与日韩精品写真，兼收日本 FRIDAY 电子写真、韩国 SWEETBOX 及 Graphis 等大尺度成人系列。",
+    "zh-Hant": "精選動漫遊戲 Cosplay 與日韓精品寫真，兼收日本 FRIDAY 電子寫真、韓國 SWEETBOX 及 Graphis 等大尺度成人系列。",
+    "en": "Curated anime cosplay and Japanese-Korean glamour sets, spanning Japanese FRIDAY digital gravure, Korean SWEETBOX and adult Graphis releases.",
+    "ja": "アニメ・ゲーム系コスプレと日韓グラビアを厳選収録。FRIDAYデジタル写真集や韓国SWEETBOX、成人向けのGraphis系まで楽しめます。",
+    "ko": "애니·게임 코스프레와 한일 그라비아를 엄선해 모았으며, 일본 FRIDAY 디지털 화보, 한국 SWEETBOX, 성인용 Graphis 시리즈까지 다룹니다."
   },
   "requestLimits": [
     {
@@ -80,11 +80,11 @@
         "ko": "JJCOS"
       },
       "source.description": {
-        "zh-Hans": "角色扮演图集与日韩写真，按模特、刊物等归档，含成人分类。",
-        "zh-Hant": "角色扮演圖集與日韓寫真，依模特兒、刊物等歸檔，含成人分類。",
-        "en": "Cosplay collections and Japanese and Korean photo sets organized by performer and publication. Includes an R18 archive.",
-        "ja": "コスプレや日本・韓国の写真集をモデルや掲載誌ごとに収録。成人向けカテゴリもあります。",
-        "ko": "코스프레와 일본·한국 화보를 출연자와 출판물별로 모았습니다. 성인 카테고리가 있습니다."
+        "zh-Hans": "精选动漫游戏 Cosplay 与日韩精品写真，兼收日本 FRIDAY 电子写真、韩国 SWEETBOX 及 Graphis 等大尺度成人系列。",
+        "zh-Hant": "精選動漫遊戲 Cosplay 與日韓精品寫真，兼收日本 FRIDAY 電子寫真、韓國 SWEETBOX 及 Graphis 等大尺度成人系列。",
+        "en": "Curated anime cosplay and Japanese-Korean glamour sets, spanning Japanese FRIDAY digital gravure, Korean SWEETBOX and adult Graphis releases.",
+        "ja": "アニメ・ゲーム系コスプレと日韓グラビアを厳選収録。FRIDAYデジタル写真集や韓国SWEETBOX、成人向けのGraphis系まで楽しめます。",
+        "ko": "애니·게임 코스프레와 한일 그라비아를 엄선해 모았으며, 일본 FRIDAY 디지털 화보, 한국 SWEETBOX, 성인용 Graphis 시리즈까지 다룹니다."
       },
       "listing.latest": {
         "zh-Hans": "最新相册",

@@ -21,5 +21,97 @@
         "buondua.com"
       ]
     }
-  ]
+  ],
+  "localizedDescriptions": {
+    "zh-Hans": "追新速度极快的亚洲人气写真与私拍合集站，涵盖中韩网红、台湾 JVID、热门 Coser 与 AI 增强高清套图，含成人向内容。",
+    "zh-Hant": "追新速度極快的亞洲人氣寫真與私拍合集站，涵蓋中韓網紅、台灣 JVID、熱門 Coser 與 AI 增強高畫質套圖，含成人向內容。",
+    "en": "Rapidly updated Asian glamour and private photo archive covering Chinese and Korean models, Taiwanese JVID, popular cosplayers and AI-enhanced sets. Contains adult content.",
+    "ja": "新着スピードが抜群に速いアジアの人気グラビア・プライベート写真集サイト。中韓モデル、台湾JVID、人気コスプレイヤーやAI高画質セットまで網羅（成人向け含む）。",
+    "ko": "업데이트 속도가 매우 빠른 아시아 인기 화보·프라이빗 사진집 사이트로, 중한 모델·대만 JVID·인기 코스플레이어와 AI 고화질 보정 화보를 폭넓게 다룹니다(성인용 포함)."
+  },
+  "localizedNames": {
+    "zh-Hans": "Buon Dua",
+    "zh-Hant": "Buon Dua",
+    "en": "Buon Dua",
+    "ja": "Buon Dua",
+    "ko": "Buon Dua"
+  },
+  "icon": "icon.png",
+  "nsfw": true,
+  "contentRating": "nsfw",
+  "minAppVersion": "1.5.5",
+  "localization": {
+    "version": 1,
+    "defaultLocale": "en",
+    "messages": {
+      "source.description": {
+        "zh-Hans": "追新速度极快的亚洲人气写真与私拍合集站，涵盖中韩网红、台湾 JVID、热门 Coser 与 AI 增强高清套图，含成人向内容。",
+        "zh-Hant": "追新速度極快的亞洲人氣寫真與私拍合集站，涵蓋中韓網紅、台灣 JVID、熱門 Coser 與 AI 增強高畫質套圖，含成人向內容。",
+        "en": "Rapidly updated Asian glamour and private photo archive covering Chinese and Korean models, Taiwanese JVID, popular cosplayers and AI-enhanced sets. Contains adult content.",
+        "ja": "新着スピードが抜群に速いアジアの人気グラビア・プライベート写真集サイト。中韓モデル、台湾JVID、人気コスプレイヤーやAI高画質セットまで網羅（成人向け含む）。",
+        "ko": "업데이트 속도가 매우 빠른 아시아 인기 화보·프라이빗 사진집 사이트로, 중한 모델·대만 JVID·인기 코스플레이어와 AI 고화질 보정 화보를 폭넓게 다룹니다(성인용 포함)."
+      },
+      "source.name": {
+        "zh-Hans": "Buon Dua",
+        "zh-Hant": "Buon Dua",
+        "en": "Buon Dua",
+        "ja": "Buon Dua",
+        "ko": "Buon Dua"
+      },
+      "listing.popular": {
+        "zh-Hans": "热门图集",
+        "zh-Hant": "熱門圖集",
+        "en": "Popular",
+        "ja": "人気",
+        "ko": "인기"
+      },
+      "listing.latest": {
+        "zh-Hans": "最新更新",
+        "zh-Hant": "最新更新",
+        "en": "Latest",
+        "ja": "新着",
+        "ko": "최신"
+      },
+      "filter.tag": {
+        "zh-Hans": "标签 ID",
+        "zh-Hant": "標籤 ID",
+        "en": "Tag ID",
+        "ja": "タグ ID",
+        "ko": "태그 ID"
+      },
+      "setting.split_pages": {
+        "zh-Hans": "按分页拆分为多节",
+        "zh-Hant": "依分頁拆分為多節",
+        "en": "Split into multiple pages",
+        "ja": "ページごとに分割",
+        "ko": "페이지별 분할"
+      },
+      "setting.split_pages_desc": {
+        "zh-Hans": "开启：按原站分页拆为多话；关闭：整本图集合为一话",
+        "zh-Hant": "開啟：依原站分頁拆為多話；關閉：整本圖集合為一話",
+        "en": "On: Multiple chapters by page; Off: Single gallery",
+        "ja": "オン：ページ別に分割／オフ：1つの写真集にまとめる",
+        "ko": "켜기: 페이지별로 분할 / 끄기: 단일 화보로 보기"
+      }
+    }
+  },
+  "presentation": {
+    "version": 1,
+    "texts": {
+      "name": {
+        "zh-Hans": "Buon Dua",
+        "zh-Hant": "Buon Dua",
+        "en": "Buon Dua",
+        "ja": "Buon Dua",
+        "ko": "Buon Dua"
+      },
+      "description": {
+        "zh-Hans": "追新速度极快的亚洲人气写真与私拍合集站，涵盖中韩网红、台湾 JVID、热门 Coser 与 AI 增强高清套图，含成人向内容。",
+        "zh-Hant": "追新速度極快的亞洲人氣寫真與私拍合集站，涵蓋中韓網紅、台灣 JVID、熱門 Coser 與 AI 增強高畫質套圖，含成人向內容。",
+        "en": "Rapidly updated Asian glamour and private photo archive covering Chinese and Korean models, Taiwanese JVID, popular cosplayers and AI-enhanced sets. Contains adult content.",
+        "ja": "新着スピードが抜群に速いアジアの人気グラビア・プライベート写真集サイト。中韓モデル、台湾JVID、人気コスプレイヤーやAI高画質セットまで網羅（成人向け含む）。",
+        "ko": "업데이트 속도가 매우 빠른 아시아 인기 화보·프라이빗 사진집 사이트로, 중한 모델·대만 JVID·인기 코스플레이어와 AI 고화질 보정 화보를 폭넓게 다룹니다(성인용 포함)."
+      }
+    }
+  }
 }

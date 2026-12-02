@@ -5,12 +5,15 @@
 use koma_source_sdk::{
     host,
     json_utils::*,
+    localization::Catalog,
+    runtime::Context,
     source::{SourceCapabilities, SourceInfo},
 };
 mod dom;
 use dom::*;
 use koma_source_sdk::source_protocol as protocol;
 const BASE: &[u8] = b"https://buondua.com";
+const METADATA: &[u8] = include_bytes!("../metadata.json");
 const SOURCE_INFO: SourceInfo = SourceInfo {
     id: "com.buondua.koma",
     name: "Buon Dua",
@@ -18,7 +21,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "all",
     author: "Koma",
-    description: "Buon Dua public photo galleries. Contains adult material.",
+    description: "Rapidly updated Asian glamour and private photo archive covering Chinese and Korean models, Taiwanese JVID, popular cosplayers and AI-enhanced sets. Contains adult content.",
     content_rating: "nsfw",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {
@@ -139,9 +142,16 @@ fn article_cover<'a>(article: &Node, path: &[u8], buf: &'a mut [u8]) -> Option<&
     }
     let image = article.select(br#"head meta[property="og:image"]"#).ok()?;
     let image = image.attr(b"content", buf).ok()?;
-    let authority = image.strip_prefix(b"https://")?.split(|b| *b == b'/').next()?;
-    if authority == b"buondua.com" || (authority.ends_with(b".buondua.com")
-        && authority.iter().all(|b| b.is_ascii_alphanumeric() || matches!(b, b'.' | b'-'))) {
+    let authority = image
+        .strip_prefix(b"https://")?
+        .split(|b| *b == b'/')
+        .next()?;
+    if authority == b"buondua.com"
+        || (authority.ends_with(b".buondua.com")
+            && authority
+                .iter()
+                .all(|b| b.is_ascii_alphanumeric() || matches!(b, b'.' | b'-')))
+    {
         Some(image)
     } else {
         None
@@ -237,7 +247,7 @@ fn list(r: &[u8], search: bool) -> R<usize> {
             };
             w(&mut p, &mut n, b"/tag/")?;
             w(&mut p, &mut n, tag)?;
-            w(&mut p, &mut n, b"&start=")?;
+            w(&mut p, &mut n, b"?start=")?;
         } else {
             w(
                 &mut p,
@@ -663,7 +673,8 @@ fn run_search(r: &[u8]) -> u32 {
         return write_error("search", c, "invalid request");
     }
     if !protocol::feature(r, b"source_rate_limit_buondua_v1")
-        && !protocol::feature(r, b"source_request_limits_v1") {
+        && !protocol::feature(r, b"source_request_limits_v1")
+    {
         return write_error(
             "search",
             "host_feature_required",
@@ -677,7 +688,8 @@ fn run_get_manga_list(r: &[u8]) -> u32 {
         return write_error("get_manga_list", c, "invalid request");
     }
     if !protocol::feature(r, b"source_rate_limit_buondua_v1")
-        && !protocol::feature(r, b"source_request_limits_v1") {
+        && !protocol::feature(r, b"source_request_limits_v1")
+    {
         return write_error(
             "get_manga_list",
             "host_feature_required",
@@ -691,7 +703,8 @@ fn run_get_manga(r: &[u8]) -> u32 {
         return write_error("get_manga", c, "invalid request");
     }
     if !protocol::feature(r, b"source_rate_limit_buondua_v1")
-        && !protocol::feature(r, b"source_request_limits_v1") {
+        && !protocol::feature(r, b"source_request_limits_v1")
+    {
         return write_error(
             "get_manga",
             "host_feature_required",
@@ -705,7 +718,8 @@ fn run_get_chapters(r: &[u8]) -> u32 {
         return write_error("get_chapters", c, "invalid request");
     }
     if !protocol::feature(r, b"source_rate_limit_buondua_v1")
-        && !protocol::feature(r, b"source_request_limits_v1") {
+        && !protocol::feature(r, b"source_request_limits_v1")
+    {
         return write_error(
             "get_chapters",
             "host_feature_required",
@@ -719,7 +733,8 @@ fn run_get_pages(r: &[u8]) -> u32 {
         return write_error("get_pages", c, "invalid request");
     }
     if !protocol::feature(r, b"source_rate_limit_buondua_v1")
-        && !protocol::feature(r, b"source_request_limits_v1") {
+        && !protocol::feature(r, b"source_request_limits_v1")
+    {
         return write_error(
             "get_pages",
             "host_feature_required",
@@ -728,28 +743,94 @@ fn run_get_pages(r: &[u8]) -> u32 {
     }
     result("get_pages", pages(r))
 }
-fn fixed(op: &str, p: &[u8]) -> u32 {
-    payload_buf()[..p.len()].copy_from_slice(p);
-    write_success_payload(op, p.len())
+fn label<'a>(r: &[u8], key: &str, fallback: &'a str, out: &'a mut [u8]) -> &'a [u8] {
+    if !r.is_empty() {
+        if let Ok(cat) = Catalog::from_metadata(METADATA) {
+            if let Ok(s) = cat.text(&Context::from_request(r), key, fallback, out) {
+                return s.as_bytes();
+            }
+        }
+    }
+    fallback.as_bytes()
 }
-fn run_get_listings(_: &[u8]) -> u32 {
-    fixed("get_listings",b"{\"listings\":[{\"id\":\"popular\",\"name\":\"Popular\"},{\"id\":\"latest\",\"name\":\"Latest\"}]}")
+fn run_get_listings(r: &[u8]) -> u32 {
+    let out = payload_buf();
+    let mut n = 0;
+    let mut b1 = [0; 256];
+    let mut b2 = [0; 256];
+    let pop = label(r, "listing.popular", "Popular", &mut b1);
+    let lat = label(r, "listing.latest", "Latest", &mut b2);
+    if w(out, &mut n, b"{\"listings\":[{\"id\":\"popular\",\"kind\":\"popular\",\"name\":")
+        .and_then(|_| q(out, &mut n, pop))
+        .and_then(|_| w(out, &mut n, b",\"supportsPaging\":true,\"supportsFilters\":false},{\"id\":\"latest\",\"kind\":\"latest\",\"name\":"))
+        .and_then(|_| q(out, &mut n, lat))
+        .and_then(|_| w(out, &mut n, b",\"supportsPaging\":true,\"supportsFilters\":false}]}"))
+        .is_err()
+    {
+        return write_error("get_listings", "capacity_exceeded", "payload full");
+    }
+    write_success_payload("get_listings", n)
 }
 fn run_get_filters(r: &[u8]) -> u32 {
     if let Err(c) = protocol::request(r) {
         return write_error("get_filters", c, "invalid request");
     }
-    fixed(
-        "get_filters",
-        if protocol::feature(r, b"source_filter_scope_header_v1") {
-            b"{\"filters\":[{\"type\":\"header\",\"scope\":\"browse\",\"name\":\"NOTE: Ignored if using text search!\"},{\"id\":\"tag\",\"name\":\"Tag ID\",\"type\":\"text\",\"scope\":\"browse\"}]}"
-        } else {
-            b"{\"filters\":[{\"id\":\"tag\",\"name\":\"Tag ID\",\"type\":\"text\"}]}"
-        },
+    let out = payload_buf();
+    let mut n = 0;
+    let mut b1 = [0; 256];
+    let tag_name = label(r, "filter.tag", "Tag ID", &mut b1);
+    let mut res = w(
+        out,
+        &mut n,
+        b"{\"useSearchForFilters\":false,\"filters\":[{\"id\":\"tag\",\"name\":",
     )
+    .and_then(|_| q(out, &mut n, tag_name))
+    .and_then(|_| w(out, &mut n, b",\"type\":\"text\""));
+    if protocol::feature(r, b"source_filter_scope_header_v1") {
+        res = res.and_then(|_| w(out, &mut n, b",\"scope\":\"search\""));
+    }
+    if res.and_then(|_| w(out, &mut n, b"}]}")).is_err() {
+        return write_error("get_filters", "capacity_exceeded", "payload full");
+    }
+    write_success_payload("get_filters", n)
 }
-fn run_get_settings(_: &[u8]) -> u32 {
-    fixed("get_settings",b"{\"settings\":[{\"id\":\"pref_split_pages\",\"name\":\"Split into multiple pages\",\"kind\":\"toggle\",\"default\":true,\"description\":\"On: Multiple pages; Off: Single gallery\"}]}")
+fn run_get_settings(r: &[u8]) -> u32 {
+    let out = payload_buf();
+    let mut n = 0;
+    let mut b1 = [0; 256];
+    let mut b2 = [0; 512];
+    let sname = label(
+        r,
+        "setting.split_pages",
+        "Split into multiple pages",
+        &mut b1,
+    );
+    let sdesc = label(
+        r,
+        "setting.split_pages_desc",
+        "On: Multiple pages; Off: Single gallery",
+        &mut b2,
+    );
+    if w(
+        out,
+        &mut n,
+        b"{\"settings\":[{\"id\":\"pref_split_pages\",\"name\":",
+    )
+    .and_then(|_| q(out, &mut n, sname))
+    .and_then(|_| {
+        w(
+            out,
+            &mut n,
+            b",\"kind\":\"toggle\",\"default\":true,\"description\":",
+        )
+    })
+    .and_then(|_| q(out, &mut n, sdesc))
+    .and_then(|_| w(out, &mut n, b"}]}"))
+    .is_err()
+    {
+        return write_error("get_settings", "capacity_exceeded", "payload full");
+    }
+    write_success_payload("get_settings", n)
 }
 fn run_get_home(_: &[u8]) -> u32 {
     write_error("get_home", "not_implemented", "not supported")

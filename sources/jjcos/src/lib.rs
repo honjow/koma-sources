@@ -34,11 +34,11 @@ const LANGUAGE: &str = "all";
 const METADATA: &[u8] = include_bytes!("../metadata.json");
 const SOURCE_INFO: koma_source_sdk::source::SourceInfo = info(
     "com.jjcos.koma", "JJCOS",
-    "Cosplay collections and Japanese and Korean photo sets organized by performer and publication. Includes an R18 archive.",
+    "Curated anime cosplay and Japanese-Korean glamour sets, spanning Japanese FRIDAY digital gravure, Korean SWEETBOX and adult Graphis releases.",
 );
 const SOURCE_CAPS: SourceCapabilities = CAPS;
 const LISTINGS: &[(&str, bool, bool)] = &[
-    ("latest", true, true),
+    ("latest", true, false),
     ("cosplay", true, false),
     ("japan", true, false),
     ("korea", true, false),
@@ -229,7 +229,11 @@ fn browse(args: &Value, search: bool, _: &[u8]) -> Result<Value> {
         _ => return Err("invalid_request"),
     };
     if !query.is_empty() && tag.is_empty() {
-        return search_index::search(&query, page);
+        match search_index::search(&query, page) {
+            Ok(result) => return Ok(result),
+            Err("cancelled") => return Err("cancelled"),
+            Err(_) => {}
+        }
     }
 
     // The global index has no category/tag IDs. A scoped search matches
@@ -268,11 +272,16 @@ fn filters(_: &Value, _: &[u8], labels: &Labels<'_>) -> Result<Value> {
             &visible_name(labels, "listing", category)?,
         ));
     }
-    Ok(json!({"filters":[
-        select_filter(labels, "category", categories, true)?,
-        {"type":"text","id":"tag","name":visible_name(labels,"filter","tag")?,
-         "description":visible_name(labels,"filter","tag_hint")?,"default":""}
-    ]}))
+    let mut cat = select_filter(labels, "category", categories, true)?;
+    cat["scope"] = json!("search");
+    Ok(json!({
+        "useSearchForFilters": false,
+        "filters": [
+            cat,
+            {"type":"text","id":"tag","scope":"search","name":visible_name(labels,"filter","tag")?,
+             "description":visible_name(labels,"filter","tag_hint")?,"default":""}
+        ]
+    }))
 }
 
 fn detail(key: &str) -> Result<Gallery> {

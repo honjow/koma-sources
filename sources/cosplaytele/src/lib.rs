@@ -5,20 +5,23 @@
 use koma_source_sdk::{
     host,
     json_utils::*,
+    localization::Catalog,
+    runtime::Context,
     source::{SourceCapabilities, SourceInfo},
 };
 mod dom;
 use dom::*;
 use koma_source_sdk::source_protocol as protocol;
 const BASE: &[u8] = b"https://cosplaytele.com";
+const METADATA: &[u8] = include_bytes!("../metadata.json");
 const SOURCE_INFO: SourceInfo = SourceInfo {
     id: "com.cosplaytele.koma",
     name: "CosplayTele",
-    version: "0.1.1",
+    version: env!("CARGO_PKG_VERSION"),
     api_version: "0.2",
     language: "all",
     author: "Koma",
-    description: "CosplayTele public photo galleries. Contains adult material.",
+    description: "Prolific ACG cosplay photo archive keeping pace with trending anime and game characters across regular, ero and nude styles. Contains adult content.",
     content_rating: "nsfw",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {
@@ -36,12 +39,30 @@ const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {
 };
 koma_source_sdk::koma_source_buffers! {payload:1024*1024-1024,http_out:4*1024*1024,body:4*1024*1024,http_req:16384,scratch:8192,}
 koma_source_sdk::koma_source_helpers!();
-const DEFAULT_CATEGORIES: [(&[u8], &[u8]); 4] = [
-    (b"", b"All"),
-    (b"category/nude", b"Cosplay Nude"),
-    (b"category/no-nude", b"Cosplay Ero"),
-    (b"category/cosplay", b"Cosplay"),
+const DEFAULT_CATEGORIES: [(&[u8], &str, &str); 4] = [
+    (b"", "filter.all", "All"),
+    (
+        b"category/cosplay-nudee",
+        "listing.cosplay_nude",
+        "Cosplay Nude",
+    ),
+    (
+        b"category/cosplay-ero",
+        "listing.cosplay_ero",
+        "Cosplay Ero",
+    ),
+    (b"category/cosplay", "listing.cosplay", "Cosplay"),
 ];
+fn label<'a>(r: &[u8], key: &str, fallback: &'a str, out: &'a mut [u8]) -> &'a [u8] {
+    if !r.is_empty() {
+        if let Ok(cat) = Catalog::from_metadata(METADATA) {
+            if let Ok(s) = cat.text(&Context::from_request(r), key, fallback, out) {
+                return s.as_bytes();
+            }
+        }
+    }
+    fallback.as_bytes()
+}
 fn absolute<'a>(v: &[u8], out: &'a mut [u8]) -> R<&'a [u8]> {
     let mut n = 0;
     if v.starts_with(b"https://") {
@@ -168,12 +189,26 @@ fn list(r: &[u8], search: bool) -> R<usize> {
     if page > 100000 {
         return Err("invalid_request");
     };
-    let pop = !search && protocol::raw_string(a, b"listingId")? == Some(b"popular");
-    if pop {
+    let listing_id = if search {
+        None
+    } else {
+        protocol::raw_string(a, b"listingId")?
+    };
+    if !search && listing_id == Some(b"popular") {
         return popular(page);
     }
     let filters = json_object_member(a, b"filters").unwrap_or(b"{}");
-    let mut category = protocol::raw_string(filters, b"category")?.unwrap_or(b"");
+    let mut category = if search {
+        protocol::raw_string(filters, b"category")?.unwrap_or(b"")
+    } else {
+        match listing_id {
+            None | Some(b"latest") => b"".as_slice(),
+            Some(b"cosplay") => b"category/cosplay".as_slice(),
+            Some(b"cosplay_ero") => b"category/cosplay-ero".as_slice(),
+            Some(b"cosplay_nude") => b"category/cosplay-nudee".as_slice(),
+            _ => return Err("invalid_request"),
+        }
+    };
     let mut qb = [0; 16384];
     let mut query = if search {
         protocol::text(a, b"query", &mut qb)?.unwrap_or(b"")
@@ -609,7 +644,9 @@ fn filters(r: &[u8]) -> R<usize> {
     }
     let options = unsafe { &mut *core::ptr::addr_of_mut!(OPTIONS) };
     let mut used = 0;
-    for (v, l) in DEFAULT_CATEGORIES {
+    for (v, key, fallback) in DEFAULT_CATEGORIES {
+        let mut lb = [0; 256];
+        let l = label(r, key, fallback, &mut lb);
         option_store(options, &mut used, l, v)?;
     }
     if let Some(d) = dynamic {
@@ -634,16 +671,19 @@ fn filters(r: &[u8]) -> R<usize> {
     w(
         out,
         &mut n,
-        b"{\"supportsFilterFetching\":true,\"filters\":[",
+        b"{\"supportsFilterFetching\":true,\"useSearchForFilters\":false,\"filters\":[{\"id\":\"category\",\"name\":",
     )?;
+    let mut fb = [0; 256];
+    let fname = label(r, "filter.category", "Category", &mut fb);
+    q(out, &mut n, fname)?;
     if scope {
-        w(
-            out,
-            &mut n,
-            b"{\"type\":\"header\",\"name\":\"NOTE: Only one filter will be applied!\"},",
-        )?
+        w(out, &mut n, b",\"scope\":\"search\"")?;
     }
-    w(out,&mut n,b"{\"id\":\"category\",\"name\":\"Category\",\"type\":\"select\",\"default\":\"\",\"options\":[")?;
+    w(
+        out,
+        &mut n,
+        b",\"type\":\"select\",\"default\":\"\",\"options\":[",
+    )?;
     for (i, x) in options[..used].iter().enumerate() {
         if i > 0 {
             w(out, &mut n, b",")?
@@ -693,10 +733,57 @@ fn run_get_filters(r: &[u8]) -> u32 {
     }
     result("get_filters", filters(r))
 }
-fn run_get_listings(_: &[u8]) -> u32 {
-    let s=b"{\"listings\":[{\"id\":\"popular\",\"name\":\"Popular\"},{\"id\":\"latest\",\"name\":\"Latest\"}]}";
-    payload_buf()[..s.len()].copy_from_slice(s);
-    write_success_payload("get_listings", s.len())
+fn run_get_listings(r: &[u8]) -> u32 {
+    let items: [(&[u8], &[u8], &str, &str); 5] = [
+        (b"popular", b"popular", "listing.popular", "Popular"),
+        (b"latest", b"latest", "listing.latest", "Latest"),
+        (b"cosplay", b"custom", "listing.cosplay", "Cosplay"),
+        (
+            b"cosplay_ero",
+            b"custom",
+            "listing.cosplay_ero",
+            "Cosplay Ero",
+        ),
+        (
+            b"cosplay_nude",
+            b"custom",
+            "listing.cosplay_nude",
+            "Cosplay Nude",
+        ),
+    ];
+    let out = payload_buf();
+    let mut n = 0;
+    if w(out, &mut n, b"{\"listings\":[").is_err() {
+        return write_error("get_listings", "capacity_exceeded", "payload full");
+    }
+    for (i, (id, kind, key, fallback)) in items.iter().enumerate() {
+        let mut lb = [0; 256];
+        let name = label(r, key, fallback, &mut lb);
+        if i > 0 && w(out, &mut n, b",").is_err() {
+            return write_error("get_listings", "capacity_exceeded", "payload full");
+        }
+        if w(out, &mut n, b"{\"id\":")
+            .and_then(|_| q(out, &mut n, id))
+            .and_then(|_| w(out, &mut n, b",\"kind\":"))
+            .and_then(|_| q(out, &mut n, kind))
+            .and_then(|_| w(out, &mut n, b",\"name\":"))
+            .and_then(|_| q(out, &mut n, name))
+            .and_then(|_| {
+                w(
+                    out,
+                    &mut n,
+                    b",\"supportsPaging\":true,\"supportsFilters\":false}",
+                )
+            })
+            .is_err()
+        {
+            return write_error("get_listings", "capacity_exceeded", "payload full");
+        }
+    }
+    if w(out, &mut n, b"]}").is_err() {
+        return write_error("get_listings", "capacity_exceeded", "payload full");
+    }
+    write_success_payload("get_listings", n)
 }
 fn run_get_home(_: &[u8]) -> u32 {
     write_error("get_home", "not_implemented", "not supported")

@@ -28,14 +28,14 @@ const METADATA: &[u8] = include_bytes!("../metadata.json");
 const SOURCE_INFO: koma_source_sdk::source::SourceInfo = info(
     "com.foamgirl.koma",
     "FoamGirl",
-    "Asian photo sets and cosplay galleries, including Japanese gravure and Chinese studio shoots.",
+    "Known for extensive Chinese studio collections (XiuRen, TuiGirl, Bololi, UGirls, MyGirl, MFStar) alongside Japanese, Korean, Thai glamour and cosplay sets.",
 );
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {
     image_request: true,
     ..CAPS
 };
 const LISTINGS: &[(&str, bool, bool)] = &[
-    ("latest", true, true),
+    ("latest", true, false),
     ("chinese", true, false),
     ("korea", true, false),
     ("japan", true, false),
@@ -207,11 +207,16 @@ fn filters(_: &Value, _: &[u8], labels: &Labels<'_>) -> Result<Value> {
         .map(|k| Ok(option(k, &visible_name(labels, "listing", k)?)));
     let mut categories = vec![option("", &any)];
     categories.extend(labels_by_category.collect::<Result<Vec<_>>>()?);
-    Ok(json!({"filters":[
-        select_filter(labels, "category", categories, true)?,
-        {"type":"text", "id":"tag", "name":visible_name(labels,"filter","tag")?,
-         "description":visible_name(labels,"filter","tag_hint")?, "default":""}
-    ]}))
+    let mut cat = select_filter(labels, "category", categories, true)?;
+    cat["scope"] = json!("search");
+    Ok(json!({
+        "useSearchForFilters": false,
+        "filters": [
+            cat,
+            {"type":"text", "id":"tag", "scope":"search", "name":visible_name(labels,"filter","tag")?,
+             "description":visible_name(labels,"filter","tag_hint")?, "default":""}
+        ]
+    }))
 }
 
 fn album_date(text: &str) -> Option<String> {

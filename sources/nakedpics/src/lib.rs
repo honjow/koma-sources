@@ -1,6 +1,6 @@
 #![no_std]
 const SOURCE_INFO: SourceInfo = SourceInfo {
- id: "com.nakedpics.koma", name: "NakedPics", language: "all", version: env!("CARGO_PKG_VERSION"), api_version: "0.2", author: "Koma source contributors", description: "NakedPics connects photo galleries through model, studio and theme directories, including All Over 30’s Isadora and Femjoy’s Laria F. Each gallery retains all original photos without recommendation thumbnails or videos.", content_rating: "nsfw",
+ id: "com.nakedpics.koma", name: "NakedPics", language: "all", version: env!("CARGO_PKG_VERSION"), api_version: "0.2", author: "Koma source contributors", description: "Massive Western adult photography archive with over a million galleries, spanning renowned artistic nude and glamour studios such as MetArt, Femjoy and Hegre.", content_rating: "nsfw",
 };
 const BASE: &str = "https://hotnakedwomen.com";
 const IMAGE_HOST: &str = "cdni.hotnakedwomen.com";
@@ -168,10 +168,10 @@ fn run_get_listings(r: &[u8]) -> u32 {
         (move || {
             port::input(r)?;
             let mut rows = alloc::vec![
-                json!({"id":"popular","kind":"popular","name":label(r,POPULAR_KEY)?,"supportsPaging":true,"supportsFilters":true})
+                json!({"id":"popular","kind":"popular","name":label(r,POPULAR_KEY)?,"supportsPaging":true,"supportsFilters":false})
             ];
             if HAS_LATEST {
-                rows.push(json!({"id":"latest","kind":"latest","name":label(r,"listing.latest")?,"supportsPaging":true,"supportsFilters":true}))
+                rows.push(json!({"id":"latest","kind":"latest","name":label(r,"listing.latest")?,"supportsPaging":true,"supportsFilters":false}))
             }
             Ok(json!({"listings":rows}))
         })(),
@@ -538,13 +538,15 @@ fn browse(v: &Value, search: bool) -> Result<Value> {
     Ok(port::items(items, (raw_count >= 30).then_some(n + 1)))
 }
 fn filters(r: &[u8]) -> Result<Value> {
-    let mut rows = alloc::vec![select_filter(
+    let mut order = select_filter(
         r,
         "order",
         "filter.order",
         &[("popular", "filter.popular"), ("newest", "filter.newest")],
-        "popular"
-    )?];
+        "popular",
+    )?;
+    order["scope"] = json!("search");
+    let mut rows = alloc::vec![order];
     let html = port::get(BASE)?;
     let d = Node::parse(&html)?;
     let mut options = alloc::vec![json!({"value":"","label":label(r,"filter.any_category")?})];
@@ -560,6 +562,6 @@ fn filters(r: &[u8]) -> Result<Value> {
         }
         options.push(json!({"value":path,"label":span.text()?}));
     }
-    rows.push(json!({"id":"category","type":"select","name":label(r,"filter.category")?,"default":"","options":options}));
-    Ok(json!({"filters":rows}))
+    rows.push(json!({"id":"category","type":"select","scope":"search","name":label(r,"filter.category")?,"default":"","options":options}));
+    Ok(json!({"useSearchForFilters":false,"filters":rows}))
 }
