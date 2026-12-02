@@ -580,6 +580,15 @@ def publish(api, sha, branch, dist):
             raise RuntimeError("Verified release was not selected as latest.")
         print(f"Published {sha} as {tag}; {len(all_required)} verified files.", flush=True)
 
+        # Keep the new catalogue and retained previous links. Remove the rest
+        # after promotion so optional cleanup cannot interrupt index staging.
+        # The other slot and the separately verified archives are independent.
+        if current():
+            obsolete = old_optional[excess:]
+            for name in obsolete:
+                api.remove(existing[name])
+            print(f"Removed {excess + len(obsolete)} obsolete assets from {tag}.", flush=True)
+
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
