@@ -397,4 +397,8 @@ members = [
   "sources/historyofhyrule-ja",
   "sources/starimpact-en",
   "sources/forgottenorder-en",
+  "sources/mangadraft-fr",
+  "sources/awkwardzombie-en",
+  "sources/mangaz-ja",
+  "image-processors/mangaz-tiles",
 ]

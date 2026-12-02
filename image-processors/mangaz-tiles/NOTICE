@@ -1,0 +1,5 @@
+Koma Manga Library Z tile processor
+Copyright 2026 Koma source contributors
+
+Scanline implementation adapted from koma-sources image-processors/polaris-ptimg, Apache-2.0.
+Protocol comparison: Keiyoushi extensions-source, MangaToshokanZ Scramble.kt (3d10cf18f29fa561364c51a82e153362402faee8).

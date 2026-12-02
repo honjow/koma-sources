@@ -1,0 +1,12 @@
+#![no_std]
+
+const ID: &str = "com.awkwardzombie.en.koma";
+const NAME: &str = "Awkward Zombie";
+const LANG: &str = "en";
+const BASE: &str = "https://www.awkwardzombie.com";
+const DESCRIPTION: &str = "Awkward Zombie is an English-language webcomic by Katie Tiedrich about video game rules, characters and the things players do.";
+
+include!("runtime.rs");
+include!("protocol.rs");
+
+koma_source_sdk::koma_source_exports!("awkwardzombie_en", typed_chapters, chapter_failure);
