@@ -391,4 +391,7 @@ members = [
   "sources/comicporta-ja",
   "sources/animefreakscosplay-ja",
   "sources/dengekicosplay-ja",
+  "sources/chafumi-ja",
+  "sources/dennomavo-ja",
+  "sources/nikkangecchan-ja",
 ]
