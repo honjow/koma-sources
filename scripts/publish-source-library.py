@@ -23,6 +23,16 @@ ARCHIVE_NOTES = (
     "Koma source delivery bundles with license and attribution files. "
     "For installing or updating in Koma, use the latest source library release."
 )
+
+
+def archive_tag(volume):
+    return ARCHIVE_TAG if volume == 1 else f"{ARCHIVE_TAG}-{volume}"
+
+
+def archive_title(volume):
+    if volume == 1:
+        return "Koma source delivery archives"
+    return f"Koma source delivery archives (part {volume})"
 DOCUMENTS = ("index.json", "repo.json", "catalogue.json")
 ASSET_NAME = re.compile(r"[A-Za-z0-9][A-Za-z0-9._-]{0,239}\Z")
 DIGEST = re.compile(r"sha256:[a-f0-9]{64}\Z")
@@ -121,11 +131,26 @@ class GitHub:
     def latest(self):
         return self.request("GET", "/releases/latest", allow_404=True)
 
-    def slot(self, tag, sha):
+    def drafts(self):
+        found = {}
+        for row in self.paginate("/releases", per_page=10):
+            if not row["draft"]:
+                break
+            found[row["tag_name"]] = row
+        return found
+
+    def find_slot(self, tag, drafts=None):
         release = self.request("GET", f"/releases/tags/{tag}", allow_404=True)
         if release is None:
-            release = next((row for row in self.paginate("/releases", per_page=10)
-                            if row["tag_name"] == tag), None)
+            if drafts is None:
+                drafts = self.drafts()
+            release = drafts.get(tag)
+        if release is not None and (release["tag_name"] != tag or release.get("immutable")):
+            raise RuntimeError(f"Release slot is not writable: {tag}")
+        return release
+
+    def slot(self, tag, sha, drafts=None):
+        release = self.find_slot(tag, drafts=drafts)
         if release is None:
             release = self.request("POST", "/releases", {
                 "tag_name": tag, "target_commitish": sha, "draft": True,
@@ -288,6 +313,46 @@ def verify(assets, wanted):
         raise RuntimeError(f"Missing or mismatched release assets: {', '.join(missing[:12])}")
 
 
+def plan_archive_volume(existing, items):
+    by_digest = {}
+    for ename, easset in existing.items():
+        edigest = easset.get("digest") or ""
+        if easset.get("state") == "uploaded" and DIGEST.fullmatch(edigest):
+            by_digest.setdefault((easset["size"], edigest), ename)
+
+    planned = {}
+    for orig_name, size, digest, reader in items:
+        key = (size, digest)
+        if key in by_digest:
+            target = by_digest[key]
+            if target not in planned:
+                planned[target] = (size, digest, reader, True)
+            continue
+
+        def conflicts(candidate):
+            known = planned.get(candidate)
+            if known is not None:
+                return (known[0], known[1]) != key
+            asset = existing.get(candidate)
+            return (
+                asset is not None
+                and asset["state"] == "uploaded"
+                and (asset["size"], asset.get("digest")) != key
+            )
+
+        target = orig_name
+        if conflicts(target):
+            stem = orig_name.removesuffix(ARCHIVE_SUFFIX)
+            target = asset_name(f"{stem}-{digest[7:31]}{ARCHIVE_SUFFIX}")
+        if conflicts(target):
+            raise RuntimeError(f"Conflicting delivery archive: {target}")
+        if target not in planned:
+            planned[target] = (size, digest, reader, False)
+
+    total_after = len(existing.keys() | planned.keys())
+    return planned, total_after
+
+
 def publish_delivery_archive(api, sha, archives, legacy_releases, root):
     legacy = []
     for release, assets in legacy_releases:
@@ -297,54 +362,99 @@ def publish_delivery_archive(api, sha, archives, legacy_releases, root):
     if not archives and not legacy:
         return legacy
 
-    archive_release = api.slot(ARCHIVE_TAG, sha)
-    existing = api.assets(archive_release)
-    wanted = {}
+    draft_map = api.drafts()
+    volumes = []
+    vol = 1
+    while True:
+        rel = api.find_slot(archive_tag(vol), drafts=draft_map)
+        if rel is None:
+            break
+        volumes.append((vol, rel, api.assets(rel)))
+        vol += 1
 
-    def plan(name, file, read):
-        def conflicts(candidate):
-            known = wanted.get(candidate)
-            if known is not None:
-                return (known.size, known.digest) != (file.size, file.digest)
-            asset = existing.get(candidate)
-            return asset is not None and asset["state"] == "uploaded" and not matches(asset, file)
+    public_digests = set()
+    for _, rel, assets in volumes:
+        if rel.get("draft"):
+            continue
+        for asset in assets.values():
+            digest = asset.get("digest") or ""
+            if asset.get("state") == "uploaded" and DIGEST.fullmatch(digest):
+                public_digests.add((asset["size"], digest))
 
-        if conflicts(name):
-            stem = name.removesuffix(ARCHIVE_SUFFIX)
-            name = asset_name(f"{stem}-{file.digest[7:31]}{ARCHIVE_SUFFIX}")
-        if conflicts(name):
-            raise RuntimeError(f"Conflicting delivery archive: {name}")
-        if name not in wanted:
-            wanted[name] = file if matches(existing.get(name), file) else read()
+    seen_digests = set(public_digests)
+    pending = []
+
+    def queue(name, size, digest, reader):
+        key = (size, digest)
+        if key in seen_digests:
+            return
+        seen_digests.add(key)
+        pending.append((name, size, digest, reader))
 
     for name, file in archives.items():
-        plan(name, file, lambda: file)
-    for release, asset in legacy:
+        queue(name, file.size, file.digest, lambda f=file: f)
+    for rel, asset in legacy:
         digest = asset.get("digest") or ""
         if not DIGEST.fullmatch(digest):
             raise RuntimeError(f"Unverifiable legacy delivery bundle: {asset['name']}")
-        snapshot = root / release["tag_name"]
+        snapshot = root / rel["tag_name"]
         snapshot.mkdir(exist_ok=True)
-        file = File(snapshot / asset["name"], asset["size"], digest)
         # Reuse the build output or a confirmed archived copy before downloading
         # legacy versions. Each legacy name can denote different bytes in A and B.
-        plan(asset["name"], file, lambda: api.download(release, asset, snapshot))
+        queue(
+            asset["name"],
+            asset["size"],
+            digest,
+            lambda r=rel, a=asset, d=snapshot: api.download(r, a, d),
+        )
 
-    if len(existing.keys() | wanted.keys()) > ASSET_LIMIT:
-        raise RuntimeError("Delivery archive is full. Subscription releases were left intact.")
-    staging = root / "delivery-upload"
-    staging.mkdir()
-    print(f"Publishing {len(wanted)} delivery bundles to {ARCHIVE_TAG}.", flush=True)
-    upload_missing(api, archive_release, existing, wanted, staging)
-    verify(api.assets(archive_release), wanted)
-    if archive_release["draft"]:
-        api.request("PATCH", f"/releases/{archive_release['id']}", {
-            "name": "Koma source delivery archives", "body": ARCHIVE_NOTES,
-            "draft": False, "make_latest": "false",
-        })
-    public = api.request("GET", f"/releases/tags/{ARCHIVE_TAG}")
-    if public["id"] != archive_release["id"] or public["draft"]:
-        raise RuntimeError("Verified delivery archive is not public.")
+    if not pending:
+        return legacy
+
+    vol_map = {v: (rel, assets) for v, rel, assets in volumes}
+    cur_vol = volumes[-1][0] if volumes else 1
+    idx = 0
+    while idx < len(pending):
+        cur_tag = archive_tag(cur_vol)
+        if cur_vol in vol_map:
+            archive_release, existing = vol_map[cur_vol]
+        else:
+            archive_release = api.slot(cur_tag, sha, drafts=draft_map)
+            existing = api.assets(archive_release)
+
+        remaining = pending[idx:]
+        planned, total_after = plan_archive_volume(existing, remaining)
+        if total_after <= ASSET_LIMIT:
+            batch_count = len(remaining)
+        elif existing:
+            cur_vol += 1
+            continue
+        else:
+            batch_count = ASSET_LIMIT
+            planned, total_after = plan_archive_volume(existing, remaining[:batch_count])
+            if total_after > ASSET_LIMIT:
+                raise RuntimeError(f"Delivery archive chunk exceeded asset limit: {cur_tag}")
+
+        wanted = {}
+        for name, (size, digest, reader, reused) in planned.items():
+            wanted[name] = File(Path(name), size, digest) if reused else reader()
+
+        staging = root / f"delivery-upload-{cur_vol}"
+        staging.mkdir(exist_ok=True)
+        print(f"Publishing {len(wanted)} delivery bundles to {cur_tag}.", flush=True)
+        upload_missing(api, archive_release, existing, wanted, staging)
+        verify(api.assets(archive_release), wanted)
+        if archive_release["draft"]:
+            api.request("PATCH", f"/releases/{archive_release['id']}", {
+                "name": archive_title(cur_vol), "body": ARCHIVE_NOTES,
+                "draft": False, "make_latest": "false",
+            })
+        public = api.request("GET", f"/releases/tags/{cur_tag}")
+        if public["id"] != archive_release["id"] or public["draft"]:
+            raise RuntimeError(f"Verified delivery archive is not public: {cur_tag}")
+
+        idx += batch_count
+        cur_vol += 1
     return legacy
 
 
@@ -402,19 +512,42 @@ def publish(api, sha, branch, dist):
         names = choose_names(files, previous, existing, by_source, index)
         docs = write_documents(dist, docs_dir, index, files, names)
         wanted = {names[name]: value for name, value in files.items()}
+        next_required = set(wanted) | docs.keys()
+        if len(next_required) > ASSET_LIMIT:
+            raise RuntimeError(f"Next index needs {len(next_required)} assets; limit is {ASSET_LIMIT}.")
         # Keep links from the current index working through the latest switch,
         # including cached index readers and checksum retries.
-        local_by_digest = {(file.digest, file.size): file for file in files.values()}
+        budget = ASSET_LIMIT - len(next_required)
+        prev_in_existing = []
+        prev_to_copy = []
         retained = {}
         for name, asset in previous.items():
             if name in wanted:
                 if not matches(asset, wanted[name]):
                     raise RuntimeError(f"New publication would overwrite a current asset: {name}")
             elif matches(existing.get(name), File(Path(name), asset["size"], asset["digest"])):
-                retained[name] = asset
+                prev_in_existing.append((name, asset))
             else:
-                same = local_by_digest.get((asset["digest"], asset["size"]))
-                wanted[name] = same if same else api.download(active, asset, previous_dir)
+                prev_to_copy.append((name, asset))
+        prev_total = len(prev_in_existing) + len(prev_to_copy)
+        if prev_total > budget:
+            print(
+                f"Retaining {budget} of {prev_total} previous-only assets to stay within the {ASSET_LIMIT}-asset limit.",
+                flush=True,
+            )
+        remaining_budget = budget
+        for name, asset in prev_in_existing:
+            if remaining_budget <= 0:
+                break
+            retained[name] = asset
+            remaining_budget -= 1
+        local_by_digest = {(file.digest, file.size): file for file in files.values()}
+        for name, asset in prev_to_copy:
+            if remaining_budget <= 0:
+                break
+            same = local_by_digest.get((asset["digest"], asset["size"]))
+            wanted[name] = same if same else api.download(active, asset, previous_dir)
+            remaining_budget -= 1
         all_required = set(wanted) | retained.keys() | docs.keys()
         if len(all_required) > ASSET_LIMIT:
             raise RuntimeError(f"Current and next indexes need {len(all_required)} assets; limit is {ASSET_LIMIT}.")
@@ -426,6 +559,7 @@ def publish(api, sha, branch, dist):
             return
         for name in old_optional[:excess]:
             api.remove(existing[name])
+            existing.pop(name, None)
         upload_missing(api, release, existing, wanted, files_dir)
         before_index = api.assets(release)
         verify(before_index, wanted)
