@@ -374,16 +374,16 @@ fn reader_json(url: &Url, referer: &str) -> Result<Value> {
     let envelope = &http_out()[..length];
     let response: Value = serde_json::from_slice(envelope).map_err(|_| "network_error")?;
     if response["status"] == 429 || response["statusCode"] == 429 {
-        if let Some(code) = response["bodyText"]
+        let body = response["bodyText"]
             .as_str()
-            .and_then(|body| serde_json::from_str::<Value>(body).ok())
-            .and_then(|body| body["code"].as_str().map(str::to_string))
-        {
-            match code.as_str() {
-                "ANON_QUOTA_EXCEEDED" => return Err("auth_required"),
-                "FREE_QUOTA_EXCEEDED" => return Err("hanabi_enhanced_quota"),
-                _ => {}
-            }
+            .and_then(|body| serde_json::from_str::<Value>(body).ok());
+        // The reader API uses 429 for both daily quotas and transient limits.
+        // Only explicit quota codes should select Koma's terminal quota notice.
+        if matches!(
+            body.as_ref().and_then(|body| body["code"].as_str()),
+            Some("ANON_QUOTA_EXCEEDED" | "FREE_QUOTA_EXCEEDED")
+        ) {
+            return Err("image_quota_exhausted");
         }
     }
     let size = source_protocol::body(envelope, body_buf())?;
@@ -532,7 +532,7 @@ fn dispatch(input: &Value, op: &str, req: &[u8]) -> Result<Value> {
 }
 fn run(op: &str, req: &[u8]) -> u32 {
     match port::input(req).and_then(|input| dispatch(&input, op, req)) {
-        Err("hanabi_enhanced_quota") => write_error(op, "rate_limit", "今日超分额度已用完。"),
+        Err("image_quota_exhausted") => write_error(op, "image_quota_exhausted", "今日图片阅读额度已用完。"),
         result => port::write_result(op, result),
     }
 }
