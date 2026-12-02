@@ -112,20 +112,9 @@ fn listings(r: &[u8]) -> Result<Value> {
     Ok(json!({"listings":[a,b]}))
 }
 
-fn filters(r: &[u8]) -> Result<Value> {
-    Ok(search_filters(
-        r,
-        vec![localized_filter(
-            r,
-            "collection",
-            "filter.collection",
-            &[
-                ("", "filter.all"),
-                ("favorites", "filter.featured"),
-                ("issue-1", "filter.covers"),
-            ],
-        )?],
-    ))
+fn filters(_: &[u8]) -> Result<Value> {
+    // Keep accepting the former option in search requests for saved presets.
+    Ok(json!({"filters":[],"useSearchForFilters":false}))
 }
 
 fn projection(c: Collection, photos: &[Photo]) -> Value {

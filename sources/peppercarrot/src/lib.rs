@@ -49,7 +49,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "all",
     author: "Koma",
-    description: "David Revoy 创作的开放版权奇幻漫画，跟随小女巫 Pepper 和她的猫 Carrot。官网收录多语言译本、迷你短篇和作者的艺术作品档案。",
+    description: "小女巫和橘猫在魔法世界里把咒语用出各种岔子。这部开源彩绘童话采用自由署名许可，由各地志愿者共同翻译。",
     content_rating: "safe",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {
@@ -596,7 +596,7 @@ fn localized(request: &[u8], settings: bool) -> Result<Value> {
         (Collection::Artworks, "listing.artworks", "官方画集与壁纸"),
     ] {
         listings
-            .push(json!({"id":collection.id(),"name":label(key,fallback)?,"supportsPaging":false}));
+            .push(json!({"id":collection.id(),"name":label(key,fallback)?,"supportsPaging":false,"supportsFilters":false}));
     }
     Ok(json!({"listings":listings}))
 }
@@ -662,7 +662,10 @@ fn run_get_home(_: &[u8]) -> u32 {
     port::write_failure("get_home", "not_implemented")
 }
 fn run_get_filters(_: &[u8]) -> u32 {
-    port::write_failure("get_filters", "not_implemented")
+    port::write_result(
+        "get_filters",
+        Ok(json!({"useSearchForFilters":false,"filters":[]})),
+    )
 }
 fn run_search(_: &[u8]) -> u32 {
     port::write_failure("search", "not_implemented")

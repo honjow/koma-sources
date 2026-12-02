@@ -2,7 +2,7 @@
 
 Matthew Wills 的奇幻幽默漫画《Swords》围绕持剑英雄与 Quest Sprout 展开，用短篇图像故事把史诗冒险化作轻巧笑料；本源提供作者官网按时间排列的完整漫画档案。
 
-版本0.1.0，language=en，safe / nsfw=false，最低Koma 1.5.5。
+版本0.1.2，language=en，safe / nsfw=false，最低Koma 1.5.5。
 
 ## 移植前的源码对照
 

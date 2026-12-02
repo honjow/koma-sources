@@ -5,7 +5,6 @@ use alloc::vec::Vec;
 use koma_source_sdk::source::{SourceCapabilities, SourceInfo};
 use serde_json::Value;
 
-#[path = "../../gigaviewer_browse.rs"]
 mod browse;
 #[path = "../../gigaviewer.rs"]
 mod giga;
@@ -14,6 +13,8 @@ mod giga;
 mod port;
 #[path = "../../port_catalog.rs"]
 mod port_catalog;
+#[path = "../../gigaviewer_browse.rs"]
+mod shared_browse;
 use browse::{Collection, Sort};
 use port::Result;
 
@@ -37,7 +38,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     language: "ja",
     version: env!("CARGO_PKG_VERSION"),
     api_version: "0.2",
-    description: "新潮社の公式マンガサイト。『極主夫道』『働かないふたり』などの連載に加え、読切や KANATA の作品を掲載しています。",
+    description: "新潮社のウェブ漫画誌。『極主夫道』の家事バトルと『働かないふたり』ののんびりした日常が並び、笑いの描き方にも作家の個性が光ります。",
     author: "Koma source contributors",
     content_rating: "mixed",
 };

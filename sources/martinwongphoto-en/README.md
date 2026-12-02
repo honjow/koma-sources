@@ -1,6 +1,8 @@
 # Martin Wong Photo
 
-[官方 Cosplay 摄影页](https://www.martinwongphoto.com/cosplay-photography/)的独立精选作品集和有静态照片的扮装摄影项目。部分造型较成熟，分级 suggestive。
+洛杉矶摄影师用商业大片的灯光与构图拍角色扮演，从服装纹理到人物神态都清晰可见，有些作品还登上了时代广场。 [原站资料](https://www.martinwongphoto.com/cosplay-photography/)
+
+**v0.1.1 栏目与搜索。** 栏目直接进入原目录。关键词入口沿原实现处理，get_filters 返回空列表。
 
 ## 移植前的源码对照
 

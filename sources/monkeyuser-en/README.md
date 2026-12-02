@@ -1,6 +1,8 @@
 # MonkeyUser
 
-软件开发幽默漫画的官方公开站点，以调试、备份、需求与工具变化为题材。保留2016年起的原图与图注，独立短篇一篇一话。0.1.0 / en / nsfw=false / safe / minAppVersion=1.5.5。
+写代码的人才懂的冷幽默，把备份失手、产品需求和人工智能的胡话画成几格，让每次技术事故都多一个笑点。 [原站资料](https://www.monkeyuser.com)
+
+**v0.1.1 栏目与搜索。** 栏目直接进入原目录。年份和排序仅在关键词搜索中组合使用，沿用搜索的原有参数。
 
 ## 移植前的源码对照
 
@@ -10,7 +12,7 @@
 | --- | --- | --- |
 | 完整发现 | 官方搜索使用/index.json，真实url/title清单 | index()去重并保持原顺序，不猜作品/图片地址；缺title用稳定路径，坏身份跳过 |
 | 栏目/分页 | JSON原序从新到旧，首项2025/button，尾项2016/project-lifecycle | latest原序、archive逆序；20项分页，空/越界next=None，不伪造人气榜 |
-| 筛选/搜索 | 完整JSON书名与路径年份可做本地交集 | browse(search=true)消费args.query+filters.year/sort，一次JSON GET；无词筛选门控useSearchForFilters，scope=search，listings supportsFilters=false |
+| 筛选/搜索 | 完整JSON书名与路径年份可做本地交集 | browse(search=true)消费args.query+filters.year/sort，一次JSON GET；筛选只随关键词搜索发送 |
 | 详情 | reader实际title、同篇正文img的title/alt、实际/tags/链接 | details()一次reader，保留原图注与标签，未核实个人姓名不猜作者全名，以官方品牌署名；独立短篇completed |
 | 章节 | 一个短篇一个公开reader | SDKtyped章节导出；单条position0，不把日期或标题当顺序；无无效排序设置 |
 | 页表 | 同篇reader一次含全部图片 | get_pages只请求指定reader一次，限定同主机同/年份/slug/路径，排除logo、社交/商店图；不预扫其他作品 |

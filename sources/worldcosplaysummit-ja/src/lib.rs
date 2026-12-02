@@ -6,8 +6,7 @@ const LANG_BYTES: &[u8] = b"ja";
 const BASE: &str = "https://archive.worldcosplaysummit.jp";
 const CLIENT: &str = "Koma-Source-worldcosplaysummit-ja/0.1.0";
 const HAS_FILTERS: bool = true;
-const DESCRIPTION: &str =
-    "2016〜2018年の世界コスプレサミット公式出場チーム写真。各国・地域の代表と衣装を収録。";
+const DESCRIPTION: &str = "世界コスプレサミットの公式写真。各国・地域の代表ペアが手作りの衣装や小道具をまとい、名古屋でキャラクターに命を吹き込む。";
 const RATING: &str = "safe";
 const METADATA: &[u8] = include_bytes!("../metadata.json");
 const SOURCE_INFO: SourceInfo = SourceInfo {

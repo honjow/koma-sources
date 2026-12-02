@@ -1,8 +1,15 @@
 {
+  "localizedDescriptions": {
+    "zh-Hans": "瘟疫过后，一支探险小队深入沉寂的北欧。细腻全彩画面将冰雪废墟、北欧传说与芬兰民间神话织成惊险的末世旅途。",
+    "zh-Hant": "瘟疫過後，一支探險小隊深入沉寂的北歐。細膩全彩畫面將冰雪廢墟、北歐傳說與芬蘭民間神話織成驚險的末世旅途。",
+    "en": "An expedition ventures into Scandinavia after a plague. Rich color brings snowy ruins, Norse legend and Finnish folklore to this perilous journey.",
+    "ja": "疫病後の静まり返った北欧へ探索隊が旅立つ。雪に覆われた廃墟、北欧の伝承、フィンランドの神話を繊細なフルカラーで描く。",
+    "ko": "전염병 뒤 고요해진 북유럽으로 탐험대가 향한다. 섬세한 채색으로 눈 덮인 폐허와 북유럽 전설, 핀란드 민담을 엮은 여정이다."
+  },
   "id": "com.standstillstaysilent.en.koma",
   "sourceId": "com.standstillstaysilent.en.koma",
   "name": "Stand Still. Stay Silent",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "language": "en",
   "homepage": "https://www.sssscomic.com/?id=archive",
   "author": "Koma source contributors",
@@ -10,7 +17,7 @@
   "contentRating": "safe",
   "minAppVersion": "1.5.5",
   "icon": "icon.png",
-  "useSearchForFilters": true,
+  "useSearchForFilters": false,
   "requestLimits": [
     {
       "group": "standstillstaysilent-en-site",
@@ -39,11 +46,11 @@
         "ko": "Stand Still. Stay Silent"
       },
       "description": {
-        "zh-Hans": "Minna Sundberg 的北欧末世漫画，受北欧与芬兰神话启发。收录两部已完结的探险正篇，含恐怖情节，作者建议青少年及以上阅读。",
-        "zh-Hant": "Minna Sundberg 的北歐末世漫畫，受北歐與芬蘭神話啟發。收錄兩部已完結的探險正篇，含恐怖情節，作者建議青少年及以上閱讀。",
-        "en": "Minna Sundberg’s Nordic post-apocalyptic comic draws on Norse and Finnish folklore. Both finished adventures are included, with horror themes intended for teens and older readers.",
-        "ja": "北欧やフィンランドの民間伝承をもとにしたミンナ・スンドベリの終末冒険漫画。完結した冒険編2部を収録。ホラー描写があり、作者は十代以上に勧めている。",
-        "ko": "북유럽과 핀란드 민간 전승에서 영감을 얻은 민나 순드베리의 포스트 아포칼립스 만화. 완결된 두 모험을 담았습니다. 공포 요소가 있어 작가는 청소년 이상에게 권합니다."
+        "zh-Hans": "瘟疫过后，一支探险小队深入沉寂的北欧。细腻全彩画面将冰雪废墟、北欧传说与芬兰民间神话织成惊险的末世旅途。",
+        "zh-Hant": "瘟疫過後，一支探險小隊深入沉寂的北歐。細膩全彩畫面將冰雪廢墟、北歐傳說與芬蘭民間神話織成驚險的末世旅途。",
+        "en": "An expedition ventures into Scandinavia after a plague. Rich color brings snowy ruins, Norse legend and Finnish folklore to this perilous journey.",
+        "ja": "疫病後の静まり返った北欧へ探索隊が旅立つ。雪に覆われた廃墟、北欧の伝承、フィンランドの神話を繊細なフルカラーで描く。",
+        "ko": "전염병 뒤 고요해진 북유럽으로 탐험대가 향한다. 섬세한 채색으로 눈 덮인 폐허와 북유럽 전설, 핀란드 민담을 엮은 여정이다."
       }
     }
   },
@@ -241,11 +248,11 @@
         "ko": "최신순"
       },
       "source.description": {
-        "zh-Hans": "Minna Sundberg 的北欧末世漫画，受北欧与芬兰神话启发。收录两部已完结的探险正篇，含恐怖情节，作者建议青少年及以上阅读。",
-        "zh-Hant": "Minna Sundberg 的北歐末世漫畫，受北歐與芬蘭神話啟發。收錄兩部已完結的探險正篇，含恐怖情節，作者建議青少年及以上閱讀。",
-        "en": "Minna Sundberg’s Nordic post-apocalyptic comic draws on Norse and Finnish folklore. Both finished adventures are included, with horror themes intended for teens and older readers.",
-        "ja": "北欧やフィンランドの民間伝承をもとにしたミンナ・スンドベリの終末冒険漫画。完結した冒険編2部を収録。ホラー描写があり、作者は十代以上に勧めている。",
-        "ko": "북유럽과 핀란드 민간 전승에서 영감을 얻은 민나 순드베리의 포스트 아포칼립스 만화. 완결된 두 모험을 담았습니다. 공포 요소가 있어 작가는 청소년 이상에게 권합니다."
+        "zh-Hans": "瘟疫过后，一支探险小队深入沉寂的北欧。细腻全彩画面将冰雪废墟、北欧传说与芬兰民间神话织成惊险的末世旅途。",
+        "zh-Hant": "瘟疫過後，一支探險小隊深入沉寂的北歐。細膩全彩畫面將冰雪廢墟、北歐傳說與芬蘭民間神話織成驚險的末世旅途。",
+        "en": "An expedition ventures into Scandinavia after a plague. Rich color brings snowy ruins, Norse legend and Finnish folklore to this perilous journey.",
+        "ja": "疫病後の静まり返った北欧へ探索隊が旅立つ。雪に覆われた廃墟、北欧の伝承、フィンランドの神話を繊細なフルカラーで描く。",
+        "ko": "전염병 뒤 고요해진 북유럽으로 탐험대가 향한다. 섬세한 채색으로 눈 덮인 폐허와 북유럽 전설, 핀란드 민담을 엮은 여정이다."
       },
       "status.ongoing": {
         "zh-Hans": "连载中",

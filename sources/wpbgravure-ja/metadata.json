@@ -1,10 +1,31 @@
 {
+  "presentation": {
+    "version": 1,
+    "defaultLocale": "en",
+    "texts": {
+      "description": {
+        "zh-Hans": "集英社《周刊花花公子》的写真专栏把镜头对准日本写真艺人，棚拍与外景呈现不同造型，采访也聊到拍摄构思和出道经历。",
+        "zh-Hant": "集英社《週刊花花公子》的寫真專欄把鏡頭對準日本寫真藝人，棚拍與外景呈現不同造型，訪談也聊到拍攝構想和出道經歷。",
+        "en": "Shueisha's Weekly Playboy pairs studio and location portraits of Japanese gravure performers with interviews about the shoots and their paths into the field.",
+        "ja": "集英社『週刊プレイボーイ』のグラビア写真特集。スタジオとロケで異なる表情を写し、インタビューでは撮影の工夫やデビューの経緯にも迫る。",
+        "ko": "슈에이샤의 주간 플레이보이 사진 코너는 일본 그라비아 출연자의 스튜디오와 야외 화보를 담고, 인터뷰에서 촬영 구상과 데뷔 이야기를 전한다."
+      }
+    }
+  },
+  "localizedDescriptions": {
+    "zh-Hans": "集英社《周刊花花公子》的写真专栏把镜头对准日本写真艺人，棚拍与外景呈现不同造型，采访也聊到拍摄构思和出道经历。",
+    "zh-Hant": "集英社《週刊花花公子》的寫真專欄把鏡頭對準日本寫真藝人，棚拍與外景呈現不同造型，訪談也聊到拍攝構想和出道經歷。",
+    "en": "Shueisha's Weekly Playboy pairs studio and location portraits of Japanese gravure performers with interviews about the shoots and their paths into the field.",
+    "ja": "集英社『週刊プレイボーイ』のグラビア写真特集。スタジオとロケで異なる表情を写し、インタビューでは撮影の工夫やデビューの経緯にも迫る。",
+    "ko": "슈에이샤의 주간 플레이보이 사진 코너는 일본 그라비아 출연자의 스튜디오와 야외 화보를 담고, 인터뷰에서 촬영 구상과 데뷔 이야기를 전한다."
+  },
+  "useSearchForFilters": false,
   "id": "com.wpb.gravure.ja.koma",
   "name": "週プレNEWS グラビア",
   "homepage": "https://wpb.shueisha.co.jp/gravure/news/photo/",
   "language": "ja",
   "author": "Koma source contributors",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "minAppVersion": "1.5.5",
   "icon": "icon.png",
   "nsfw": true,
@@ -178,11 +199,11 @@
         "ko": "週プレNEWS グラビア"
       },
       "source.description": {
-        "zh-Hans": "集英社週プレNEWS的公开人物写真与采访图集，目录含成人题材。",
-        "zh-Hant": "集英社週プレNEWS的公開人像寫真與專訪圖集，目錄含成人題材。",
-        "en": "Public portrait and gravure interview photo sets from Shueisha’s Weekly Playboy News, including adult topics.",
-        "ja": "集英社・週プレNEWSの公開グラビアとインタビュー写真。成人向けの題材を含みます。",
-        "ko": "슈에이샤 주간 플레이보이 뉴스의 공개 그라비아와 인터뷰 사진입니다. 성인용 소재가 포함되어 있습니다."
+        "zh-Hans": "集英社《周刊花花公子》的写真专栏把镜头对准日本写真艺人，棚拍与外景呈现不同造型，采访也聊到拍摄构思和出道经历。",
+        "zh-Hant": "集英社《週刊花花公子》的寫真專欄把鏡頭對準日本寫真藝人，棚拍與外景呈現不同造型，訪談也聊到拍攝構想和出道經歷。",
+        "en": "Shueisha's Weekly Playboy pairs studio and location portraits of Japanese gravure performers with interviews about the shoots and their paths into the field.",
+        "ja": "集英社『週刊プレイボーイ』のグラビア写真特集。スタジオとロケで異なる表情を写し、インタビューでは撮影の工夫やデビューの経緯にも迫る。",
+        "ko": "슈에이샤의 주간 플레이보이 사진 코너는 일본 그라비아 출연자의 스튜디오와 야외 화보를 담고, 인터뷰에서 촬영 구상과 데뷔 이야기를 전한다."
       }
     }
   }

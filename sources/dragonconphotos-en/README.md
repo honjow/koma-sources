@@ -1,6 +1,10 @@
 # Dragon Con Photos · Adventures in Atlanta
 
-Independent coverage of Dragon Con in Atlanta by Liz and John Attaway. This source reads the convention photo galleries included in the site's public Detours index, with a `safe` rating for that collection.
+Atlanta’s local events publication follows Dragon Con with its camera, from the big downtown cosplay parade to the bustle of fans meeting inside the convention. [原站资料](https://adventuresinatlanta.com/dragon-con-2024-photo-gallery/) [游行专题](https://adventuresinatlanta.com/tag/dragon-con-parade/)
+
+Photo coverage by Liz and John Attaway. Content rating: `safe`.
+
+当前筛选面板为空。搜索仍接受旧请求传入的单项参数，以兼容既有预设。
 
 ## 移植前的源码对照
 

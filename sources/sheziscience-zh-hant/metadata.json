@@ -4,12 +4,12 @@
   "homepage": "https://shezi.org.tw/science/",
   "language": "zh-Hant",
   "author": "Koma source contributors",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "nsfw": false,
   "contentRating": "safe",
   "minAppVersion": "1.5.5",
   "icon": "icon.png",
-  "useSearchForFilters": true,
+  "useSearchForFilters": false,
   "requestLimits": [
     {
       "group": "public-sheziscience-zh-hant",
@@ -200,11 +200,11 @@
         "ko": "서쯔 과학 만화"
       },
       "source.description": {
-        "zh-Hans": "台北社子文教基金会的繁体中文科普漫画，用分格故事讲解浮沉、日食、蝴蝶和其他自然现象。",
-        "zh-Hant": "臺北社子文教基金會的繁體中文科普漫畫，用分格故事講解浮沉、日食、蝴蝶等自然現象。",
-        "en": "Traditional Chinese comics from Taipei’s Shezi Culture and Education Foundation explain buoyancy, eclipses, butterfly life cycles and other science topics.",
-        "ja": "台北の社子文教基金会が公開する繁体字中国語の科学まんが。浮力や日食、チョウの一生をコマで学べます。",
-        "ko": "타이베이 서쯔 문화교육재단의 번체 중국어 과학 만화입니다. 부력, 일식, 나비의 한살이 등을 만화로 설명합니다."
+        "zh-Hans": "台北社子文教基金会把浮力、日食和蝴蝶的成长画成繁体科普短漫，让孩子从日常疑问读到背后的自然原理。",
+        "zh-Hant": "臺北社子文教基金會把浮力、日食和蝴蝶的成長畫成繁體科普短漫，讓孩子從日常疑問讀到背後的自然原理。",
+        "en": "Taipei’s Shezi Culture and Education Foundation turns buoyancy, solar eclipses and butterfly life cycles into short Traditional Chinese comics that explain the science behind everyday questions.",
+        "ja": "台北の社子文教基金会が、浮力や日食、チョウの成長を繁体字の短い科学漫画に。子どもの素朴な疑問から、自然の仕組みをひもときます。",
+        "ko": "타이베이의 서쯔 문화교육재단이 부력, 일식, 나비의 성장을 번체 중국어 과학 만화로 그립니다. 아이들이 일상의 궁금증에서 자연의 원리를 배울 수 있습니다."
       }
     }
   },
@@ -214,5 +214,25 @@
     "en": "Shezi Science Comics",
     "ja": "社子科学まんが",
     "ko": "서쯔 과학 만화"
+  },
+  "localizedDescriptions": {
+    "zh-Hans": "台北社子文教基金会把浮力、日食和蝴蝶的成长画成繁体科普短漫，让孩子从日常疑问读到背后的自然原理。",
+    "zh-Hant": "臺北社子文教基金會把浮力、日食和蝴蝶的成長畫成繁體科普短漫，讓孩子從日常疑問讀到背後的自然原理。",
+    "en": "Taipei’s Shezi Culture and Education Foundation turns buoyancy, solar eclipses and butterfly life cycles into short Traditional Chinese comics that explain the science behind everyday questions.",
+    "ja": "台北の社子文教基金会が、浮力や日食、チョウの成長を繁体字の短い科学漫画に。子どもの素朴な疑問から、自然の仕組みをひもときます。",
+    "ko": "타이베이의 서쯔 문화교육재단이 부력, 일식, 나비의 성장을 번체 중국어 과학 만화로 그립니다. 아이들이 일상의 궁금증에서 자연의 원리를 배울 수 있습니다."
+  },
+  "presentation": {
+    "version": 1,
+    "defaultLocale": "en",
+    "texts": {
+      "description": {
+        "zh-Hans": "台北社子文教基金会把浮力、日食和蝴蝶的成长画成繁体科普短漫，让孩子从日常疑问读到背后的自然原理。",
+        "zh-Hant": "臺北社子文教基金會把浮力、日食和蝴蝶的成長畫成繁體科普短漫，讓孩子從日常疑問讀到背後的自然原理。",
+        "en": "Taipei’s Shezi Culture and Education Foundation turns buoyancy, solar eclipses and butterfly life cycles into short Traditional Chinese comics that explain the science behind everyday questions.",
+        "ja": "台北の社子文教基金会が、浮力や日食、チョウの成長を繁体字の短い科学漫画に。子どもの素朴な疑問から、自然の仕組みをひもときます。",
+        "ko": "타이베이의 서쯔 문화교육재단이 부력, 일식, 나비의 성장을 번체 중국어 과학 만화로 그립니다. 아이들이 일상의 궁금증에서 자연의 원리를 배울 수 있습니다."
+      }
+    }
   }
 }

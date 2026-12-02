@@ -5,7 +5,6 @@ use alloc::vec::Vec;
 use koma_source_sdk::source::{SourceCapabilities, SourceInfo};
 use serde_json::Value;
 
-#[path = "../../gigaviewer_browse.rs"]
 mod browse;
 #[path = "../../gigaviewer.rs"]
 mod giga;
@@ -14,6 +13,8 @@ mod giga;
 mod port;
 #[path = "../../port_catalog.rs"]
 mod port_catalog;
+#[path = "../../gigaviewer_browse.rs"]
+mod shared_browse;
 use browse::{Collection, Sort};
 use port::Result;
 
@@ -37,7 +38,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     language: "ja",
     version: env!("CARGO_PKG_VERSION"),
     api_version: "0.2",
-    description: "マッグガーデンの公式マンガサイト。『リィンカーネーションの花弁』『転生貴族の異世界冒険録』などの連載に加え、読切や漫画賞の受賞作品を掲載しています。",
+    description: "マッグガーデン発の漫画サイト。『リィンカーネーションの花弁』の前世の才能を借りる戦いと、『転生貴族の異世界冒険録』の旅では、同じファンタジーでも世界のルールが違います。",
     author: "Koma source contributors",
     content_rating: "mixed",
 };

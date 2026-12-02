@@ -8,7 +8,7 @@ const CLIENT: &str = "Koma-Source-monsterpulse-en/0.1.0";
 const HAS_SETTINGS: bool = true;
 const HAS_FILTERS: bool = true;
 const ORDER_KEY: &str = "chapterOrder_mp";
-const DESCRIPTION: &str = "Magnolia Porter Siddell’s fantasy adventure follows Bina and her friends after parts of their bodies turn into monsters. Read the finished main story from the creator’s site.";
+const DESCRIPTION: &str = "When hearts, eyes and other body parts turn into superpowered companions, a group of kids on the run must learn to live with changes in their bodies and friendships.";
 const METADATA: &[u8] = include_bytes!("../metadata.json");
 const SOURCE_INFO: SourceInfo = SourceInfo {
     id: ID,

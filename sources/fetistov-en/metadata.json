@@ -4,12 +4,12 @@
   "homepage": "https://fetistov.com/en/cosplay-art-photo/",
   "language": "en",
   "author": "Koma source contributors",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "nsfw": false,
   "contentRating": "suggestive",
   "minAppVersion": "1.5.5",
   "icon": "icon.png",
-  "useSearchForFilters": true,
+  "useSearchForFilters": false,
   "requestLimits": [
     {
       "group": "fetistov-en-public",
@@ -172,11 +172,11 @@
         "ko": "Ruslan Fetistov"
       },
       "source.description": {
-        "zh-Hans": "摄影师 Ruslan Fetistov 的公开艺术摄影作品集，主题包括《双城之战》《迷宫饭》等角色扮演棚拍与外景。",
-        "zh-Hant": "攝影師 Ruslan Fetistov 的公開藝術攝影作品集，主題包括《奧術》《迷宮飯》等角色扮演棚拍與外景。",
-        "en": "Ruslan Fetistov’s public cosplay art portfolio, featuring cinematic character photography from Arcane, Delicious in Dungeon and other series.",
-        "ja": "Ruslan Fetistov の公開コスプレ作品集。『アーケイン』や『ダンジョン飯』などを映画風の写真で紹介。",
-        "ko": "Ruslan Fetistov의 공개 코스프레 작품집. 아케인과 던전밥 등 캐릭터를 영화처럼 담은 사진을 수록합니다."
+        "zh-Hans": "费季斯托夫把角色扮演拍成电影剧照，用戏剧化布光与后期特效延伸服装和道具，让游戏与奇幻角色仿佛走进自己的故事。",
+        "zh-Hant": "費季斯托夫把角色扮演拍成電影劇照，用戲劇化布光與後製特效延伸服裝和道具，讓遊戲與奇幻角色彷彿走進自己的故事。",
+        "en": "Ruslan Fetistov turns cosplay into cinematic stills. Dramatic lighting and digital effects build on costumes and props, putting game and fantasy characters back in their worlds.",
+        "ja": "ルスラン・フェチストフがコスプレを映画のワンシーンに。ドラマチックな照明とデジタル演出で衣装や小道具を生かし、ゲームやファンタジーの世界を描きます。",
+        "ko": "루슬란 페티스토프는 코스프레를 영화의 한 장면처럼 담습니다. 극적인 조명과 디지털 효과로 의상과 소품을 살려 게임과 판타지의 세계를 만듭니다."
       },
       "source.author": {
         "zh-Hans": "Koma source contributors",
@@ -240,6 +240,26 @@
         "en": "Reverse order",
         "ja": "逆順",
         "ko": "역순"
+      }
+    }
+  },
+  "localizedDescriptions": {
+    "zh-Hans": "费季斯托夫把角色扮演拍成电影剧照，用戏剧化布光与后期特效延伸服装和道具，让游戏与奇幻角色仿佛走进自己的故事。",
+    "zh-Hant": "費季斯托夫把角色扮演拍成電影劇照，用戲劇化布光與後製特效延伸服裝和道具，讓遊戲與奇幻角色彷彿走進自己的故事。",
+    "en": "Ruslan Fetistov turns cosplay into cinematic stills. Dramatic lighting and digital effects build on costumes and props, putting game and fantasy characters back in their worlds.",
+    "ja": "ルスラン・フェチストフがコスプレを映画のワンシーンに。ドラマチックな照明とデジタル演出で衣装や小道具を生かし、ゲームやファンタジーの世界を描きます。",
+    "ko": "루슬란 페티스토프는 코스프레를 영화의 한 장면처럼 담습니다. 극적인 조명과 디지털 효과로 의상과 소품을 살려 게임과 판타지의 세계를 만듭니다."
+  },
+  "presentation": {
+    "version": 1,
+    "defaultLocale": "en",
+    "texts": {
+      "description": {
+        "zh-Hans": "费季斯托夫把角色扮演拍成电影剧照，用戏剧化布光与后期特效延伸服装和道具，让游戏与奇幻角色仿佛走进自己的故事。",
+        "zh-Hant": "費季斯托夫把角色扮演拍成電影劇照，用戲劇化布光與後製特效延伸服裝和道具，讓遊戲與奇幻角色彷彿走進自己的故事。",
+        "en": "Ruslan Fetistov turns cosplay into cinematic stills. Dramatic lighting and digital effects build on costumes and props, putting game and fantasy characters back in their worlds.",
+        "ja": "ルスラン・フェチストフがコスプレを映画のワンシーンに。ドラマチックな照明とデジタル演出で衣装や小道具を生かし、ゲームやファンタジーの世界を描きます。",
+        "ko": "루슬란 페티스토프는 코스프레를 영화의 한 장면처럼 담습니다. 극적인 조명과 디지털 효과로 의상과 소품을 살려 게임과 판타지의 세계를 만듭니다."
       }
     }
   }

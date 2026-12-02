@@ -36,10 +36,8 @@ const TEXT: &[(&str, &str, &str)] = &[
 ];
 
 pub(crate) fn schema(args: &Value, request: &[u8]) -> Result<Value> {
-    if !source_protocol::feature(request, b"source_filter_scope_header_v1")
-        || !source_protocol::feature(request, b"source_filter_search_without_query_v1")
-    {
-        return Ok(json!({"filters":[]}));
+    if !source_protocol::feature(request, b"source_filter_scope_header_v1") {
+        return Ok(json!({"filters":[],"useSearchForFilters":false}));
     }
     let mut filters: Vec<Value> = TEXT.iter().map(|(id, label, _)| {
         json!({"type":"text","scope":"search","id":id,"name":label,"default":""})
@@ -71,7 +69,9 @@ pub(crate) fn schema(args: &Value, request: &[u8]) -> Result<Value> {
                 // Madara omits genre controls when the archive has no genre
                 // directory. Current card tags are not a complete taxonomy;
                 // never promote those partial labels into filter choices.
-                return Ok(json!({"filters":filters,"useSearchForFilters":true,"supportsFilterFetching":dynamic}));
+                return Ok(
+                    json!({"filters":filters,"useSearchForFilters":false,"supportsFilterFetching":dynamic}),
+                );
             }
             genres["options"] = json!(options);
         }
@@ -81,7 +81,7 @@ pub(crate) fn schema(args: &Value, request: &[u8]) -> Result<Value> {
             genres,
         ]);
     }
-    Ok(json!({"filters":filters,"useSearchForFilters":true,"supportsFilterFetching":dynamic}))
+    Ok(json!({"filters":filters,"useSearchForFilters":false,"supportsFilterFetching":dynamic}))
 }
 
 pub(crate) fn sort(form: &mut Form, key: &str) {

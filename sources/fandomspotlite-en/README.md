@@ -1,6 +1,8 @@
 # Fandom Spotlite
 
-美国漫展现场摄影图集，收录 Awesome Con、Setsucon、Tekko 等展会的公开照片。部分造型较成熟，分类为 suggestive。只读取官网 Con Photo Galleries 类别及其中的公开 NextGEN 原图。
+从华盛顿的漫展到宾夕法尼亚的动漫活动，现场摄影师拍下展馆里遇到的角色扮演者，像翻看一册美国东岸漫展相簿。 [原站资料](https://www.fandomspotlite.com/category/conventions/con-photo-galleries)
+
+部分造型较成熟，分级为 `suggestive`。来源路径为 Con Photo Galleries，图片取自 NextGEN 图集。
 
 - 稳定 ID com.fandomspotlite.en.koma
 - [官网摄影目录](https://www.fandomspotlite.com/category/conventions/con-photo-galleries)

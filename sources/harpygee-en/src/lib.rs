@@ -8,7 +8,7 @@ const CLIENT: &str = "Koma-Source-harpygee-en/0.1.0";
 const HAS_SETTINGS: bool = true;
 const HAS_FILTERS: bool = true;
 const ORDER_KEY: &str = "chapterOrder_hg";
-const DESCRIPTION: &str = "Brianne Drouhard’s fantasy follows a young elf named Harpy and her cat Pumpkin as they find friends and adventures in the town of Podunkello.";
+const DESCRIPTION: &str = "An elf who can’t use magic and her pie-loving cat gather ingredients for a small-town potion shop. Making friends matters as much as fighting monsters in this bright, playful adventure.";
 const METADATA: &[u8] = include_bytes!("../metadata.json");
 const SOURCE_INFO: SourceInfo = SourceInfo {
     id: ID,

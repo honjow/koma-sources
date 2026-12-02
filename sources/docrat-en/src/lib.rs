@@ -8,7 +8,7 @@ const CLIENT: &str = "Koma-Source-docrat-en/0.1.0";
 const HAS_SETTINGS: bool = false;
 const HAS_FILTERS: bool = true;
 const ORDER_KEY: &str = "chapterOrder_dr";
-const DESCRIPTION: &str = "Jenner, an Australian doctor and cartoonist, has drawn Doc Rat since 2006. Rat physician Ben and his animal patients share medical puns and daily mishaps, alongside longer stories about friendship, family and caring for one another.";
+const DESCRIPTION: &str = "Australian doctor and cartoonist Jenner turns clinic life into animal comic strips. Ben the rat doctor eases awkward moments with medical puns and helps patients and families care for one another.";
 const METADATA: &[u8] = include_bytes!("../metadata.json");
 const SOURCE_INFO: SourceInfo = SourceInfo {
     id: ID,

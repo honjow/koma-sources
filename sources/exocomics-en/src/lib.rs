@@ -8,7 +8,7 @@ const CLIENT: &str = "Koma-Source-exocomics-en/0.1.0";
 const HAS_SETTINGS: bool = false;
 const HAS_FILTERS: bool = true;
 const ORDER_KEY: &str = "chapterOrder_exo";
-const DESCRIPTION: &str = "New Zealand cartoonist Li Chen draws comic strips about everyday absurdities, little animals, and life with her cat Shoelace.";
+const DESCRIPTION: &str = "Li Chen draws life with her cat in gentle lines. Rain at the window or a small mishap on the sofa can slip into a quietly peculiar daydream.";
 const METADATA: &[u8] = include_bytes!("../metadata.json");
 const SOURCE_INFO: SourceInfo = SourceInfo {
     id: ID,

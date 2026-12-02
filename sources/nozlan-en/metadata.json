@@ -1,6 +1,6 @@
 {
   "id": "com.nozlan.en.koma",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "author": "Koma source contributors",
   "name": "NoZLan",
   "language": "en",
@@ -9,7 +9,7 @@
   "nsfw": false,
   "minAppVersion": "1.5.5",
   "icon": "icon.png",
-  "useSearchForFilters": true,
+  "useSearchForFilters": false,
   "localization": {
     "version": 1,
     "defaultLocale": "en",
@@ -232,11 +232,11 @@
         "ko": "NoZLan 코스프레 사진"
       },
       "source.description": {
-        "zh-Hans": "荷兰和比利时的 Cosplay 摄影档案，收录 Abunai!、Dutch Comic Con 等活动和摄影师专题。",
-        "zh-Hant": "荷蘭和比利時的 Cosplay 攝影檔案，收錄 Abunai!、Dutch Comic Con 等活動和攝影師專題。",
-        "en": "Cosplay photography from the Netherlands and Belgium, with event albums from Abunai! and Dutch Comic Con and themed shoots.",
-        "ja": "Abunai! や Dutch Comic Con など、オランダとベルギーのイベントやテーマ撮影のコスプレ写真。",
-        "ko": "Abunai!와 Dutch Comic Con 등 네덜란드와 벨기에의 행사 및 기획 촬영 코스프레 사진입니다."
+        "zh-Hans": "从荷兰与比利时的漫展现场，到以单个角色为主角的摄影专题，既能回看同好聚会，也能细看服装和道具。",
+        "zh-Hant": "從荷蘭與比利時的漫展現場，到以單一角色為主角的攝影專題，既能回看同好聚會，也能細看服裝和道具。",
+        "en": "From Dutch and Belgian convention floors to shoots built around a single character, these photos capture fan gatherings as well as the details of costumes and props.",
+        "ja": "オランダやベルギーのイベント会場から、ひとりのキャラクターを主役にした撮影まで。ファンが集う熱気と、衣装や小道具の細かな作りを楽しめます。",
+        "ko": "네덜란드와 벨기에의 행사 현장부터 한 캐릭터를 주인공으로 한 촬영까지, 팬들의 모임과 의상·소품의 세부를 함께 담았습니다."
       },
       "source.author": {
         "zh-Hans": "Koma source contributors",
@@ -257,5 +257,25 @@
       "permits": 4,
       "periodMs": 650
     }
-  ]
+  ],
+  "localizedDescriptions": {
+    "zh-Hans": "从荷兰与比利时的漫展现场，到以单个角色为主角的摄影专题，既能回看同好聚会，也能细看服装和道具。",
+    "zh-Hant": "從荷蘭與比利時的漫展現場，到以單一角色為主角的攝影專題，既能回看同好聚會，也能細看服裝和道具。",
+    "en": "From Dutch and Belgian convention floors to shoots built around a single character, these photos capture fan gatherings as well as the details of costumes and props.",
+    "ja": "オランダやベルギーのイベント会場から、ひとりのキャラクターを主役にした撮影まで。ファンが集う熱気と、衣装や小道具の細かな作りを楽しめます。",
+    "ko": "네덜란드와 벨기에의 행사 현장부터 한 캐릭터를 주인공으로 한 촬영까지, 팬들의 모임과 의상·소품의 세부를 함께 담았습니다."
+  },
+  "presentation": {
+    "version": 1,
+    "defaultLocale": "en",
+    "texts": {
+      "description": {
+        "zh-Hans": "从荷兰与比利时的漫展现场，到以单个角色为主角的摄影专题，既能回看同好聚会，也能细看服装和道具。",
+        "zh-Hant": "從荷蘭與比利時的漫展現場，到以單一角色為主角的攝影專題，既能回看同好聚會，也能細看服裝和道具。",
+        "en": "From Dutch and Belgian convention floors to shoots built around a single character, these photos capture fan gatherings as well as the details of costumes and props.",
+        "ja": "オランダやベルギーのイベント会場から、ひとりのキャラクターを主役にした撮影まで。ファンが集う熱気と、衣装や小道具の細かな作りを楽しめます。",
+        "ko": "네덜란드와 벨기에의 행사 현장부터 한 캐릭터를 주인공으로 한 촬영까지, 팬들의 모임과 의상·소품의 세부를 함께 담았습니다."
+      }
+    }
+  }
 }

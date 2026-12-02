@@ -6,9 +6,9 @@ const LANG_BYTES: &[u8] = b"en";
 const BASE: &str = "https://cucumber.gigidigi.com";
 const CLIENT: &str = "Koma-Source-cucumberquest-en/0.1.0";
 const HAS_SETTINGS: bool = true;
-const HAS_FILTERS: bool = true;
+const HAS_FILTERS: bool = false;
 const ORDER_KEY: &str = "chapterOrder_cq";
-const DESCRIPTION: &str = "Gigi D.G.’s fantasy adventure follows bunny siblings who gather friends in the Dreamside kingdoms and confront the Nightmare Knight. The webcomic has been on hiatus since 2019.";
+const DESCRIPTION: &str = "In Cucumber Quest, a timid bunny and his fearless little sister make friends across the colorful kingdoms of Dreamside and turn the classic quest to defeat a dark lord on its head.";
 const METADATA: &[u8] = include_bytes!("../metadata.json");
 const SOURCE_INFO: SourceInfo = SourceInfo {
     id: ID,

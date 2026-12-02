@@ -1,4 +1,12 @@
 {
+  "version": "0.1.1",
+  "localizedDescriptions": {
+    "zh-Hans": "从丹麦语奇幻到印尼语网漫，还有两种生物相遇的无对白短篇。这里的独立小站让平常少见的语言和画风碰面。",
+    "zh-Hant": "從丹麥語奇幻到印尼語網漫，還有兩種生物相遇的無對白短篇。這裡的獨立小站讓平常少見的語言和畫風碰面。",
+    "en": "From Danish fantasy to Indonesian webcomics and a wordless tale about two creatures meeting, these indie sites put less commonly encountered languages and styles side by side.",
+    "ja": "デンマーク語のファンタジー、インドネシア語のウェブ漫画、異なる生き物が出会う無言の短編。個人サイトを巡ると、普段出会いにくい言語や画風に触れられます。",
+    "ko": "덴마크어 판타지, 인도네시아어 웹코믹, 서로 다른 두 생물이 만나는 무언 단편까지. 독립 창작 사이트에서 평소 접하기 어려운 언어와 그림체를 만날 수 있습니다."
+  },
   "icon": "icon.png",
   "localizedNames": {
     "zh-Hans": "Comic Fury（其他语言）",
@@ -13,11 +21,11 @@
     "defaultLocale": "en",
     "messages": {
       "source.description": {
-        "zh-Hans": "Comic Fury 的其他语言专区，收录未归入已列语种的作品，如《Louhi》。部分条目附有作者随原图发布的附言。",
-        "zh-Hant": "Comic Fury 的其他語言專區，收錄未歸入已列語種的作品，如《Louhi》。部分條目附有作者隨原圖發表的附言。",
-        "en": "Comic Fury’s Other-language catalogue includes Louhi, alongside works filed outside the named language sections. Some entries include author notes.",
-        "ja": "Comic Fury の「その他言語」区分に登録された『Louhi』などの作品を収録。一部の話には作者のコメントが付いています。",
-        "ko": "Comic Fury의 기타 언어 분류에 등록된 Louhi 등의 작품을 모았습니다. 일부 회차에는 작가의 말이 있습니다."
+        "zh-Hans": "从丹麦语奇幻到印尼语网漫，还有两种生物相遇的无对白短篇。这里的独立小站让平常少见的语言和画风碰面。",
+        "zh-Hant": "從丹麥語奇幻到印尼語網漫，還有兩種生物相遇的無對白短篇。這裡的獨立小站讓平常少見的語言和畫風碰面。",
+        "en": "From Danish fantasy to Indonesian webcomics and a wordless tale about two creatures meeting, these indie sites put less commonly encountered languages and styles side by side.",
+        "ja": "デンマーク語のファンタジー、インドネシア語のウェブ漫画、異なる生き物が出会う無言の短編。個人サイトを巡ると、普段出会いにくい言語や画風に触れられます。",
+        "ko": "덴마크어 판타지, 인도네시아어 웹코믹, 서로 다른 두 생물이 만나는 무언 단편까지. 독립 창작 사이트에서 평소 접하기 어려운 언어와 그림체를 만날 수 있습니다."
       },
       "listing.popular": {
         "zh-Hans": "热门",
@@ -358,11 +366,11 @@
         "ko": "Comic Fury (기타 언어)"
       },
       "description": {
-        "zh-Hans": "Comic Fury 的其他语言专区，收录未归入已列语种的作品，如《Louhi》。部分条目附有作者随原图发布的附言。",
-        "zh-Hant": "Comic Fury 的其他語言專區，收錄未歸入已列語種的作品，如《Louhi》。部分條目附有作者隨原圖發表的附言。",
-        "en": "Comic Fury’s Other-language catalogue includes Louhi, alongside works filed outside the named language sections. Some entries include author notes.",
-        "ja": "Comic Fury の「その他言語」区分に登録された『Louhi』などの作品を収録。一部の話には作者のコメントが付いています。",
-        "ko": "Comic Fury의 기타 언어 분류에 등록된 Louhi 등의 작품을 모았습니다. 일부 회차에는 작가의 말이 있습니다."
+        "zh-Hans": "从丹麦语奇幻到印尼语网漫，还有两种生物相遇的无对白短篇。这里的独立小站让平常少见的语言和画风碰面。",
+        "zh-Hant": "從丹麥語奇幻到印尼語網漫，還有兩種生物相遇的無對白短篇。這裡的獨立小站讓平常少見的語言和畫風碰面。",
+        "en": "From Danish fantasy to Indonesian webcomics and a wordless tale about two creatures meeting, these indie sites put less commonly encountered languages and styles side by side.",
+        "ja": "デンマーク語のファンタジー、インドネシア語のウェブ漫画、異なる生き物が出会う無言の短編。個人サイトを巡ると、普段出会いにくい言語や画風に触れられます。",
+        "ko": "덴마크어 판타지, 인도네시아어 웹코믹, 서로 다른 두 생물이 만나는 무언 단편까지. 독립 창작 사이트에서 평소 접하기 어려운 언어와 그림체를 만날 수 있습니다."
       }
     }
   }

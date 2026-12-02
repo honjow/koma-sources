@@ -3,12 +3,12 @@
   "name": "G33K-HQ Cosplay Galleries",
   "language": "en",
   "homepage": "https://g33khq.org/category/photography",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "author": "Koma source contributors",
   "contentRating": "suggestive",
   "nsfw": false,
   "minAppVersion": "1.5.5",
-  "useSearchForFilters": true,
+  "useSearchForFilters": false,
   "icon": "icon.png",
   "localization": {
     "version": 1,
@@ -162,11 +162,11 @@
         "ko": "G33K-HQ 코스프레 사진"
       },
       "source.description": {
-        "zh-Hans": "G33K-HQ 的公开漫展摄影专题，收录 Fanime 与 GalaxyCon 的 Cosplay 现场照片。",
-        "zh-Hant": "G33K-HQ 的公開漫展攝影專題，收錄 Fanime 和 GalaxyCon 的 Cosplay 現場照片。",
-        "en": "Cosplay photography features from G33K-HQ, documenting Fanime and GalaxyCon.",
-        "ja": "G33K-HQのコスプレ写真特集。FanimeとGalaxyConの会場写真を収録。",
-        "ko": "G33K-HQ의 코스프레 사진 특집입니다. Fanime과 GalaxyCon의 현장을 담았습니다."
+        "zh-Hans": "从加州漫展外的同好集合到场馆里的角色扮演合照，摄影师跟着人群走，拍出北美漫展里临时组队和重逢的热闹。",
+        "zh-Hant": "從加州漫展外的同好集合到場館裡的角色扮演合照，攝影師跟著人群走，拍出北美漫展裡臨時組隊與重逢的熱鬧。",
+        "en": "At California conventions like Fanime, photographers follow the crowd from outdoor fan meetups to cosplay group shots, catching the bustle of impromptu teams and reunions.",
+        "ja": "カリフォルニアのFanimeなどで、会場外のファンの集まりから館内のコスプレ集合写真まで、即席のチームや再会でにぎわう風景を写します。",
+        "ko": "캘리포니아의 패니메 같은 행사에서 야외 팬 모임과 전시장 코스프레 단체 사진을 담아, 즉석에서 팀을 꾸리고 다시 만나는 현장의 활기를 전합니다."
       },
       "source.author": {
         "zh-Hans": "Koma source contributors",
@@ -214,5 +214,25 @@
       "permits": 3,
       "periodMs": 1000
     }
-  ]
+  ],
+  "localizedDescriptions": {
+    "zh-Hans": "从加州漫展外的同好集合到场馆里的角色扮演合照，摄影师跟着人群走，拍出北美漫展里临时组队和重逢的热闹。",
+    "zh-Hant": "從加州漫展外的同好集合到場館裡的角色扮演合照，攝影師跟著人群走，拍出北美漫展裡臨時組隊與重逢的熱鬧。",
+    "en": "At California conventions like Fanime, photographers follow the crowd from outdoor fan meetups to cosplay group shots, catching the bustle of impromptu teams and reunions.",
+    "ja": "カリフォルニアのFanimeなどで、会場外のファンの集まりから館内のコスプレ集合写真まで、即席のチームや再会でにぎわう風景を写します。",
+    "ko": "캘리포니아의 패니메 같은 행사에서 야외 팬 모임과 전시장 코스프레 단체 사진을 담아, 즉석에서 팀을 꾸리고 다시 만나는 현장의 활기를 전합니다."
+  },
+  "presentation": {
+    "version": 1,
+    "defaultLocale": "en",
+    "texts": {
+      "description": {
+        "zh-Hans": "从加州漫展外的同好集合到场馆里的角色扮演合照，摄影师跟着人群走，拍出北美漫展里临时组队和重逢的热闹。",
+        "zh-Hant": "從加州漫展外的同好集合到場館裡的角色扮演合照，攝影師跟著人群走，拍出北美漫展裡臨時組隊與重逢的熱鬧。",
+        "en": "At California conventions like Fanime, photographers follow the crowd from outdoor fan meetups to cosplay group shots, catching the bustle of impromptu teams and reunions.",
+        "ja": "カリフォルニアのFanimeなどで、会場外のファンの集まりから館内のコスプレ集合写真まで、即席のチームや再会でにぎわう風景を写します。",
+        "ko": "캘리포니아의 패니메 같은 행사에서 야외 팬 모임과 전시장 코스프레 단체 사진을 담아, 즉석에서 팀을 꾸리고 다시 만나는 현장의 활기를 전합니다."
+      }
+    }
+  }
 }

@@ -46,7 +46,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "巴卡以中文翻译的韩国条漫为主，有独立的 BL 区，也收录英文版和全年龄作品。部分新章与外传需站点账号。",
+    description: "以中文译本为主的韩国条漫站，男男恋爱从现代关系写到贵族宫廷，彩色长条分镜把人物之间的拉扯慢慢铺开。",
     content_rating: "nsfw",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

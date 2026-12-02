@@ -2,7 +2,7 @@
   "id": "com.schlockmercenary.en.koma",
   "sourceId": "com.schlockmercenary.en.koma",
   "name": "Schlock Mercenary",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "language": "en",
   "homepage": "https://www.schlockmercenary.com",
   "nsfw": false,
@@ -27,11 +27,11 @@
         "ko": "Schlock Mercenary"
       },
       "description": {
-        "zh-Hans": "Howard Tayler 的科幻喜剧《Schlock Mercenary》讲述 Tagon 雇佣兵团在星际冒险中的荒诞日常。本源按官网二十卷书目整理 2000–2020 年的每日连载，不收录完结后的商品公告。",
-        "zh-Hant": "Howard Tayler 的科幻喜劇《Schlock Mercenary》講述 Tagon 傭兵團在星際冒險中的荒誕日常。本源依官網二十卷書目整理 2000–2020 年的每日連載，不收錄完結後的商品公告。",
-        "en": "Howard Tayler’s Schlock Mercenary follows Tagon’s Toughs through comic interstellar misadventures. This edition organizes the 2000–2020 daily serial into the creator’s twenty books, excluding later merchandise announcements.",
-        "ja": "Howard TaylerのSFコメディ『Schlock Mercenary』。傭兵団Tagon’s Toughsの宇宙での騒動を描く、2000～2020年の日刊連載を公式の全20巻に分けて収録。完結後の商品告知は含みません。",
-        "ko": "Howard Tayler의 SF 코미디 『Schlock Mercenary』는 용병단 Tagon’s Toughs의 황당한 우주 모험을 그립니다. 2000~2020년 일일 연재를 작가 공식 스무 권의 구성으로 제공하며, 완결 뒤 상품 공지는 제외합니다."
+        "zh-Hans": "整整二十年不间断的每日太空歌剧，追随一队星际佣兵接活、闯祸，在异星战事和飞船科技之间见缝插针地讲冷笑话。",
+        "zh-Hant": "整整二十年不間斷的每日太空歌劇，追隨一隊星際傭兵接活、闖禍，在異星戰事和飛船科技之間見縫插針地講冷笑話。",
+        "en": "A space opera published daily for twenty straight years. Follow interstellar mercenaries through contracts, mishaps and alien wars, with deadpan jokes amid the starship tech.",
+        "ja": "20年間毎日続いたスペースオペラ。星間傭兵たちが仕事を請けては騒ぎを起こし、異星の戦争や宇宙船の技術の合間に乾いた冗談が飛びます。",
+        "ko": "20년 동안 하루도 빠짐없이 이어진 스페이스 오페라입니다. 성간 용병들이 의뢰를 받고 사고를 치는 사이, 외계 전쟁과 우주선 기술에 무심한 농담이 끼어듭니다."
       }
     }
   },
@@ -250,11 +250,11 @@
         "ko": "Schlock Mercenary"
       },
       "source.description": {
-        "zh-Hans": "Howard Tayler 的科幻喜剧《Schlock Mercenary》讲述 Tagon 雇佣兵团在星际冒险中的荒诞日常。本源按官网二十卷书目整理 2000–2020 年的每日连载，不收录完结后的商品公告。",
-        "zh-Hant": "Howard Tayler 的科幻喜劇《Schlock Mercenary》講述 Tagon 傭兵團在星際冒險中的荒誕日常。本源依官網二十卷書目整理 2000–2020 年的每日連載，不收錄完結後的商品公告。",
-        "en": "Howard Tayler’s Schlock Mercenary follows Tagon’s Toughs through comic interstellar misadventures. This edition organizes the 2000–2020 daily serial into the creator’s twenty books, excluding later merchandise announcements.",
-        "ja": "Howard TaylerのSFコメディ『Schlock Mercenary』。傭兵団Tagon’s Toughsの宇宙での騒動を描く、2000～2020年の日刊連載を公式の全20巻に分けて収録。完結後の商品告知は含みません。",
-        "ko": "Howard Tayler의 SF 코미디 『Schlock Mercenary』는 용병단 Tagon’s Toughs의 황당한 우주 모험을 그립니다. 2000~2020년 일일 연재를 작가 공식 스무 권의 구성으로 제공하며, 완결 뒤 상품 공지는 제외합니다."
+        "zh-Hans": "整整二十年不间断的每日太空歌剧，追随一队星际佣兵接活、闯祸，在异星战事和飞船科技之间见缝插针地讲冷笑话。",
+        "zh-Hant": "整整二十年不間斷的每日太空歌劇，追隨一隊星際傭兵接活、闖禍，在異星戰事和飛船科技之間見縫插針地講冷笑話。",
+        "en": "A space opera published daily for twenty straight years. Follow interstellar mercenaries through contracts, mishaps and alien wars, with deadpan jokes amid the starship tech.",
+        "ja": "20年間毎日続いたスペースオペラ。星間傭兵たちが仕事を請けては騒ぎを起こし、異星の戦争や宇宙船の技術の合間に乾いた冗談が飛びます。",
+        "ko": "20년 동안 하루도 빠짐없이 이어진 스페이스 오페라입니다. 성간 용병들이 의뢰를 받고 사고를 치는 사이, 외계 전쟁과 우주선 기술에 무심한 농담이 끼어듭니다."
       },
       "sort.site": {
         "zh-Hans": "官网顺序",
@@ -275,7 +275,7 @@
       "periodMs": 500
     }
   ],
-  "useSearchForFilters": true,
+  "useSearchForFilters": false,
   "identity": {
     "mihon": {
       "sourceIds": [
@@ -303,5 +303,12 @@
       "outputSha256": "3206bd959714478053fc85a6105357eb0a2e2fcec00f16323daa5adc64578c44",
       "processing": "保留官方图形与填色，转RGBA。方形原件保持原生大小；长条标识仅等比缩小至最大512px并透明居中，不放大、不裁切、不重绘、不加阴影/圆角。"
     }
+  },
+  "localizedDescriptions": {
+    "zh-Hans": "整整二十年不间断的每日太空歌剧，追随一队星际佣兵接活、闯祸，在异星战事和飞船科技之间见缝插针地讲冷笑话。",
+    "zh-Hant": "整整二十年不間斷的每日太空歌劇，追隨一隊星際傭兵接活、闖禍，在異星戰事和飛船科技之間見縫插針地講冷笑話。",
+    "en": "A space opera published daily for twenty straight years. Follow interstellar mercenaries through contracts, mishaps and alien wars, with deadpan jokes amid the starship tech.",
+    "ja": "20年間毎日続いたスペースオペラ。星間傭兵たちが仕事を請けては騒ぎを起こし、異星の戦争や宇宙船の技術の合間に乾いた冗談が飛びます。",
+    "ko": "20년 동안 하루도 빠짐없이 이어진 스페이스 오페라입니다. 성간 용병들이 의뢰를 받고 사고를 치는 사이, 외계 전쟁과 우주선 기술에 무심한 농담이 끼어듭니다."
   }
 }

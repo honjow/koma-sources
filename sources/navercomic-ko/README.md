@@ -1,5 +1,9 @@
 # Naver Webtoon（韩国）
 
+韩国正版条漫的连载阵地，每周七天都有各自的追更日程，也能看到新人从挑战漫画起步、一路走向正式连载的作品。 [原站资料](https://comic.naver.com/webtoon)
+
+**v0.1.2 栏目与搜索。** 栏目直接进入原目录。关键词入口沿原实现处理，get_filters 返回空列表。
+
 Naver 韩国官方条漫平台，既有按星期更新的正式连载，也有创作者投稿的「最佳挑战」与「挑战漫画」。主页为 <https://comic.naver.com>。源 ID 为 `com.naver.comic.ko.koma`，最低 Koma 版本声明为 1.4.1。
 
 ## 上游与 Koma 调用对照

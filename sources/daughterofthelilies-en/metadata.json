@@ -1,8 +1,15 @@
 {
+  "localizedDescriptions": {
+    "zh-Hans": "蒙面法师西斯尔加入猎魔小队，在奇幻冒险中试着接纳自己。来自不同种族的旅伴，也渐渐成了她自己选的家人。",
+    "zh-Hant": "蒙面法師西斯爾加入獵魔小隊，在奇幻冒險中試著接納自己。來自不同種族的旅伴，也漸漸成了她自己選的家人。",
+    "en": "In Daughter of the Lilies, Thistle, a masked mage, joins a band of monster hunters and learns to accept herself as her unlikely traveling companions become a family.",
+    "ja": "仮面の魔法使いシスルは怪物狩りの一行に加わり、冒険のなかで自分を受け入れようとします。種族の異なる仲間はやがて、自分で選んだ家族になっていきます。",
+    "ko": "가면을 쓴 마법사 시슬이 괴물 사냥단에 합류합니다. 모험을 하며 자신을 받아들이는 법을 배우고, 서로 다른 종족의 동료들은 그녀가 선택한 가족이 되어 갑니다."
+  },
   "id": "com.daughterofthelilies.en.koma",
   "sourceId": "com.daughterofthelilies.en.koma",
   "name": "Daughter of the Lilies",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "language": "en",
   "homepage": "https://www.daughterofthelilies.com/chapter/book-i-a-girl-with-no-face/",
   "author": "Koma source contributors",
@@ -39,11 +46,11 @@
         "ko": "Daughter of the Lilies"
       },
       "description": {
-        "zh-Hans": "蒙面法师 Thistle 加入一队猎魔人，在同行中逐渐找到归属感。收录 Meg Syverud 与 Jessica Weaver 官网的两部奇幻漫画正篇。",
-        "zh-Hant": "蒙面法師 Thistle 加入一隊獵魔人，在旅途中逐漸找到歸屬感。收錄 Meg Syverud 與 Jessica Weaver 官網的兩部奇幻漫畫正篇。",
-        "en": "A masked mage named Thistle finds her place among a band of monster hunters. Read the two books of Meg Syverud and Jessica Weaver’s fantasy comic as published on the creators’ site.",
-        "ja": "仮面の魔法使いシスルは、魔物狩りの一団と旅をしながら居場所を見つけていく。メグ・シヴェルドとジェシカ・ウィーバーの公式サイトから、本編の第1部と第2部を収録。",
-        "ko": "가면을 쓴 마법사 시슬이 괴물 사냥꾼들과 함께하며 자신이 속할 곳을 찾아가는 이야기입니다. 메그 시버루드와 제시카 위버가 공식 사이트에 공개한 두 권의 본편을 담았습니다."
+        "zh-Hans": "蒙面法师西斯尔加入猎魔小队，在奇幻冒险中试着接纳自己。来自不同种族的旅伴，也渐渐成了她自己选的家人。",
+        "zh-Hant": "蒙面法師西斯爾加入獵魔小隊，在奇幻冒險中試著接納自己。來自不同種族的旅伴，也漸漸成了她自己選的家人。",
+        "en": "In Daughter of the Lilies, Thistle, a masked mage, joins a band of monster hunters and learns to accept herself as her unlikely traveling companions become a family.",
+        "ja": "仮面の魔法使いシスルは怪物狩りの一行に加わり、冒険のなかで自分を受け入れようとします。種族の異なる仲間はやがて、自分で選んだ家族になっていきます。",
+        "ko": "가면을 쓴 마법사 시슬이 괴물 사냥단에 합류합니다. 모험을 하며 자신을 받아들이는 법을 배우고, 서로 다른 종족의 동료들은 그녀가 선택한 가족이 되어 갑니다."
       }
     }
   },
@@ -241,11 +248,11 @@
         "ko": "최신순"
       },
       "source.description": {
-        "zh-Hans": "蒙面法师 Thistle 加入一队猎魔人，在同行中逐渐找到归属感。收录 Meg Syverud 与 Jessica Weaver 官网的两部奇幻漫画正篇。",
-        "zh-Hant": "蒙面法師 Thistle 加入一隊獵魔人，在旅途中逐漸找到歸屬感。收錄 Meg Syverud 與 Jessica Weaver 官網的兩部奇幻漫畫正篇。",
-        "en": "A masked mage named Thistle finds her place among a band of monster hunters. Read the two books of Meg Syverud and Jessica Weaver’s fantasy comic as published on the creators’ site.",
-        "ja": "仮面の魔法使いシスルは、魔物狩りの一団と旅をしながら居場所を見つけていく。メグ・シヴェルドとジェシカ・ウィーバーの公式サイトから、本編の第1部と第2部を収録。",
-        "ko": "가면을 쓴 마법사 시슬이 괴물 사냥꾼들과 함께하며 자신이 속할 곳을 찾아가는 이야기입니다. 메그 시버루드와 제시카 위버가 공식 사이트에 공개한 두 권의 본편을 담았습니다."
+        "zh-Hans": "蒙面法师西斯尔加入猎魔小队，在奇幻冒险中试着接纳自己。来自不同种族的旅伴，也渐渐成了她自己选的家人。",
+        "zh-Hant": "蒙面法師西斯爾加入獵魔小隊，在奇幻冒險中試著接納自己。來自不同種族的旅伴，也漸漸成了她自己選的家人。",
+        "en": "In Daughter of the Lilies, Thistle, a masked mage, joins a band of monster hunters and learns to accept herself as her unlikely traveling companions become a family.",
+        "ja": "仮面の魔法使いシスルは怪物狩りの一行に加わり、冒険のなかで自分を受け入れようとします。種族の異なる仲間はやがて、自分で選んだ家族になっていきます。",
+        "ko": "가면을 쓴 마법사 시슬이 괴물 사냥단에 합류합니다. 모험을 하며 자신을 받아들이는 법을 배우고, 서로 다른 종족의 동료들은 그녀가 선택한 가족이 되어 갑니다."
       },
       "status.ongoing": {
         "zh-Hans": "连载中",

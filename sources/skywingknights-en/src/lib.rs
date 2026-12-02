@@ -6,8 +6,7 @@ const LANG_BYTES: &[u8] = b"en";
 const BASE: &str = "https://www.skywingknights.com";
 const CLIENT: &str = "Koma-Source-skywingknights-en/0.1.0";
 const HAS_FILTERS: bool = true;
-const DESCRIPTION: &str =
-    "Public cosplay photography by SkywingKnights, including Otakon, Katsucon and themed shoots.";
+const DESCRIPTION: &str = "From group shoots with Washington-area fans to convention portraits built around a single character, the gallery pairs lively cast reunions with solo images that suggest a story.";
 const RATING: &str = "suggestive";
 const METADATA: &[u8] = include_bytes!("../metadata.json");
 const SOURCE_INFO: SourceInfo = SourceInfo {

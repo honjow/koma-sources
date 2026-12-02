@@ -37,7 +37,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "ja",
     author: "Koma",
-    description: "星海社「最前線」的日文四格漫画栏目，刊载《トモちゃんは女の子！》等原创四格连载。",
+    description: "星海社把原创四格带到推特每日连载，几格之内就从校园误会跳到日常奇想，让一转眼的小插曲变成想继续追的故事。",
     content_rating: "safe",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {
@@ -292,7 +292,9 @@ fn listings(request: &[u8]) -> Result<Value> {
     let name = catalog
         .text(&context, "listing.popular", "作品目录", &mut buffer)
         .map_err(|_| "internal_error")?;
-    Ok(json!({"listings":[{"id":"popular","name":name,"supportsPaging":false}]}))
+    Ok(
+        json!({"listings":[{"id":"popular","name":name,"supportsPaging":false,"supportsFilters":false}]}),
+    )
 }
 
 fn run_search(request: &[u8]) -> u32 {
@@ -354,7 +356,10 @@ fn run_get_home(_: &[u8]) -> u32 {
     port::write_failure("get_home", "not_implemented")
 }
 fn run_get_filters(_: &[u8]) -> u32 {
-    port::write_failure("get_filters", "not_implemented")
+    port::write_result(
+        "get_filters",
+        Ok(json!({"filters":[],"useSearchForFilters":false})),
+    )
 }
 fn run_get_settings(_: &[u8]) -> u32 {
     port::write_failure("get_settings", "not_implemented")

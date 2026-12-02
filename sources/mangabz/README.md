@@ -1,12 +1,14 @@
-# Mangabz 0.1.11
+# MangaBz
 
-## 0.1.18 簡介與多語言顯示
+## 五語簡介
 
-Mangabz 主要收錄中文日漫，從《籃球少年王》《極道主夫》到《名偵探柯南》，連載新話與已完結的作品都能找到。
+以中文譯本為主的日漫聚合站，從持續追更的長篇到可以一口氣讀完的單卷短篇，能找到節奏和篇幅各不相同的故事。 [原站资料](https://www.mangabz.com/manga-list/) [原站资料1](https://www.mangabz.com/manga-list-15-2-10/)
 
-零參 `source_info` 固定使用以上基準簡介；`metadata.localization` 僅新增 `source.description` 的繁中、簡中與英文文案，供支援的宿主顯示。
+零參 `source_info` 固定使用繁中簡介，五語譯文由 `metadata.json` 提供。
 
 独立源 `com.mangabz.koma`，主页 `https://www.mangabz.com`，API 0.2。提供原热门、最新、搜索、详情、目录和页面；既有源码图像/HTTP守卫与内容分级保持，不增加账户、自动重试或脚本执行。
+
+原站题材、状态和排序组合只适用于漫画目录。Koma 的热门与最新栏目关闭漏斗，`get_filters` 返回空列表；`get_manga_list` 仍识别旧请求的目录组合，关键词与 ID 搜索沿用原路径。
 
 ## 首选镜像
 

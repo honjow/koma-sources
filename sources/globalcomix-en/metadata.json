@@ -18,11 +18,11 @@
     "defaultLocale": "en",
     "messages": {
       "source.description": {
-        "zh-Hans": "GlobalComix 汇集出版社与独立创作者的数字漫画，包括 DC 的《Absolute Batman》。此入口收录英文内容，正文限原站开放的免费页面。",
-        "zh-Hant": "GlobalComix 匯集出版社與獨立創作者的數位漫畫，包括 DC 的《Absolute Batman》。此入口收錄英文內容，正文限原站開放的免費頁面。",
-        "en": "English comics from publishers and independent creators on GlobalComix, including DC’s Absolute Batman. Reading is limited to free pages.",
-        "ja": "GlobalComix の出版社・独立作家による英語コミック。DC の『Absolute Batman』などを収録し、公開無料ページを閲覧できます。",
-        "ko": "DC의 《Absolute Batman》을 비롯한 출판사와 독립 창작자의 GlobalComix 영어 만화입니다. 사이트에서 무료로 공개한 페이지만 읽을 수 있습니다."
+        "zh-Hans": "在这个英文漫画站，美国大出版社的披风英雄和独立作者笔下的小人物相邻，一次能读到截然不同的笔触与叙事节奏。",
+        "zh-Hant": "在這個英文漫畫站，美國大出版社的披風英雄和獨立作者筆下的小人物相鄰，一次能讀到截然不同的筆觸與敘事節奏。",
+        "en": "English-language comics put major publishers’ superheroes alongside the small-scale stories of independent creators, with plenty of room to discover a different pace and art style.",
+        "ja": "大手出版社のスーパーヒーローから独立作家が描く身近な人物まで。英語コミックの語り口や絵柄の違いを楽しめます。",
+        "ko": "대형 출판사의 슈퍼히어로부터 독립 작가가 그린 평범한 사람들까지, 영어 만화에서 서로 다른 이야기의 속도와 그림체를 만날 수 있습니다."
       },
       "listing.popular": {
         "zh-Hans": "热门漫画",
@@ -81,6 +81,27 @@
         "pathPrefix": "",
         "idPrefix": "",
         "targetIdSegment": 4
+      }
+    }
+  },
+  "version": "0.1.1",
+  "localizedDescriptions": {
+    "zh-Hans": "在这个英文漫画站，美国大出版社的披风英雄和独立作者笔下的小人物相邻，一次能读到截然不同的笔触与叙事节奏。",
+    "zh-Hant": "在這個英文漫畫站，美國大出版社的披風英雄和獨立作者筆下的小人物相鄰，一次能讀到截然不同的筆觸與敘事節奏。",
+    "en": "English-language comics put major publishers’ superheroes alongside the small-scale stories of independent creators, with plenty of room to discover a different pace and art style.",
+    "ja": "大手出版社のスーパーヒーローから独立作家が描く身近な人物まで。英語コミックの語り口や絵柄の違いを楽しめます。",
+    "ko": "대형 출판사의 슈퍼히어로부터 독립 작가가 그린 평범한 사람들까지, 영어 만화에서 서로 다른 이야기의 속도와 그림체를 만날 수 있습니다."
+  },
+  "presentation": {
+    "version": 1,
+    "defaultLocale": "en",
+    "texts": {
+      "description": {
+        "zh-Hans": "在这个英文漫画站，美国大出版社的披风英雄和独立作者笔下的小人物相邻，一次能读到截然不同的笔触与叙事节奏。",
+        "zh-Hant": "在這個英文漫畫站，美國大出版社的披風英雄和獨立作者筆下的小人物相鄰，一次能讀到截然不同的筆觸與敘事節奏。",
+        "en": "English-language comics put major publishers’ superheroes alongside the small-scale stories of independent creators, with plenty of room to discover a different pace and art style.",
+        "ja": "大手出版社のスーパーヒーローから独立作家が描く身近な人物まで。英語コミックの語り口や絵柄の違いを楽しめます。",
+        "ko": "대형 출판사의 슈퍼히어로부터 독립 작가가 그린 평범한 사람들까지, 영어 만화에서 서로 다른 이야기의 속도와 그림체를 만날 수 있습니다."
       }
     }
   }

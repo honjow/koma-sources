@@ -6,20 +6,8 @@ fn listings(r: &[u8]) -> Result<Value> {
     Ok(json!({"listings":[listing(r,"catalog","listing.catalog")?]}))
 }
 
-fn filters(r: &[u8]) -> Result<Value> {
-    Ok(search_filters(
-        r,
-        vec![localized_filter(
-            r,
-            "status",
-            "filter.status",
-            &[
-                ("", "filter.all"),
-                ("ongoing", "filter.ongoing"),
-                ("irregular", "filter.irregular"),
-            ],
-        )?],
-    ))
+fn filters(_: &[u8]) -> Result<Value> {
+    Ok(json!({"filters":[],"useSearchForFilters":false}))
 }
 
 fn allowed_image_host(host: &str) -> bool {

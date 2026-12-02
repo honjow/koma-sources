@@ -198,11 +198,11 @@
         "ko": "응답이 너무 커서 전체를 불러올 수 없습니다."
       },
       "source.description": {
-        "zh-Hans": "FTV Hunter 集中收录 FTV Girls 模特写真，包括 Lara 的 Shy First Timer 和 Cecee 的 Kitchen Duty。图集按模特整理，视频条目不收录。",
-        "zh-Hant": "FTV Hunter 集中收錄 FTV Girls 模特兒寫真，包括 Lara 的 Shy First Timer 和 Cecee 的 Kitchen Duty。圖集按模特兒整理，不收錄影片項目。",
-        "en": "FTV Hunter focuses on FTV Girls photo sets, including Lara’s Shy First Timer and Cecee’s Kitchen Duty. Galleries are organized by model; video entries are excluded.",
-        "ja": "FTV HunterはFTV Girlsのモデル写真集を集めたサイトで、LaraのShy First TimerやCeceeのKitchen Dutyを掲載しています。モデル別に写真集を探せ、動画は対象外です。",
-        "ko": "FTV Hunter는 Lara의 Shy First Timer와 Cecee의 Kitchen Duty 등 FTV Girls 모델 화보를 모은 사이트입니다. 모델별로 화보를 찾을 수 있으며 동영상 항목은 제외합니다."
+        "zh-Hans": "美式模特写真在镜头前换着讲故事，初次拍摄的青涩与厨房等日常布景的俏皮形成反差，每套都有自己的小情节。",
+        "zh-Hant": "美式模特兒寫真在鏡頭前換著講故事，初次拍攝的青澀與廚房等日常布景的俏皮形成反差，每套都有自己的小情節。",
+        "en": "FTV Girls photo sets move from tentative first shoots to playful scenes in everyday settings such as a kitchen, capturing different sides of American glamour photography.",
+        "ja": "FTV Girlsの写真には、初撮影の初々しさからキッチンのような身近な場所での遊び心まで、アメリカのグラマー写真のさまざまな表情が見られます。",
+        "ko": "FTV Girls 화보에는 첫 촬영의 어색함과 주방처럼 친숙한 공간에서의 장난스러움이 함께 담겨 있어 미국 글래머 사진의 여러 분위기를 볼 수 있습니다."
       },
       "source.name": {
         "zh-Hans": "FTV Hunter",
@@ -240,12 +240,20 @@
         "ko": "FTV Hunter"
       },
       "description": {
-        "zh-Hans": "FTV Hunter 集中收录 FTV Girls 模特写真，包括 Lara 的 Shy First Timer 和 Cecee 的 Kitchen Duty。图集按模特整理，视频条目不收录。",
-        "zh-Hant": "FTV Hunter 集中收錄 FTV Girls 模特兒寫真，包括 Lara 的 Shy First Timer 和 Cecee 的 Kitchen Duty。圖集按模特兒整理，不收錄影片項目。",
-        "en": "FTV Hunter focuses on FTV Girls photo sets, including Lara’s Shy First Timer and Cecee’s Kitchen Duty. Galleries are organized by model; video entries are excluded.",
-        "ja": "FTV HunterはFTV Girlsのモデル写真集を集めたサイトで、LaraのShy First TimerやCeceeのKitchen Dutyを掲載しています。モデル別に写真集を探せ、動画は対象外です。",
-        "ko": "FTV Hunter는 Lara의 Shy First Timer와 Cecee의 Kitchen Duty 등 FTV Girls 모델 화보를 모은 사이트입니다. 모델별로 화보를 찾을 수 있으며 동영상 항목은 제외합니다."
+        "zh-Hans": "美式模特写真在镜头前换着讲故事，初次拍摄的青涩与厨房等日常布景的俏皮形成反差，每套都有自己的小情节。",
+        "zh-Hant": "美式模特兒寫真在鏡頭前換著講故事，初次拍攝的青澀與廚房等日常布景的俏皮形成反差，每套都有自己的小情節。",
+        "en": "FTV Girls photo sets move from tentative first shoots to playful scenes in everyday settings such as a kitchen, capturing different sides of American glamour photography.",
+        "ja": "FTV Girlsの写真には、初撮影の初々しさからキッチンのような身近な場所での遊び心まで、アメリカのグラマー写真のさまざまな表情が見られます。",
+        "ko": "FTV Girls 화보에는 첫 촬영의 어색함과 주방처럼 친숙한 공간에서의 장난스러움이 함께 담겨 있어 미국 글래머 사진의 여러 분위기를 볼 수 있습니다."
       }
     }
+  },
+  "version": "0.1.1",
+  "localizedDescriptions": {
+    "zh-Hans": "美式模特写真在镜头前换着讲故事，初次拍摄的青涩与厨房等日常布景的俏皮形成反差，每套都有自己的小情节。",
+    "zh-Hant": "美式模特兒寫真在鏡頭前換著講故事，初次拍攝的青澀與廚房等日常布景的俏皮形成反差，每套都有自己的小情節。",
+    "en": "FTV Girls photo sets move from tentative first shoots to playful scenes in everyday settings such as a kitchen, capturing different sides of American glamour photography.",
+    "ja": "FTV Girlsの写真には、初撮影の初々しさからキッチンのような身近な場所での遊び心まで、アメリカのグラマー写真のさまざまな表情が見られます。",
+    "ko": "FTV Girls 화보에는 첫 촬영의 어색함과 주방처럼 친숙한 공간에서의 장난스러움이 함께 담겨 있어 미국 글래머 사진의 여러 분위기를 볼 수 있습니다."
   }
 }

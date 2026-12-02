@@ -1,8 +1,15 @@
 {
+  "localizedDescriptions": {
+    "zh-Hans": "披着二手斗篷的超级英雄打得过外星怪兽，却对小猫毫无招架之力。艾斯纳奖漫画用黑白短篇写出拯救世界之外的日常笑料。",
+    "zh-Hant": "披著二手斗篷的超級英雄打得過外星怪獸，卻對小貓毫無招架之力。艾斯納獎漫畫用黑白短篇寫出拯救世界之外的日常笑料。",
+    "en": "A hero in a secondhand cape can beat alien monsters but melts around kittens. This black-and-white Eisner winner finds humor in the everyday trials of hero life.",
+    "ja": "古着のマントを羽織るヒロインは宇宙怪獣に勝てても子猫には弱い。世界を救う合間の日常を描くアイズナー賞受賞の白黒コミック。",
+    "ko": "중고 망토를 두른 영웅은 외계 괴물도 물리치지만 새끼 고양이에게는 약하다. 영웅의 익살스러운 일상을 다룬 아이스너상 수상 흑백 만화다."
+  },
   "id": "com.superherogirl.en.koma",
   "sourceId": "com.superherogirl.en.koma",
   "name": "The Adventures of Superhero Girl",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "language": "en",
   "homepage": "https://www.adventuresofsuperherogirl.com/archive/",
   "author": "Koma source contributors",
@@ -10,7 +17,7 @@
   "contentRating": "safe",
   "minAppVersion": "1.5.5",
   "icon": "icon.png",
-  "useSearchForFilters": true,
+  "useSearchForFilters": false,
   "requestLimits": [
     {
       "group": "superherogirl-en-site",
@@ -39,11 +46,11 @@
         "ko": "The Adventures of Superhero Girl"
       },
       "description": {
-        "zh-Hans": "Faith Erin Hicks 的黑白超级英雄短篇。女孩一边对付怪物，一边应付房租和日常琐事。收录作者与 Dark Horse 官网档案。",
-        "zh-Hant": "Faith Erin Hicks 的黑白超級英雄短篇。女孩一邊對付怪物，一邊應付房租和日常瑣事。收錄作者與 Dark Horse 官網檔案。",
-        "en": "Faith Erin Hicks’s black-and-white strips follow a young superhero as she juggles monsters, rent and everyday life. The archive is the original web edition.",
-        "ja": "フェイス・エリン・ヒックスのモノクロ短編。少女ヒーローが怪物と戦いながら、家賃や日常のあれこれに奮闘します。オリジナルのウェブ版を収録。",
-        "ko": "페이스 에린 힉스의 흑백 단편 만화. 어린 슈퍼히어로가 괴물과 맞서며 월세와 일상의 문제까지 해결합니다. 원래 공개된 웹 연재분을 담았습니다."
+        "zh-Hans": "披着二手斗篷的超级英雄打得过外星怪兽，却对小猫毫无招架之力。艾斯纳奖漫画用黑白短篇写出拯救世界之外的日常笑料。",
+        "zh-Hant": "披著二手斗篷的超級英雄打得過外星怪獸，卻對小貓毫無招架之力。艾斯納獎漫畫用黑白短篇寫出拯救世界之外的日常笑料。",
+        "en": "A hero in a secondhand cape can beat alien monsters but melts around kittens. This black-and-white Eisner winner finds humor in the everyday trials of hero life.",
+        "ja": "古着のマントを羽織るヒロインは宇宙怪獣に勝てても子猫には弱い。世界を救う合間の日常を描くアイズナー賞受賞の白黒コミック。",
+        "ko": "중고 망토를 두른 영웅은 외계 괴물도 물리치지만 새끼 고양이에게는 약하다. 영웅의 익살스러운 일상을 다룬 아이스너상 수상 흑백 만화다."
       }
     }
   },
@@ -241,11 +248,11 @@
         "ko": "최신순"
       },
       "source.description": {
-        "zh-Hans": "Faith Erin Hicks 的黑白超级英雄短篇。女孩一边对付怪物，一边应付房租和日常琐事。收录作者与 Dark Horse 官网档案。",
-        "zh-Hant": "Faith Erin Hicks 的黑白超級英雄短篇。女孩一邊對付怪物，一邊應付房租和日常瑣事。收錄作者與 Dark Horse 官網檔案。",
-        "en": "Faith Erin Hicks’s black-and-white strips follow a young superhero as she juggles monsters, rent and everyday life. The archive is the original web edition.",
-        "ja": "フェイス・エリン・ヒックスのモノクロ短編。少女ヒーローが怪物と戦いながら、家賃や日常のあれこれに奮闘します。オリジナルのウェブ版を収録。",
-        "ko": "페이스 에린 힉스의 흑백 단편 만화. 어린 슈퍼히어로가 괴물과 맞서며 월세와 일상의 문제까지 해결합니다. 원래 공개된 웹 연재분을 담았습니다."
+        "zh-Hans": "披着二手斗篷的超级英雄打得过外星怪兽，却对小猫毫无招架之力。艾斯纳奖漫画用黑白短篇写出拯救世界之外的日常笑料。",
+        "zh-Hant": "披著二手斗篷的超級英雄打得過外星怪獸，卻對小貓毫無招架之力。艾斯納獎漫畫用黑白短篇寫出拯救世界之外的日常笑料。",
+        "en": "A hero in a secondhand cape can beat alien monsters but melts around kittens. This black-and-white Eisner winner finds humor in the everyday trials of hero life.",
+        "ja": "古着のマントを羽織るヒロインは宇宙怪獣に勝てても子猫には弱い。世界を救う合間の日常を描くアイズナー賞受賞の白黒コミック。",
+        "ko": "중고 망토를 두른 영웅은 외계 괴물도 물리치지만 새끼 고양이에게는 약하다. 영웅의 익살스러운 일상을 다룬 아이스너상 수상 흑백 만화다."
       },
       "status.unknown": {
         "zh-Hans": "未标明",

@@ -2,7 +2,7 @@
   "id": "com.journeyupstream.en.koma",
   "sourceId": "com.journeyupstream.en.koma",
   "name": "Journey Upstream",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "language": "en",
   "homepage": "https://www.journeyupstreamcomic.com/",
   "author": "Koma source contributors",
@@ -10,7 +10,7 @@
   "contentRating": "safe",
   "minAppVersion": "1.5.5",
   "icon": "icon.png",
-  "useSearchForFilters": true,
+  "useSearchForFilters": false,
   "requestLimits": [
     {
       "group": "journeyupstream-en-site",
@@ -39,11 +39,11 @@
         "ko": "Journey Upstream"
       },
       "description": {
-        "zh-Hans": "Minna Sundberg 的彩色冒险漫画。一群性情各异的动物结伴上路，沿途的选择与冲突映照基督教信仰主题。收录作者官网已经公开的连载。",
-        "zh-Hant": "Minna Sundberg 的彩色冒險漫畫。一群性情各異的動物結伴上路，沿途的選擇與衝突映照基督教信仰主題。收錄作者官網已經公開的連載。",
-        "en": "Minna Sundberg’s color adventure follows a mismatched group of animals on a journey that explores Christian faith through their choices and encounters. Read the installments published on the creator’s public site.",
-        "ja": "ミンナ・スンドベリのカラー冒険漫画。性格の異なる動物たちが旅をし、道中での出会いと選択を通じてキリスト教の信仰を描く。作者サイトの公開分を収録。",
-        "ko": "민나 순드베리의 컬러 모험 만화. 성격이 다른 동물들이 함께 여행하며 만남과 선택을 통해 기독교 신앙의 주제를 풀어냅니다. 작가 공식 사이트에 공개된 연재분을 담았습니다."
+        "zh-Hans": "明娜松德贝里的彩色冒险，让一群脾气各异的动物结伴远行。旅途中的相遇与抉择，把基督教信仰里的难题变成故事。",
+        "zh-Hant": "明娜松德貝里的彩色冒險，讓一群脾氣各異的動物結伴遠行。旅途中的相遇與抉擇，把基督教信仰裡的難題變成故事。",
+        "en": "Minna Sundberg sends a mismatched band of animals on a full-color adventure. Their encounters and choices turn hard questions about Christian faith into stories.",
+        "ja": "ミンナ・スンドベリが描くカラー冒険漫画。性格の違う動物たちが旅をし、出会いや選択を通じてキリスト教の信仰をめぐる問いに向き合います。",
+        "ko": "민나 순드베리가 그린 컬러 모험 만화. 성격이 제각각인 동물들이 함께 길을 떠나고, 만남과 선택을 통해 기독교 신앙의 어려운 질문을 이야기로 풀어냅니다."
       }
     }
   },
@@ -241,11 +241,11 @@
         "ko": "최신순"
       },
       "source.description": {
-        "zh-Hans": "Minna Sundberg 的彩色冒险漫画。一群性情各异的动物结伴上路，沿途的选择与冲突映照基督教信仰主题。收录作者官网已经公开的连载。",
-        "zh-Hant": "Minna Sundberg 的彩色冒險漫畫。一群性情各異的動物結伴上路，沿途的選擇與衝突映照基督教信仰主題。收錄作者官網已經公開的連載。",
-        "en": "Minna Sundberg’s color adventure follows a mismatched group of animals on a journey that explores Christian faith through their choices and encounters. Read the installments published on the creator’s public site.",
-        "ja": "ミンナ・スンドベリのカラー冒険漫画。性格の異なる動物たちが旅をし、道中での出会いと選択を通じてキリスト教の信仰を描く。作者サイトの公開分を収録。",
-        "ko": "민나 순드베리의 컬러 모험 만화. 성격이 다른 동물들이 함께 여행하며 만남과 선택을 통해 기독교 신앙의 주제를 풀어냅니다. 작가 공식 사이트에 공개된 연재분을 담았습니다."
+        "zh-Hans": "明娜松德贝里的彩色冒险，让一群脾气各异的动物结伴远行。旅途中的相遇与抉择，把基督教信仰里的难题变成故事。",
+        "zh-Hant": "明娜松德貝里的彩色冒險，讓一群脾氣各異的動物結伴遠行。旅途中的相遇與抉擇，把基督教信仰裡的難題變成故事。",
+        "en": "Minna Sundberg sends a mismatched band of animals on a full-color adventure. Their encounters and choices turn hard questions about Christian faith into stories.",
+        "ja": "ミンナ・スンドベリが描くカラー冒険漫画。性格の違う動物たちが旅をし、出会いや選択を通じてキリスト教の信仰をめぐる問いに向き合います。",
+        "ko": "민나 순드베리가 그린 컬러 모험 만화. 성격이 제각각인 동물들이 함께 길을 떠나고, 만남과 선택을 통해 기독교 신앙의 어려운 질문을 이야기로 풀어냅니다."
       },
       "status.ongoing": {
         "zh-Hans": "连载中",
@@ -278,5 +278,12 @@
       "outputSha256": "2ae83a8b44917541d60204ebb374ca2a30d7ad57dee7147465811672058127f9",
       "processing": "从作者角色页双联图裁取左侧 Alloy 肖像，沿边界去除外部白纸和说明文字，保留画内填色、毛发和原构图。原像素居中放入 432 像素透明方图。"
     }
+  },
+  "localizedDescriptions": {
+    "zh-Hans": "明娜松德贝里的彩色冒险，让一群脾气各异的动物结伴远行。旅途中的相遇与抉择，把基督教信仰里的难题变成故事。",
+    "zh-Hant": "明娜松德貝里的彩色冒險，讓一群脾氣各異的動物結伴遠行。旅途中的相遇與抉擇，把基督教信仰裡的難題變成故事。",
+    "en": "Minna Sundberg sends a mismatched band of animals on a full-color adventure. Their encounters and choices turn hard questions about Christian faith into stories.",
+    "ja": "ミンナ・スンドベリが描くカラー冒険漫画。性格の違う動物たちが旅をし、出会いや選択を通じてキリスト教の信仰をめぐる問いに向き合います。",
+    "ko": "민나 순드베리가 그린 컬러 모험 만화. 성격이 제각각인 동물들이 함께 길을 떠나고, 만남과 선택을 통해 기독교 신앙의 어려운 질문을 이야기로 풀어냅니다."
   }
 }

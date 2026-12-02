@@ -1,14 +1,14 @@
 # Litterbox Comics
 
-Chesca Hause 用猫咪一家描绘养育两个男孩的日常，把夫妻相处、儿童的奇思妙想与动物冷知识画成短篇。这里收录官网公开的主线漫画，保留原版分镜与说明。
+切斯卡豪斯把养育两个男孩的趣事画成猫咪一家的生活，饭桌上的较劲和孩子自成一套的逻辑，几格就能让家长会心一笑。 [原站资料](https://www.litterboxcomics.com/) [原站资料1](https://publishing.andrewsmcmeel.com/book/parenting-is-weird/)
 
-0.1.0 / en / nsfw=false / safe / minAppVersion=1.5.5。
+0.1.1 / en / nsfw=false / safe / minAppVersion=1.5.5。
 
 ## 移植前的源码对照
 
 固定 Keiyoushi `8d597e1bdbb0d9d961d941128703eaeb4bc8d1e3` 完整非截断源码树（evidence/upstream）。未见本站专属扩展；对照Hiveworks.kt/Filters.kt的目录→单页HTML→图片及可读范围分支，不冒认整个聚合源Mihon ID，不编造identity.mihon。实际请求以本站第一方页面/API为准。
 
-宿主输入经source_protocol::request严格解析，分页消费args.page.cursor，筛选消费args.filters，设置仅从settings读取，不导入get_setting。无词筛选由source_filter_search_without_query_v1协商，scope=search且listings supportsFilters=false；列表不受默认搜索筛选影响。空items统一next=None；封面/作者/标签缺失不让整页失败，cover退回kind:none。新章导出使用SDKtyped chapter macro及GroupedChapters，position取实际目录索引，不猜编号/日期。
+宿主输入经source_protocol::request严格解析，分页消费args.page.cursor，筛选消费args.filters，设置仅从settings读取，不导入get_setting。筛选项 scope=search，get_filters 返回 useSearchForFilters=false；栏目 supportsFilters=false，按原路由浏览。空items统一next=None；封面/作者/标签缺失不让整页失败，cover退回kind:none。新章导出使用SDKtyped chapter macro及GroupedChapters，position取实际目录索引，不猜编号/日期。
 
 | 行为 | 第一方/参考契约 | Koma入口/源内消费 |
 | --- | --- | --- |

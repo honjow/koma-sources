@@ -35,7 +35,7 @@ const CHAPTER_BYTES: usize = 440 * 1024;
 const CHAPTER_COUNT: usize = 1000;
 const ARCHIVE_BATCH: usize = 1500;
 const LIST_SIZE: usize = 10;
-const DESCRIPTION: &str = "Zach Weinersmith’s English comic turns science, philosophy and daily life into jokes. Some strips have an extra panel behind a red button.";
+const DESCRIPTION: &str = "Zach Weinersmith turns physics, philosophy and everyday awkwardness into absurd strips, sometimes topped off with a red-button gag on his site.";
 const SOURCE_INFO: SourceInfo = SourceInfo {
     id: "com.smbc.en.koma",
     name: TITLE,
@@ -518,7 +518,8 @@ fn localized(request: &[u8], settings: bool) -> Result<Value> {
     }
     Ok(
         json!({"listings":[{"id":"popular","name":label("listing.popular","SMBC comics")?,
-        "supportsPaging":Organization::from_settings(&input) != Organization::Single}]}),
+        "supportsPaging":Organization::from_settings(&input) != Organization::Single,
+        "supportsFilters":false}]}),
     )
 }
 
@@ -554,7 +555,10 @@ fn run_get_image_request(request: &[u8]) -> u32 {
     port::write_result("get_image_request", result)
 }
 fn run_get_filters(_: &[u8]) -> u32 {
-    port::write_result("get_filters", Ok(json!({"filters":[]})))
+    port::write_result(
+        "get_filters",
+        Ok(json!({"filters":[],"useSearchForFilters":false})),
+    )
 }
 fn run_get_home(_: &[u8]) -> u32 {
     write_error("get_home", "unsupported", "home unsupported")

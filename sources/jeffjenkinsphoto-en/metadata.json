@@ -4,12 +4,12 @@
   "homepage": "https://www.jeffjenkinsphotography.com/#/portfolio",
   "language": "en",
   "author": "Koma source contributors",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "nsfw": false,
   "contentRating": "suggestive",
   "minAppVersion": "1.5.5",
   "icon": "icon.png",
-  "useSearchForFilters": true,
+  "useSearchForFilters": false,
   "requestLimits": [
     {
       "group": "public-jeffjenkinsphoto-en",
@@ -221,11 +221,11 @@
         "ko": "Jeff Jenkins 코스프레 사진"
       },
       "source.description": {
-        "zh-Hans": "摄影师 Jeff Jenkins 的公开 Cosplay 作品集，按原作整理 DC Comics、Elden Ring、Fallout 等角色的棚拍与外景人像。",
-        "zh-Hant": "攝影師 Jeff Jenkins 的公開 Cosplay 作品集，依原作整理 DC Comics、Elden Ring、Fallout 等角色的棚拍與外景人像。",
-        "en": "Jeff Jenkins’s public cosplay portfolio, with studio and location portraits from DC Comics, Elden Ring, Fallout and more, grouped by the original series.",
-        "ja": "Jeff Jenkins の公開コスプレ写真集。DC Comics、Elden Ring、Fallout などのスタジオ・ロケ写真を原作別に収録。",
-        "ko": "Jeff Jenkins의 공개 코스프레 사진집입니다. DC Comics, Elden Ring, Fallout 등의 스튜디오·야외 촬영 사진을 원작별로 정리했습니다."
+        "zh-Hans": "杰夫詹金斯把游戏里的盔甲与道具拍进现实，用棚拍和外景的光线塑造人物，从法环的骑士到辐射废土都有自己的气氛。",
+        "zh-Hant": "傑夫詹金斯把遊戲裡的盔甲與道具拍進現實，用棚拍和外景的光線塑造人物，從法環的騎士到異塵餘生的廢土都有自己的氣氛。",
+        "en": "Jeff Jenkins brings game armor and props into the real world, using studio and location lighting to give Elden Ring knights and Fallout wastelanders their own atmosphere.",
+        "ja": "ジェフ・ジェンキンスがゲームの鎧や小道具を現実の光で撮影。スタジオと屋外を使い分け、エルデンリングの騎士やFalloutの荒野に独自の空気を与えます。",
+        "ko": "제프 젠킨스는 게임 속 갑옷과 소품을 현실로 옮깁니다. 스튜디오와 야외의 빛을 활용해 엘든 링의 기사와 폴아웃의 황무지에 각기 다른 분위기를 더합니다."
       }
     }
   },
@@ -235,5 +235,25 @@
     "en": "Jeff Jenkins Photography",
     "ja": "Jeff Jenkins コスプレ写真",
     "ko": "Jeff Jenkins 코스프레 사진"
+  },
+  "localizedDescriptions": {
+    "zh-Hans": "杰夫詹金斯把游戏里的盔甲与道具拍进现实，用棚拍和外景的光线塑造人物，从法环的骑士到辐射废土都有自己的气氛。",
+    "zh-Hant": "傑夫詹金斯把遊戲裡的盔甲與道具拍進現實，用棚拍和外景的光線塑造人物，從法環的騎士到異塵餘生的廢土都有自己的氣氛。",
+    "en": "Jeff Jenkins brings game armor and props into the real world, using studio and location lighting to give Elden Ring knights and Fallout wastelanders their own atmosphere.",
+    "ja": "ジェフ・ジェンキンスがゲームの鎧や小道具を現実の光で撮影。スタジオと屋外を使い分け、エルデンリングの騎士やFalloutの荒野に独自の空気を与えます。",
+    "ko": "제프 젠킨스는 게임 속 갑옷과 소품을 현실로 옮깁니다. 스튜디오와 야외의 빛을 활용해 엘든 링의 기사와 폴아웃의 황무지에 각기 다른 분위기를 더합니다."
+  },
+  "presentation": {
+    "version": 1,
+    "defaultLocale": "en",
+    "texts": {
+      "description": {
+        "zh-Hans": "杰夫詹金斯把游戏里的盔甲与道具拍进现实，用棚拍和外景的光线塑造人物，从法环的骑士到辐射废土都有自己的气氛。",
+        "zh-Hant": "傑夫詹金斯把遊戲裡的盔甲與道具拍進現實，用棚拍和外景的光線塑造人物，從法環的騎士到異塵餘生的廢土都有自己的氣氛。",
+        "en": "Jeff Jenkins brings game armor and props into the real world, using studio and location lighting to give Elden Ring knights and Fallout wastelanders their own atmosphere.",
+        "ja": "ジェフ・ジェンキンスがゲームの鎧や小道具を現実の光で撮影。スタジオと屋外を使い分け、エルデンリングの騎士やFalloutの荒野に独自の空気を与えます。",
+        "ko": "제프 젠킨스는 게임 속 갑옷과 소품을 현실로 옮깁니다. 스튜디오와 야외의 빛을 활용해 엘든 링의 기사와 폴아웃의 황무지에 각기 다른 분위기를 더합니다."
+      }
+    }
   }
 }

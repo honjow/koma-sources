@@ -4,12 +4,12 @@
   "homepage": "https://www.pixelatedimages.com/gallery/dragon-con",
   "language": "en",
   "author": "Koma source contributors",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "nsfw": false,
   "contentRating": "suggestive",
   "minAppVersion": "1.5.5",
   "icon": "icon.png",
-  "useSearchForFilters": true,
+  "useSearchForFilters": false,
   "requestLimits": [
     {
       "group": "pixelatedimages-en-public",
@@ -201,11 +201,11 @@
         "ko": "PixelatedImages"
       },
       "source.description": {
-        "zh-Hans": "PixelatedImages 的 Dragon Con 漫展摄影档案，按年份和活动日收录 Cosplay 及现场活动照片。",
-        "zh-Hant": "PixelatedImages 的 Dragon Con 漫展攝影檔案，按年份和活動日收錄 Cosplay 及現場照片。",
-        "en": "PixelatedImages’ Dragon Con photography archive, with cosplay and convention photos organized by year and day.",
-        "ja": "PixelatedImages の Dragon Con 写真アーカイブ。年と日付別にコスプレや会場の写真を収録。",
-        "ko": "PixelatedImages의 Dragon Con 사진 아카이브. 연도와 행사 일자별 코스프레 및 현장 사진을 수록합니다."
+        "zh-Hans": "亚特兰大龙之漫展的多年摄影记录，镜头在场内的角色合影和音乐会之间穿梭，留住同一场盛会不同日子的面貌。",
+        "zh-Hant": "亞特蘭大龍之漫展的多年攝影紀錄，鏡頭在場內的角色合照和音樂會之間穿梭，留住同一場盛會不同日子的面貌。",
+        "en": "Years of Dragon Con photography in Atlanta move between cosplay portraits and live concerts, capturing how the same convention looks on different days.",
+        "ja": "アトランタのDragon Conを長年追った写真集。会場のコスプレ写真からライブのステージまで、同じイベントでも日ごとに違う表情を残しています。",
+        "ko": "애틀랜타 드래곤콘을 여러 해에 걸쳐 담았습니다. 행사장 코스프레 사진과 라이브 공연을 오가며 같은 축제의 날마다 다른 모습을 기록했습니다."
       },
       "source.author": {
         "zh-Hans": "Koma source contributors",
@@ -213,6 +213,26 @@
         "en": "Koma source contributors",
         "ja": "Koma source contributors",
         "ko": "Koma source contributors"
+      }
+    }
+  },
+  "localizedDescriptions": {
+    "zh-Hans": "亚特兰大龙之漫展的多年摄影记录，镜头在场内的角色合影和音乐会之间穿梭，留住同一场盛会不同日子的面貌。",
+    "zh-Hant": "亞特蘭大龍之漫展的多年攝影紀錄，鏡頭在場內的角色合照和音樂會之間穿梭，留住同一場盛會不同日子的面貌。",
+    "en": "Years of Dragon Con photography in Atlanta move between cosplay portraits and live concerts, capturing how the same convention looks on different days.",
+    "ja": "アトランタのDragon Conを長年追った写真集。会場のコスプレ写真からライブのステージまで、同じイベントでも日ごとに違う表情を残しています。",
+    "ko": "애틀랜타 드래곤콘을 여러 해에 걸쳐 담았습니다. 행사장 코스프레 사진과 라이브 공연을 오가며 같은 축제의 날마다 다른 모습을 기록했습니다."
+  },
+  "presentation": {
+    "version": 1,
+    "defaultLocale": "en",
+    "texts": {
+      "description": {
+        "zh-Hans": "亚特兰大龙之漫展的多年摄影记录，镜头在场内的角色合影和音乐会之间穿梭，留住同一场盛会不同日子的面貌。",
+        "zh-Hant": "亞特蘭大龍之漫展的多年攝影紀錄，鏡頭在場內的角色合照和音樂會之間穿梭，留住同一場盛會不同日子的面貌。",
+        "en": "Years of Dragon Con photography in Atlanta move between cosplay portraits and live concerts, capturing how the same convention looks on different days.",
+        "ja": "アトランタのDragon Conを長年追った写真集。会場のコスプレ写真からライブのステージまで、同じイベントでも日ごとに違う表情を残しています。",
+        "ko": "애틀랜타 드래곤콘을 여러 해에 걸쳐 담았습니다. 행사장 코스프레 사진과 라이브 공연을 오가며 같은 축제의 날마다 다른 모습을 기록했습니다."
       }
     }
   }

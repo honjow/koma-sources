@@ -1,4 +1,12 @@
 {
+  "version": "0.1.1",
+  "localizedDescriptions": {
+    "zh-Hans": "独立作者在这里经营德语网漫小站，既有怪物伙伴踏上旅途的同人连载，也有公路冒险等独立漫画的德语译本。",
+    "zh-Hant": "獨立作者在這裡經營德語網漫小站，既有怪物夥伴踏上旅途的同人連載，也有公路冒險等獨立漫畫的德語譯本。",
+    "en": "Independent creators run their own German-language comic sites, with fan serials about monster companions and German editions of indie road adventures.",
+    "ja": "作家が運営するドイツ語のウェブ漫画が集まります。モンスターの仲間たちが旅するファン漫画や、ロードアドベンチャーのドイツ語版が読めます。",
+    "ko": "독립 창작자들이 운영하는 독일어 웹코믹 공간입니다. 몬스터 친구들이 여행을 떠나는 팬 연재와 길 위의 모험을 그린 인디 만화의 독일어판을 만날 수 있습니다."
+  },
   "icon": "icon.png",
   "localizedNames": {
     "zh-Hans": "Comic Fury（德语）",
@@ -13,11 +21,11 @@
     "defaultLocale": "en",
     "messages": {
       "source.description": {
-        "zh-Hans": "Comic Fury 上由创作者发布的德语网漫，包括《[DE] Pokemon Mystery Dungeon: Clockwork Journeys》。部分作品保留作者随原图发布的逐话附言。",
-        "zh-Hant": "Comic Fury 上由創作者發表的德語網路漫畫，包括《[DE] Pokemon Mystery Dungeon: Clockwork Journeys》。部分作品保留作者隨原圖發表的逐話附言。",
-        "en": "German webcomics published by creators on Comic Fury, including [DE] Pokemon Mystery Dungeon: Clockwork Journeys. Some comics include notes posted by their authors alongside the originals.",
-        "ja": "Comic Fury で作者が公開するドイツ語のウェブ漫画を収録。『[DE] Pokemon Mystery Dungeon: Clockwork Journeys』などの作品があり、一部には作者による各話の補足が付いています。",
-        "ko": "Comic Fury에서 창작자가 공개하는 독일어 웹코믹으로, [DE] Pokemon Mystery Dungeon: Clockwork Journeys 등의 작품을 만날 수 있습니다. 일부 작품에는 회차별 작가의 말이 있습니다."
+        "zh-Hans": "独立作者在这里经营德语网漫小站，既有怪物伙伴踏上旅途的同人连载，也有公路冒险等独立漫画的德语译本。",
+        "zh-Hant": "獨立作者在這裡經營德語網漫小站，既有怪物夥伴踏上旅途的同人連載，也有公路冒險等獨立漫畫的德語譯本。",
+        "en": "Independent creators run their own German-language comic sites, with fan serials about monster companions and German editions of indie road adventures.",
+        "ja": "作家が運営するドイツ語のウェブ漫画が集まります。モンスターの仲間たちが旅するファン漫画や、ロードアドベンチャーのドイツ語版が読めます。",
+        "ko": "독립 창작자들이 운영하는 독일어 웹코믹 공간입니다. 몬스터 친구들이 여행을 떠나는 팬 연재와 길 위의 모험을 그린 인디 만화의 독일어판을 만날 수 있습니다."
       },
       "listing.popular": {
         "zh-Hans": "热门",
@@ -358,11 +366,11 @@
         "ko": "Comic Fury (독일어)"
       },
       "description": {
-        "zh-Hans": "Comic Fury 上由创作者发布的德语网漫，包括《[DE] Pokemon Mystery Dungeon: Clockwork Journeys》。部分作品保留作者随原图发布的逐话附言。",
-        "zh-Hant": "Comic Fury 上由創作者發表的德語網路漫畫，包括《[DE] Pokemon Mystery Dungeon: Clockwork Journeys》。部分作品保留作者隨原圖發表的逐話附言。",
-        "en": "German webcomics published by creators on Comic Fury, including [DE] Pokemon Mystery Dungeon: Clockwork Journeys. Some comics include notes posted by their authors alongside the originals.",
-        "ja": "Comic Fury で作者が公開するドイツ語のウェブ漫画を収録。『[DE] Pokemon Mystery Dungeon: Clockwork Journeys』などの作品があり、一部には作者による各話の補足が付いています。",
-        "ko": "Comic Fury에서 창작자가 공개하는 독일어 웹코믹으로, [DE] Pokemon Mystery Dungeon: Clockwork Journeys 등의 작품을 만날 수 있습니다. 일부 작품에는 회차별 작가의 말이 있습니다."
+        "zh-Hans": "独立作者在这里经营德语网漫小站，既有怪物伙伴踏上旅途的同人连载，也有公路冒险等独立漫画的德语译本。",
+        "zh-Hant": "獨立作者在這裡經營德語網漫小站，既有怪物夥伴踏上旅途的同人連載，也有公路冒險等獨立漫畫的德語譯本。",
+        "en": "Independent creators run their own German-language comic sites, with fan serials about monster companions and German editions of indie road adventures.",
+        "ja": "作家が運営するドイツ語のウェブ漫画が集まります。モンスターの仲間たちが旅するファン漫画や、ロードアドベンチャーのドイツ語版が読めます。",
+        "ko": "독립 창작자들이 운영하는 독일어 웹코믹 공간입니다. 몬스터 친구들이 여행을 떠나는 팬 연재와 길 위의 모험을 그린 인디 만화의 독일어판을 만날 수 있습니다."
       }
     }
   }

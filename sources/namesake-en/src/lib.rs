@@ -8,7 +8,7 @@ const CLIENT: &str = "Koma-Source-namesake/0.1.0";
 const HAS_SETTINGS: bool = true;
 const HAS_FILTERS: bool = false;
 const ORDER_KEY: &str = "chapterOrder_namesake";
-const DESCRIPTION: &str = "Isabelle Melançon and Megan Lavey-Heaton’s Namesake follows sisters Emma and Elaine through fairy-tale worlds. This edition preserves the creator site’s reading order, including the main story and public extras, excluding store and Patreon exclusives.";
+const DESCRIPTION: &str = "Emma lands in Oz and is mistaken for the next Dorothy, while her sister can make stories come true. Together they cross fairy-tale worlds to rewrite the ending laid out for them.";
 const METADATA: &[u8] = include_bytes!("../metadata.json");
 const SOURCE_INFO: SourceInfo = SourceInfo {
     id: ID,

@@ -1,14 +1,34 @@
 {
+  "presentation": {
+    "version": 1,
+    "defaultLocale": "en",
+    "texts": {
+      "description": {
+        "zh-Hans": "从中西部动漫展的盛装扮演到综合漫展的会场合影，镜头追着北美粉丝聚会的热闹，给人翻看现场纪念册的感觉。",
+        "zh-Hant": "從中西部動漫展的盛裝扮演到綜合漫展的會場合影，鏡頭追著北美粉絲聚會的熱鬧，給人翻看現場紀念冊的感覺。",
+        "en": "From Anime Midwest costumes to group photos at multi-fandom conventions, these snapshots feel like a scrapbook of North American fan gatherings.",
+        "ja": "Anime Midwestの華やかなコスプレからジャンル横断の大会での集合写真まで。北米ファンイベントの熱気が伝わる記念アルバムのような写真集。",
+        "ko": "애니메 미드웨스트의 화려한 코스프레부터 여러 팬덤이 모인 행사의 단체 사진까지, 북미 팬 행사의 열기를 담은 기념 앨범 같다."
+      }
+    }
+  },
+  "localizedDescriptions": {
+    "zh-Hans": "从中西部动漫展的盛装扮演到综合漫展的会场合影，镜头追着北美粉丝聚会的热闹，给人翻看现场纪念册的感觉。",
+    "zh-Hant": "從中西部動漫展的盛裝扮演到綜合漫展的會場合影，鏡頭追著北美粉絲聚會的熱鬧，給人翻看現場紀念冊的感覺。",
+    "en": "From Anime Midwest costumes to group photos at multi-fandom conventions, these snapshots feel like a scrapbook of North American fan gatherings.",
+    "ja": "Anime Midwestの華やかなコスプレからジャンル横断の大会での集合写真まで。北米ファンイベントの熱気が伝わる記念アルバムのような写真集。",
+    "ko": "애니메 미드웨스트의 화려한 코스프레부터 여러 팬덤이 모인 행사의 단체 사진까지, 북미 팬 행사의 열기를 담은 기념 앨범 같다."
+  },
   "id": "com.upcomingconsphotos.en.koma",
   "name": "UpcomingCons Convention Photos",
   "language": "en",
   "homepage": "https://upcomingcons.com/all-pictures",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "author": "Koma source contributors",
   "contentRating": "suggestive",
   "nsfw": false,
   "minAppVersion": "1.5.5",
-  "useSearchForFilters": true,
+  "useSearchForFilters": false,
   "icon": "icon.png",
   "localization": {
     "version": 1,
@@ -162,11 +182,11 @@
         "ko": "UpcomingCons 행사 사진"
       },
       "source.description": {
-        "zh-Hans": "UpcomingCons 公开展会图集，收录 Anime Midwest、Meta Con 等活动的现场照片。",
-        "zh-Hant": "UpcomingCons 公開展會圖集，收錄 Anime Midwest、Meta Con 等活動的現場照片。",
-        "en": "Public event photography from Anime Midwest, Meta Con, and other convention albums listed on UpcomingCons.",
-        "ja": "UpcomingCons のイベント写真。Anime Midwest や Meta Con などの会場の様子を収録。",
-        "ko": "Anime Midwest와 Meta Con 등 UpcomingCons에 공개된 행사 사진입니다."
+        "zh-Hans": "从中西部动漫展的盛装扮演到综合漫展的会场合影，镜头追着北美粉丝聚会的热闹，给人翻看现场纪念册的感觉。",
+        "zh-Hant": "從中西部動漫展的盛裝扮演到綜合漫展的會場合影，鏡頭追著北美粉絲聚會的熱鬧，給人翻看現場紀念冊的感覺。",
+        "en": "From Anime Midwest costumes to group photos at multi-fandom conventions, these snapshots feel like a scrapbook of North American fan gatherings.",
+        "ja": "Anime Midwestの華やかなコスプレからジャンル横断の大会での集合写真まで。北米ファンイベントの熱気が伝わる記念アルバムのような写真集。",
+        "ko": "애니메 미드웨스트의 화려한 코스프레부터 여러 팬덤이 모인 행사의 단체 사진까지, 북미 팬 행사의 열기를 담은 기념 앨범 같다."
       },
       "source.author": {
         "zh-Hans": "Koma source contributors",

@@ -4,12 +4,12 @@
   "homepage": "https://www.ichigokitty.com/gallery.html",
   "language": "en",
   "author": "Koma source contributors",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "nsfw": false,
   "contentRating": "suggestive",
   "minAppVersion": "1.5.5",
   "icon": "icon.png",
-  "useSearchForFilters": true,
+  "useSearchForFilters": false,
   "requestLimits": [
     {
       "group": "ichigokitty-en-public",
@@ -165,11 +165,11 @@
         "ko": "공개 접근이 허용되지 않은 콘텐츠입니다."
       },
       "source.description": {
-        "zh-Hans": "Ichigokitty 官网的角色扮演摄影档案，涵盖《新世纪福音战士》的葛城美里与《偶像大师》等多套服装和拍摄主题。",
-        "zh-Hant": "Ichigokitty 官網的角色扮演攝影檔案，涵蓋《新世紀福音戰士》的葛城美里與《偶像大師》等不同服裝和拍攝主題。",
-        "en": "Ichigokitty’s personal cosplay photography archive includes multiple costumes and shoots from Evangelion and The iDOLM@STER.",
-        "ja": "Ichigokitty の公開コスプレ写真。『エヴァンゲリオン』の葛城ミサトや『アイドルマスター』の衣装別撮影を収録。",
-        "ko": "Ichigokitty의 코스프레 사진입니다. 에반게리온의 카츠라기 미사토와 아이돌마스터의 여러 의상을 담았습니다."
+        "zh-Hans": "同一位角色扮演者在镜头前变换造型，从福音战士的鲜明配色到偶像大师的舞台服，能看出演绎不同角色的巧思。",
+        "zh-Hant": "同一位角色扮演者在鏡頭前變換造型，從福音戰士的鮮明配色到偶像大師的舞臺服，能看出演繹不同角色的巧思。",
+        "en": "Ichigokitty transforms in front of the camera, from Evangelion’s bold colors to the stage costumes of The Idolmaster, with a different approach to each character.",
+        "ja": "いちごキティがカメラの前でさまざまなキャラクターに変身。エヴァンゲリオンの鮮やかな配色やアイドルマスターのステージ衣装に、役ごとの工夫が見えます。",
+        "ko": "이치고키티가 카메라 앞에서 에반게리온의 선명한 색감부터 아이돌마스터의 무대 의상까지 소화하며, 캐릭터마다 다른 해석을 보여 줍니다."
       },
       "source.name": {
         "zh-Hans": "Ichigokitty Cosplay",
@@ -221,5 +221,25 @@
     "en": "Ichigokitty Cosplay",
     "ja": "Ichigokitty Cosplay",
     "ko": "Ichigokitty Cosplay"
+  },
+  "localizedDescriptions": {
+    "zh-Hans": "同一位角色扮演者在镜头前变换造型，从福音战士的鲜明配色到偶像大师的舞台服，能看出演绎不同角色的巧思。",
+    "zh-Hant": "同一位角色扮演者在鏡頭前變換造型，從福音戰士的鮮明配色到偶像大師的舞臺服，能看出演繹不同角色的巧思。",
+    "en": "Ichigokitty transforms in front of the camera, from Evangelion’s bold colors to the stage costumes of The Idolmaster, with a different approach to each character.",
+    "ja": "いちごキティがカメラの前でさまざまなキャラクターに変身。エヴァンゲリオンの鮮やかな配色やアイドルマスターのステージ衣装に、役ごとの工夫が見えます。",
+    "ko": "이치고키티가 카메라 앞에서 에반게리온의 선명한 색감부터 아이돌마스터의 무대 의상까지 소화하며, 캐릭터마다 다른 해석을 보여 줍니다."
+  },
+  "presentation": {
+    "version": 1,
+    "defaultLocale": "en",
+    "texts": {
+      "description": {
+        "zh-Hans": "同一位角色扮演者在镜头前变换造型，从福音战士的鲜明配色到偶像大师的舞台服，能看出演绎不同角色的巧思。",
+        "zh-Hant": "同一位角色扮演者在鏡頭前變換造型，從福音戰士的鮮明配色到偶像大師的舞臺服，能看出演繹不同角色的巧思。",
+        "en": "Ichigokitty transforms in front of the camera, from Evangelion’s bold colors to the stage costumes of The Idolmaster, with a different approach to each character.",
+        "ja": "いちごキティがカメラの前でさまざまなキャラクターに変身。エヴァンゲリオンの鮮やかな配色やアイドルマスターのステージ衣装に、役ごとの工夫が見えます。",
+        "ko": "이치고키티가 카메라 앞에서 에반게리온의 선명한 색감부터 아이돌마스터의 무대 의상까지 소화하며, 캐릭터마다 다른 해석을 보여 줍니다."
+      }
+    }
   }
 }

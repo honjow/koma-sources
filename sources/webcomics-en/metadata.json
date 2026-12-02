@@ -1,9 +1,17 @@
 {
+  "localizedDescriptions": {
+    "zh-Hans": "同一英文漫画平台汇聚中韩日等地的网络漫画，让不同地区的画风在彩色长条里相遇，纵向分镜带出连载的动作和笑点。",
+    "zh-Hant": "同一英文漫畫平台匯聚中韓日等地的網路漫畫，讓不同地區的畫風在彩色長條裡相遇，縱向分鏡帶出連載的動作和笑點。",
+    "en": "Manhua, manhwa and manga meet on one English-language platform. Full-color vertical layouts give each serial its own rhythm for action and comedy.",
+    "ja": "中国・韓国・日本などのウェブ漫画が英語のプラットフォームに集う。縦に広がるカラー画面が、アクションとギャグの間合いを生かす。",
+    "ko": "중국과 한국, 일본 등의 웹만화를 한 영어 플랫폼에서 만난다. 컬러 세로 연출이 작품마다 다른 액션과 코미디의 리듬을 살린다."
+  },
+  "version": "0.1.1",
   "icon": "icon.png",
   "nsfw": false,
   "contentRating": "safe",
   "minAppVersion": "1.5.5",
-  "useSearchForFilters": true,
+  "useSearchForFilters": false,
   "homepage": "https://www.webcomicsapp.com/en/",
   "localizedNames": {
     "zh-Hans": "WebComics（英语精选）",
@@ -339,11 +347,11 @@
         "ko": "일요일"
       },
       "source.description": {
-        "zh-Hans": "WebComics 的英语动作、奇幻、喜剧与科幻漫画精选，包含《God-Tier Assassin: I Am the Shadow》。只读取原站公开图像章节，不包含小说、明确成人题材或付费解锁内容。",
-        "zh-Hant": "WebComics 的英語動作、奇幻、喜劇與科幻漫畫精選，包含《God-Tier Assassin: I Am the Shadow》。僅讀取原站公開圖像章節，不含小說、明確成人題材與付費解鎖內容。",
-        "en": "An English WebComics selection of action, fantasy, comedy and science-fiction comics, including God-Tier Assassin: I Am the Shadow. This edition reads public image chapters and excludes prose novels, explicit adult genres and paid unlocks.",
-        "ja": "『God-Tier Assassin: I Am the Shadow』など、WebComicsの英語アクション、ファンタジー、コメディ、SF漫画を収録。公開画像エピソードが対象で、小説、明示的な成人向けジャンル、有料解錠は含みません。",
-        "ko": "God-Tier Assassin: I Am the Shadow 등 WebComics의 영어 액션, 판타지, 코미디, SF 만화를 엄선했습니다. 공개 이미지 회차만 제공하며 소설, 명시적인 성인 장르, 유료 잠금 해제는 제외합니다."
+        "zh-Hans": "同一英文漫画平台汇聚中韩日等地的网络漫画，让不同地区的画风在彩色长条里相遇，纵向分镜带出连载的动作和笑点。",
+        "zh-Hant": "同一英文漫畫平台匯聚中韓日等地的網路漫畫，讓不同地區的畫風在彩色長條裡相遇，縱向分鏡帶出連載的動作和笑點。",
+        "en": "Manhua, manhwa and manga meet on one English-language platform. Full-color vertical layouts give each serial its own rhythm for action and comedy.",
+        "ja": "中国・韓国・日本などのウェブ漫画が英語のプラットフォームに集う。縦に広がるカラー画面が、アクションとギャグの間合いを生かす。",
+        "ko": "중국과 한국, 일본 등의 웹만화를 한 영어 플랫폼에서 만난다. 컬러 세로 연출이 작품마다 다른 액션과 코미디의 리듬을 살린다."
       },
       "chapter.limited": {
         "zh-Hans": "[访客范围外]",
@@ -393,11 +401,11 @@
         "ko": "WebComics (영어 엄선작)"
       },
       "description": {
-        "zh-Hans": "WebComics 的英语动作、奇幻、喜剧与科幻漫画精选，包含《God-Tier Assassin: I Am the Shadow》。只读取原站公开图像章节，不包含小说、明确成人题材或付费解锁内容。",
-        "zh-Hant": "WebComics 的英語動作、奇幻、喜劇與科幻漫畫精選，包含《God-Tier Assassin: I Am the Shadow》。僅讀取原站公開圖像章節，不含小說、明確成人題材與付費解鎖內容。",
-        "en": "An English WebComics selection of action, fantasy, comedy and science-fiction comics, including God-Tier Assassin: I Am the Shadow. This edition reads public image chapters and excludes prose novels, explicit adult genres and paid unlocks.",
-        "ja": "『God-Tier Assassin: I Am the Shadow』など、WebComicsの英語アクション、ファンタジー、コメディ、SF漫画を収録。公開画像エピソードが対象で、小説、明示的な成人向けジャンル、有料解錠は含みません。",
-        "ko": "God-Tier Assassin: I Am the Shadow 등 WebComics의 영어 액션, 판타지, 코미디, SF 만화를 엄선했습니다. 공개 이미지 회차만 제공하며 소설, 명시적인 성인 장르, 유료 잠금 해제는 제외합니다."
+        "zh-Hans": "同一英文漫画平台汇聚中韩日等地的网络漫画，让不同地区的画风在彩色长条里相遇，纵向分镜带出连载的动作和笑点。",
+        "zh-Hant": "同一英文漫畫平台匯聚中韓日等地的網路漫畫，讓不同地區的畫風在彩色長條裡相遇，縱向分鏡帶出連載的動作和笑點。",
+        "en": "Manhua, manhwa and manga meet on one English-language platform. Full-color vertical layouts give each serial its own rhythm for action and comedy.",
+        "ja": "中国・韓国・日本などのウェブ漫画が英語のプラットフォームに集う。縦に広がるカラー画面が、アクションとギャグの間合いを生かす。",
+        "ko": "중국과 한국, 일본 등의 웹만화를 한 영어 플랫폼에서 만난다. 컬러 세로 연출이 작품마다 다른 액션과 코미디의 리듬을 살린다."
       }
     }
   },

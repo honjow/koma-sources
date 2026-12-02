@@ -1,5 +1,12 @@
 {
-  "version": "0.1.0",
+  "localizedDescriptions": {
+    "zh-Hans": "日本角色扮演杂志的活动摄影专题，从名古屋等地的展会现场拍到角色肖像，近看妆发、服装和手作道具的细节。",
+    "zh-Hant": "日本角色扮演雜誌的活動攝影專題，從名古屋等地的展會現場拍到角色肖像，近看妝髮、服裝和手作道具的細節。",
+    "en": "Japan’s COSPLAY MODE magazine photographs character portraits at events in Nagoya and beyond, taking a close look at makeup, wigs, costumes and handmade props.",
+    "ja": "コスプレ専門誌『COSPLAY MODE』のイベントスナップ。名古屋などの会場で撮影したポートレートを通して、メイクやウィッグ、衣装、自作小道具の細部まで見られます。",
+    "ko": "일본 코스프레 잡지 COSPLAY MODE의 행사 화보입니다. 나고야 등지의 현장에서 촬영한 캐릭터 사진으로 메이크업, 가발, 의상, 수제 소품의 디테일을 살펴볼 수 있습니다."
+  },
+  "version": "0.1.1",
   "author": "Koma source contributors",
   "nsfw": false,
   "contentRating": "suggestive",
@@ -200,11 +207,11 @@
         "ko": "최신순"
       },
       "source.description": {
-        "zh-Hans": "日本 Cosplay 杂志的活动摄影栏目，收录名古屋 いにフェス 等现场的人物照片与造型特写。",
-        "zh-Hant": "日本 Cosplay 雜誌的活動攝影欄目，收錄名古屋 いにフェス 等現場的人物照片與造型特寫。",
-        "en": "Event photography from the Japanese magazine COSPLAY MODE, with costume portraits and close-ups from gatherings including Nagoya’s Inifes.",
-        "ja": "コスプレ情報誌「COSPLAY MODE」のイベントスナップ。名古屋のいにフェスなどで撮影された衣装やメイクの写真を収録。",
-        "ko": "일본 코스프레 잡지 COSPLAY MODE의 행사 사진입니다. 나고야 이니페스 등의 의상과 메이크업을 가까이에서 볼 수 있습니다."
+        "zh-Hans": "日本角色扮演杂志的活动摄影专题，从名古屋等地的展会现场拍到角色肖像，近看妆发、服装和手作道具的细节。",
+        "zh-Hant": "日本角色扮演雜誌的活動攝影專題，從名古屋等地的展會現場拍到角色肖像，近看妝髮、服裝和手作道具的細節。",
+        "en": "Japan’s COSPLAY MODE magazine photographs character portraits at events in Nagoya and beyond, taking a close look at makeup, wigs, costumes and handmade props.",
+        "ja": "コスプレ専門誌『COSPLAY MODE』のイベントスナップ。名古屋などの会場で撮影したポートレートを通して、メイクやウィッグ、衣装、自作小道具の細部まで見られます。",
+        "ko": "일본 코스프레 잡지 COSPLAY MODE의 행사 화보입니다. 나고야 등지의 현장에서 촬영한 캐릭터 사진으로 메이크업, 가발, 의상, 수제 소품의 디테일을 살펴볼 수 있습니다."
       },
       "status.ongoing": {
         "zh-Hans": "连载中",
@@ -339,11 +346,11 @@
         "ko": "COSPLAY MODE 행사 스냅"
       },
       "description": {
-        "zh-Hans": "日本 Cosplay 杂志的活动摄影栏目，收录名古屋 いにフェス 等现场的人物照片与造型特写。",
-        "zh-Hant": "日本 Cosplay 雜誌的活動攝影欄目，收錄名古屋 いにフェス 等現場的人物照片與造型特寫。",
-        "en": "Event photography from the Japanese magazine COSPLAY MODE, with costume portraits and close-ups from gatherings including Nagoya’s Inifes.",
-        "ja": "コスプレ情報誌「COSPLAY MODE」のイベントスナップ。名古屋のいにフェスなどで撮影された衣装やメイクの写真を収録。",
-        "ko": "일본 코스프레 잡지 COSPLAY MODE의 행사 사진입니다. 나고야 이니페스 등의 의상과 메이크업을 가까이에서 볼 수 있습니다."
+        "zh-Hans": "日本角色扮演杂志的活动摄影专题，从名古屋等地的展会现场拍到角色肖像，近看妆发、服装和手作道具的细节。",
+        "zh-Hant": "日本角色扮演雜誌的活動攝影專題，從名古屋等地的展會現場拍到角色肖像，近看妝髮、服裝和手作道具的細節。",
+        "en": "Japan’s COSPLAY MODE magazine photographs character portraits at events in Nagoya and beyond, taking a close look at makeup, wigs, costumes and handmade props.",
+        "ja": "コスプレ専門誌『COSPLAY MODE』のイベントスナップ。名古屋などの会場で撮影したポートレートを通して、メイクやウィッグ、衣装、自作小道具の細部まで見られます。",
+        "ko": "일본 코스프레 잡지 COSPLAY MODE의 행사 화보입니다. 나고야 등지의 현장에서 촬영한 캐릭터 사진으로 메이크업, 가발, 의상, 수제 소품의 디테일을 살펴볼 수 있습니다."
       }
     }
   }

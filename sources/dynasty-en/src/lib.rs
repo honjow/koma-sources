@@ -71,7 +71,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     language: "en",
     version: env!("CARGO_PKG_VERSION"),
     api_version: "0.2",
-    description: "An English manga reader with series, anthologies, magazine issues, and doujinshi, with a focus on yuri. Some entries are adult.",
+    description: "A manga archive in English centered on relationships between women. Long-form yuri sits alongside magazine shorts, themed anthologies and doujinshi in a range of artists’ styles.",
     author: "Koma source contributors",
     content_rating: "mixed",
 };
@@ -959,12 +959,10 @@ fn filters(labels: &Labels<'_>, request: &[u8]) -> Result<Value> {
     for (id, name) in PEOPLE {
         filters.push(json!({"id":id,"type":"text","default":"","name":labels.text(&format!("filter.{id}"),name)?}));
     }
-    if source_protocol::feature(request, b"source_filter_scope_header_v1") {
-        for filter in &mut filters {
-            filter["scope"] = json!("search");
-        }
+    for filter in &mut filters {
+        filter["scope"] = json!("search");
     }
-    Ok(json!({"useSearchForFilters":true,"filters":filters}))
+    Ok(json!({"useSearchForFilters":false,"filters":filters}))
 }
 
 fn settings(labels: &Labels<'_>) -> Result<Value> {

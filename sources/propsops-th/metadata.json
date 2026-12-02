@@ -1,11 +1,11 @@
 {
-  "version": "0.1.0",
+  "version": "0.1.1",
   "author": "Koma source contributors",
   "nsfw": false,
   "contentRating": "safe",
   "minAppVersion": "1.5.5",
   "icon": "icon.png",
-  "useSearchForFilters": true,
+  "useSearchForFilters": false,
   "localization": {
     "version": 1,
     "defaultLocale": "en",
@@ -200,11 +200,11 @@
         "ko": "최신순"
       },
       "source.description": {
-        "zh-Hans": "泰国 Cosplay 展会摄影档案，收录 Maruya 等漫展的现场记录和竞赛照片。可按年份找回历年活动。",
-        "zh-Hant": "泰國 Cosplay 展會攝影檔案，收錄 Maruya 等漫展的現場紀錄和競賽照片。可按年份找回歷年活動。",
-        "en": "A photography archive of Thai cosplay events, including convention and contest galleries from Maruya. Browse events by year.",
-        "ja": "Maruya など、タイのコスプレイベントやコンテストを記録した写真アーカイブ。年ごとにイベントを探せる。",
-        "ko": "Maruya 등 태국 코스프레 행사와 대회를 기록한 사진 아카이브입니다. 연도별로 행사 사진을 볼 수 있습니다."
+        "zh-Hans": "泰国角色扮演圈的多年现场记录，从漫展比赛的舞台表演到场边合影，还能看到社群早年专门拍下的手作道具。",
+        "zh-Hant": "泰國角色扮演圈的多年現場紀錄，從漫展比賽的舞台表演到場邊合照，還能看到社群早年專門拍下的手作道具。",
+        "en": "Years of Thai cosplay photography, from convention contests and group portraits to the handmade props the community photographed in its early years.",
+        "ja": "タイのコスプレ文化を長年撮り続けた記録。大会のステージや会場での集合写真に加え、黎明期に撮影された手作りの小道具も見られます。",
+        "ko": "태국 코스프레의 여러 해를 담은 사진입니다. 행사 대회의 무대와 단체 사진은 물론, 커뮤니티 초기에 따로 촬영한 수제 소품도 볼 수 있습니다."
       },
       "status.ongoing": {
         "zh-Hans": "连载中",
@@ -291,12 +291,19 @@
         "ko": "Props&Ops 태국 코스프레 사진"
       },
       "description": {
-        "zh-Hans": "泰国 Cosplay 展会摄影档案，收录 Maruya 等漫展的现场记录和竞赛照片。可按年份找回历年活动。",
-        "zh-Hant": "泰國 Cosplay 展會攝影檔案，收錄 Maruya 等漫展的現場紀錄和競賽照片。可按年份找回歷年活動。",
-        "en": "A photography archive of Thai cosplay events, including convention and contest galleries from Maruya. Browse events by year.",
-        "ja": "Maruya など、タイのコスプレイベントやコンテストを記録した写真アーカイブ。年ごとにイベントを探せる。",
-        "ko": "Maruya 등 태국 코스프레 행사와 대회를 기록한 사진 아카이브입니다. 연도별로 행사 사진을 볼 수 있습니다."
+        "zh-Hans": "泰国角色扮演圈的多年现场记录，从漫展比赛的舞台表演到场边合影，还能看到社群早年专门拍下的手作道具。",
+        "zh-Hant": "泰國角色扮演圈的多年現場紀錄，從漫展比賽的舞台表演到場邊合照，還能看到社群早年專門拍下的手作道具。",
+        "en": "Years of Thai cosplay photography, from convention contests and group portraits to the handmade props the community photographed in its early years.",
+        "ja": "タイのコスプレ文化を長年撮り続けた記録。大会のステージや会場での集合写真に加え、黎明期に撮影された手作りの小道具も見られます。",
+        "ko": "태국 코스프레의 여러 해를 담은 사진입니다. 행사 대회의 무대와 단체 사진은 물론, 커뮤니티 초기에 따로 촬영한 수제 소품도 볼 수 있습니다."
       }
     }
+  },
+  "localizedDescriptions": {
+    "zh-Hans": "泰国角色扮演圈的多年现场记录，从漫展比赛的舞台表演到场边合影，还能看到社群早年专门拍下的手作道具。",
+    "zh-Hant": "泰國角色扮演圈的多年現場紀錄，從漫展比賽的舞台表演到場邊合照，還能看到社群早年專門拍下的手作道具。",
+    "en": "Years of Thai cosplay photography, from convention contests and group portraits to the handmade props the community photographed in its early years.",
+    "ja": "タイのコスプレ文化を長年撮り続けた記録。大会のステージや会場での集合写真に加え、黎明期に撮影された手作りの小道具も見られます。",
+    "ko": "태국 코스프레의 여러 해를 담은 사진입니다. 행사 대회의 무대와 단체 사진은 물론, 커뮤니티 초기에 따로 촬영한 수제 소품도 볼 수 있습니다."
   }
 }

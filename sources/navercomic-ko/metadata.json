@@ -30,11 +30,11 @@
     "defaultLocale": "zh-Hans",
     "messages": {
       "source.description": {
-        "zh-Hans": "Naver 韩国官方条漫平台，既有按星期更新的正式连载，也有创作者投稿的「最佳挑战」与「挑战漫画」。",
-        "zh-Hant": "Naver 韓國官方條漫平台，既有按星期更新的正式連載，也有創作者投稿的「最佳挑戰」與「挑戰漫畫」。",
-        "en": "Naver's official Korean webtoon platform publishes weekly serials and hosts creator submissions in Best Challenge and Challenge.",
-        "ja": "韓国 Naver 公式ウェブトゥーン。曜日別連載に加え、クリエイター投稿のベストチャレンジ・チャレンジ漫画を収録しています。",
-        "ko": "네이버의 공식 웹툰 플랫폼입니다. 요일별 정식 연재와 창작자가 직접 올리는 베스트도전, 도전만화를 볼 수 있습니다."
+        "zh-Hans": "韩国正版条漫的连载阵地，每周七天都有各自的追更日程，也能看到新人从挑战漫画起步、一路走向正式连载的作品。",
+        "zh-Hant": "韓國正版條漫的連載陣地，每週七天都有各自的追更日程，也能看到新人從挑戰漫畫起步、一路走向正式連載的作品。",
+        "en": "An official Korean webtoon hub with a different lineup for each day of the week. Its Challenge section lets readers see emerging creators on their way toward official serialization.",
+        "ja": "韓国の公式縦読み漫画が曜日ごとに連載されるサイト。「チャレンジ漫画」では、新人作家が正式連載を目指して発表する作品にも出会えます。",
+        "ko": "요일마다 다른 작품이 연재되는 한국 정식 웹툰 플랫폼입니다. 도전만화에서 시작해 정식 연재에 도전하는 신인 작가의 작품도 만날 수 있습니다."
       },
       "listing.popular": {
         "zh-Hans": "热门",
@@ -72,5 +72,26 @@
         "ko": "이 회차의 이미지를 불러올 수 없습니다. 원본 페이지에서 열람 조건을 확인해 주세요."
       }
     }
-  }
+  },
+  "localizedDescriptions": {
+    "zh-Hans": "韩国正版条漫的连载阵地，每周七天都有各自的追更日程，也能看到新人从挑战漫画起步、一路走向正式连载的作品。",
+    "zh-Hant": "韓國正版條漫的連載陣地，每週七天都有各自的追更日程，也能看到新人從挑戰漫畫起步、一路走向正式連載的作品。",
+    "en": "An official Korean webtoon hub with a different lineup for each day of the week. Its Challenge section lets readers see emerging creators on their way toward official serialization.",
+    "ja": "韓国の公式縦読み漫画が曜日ごとに連載されるサイト。「チャレンジ漫画」では、新人作家が正式連載を目指して発表する作品にも出会えます。",
+    "ko": "요일마다 다른 작품이 연재되는 한국 정식 웹툰 플랫폼입니다. 도전만화에서 시작해 정식 연재에 도전하는 신인 작가의 작품도 만날 수 있습니다."
+  },
+  "presentation": {
+    "version": 1,
+    "defaultLocale": "zh-Hans",
+    "texts": {
+      "description": {
+        "zh-Hans": "韩国正版条漫的连载阵地，每周七天都有各自的追更日程，也能看到新人从挑战漫画起步、一路走向正式连载的作品。",
+        "zh-Hant": "韓國正版條漫的連載陣地，每週七天都有各自的追更日程，也能看到新人從挑戰漫畫起步、一路走向正式連載的作品。",
+        "en": "An official Korean webtoon hub with a different lineup for each day of the week. Its Challenge section lets readers see emerging creators on their way toward official serialization.",
+        "ja": "韓国の公式縦読み漫画が曜日ごとに連載されるサイト。「チャレンジ漫画」では、新人作家が正式連載を目指して発表する作品にも出会えます。",
+        "ko": "요일마다 다른 작품이 연재되는 한국 정식 웹툰 플랫폼입니다. 도전만화에서 시작해 정식 연재에 도전하는 신인 작가의 작품도 만날 수 있습니다."
+      }
+    }
+  },
+  "version": "0.1.2"
 }

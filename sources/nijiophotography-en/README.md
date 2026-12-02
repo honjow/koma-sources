@@ -1,6 +1,8 @@
 # Nijio Photography
 
-The public cosplay portfolio of Czech photographer Nijio, with studio and location portraits of characters such as Soraka and Naruto.
+捷克摄影师以电影感灯光与特效妆容拍角色肖像，把森林、地牢等实景化成角色的世界，定格施法与出招的瞬间。 [原站资料](https://www.nijiophotography.com/portfolio.php)
+
+**v0.1.1 栏目与搜索。** 栏目直接进入原目录。照片方向和排序仅在关键词搜索中组合使用，沿用搜索的原有参数。
 
 ## 移植前的源码对照
 

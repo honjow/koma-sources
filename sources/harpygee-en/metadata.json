@@ -2,7 +2,7 @@
   "id": "com.harpygee.en.koma",
   "sourceId": "com.harpygee.en.koma",
   "name": "Harpy Gee",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "language": "en",
   "homepage": "https://www.harpygee.com",
   "author": "Koma source contributors",
@@ -10,7 +10,7 @@
   "contentRating": "safe",
   "minAppVersion": "1.5.5",
   "icon": "icon.png",
-  "useSearchForFilters": true,
+  "useSearchForFilters": false,
   "requestLimits": [
     {
       "group": "harpygee-en-site",
@@ -39,11 +39,11 @@
         "ko": "Harpy Gee"
       },
       "description": {
-        "zh-Hans": "Brianne Drouhard 的彩色奇幻冒险。年轻精灵 Harpy 和小猫 Pumpkin 来到 Podunkello，在魔药铺结识伙伴，踏上一场场冒险。",
-        "zh-Hant": "Brianne Drouhard 的彩色奇幻冒險。年輕精靈 Harpy 和小貓 Pumpkin 來到 Podunkello，在魔藥店結識夥伴，展開一場場冒險。",
-        "en": "Brianne Drouhard’s fantasy follows a young elf named Harpy and her cat Pumpkin as they find friends and adventures in the town of Podunkello.",
-        "ja": "ブリアンヌ・ドルアールのファンタジー漫画。若いエルフのハーピーと猫のパンプキンが、ポダンケロの町で仲間を見つけ、冒険を繰り広げます。",
-        "ko": "브리앤 드루하드의 판타지 만화. 어린 엘프 하피와 고양이 펌킨이 포던켈로 마을에서 친구들을 만나 모험을 펼칩니다."
+        "zh-Hans": "不会魔法的精灵少女带着爱吃馅饼的猫，在小镇帮魔药店找材料。打怪和交朋友一样重要，旅程有股明亮又顽皮的味道。",
+        "zh-Hant": "不會魔法的精靈少女帶著愛吃餡餅的貓，在小鎮幫魔藥店找材料。打怪和交朋友一樣重要，旅程有股明亮又頑皮的味道。",
+        "en": "An elf who can’t use magic and her pie-loving cat gather ingredients for a small-town potion shop. Making friends matters as much as fighting monsters in this bright, playful adventure.",
+        "ja": "魔法が使えないエルフの少女とパイ好きの猫が、町の薬屋のために材料探しへ。魔物退治も友達づくりも大切な、明るくおちゃめな冒険です。",
+        "ko": "마법을 못 쓰는 엘프 소녀와 파이를 좋아하는 고양이가 마을의 물약 가게를 위해 재료를 찾습니다. 괴물과 싸우는 일만큼 친구 사귀기도 중요한 발랄한 모험입니다."
       }
     }
   },
@@ -248,11 +248,11 @@
         "ko": "휴재 중"
       },
       "source.description": {
-        "zh-Hans": "Brianne Drouhard 的彩色奇幻冒险。年轻精灵 Harpy 和小猫 Pumpkin 来到 Podunkello，在魔药铺结识伙伴，踏上一场场冒险。",
-        "zh-Hant": "Brianne Drouhard 的彩色奇幻冒險。年輕精靈 Harpy 和小貓 Pumpkin 來到 Podunkello，在魔藥店結識夥伴，展開一場場冒險。",
-        "en": "Brianne Drouhard’s fantasy follows a young elf named Harpy and her cat Pumpkin as they find friends and adventures in the town of Podunkello.",
-        "ja": "ブリアンヌ・ドルアールのファンタジー漫画。若いエルフのハーピーと猫のパンプキンが、ポダンケロの町で仲間を見つけ、冒険を繰り広げます。",
-        "ko": "브리앤 드루하드의 판타지 만화. 어린 엘프 하피와 고양이 펌킨이 포던켈로 마을에서 친구들을 만나 모험을 펼칩니다."
+        "zh-Hans": "不会魔法的精灵少女带着爱吃馅饼的猫，在小镇帮魔药店找材料。打怪和交朋友一样重要，旅程有股明亮又顽皮的味道。",
+        "zh-Hant": "不會魔法的精靈少女帶著愛吃餡餅的貓，在小鎮幫魔藥店找材料。打怪和交朋友一樣重要，旅程有股明亮又頑皮的味道。",
+        "en": "An elf who can’t use magic and her pie-loving cat gather ingredients for a small-town potion shop. Making friends matters as much as fighting monsters in this bright, playful adventure.",
+        "ja": "魔法が使えないエルフの少女とパイ好きの猫が、町の薬屋のために材料探しへ。魔物退治も友達づくりも大切な、明るくおちゃめな冒険です。",
+        "ko": "마법을 못 쓰는 엘프 소녀와 파이를 좋아하는 고양이가 마을의 물약 가게를 위해 재료를 찾습니다. 괴물과 싸우는 일만큼 친구 사귀기도 중요한 발랄한 모험입니다."
       }
     }
   },
@@ -271,5 +271,12 @@
       "outputSha256": "45be6c69beaa37f830bd39c13153533514af6ca92fe618e07cea8e7d2d984048",
       "processing": "从官网页头原生精灵图中分离左侧黄绿字标，保留字形、原描边与边缘像素，剔除导航栏和广告占位。"
     }
+  },
+  "localizedDescriptions": {
+    "zh-Hans": "不会魔法的精灵少女带着爱吃馅饼的猫，在小镇帮魔药店找材料。打怪和交朋友一样重要，旅程有股明亮又顽皮的味道。",
+    "zh-Hant": "不會魔法的精靈少女帶著愛吃餡餅的貓，在小鎮幫魔藥店找材料。打怪和交朋友一樣重要，旅程有股明亮又頑皮的味道。",
+    "en": "An elf who can’t use magic and her pie-loving cat gather ingredients for a small-town potion shop. Making friends matters as much as fighting monsters in this bright, playful adventure.",
+    "ja": "魔法が使えないエルフの少女とパイ好きの猫が、町の薬屋のために材料探しへ。魔物退治も友達づくりも大切な、明るくおちゃめな冒険です。",
+    "ko": "마법을 못 쓰는 엘프 소녀와 파이를 좋아하는 고양이가 마을의 물약 가게를 위해 재료를 찾습니다. 괴물과 싸우는 일만큼 친구 사귀기도 중요한 발랄한 모험입니다."
   }
 }

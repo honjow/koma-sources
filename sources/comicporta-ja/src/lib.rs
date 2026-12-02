@@ -6,8 +6,7 @@ const LANG_BYTES: &[u8] = b"ja";
 const BASE: &str = "https://comic-porta.com";
 const CLIENT: &str = "Koma-Source-comicporta-ja/0.1.0";
 const HAS_FILTERS: bool = false;
-const DESCRIPTION: &str =
-    "Public chapters of Japanese manga published by East Press’s COMIC Porta.";
+const DESCRIPTION: &str = "East Press’s COMIC Porta finds whimsy in everyday life, with giant moths as household companions and human neighbors sharing a town with yokai.";
 const RATING: &str = "safe";
 const METADATA: &[u8] = include_bytes!("../metadata.json");
 const SOURCE_INFO: SourceInfo = SourceInfo {

@@ -257,8 +257,8 @@ fn image_request(s: &str) -> Result<String> {
     u.set_query(None);
     Ok(u.into())
 }
-fn filters(r: &[u8]) -> Result<Value> {
-    search_filters(r, vec![select(r, "genre", "filter.genre", GENRES, "")?])
+fn filters(_: &[u8]) -> Result<Value> {
+    Ok(json!({"filters":[],"useSearchForFilters":false}))
 }
 fn settings(_r: &[u8]) -> Result<Value> {
     Ok(json!({"settings":[]}))

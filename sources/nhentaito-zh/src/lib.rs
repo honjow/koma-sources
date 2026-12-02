@@ -9,11 +9,11 @@ const WEB: &[u8] = b"https://nhentai.to";
 const SOURCE_INFO: SourceInfo = SourceInfo {
     id: "com.nhentaito.zh.koma",
     name: "NHentai.to",
-    version: "0.1.11",
+    version: env!("CARGO_PKG_VERSION"),
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "NHentai.to 的中文漫畫圖集，作品標示作者與題材標籤，每冊圖集作為一部完整作品閱讀。",
+    description: "面向成年讀者的中文同人誌與成人漫畫圖集，作者、社團和原作出處會隨本子標註，譯本也保留原有的畫集脈絡。",
     content_rating: "adult",
 };
 koma_source_sdk::koma_source_buffers! {payload:1048000,http_out:MAX,body:MAX,http_req:32768,scratch:8192,}
@@ -608,8 +608,12 @@ fn count(d: HtmlDescriptor) -> R<usize> {
         // Only the Pages field owns this direct # anchor; do not read an
         // unrelated potentially huge Tags field merely to discover its label.
         let candidates = All::new(fields.at(i), b".tags > a[href='#'] > .name")?;
-        if candidates.len == 0 { continue; }
-        if candidates.len != 1 { return Err("page count ambiguity"); }
+        if candidates.len == 0 {
+            continue;
+        }
+        if candidates.len != 1 {
+            return Err("page count ambiguity");
+        }
         let mut b = [0; 8192];
         let s = txt(fields.at(i), &mut b)?;
         if let Some(p) = s.strip_prefix(b"Pages: ") {
@@ -696,31 +700,89 @@ fn emit_work(o: &mut [u8], n: &mut usize, id: &[u8], t: &[u8], c: &[u8], req: &[
     bytes(o, n, b"}]}")
 }
 fn search_filters<'a>(a: &[u8], buffer: &'a mut [u8]) -> R<(Option<&'static [u8]>, &'a [u8])> {
-    let f = match member(a, b"filters")? { None | Some(b"null") => b"{}".as_slice(), Some(v) if v.first() == Some(&b'{') => v, _ => return Err("invalid filters") };
+    let f = match member(a, b"filters")? {
+        None | Some(b"null") => b"{}".as_slice(),
+        Some(v) if v.first() == Some(&b'{') => v,
+        _ => return Err("invalid filters"),
+    };
     let sort = match member(f, b"sort")? {
         None | Some(b"null") => None,
-        Some(v) => Some(match quoted(v)? { b"relevance" => b"relevance".as_slice(), b"newest" => b"newest", b"most-favorited" => b"most-favorited", b"most-liked" => b"most-liked", _ => return Err("invalid sort filter") }),
+        Some(v) => Some(match quoted(v)? {
+            b"relevance" => b"relevance".as_slice(),
+            b"newest" => b"newest",
+            b"most-favorited" => b"most-favorited",
+            b"most-liked" => b"most-liked",
+            _ => return Err("invalid sort filter"),
+        }),
     };
-    let exclude = match member(f, b"exclude")? { None | Some(b"null") => b"".as_slice(), Some(v) => uq(v, buffer)? };
-    if core::str::from_utf8(exclude).is_err() { return Err("invalid exclude filter"); }
+    let exclude = match member(f, b"exclude")? {
+        None | Some(b"null") => b"".as_slice(),
+        Some(v) => uq(v, buffer)?,
+    };
+    if core::str::from_utf8(exclude).is_err() {
+        return Err("invalid exclude filter");
+    }
     Ok((sort, exclude))
 }
 
 // Compare the provider's actual next link to the same query and filters;
 // accepting the page number alone could silently advance to another search.
-fn filtered_next(href: &[u8], query: &[u8], sort: Option<&[u8]>, exclude: &[u8], page: usize) -> R<()> {
-    let params = href.strip_prefix(b"https://nhentai.to/search?").ok_or("search cursor owner")?;
+fn filtered_next(
+    href: &[u8],
+    query: &[u8],
+    sort: Option<&[u8]>,
+    exclude: &[u8],
+    page: usize,
+) -> R<()> {
+    let params = href
+        .strip_prefix(b"https://nhentai.to/search?")
+        .ok_or("search cursor owner")?;
     let mut seen = 0u8;
     for part in params.split(|b| *b == b'&') {
-        let at = part.iter().position(|b| *b == b'=').ok_or("invalid search cursor")?;
-        let key = &part[..at]; let encoded = &part[at+1..]; let mut decoded = [0u8; 4096]; let mut i = 0; let mut n = 0;
+        let at = part
+            .iter()
+            .position(|b| *b == b'=')
+            .ok_or("invalid search cursor")?;
+        let key = &part[..at];
+        let encoded = &part[at + 1..];
+        let mut decoded = [0u8; 4096];
+        let mut i = 0;
+        let mut n = 0;
         while i < encoded.len() {
             let c = match encoded[i] {
-                b'%' => { if i + 2 >= encoded.len() { return Err("invalid search cursor"); } let digit = |x: u8| -> Option<u8> { match x { b'0'..=b'9' => Some(x-b'0'), b'a'..=b'f' => Some(x-b'a'+10), b'A'..=b'F' => Some(x-b'A'+10), _ => None } }; let v = digit(encoded[i+1]).zip(digit(encoded[i+2])).map(|(a,b)|a*16+b).ok_or("invalid search cursor")?; i += 3; v },
-                b'+' => { i += 1; b' ' },
-                c => { i += 1; c },
+                b'%' => {
+                    if i + 2 >= encoded.len() {
+                        return Err("invalid search cursor");
+                    }
+                    let digit = |x: u8| -> Option<u8> {
+                        match x {
+                            b'0'..=b'9' => Some(x - b'0'),
+                            b'a'..=b'f' => Some(x - b'a' + 10),
+                            b'A'..=b'F' => Some(x - b'A' + 10),
+                            _ => None,
+                        }
+                    };
+                    let v = digit(encoded[i + 1])
+                        .zip(digit(encoded[i + 2]))
+                        .map(|(a, b)| a * 16 + b)
+                        .ok_or("invalid search cursor")?;
+                    i += 3;
+                    v
+                }
+                b'+' => {
+                    i += 1;
+                    b' '
+                }
+                c => {
+                    i += 1;
+                    c
+                }
             };
-            if n == decoded.len() { return Err("invalid search cursor"); } decoded[n] = c; n += 1;
+            if n == decoded.len() {
+                return Err("invalid search cursor");
+            }
+            decoded[n] = c;
+            n += 1;
         }
         let v = &decoded[..n];
         let flag = match key {
@@ -731,16 +793,26 @@ fn filtered_next(href: &[u8], query: &[u8], sort: Option<&[u8]>, exclude: &[u8],
             b"page" if number(v) == Some(page) => 16,
             _ => return Err("invalid search cursor"),
         };
-        if seen & flag != 0 { return Err("invalid search cursor"); } seen |= flag;
+        if seen & flag != 0 {
+            return Err("invalid search cursor");
+        }
+        seen |= flag;
     }
-    let expected = 1 | 8 | 16 | if sort.is_some() { 2 } else { 0 } | if !exclude.is_empty() { 4 } else { 0 };
-    if seen != expected { return Err("invalid search cursor"); }
+    let expected =
+        1 | 8 | 16 | if sort.is_some() { 2 } else { 0 } | if !exclude.is_empty() { 4 } else { 0 };
+    if seen != expected {
+        return Err("invalid search cursor");
+    }
     Ok(())
 }
 
-fn cursor_page(s: &[u8],latest:bool) -> R<usize> {
+fn cursor_page(s: &[u8], latest: bool) -> R<usize> {
     let p = s
-        .strip_prefix(if latest {b"https://nhentai.to/search?q=%2A&sort=newest&lang=chinese&page=".as_slice()} else {b"https://nhentai.to/search?q=%2A&sort=most-favorited&lang=chinese&page=".as_slice()})
+        .strip_prefix(if latest {
+            b"https://nhentai.to/search?q=%2A&sort=newest&lang=chinese&page=".as_slice()
+        } else {
+            b"https://nhentai.to/search?q=%2A&sort=most-favorited&lang=chinese&page=".as_slice()
+        })
         .ok_or("listing cursor owner")?;
     ident(p)?;
     let n = number(p).ok_or("listing page")?;
@@ -752,10 +824,20 @@ fn cursor_page(s: &[u8],latest:bool) -> R<usize> {
 }
 fn listing(r: &[u8]) -> R<usize> {
     let a = args(r)?;
-    let latest=match text(a,b"listingId")? {b"listing:popular"=>false,b"listing:latest"=>true,_=>return Err("unsupported listing")};
-    if latest && !listing_scope_supported(r) { return Err("unsupported listing"); }
+    let latest = match text(a, b"listingId")? {
+        b"listing:popular" => false,
+        b"listing:latest" => true,
+        _ => return Err("unsupported listing"),
+    };
+    if latest && !listing_scope_supported(r) {
+        return Err("unsupported listing");
+    }
     let mut filter_buf = [0; 2048];
-    let (sort, exclude) = if latest {(None,b"".as_slice())} else {search_filters(a,&mut filter_buf)?};
+    let (sort, exclude) = if latest {
+        (None, b"".as_slice())
+    } else {
+        search_filters(a, &mut filter_buf)?
+    };
     let filtered = sort.is_some() || !exclude.is_empty();
     let mut ub = [0; 2048];
     let mut built = [0; 8192];
@@ -763,27 +845,49 @@ fn listing(r: &[u8]) -> R<usize> {
     let uri = if filtered {
         if let Some(p) = member(a, b"page")? {
             if p != b"null" {
-                if let Some(v) = member(p, b"cursor")? { if v != b"null" { current = num(v)?; } }
+                if let Some(v) = member(p, b"cursor")? {
+                    if v != b"null" {
+                        current = num(v)?;
+                    }
+                }
             }
         }
-        if current == 0 || current > 10000 { return Err("listing page range"); }
+        if current == 0 || current > 10000 {
+            return Err("listing page range");
+        }
         let mut n = 0;
         bytes(&mut built, &mut n, b"https://nhentai.to/search?q=%2A&sort=")?;
         bytes(&mut built, &mut n, sort.unwrap_or(b"most-favorited"))?;
-        if !exclude.is_empty() { bytes(&mut built, &mut n, b"&exclude=")?; if !write_url_encoded(&mut built, &mut n, exclude) { return Err("query overflow"); } }
-        bytes(&mut built, &mut n, b"&lang=chinese&page=")?; wn(&mut built, &mut n, current)?;
+        if !exclude.is_empty() {
+            bytes(&mut built, &mut n, b"&exclude=")?;
+            if !write_url_encoded(&mut built, &mut n, exclude) {
+                return Err("query overflow");
+            }
+        }
+        bytes(&mut built, &mut n, b"&lang=chinese&page=")?;
+        wn(&mut built, &mut n, current)?;
         &built[..n]
     } else if let Some(p) = member(a, b"page")? {
         match member(p, b"cursor")? {
             Some(v) if v != b"null" => {
                 let s = uq(v, &mut ub)?;
-                current = cursor_page(s,latest)?;
+                current = cursor_page(s, latest)?;
                 s
             }
-            _ => if latest {b"https://nhentai.to/search?q=*&sort=newest&lang=chinese&page=1".as_slice()} else {b"https://nhentai.to/search?q=*&sort=most-favorited&lang=chinese&page=1"},
+            _ => {
+                if latest {
+                    b"https://nhentai.to/search?q=*&sort=newest&lang=chinese&page=1".as_slice()
+                } else {
+                    b"https://nhentai.to/search?q=*&sort=most-favorited&lang=chinese&page=1"
+                }
+            }
         }
     } else {
-        if latest {b"https://nhentai.to/search?q=*&sort=newest&lang=chinese&page=1".as_slice()} else {b"https://nhentai.to/search?q=*&sort=most-favorited&lang=chinese&page=1"}
+        if latest {
+            b"https://nhentai.to/search?q=*&sort=newest&lang=chinese&page=1".as_slice()
+        } else {
+            b"https://nhentai.to/search?q=*&sort=most-favorited&lang=chinese&page=1"
+        }
     };
     let d = fetch(uri)?;
     let cards = All::new(d.0, b".gallery a:not([rel~=sponsored])")?;
@@ -795,8 +899,17 @@ fn listing(r: &[u8]) -> R<usize> {
     let nxt = if next.len == 1 {
         let v = attr(next.at(0), b"href", &mut nb)?;
         let next_page = current.checked_add(1).ok_or("page overflow")?;
-        if filtered { filtered_next(v, b"*", Some(sort.unwrap_or(b"most-favorited")), exclude, next_page)?; }
-        else if cursor_page(v,latest)? != next_page { return Err("next discontinuity"); }
+        if filtered {
+            filtered_next(
+                v,
+                b"*",
+                Some(sort.unwrap_or(b"most-favorited")),
+                exclude,
+                next_page,
+            )?;
+        } else if cursor_page(v, latest)? != next_page {
+            return Err("next discontinuity");
+        }
         if cards.len == 0 {
             return Err("listing no progress");
         };
@@ -839,7 +952,13 @@ fn listing(r: &[u8]) -> R<usize> {
     bytes(o, &mut n, if nxt.is_some() { b"true" } else { b"false" })?;
     bytes(o, &mut n, b",\"nextCursor\":")?;
     if let Some(v) = nxt {
-        if filtered { bytes(o, &mut n, b"\"")?; wn(o, &mut n, current+1)?; bytes(o, &mut n, b"\"")?; } else { q(o, &mut n, v)?; }
+        if filtered {
+            bytes(o, &mut n, b"\"")?;
+            wn(o, &mut n, current + 1)?;
+            bytes(o, &mut n, b"\"")?;
+        } else {
+            q(o, &mut n, v)?;
+        }
     } else {
         bytes(o, &mut n, b"null")?
     };
@@ -904,8 +1023,16 @@ fn search(r: &[u8]) -> R<usize> {
     if !write_url_encoded(&mut uri, &mut z, query) {
         return Err("query overflow");
     }
-    if let Some(sort) = sort { bytes(&mut uri, &mut z, b"&sort=")?; bytes(&mut uri, &mut z, sort)?; }
-    if !exclude.is_empty() { bytes(&mut uri, &mut z, b"&exclude=")?; if !write_url_encoded(&mut uri, &mut z, exclude) { return Err("query overflow"); } }
+    if let Some(sort) = sort {
+        bytes(&mut uri, &mut z, b"&sort=")?;
+        bytes(&mut uri, &mut z, sort)?;
+    }
+    if !exclude.is_empty() {
+        bytes(&mut uri, &mut z, b"&exclude=")?;
+        if !write_url_encoded(&mut uri, &mut z, exclude) {
+            return Err("query overflow");
+        }
+    }
     bytes(&mut uri, &mut z, b"&lang=chinese")?;
     if current > 1 {
         bytes(&mut uri, &mut z, b"&page=")?;
@@ -944,7 +1071,9 @@ fn search(r: &[u8]) -> R<usize> {
         if n != current.checked_add(1).ok_or("page overflow")? || cards.len == 0 {
             return Err("search next discontinuity");
         }
-        if sort.is_some() || !exclude.is_empty() { filtered_next(href, query, sort, exclude, n)?; }
+        if sort.is_some() || !exclude.is_empty() {
+            filtered_next(href, query, sort, exclude, n)?;
+        }
         Some(n)
     } else {
         None
@@ -1080,7 +1209,12 @@ struct PageData {
     width: usize,
     height: usize,
 }
-fn reader_array(id: &[u8], expected_media: &[u8], expected_host: &[u8], total: usize) -> R<[PageData; 1000]> {
+fn reader_array(
+    id: &[u8],
+    expected_media: &[u8],
+    expected_host: &[u8],
+    total: usize,
+) -> R<[PageData; 1000]> {
     let html = &body_buf()[..unsafe { BODY_LEN }];
     let marker = b"var reader = new N.reader({";
     let start = find_subslice(html, marker).ok_or("reader declaration missing")? + marker.len();
@@ -1092,12 +1226,16 @@ fn reader_array(id: &[u8], expected_media: &[u8], expected_host: &[u8], total: u
         return Err("reader boundary");
     };
     let mut host_marker = [0u8; 128];
-    let media_url = make(&[b"media_url: 'https://", expected_host, b"/'"], &mut host_marker)?;
+    let media_url = make(
+        &[b"media_url: 'https://", expected_host, b"/'"],
+        &mut host_marker,
+    )?;
     let gallery_at = find_subslice(tail, b"gallery:").ok_or("reader gallery missing")?;
     let header = &tail[..gallery_at];
     let host_at = find_subslice(header, media_url).ok_or("reader media host")?;
     if find_subslice(header, b"media_url:") != Some(host_at)
-        || find_subslice(&header[host_at + media_url.len()..], b"media_url:").is_some() {
+        || find_subslice(&header[host_at + media_url.len()..], b"media_url:").is_some()
+    {
         return Err("reader media host ambiguity");
     }
     let gs = gallery_at + b"gallery:".len();
@@ -1180,7 +1318,9 @@ fn reader_array(id: &[u8], expected_media: &[u8], expected_host: &[u8], total: u
 }
 fn page_url<'a>(media: &[u8], host: &[u8], i: usize, k: u8, b: &'a mut [u8]) -> R<&'a [u8]> {
     let mut n = 0;
-    if !matches!(host, b"supercdn.site" | b"cdn.supercdn.site") { return Err("asset host"); }
+    if !matches!(host, b"supercdn.site" | b"cdn.supercdn.site") {
+        return Err("asset host");
+    }
     bytes(b, &mut n, b"https://")?;
     bytes(b, &mut n, host)?;
     bytes(b, &mut n, b"/galleries/")?;
@@ -1259,7 +1399,13 @@ fn pages(r: &[u8]) -> R<usize> {
         if a.media != &media[..ml] || a.host != media_host || (!jpg && !webp && !png) {
             return Err("thumbnail media/sequence template");
         }
-        thumb_format[i] = if webp { b'w' } else if png { b'p' } else { 0 };
+        thumb_format[i] = if webp {
+            b'w'
+        } else if png {
+            b'p'
+        } else {
+            0
+        };
     }
     drop(ts);
     drop(d);
@@ -1333,12 +1479,18 @@ fn pages(r: &[u8]) -> R<usize> {
         wn(o, &mut n, i)?;
         bytes(o, &mut n, b":")?;
         bytes(o, &mut n, &[ps[i].kind])?;
-        if media_host == b"cdn.supercdn.site" { bytes(o, &mut n, b":cdn")?; }
+        if media_host == b"cdn.supercdn.site" {
+            bytes(o, &mut n, b":cdn")?;
+        }
         bytes(o, &mut n, b"\",\"index\":")?;
         wn(o, &mut n, i)?;
         bytes(o, &mut n, b",\"image\":{\"kind\":\"url\",\"url\":")?;
         let mut b = [0; 1024];
-        q(o, &mut n, page_url(&media[..ml], media_host, i, ps[i].kind, &mut b)?)?;
+        q(
+            o,
+            &mut n,
+            page_url(&media[..ml], media_host, i, ps[i].kind, &mut b)?,
+        )?;
         bytes(o, &mut n, b"}}")?
     }
     bytes(o, &mut n, b"]}")?;
@@ -1369,7 +1521,9 @@ fn image_request(r: &[u8]) -> R<usize> {
             Some(b"cdn") => b"cdn.supercdn.site".as_slice(),
             _ => return Err("page identity"),
         };
-        if kind.len() != 1 || f.next().is_some() { return Err("page identity"); }
+        if kind.len() != 1 || f.next().is_some() {
+            return Err("page identity");
+        }
         let mut expected = [0; 1024];
         if uri != page_url(media, host, index, kind[0], &mut expected)? {
             return Err("image media/sequence");
@@ -1425,18 +1579,32 @@ fn run_get_pages(r: &[u8]) -> u32 {
 fn run_get_image_request(r: &[u8]) -> u32 {
     execute("get_image_request", image_request(r))
 }
-fn listing_scope_supported(r:&[u8])->bool {json_object_member(r,b"hostFeatures").map(|v|{let v=trim_ascii(v);v.starts_with(b"[")&&v.ends_with(b"]")&&v[1..v.len()-1].split(|c|*c==b',').any(|x|trim_ascii(x)==br#""source_listing_filter_scope_v1""#)}).unwrap_or(false)}
+fn listing_scope_supported(r: &[u8]) -> bool {
+    json_object_member(r, b"hostFeatures")
+        .map(|v| {
+            let v = trim_ascii(v);
+            v.starts_with(b"[")
+                && v.ends_with(b"]")
+                && v[1..v.len() - 1]
+                    .split(|c| *c == b',')
+                    .any(|x| trim_ascii(x) == br#""source_listing_filter_scope_v1""#)
+        })
+        .unwrap_or(false)
+}
 fn run_get_listings(r: &[u8]) -> u32 {
-    let data=if listing_scope_supported(r){r#"{"listings":[{"id":"listing:popular","name":"热门","supportsPaging":true},{"id":"listing:latest","name":"最新","supportsPaging":true,"supportsFilters":false}]}"#}else{r#"{"listings":[{"id":"listing:popular","name":"热门","supportsPaging":true}]}"#};
-    response_buffer().write_success("get_listings",data.as_bytes())
+    let data = if listing_scope_supported(r) {
+        r#"{"listings":[{"id":"listing:popular","name":"热门","supportsPaging":true,"supportsFilters":false},{"id":"listing:latest","name":"最新","supportsPaging":true,"supportsFilters":false}]}"#
+    } else {
+        r#"{"listings":[{"id":"listing:popular","name":"热门","supportsPaging":true,"supportsFilters":false}]}"#
+    };
+    response_buffer().write_success("get_listings", data.as_bytes())
 }
 fn run_get_home(_: &[u8]) -> u32 {
     write_error("get_home", "not_implemented", "unsupported")
 }
 fn run_get_filters(_: &[u8]) -> u32 {
-    // No universal sort default: search and popular retain their existing
-    // different routes until the user explicitly selects a sort.
-    response_buffer().write_success("get_filters", r#"{"filters":[{"id":"exclude","name":"排除标签（逗号分隔）","type":"text"},{"id":"sort","name":"排序","type":"select","options":[{"value":"relevance","label":"相关性"},{"value":"newest","label":"最新"},{"value":"most-favorited","label":"收藏最多"},{"value":"most-liked","label":"点赞最多"}]}]}"#.as_bytes())
+    // Search keeps its original route until the reader selects a sort.
+    response_buffer().write_success("get_filters", r#"{"useSearchForFilters":false,"filters":[{"id":"exclude","scope":"search","name":"排除标签（逗号分隔）","type":"text"},{"id":"sort","scope":"search","name":"排序","type":"select","options":[{"value":"relevance","label":"相关性"},{"value":"newest","label":"最新"},{"value":"most-favorited","label":"收藏最多"},{"value":"most-liked","label":"点赞最多"}]}]}"#.as_bytes())
 }
 fn run_get_settings(req: &[u8]) -> u32 {
     let prefix = r#"{"settings":[{"id":"pref_short_title","name":"显示简短标题","kind":"toggle","default":"false","description":""#.as_bytes();

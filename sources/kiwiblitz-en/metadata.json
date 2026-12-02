@@ -2,7 +2,7 @@
   "id": "com.kiwiblitz.en.koma",
   "sourceId": "com.kiwiblitz.en.koma",
   "name": "Kiwi Blitz",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "language": "en",
   "homepage": "https://www.kiwiblitz.com",
   "author": "Koma source contributors",
@@ -10,7 +10,7 @@
   "contentRating": "safe",
   "minAppVersion": "1.5.5",
   "icon": "icon.png",
-  "useSearchForFilters": true,
+  "useSearchForFilters": false,
   "requestLimits": [
     {
       "group": "kiwiblitz-en-site",
@@ -39,11 +39,11 @@
         "ko": "Kiwi Blitz"
       },
       "description": {
-        "zh-Hans": "Mary Cagle 的科幻冒险长篇。少女 Steffi 驾着几维鸟机甲尝试打击犯罪。故事按 Track 分章，官网连载目前休刊。",
-        "zh-Hant": "Mary Cagle 的科幻冒險長篇。少女 Steffi 駕著奇異鳥機甲試圖打擊犯罪。故事按 Track 分章，官網連載目前休刊。",
-        "en": "Mary Cagle’s sci-fi adventure follows Steffi, a teen who tries fighting crime in a kiwi-shaped mech. The webcomic is on hiatus.",
-        "ja": "メアリー・ケイグルのSF冒険長編。少女ステフィがキーウィ型のロボットに乗り、犯罪に立ち向かいます。ウェブ連載は休載中です。",
-        "ko": "메리 케이글의 SF 모험 장편. 소녀 스테피가 키위새 모양의 로봇을 타고 범죄와 맞섭니다. 웹 연재는 휴재 중입니다."
+        "zh-Hans": "几个少年想在近未来当超级英雄，连奇异鸟造型的机甲也能开上街头。美式英雄漫画的劲头，碰上了日式机甲动画的想象力。",
+        "zh-Hant": "幾個少年想在近未來當超級英雄，連奇異鳥造型的機甲也能開上街頭。美式英雄漫畫的勁頭，碰上了日式機甲動畫的想像力。",
+        "en": "In the near future, a few teens try to become superheroes, one in a kiwi-shaped mech. American superhero energy meets the imagination of Japanese robot anime.",
+        "ja": "近未来、ヒーロー志望の少年少女が街へ飛び出し、キウイ鳥型のメカまで出動。アメリカのヒーローものと日本のロボットアニメが出会う冒険です。",
+        "ko": "가까운 미래에 슈퍼히어로가 되려는 십 대들이 키위새 모양의 로봇을 몰고 거리로 나갑니다. 미국 히어로 만화의 활기와 일본 로봇 애니메이션의 상상력이 만납니다."
       }
     }
   },
@@ -255,11 +255,11 @@
         "ko": "연재 상태 미표기"
       },
       "source.description": {
-        "zh-Hans": "Mary Cagle 的科幻冒险长篇。少女 Steffi 驾着几维鸟机甲尝试打击犯罪。故事按 Track 分章，官网连载目前休刊。",
-        "zh-Hant": "Mary Cagle 的科幻冒險長篇。少女 Steffi 駕著奇異鳥機甲試圖打擊犯罪。故事按 Track 分章，官網連載目前休刊。",
-        "en": "Mary Cagle’s sci-fi adventure follows Steffi, a teen who tries fighting crime in a kiwi-shaped mech. The webcomic is on hiatus.",
-        "ja": "メアリー・ケイグルのSF冒険長編。少女ステフィがキーウィ型のロボットに乗り、犯罪に立ち向かいます。ウェブ連載は休載中です。",
-        "ko": "메리 케이글의 SF 모험 장편. 소녀 스테피가 키위새 모양의 로봇을 타고 범죄와 맞섭니다. 웹 연재는 휴재 중입니다."
+        "zh-Hans": "几个少年想在近未来当超级英雄，连奇异鸟造型的机甲也能开上街头。美式英雄漫画的劲头，碰上了日式机甲动画的想象力。",
+        "zh-Hant": "幾個少年想在近未來當超級英雄，連奇異鳥造型的機甲也能開上街頭。美式英雄漫畫的勁頭，碰上了日式機甲動畫的想像力。",
+        "en": "In the near future, a few teens try to become superheroes, one in a kiwi-shaped mech. American superhero energy meets the imagination of Japanese robot anime.",
+        "ja": "近未来、ヒーロー志望の少年少女が街へ飛び出し、キウイ鳥型のメカまで出動。アメリカのヒーローものと日本のロボットアニメが出会う冒険です。",
+        "ko": "가까운 미래에 슈퍼히어로가 되려는 십 대들이 키위새 모양의 로봇을 몰고 거리로 나갑니다. 미국 히어로 만화의 활기와 일본 로봇 애니메이션의 상상력이 만납니다."
       }
     }
   },
@@ -278,5 +278,12 @@
       "outputSha256": "1218ec978fa7affd818c11758559c0998819de272457273117689dda7ecf21ae",
       "processing": "从原站 styles.css 引用的页头取出黄绿字标，清除周围蓝色横幅和背景剪影，保留前景字形、原色与描边，并在透明方图居中。"
     }
+  },
+  "localizedDescriptions": {
+    "zh-Hans": "几个少年想在近未来当超级英雄，连奇异鸟造型的机甲也能开上街头。美式英雄漫画的劲头，碰上了日式机甲动画的想象力。",
+    "zh-Hant": "幾個少年想在近未來當超級英雄，連奇異鳥造型的機甲也能開上街頭。美式英雄漫畫的勁頭，碰上了日式機甲動畫的想像力。",
+    "en": "In the near future, a few teens try to become superheroes, one in a kiwi-shaped mech. American superhero energy meets the imagination of Japanese robot anime.",
+    "ja": "近未来、ヒーロー志望の少年少女が街へ飛び出し、キウイ鳥型のメカまで出動。アメリカのヒーローものと日本のロボットアニメが出会う冒険です。",
+    "ko": "가까운 미래에 슈퍼히어로가 되려는 십 대들이 키위새 모양의 로봇을 몰고 거리로 나갑니다. 미국 히어로 만화의 활기와 일본 로봇 애니메이션의 상상력이 만납니다."
   }
 }

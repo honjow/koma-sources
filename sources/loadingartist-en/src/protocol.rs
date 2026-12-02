@@ -96,14 +96,11 @@ fn listings(r: &[u8]) -> Result<Value> {
 }
 
 fn filters(r: &[u8]) -> Result<Value> {
-    let mut value = json!({"filters":[{"id":"order","scope":"search","type":"select",
+    let value = json!({"useSearchForFilters":false,"filters":[{"id":"order","scope":"search","type":"select",
         "name":label(r,"filter.order")?,"default":"newest",
         "options":[{"value":"newest","label":label(r,"sort.newest")?},
             {"value":"oldest","label":label(r,"sort.oldest")?},
             {"value":"title","label":label(r,"sort.title")?}]}]});
-    if koma_source_sdk::source_protocol::feature(r, b"source_filter_search_without_query_v1") {
-        value["useSearchForFilters"] = json!(true);
-    }
     Ok(value)
 }
 

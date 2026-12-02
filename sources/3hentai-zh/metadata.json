@@ -1,4 +1,25 @@
 {
+  "version": "0.1.11",
+  "localizedDescriptions": {
+    "zh-Hans": "面向中文读者的成人漫画图集，从同人社团的小册到个人画师的原创短篇，同一创作者的不同作品也能连起来看。",
+    "zh-Hant": "面向中文讀者的成人漫畫圖集，從同人社團的小冊到個人畫師的原創短篇，同一創作者的不同作品也能連起來看。",
+    "en": "A Chinese-language adult manga archive spanning doujin circles’ booklets and independent artists’ original shorts, with more work to discover from the same creators.",
+    "ja": "中国語で読める成人向け漫画のギャラリー。同人サークルの冊子から個人作家のオリジナル短編まで、気に入った作家の別作品にも出会えます。",
+    "ko": "동인 서클의 소책자부터 개인 작가의 창작 단편까지 만날 수 있는 중국어 성인 만화 모음입니다. 마음에 드는 작가의 다른 작품도 이어서 찾아볼 수 있습니다."
+  },
+  "presentation": {
+    "version": 1,
+    "defaultLocale": "zh-Hant",
+    "texts": {
+      "description": {
+        "zh-Hans": "面向中文读者的成人漫画图集，从同人社团的小册到个人画师的原创短篇，同一创作者的不同作品也能连起来看。",
+        "zh-Hant": "面向中文讀者的成人漫畫圖集，從同人社團的小冊到個人畫師的原創短篇，同一創作者的不同作品也能連起來看。",
+        "en": "A Chinese-language adult manga archive spanning doujin circles’ booklets and independent artists’ original shorts, with more work to discover from the same creators.",
+        "ja": "中国語で読める成人向け漫画のギャラリー。同人サークルの冊子から個人作家のオリジナル短編まで、気に入った作家の別作品にも出会えます。",
+        "ko": "동인 서클의 소책자부터 개인 작가의 창작 단편까지 만날 수 있는 중국어 성인 만화 모음입니다. 마음에 드는 작가의 다른 작품도 이어서 찾아볼 수 있습니다."
+      }
+    }
+  },
   "localizedNames": {
     "zh-Hans": "3Hentai",
     "zh-Hant": "3Hentai",
@@ -10,9 +31,11 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hant": "3Hentai 的中文漫畫圖集，標示作者、社團、角色與題材標籤，每冊圖集可連續閱讀。",
-        "zh-Hans": "3Hentai 的中文漫画图集，标示作者、社团、角色与题材标签，每册图集可连续阅读。",
-        "en": "Chinese-language comic galleries from 3Hentai, with artist, group, character and subject tags. Each gallery is read as a complete book."
+        "zh-Hans": "面向中文读者的成人漫画图集，从同人社团的小册到个人画师的原创短篇，同一创作者的不同作品也能连起来看。",
+        "zh-Hant": "面向中文讀者的成人漫畫圖集，從同人社團的小冊到個人畫師的原創短篇，同一創作者的不同作品也能連起來看。",
+        "en": "A Chinese-language adult manga archive spanning doujin circles’ booklets and independent artists’ original shorts, with more work to discover from the same creators.",
+        "ja": "中国語で読める成人向け漫画のギャラリー。同人サークルの冊子から個人作家のオリジナル短編まで、気に入った作家の別作品にも出会えます。",
+        "ko": "동인 서클의 소책자부터 개인 작가의 창작 단편까지 만날 수 있는 중국어 성인 만화 모음입니다. 마음에 드는 작가의 다른 작품도 이어서 찾아볼 수 있습니다."
       }
     }
   }

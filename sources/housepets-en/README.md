@@ -1,6 +1,8 @@
 # Housepets!
 
-Rick Griffin 创作的日常喜剧，讲述 Peanut、Grape 和邻居的生活。只收录作者的 Housepets! 主线目录。作者站还提供其他作品和独立客作目录，这些路径不在本源收录范围。 [作者站](https://rickgriffinstudios.com/housepets/) [官网归档](https://rickgriffinstudios.com/housepets/archive/)
+瑞克格里芬让猫格蕾普和狗花生像邻居一样串门斗嘴，原本只是宠物间的小事，经常闹成连人类都招架不住的喜剧。 [原站资料](https://rickgriffinstudios.com/housepets/)
+
+阅读范围是主线归档，客作与作者站的其他作品各有独立目录。 [官网归档](https://rickgriffinstudios.com/housepets/archive/)
 
 ## 移植前的源码对照
 
@@ -8,7 +10,7 @@ Keiyoushi 固定提交 `8d597e1bdbb0d9d961d941128703eaeb4bc8d1e3` 无 Housepets!
 
 | 宿主操作 | 源端映射 |
 | --- | --- |
-| 目录、详情、搜索与筛选 | 单部作品，列出首篇真图。可用作品、作者或角色查找，第二页终止。官网当前未声明连载状态，筛选保留未标注选项。 |
+| 目录、详情、搜索与筛选 | 单部作品，列出首篇真图。可用作品、作者或角色查找，第二页终止。官网未声明连载状态，单作品不显示状态筛选，旧请求仍可带未标注选项。 |
 | 章节 | `chapters` 只读一次静态索引，按官网给出的顺序返回条漫 ID。只收录实际出现的 strip 编号。章 ID 随附站内文件名。`chapterOrder_housepets` 改变显示方向。 |
 | 页表 | `reader` 校验编号、文件名及后缀，在本地构造完整页表。取页与跨篇预载无需 HTTP。 |
 | 图片 | `image_request` 只接受官网主线图片目录里的原图地址。 |

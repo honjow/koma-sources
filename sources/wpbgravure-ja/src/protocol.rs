@@ -53,8 +53,8 @@ fn listings(r: &[u8]) -> Result<Value> {
     Ok(json!({"listings":[listing(r, "latest", "listing.archive")?]}))
 }
 
-fn filters(_r: &[u8]) -> Result<Value> {
-    Ok(json!({"filters":[]}))
+fn filters(_: &[u8]) -> Result<Value> {
+    Ok(json!({"filters":[],"useSearchForFilters":false}))
 }
 
 fn browse(v: &Value, search: bool) -> Result<Value> {

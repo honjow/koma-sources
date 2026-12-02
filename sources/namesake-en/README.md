@@ -1,6 +1,8 @@
 # Namesake
 
-Isabelle Melançon 与 Megan Lavey-Heaton 的奇幻漫画《Namesake》讲述姐妹 Emma、Elaine 穿越童话世界的故事。本源保留作者官网阅读目录的顺序，包括主线与公开番外，不收录商店或 Patreon 独家内容。
+艾玛误入奥兹国，被当成下一任桃乐丝，妹妹却能让笔下的故事成真。姐妹在童话之间穿行，试着改写早已安排好的结局。 [原站资料](https://www.namesakecomic.com/the-story)
+
+**v0.1.1 栏目与搜索。** 栏目直接进入原目录。关键词入口沿原实现处理，get_filters 返回空列表。
 
 0.1.0 / en / nsfw=false / contentRating=safe / minAppVersion=1.5.5。
 

@@ -46,46 +46,43 @@ fn edition(s: &str) -> &str {
     }
 }
 fn filters(r: &[u8]) -> Result<Value> {
-    search_filters(
-        r,
-        vec![
-            select(
-                r,
-                "series",
-                "filter.series",
-                &[
-                    ("", "filter.all"),
-                    ("shinchan", "series.shinchan"),
-                    ("hiroshi", "series.hiroshi"),
-                    ("movie", "series.movie"),
-                ],
-                "",
-            )?,
-            select(
-                r,
-                "edition",
-                "filter.edition",
-                &[
-                    ("", "filter.all"),
-                    ("daily", "edition.daily"),
-                    ("serial", "edition.serial"),
-                    ("vertical", "edition.vertical"),
-                ],
-                "",
-            )?,
-            select(
-                r,
-                "sort",
-                "filter.sort",
-                &[
-                    ("catalog", "sort.catalog"),
-                    ("updated", "sort.updated"),
-                    ("title", "sort.title"),
-                ],
-                "catalog",
-            )?,
-        ],
-    )
+    search_filters(vec![
+        select(
+            r,
+            "series",
+            "filter.series",
+            &[
+                ("", "filter.all"),
+                ("shinchan", "series.shinchan"),
+                ("hiroshi", "series.hiroshi"),
+                ("movie", "series.movie"),
+            ],
+            "",
+        )?,
+        select(
+            r,
+            "edition",
+            "filter.edition",
+            &[
+                ("", "filter.all"),
+                ("daily", "edition.daily"),
+                ("serial", "edition.serial"),
+                ("vertical", "edition.vertical"),
+            ],
+            "",
+        )?,
+        select(
+            r,
+            "sort",
+            "filter.sort",
+            &[
+                ("catalog", "sort.catalog"),
+                ("updated", "sort.updated"),
+                ("title", "sort.title"),
+            ],
+            "catalog",
+        )?,
+    ])
 }
 fn settings(r: &[u8]) -> Result<Value> {
     Ok(

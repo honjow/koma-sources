@@ -6,8 +6,7 @@ const LANG_BYTES: &[u8] = b"zh-Hant";
 const BASE: &str = "https://0studiohk.com";
 const CLIENT: &str = "Koma-Source-zerostudio-zh-hant/0.1.0";
 const HAS_FILTERS: bool = true;
-const DESCRIPTION: &str =
-    "香港獨立漫畫書架，包括《三國演義》《聊齋志異》的改編和原創奇幻《星座宮神話》。";
+const DESCRIPTION: &str = "香港獨立漫畫創作把三國人物和聊齋奇談重新畫進繁體漫畫，也在星座神話裡另起天地，讓古典故事與原創奇幻互相映照。";
 const RATING: &str = "suggestive";
 const METADATA: &[u8] = include_bytes!("../metadata.json");
 const SOURCE_INFO: SourceInfo = SourceInfo {

@@ -293,11 +293,11 @@
         "ko": "MAGCOMI"
       },
       "source.description": {
-        "zh-Hans": "MAG Garden 官方漫画站，刊载《轮回的花瓣》《转生贵族的异世界冒险录》等连载，以及短篇和漫画奖入选作品。",
-        "zh-Hant": "MAG Garden 官方漫畫站，刊載《輪迴的花瓣》《轉生貴族的異世界冒險錄》等連載，以及短篇和漫畫獎入選作品。",
-        "en": "Mag Garden’s official manga site, featuring series such as Reincarnation no Kaben and Chronicles of an Aristocrat Reborn in Another World, alongside one-shots and manga award selections.",
-        "ja": "マッグガーデンの公式マンガサイト。『リィンカーネーションの花弁』『転生貴族の異世界冒険録』などの連載に加え、読切や漫画賞の受賞作品を掲載しています。",
-        "ko": "매그 가든 공식 만화 사이트로, 《리인카네이션의 꽃잎》, 《전생귀족의 이세계 모험록》 등의 연재작과 단편, 만화상 수상작을 제공합니다."
+        "zh-Hans": "玛格花园的漫画编辑部，一边让少年借来历代天才的本事，一边写转生贵族闯荡异世界，两个奇幻世界各有自己的规则。",
+        "zh-Hant": "瑪格花園的漫畫編輯部，一邊讓少年借來歷代天才的本事，一邊寫轉生貴族闖蕩異世界，兩個奇幻世界各有自己的規則。",
+        "en": "Mag Garden gives fantasy different rules in different worlds, from a teen wielding the talents of past lives in Petals of Reincarnation to a noble reincarnated into another world.",
+        "ja": "マッグガーデン発の漫画サイト。『リィンカーネーションの花弁』の前世の才能を借りる戦いと、『転生貴族の異世界冒険録』の旅では、同じファンタジーでも世界のルールが違います。",
+        "ko": "맥가든의 만화 사이트. 《리인카네이션의 꽃잎》에서 전생의 재능을 빌리는 싸움과 귀족으로 환생한 주인공의 이세계 모험은 저마다 다른 판타지의 법칙을 보여 줍니다."
       },
       "listing.ongoing": {
         "zh-Hans": "连载中",
@@ -317,5 +317,26 @@
         "magcomi.com"
       ]
     }
-  ]
+  ],
+  "version": "0.1.1",
+  "localizedDescriptions": {
+    "zh-Hans": "玛格花园的漫画编辑部，一边让少年借来历代天才的本事，一边写转生贵族闯荡异世界，两个奇幻世界各有自己的规则。",
+    "zh-Hant": "瑪格花園的漫畫編輯部，一邊讓少年借來歷代天才的本事，一邊寫轉生貴族闖蕩異世界，兩個奇幻世界各有自己的規則。",
+    "en": "Mag Garden gives fantasy different rules in different worlds, from a teen wielding the talents of past lives in Petals of Reincarnation to a noble reincarnated into another world.",
+    "ja": "マッグガーデン発の漫画サイト。『リィンカーネーションの花弁』の前世の才能を借りる戦いと、『転生貴族の異世界冒険録』の旅では、同じファンタジーでも世界のルールが違います。",
+    "ko": "맥가든의 만화 사이트. 《리인카네이션의 꽃잎》에서 전생의 재능을 빌리는 싸움과 귀족으로 환생한 주인공의 이세계 모험은 저마다 다른 판타지의 법칙을 보여 줍니다."
+  },
+  "presentation": {
+    "version": 1,
+    "defaultLocale": "ja",
+    "texts": {
+      "description": {
+        "zh-Hans": "玛格花园的漫画编辑部，一边让少年借来历代天才的本事，一边写转生贵族闯荡异世界，两个奇幻世界各有自己的规则。",
+        "zh-Hant": "瑪格花園的漫畫編輯部，一邊讓少年借來歷代天才的本事，一邊寫轉生貴族闖蕩異世界，兩個奇幻世界各有自己的規則。",
+        "en": "Mag Garden gives fantasy different rules in different worlds, from a teen wielding the talents of past lives in Petals of Reincarnation to a noble reincarnated into another world.",
+        "ja": "マッグガーデン発の漫画サイト。『リィンカーネーションの花弁』の前世の才能を借りる戦いと、『転生貴族の異世界冒険録』の旅では、同じファンタジーでも世界のルールが違います。",
+        "ko": "맥가든의 만화 사이트. 《리인카네이션의 꽃잎》에서 전생의 재능을 빌리는 싸움과 귀족으로 환생한 주인공의 이세계 모험은 저마다 다른 판타지의 법칙을 보여 줍니다."
+      }
+    }
+  }
 }

@@ -1,4 +1,12 @@
 {
+  "version": "0.1.1",
+  "localizedDescriptions": {
+    "zh-Hans": "波兰语独立漫画既有小妖精与獾闯入奇境的荒诞冒险，也有吸血鬼领主醒来的黑暗奇幻，两种气质都出自作者小站。",
+    "zh-Hant": "波蘭語獨立漫畫既有小妖精與獾闖入奇境的荒誕冒險，也有吸血鬼領主醒來的黑暗奇幻，兩種氣質都出自作者小站。",
+    "en": "Polish indie comics from creators’ own sites include an absurd adventure about a goblin and a badger, and dark fantasy about an awakening vampire lord.",
+    "ja": "ゴブリンとアナグマが奇妙な世界に飛び込む愉快な冒険も、吸血鬼の領主が目覚めるダークファンタジーも。作家の個人サイトから生まれたポーランド語のインディー漫画です。",
+    "ko": "고블린과 오소리가 기묘한 세계에 뛰어드는 엉뚱한 모험, 깨어난 흡혈귀 영주의 어두운 판타지. 각기 다른 분위기의 폴란드어 인디 만화를 창작자 사이트에서 만날 수 있습니다."
+  },
   "icon": "icon.png",
   "localizedNames": {
     "zh-Hans": "Comic Fury（波兰语）",
@@ -13,11 +21,11 @@
     "defaultLocale": "en",
     "messages": {
       "source.description": {
-        "zh-Hans": "Comic Fury 上由创作者发布的波兰语网漫，包括《Przygody Krysi》。部分作品保留作者随原图发布的逐话附言。",
-        "zh-Hant": "Comic Fury 上由創作者發表的波蘭語網路漫畫，包括《Przygody Krysi》。部分作品保留作者隨原圖發表的逐話附言。",
-        "en": "Polish webcomics published by creators on Comic Fury, including Przygody Krysi. Some comics include notes posted by their authors alongside the originals.",
-        "ja": "Comic Fury で作者が公開するポーランド語のウェブ漫画を収録。『Przygody Krysi』などの作品があり、一部には作者による各話の補足が付いています。",
-        "ko": "Comic Fury에서 창작자가 공개하는 폴란드어 웹코믹으로, Przygody Krysi 등의 작품을 만날 수 있습니다. 일부 작품에는 회차별 작가의 말이 있습니다."
+        "zh-Hans": "波兰语独立漫画既有小妖精与獾闯入奇境的荒诞冒险，也有吸血鬼领主醒来的黑暗奇幻，两种气质都出自作者小站。",
+        "zh-Hant": "波蘭語獨立漫畫既有小妖精與獾闖入奇境的荒誕冒險，也有吸血鬼領主醒來的黑暗奇幻，兩種氣質都出自作者小站。",
+        "en": "Polish indie comics from creators’ own sites include an absurd adventure about a goblin and a badger, and dark fantasy about an awakening vampire lord.",
+        "ja": "ゴブリンとアナグマが奇妙な世界に飛び込む愉快な冒険も、吸血鬼の領主が目覚めるダークファンタジーも。作家の個人サイトから生まれたポーランド語のインディー漫画です。",
+        "ko": "고블린과 오소리가 기묘한 세계에 뛰어드는 엉뚱한 모험, 깨어난 흡혈귀 영주의 어두운 판타지. 각기 다른 분위기의 폴란드어 인디 만화를 창작자 사이트에서 만날 수 있습니다."
       },
       "listing.popular": {
         "zh-Hans": "热门",
@@ -358,11 +366,11 @@
         "ko": "Comic Fury (폴란드어)"
       },
       "description": {
-        "zh-Hans": "Comic Fury 上由创作者发布的波兰语网漫，包括《Przygody Krysi》。部分作品保留作者随原图发布的逐话附言。",
-        "zh-Hant": "Comic Fury 上由創作者發表的波蘭語網路漫畫，包括《Przygody Krysi》。部分作品保留作者隨原圖發表的逐話附言。",
-        "en": "Polish webcomics published by creators on Comic Fury, including Przygody Krysi. Some comics include notes posted by their authors alongside the originals.",
-        "ja": "Comic Fury で作者が公開するポーランド語のウェブ漫画を収録。『Przygody Krysi』などの作品があり、一部には作者による各話の補足が付いています。",
-        "ko": "Comic Fury에서 창작자가 공개하는 폴란드어 웹코믹으로, Przygody Krysi 등의 작품을 만날 수 있습니다. 일부 작품에는 회차별 작가의 말이 있습니다."
+        "zh-Hans": "波兰语独立漫画既有小妖精与獾闯入奇境的荒诞冒险，也有吸血鬼领主醒来的黑暗奇幻，两种气质都出自作者小站。",
+        "zh-Hant": "波蘭語獨立漫畫既有小妖精與獾闖入奇境的荒誕冒險，也有吸血鬼領主醒來的黑暗奇幻，兩種氣質都出自作者小站。",
+        "en": "Polish indie comics from creators’ own sites include an absurd adventure about a goblin and a badger, and dark fantasy about an awakening vampire lord.",
+        "ja": "ゴブリンとアナグマが奇妙な世界に飛び込む愉快な冒険も、吸血鬼の領主が目覚めるダークファンタジーも。作家の個人サイトから生まれたポーランド語のインディー漫画です。",
+        "ko": "고블린과 오소리가 기묘한 세계에 뛰어드는 엉뚱한 모험, 깨어난 흡혈귀 영주의 어두운 판타지. 각기 다른 분위기의 폴란드어 인디 만화를 창작자 사이트에서 만날 수 있습니다."
       }
     }
   }

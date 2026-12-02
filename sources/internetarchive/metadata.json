@@ -13,11 +13,11 @@
         "ko": "인터넷 아카이브"
       },
       "source.description": {
-        "zh-Hans": "互联网档案馆的公开可读扫描件，包括绘本、历史杂志、老漫画和艺术画册。",
-        "zh-Hant": "網際網路檔案館的公開可讀掃描本，包括繪本、歷史雜誌、老漫畫和藝術畫冊。",
-        "en": "Browse publicly readable scans from the Internet Archive, including illustrated books, historical magazines, vintage comics and art albums.",
-        "ja": "インターネット・アーカイブで公開されている絵本、歴史雑誌、昔のマンガ、画集のスキャンを読めます。",
-        "ko": "인터넷 아카이브의 공개 스캔 자료로 그림책, 옛 잡지와 만화, 미술 화집을 읽을 수 있습니다."
+        "zh-Hans": "扫描的旧漫画、插图书和历史杂志保留了原纸张的色泽与排版，翻看画格、封面与老广告，就像在旧书堆里寻找时代的痕迹。",
+        "zh-Hant": "掃描的舊漫畫、插圖書和歷史雜誌保留了原紙張的色澤與排版，翻看畫格、封面與老廣告，就像在舊書堆裡尋找時代的痕跡。",
+        "en": "Scans of vintage comics, illustrated books and old magazines preserve the look and layout of the printed pages. Panels, covers and period ads make for a rummage through print history.",
+        "ja": "昔の漫画や挿絵本、雑誌をスキャンで読むと、紙の色や当時のレイアウトまで見えてきます。コマや表紙、古い広告から時代を感じられます。",
+        "ko": "오래된 만화와 삽화집, 잡지 스캔에 종이의 색감과 편집이 남아 있습니다. 칸과 표지, 옛 광고를 넘기다 보면 당대 인쇄물의 분위기가 전해집니다."
       },
       "listing.picture_books": {
         "zh-Hans": "公版绘本",
@@ -60,6 +60,27 @@
         "en": "Archive collection",
         "ja": "アーカイブ分類",
         "ko": "아카이브 분류"
+      }
+    }
+  },
+  "version": "0.1.1",
+  "localizedDescriptions": {
+    "zh-Hans": "扫描的旧漫画、插图书和历史杂志保留了原纸张的色泽与排版，翻看画格、封面与老广告，就像在旧书堆里寻找时代的痕迹。",
+    "zh-Hant": "掃描的舊漫畫、插圖書和歷史雜誌保留了原紙張的色澤與排版，翻看畫格、封面與老廣告，就像在舊書堆裡尋找時代的痕跡。",
+    "en": "Scans of vintage comics, illustrated books and old magazines preserve the look and layout of the printed pages. Panels, covers and period ads make for a rummage through print history.",
+    "ja": "昔の漫画や挿絵本、雑誌をスキャンで読むと、紙の色や当時のレイアウトまで見えてきます。コマや表紙、古い広告から時代を感じられます。",
+    "ko": "오래된 만화와 삽화집, 잡지 스캔에 종이의 색감과 편집이 남아 있습니다. 칸과 표지, 옛 광고를 넘기다 보면 당대 인쇄물의 분위기가 전해집니다."
+  },
+  "presentation": {
+    "version": 1,
+    "defaultLocale": "en",
+    "texts": {
+      "description": {
+        "zh-Hans": "扫描的旧漫画、插图书和历史杂志保留了原纸张的色泽与排版，翻看画格、封面与老广告，就像在旧书堆里寻找时代的痕迹。",
+        "zh-Hant": "掃描的舊漫畫、插圖書和歷史雜誌保留了原紙張的色澤與排版，翻看畫格、封面與老廣告，就像在舊書堆裡尋找時代的痕跡。",
+        "en": "Scans of vintage comics, illustrated books and old magazines preserve the look and layout of the printed pages. Panels, covers and period ads make for a rummage through print history.",
+        "ja": "昔の漫画や挿絵本、雑誌をスキャンで読むと、紙の色や当時のレイアウトまで見えてきます。コマや表紙、古い広告から時代を感じられます。",
+        "ko": "오래된 만화와 삽화집, 잡지 스캔에 종이의 색감과 편집이 남아 있습니다. 칸과 표지, 옛 광고를 넘기다 보면 당대 인쇄물의 분위기가 전해집니다."
       }
     }
   }

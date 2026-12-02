@@ -18,17 +18,8 @@ fn listings(r: &[u8]) -> Result<Value> {
         {"id":"popular","name":label(r,"listing.catalog")?,"supportsPaging":false,"supportsFilters":false}]}))
 }
 
-fn filters(r: &[u8]) -> Result<Value> {
-    let mut result = json!({"filters":[{"id":"status","type":"select","scope":"search",
-        "name":label(r,"filter.status")?,"default":"",
-        "options":[{"value":"","label":label(r,"filter.all")?},
-            {"value":"ongoing","label":label(r,"status.ongoing")?},
-            {"value":"completed","label":label(r,"status.completed")?},
-            {"value":"hiatus","label":label(r,"status.hiatus")?}]}]});
-    if koma_source_sdk::source_protocol::feature(r, b"source_filter_search_without_query_v1") {
-        result["useSearchForFilters"] = json!(true);
-    }
-    Ok(result)
+fn filters(_: &[u8]) -> Result<Value> {
+    Ok(json!({"useSearchForFilters":false,"filters":[]}))
 }
 
 fn browse(v: &Value, search: bool) -> Result<Value> {

@@ -16,7 +16,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "3Hentai 的中文漫畫圖集，標示作者、社團、角色與題材標籤，每冊圖集可連續閱讀。",
+    description: "面向中文讀者的成人漫畫圖集，從同人社團的小冊到個人畫師的原創短篇，同一創作者的不同作品也能連起來看。",
     content_rating: "adult",
 };
 koma_source_sdk::koma_source_buffers! {payload:1048000,http_out:MAX,body:MAX,http_req:32768,scratch:8192,}
@@ -1287,9 +1287,9 @@ fn listing_filter_scope_host(r: &[u8]) -> bool {
 }
 fn run_get_listings(r: &[u8]) -> u32 {
     let data = if listing_filter_scope_host(r) {
-        r#"{"listings":[{"id":"listing:popular","name":"热门","supportsPaging":true},{"id":"listing:latest","name":"最新","supportsPaging":true,"supportsFilters":false}]}"#
+        r#"{"listings":[{"id":"listing:popular","name":"热门","supportsPaging":true,"supportsFilters":false},{"id":"listing:latest","name":"最新","supportsPaging":true,"supportsFilters":false}]}"#
     } else {
-        r#"{"listings":[{"id":"listing:popular","name":"热门","supportsPaging":true}]}"#
+        r#"{"listings":[{"id":"listing:popular","name":"热门","supportsPaging":true,"supportsFilters":false}]}"#
     };
     response_buffer().write_success("get_listings", data.as_bytes())
 }
@@ -1299,11 +1299,11 @@ fn run_get_home(_: &[u8]) -> u32 {
 fn run_get_filters(_: &[u8]) -> u32 {
     // Browse and search have different established sorts; an absent choice
     // preserves those routes, while explicit Recent maps to the empty sort.
-    response_buffer().write_success("get_filters", r#"{"filters":[
-      {"id":"sort","name":"排序","type":"select","options":[{"value":"recent","label":"最新"},{"value":"popular","label":"总热门"},{"value":"popular-7d","label":"本周热门"},{"value":"popular-24h","label":"今日热门"}]},
-      {"id":"tags","name":"标签","type":"text"},{"id":"male_tags","name":"男性标签","type":"text"},{"id":"female_tags","name":"女性标签","type":"text"},
-      {"id":"series","name":"系列","type":"text"},{"id":"characters","name":"角色","type":"text"},{"id":"artists","name":"作者","type":"text"},
-      {"id":"groups","name":"社团","type":"text"},{"id":"languages","name":"语言","type":"text"},{"id":"pages","name":"页数","type":"text"}]}"#.as_bytes())
+    response_buffer().write_success("get_filters", r#"{"useSearchForFilters":false,"filters":[
+      {"scope":"search","id":"sort","name":"排序","type":"select","options":[{"value":"recent","label":"最新"},{"value":"popular","label":"总热门"},{"value":"popular-7d","label":"本周热门"},{"value":"popular-24h","label":"今日热门"}]},
+      {"scope":"search","id":"tags","name":"标签","type":"text"},{"scope":"search","id":"male_tags","name":"男性标签","type":"text"},{"scope":"search","id":"female_tags","name":"女性标签","type":"text"},
+      {"scope":"search","id":"series","name":"系列","type":"text"},{"scope":"search","id":"characters","name":"角色","type":"text"},{"scope":"search","id":"artists","name":"作者","type":"text"},
+      {"scope":"search","id":"groups","name":"社团","type":"text"},{"scope":"search","id":"languages","name":"语言","type":"text"},{"scope":"search","id":"pages","name":"页数","type":"text"}]}"#.as_bytes())
 }
 fn run_get_settings(_: &[u8]) -> u32 {
     response_buffer().write_success("get_settings", r#"{"settings":[{"id":"full_title","name":"显示完整标题","kind":"toggle","default":"true"}]}"#.as_bytes())

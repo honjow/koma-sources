@@ -2,7 +2,7 @@
   "id": "com.ozyandmillie.en.koma",
   "sourceId": "com.ozyandmillie.en.koma",
   "name": "Ozy and Millie",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "language": "en",
   "homepage": "https://ozyandmillie.org/1998/index.html",
   "author": "Koma source contributors",
@@ -10,7 +10,7 @@
   "contentRating": "safe",
   "minAppVersion": "1.5.5",
   "icon": "icon.png",
-  "useSearchForFilters": true,
+  "useSearchForFilters": false,
   "requestLimits": [
     {
       "group": "ozyandmillie-en-site",
@@ -39,11 +39,11 @@
         "ko": "Ozy and Millie"
       },
       "description": {
-        "zh-Hans": "Dana Simpson 的校园短篇。爱闯祸的 Millie 与沉静的 Ozy 是两只小狐狸，他们的学校生活夹杂着龙、哲学和冷幽默。收录 1998–2008 年官网档案。",
-        "zh-Hant": "Dana Simpson 的校園短篇。愛闖禍的 Millie 與沉靜的 Ozy 是兩隻小狐狸，他們的校園生活有龍、哲學和冷幽默。收錄 1998–2008 年官網檔案。",
-        "en": "Dana Simpson’s strip follows two young foxes, mischievous Millie and thoughtful Ozy, through school, friendship and the occasional dragon. Read the 1998–2008 author archive.",
-        "ja": "ダナ・シンプソンの短編。いたずら好きのミリーと物静かなオジー、二匹の子ギツネが学校や友情、時にはドラゴンと向き合います。公式の1998〜2008年分を収録。",
-        "ko": "다나 심프슨의 단편 만화. 장난꾸러기 밀리와 사려 깊은 오지는 학교와 우정, 가끔은 용과 맞닥뜨리는 어린 여우들입니다. 작가의 1998~2008년 기록을 읽을 수 있습니다."
+        "zh-Hans": "爱闯祸的米莉和爱思考的奥兹是两只小狐狸，校园里的机灵对话和龙家长的古怪哲理，把成长写成带刺又温柔的短漫。",
+        "zh-Hant": "愛闖禍的米莉和愛思考的奧茲是兩隻小狐狸，校園裡的機靈對話和龍家長的古怪哲理，把成長寫成帶刺又溫柔的短漫。",
+        "en": "Mischievous Millie and thoughtful Ozy are two young foxes whose sharp schoolyard banter and a dragon parent’s odd wisdom make for a tender, prickly coming-of-age strip.",
+        "ja": "お騒がせなミリーと考え深いオジーは子ギツネのふたり。学校での機転の利いた会話と、ドラゴンの親の妙な哲学が、成長を描く短編に温かさと毒を添えます。",
+        "ko": "말썽꾸러기 밀리와 생각 많은 오지는 어린 여우입니다. 학교에서 오가는 재치 있는 말과 용 부모의 엉뚱한 철학이 다정하면서도 따끔한 성장 만화를 만듭니다."
       }
     }
   },
@@ -241,11 +241,11 @@
         "ko": "최신순"
       },
       "source.description": {
-        "zh-Hans": "Dana Simpson 的校园短篇。爱闯祸的 Millie 与沉静的 Ozy 是两只小狐狸，他们的学校生活夹杂着龙、哲学和冷幽默。收录 1998–2008 年官网档案。",
-        "zh-Hant": "Dana Simpson 的校園短篇。愛闖禍的 Millie 與沉靜的 Ozy 是兩隻小狐狸，他們的校園生活有龍、哲學和冷幽默。收錄 1998–2008 年官網檔案。",
-        "en": "Dana Simpson’s strip follows two young foxes, mischievous Millie and thoughtful Ozy, through school, friendship and the occasional dragon. Read the 1998–2008 author archive.",
-        "ja": "ダナ・シンプソンの短編。いたずら好きのミリーと物静かなオジー、二匹の子ギツネが学校や友情、時にはドラゴンと向き合います。公式の1998〜2008年分を収録。",
-        "ko": "다나 심프슨의 단편 만화. 장난꾸러기 밀리와 사려 깊은 오지는 학교와 우정, 가끔은 용과 맞닥뜨리는 어린 여우들입니다. 작가의 1998~2008년 기록을 읽을 수 있습니다."
+        "zh-Hans": "爱闯祸的米莉和爱思考的奥兹是两只小狐狸，校园里的机灵对话和龙家长的古怪哲理，把成长写成带刺又温柔的短漫。",
+        "zh-Hant": "愛闖禍的米莉和愛思考的奧茲是兩隻小狐狸，校園裡的機靈對話和龍家長的古怪哲理，把成長寫成帶刺又溫柔的短漫。",
+        "en": "Mischievous Millie and thoughtful Ozy are two young foxes whose sharp schoolyard banter and a dragon parent’s odd wisdom make for a tender, prickly coming-of-age strip.",
+        "ja": "お騒がせなミリーと考え深いオジーは子ギツネのふたり。学校での機転の利いた会話と、ドラゴンの親の妙な哲学が、成長を描く短編に温かさと毒を添えます。",
+        "ko": "말썽꾸러기 밀리와 생각 많은 오지는 어린 여우입니다. 학교에서 오가는 재치 있는 말과 용 부모의 엉뚱한 철학이 다정하면서도 따끔한 성장 만화를 만듭니다."
       },
       "status.unknown": {
         "zh-Hans": "未标明",
@@ -271,5 +271,12 @@
       "outputSha256": "ba04232d801502c45fc330ca414bb28ef23eebf1681f7f592f85aa13ddfb1b0f",
       "processing": "从作者首页轮播插画 single-03.png 的主角格裁取 Millie 的脸与耳朵。剔除上方对白，保留白纸、墨线和格内原背景。162×162 像素裁片放进 176×176 透明方图。"
     }
+  },
+  "localizedDescriptions": {
+    "zh-Hans": "爱闯祸的米莉和爱思考的奥兹是两只小狐狸，校园里的机灵对话和龙家长的古怪哲理，把成长写成带刺又温柔的短漫。",
+    "zh-Hant": "愛闖禍的米莉和愛思考的奧茲是兩隻小狐狸，校園裡的機靈對話和龍家長的古怪哲理，把成長寫成帶刺又溫柔的短漫。",
+    "en": "Mischievous Millie and thoughtful Ozy are two young foxes whose sharp schoolyard banter and a dragon parent’s odd wisdom make for a tender, prickly coming-of-age strip.",
+    "ja": "お騒がせなミリーと考え深いオジーは子ギツネのふたり。学校での機転の利いた会話と、ドラゴンの親の妙な哲学が、成長を描く短編に温かさと毒を添えます。",
+    "ko": "말썽꾸러기 밀리와 생각 많은 오지는 어린 여우입니다. 학교에서 오가는 재치 있는 말과 용 부모의 엉뚱한 철학이 다정하면서도 따끔한 성장 만화를 만듭니다."
   }
 }

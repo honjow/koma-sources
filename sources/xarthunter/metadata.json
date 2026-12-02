@@ -1,4 +1,13 @@
 {
+  "localizedDescriptions": {
+    "zh-Hans": "围绕成人摄影品牌 X-Art 呈现人物写真，以模特为主角的成套拍摄常用室内布景、柔和光线和连续构图营造私密氛围。",
+    "zh-Hant": "圍繞成人攝影品牌 X-Art 呈現人物寫真，以模特兒為主角的成套拍攝常用室內布景、柔和光線和連續構圖營造私密氛圍。",
+    "en": "Photo essays featuring models from the adult photography brand X-Art, with series that use indoor settings, soft light and sequential framing to create an intimate atmosphere.",
+    "ja": "成人向け写真ブランドX-Artのモデルを中心にした組写真。室内のセットや柔らかな光、連続する構図で親密な空気をつくる。",
+    "ko": "성인 사진 브랜드 엑스아트의 모델을 중심으로 한 연작 사진. 실내 배경과 부드러운 빛, 이어지는 구도로 사적인 분위기를 만든다."
+  },
+  "useSearchForFilters": false,
+  "version": "0.1.1",
   "icon": "icon.png",
   "homepage": "https://www.xarthunter.com",
   "nsfw": true,
@@ -198,11 +207,11 @@
         "ko": "응답이 너무 커서 전체를 불러올 수 없습니다."
       },
       "source.description": {
-        "zh-Hans": "XArt Hunter 收录 X-Art 品牌写真，包括 Nikki Hill 的 Darling Nikki 与 Isabella 的 Sweet Memories。以独立照片图集呈现，排除原站视频条目。",
-        "zh-Hant": "XArt Hunter 收錄 X-Art 品牌寫真，包括 Nikki Hill 的 Darling Nikki 與 Isabella 的 Sweet Memories。以獨立照片圖集呈現，排除原站影片項目。",
-        "en": "XArt Hunter collects X-Art photo sets such as Nikki Hill’s Darling Nikki and Isabella’s Sweet Memories. It presents still-photo galleries and excludes the site’s video entries.",
-        "ja": "XArt Hunterは、Nikki HillのDarling NikkiやIsabellaのSweet Memoriesなど、X-Artの写真集を掲載しています。写真のみを収録し、原サイトの動画は対象外です。",
-        "ko": "XArt Hunter는 Nikki Hill의 Darling Nikki와 Isabella의 Sweet Memories 등 X-Art 화보를 모아 제공합니다. 사진으로 구성된 화보를 수록하며 원본 사이트의 동영상 항목은 제외합니다."
+        "zh-Hans": "围绕成人摄影品牌 X-Art 呈现人物写真，以模特为主角的成套拍摄常用室内布景、柔和光线和连续构图营造私密氛围。",
+        "zh-Hant": "圍繞成人攝影品牌 X-Art 呈現人物寫真，以模特兒為主角的成套拍攝常用室內布景、柔和光線和連續構圖營造私密氛圍。",
+        "en": "Photo essays featuring models from the adult photography brand X-Art, with series that use indoor settings, soft light and sequential framing to create an intimate atmosphere.",
+        "ja": "成人向け写真ブランドX-Artのモデルを中心にした組写真。室内のセットや柔らかな光、連続する構図で親密な空気をつくる。",
+        "ko": "성인 사진 브랜드 엑스아트의 모델을 중심으로 한 연작 사진. 실내 배경과 부드러운 빛, 이어지는 구도로 사적인 분위기를 만든다."
       },
       "source.name": {
         "zh-Hans": "XArt Hunter",
@@ -240,11 +249,11 @@
         "ko": "XArt Hunter"
       },
       "description": {
-        "zh-Hans": "XArt Hunter 收录 X-Art 品牌写真，包括 Nikki Hill 的 Darling Nikki 与 Isabella 的 Sweet Memories。以独立照片图集呈现，排除原站视频条目。",
-        "zh-Hant": "XArt Hunter 收錄 X-Art 品牌寫真，包括 Nikki Hill 的 Darling Nikki 與 Isabella 的 Sweet Memories。以獨立照片圖集呈現，排除原站影片項目。",
-        "en": "XArt Hunter collects X-Art photo sets such as Nikki Hill’s Darling Nikki and Isabella’s Sweet Memories. It presents still-photo galleries and excludes the site’s video entries.",
-        "ja": "XArt Hunterは、Nikki HillのDarling NikkiやIsabellaのSweet Memoriesなど、X-Artの写真集を掲載しています。写真のみを収録し、原サイトの動画は対象外です。",
-        "ko": "XArt Hunter는 Nikki Hill의 Darling Nikki와 Isabella의 Sweet Memories 등 X-Art 화보를 모아 제공합니다. 사진으로 구성된 화보를 수록하며 원본 사이트의 동영상 항목은 제외합니다."
+        "zh-Hans": "围绕成人摄影品牌 X-Art 呈现人物写真，以模特为主角的成套拍摄常用室内布景、柔和光线和连续构图营造私密氛围。",
+        "zh-Hant": "圍繞成人攝影品牌 X-Art 呈現人物寫真，以模特兒為主角的成套拍攝常用室內布景、柔和光線和連續構圖營造私密氛圍。",
+        "en": "Photo essays featuring models from the adult photography brand X-Art, with series that use indoor settings, soft light and sequential framing to create an intimate atmosphere.",
+        "ja": "成人向け写真ブランドX-Artのモデルを中心にした組写真。室内のセットや柔らかな光、連続する構図で親密な空気をつくる。",
+        "ko": "성인 사진 브랜드 엑스아트의 모델을 중심으로 한 연작 사진. 실내 배경과 부드러운 빛, 이어지는 구도로 사적인 분위기를 만든다."
       }
     }
   }

@@ -1,10 +1,10 @@
 # 3Hentai 中文 0.1.5
 
-## 0.1.10 簡介與多語言顯示
+## 0.1.11 簡介與多語言顯示
 
-3Hentai 的中文漫畫圖集，標示作者、社團、角色與題材標籤，每冊圖集可連續閱讀。
+面向中文讀者的成人漫畫圖集，從同人社團的小冊到個人畫師的原創短篇，同一創作者的不同作品也能連起來看。 [原站资料](https://3hentai.net/language/chinese)
 
-零參 `source_info` 固定使用以上基準簡介；`metadata.localization` 僅新增 `source.description` 的繁中、簡中與英文文案，供支援的宿主顯示。
+零參 `source_info` 使用上述基準簡介。支援多語言的宿主可顯示簡中、繁中、英語、日語與韓語版本。
 
 独立源身份 `com.hentai3.zh.koma`，API 0.2，主页 `https://3hentai.net`，最低App0.1.1。公开中文popular列表、搜索、筛选、详情、单作品章节及原图描述已实现；latest、home不提供。混合成人源，单作品分级及用量未知。不登录、不发送凭据。
 
@@ -28,7 +28,7 @@
 
 ## 搜索与目录筛选（0.1.5）
 
-按固定参考提供排序及 Tags、Male Tags、Female Tags、Series、Characters、Artists、Groups、Languages、Pages 文本筛选。逗号拆分、去首尾空白、完整 Unicode 小写、负号排除与性别标记沿参考；搜索和浏览均消费明确选择，并始终追加 `language:chinese`。原搜索默认 `sort=`，热门默认 `/language/chinese/?sort=popular` 及原完整URL游标不变；排序 schema 不设置跨操作统一默认，只有用户选择才改变。筛选后的浏览/搜索使用实际原 search 页面和数字游标，核原下一页查询、排序和页码。
+按固定参考提供排序及 Tags、Male Tags、Female Tags、Series、Characters、Artists、Groups、Languages、Pages 文本筛选。逗号拆分、去首尾空白、完整 Unicode 小写、负号排除与性别标记沿参考；筛选面板仅用于关键词搜索，旧浏览请求仍消费明确传入的参数。两条路径始终追加 `language:chinese`。原搜索默认 `sort=`，热门默认 `/language/chinese/?sort=popular` 及原完整URL游标不变；排序 schema 不设置跨操作统一默认，只有用户选择才改变。筛选后的浏览/搜索使用实际原 search 页面和数字游标，核原下一页查询、排序和页码。
 
 桌面生产WASM真实 `love + yaoi + popular` 搜索及筛选热门各前两页25条、游标推进；recent、负号排除及空结果具名通过。原 C++ Host 真实保存的已筛选HTML核标签、排除及sort；旧0.1.4与候选默认搜索/热门URL和data对照使用明确受控HTML，不冒原站原体；完整/短标题关闭对照保持。非法筛选在HTTP前失败。设备 Native 筛选控件和普通分页另验。
 
@@ -40,7 +40,7 @@
 
 ## 独立最新列表候选
 
-固定参考 `949dea252eb8e867b7b40834a26e13088764ff55` 将最新更新作为独立中文语言列表，按 `/language/chinese/{page}` 取页；源内候选保留热门及原有热门筛选，并增加 latest。仅在宿主声明 `source_listing_filter_scope_v1` 时显示最新，并声明 `supportsFilters:false`；旧宿主仍只展示原热门，搜索和原热门筛选保持。2026-11-06 官网最新前两页以及热门标签筛选页均为 HTTP 200，实际 WASM 与 HTML 桥回放各 25 条，最新游标从 2 前进至 3。237 实机已核热门排序保持、切最新隐藏浏览筛选、切回热门保留值；最新内容的完整阅读路径和正式源发布仍未验收。
+固定参考 `949dea252eb8e867b7b40834a26e13088764ff55` 将最新更新作为独立中文语言列表，按 `/language/chinese/{page}` 取页；源内候选保留热门及原有热门筛选，并增加 latest。仅在宿主声明 `source_listing_filter_scope_v1` 时显示最新，并声明 `supportsFilters:false`；旧宿主仍只展示原热门，该段记录 0.1.10 及以前的筛选入口。当前热门和最新均关闭浏览态筛选，原请求参数仍可解析。2026-11-06 官网最新前两页以及热门标签筛选页均为 HTTP 200，实际 WASM 与 HTML 桥回放各 25 条，最新游标从 2 前进至 3。237 实机已核热门排序保持、切最新隐藏浏览筛选、切回热门保留值；最新内容的完整阅读路径和正式源发布仍未验收。
 
 ## 2026-11-10 显示名精简
 

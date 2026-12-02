@@ -1,15 +1,35 @@
 {
+  "presentation": {
+    "version": 1,
+    "defaultLocale": "en",
+    "texts": {
+      "description": {
+        "zh-Hans": "每期镜头聚焦不同的角色扮演者，从角色服装到神情和布景，摄影团队用一组组专题肖像呈现扮演者对角色的理解。",
+        "zh-Hant": "每期鏡頭聚焦不同的角色扮演者，從角色服裝到神情和布景，攝影團隊用一組組專題肖像呈現扮演者對角色的理解。",
+        "en": "The Variant puts a different cosplayer in the spotlight each month, using costume, expression and setting to show their take on a character.",
+        "ja": "The Variantの月替わり特集では、コスプレイヤーごとに衣装、表情、背景を通してキャラクターの解釈を写し出す。",
+        "ko": "더 배리언트는 매달 다른 코스플레이어에 주목한다. 의상과 표정, 배경을 살린 인물 사진으로 각자의 캐릭터 해석을 보여 준다."
+      }
+    }
+  },
+  "localizedDescriptions": {
+    "zh-Hans": "每期镜头聚焦不同的角色扮演者，从角色服装到神情和布景，摄影团队用一组组专题肖像呈现扮演者对角色的理解。",
+    "zh-Hant": "每期鏡頭聚焦不同的角色扮演者，從角色服裝到神情和布景，攝影團隊用一組組專題肖像呈現扮演者對角色的理解。",
+    "en": "The Variant puts a different cosplayer in the spotlight each month, using costume, expression and setting to show their take on a character.",
+    "ja": "The Variantの月替わり特集では、コスプレイヤーごとに衣装、表情、背景を通してキャラクターの解釈を写し出す。",
+    "ko": "더 배리언트는 매달 다른 코스플레이어에 주목한다. 의상과 표정, 배경을 살린 인물 사진으로 각자의 캐릭터 해석을 보여 준다."
+  },
   "id": "com.thevariant.en.koma",
   "name": "The Variant",
   "homepage": "https://www.the-variant.com/previous-spotlights/",
   "language": "en",
   "author": "Koma source contributors",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "nsfw": false,
   "contentRating": "suggestive",
   "minAppVersion": "1.5.5",
   "icon": "icon.png",
-  "useSearchForFilters": true,
+  "useSearchForFilters": false,
   "requestLimits": [
     {
       "group": "thevariant-en-public",
@@ -194,11 +214,11 @@
         "ko": "The Variant 코스프레 사진"
       },
       "source.description": {
-        "zh-Hans": "The Variant 摄影团队的公开月度 Cosplay 特辑，收录 LuminaLuxe、Foggy Knight 等扮演者的专题组照。",
-        "zh-Hant": "The Variant 攝影團隊的公開月度 Cosplay 特輯，收錄 LuminaLuxe、Foggy Knight 等扮演者的專題組照。",
-        "en": "The Variant’s public monthly cosplay spotlights, including photo features on LuminaLuxe, Foggy Knight and other performers.",
-        "ja": "The Variant の公開月間コスプレ特集。LuminaLuxe や Foggy Knight などの撮り下ろし写真を収録。",
-        "ko": "The Variant의 공개 월간 코스프레 특집입니다. LuminaLuxe, Foggy Knight 등 여러 코스어의 사진을 볼 수 있습니다."
+        "zh-Hans": "每期镜头聚焦不同的角色扮演者，从角色服装到神情和布景，摄影团队用一组组专题肖像呈现扮演者对角色的理解。",
+        "zh-Hant": "每期鏡頭聚焦不同的角色扮演者，從角色服裝到神情和布景，攝影團隊用一組組專題肖像呈現扮演者對角色的理解。",
+        "en": "The Variant puts a different cosplayer in the spotlight each month, using costume, expression and setting to show their take on a character.",
+        "ja": "The Variantの月替わり特集では、コスプレイヤーごとに衣装、表情、背景を通してキャラクターの解釈を写し出す。",
+        "ko": "더 배리언트는 매달 다른 코스플레이어에 주목한다. 의상과 표정, 배경을 살린 인물 사진으로 각자의 캐릭터 해석을 보여 준다."
       }
     }
   },

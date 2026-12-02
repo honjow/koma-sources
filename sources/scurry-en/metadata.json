@@ -2,7 +2,7 @@
   "id": "com.scurry.en.koma",
   "sourceId": "com.scurry.en.koma",
   "name": "Scurry",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "language": "en",
   "homepage": "https://www.scurrycomic.com/scurryoriginalhome",
   "author": "Koma source contributors",
@@ -10,7 +10,7 @@
   "contentRating": "safe",
   "minAppVersion": "1.5.5",
   "icon": "icon.png",
-  "useSearchForFilters": true,
+  "useSearchForFilters": false,
   "requestLimits": [
     {
       "group": "scurry-en-site",
@@ -40,11 +40,11 @@
         "ko": "Scurry"
       },
       "description": {
-        "zh-Hans": "Mac Smith 的全彩动物奇幻。人类消失后，老鼠斥候 Wix 为族群外出觅食，却迷失在危机四伏的森林。收录作者官网完结正篇。",
-        "zh-Hant": "Mac Smith 的全彩動物奇幻。人類消失後，老鼠斥候 Wix 為族群外出覓食，卻迷失在危機四伏的森林。收錄作者官網完結正篇。",
-        "en": "In Mac Smith’s animal fantasy, the mouse scout Wix searches for food after humans disappear and loses his way in a dangerous forest. This is the complete original webcomic.",
-        "ja": "マック・スミスの動物ファンタジー。人間が消えた世界で、ネズミの斥候ウィックスは食料を探すうち、危険な森で道に迷います。公式ウェブ版の本編を収録。",
-        "ko": "맥 스미스의 동물 판타지. 인간이 사라진 세상에서 먹이를 찾던 생쥐 정찰병 윅스가 위험한 숲에서 길을 잃습니다. 공식 웹 연재 본편을 모두 담았습니다."
+        "zh-Hans": "人类消失后，鼠群陷入饥荒，小侦察员外出找粮却迷失在危机四伏的森林。细密彩绘把小动物的求生画得惊心动魄。",
+        "zh-Hant": "人類消失後，鼠群陷入飢荒，小偵察員外出找糧卻迷失在危機四伏的森林。細密彩繪把小動物的求生畫得驚心動魄。",
+        "en": "After humans vanish, a starving mouse colony sends a young scout for food, and he loses his way in a dangerous forest. Detailed painted art makes small-scale survival feel harrowing.",
+        "ja": "人間が消えて飢えに苦しむネズミたち。食料を探しに出た小さな斥候は危険な森で道に迷います。緻密な彩色で描く、息をのむサバイバルです。",
+        "ko": "인간이 사라진 뒤 생쥐 무리는 굶주림에 빠집니다. 먹이를 찾아 나선 어린 정찰병이 위험한 숲에서 길을 잃고, 세밀한 채색 그림이 작은 동물의 생존을 긴박하게 전합니다."
       }
     }
   },
@@ -242,11 +242,11 @@
         "ko": "최신순"
       },
       "source.description": {
-        "zh-Hans": "Mac Smith 的全彩动物奇幻。人类消失后，老鼠斥候 Wix 为族群外出觅食，却迷失在危机四伏的森林。收录作者官网完结正篇。",
-        "zh-Hant": "Mac Smith 的全彩動物奇幻。人類消失後，老鼠斥候 Wix 為族群外出覓食，卻迷失在危機四伏的森林。收錄作者官網完結正篇。",
-        "en": "In Mac Smith’s animal fantasy, the mouse scout Wix searches for food after humans disappear and loses his way in a dangerous forest. This is the complete original webcomic.",
-        "ja": "マック・スミスの動物ファンタジー。人間が消えた世界で、ネズミの斥候ウィックスは食料を探すうち、危険な森で道に迷います。公式ウェブ版の本編を収録。",
-        "ko": "맥 스미스의 동물 판타지. 인간이 사라진 세상에서 먹이를 찾던 생쥐 정찰병 윅스가 위험한 숲에서 길을 잃습니다. 공식 웹 연재 본편을 모두 담았습니다."
+        "zh-Hans": "人类消失后，鼠群陷入饥荒，小侦察员外出找粮却迷失在危机四伏的森林。细密彩绘把小动物的求生画得惊心动魄。",
+        "zh-Hant": "人類消失後，鼠群陷入飢荒，小偵察員外出找糧卻迷失在危機四伏的森林。細密彩繪把小動物的求生畫得驚心動魄。",
+        "en": "After humans vanish, a starving mouse colony sends a young scout for food, and he loses his way in a dangerous forest. Detailed painted art makes small-scale survival feel harrowing.",
+        "ja": "人間が消えて飢えに苦しむネズミたち。食料を探しに出た小さな斥候は危険な森で道に迷います。緻密な彩色で描く、息をのむサバイバルです。",
+        "ko": "인간이 사라진 뒤 생쥐 무리는 굶주림에 빠집니다. 먹이를 찾아 나선 어린 정찰병이 위험한 숲에서 길을 잃고, 세밀한 채색 그림이 작은 동물의 생존을 긴박하게 전합니다."
       },
       "status.unknown": {
         "zh-Hans": "未标明",
@@ -272,5 +272,12 @@
       "outputSha256": "bad4435be4bf6f08998d85ff895308404fe1512fcf55caf13709403995426c93",
       "processing": "从官网页头原图分离与 favicon 相同的鼠首徽记。保留原金色线条与发光轮廓，去掉深色页头与相邻文字，居中放入透明方图，未放大。"
     }
+  },
+  "localizedDescriptions": {
+    "zh-Hans": "人类消失后，鼠群陷入饥荒，小侦察员外出找粮却迷失在危机四伏的森林。细密彩绘把小动物的求生画得惊心动魄。",
+    "zh-Hant": "人類消失後，鼠群陷入飢荒，小偵察員外出找糧卻迷失在危機四伏的森林。細密彩繪把小動物的求生畫得驚心動魄。",
+    "en": "After humans vanish, a starving mouse colony sends a young scout for food, and he loses his way in a dangerous forest. Detailed painted art makes small-scale survival feel harrowing.",
+    "ja": "人間が消えて飢えに苦しむネズミたち。食料を探しに出た小さな斥候は危険な森で道に迷います。緻密な彩色で描く、息をのむサバイバルです。",
+    "ko": "인간이 사라진 뒤 생쥐 무리는 굶주림에 빠집니다. 먹이를 찾아 나선 어린 정찰병이 위험한 숲에서 길을 잃고, 세밀한 채색 그림이 작은 동물의 생존을 긴박하게 전합니다."
   }
 }

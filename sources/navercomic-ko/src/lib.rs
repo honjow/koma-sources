@@ -35,7 +35,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "ko",
     author: "Koma",
-    description: "Naver 韩国官方条漫平台，既有按星期更新的正式连载，也有创作者投稿的「最佳挑战」与「挑战漫画」。",
+    description: "韩国正版条漫的连载阵地，每周七天都有各自的追更日程，也能看到新人从挑战漫画起步、一路走向正式连载的作品。",
     content_rating: "safe",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {
@@ -384,7 +384,7 @@ fn listings(request: &[u8]) -> Result<Value> {
         let name = catalog
             .text(&context, key, fallback, &mut buffer)
             .map_err(|_| "internal_error")?;
-        listings.push(json!({"id":id,"name":name,"supportsPaging":paged}));
+        listings.push(json!({"id":id,"name":name,"supportsPaging":paged,"supportsFilters":false}));
     }
     Ok(json!({"listings":listings}))
 }
@@ -507,7 +507,10 @@ fn run_get_home(_: &[u8]) -> u32 {
     port::write_failure("get_home", "not_implemented")
 }
 fn run_get_filters(_: &[u8]) -> u32 {
-    port::write_failure("get_filters", "not_implemented")
+    port::write_result(
+        "get_filters",
+        Ok(json!({"useSearchForFilters":false,"filters":[]})),
+    )
 }
 fn run_get_settings(_: &[u8]) -> u32 {
     port::write_failure("get_settings", "not_implemented")

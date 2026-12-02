@@ -8,7 +8,7 @@ const CLIENT: &str = "Koma-Source-strays-en/0.1.0";
 const HAS_SETTINGS: bool = true;
 const HAS_FILTERS: bool = true;
 const ORDER_KEY: &str = "chapterOrder_strays";
-const DESCRIPTION: &str = "A young wolf-shifter named Meela and a taciturn mercenary named Feral uncover their pasts in the world of Meoley. The creators’ site has all three volumes and the epilogue.";
+const DESCRIPTION: &str = "Meela, an orphan who can turn into a wolf, tags along with a taciturn mercenary. Their fantasy journey slowly reveals the pasts they rarely speak of.";
 const METADATA: &[u8] = include_bytes!("../metadata.json");
 const SOURCE_INFO: SourceInfo = SourceInfo {
     id: ID,

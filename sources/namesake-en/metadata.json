@@ -2,7 +2,7 @@
   "id": "com.namesake.en.koma",
   "sourceId": "com.namesake.en.koma",
   "name": "Namesake",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "language": "en",
   "homepage": "https://www.namesakecomic.com",
   "nsfw": false,
@@ -27,11 +27,11 @@
         "ko": "Namesake"
       },
       "description": {
-        "zh-Hans": "Isabelle Melançon 与 Megan Lavey-Heaton 的奇幻漫画《Namesake》讲述姐妹 Emma、Elaine 穿越童话世界的故事。本源保留作者官网阅读目录的顺序，包括主线与公开番外，不收录商店或 Patreon 独家内容。",
-        "zh-Hant": "Isabelle Melançon 與 Megan Lavey-Heaton 的奇幻漫畫《Namesake》講述姊妹 Emma、Elaine 穿越童話世界的故事。本源保留作者官網閱讀目錄的順序，包括主線與公開番外，不收錄商店或 Patreon 獨家內容。",
-        "en": "Isabelle Melançon and Megan Lavey-Heaton’s Namesake follows sisters Emma and Elaine through fairy-tale worlds. This edition preserves the creator site’s reading order, including the main story and public extras, excluding store and Patreon exclusives.",
-        "ja": "Isabelle MelançonとMegan Lavey-Heatonによる『Namesake』。姉妹EmmaとElaineが童話の世界を巡るファンタジー漫画を、作者公式サイトの順序で収録。本編と無料公開の番外編が対象で、ストアやPatreon限定作品は含みません。",
-        "ko": "Isabelle Melançon과 Megan Lavey-Heaton의 『Namesake』는 자매 Emma와 Elaine이 동화 속 세계를 여행하는 판타지 만화입니다. 작가 공식 사이트의 순서대로 본편과 공개 외전을 제공하며, 스토어와 Patreon 독점 작품은 제외합니다."
+        "zh-Hans": "艾玛误入奥兹国，被当成下一任桃乐丝，妹妹却能让笔下的故事成真。姐妹在童话之间穿行，试着改写早已安排好的结局。",
+        "zh-Hant": "艾瑪誤入奧茲國，被當成下一任桃樂絲，妹妹卻能讓筆下的故事成真。姊妹在童話之間穿行，試著改寫早已安排好的結局。",
+        "en": "Emma lands in Oz and is mistaken for the next Dorothy, while her sister can make stories come true. Together they cross fairy-tale worlds to rewrite the ending laid out for them.",
+        "ja": "オズに迷い込んだエマは次のドロシーと思われ、妹は書いた物語を現実にできると知ります。姉妹はおとぎ話の世界を渡り、決められた結末を変えようとします。",
+        "ko": "오즈에 떨어진 에마는 다음 도로시로 오해받고, 동생은 자신이 쓴 이야기를 현실로 만드는 힘을 얻습니다. 자매는 동화 속을 넘나들며 정해진 결말을 바꾸려 합니다."
       }
     }
   },
@@ -264,11 +264,11 @@
         "ko": "Namesake"
       },
       "source.description": {
-        "zh-Hans": "Isabelle Melançon 与 Megan Lavey-Heaton 的奇幻漫画《Namesake》讲述姐妹 Emma、Elaine 穿越童话世界的故事。本源保留作者官网阅读目录的顺序，包括主线与公开番外，不收录商店或 Patreon 独家内容。",
-        "zh-Hant": "Isabelle Melançon 與 Megan Lavey-Heaton 的奇幻漫畫《Namesake》講述姊妹 Emma、Elaine 穿越童話世界的故事。本源保留作者官網閱讀目錄的順序，包括主線與公開番外，不收錄商店或 Patreon 獨家內容。",
-        "en": "Isabelle Melançon and Megan Lavey-Heaton’s Namesake follows sisters Emma and Elaine through fairy-tale worlds. This edition preserves the creator site’s reading order, including the main story and public extras, excluding store and Patreon exclusives.",
-        "ja": "Isabelle MelançonとMegan Lavey-Heatonによる『Namesake』。姉妹EmmaとElaineが童話の世界を巡るファンタジー漫画を、作者公式サイトの順序で収録。本編と無料公開の番外編が対象で、ストアやPatreon限定作品は含みません。",
-        "ko": "Isabelle Melançon과 Megan Lavey-Heaton의 『Namesake』는 자매 Emma와 Elaine이 동화 속 세계를 여행하는 판타지 만화입니다. 작가 공식 사이트의 순서대로 본편과 공개 외전을 제공하며, 스토어와 Patreon 독점 작품은 제외합니다."
+        "zh-Hans": "艾玛误入奥兹国，被当成下一任桃乐丝，妹妹却能让笔下的故事成真。姐妹在童话之间穿行，试着改写早已安排好的结局。",
+        "zh-Hant": "艾瑪誤入奧茲國，被當成下一任桃樂絲，妹妹卻能讓筆下的故事成真。姊妹在童話之間穿行，試著改寫早已安排好的結局。",
+        "en": "Emma lands in Oz and is mistaken for the next Dorothy, while her sister can make stories come true. Together they cross fairy-tale worlds to rewrite the ending laid out for them.",
+        "ja": "オズに迷い込んだエマは次のドロシーと思われ、妹は書いた物語を現実にできると知ります。姉妹はおとぎ話の世界を渡り、決められた結末を変えようとします。",
+        "ko": "오즈에 떨어진 에마는 다음 도로시로 오해받고, 동생은 자신이 쓴 이야기를 현실로 만드는 힘을 얻습니다. 자매는 동화 속을 넘나들며 정해진 결말을 바꾸려 합니다."
       }
     }
   },
@@ -299,5 +299,12 @@
       "outputSha256": "81f8a008bc512c19d84c1645208554273db750c1957c2a89dc70341db7dfcd41",
       "processing": "原生像素仅转存RGBA；不放大、不裁切、不重绘，不添加阴影、圆角或底板。"
     }
+  },
+  "localizedDescriptions": {
+    "zh-Hans": "艾玛误入奥兹国，被当成下一任桃乐丝，妹妹却能让笔下的故事成真。姐妹在童话之间穿行，试着改写早已安排好的结局。",
+    "zh-Hant": "艾瑪誤入奧茲國，被當成下一任桃樂絲，妹妹卻能讓筆下的故事成真。姊妹在童話之間穿行，試著改寫早已安排好的結局。",
+    "en": "Emma lands in Oz and is mistaken for the next Dorothy, while her sister can make stories come true. Together they cross fairy-tale worlds to rewrite the ending laid out for them.",
+    "ja": "オズに迷い込んだエマは次のドロシーと思われ、妹は書いた物語を現実にできると知ります。姉妹はおとぎ話の世界を渡り、決められた結末を変えようとします。",
+    "ko": "오즈에 떨어진 에마는 다음 도로시로 오해받고, 동생은 자신이 쓴 이야기를 현실로 만드는 힘을 얻습니다. 자매는 동화 속을 넘나들며 정해진 결말을 바꾸려 합니다."
   }
 }

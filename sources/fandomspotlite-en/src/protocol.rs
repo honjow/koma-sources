@@ -120,15 +120,12 @@ fn filters(r: &[u8]) -> Result<Value> {
     let all = label(r, "filter.all")?;
     let mut options = alloc::vec![("", all.as_str())];
     options.extend(YEARS.iter().map(|y| (*y, *y)));
-    Ok(search_filters(
-        r,
-        alloc::vec![port_support::select(
-            "year",
-            &label(r, "filter.year")?,
-            "search",
-            &options,
-        )],
-    ))
+    Ok(search_filters(alloc::vec![port_support::select(
+        "year",
+        &label(r, "filter.year")?,
+        "search",
+        &options,
+    )]))
 }
 
 fn display(a: &Album) -> Value {

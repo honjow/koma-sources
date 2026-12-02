@@ -8,7 +8,7 @@ const CLIENT: &str = "Koma-Source-sakana-en/0.1.0";
 const HAS_SETTINGS: bool = true;
 const HAS_FILTERS: bool = true;
 const ORDER_KEY: &str = "chapterOrder_sak";
-const DESCRIPTION: &str = "Mad Rupert’s romantic comedy follows brothers, coworkers and friends at Tokyo’s Tsukiji Fish Market. Read the story in its original serialized strip format.";
+const DESCRIPTION: &str = "Two brothers sell fish at Tokyo’s Tsukiji Market and get drawn into romantic complications with friends and coworkers. The short strips build a warm, ongoing story.";
 const METADATA: &[u8] = include_bytes!("../metadata.json");
 const SOURCE_INFO: SourceInfo = SourceInfo {
     id: ID,

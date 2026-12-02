@@ -1,6 +1,8 @@
 # Comic Zenon / ゼノンプラス
 
-Coamix 官方漫画站「ゼノンプラス」，刊载《终末的女武神》系列等连载、短篇与漫画奖作品。 版本 0.1.0，最低 Koma 1.5.5。栏目、筛选、设置和错误提供简中、繁中、英语、日语和韩语；作品原文不翻译。
+科阿米克斯的漫画站以《终末的女武神》系列展开诸神与人类的擂台较量，也有新人漫画奖得主的独立短篇。 [原站资料](https://comic-zenon.com/)
+
+最低 Koma 1.5.5。栏目、设置和错误提供简中、繁中、英语、日语和韩语。作品使用原文。
 
 ## 移植前的源码对照
 
@@ -9,7 +11,7 @@ Coamix 官方漫画站「ゼノンプラス」，刊载《终末的女武神》�
 | 行为 | 上游及当前官网 | Koma 调用与消费 |
 | --- | --- | --- |
 | 热门、最新 | `seriesListIds` 并集去重，按 `likeCount` 或 `latestEpisode.publishedAt` 排序。 | `get_manga_list → listing → browse::collection/page`。热门是合集点赞排序，非官网每日访问量排行；没有点赞时保留站内顺序。 |
-| 合集、筛选 | `getFilterOptions` 的 SerialGroup／Genre，逐项请求实际节点及标题。 | `get_filters → filters.collection`；热门、最新和空词搜索消费所选合集。固定栏目不声明支持合集筛选。每页最多 80 部，续页读取 `args.page.cursor` 的 offset 与上一部作品 ID，站方排序变动时报 `catalog_changed`。 |
+| 合集、筛选 | `getFilterOptions` 的 SerialGroup／Genre，逐项请求实际节点及标题。 | 合集只对空词请求有效，因此当前面板不显示该选项。热门、最新和空词搜索仍接受旧的 `args.filters.collection`。每页最多 80 部，续页读取 `args.page.cursor` 的 offset 与上一部作品 ID，站方排序变动时报 `catalog_changed`。 |
 | 搜索 | POST `/graphql` 的 `searchSeries(keyword)`；非空词不应用合集筛选。 | `search → browse::search → Site::search`；非空词单批返回，空词按所选合集分页。不把热门首屏包装为独立首页。 |
 | 详情与身份 | `series(databaseId)` 的标题、简介、作者、封面与首话／首卷。 | `get_manga → Site::detail`；保留系列 ID，作品格式为 Manga，封面使用站方真实 URL。 |
 | 完整话／卷目录 | `readableProducts` 总数和 `/api/viewer/pagination_readable_products` 倒序 offset 续页。 | typed `get_chapters`；话和卷独立阅读分组，跨页保持原序及阅读位置，核对总数和锚点，拒绝重复 ID 与残缺目录。 |

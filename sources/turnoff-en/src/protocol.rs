@@ -31,16 +31,8 @@ fn listings(r: &[u8]) -> Result<Value> {
         {"id":"latest","name":label(r,"listing.latest")?,"supportsPaging":true,"supportsFilters":false},
         {"id":"archive","name":label(r,"listing.archive")?,"supportsPaging":true,"supportsFilters":false}]}))
 }
-fn filters(r: &[u8]) -> Result<Value> {
-    let mut result = json!({"filters":[{"id":"order","scope":"search","type":"select",
-        "name":label(r,"filter.order")?,"default":"newest",
-        "options":[{"value":"newest","label":label(r,"sort.newest")?},
-            {"value":"oldest","label":label(r,"sort.oldest")?},
-            {"value":"title","label":label(r,"sort.title")?}]}]});
-    if koma_source_sdk::source_protocol::feature(r, b"source_filter_search_without_query_v1") {
-        result["useSearchForFilters"] = json!(true);
-    }
-    Ok(result)
+fn filters(_: &[u8]) -> Result<Value> {
+    Ok(json!({"filters":[],"useSearchForFilters":false}))
 }
 fn feed_tag<'a>(entry: &'a str, start: &str, end: &str) -> Option<&'a str> {
     let (_, rest) = entry.split_once(start)?;

@@ -1,14 +1,34 @@
 {
+  "presentation": {
+    "version": 1,
+    "defaultLocale": "en",
+    "texts": {
+      "description": {
+        "zh-Hans": "从加拿大粉丝博览会到日本星球大战庆典，摄影师用专门设计的光线和构图，让盔甲、道具与人物姿态一起讲角色的故事。",
+        "zh-Hant": "從加拿大粉絲博覽會到日本星際大戰慶典，攝影師用專門設計的光線和構圖，讓盔甲、道具與人物姿態一起講角色的故事。",
+        "en": "From Fan Expo Canada to Star Wars Celebration Japan, Wooden Kat uses lighting and composition to make armor, props and poses tell a character's story.",
+        "ja": "カナダのFan Expoから日本のスター・ウォーズ セレブレーションまで。光と構図を工夫し、鎧、小道具、ポーズでキャラクターを語る。",
+        "ko": "캐나다 팬 엑스포부터 일본 스타워즈 셀레브레이션까지, 조명과 구도로 갑옷과 소품, 포즈가 캐릭터의 이야기를 들려주게 한다."
+      }
+    }
+  },
+  "localizedDescriptions": {
+    "zh-Hans": "从加拿大粉丝博览会到日本星球大战庆典，摄影师用专门设计的光线和构图，让盔甲、道具与人物姿态一起讲角色的故事。",
+    "zh-Hant": "從加拿大粉絲博覽會到日本星際大戰慶典，攝影師用專門設計的光線和構圖，讓盔甲、道具與人物姿態一起講角色的故事。",
+    "en": "From Fan Expo Canada to Star Wars Celebration Japan, Wooden Kat uses lighting and composition to make armor, props and poses tell a character's story.",
+    "ja": "カナダのFan Expoから日本のスター・ウォーズ セレブレーションまで。光と構図を工夫し、鎧、小道具、ポーズでキャラクターを語る。",
+    "ko": "캐나다 팬 엑스포부터 일본 스타워즈 셀레브레이션까지, 조명과 구도로 갑옷과 소품, 포즈가 캐릭터의 이야기를 들려주게 한다."
+  },
   "id": "com.woodenkatphoto.en.koma",
   "name": "Wooden Kat Photo",
   "language": "en",
   "homepage": "https://www.woodenkatphoto.com/portfolio",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "author": "Koma source contributors",
   "contentRating": "suggestive",
   "nsfw": false,
   "minAppVersion": "1.5.5",
-  "useSearchForFilters": true,
+  "useSearchForFilters": false,
   "icon": "icon.png",
   "localization": {
     "version": 1,
@@ -162,11 +182,11 @@
         "ko": "Wooden Kat 인물 사진"
       },
       "source.description": {
-        "zh-Hans": "Wooden Kat Photo 的公开 Cosplay 摄影作品集，收录 FanExpo Canada、星球大战庆典日本站与个人主题摄影。",
-        "zh-Hant": "Wooden Kat Photo 的公開 Cosplay 攝影作品集，收錄 FanExpo Canada、星際大戰慶典日本站和個人主題攝影。",
-        "en": "Wooden Kat Photo’s public cosplay portfolio, including FanExpo Canada, Star Wars Celebration Japan and individual character portraits.",
-        "ja": "Wooden Kat Photo の公開コスプレ作品集。FanExpo Canada、スター・ウォーズ セレブレーション ジャパン、個人撮影などを収録。",
-        "ko": "Wooden Kat Photo의 공개 코스프레 작품집. FanExpo Canada, 스타워즈 셀러브레이션 일본과 개인 인물 사진을 수록합니다."
+        "zh-Hans": "从加拿大粉丝博览会到日本星球大战庆典，摄影师用专门设计的光线和构图，让盔甲、道具与人物姿态一起讲角色的故事。",
+        "zh-Hant": "從加拿大粉絲博覽會到日本星際大戰慶典，攝影師用專門設計的光線和構圖，讓盔甲、道具與人物姿態一起講角色的故事。",
+        "en": "From Fan Expo Canada to Star Wars Celebration Japan, Wooden Kat uses lighting and composition to make armor, props and poses tell a character's story.",
+        "ja": "カナダのFan Expoから日本のスター・ウォーズ セレブレーションまで。光と構図を工夫し、鎧、小道具、ポーズでキャラクターを語る。",
+        "ko": "캐나다 팬 엑스포부터 일본 스타워즈 셀레브레이션까지, 조명과 구도로 갑옷과 소품, 포즈가 캐릭터의 이야기를 들려주게 한다."
       },
       "source.author": {
         "zh-Hans": "Koma source contributors",

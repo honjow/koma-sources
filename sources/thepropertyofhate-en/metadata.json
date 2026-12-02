@@ -1,8 +1,15 @@
 {
+  "localizedDescriptions": {
+    "zh-Hans": "电视脑袋的怪人邀请女孩当英雄，两人走进由情绪和观念构成的世界。鲜艳的色彩和会说话的意象，让这趟寓言旅程亦真亦幻。",
+    "zh-Hant": "電視腦袋的怪人邀請女孩當英雄，兩人走進由情緒和觀念構成的世界。鮮豔的色彩和會說話的意象，讓這趟寓言旅程亦真亦幻。",
+    "en": "A TV-headed stranger invites a girl to be a hero in a world made of ideas and feelings, where vivid colors and talking metaphors turn the quest into a fable.",
+    "ja": "テレビ頭の怪人に英雄へと誘われた少女が、感情や観念でできた世界へ。鮮やかな色彩と口をきく比喩が、旅を不思議な寓話に変える。",
+    "ko": "텔레비전 머리의 괴인이 소녀에게 영웅이 되어 달라며 감정과 관념으로 이루어진 세계로 이끈다. 선명한 색과 말하는 비유가 여행을 우화로 만든다."
+  },
   "id": "com.thepropertyofhate.en.koma",
   "sourceId": "com.thepropertyofhate.en.koma",
   "name": "The Property of Hate",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "language": "en",
   "homepage": "https://jolleycomics.com/TPoH/",
   "author": "Koma source contributors",
@@ -10,7 +17,7 @@
   "contentRating": "safe",
   "minAppVersion": "1.5.5",
   "icon": "icon.png",
-  "useSearchForFilters": true,
+  "useSearchForFilters": false,
   "requestLimits": [
     {
       "group": "thepropertyofhate-en-site",
@@ -39,11 +46,11 @@
         "ko": "The Property of Hate"
       },
       "description": {
-        "zh-Hans": "Sarah Jolley 的奇幻网漫，讲述小女孩 Hero 与电视脑袋 RGB 一起穿过由情绪和观念组成的世界。收录作者官网的英文正篇。",
-        "zh-Hant": "Sarah Jolley 的奇幻網漫，講述小女孩 Hero 與電視腦袋 RGB 一起穿越由情緒和觀念構成的世界。收錄作者官網的英文正篇。",
-        "en": "Sarah Jolley’s fantasy comic follows a girl named Hero and a television-headed monster called RGB through a world shaped by feelings and ideas. This source collects the original English story.",
-        "ja": "サラ・ジョリーのファンタジー漫画。少女ヒーローとテレビ頭の怪物RGBが、感情や観念が形を持つ世界を旅する。作者サイトの英語本編を収録。",
-        "ko": "세라 졸리의 판타지 만화. 소녀 히어로와 텔레비전 머리를 한 괴물 RGB가 감정과 관념이 형체를 갖는 세계를 여행합니다. 작가 공식 사이트의 영어 본편을 담았습니다."
+        "zh-Hans": "电视脑袋的怪人邀请女孩当英雄，两人走进由情绪和观念构成的世界。鲜艳的色彩和会说话的意象，让这趟寓言旅程亦真亦幻。",
+        "zh-Hant": "電視腦袋的怪人邀請女孩當英雄，兩人走進由情緒和觀念構成的世界。鮮豔的色彩和會說話的意象，讓這趟寓言旅程亦真亦幻。",
+        "en": "A TV-headed stranger invites a girl to be a hero in a world made of ideas and feelings, where vivid colors and talking metaphors turn the quest into a fable.",
+        "ja": "テレビ頭の怪人に英雄へと誘われた少女が、感情や観念でできた世界へ。鮮やかな色彩と口をきく比喩が、旅を不思議な寓話に変える。",
+        "ko": "텔레비전 머리의 괴인이 소녀에게 영웅이 되어 달라며 감정과 관념으로 이루어진 세계로 이끈다. 선명한 색과 말하는 비유가 여행을 우화로 만든다."
       }
     }
   },
@@ -241,11 +248,11 @@
         "ko": "최신순"
       },
       "source.description": {
-        "zh-Hans": "Sarah Jolley 的奇幻网漫，讲述小女孩 Hero 与电视脑袋 RGB 一起穿过由情绪和观念组成的世界。收录作者官网的英文正篇。",
-        "zh-Hant": "Sarah Jolley 的奇幻網漫，講述小女孩 Hero 與電視腦袋 RGB 一起穿越由情緒和觀念構成的世界。收錄作者官網的英文正篇。",
-        "en": "Sarah Jolley’s fantasy comic follows a girl named Hero and a television-headed monster called RGB through a world shaped by feelings and ideas. This source collects the original English story.",
-        "ja": "サラ・ジョリーのファンタジー漫画。少女ヒーローとテレビ頭の怪物RGBが、感情や観念が形を持つ世界を旅する。作者サイトの英語本編を収録。",
-        "ko": "세라 졸리의 판타지 만화. 소녀 히어로와 텔레비전 머리를 한 괴물 RGB가 감정과 관념이 형체를 갖는 세계를 여행합니다. 작가 공식 사이트의 영어 본편을 담았습니다."
+        "zh-Hans": "电视脑袋的怪人邀请女孩当英雄，两人走进由情绪和观念构成的世界。鲜艳的色彩和会说话的意象，让这趟寓言旅程亦真亦幻。",
+        "zh-Hant": "電視腦袋的怪人邀請女孩當英雄，兩人走進由情緒和觀念構成的世界。鮮豔的色彩和會說話的意象，讓這趟寓言旅程亦真亦幻。",
+        "en": "A TV-headed stranger invites a girl to be a hero in a world made of ideas and feelings, where vivid colors and talking metaphors turn the quest into a fable.",
+        "ja": "テレビ頭の怪人に英雄へと誘われた少女が、感情や観念でできた世界へ。鮮やかな色彩と口をきく比喩が、旅を不思議な寓話に変える。",
+        "ko": "텔레비전 머리의 괴인이 소녀에게 영웅이 되어 달라며 감정과 관념으로 이루어진 세계로 이끈다. 선명한 색과 말하는 비유가 여행을 우화로 만든다."
       },
       "status.ongoing": {
         "zh-Hans": "连载中",

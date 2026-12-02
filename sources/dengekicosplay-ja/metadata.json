@@ -1,10 +1,30 @@
 {
+  "localizedDescriptions": {
+    "zh-Hans": "电击的编辑镜头按展会场次记录日本角色扮演现场，从夏冬漫展的人群到模型展上的角色造型，能看到服装和武器道具。",
+    "zh-Hant": "電擊的編輯鏡頭按展會場次記錄日本角色扮演現場，從夏冬漫展的人群到模型展上的角色造型，能看到服裝和武器道具。",
+    "en": "Dengeki Hobby’s editorial photo reports document Japan’s cosplay scene event by event, from summer and winter Comiket crowds to costumes and replica weapons at figure shows.",
+    "ja": "電撃ホビーウェブの編集部がイベントごとに撮影したコスプレ写真レポート。夏冬のコミケから造形イベントまで、衣装や武器の小道具にも目が届きます。",
+    "ko": "전격 하비웹 편집부가 행사별로 기록한 일본 코스프레 사진 기사입니다. 여름과 겨울 코미케의 인파부터 피규어 행사장의 의상과 무기 소품까지 담았습니다."
+  },
+  "presentation": {
+    "version": 1,
+    "defaultLocale": "en",
+    "texts": {
+      "description": {
+        "zh-Hans": "电击的编辑镜头按展会场次记录日本角色扮演现场，从夏冬漫展的人群到模型展上的角色造型，能看到服装和武器道具。",
+        "zh-Hant": "電擊的編輯鏡頭按展會場次記錄日本角色扮演現場，從夏冬漫展的人群到模型展上的角色造型，能看到服裝和武器道具。",
+        "en": "Dengeki Hobby’s editorial photo reports document Japan’s cosplay scene event by event, from summer and winter Comiket crowds to costumes and replica weapons at figure shows.",
+        "ja": "電撃ホビーウェブの編集部がイベントごとに撮影したコスプレ写真レポート。夏冬のコミケから造形イベントまで、衣装や武器の小道具にも目が届きます。",
+        "ko": "전격 하비웹 편집부가 행사별로 기록한 일본 코스프레 사진 기사입니다. 여름과 겨울 코미케의 인파부터 피규어 행사장의 의상과 무기 소품까지 담았습니다."
+      }
+    }
+  },
   "id": "com.dengekihobby.cosplay.ja.koma",
   "name": "電撃ホビーウェブ コスプレ",
   "homepage": "https://hobby.dengeki.com/cosplay/",
   "language": "ja",
   "author": "Koma source contributors",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "minAppVersion": "1.5.5",
   "icon": "icon.png",
   "nsfw": false,
@@ -172,11 +192,11 @@
         "ko": "덴게키 하비 코스프레"
       },
       "source.description": {
-        "zh-Hans": "电击 Hobby 编辑部公开的 Comiket、Wonder Festival 等日本展会摄影图集。",
-        "zh-Hant": "電擊 Hobby 編輯部公開的 Comiket、Wonder Festival 等日本展會攝影圖集。",
-        "en": "Dengeki Hobby’s public photo reports from Comiket, Wonder Festival and other Japanese events.",
-        "ja": "電撃ホビーウェブのコミケ・ワンダーフェスティバルなどの公開写真レポート。",
-        "ko": "덴게키 하비의 코미케, 원더 페스티벌 등 일본 행사 공개 사진."
+        "zh-Hans": "电击的编辑镜头按展会场次记录日本角色扮演现场，从夏冬漫展的人群到模型展上的角色造型，能看到服装和武器道具。",
+        "zh-Hant": "電擊的編輯鏡頭按展會場次記錄日本角色扮演現場，從夏冬漫展的人群到模型展上的角色造型，能看到服裝和武器道具。",
+        "en": "Dengeki Hobby’s editorial photo reports document Japan’s cosplay scene event by event, from summer and winter Comiket crowds to costumes and replica weapons at figure shows.",
+        "ja": "電撃ホビーウェブの編集部がイベントごとに撮影したコスプレ写真レポート。夏冬のコミケから造形イベントまで、衣装や武器の小道具にも目が届きます。",
+        "ko": "전격 하비웹 편집부가 행사별로 기록한 일본 코스프레 사진 기사입니다. 여름과 겨울 코미케의 인파부터 피규어 행사장의 의상과 무기 소품까지 담았습니다."
       },
       "listing.latest": {
         "zh-Hans": "最近更新",

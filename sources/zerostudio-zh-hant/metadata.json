@@ -1,6 +1,26 @@
 {
+  "presentation": {
+    "version": 1,
+    "defaultLocale": "zh-Hant",
+    "texts": {
+      "description": {
+        "zh-Hans": "香港独立漫画创作把三国人物和聊斋奇谈重新画进繁体漫画，也在星座神话里另起天地，让古典故事与原创奇幻互相映照。",
+        "zh-Hant": "香港獨立漫畫創作把三國人物和聊齋奇談重新畫進繁體漫畫，也在星座神話裡另起天地，讓古典故事與原創奇幻互相映照。",
+        "en": "An independent Hong Kong studio retells Three Kingdoms and Liaozhai tales in Traditional Chinese comics, alongside an original fantasy about the zodiac.",
+        "ja": "香港の独立制作スタジオが三国志や聊斎志異を繁体字の漫画に描き直し、星座神話を題材にしたオリジナルの幻想世界も描く。",
+        "ko": "홍콩의 독립 만화 스튜디오가 삼국지와 요재지이 이야기를 번체 만화로 다시 그리고, 별자리 신화를 소재로 독자적인 판타지 세계도 펼친다."
+      }
+    }
+  },
+  "localizedDescriptions": {
+    "zh-Hans": "香港独立漫画创作把三国人物和聊斋奇谈重新画进繁体漫画，也在星座神话里另起天地，让古典故事与原创奇幻互相映照。",
+    "zh-Hant": "香港獨立漫畫創作把三國人物和聊齋奇談重新畫進繁體漫畫，也在星座神話裡另起天地，讓古典故事與原創奇幻互相映照。",
+    "en": "An independent Hong Kong studio retells Three Kingdoms and Liaozhai tales in Traditional Chinese comics, alongside an original fantasy about the zodiac.",
+    "ja": "香港の独立制作スタジオが三国志や聊斎志異を繁体字の漫画に描き直し、星座神話を題材にしたオリジナルの幻想世界も描く。",
+    "ko": "홍콩의 독립 만화 스튜디오가 삼국지와 요재지이 이야기를 번체 만화로 다시 그리고, 별자리 신화를 소재로 독자적인 판타지 세계도 펼친다."
+  },
   "id": "com.zerostudio.zh.hant.koma",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "author": "Koma source contributors",
   "name": "0% Studio 漫畫書架",
   "language": "zh-Hant",
@@ -9,7 +29,7 @@
   "nsfw": false,
   "minAppVersion": "1.5.5",
   "icon": "icon.png",
-  "useSearchForFilters": true,
+  "useSearchForFilters": false,
   "localization": {
     "version": 1,
     "defaultLocale": "zh-Hant",
@@ -204,11 +224,11 @@
         "ko": "0% Studio 만화 서가"
       },
       "source.description": {
-        "zh-Hans": "香港独立漫画书架，包括《三国演义》《聊斋志异》的改编和原创奇幻《星座宫神话》。",
-        "zh-Hant": "香港獨立漫畫書架，包括《三國演義》《聊齋志異》的改編和原創奇幻《星座宮神話》。",
-        "en": "Hong Kong independent comics, including adaptations of Romance of the Three Kingdoms and Strange Tales from a Chinese Studio alongside the original fantasy 星座宮神話.",
-        "ja": "『三国演義』『聊斎志異』の漫画版やオリジナルファンタジー『星座宮神話』を掲載する香港の独立漫画サイト。",
-        "ko": "《삼국연의》와 《요재지이》의 만화판, 창작 판타지 《星座宮神話》를 담은 홍콩 독립 만화 서가입니다."
+        "zh-Hans": "香港独立漫画创作把三国人物和聊斋奇谈重新画进繁体漫画，也在星座神话里另起天地，让古典故事与原创奇幻互相映照。",
+        "zh-Hant": "香港獨立漫畫創作把三國人物和聊齋奇談重新畫進繁體漫畫，也在星座神話裡另起天地，讓古典故事與原創奇幻互相映照。",
+        "en": "An independent Hong Kong studio retells Three Kingdoms and Liaozhai tales in Traditional Chinese comics, alongside an original fantasy about the zodiac.",
+        "ja": "香港の独立制作スタジオが三国志や聊斎志異を繁体字の漫画に描き直し、星座神話を題材にしたオリジナルの幻想世界も描く。",
+        "ko": "홍콩의 독립 만화 스튜디오가 삼국지와 요재지이 이야기를 번체 만화로 다시 그리고, 별자리 신화를 소재로 독자적인 판타지 세계도 펼친다."
       },
       "source.author": {
         "zh-Hans": "Koma source contributors",

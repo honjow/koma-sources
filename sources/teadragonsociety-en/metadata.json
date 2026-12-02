@@ -1,8 +1,15 @@
 {
+  "localizedDescriptions": {
+    "zh-Hans": "铁匠学徒救下一只茶龙，由此学会照料这些会长出茶叶的小家伙。两获艾斯纳奖的彩色绘本讲手艺、友谊和记忆。",
+    "zh-Hant": "鐵匠學徒救下一隻茶龍，由此學會照料這些會長出茶葉的小傢伙。兩獲艾斯納獎的彩色繪本講手藝、友誼和記憶。",
+    "en": "A smith's apprentice rescues a tea dragon and learns to care for the little creatures that grow tea leaves. A two-time Eisner winner about craft, friendship and memory.",
+    "ja": "鍛冶屋見習いが茶竜を助け、茶葉を育む小さな竜の世話を学ぶ。手仕事と友情、記憶を描く、アイズナー賞二冠のカラー絵本。",
+    "ko": "대장장이 견습생이 차 용을 구하고 찻잎이 자라는 작은 용들을 돌보는 법을 배운다. 손기술과 우정, 기억을 그린 아이스너상 2관왕 그림책이다."
+  },
   "id": "com.teadragonsociety.en.koma",
   "sourceId": "com.teadragonsociety.en.koma",
   "name": "The Tea Dragon Society",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "language": "en",
   "homepage": "https://teadragonsociety.com",
   "author": "Koma source contributors",
@@ -10,7 +17,7 @@
   "contentRating": "safe",
   "minAppVersion": "1.5.5",
   "icon": "icon.png",
-  "useSearchForFilters": true,
+  "useSearchForFilters": false,
   "requestLimits": [
     {
       "group": "teadragonsociety-en-site",
@@ -39,11 +46,11 @@
         "ko": "The Tea Dragon Society"
       },
       "description": {
-        "zh-Hans": "K. O’Neill 的全彩奇幻绘本。铁匠学徒 Greta 救下一只茶龙，跟着茶馆的朋友学习这门快要失传的手艺。收录官网完整初代故事。",
-        "zh-Hant": "K. O’Neill 的全彩奇幻繪本。鐵匠學徒 Greta 救下一隻茶龍，跟著茶館的朋友學習這門快要失傳的手藝。收錄官網完整初代故事。",
-        "en": "K. O’Neill’s fantasy follows blacksmith apprentice Greta as she learns the fading art of caring for tea dragons. Read the complete original story on the creator’s site.",
-        "ja": "K・オニールのカラーコミック。鍛冶屋見習いのグレタが、失われつつあるティー・ドラゴンの世話を学びます。作者の公式サイトで公開された最初の物語を全編収録。",
-        "ko": "K. 오닐의 컬러 판타지 만화. 대장장이 견습생 그레타가 차 용을 돌보는 오래된 기술을 배웁니다. 작가가 공식 사이트에 공개한 첫 이야기를 모두 읽을 수 있습니다."
+        "zh-Hans": "铁匠学徒救下一只茶龙，由此学会照料这些会长出茶叶的小家伙。两获艾斯纳奖的彩色绘本讲手艺、友谊和记忆。",
+        "zh-Hant": "鐵匠學徒救下一隻茶龍，由此學會照料這些會長出茶葉的小傢伙。兩獲艾斯納獎的彩色繪本講手藝、友誼和記憶。",
+        "en": "A smith's apprentice rescues a tea dragon and learns to care for the little creatures that grow tea leaves. A two-time Eisner winner about craft, friendship and memory.",
+        "ja": "鍛冶屋見習いが茶竜を助け、茶葉を育む小さな竜の世話を学ぶ。手仕事と友情、記憶を描く、アイズナー賞二冠のカラー絵本。",
+        "ko": "대장장이 견습생이 차 용을 구하고 찻잎이 자라는 작은 용들을 돌보는 법을 배운다. 손기술과 우정, 기억을 그린 아이스너상 2관왕 그림책이다."
       }
     }
   },
@@ -241,11 +248,11 @@
         "ko": "최신순"
       },
       "source.description": {
-        "zh-Hans": "K. O’Neill 的全彩奇幻绘本。铁匠学徒 Greta 救下一只茶龙，跟着茶馆的朋友学习这门快要失传的手艺。收录官网完整初代故事。",
-        "zh-Hant": "K. O’Neill 的全彩奇幻繪本。鐵匠學徒 Greta 救下一隻茶龍，跟著茶館的朋友學習這門快要失傳的手藝。收錄官網完整初代故事。",
-        "en": "K. O’Neill’s fantasy follows blacksmith apprentice Greta as she learns the fading art of caring for tea dragons. Read the complete original story on the creator’s site.",
-        "ja": "K・オニールのカラーコミック。鍛冶屋見習いのグレタが、失われつつあるティー・ドラゴンの世話を学びます。作者の公式サイトで公開された最初の物語を全編収録。",
-        "ko": "K. 오닐의 컬러 판타지 만화. 대장장이 견습생 그레타가 차 용을 돌보는 오래된 기술을 배웁니다. 작가가 공식 사이트에 공개한 첫 이야기를 모두 읽을 수 있습니다."
+        "zh-Hans": "铁匠学徒救下一只茶龙，由此学会照料这些会长出茶叶的小家伙。两获艾斯纳奖的彩色绘本讲手艺、友谊和记忆。",
+        "zh-Hant": "鐵匠學徒救下一隻茶龍，由此學會照料這些會長出茶葉的小傢伙。兩獲艾斯納獎的彩色繪本講手藝、友誼和記憶。",
+        "en": "A smith's apprentice rescues a tea dragon and learns to care for the little creatures that grow tea leaves. A two-time Eisner winner about craft, friendship and memory.",
+        "ja": "鍛冶屋見習いが茶竜を助け、茶葉を育む小さな竜の世話を学ぶ。手仕事と友情、記憶を描く、アイズナー賞二冠のカラー絵本。",
+        "ko": "대장장이 견습생이 차 용을 구하고 찻잎이 자라는 작은 용들을 돌보는 법을 배운다. 손기술과 우정, 기억을 그린 아이스너상 2관왕 그림책이다."
       },
       "status.unknown": {
         "zh-Hans": "未标明",

@@ -8,7 +8,7 @@ const CLIENT: &str = "Koma-Source-loadingartist-en/0.1.0";
 const HAS_SETTINGS: bool = false;
 const HAS_FILTERS: bool = true;
 const ORDER_KEY: &str = "chapterOrder_la";
-const DESCRIPTION: &str = "Gregor Czaykowski has drawn these original full-color strips since 2011, turning an artist’s ambitions, office life, cats, and everyday mishaps into comics.";
+const DESCRIPTION: &str = "Gregor Czaykowski draws procrastinating artists, awkward office moments and cats making trouble. The more familiar his colorful strips start out, the stranger the final panel gets.";
 const METADATA: &[u8] = include_bytes!("../metadata.json");
 const SOURCE_INFO: SourceInfo = SourceInfo {
     id: ID,

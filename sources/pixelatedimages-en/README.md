@@ -1,6 +1,8 @@
 # PixelatedImages
 
-PixelatedImages 的 Dragon Con 漫展摄影档案，按年份和活动日收录 Cosplay 与现场活动照片。戏服内容标记为 suggestive。
+亚特兰大龙之漫展的多年摄影记录，镜头在场内的角色合影和音乐会之间穿梭，留住同一场盛会不同日子的面貌。 [原站资料](https://www.pixelatedimages.com/gallery/dragon-con)
+
+**v0.1.1 栏目与搜索。** 栏目直接进入原目录。关键词入口沿原实现处理，get_filters 返回空列表。
 
 ## 移植前的源码对照
 

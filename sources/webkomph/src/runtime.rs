@@ -206,20 +206,4 @@ pub extern "C" fn koma_source_get_chapters(p: u32, n: u32) -> u32 {
         Err(e) => fail(r, "get_chapters", e),
     }
 }
-fn select(r: &[u8], id: &str, key: &str, vals: &[(&str, &str)], default: &str) -> Result<Value> {
-    Ok(
-        json!({"id":id,"name":label(r,key)?,"type":"select","default":default,"options":vals.iter().map(|(v,k)|Ok(json!({"value":v,"label":label(r,k)?}))).collect::<Result<Vec<_>>>()?}),
-    )
-}
 exports!();
-
-fn search_filters(r: &[u8], mut filters: Vec<Value>) -> Result<Value> {
-    for f in &mut filters {
-        f["scope"] = json!("search");
-    }
-    let mut out = json!({"filters":filters});
-    if koma_source_sdk::source_protocol::feature(r, b"source_filter_search_without_query_v1") {
-        out["useSearchForFilters"] = json!(true);
-    }
-    Ok(out)
-}

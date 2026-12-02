@@ -30,7 +30,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "动漫屋既有《山海逆战》《百炼成神》等国创，也能找到《新著龙虎门》《风云》等港漫和《海贼王》等日漫。部分作品只开放试读或需付费。",
+    description: "动漫屋把国产仙侠和网文改编长连载放在显眼位置，也能逛到香港武侠漫画与日漫，几代华语读者的追更口味在此交会。",
     content_rating: "nsfw",
 };
 
@@ -42,7 +42,7 @@ const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {
     listings: true,
     manga_list: true,
     home: false,
-    filters: true,
+    filters: false,
     settings: true,
     image_request: true,
     credentials: false,
@@ -1596,7 +1596,7 @@ fn directory_next(html: &[u8], listing: Listing, current: &[u8], dst: &mut [u8])
 fn listing_path(uri: &[u8]) -> &[u8] { uri.strip_prefix(BASE_URL).unwrap_or(uri) }
 
 fn run_get_listings(_req: &[u8]) -> u32 {
-    let json = r#"{"listings":[{"id":"popular","name":"热门漫画","kind":"popular"},{"id":"latest","name":"最新更新","kind":"latest"}]}"#.as_bytes();
+    let json = r#"{"listings":[{"id":"popular","name":"热门漫画","kind":"popular","supportsFilters":false},{"id":"latest","name":"最新更新","kind":"latest","supportsFilters":false}]}"#.as_bytes();
     payload_buf()[..json.len()].copy_from_slice(json);
     write_success_payload("get_listings", json.len())
 }
@@ -1697,7 +1697,7 @@ fn run_get_home(_req: &[u8]) -> u32 {
 }
 
 fn run_get_filters(_req: &[u8]) -> u32 {
-    const FILTERS: &[u8] = br#"{"filters":[]}"#;
+    const FILTERS: &[u8] = br#"{"filters":[],"useSearchForFilters":false}"#;
     let payload = payload_buf();
     if FILTERS.len() > payload.len() {
         return write_error("get_filters", "internal_error", "payload overflow");

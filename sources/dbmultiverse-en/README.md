@@ -1,8 +1,10 @@
 # Dragon Ball Multiverse (English)
 
-Dragon Ball Multiverse 英语漫画区：围绕《龙珠Z》分歧世界的武道大会展开。本源只收录官网英文黑白主线与高清彩色版；它是创作者公开发布的同人漫画，并非《龙珠》官方出版物。文字同人小说和暂未核准图片渲染的衍生作品不收录，不声称覆盖全站全部作品。
+《龙珠多元宇宙》把不同世界线的战士请上同一座擂台。同人团队让熟悉的人物走向新的命运，也绘制了彩色版。 [原站资料](https://www.dragonball-multiverse.com/en/read.html)
 
-版本0.1.0，language=en，nsfw=false / contentRating=safe，最低Koma 1.5.5。现有`dbmultiverse-zh`源码、版本、包、标识与行为完全不改。
+版本0.1.2，language=en，nsfw=false / contentRating=safe，最低Koma 1.5.5。现有`dbmultiverse-zh`源码、版本、包、标识与行为完全不改。
+
+当前筛选面板为空。搜索仍接受旧请求传入的单项参数，以兼容既有预设。
 
 ## 移植前的源码对照
 
@@ -11,8 +13,8 @@ Dragon Ball Multiverse 英语漫画区：围绕《龙珠Z》分歧世界的武�
 | 行为 | 上游与当前官网 | Koma消费位置与边界 |
 | --- | --- | --- |
 | 作品发现 | GET /en/read.html 的 #dbm-reads .dbm-read | books/browse；只核准comic=page和dbm-colors，明确排除fanfics.html纯文字与实验衍生版本。单个官方有限列表，不伪造热门/独立latest或无限分页 |
-| 搜索/筛选 | 上游search不实现；官网两版本名/简介 | 本源一次读取有限目录，按关键词与version交集匹配；空词选黑白/彩色返回不同集合，空交集next=None。无不必要全站翻页 |
-| 无词筛选 | Koma生产状态机 | feature(source_filter_search_without_query_v1)协商后useSearchForFilters=true；scope=search；listing supportsFilters=false，浏览忽略默认搜索筛选 |
+| 搜索/筛选 | 上游search不实现；官网两版本名/简介 | 本源一次读取有限目录，按关键词与旧 version 参数取交集，保留空交集终止。 |
+| 旧版本参数 | Koma 搜索请求 | `search` 仍接受 `args.filters.version`，目录保留两个版本。 |
 | 详情 | 官网h3、首个简介div、a.illustration img | details；缺封面None、作者/标签空数组，不捏造官网未提供的集合作品作者/状态字段；各章作者署名保留在原图中 |
 | 章节 | /en/chapters.html?comic=VERSION 的 .cadrelect.chapter | chapters；解析第一章链接chapter数字，去重、按章号排chronological position；chapterOrder_dbmultiverse_en只改显示顺序，readingOrder不变 |
 | 页表 | GET /en/chapters.html?comic=VERSION&chapter=N 的 .pageslist a[href] | reader每次只请求一个目录HTML，返回完整有序英文页HTML定位符；保留跨页合图，绝不预扫整章所有页 |

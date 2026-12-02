@@ -1,8 +1,8 @@
 # FTV Hunter
 
-FTV Hunter 集中收录 FTV Girls 模特写真，包括 Lara 的 Shy First Timer 和 Cecee 的 Kitchen Duty。图集按模特整理，视频条目不收录。
+美式模特写真在镜头前换着讲故事，初次拍摄的青涩与厨房等日常布景的俏皮形成反差，每套都有自己的小情节。 [原站资料](https://www.ftvhunter.com/) [厨房主题](https://www.ftvhunter.com/search/post/Cecee/mpage/1/) [初拍主题](https://www.ftvhunter.com/search/post/Shy%20First%20Timer/mpage/1/)
 
-Koma ID `com.ftvhunter.koma`，language=all，version0.1.0，API0.2，nsfw=true/contentRating=nsfw，minAppVersion1.5.5。Mihon sourceId `2424130356866336342`；标准键 `ftv hunter/all/1`，MD5前8字节大端清除符号位。versionCode与source versionId分开，前者不参与ID哈希。work/chapter均保留以/开头的原站图集路径，单套单章；samePageOrder=true。
+Koma ID `com.ftvhunter.koma`，language=all，version0.1.1，API0.2，nsfw=true/contentRating=nsfw，minAppVersion1.5.5。Mihon sourceId `2424130356866336342`；标准键 `ftv hunter/all/1`，MD5前8字节大端清除符号位。versionCode与source versionId分开，前者不参与ID哈希。work/chapter均保留以/开头的原站图集路径，单套单章；samePageOrder=true。
 
 ## 移植前的源码对照
 
@@ -14,7 +14,7 @@ Koma ID `com.ftvhunter.koma`，language=all，version0.1.0，API0.2，nsfw=true/
 | --- | --- |
 | 热门/最新gridapi content=updates、sort=trending/newest、mpage；原始figure>=20续页 | get_listings/get_manga_list→browse(args.listingId,args.page.cursor)；排除.icon-play视频，不用过滤后的卡片数量截断分页。 |
 | 关键词/search/post/<query>/mpage/n/，忽略筛选 | search→browse query.trim；以两套原站套图名分别验证可搜到。 |
-| 空词GridFilter字段序content=pix/quality/label/ord；多选标签+连接 | get_filters→filters与search→browse；order=0/popular/newest、quality=0/hd；标签来自/sort/newest/#filter-a section[data-slot=tags] label中的.txt/input。上游“关键词忽略筛选”说明在此保留。 |
+| 空词 GridFilter 字段顺序为 content=pix、quality、label、ord；多选标签以 + 连接 | 本源操作导出在 `ftv_exports` 覆写栏目和筛选声明。栏目关闭漏斗，筛选响应为空。共享 `search → browse` 仍识别旧空词筛选，关键词仍走原站文本路由。 |
 | header h1、p.link-btn作者/标签、#content>p | get_manga→detail；明确继承原#content>p可能包含标签文本的行为，不暗改旧包。 |
 | 图集单章，原图.list-gallery a[href^=https://cdn.] | get_chapters→GroupedChapters完整pageCount；get_pages→gallery，作品/章节归属一致。保留全部原图DOM序，不混入封面/UI/相关推荐。混合帖仅取图锚点。 |
 | 图像公开请求 | get_image_request→本站与精确CDN host的HTTPS图片，附公开Referer；无/有Referer各做真实curl对照。 |

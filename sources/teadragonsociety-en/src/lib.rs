@@ -8,7 +8,7 @@ const CLIENT: &str = "Koma-Source-teadragonsociety-en/0.1.0";
 const HAS_SETTINGS: bool = true;
 const HAS_FILTERS: bool = true;
 const ORDER_KEY: &str = "chapterOrder_tds";
-const DESCRIPTION: &str = "K. O’Neill’s fantasy follows blacksmith apprentice Greta as she learns the fading art of caring for tea dragons. Read the complete original story on the creator’s site.";
+const DESCRIPTION: &str = "A smith's apprentice rescues a tea dragon and learns to care for the little creatures that grow tea leaves. A two-time Eisner winner about craft, friendship and memory.";
 const METADATA: &[u8] = include_bytes!("../metadata.json");
 const SOURCE_INFO: SourceInfo = SourceInfo {
     id: ID,

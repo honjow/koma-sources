@@ -160,10 +160,7 @@ fn filters(r: &[u8]) -> Result<Value> {
     for y in years {
         opts.push(json!({"value":y,"label":y}))
     }
-    let mut x = json!({"filters":[{"id":"year","type":"select","scope":"search","name":label(r,"filter.year")?,"default":"","options":opts},{"id":"sort","type":"select","scope":"search","name":label(r,"filter.sort")?,"default":"newest","options":[{"value":"newest","label":label(r,"sort.newest")?},{"value":"oldest","label":label(r,"sort.oldest")?}]}]});
-    if koma_source_sdk::source_protocol::feature(r, b"source_filter_search_without_query_v1") {
-        x["useSearchForFilters"] = json!(true)
-    };
+    let x = json!({"useSearchForFilters":false,"filters":[{"id":"year","type":"select","scope":"search","name":label(r,"filter.year")?,"default":"","options":opts},{"id":"sort","type":"select","scope":"search","name":label(r,"filter.sort")?,"default":"newest","options":[{"value":"newest","label":label(r,"sort.newest")?},{"value":"oldest","label":label(r,"sort.oldest")?}]}]});
     Ok(x)
 }
 fn browse(v: &Value, search: bool) -> Result<Value> {

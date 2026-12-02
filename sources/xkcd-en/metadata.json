@@ -1,4 +1,26 @@
 {
+  "presentation": {
+    "version": 1,
+    "defaultLocale": "en",
+    "texts": {
+      "description": {
+        "zh-Hans": "兰德尔·门罗让火柴人聊数学、科学和程序员的怪念头，几笔就能画出冷幽默，原站悬停图注里往往还有一层笑料。",
+        "zh-Hant": "蘭德爾·門羅讓火柴人聊數學、科學和程式設計師的怪念頭，幾筆就能畫出冷幽默，原站滑鼠停留時的圖說往往還有一層笑料。",
+        "en": "Randall Munroe's stick figures find dry humor in math, science and programmer obsessions, often with an extra joke in the original site's hover text.",
+        "ja": "ランドール・マンローの棒人間が数学、科学、プログラマーのこだわりを乾いた笑いに。原サイトのマウスオーバー文にもオチが潜む。",
+        "ko": "랜들 먼로의 막대인간이 수학과 과학, 프로그래머의 별난 생각을 건조한 유머로 그린다. 원본 사이트의 마우스 오버 문구에도 종종 농담이 숨어 있다."
+      }
+    }
+  },
+  "localizedDescriptions": {
+    "zh-Hans": "兰德尔·门罗让火柴人聊数学、科学和程序员的怪念头，几笔就能画出冷幽默，原站悬停图注里往往还有一层笑料。",
+    "zh-Hant": "蘭德爾·門羅讓火柴人聊數學、科學和程式設計師的怪念頭，幾筆就能畫出冷幽默，原站滑鼠停留時的圖說往往還有一層笑料。",
+    "en": "Randall Munroe's stick figures find dry humor in math, science and programmer obsessions, often with an extra joke in the original site's hover text.",
+    "ja": "ランドール・マンローの棒人間が数学、科学、プログラマーのこだわりを乾いた笑いに。原サイトのマウスオーバー文にもオチが潜む。",
+    "ko": "랜들 먼로의 막대인간이 수학과 과학, 프로그래머의 별난 생각을 건조한 유머로 그린다. 원본 사이트의 마우스 오버 문구에도 종종 농담이 숨어 있다."
+  },
+  "useSearchForFilters": false,
+  "version": "0.1.1",
   "localizedNames": {
     "zh-Hans": "xkcd",
     "zh-Hant": "xkcd",
@@ -13,11 +35,11 @@
     "defaultLocale": "en",
     "messages": {
       "source.description": {
-        "zh-Hans": "兰德尔·门罗创作的英文网络漫画，围绕数学、语言和冷幽默。互动漫画请在官网打开。",
-        "zh-Hant": "藍道·門羅創作的英文網路漫畫，圍繞數學、語言和冷幽默。互動漫畫請在官網開啟。",
-        "en": "Randall Munroe’s original English webcomic about math, language and dry humor. Open interactive comics on the official site.",
-        "ja": "ランドール・マンローによる数学、言語、皮肉を題材とした英語のウェブ漫画です。インタラクティブ作品は公式サイトで開いてください。",
-        "ko": "랜들 먼로가 수학, 언어, 건조한 유머를 다루는 영어 웹코믹입니다. 인터랙티브 만화는 공식 사이트에서 열어 주세요."
+        "zh-Hans": "兰德尔·门罗让火柴人聊数学、科学和程序员的怪念头，几笔就能画出冷幽默，原站悬停图注里往往还有一层笑料。",
+        "zh-Hant": "蘭德爾·門羅讓火柴人聊數學、科學和程式設計師的怪念頭，幾筆就能畫出冷幽默，原站滑鼠停留時的圖說往往還有一層笑料。",
+        "en": "Randall Munroe's stick figures find dry humor in math, science and programmer obsessions, often with an extra joke in the original site's hover text.",
+        "ja": "ランドール・マンローの棒人間が数学、科学、プログラマーのこだわりを乾いた笑いに。原サイトのマウスオーバー文にもオチが潜む。",
+        "ko": "랜들 먼로의 막대인간이 수학과 과학, 프로그래머의 별난 생각을 건조한 유머로 그린다. 원본 사이트의 마우스 오버 문구에도 종종 농담이 숨어 있다."
       },
       "listing.popular": {
         "zh-Hans": "xkcd 漫画",

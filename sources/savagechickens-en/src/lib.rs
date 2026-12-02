@@ -8,7 +8,7 @@ const CLIENT: &str = "Koma-Source-savagechickens/0.1.0";
 const HAS_SETTINGS: bool = false;
 const HAS_FILTERS: bool = true;
 const ORDER_KEY: &str = "chapterOrder_savagechickens";
-const DESCRIPTION: &str = "Doug Savage has drawn Savage Chickens on sticky notes since 2005, finding deadpan humour in chickens, robots and office life. This edition includes public Cartoons entries and their notes, excluding news, animation, behind-the-scenes posts and entries explicitly tagged for profanity, sex or nudity.";
+const DESCRIPTION: &str = "Chickens on yellow sticky notes say absurd things with a straight face, joined by robots and office workers. A few simple lines turn workplace trivia into deadpan jokes.";
 const METADATA: &[u8] = include_bytes!("../metadata.json");
 const SOURCE_INFO: SourceInfo = SourceInfo {
     id: ID,

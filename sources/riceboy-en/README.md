@@ -1,6 +1,8 @@
 # Rice-Boy.com
 
-Evan Dahm 的原创奇幻漫画官网，免费阅读《Rice Boy》《Order of Tales》《Vattu》及连载中的《3rd Voice》。本源保持四部原作和各自的公开逐页目录，不收录商店、Patreon或购买PDF。
+小小的米粒男孩踏上预言之旅，失落王国与异族历史也随其他长篇展开。作者用鲜明的色彩画出几套各有来历的异世界。 [原站资料](https://www.rice-boy.com)
+
+**v0.1.2 栏目与搜索。** 栏目直接进入原目录。连载状态和排序仅在关键词搜索中组合使用，沿用搜索的原有参数。
 
 0.1.0 / en / nsfw=false / safe / minAppVersion=1.5.5。
 
@@ -12,7 +14,7 @@ Evan Dahm 的原创奇幻漫画官网，免费阅读《Rice Boy》《Order of Ta
 | --- | --- | --- |
 | 书目 | 作者首页真实四部作品链接；/about.php明确可免费在线完整阅读 | books()解析实际首页链接，仅接入rb/oot/vattu/3rdvoice，不把画廊、商店、PDF当漫画 |
 | 栏目 | 四部作品有三部完成、一部连载，不存在人气榜 | get_listings提供作品目录/连载中/已完结；不伪造Popular/Latest，列表每页2项，空页next=null |
-| 搜索/筛选 | 书名、作者、原作说明及已核实连载状态 | search本地书目交集，status+sort；不是正文全文检索。useSearchForFilters受source_filter_search_without_query_v1门控，scope=search，listings不消费默认搜索筛选 |
+| 搜索/筛选 | 书名、作者、原作说明及已核实连载状态 | search本地书目交集，status+sort；不是正文全文检索。筛选仅随关键词搜索发送 |
 | 详情 | 各书官方介绍：rb/oot/vattu已finished/completed，3rdvoice ongoing | 作者Evan Dahm、原站介绍、Fantasy/Graphic novel、真实主页和封面；缺封面kind:none |
 | 目录 | 各书index.php?c=...实际编号链接 | get_chapters仅取该书目录一次；只接收同书index.php的c参数，去重，忽略数字标签的art/及场景评论链接，不猜连续页区间；每200条分页 |
 | 顺逆序 | HTML书目顺序 | 从v.settings.chapterOrder_riceboy读取asc/desc，默认asc；反转展示保留原始readingOrder，不调用host::get_setting |

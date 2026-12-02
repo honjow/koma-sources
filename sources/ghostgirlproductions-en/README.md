@@ -1,8 +1,8 @@
 # GhostGirl Productions
 
-[官方目錄](https://www.ghostgirlproductions.com/portfolio)。Whitney Curry 的公開 Cosplay 肖像與比賽攝影。
+惠特妮庫里既拍角色扮演者的近距離肖像，也在動漫展捕捉比賽登臺的瞬間，服裝細節與舞臺氣勢各有看頭。 [原站資料](https://www.ghostgirlproductions.com/portfolio) [原站資料1](https://www.ghostgirlproductions.com/event-portfolio)
 
-書源版本 0.1.0。最低支援 Koma 1.5.5。僅讀公開 Cosplay 攝影，其中部分造型服裝有露膚，採 suggestive 與 nsfw=false。圖示來源見 [ASSET_SOURCES.md](ASSET_SOURCES.md)。
+書源版本 0.1.1。最低支援 Koma 1.5.5。僅讀公開 Cosplay 攝影，其中部分造型服裝有露膚，採 suggestive 與 nsfw=false。圖示來源見 [ASSET_SOURCES.md](ASSET_SOURCES.md)。
 
 ## 移植前的源码对照
 

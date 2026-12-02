@@ -2,7 +2,7 @@
   "id": "com.exocomics.en.koma",
   "sourceId": "com.exocomics.en.koma",
   "name": "Extra Ordinary",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "language": "en",
   "homepage": "https://www.exocomics.com",
   "author": "Koma source contributors",
@@ -10,7 +10,7 @@
   "contentRating": "safe",
   "minAppVersion": "1.5.5",
   "icon": "icon.png",
-  "useSearchForFilters": true,
+  "useSearchForFilters": false,
   "requestLimits": [
     {
       "group": "exocomics-en-site",
@@ -39,11 +39,11 @@
         "ko": "Extra Ordinary"
       },
       "description": {
-        "zh-Hans": "新西兰漫画家 Li Chen 的短篇漫画。她和猫咪 Shoelace 常出现在漫画里，小动物和荒诞日常也是这套连载的主角。",
-        "zh-Hant": "紐西蘭漫畫家 Li Chen 的短篇漫畫。她和貓咪 Shoelace 常出現在漫畫裡，小動物和荒誕日常也是這套連載的主角。",
-        "en": "New Zealand cartoonist Li Chen draws comic strips about everyday absurdities, little animals, and life with her cat Shoelace.",
-        "ja": "ニュージーランドの漫画家 Li Chen によるカラー短編。愛猫シューレースや小さな動物たちが、少し不思議な日常を繰り広げます。",
-        "ko": "뉴질랜드 만화가 리 첸의 단편 만화. 반려묘 슈레이스와 작은 동물들이 등장하는 엉뚱한 일상을 그립니다."
+        "zh-Hans": "作者用轻柔的线条画自己和猫的日常，窗边一场雨或沙发上的小插曲，都可能拐进一个安静又古怪的幻想世界。",
+        "zh-Hant": "作者用輕柔的線條畫自己和貓的日常，窗邊一場雨或沙發上的小插曲，都可能拐進一個安靜又古怪的幻想世界。",
+        "en": "Li Chen draws life with her cat in gentle lines. Rain at the window or a small mishap on the sofa can slip into a quietly peculiar daydream.",
+        "ja": "リー・チェンがやわらかな線で描く、猫との暮らし。窓辺の雨やソファでの小さな出来事が、静かでちょっと不思議な空想につながります。",
+        "ko": "리 첸이 부드러운 선으로 그리는 고양이와의 일상. 창가에 내리는 비나 소파에서 생긴 작은 소동이 조용하고 엉뚱한 상상으로 이어집니다."
       }
     }
   },
@@ -255,11 +255,11 @@
         "ko": "연재 상태"
       },
       "source.description": {
-        "zh-Hans": "新西兰漫画家 Li Chen 的短篇漫画。她和猫咪 Shoelace 常出现在漫画里，小动物和荒诞日常也是这套连载的主角。",
-        "zh-Hant": "紐西蘭漫畫家 Li Chen 的短篇漫畫。她和貓咪 Shoelace 常出現在漫畫裡，小動物和荒誕日常也是這套連載的主角。",
-        "en": "New Zealand cartoonist Li Chen draws comic strips about everyday absurdities, little animals, and life with her cat Shoelace.",
-        "ja": "ニュージーランドの漫画家 Li Chen によるカラー短編。愛猫シューレースや小さな動物たちが、少し不思議な日常を繰り広げます。",
-        "ko": "뉴질랜드 만화가 리 첸의 단편 만화. 반려묘 슈레이스와 작은 동물들이 등장하는 엉뚱한 일상을 그립니다."
+        "zh-Hans": "作者用轻柔的线条画自己和猫的日常，窗边一场雨或沙发上的小插曲，都可能拐进一个安静又古怪的幻想世界。",
+        "zh-Hant": "作者用輕柔的線條畫自己和貓的日常，窗邊一場雨或沙發上的小插曲，都可能拐進一個安靜又古怪的幻想世界。",
+        "en": "Li Chen draws life with her cat in gentle lines. Rain at the window or a small mishap on the sofa can slip into a quietly peculiar daydream.",
+        "ja": "リー・チェンがやわらかな線で描く、猫との暮らし。窓辺の雨やソファでの小さな出来事が、静かでちょっと不思議な空想につながります。",
+        "ko": "리 첸이 부드러운 선으로 그리는 고양이와의 일상. 창가에 내리는 비나 소파에서 생긴 작은 소동이 조용하고 엉뚱한 상상으로 이어집니다."
       }
     }
   },
@@ -278,5 +278,12 @@
       "outputSha256": "fdc8bbf6777a31e22edd27540eebcea7512f9fa5d8283bc57d35b06695058931",
       "processing": "剪出官网两倍像素页头中招牌的完整双行手写字标 (400, 137, 855, 309)。只清理切边上不属于字标的相邻插图，保留招牌原有纸面和字的像素，再在透明方图居中。"
     }
+  },
+  "localizedDescriptions": {
+    "zh-Hans": "作者用轻柔的线条画自己和猫的日常，窗边一场雨或沙发上的小插曲，都可能拐进一个安静又古怪的幻想世界。",
+    "zh-Hant": "作者用輕柔的線條畫自己和貓的日常，窗邊一場雨或沙發上的小插曲，都可能拐進一個安靜又古怪的幻想世界。",
+    "en": "Li Chen draws life with her cat in gentle lines. Rain at the window or a small mishap on the sofa can slip into a quietly peculiar daydream.",
+    "ja": "リー・チェンがやわらかな線で描く、猫との暮らし。窓辺の雨やソファでの小さな出来事が、静かでちょっと不思議な空想につながります。",
+    "ko": "리 첸이 부드러운 선으로 그리는 고양이와의 일상. 창가에 내리는 비나 소파에서 생긴 작은 소동이 조용하고 엉뚱한 상상으로 이어집니다."
   }
 }

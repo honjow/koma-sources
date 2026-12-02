@@ -111,33 +111,30 @@ fn browse(v: &Value, search: bool) -> Result<Value> {
     ))
 }
 fn filters(r: &[u8]) -> Result<Value> {
-    search_filters(
-        r,
-        alloc::vec![
-            select(
-                r,
-                "catalog",
-                "filter.catalog",
-                &[
-                    ("all", "filter.all"),
-                    ("ranking", "filter.ranking"),
-                    ("arrivals", "filter.arrivals")
-                ],
-                "all"
-            )?,
-            select(
-                r,
-                "order",
-                "filter.order",
-                &[
-                    ("provider", "filter.provider"),
-                    ("az", "filter.az"),
-                    ("za", "filter.za")
-                ],
-                "provider"
-            )?
-        ],
-    )
+    search_filters(alloc::vec![
+        select(
+            r,
+            "catalog",
+            "filter.catalog",
+            &[
+                ("all", "filter.all"),
+                ("ranking", "filter.ranking"),
+                ("arrivals", "filter.arrivals")
+            ],
+            "all"
+        )?,
+        select(
+            r,
+            "order",
+            "filter.order",
+            &[
+                ("provider", "filter.provider"),
+                ("az", "filter.az"),
+                ("za", "filter.za")
+            ],
+            "provider"
+        )?
+    ])
 }
 fn work(mid: &str) -> Result<Value> {
     numeric(mid)?;

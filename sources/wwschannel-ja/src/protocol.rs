@@ -98,19 +98,8 @@ fn listings(r: &[u8]) -> Result<Value> {
     Ok(json!({"listings":rows}))
 }
 
-fn filters(r: &[u8]) -> Result<Value> {
-    if !koma_source_sdk::source_protocol::feature(r, b"source_filter_scope_header_v1") {
-        return Ok(json!({"filters":[],"useSearchForFilters":false}));
-    }
-    let mut names = alloc::vec![label(r, "filter.all")?];
-    for &(id, _) in &CHANNELS[1..] {
-        names.push(label(r, &format!("listing.{id}"))?);
-    }
-    let ids = core::iter::once("").chain(CHANNELS[1..].iter().map(|&(id, _)| id));
-    let opts: Vec<_> = ids.zip(names.iter().map(String::as_str)).collect();
-    Ok(
-        json!({"filters":[port_support::select("category",&label(r,"filter.category")?,"search",&opts)],"useSearchForFilters":false}),
-    )
+fn filters(_: &[u8]) -> Result<Value> {
+    Ok(json!({"filters":[],"useSearchForFilters":false}))
 }
 
 fn row(u: &Url, title: &str, cover: Option<&Url>) -> Result<Value> {

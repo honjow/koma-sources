@@ -38,8 +38,7 @@ const WORK: &str = "qc:en:archive";
 const CHAPTER: &str = "qc:en:strip:";
 const TITLE: &str = "Questionable Content";
 const AUTHOR: &str = "Jeph Jacques";
-const DESCRIPTION: &str =
-    "Jeph Jacques’ English webcomic about friendship, romance and robots, running since 2003.";
+const DESCRIPTION: &str = "More than two decades of strips bring café regulars and opinionated robots together in one town, where friends, partners and roommates change each other one conversation at a time.";
 const METADATA: &[u8] = include_bytes!("../metadata.json");
 const NOTES: &str = "showAuthorsNotes";
 const CHAPTER_BYTES: usize = 320 * 1024;
@@ -351,7 +350,9 @@ fn run_search(request: &[u8]) -> u32 {
 }
 
 fn run_get_filters(request: &[u8]) -> u32 {
-    call(request, "get_filters", |_| Ok(json!({"filters":[]})))
+    call(request, "get_filters", |_| {
+        Ok(json!({"useSearchForFilters":false,"filters":[]}))
+    })
 }
 
 fn run_get_home(request: &[u8]) -> u32 {

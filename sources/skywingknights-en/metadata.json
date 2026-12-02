@@ -3,12 +3,12 @@
   "name": "SkywingKnights Photography",
   "language": "en",
   "homepage": "https://www.skywingknights.com/galleries/photography-gallery/",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "author": "Koma source contributors",
   "contentRating": "suggestive",
   "nsfw": false,
   "minAppVersion": "1.5.5",
-  "useSearchForFilters": true,
+  "useSearchForFilters": false,
   "icon": "icon.png",
   "localization": {
     "version": 1,
@@ -162,11 +162,11 @@
         "ko": "SkywingKnights 사진"
       },
       "source.description": {
-        "zh-Hans": "SkywingKnights 公开的 Cosplay 摄影相册，收录 Otakon、Katsucon 与主题外拍。",
-        "zh-Hant": "SkywingKnights 公開的 Cosplay 攝影相簿，收錄 Otakon、Katsucon 與主題外拍。",
-        "en": "Public cosplay photography by SkywingKnights, including Otakon, Katsucon and themed shoots.",
-        "ja": "SkywingKnights が公開するコスプレ写真。Otakon、Katsucon やテーマ撮影を収録。",
-        "ko": "SkywingKnights의 공개 코스프레 사진. Otakon, Katsucon 및 테마 촬영을 수록합니다."
+        "zh-Hans": "从华盛顿地区同好集体出镜，到漫展上为一个角色量身拍摄的肖像，既有热闹的同作合影，也有带剧情感的单人画面。",
+        "zh-Hant": "從華盛頓地區同好集體出鏡，到漫展上為一個角色量身拍攝的肖像，既有熱鬧的同作合照，也有帶劇情感的單人畫面。",
+        "en": "From group shoots with Washington-area fans to convention portraits built around a single character, the gallery pairs lively cast reunions with solo images that suggest a story.",
+        "ja": "ワシントン周辺の仲間たちの集合撮影から、イベント会場でひとりのキャラクターに合わせた撮影まで。同じ作品のにぎやかな集合写真と、物語を感じる一人の姿が並びます。",
+        "ko": "워싱턴 일대 팬들의 단체 촬영부터 행사장에서 한 캐릭터에 맞춰 찍은 인물 사진까지, 같은 작품의 활기찬 단체 컷과 이야기가 느껴지는 개인 컷을 담았습니다."
       },
       "source.author": {
         "zh-Hans": "Koma source contributors",
@@ -214,5 +214,25 @@
       "permits": 4,
       "periodMs": 750
     }
-  ]
+  ],
+  "localizedDescriptions": {
+    "zh-Hans": "从华盛顿地区同好集体出镜，到漫展上为一个角色量身拍摄的肖像，既有热闹的同作合影，也有带剧情感的单人画面。",
+    "zh-Hant": "從華盛頓地區同好集體出鏡，到漫展上為一個角色量身拍攝的肖像，既有熱鬧的同作合照，也有帶劇情感的單人畫面。",
+    "en": "From group shoots with Washington-area fans to convention portraits built around a single character, the gallery pairs lively cast reunions with solo images that suggest a story.",
+    "ja": "ワシントン周辺の仲間たちの集合撮影から、イベント会場でひとりのキャラクターに合わせた撮影まで。同じ作品のにぎやかな集合写真と、物語を感じる一人の姿が並びます。",
+    "ko": "워싱턴 일대 팬들의 단체 촬영부터 행사장에서 한 캐릭터에 맞춰 찍은 인물 사진까지, 같은 작품의 활기찬 단체 컷과 이야기가 느껴지는 개인 컷을 담았습니다."
+  },
+  "presentation": {
+    "version": 1,
+    "defaultLocale": "en",
+    "texts": {
+      "description": {
+        "zh-Hans": "从华盛顿地区同好集体出镜，到漫展上为一个角色量身拍摄的肖像，既有热闹的同作合影，也有带剧情感的单人画面。",
+        "zh-Hant": "從華盛頓地區同好集體出鏡，到漫展上為一個角色量身拍攝的肖像，既有熱鬧的同作合照，也有帶劇情感的單人畫面。",
+        "en": "From group shoots with Washington-area fans to convention portraits built around a single character, the gallery pairs lively cast reunions with solo images that suggest a story.",
+        "ja": "ワシントン周辺の仲間たちの集合撮影から、イベント会場でひとりのキャラクターに合わせた撮影まで。同じ作品のにぎやかな集合写真と、物語を感じる一人の姿が並びます。",
+        "ko": "워싱턴 일대 팬들의 단체 촬영부터 행사장에서 한 캐릭터에 맞춰 찍은 인물 사진까지, 같은 작품의 활기찬 단체 컷과 이야기가 느껴지는 개인 컷을 담았습니다."
+      }
+    }
+  }
 }

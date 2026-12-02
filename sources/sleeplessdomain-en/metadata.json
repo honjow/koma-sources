@@ -1,8 +1,15 @@
 {
+  "localizedDescriptions": {
+    "zh-Hans": "入夜后怪物围攻孤城，魔法少女们守护沉睡的居民。一场灾难打散了小队，幸存者在新的羁绊中追索城市的秘密。",
+    "zh-Hant": "入夜後怪物圍攻孤城，魔法少女們守護沉睡的居民。一場災難打散了小隊，倖存者在新的羈絆中追索城市的祕密。",
+    "en": "Magical girls defend an isolated city from nightly monsters. After disaster strikes their team, new bonds help them uncover the city's secrets.",
+    "ja": "夜ごと怪物に襲われる孤立都市を守る魔法少女たち。ある惨劇でチームが崩れ、生き残った少女は新たな絆を得て街の秘密を追う。",
+    "ko": "밤마다 괴물에게 포위되는 도시를 마법소녀들이 지킨다. 참사로 팀이 무너진 뒤, 살아남은 소녀는 새로운 인연을 맺고 도시의 비밀을 좇는다."
+  },
   "id": "com.sleeplessdomain.en.koma",
   "sourceId": "com.sleeplessdomain.en.koma",
   "name": "Sleepless Domain",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "language": "en",
   "homepage": "https://www.sleeplessdomain.com",
   "author": "Koma source contributors",
@@ -17,7 +24,7 @@
     "ja": "Sleepless Domain",
     "ko": "Sleepless Domain"
   },
-  "useSearchForFilters": true,
+  "useSearchForFilters": false,
   "assetProvenance": {
     "icon": {
       "sourceUrl": "https://www.sleeplessdomain.com/images/logo.png",
@@ -45,11 +52,11 @@
         "ko": "Sleepless Domain"
       },
       "description": {
-        "zh-Hans": "玛丽·卡格尔创作的魔法少女长篇。怪物每到夜晚就涌入城中，Undine 与伙伴们在守护市民的同时，试着弄清城市安全背后的秘密。",
-        "zh-Hant": "瑪麗·卡格爾創作的魔法少女長篇。怪物每到夜晚就湧入城中，Undine 與夥伴們在守護市民的同時，試著弄清城市安全背後的祕密。",
-        "en": "Mary Cagle’s magical-girl serial follows Undine and her companions in an isolated city. Each night the streets fill with monsters, and the girls who defend the city begin to question what keeps it safe.",
-        "ja": "メアリー・ケーグルの長編魔法少女漫画。夜になると怪物があふれる孤立した街で、ウンディーネたちは人々を守りながら、街の安全を支える仕組みの謎に迫ります。",
-        "ko": "메리 케이글의 장편 마법소녀 만화. 밤마다 괴물이 거리를 메우는 고립된 도시에서 운디네와 동료들은 시민을 지키며 도시의 안전을 둘러싼 비밀을 파헤칩니다."
+        "zh-Hans": "入夜后怪物围攻孤城，魔法少女们守护沉睡的居民。一场灾难打散了小队，幸存者在新的羁绊中追索城市的秘密。",
+        "zh-Hant": "入夜後怪物圍攻孤城，魔法少女們守護沉睡的居民。一場災難打散了小隊，倖存者在新的羈絆中追索城市的祕密。",
+        "en": "Magical girls defend an isolated city from nightly monsters. After disaster strikes their team, new bonds help them uncover the city's secrets.",
+        "ja": "夜ごと怪物に襲われる孤立都市を守る魔法少女たち。ある惨劇でチームが崩れ、生き残った少女は新たな絆を得て街の秘密を追う。",
+        "ko": "밤마다 괴물에게 포위되는 도시를 마법소녀들이 지킨다. 참사로 팀이 무너진 뒤, 살아남은 소녀는 새로운 인연을 맺고 도시의 비밀을 좇는다."
       }
     }
   },
@@ -310,11 +317,11 @@
         "ko": "Sleepless Domain"
       },
       "source.description": {
-        "zh-Hans": "玛丽·卡格尔创作的魔法少女长篇。怪物每到夜晚就涌入城中，Undine 与伙伴们在守护市民的同时，试着弄清城市安全背后的秘密。",
-        "zh-Hant": "瑪麗·卡格爾創作的魔法少女長篇。怪物每到夜晚就湧入城中，Undine 與夥伴們在守護市民的同時，試著弄清城市安全背後的祕密。",
-        "en": "Mary Cagle’s magical-girl serial follows Undine and her companions in an isolated city. Each night the streets fill with monsters, and the girls who defend the city begin to question what keeps it safe.",
-        "ja": "メアリー・ケーグルの長編魔法少女漫画。夜になると怪物があふれる孤立した街で、ウンディーネたちは人々を守りながら、街の安全を支える仕組みの謎に迫ります。",
-        "ko": "메리 케이글의 장편 마법소녀 만화. 밤마다 괴물이 거리를 메우는 고립된 도시에서 운디네와 동료들은 시민을 지키며 도시의 안전을 둘러싼 비밀을 파헤칩니다."
+        "zh-Hans": "入夜后怪物围攻孤城，魔法少女们守护沉睡的居民。一场灾难打散了小队，幸存者在新的羁绊中追索城市的秘密。",
+        "zh-Hant": "入夜後怪物圍攻孤城，魔法少女們守護沉睡的居民。一場災難打散了小隊，倖存者在新的羈絆中追索城市的祕密。",
+        "en": "Magical girls defend an isolated city from nightly monsters. After disaster strikes their team, new bonds help them uncover the city's secrets.",
+        "ja": "夜ごと怪物に襲われる孤立都市を守る魔法少女たち。ある惨劇でチームが崩れ、生き残った少女は新たな絆を得て街の秘密を追う。",
+        "ko": "밤마다 괴물에게 포위되는 도시를 마법소녀들이 지킨다. 참사로 팀이 무너진 뒤, 살아남은 소녀는 새로운 인연을 맺고 도시의 비밀을 좇는다."
       }
     }
   },

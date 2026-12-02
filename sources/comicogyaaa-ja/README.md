@@ -1,8 +1,8 @@
 # COMIC OGYAAA!!
 
-集英社集团旗下ホーム社（Home-sha）的官方漫画站，刊载《邦画プレゼン女子高生 邦キチ！ 映子さん》等作品，既有搞笑和日常，也有奇幻、恋爱喜剧与悬疑。可阅读原站免费公开的章节。
+集英社集团旗下的漫画站，从女高中生滔滔不绝聊日本电影，到少女友谊与犯罪故事，连载常从意外的地方起笔。 [原站资料](https://comic-ogyaaa.com/)
 
-源ID `com.comicogyaaa.ja.koma`，日语 `ja`，safe，版本0.1.0，最低Koma 1.5.5。源码与素材仅新增在本目录；既有书源、tools、image-processors及eighteenmanhua本地改动保持不变。
+源ID `com.comicogyaaa.ja.koma`，日语 `ja`，safe，版本0.1.1，最低Koma 1.5.5。源码与素材仅新增在本目录；既有书源、tools、image-processors及eighteenmanhua本地改动保持不变。
 
 ## 移植前的源码对照
 
@@ -11,7 +11,7 @@
 | 行为 | 上游合同、默认值与停止条件 | Koma调用与本源消费 |
 | --- | --- | --- |
 | 热门／最新 | getPopularManga/getLatestUpdates → fetchSeriesList(seriesListIds)，节点合并去重，点赞／latestEpisode.publishedAt降序；无点赞保留节点原序。 | get_manga_list → listing → browse::collection；不是官网按日访问量榜单。仅热门、最新两个栏目，无独立首页。 |
-| 分类 | getFilterOptions → CollectionFilter，SerialGroup／Genre全量请求；非空词搜索忽略分类。 | get_filters → browse::filters，通用标签filter.collection、选项collection.*均完整五语。空词search和热门／最新消费args.filters.collection；真实参数与ID如下表。 |
+| 分类 | getFilterOptions → CollectionFilter，SerialGroup／Genre全量请求；非空词搜索忽略分类。 | 合集只对空词请求有效，因此当前面板不显示该选项。空词 search 和热门／最新仍接受旧的 args.filters.collection，真实参数与 ID 如下表。 |
 | 分页 | 上游一次读取合集，无服务器分页；关键词单批结果。 | browse::page按80部输出，消费args.page.cursor中的offset与前一部ID锚点；目录变化报catalog_changed，终点hasMore=false；不截断原站全集。 |
 | 搜索 | POST /graphql，searchSeries(keyword)，有词时不应用合集筛选。 | search → browse::search → Site::search，args.query；有词且传续页cursor时报invalid_request，避免重复返回。 |
 | 详情 | series(databaseId)，标题、作者、简介、首话或首卷链接，封面优先thumbnailUri再latestVolume.thumbnailUri。 | get_manga → Site::detail。作品 `comicogyaaa:<seriesId>`；话 `comicogyaaa-ch:<seriesId>:episode:<productId>`，卷为volume；页 `comicogyaaa-page:…`。 |

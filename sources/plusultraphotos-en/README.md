@@ -1,6 +1,8 @@
 # Plus Ultra Event Photos
 
-从 Plus Ultra Entertainment 官网收录 AnimeNYC、Anime Frontier、Otakon、Awesome Con、Katsucon 相册。活动照片可能出现性感服装，分级为 `suggestive`。
+纽约动漫展派对、华盛顿漫展走秀与会场摄影棚尽收镜头，不同摄影师拍下的造型和舞台风格各有辨识度。 [原站资料](https://plusultraentertainment.com/photos/)
+
+**v0.1.2 栏目与搜索。** 栏目直接进入原目录。关键词入口沿原实现处理，get_filters 返回空列表。
 
 ## 移植前的源码对照
 

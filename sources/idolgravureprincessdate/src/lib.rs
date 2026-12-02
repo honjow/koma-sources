@@ -34,9 +34,9 @@ const SITE: &str = "https://idol.gravureprincess.date";
 const LANGUAGE: &str = "ja";
 const METADATA: &[u8] = include_bytes!("../metadata.json");
 const SOURCE_INFO: SourceInfo = info("com.idolgravureprincessdate.koma", "Idol.gravureprincess.date",
-    "A Japanese idol and voice-actor photo archive organized by groups and magazine issues, including Young Champion and Seigura.");
+    "Older Japanese idol and voice-actor shoots bring different eras of styling into view, from the locations chosen by manga magazines to the portraits in voice-acting publications.");
 const SOURCE_CAPS: SourceCapabilities = CAPS;
-const LISTINGS: &[(&str, bool, bool)] = &[("latest", true, true)];
+const LISTINGS: &[(&str, bool, bool)] = &[("latest", true, false)];
 const PAGE_SIZE: usize = 25;
 const IMAGE_ATTRS: &[&str] = &["data-lazy-src", "data-src", "src"];
 
@@ -292,7 +292,7 @@ fn label_filter(
     options: Option<impl IntoIterator<Item = impl AsRef<str>>>,
 ) -> Result<Value> {
     let mut filter = json!({
-        "type":"multiselect","id":id,"name":visible_name(labels,"filter",id)?,
+        "type":"multiselect","scope":"search","id":id,"name":visible_name(labels,"filter",id)?,
         "description":visible_name(labels,"filter",&format!("{id}_hint"))?,"default":[]
     });
     if let Some(options) = options {
@@ -334,7 +334,7 @@ fn filters(args: &Value, req: &[u8], labels: &Labels<'_>) -> Result<Value> {
         };
         filters.push(label_filter("other", labels, options)?);
     }
-    Ok(json!({"filters":filters,"supportsFilterFetching":lazy}))
+    Ok(json!({"filters":filters,"supportsFilterFetching":lazy,"useSearchForFilters":false}))
 }
 
 koma_source_sdk::koma_source_exports!(

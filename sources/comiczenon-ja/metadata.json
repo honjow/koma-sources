@@ -1,4 +1,25 @@
 {
+  "version": "0.1.1",
+  "localizedDescriptions": {
+    "zh-Hans": "科阿米克斯的漫画站以《终末的女武神》系列展开诸神与人类的擂台较量，也有新人漫画奖得主的独立短篇。",
+    "zh-Hant": "科阿米克斯的漫畫站以《終末的女武神》系列展開諸神與人類的擂台較量，也有新人漫畫獎得主的獨立短篇。",
+    "en": "Coamix’s Zenon Plus stages gods versus humanity in Record of Ragnarok and its spin-offs, alongside standalone shorts by manga award winners.",
+    "ja": "コアミックスのゼノンプラス。『終末のワルキューレ』シリーズでは神々と人類が対決し、漫画賞の受賞作では新しい才能の読切に出会えます。",
+    "ko": "코아믹스의 제논 플러스에서는 『종말의 발키리』 시리즈의 신과 인류가 맞붙습니다. 만화상 수상 신인들의 단편도 만날 수 있습니다."
+  },
+  "presentation": {
+    "version": 1,
+    "defaultLocale": "ja",
+    "texts": {
+      "description": {
+        "zh-Hans": "科阿米克斯的漫画站以《终末的女武神》系列展开诸神与人类的擂台较量，也有新人漫画奖得主的独立短篇。",
+        "zh-Hant": "科阿米克斯的漫畫站以《終末的女武神》系列展開諸神與人類的擂台較量，也有新人漫畫獎得主的獨立短篇。",
+        "en": "Coamix’s Zenon Plus stages gods versus humanity in Record of Ragnarok and its spin-offs, alongside standalone shorts by manga award winners.",
+        "ja": "コアミックスのゼノンプラス。『終末のワルキューレ』シリーズでは神々と人類が対決し、漫画賞の受賞作では新しい才能の読切に出会えます。",
+        "ko": "코아믹스의 제논 플러스에서는 『종말의 발키리』 시리즈의 신과 인류가 맞붙습니다. 만화상 수상 신인들의 단편도 만날 수 있습니다."
+      }
+    }
+  },
   "icon": "icon.png",
   "homepage": "https://comic-zenon.com",
   "minAppVersion": "1.5.5",
@@ -307,11 +328,11 @@
         "ko": "코믹 제논"
       },
       "source.description": {
-        "zh-Hans": "Coamix 官方漫画站「ゼノンプラス」，刊载《终末的女武神》系列等连载、短篇与漫画奖作品。",
-        "zh-Hant": "Coamix 官方漫畫站「ゼノンプラス」，刊載《終末的女武神》系列等連載、短篇與漫畫獎作品。",
-        "en": "Coamix’s official manga site, now branded Zenon Plus, with the Record of Ragnarok series, one-shots and manga award entries.",
-        "ja": "コアミックスの公式WEBマンガサイト「ゼノンプラス」。『終末のワルキューレ』シリーズをはじめ、連載作品や読切、漫画賞の作品を掲載しています。",
-        "ko": "코아믹스 공식 웹 만화 사이트 제논 플러스로, 《종말의 발키리》 시리즈를 비롯한 연재작과 단편, 만화상 출품작을 제공합니다."
+        "zh-Hans": "科阿米克斯的漫画站以《终末的女武神》系列展开诸神与人类的擂台较量，也有新人漫画奖得主的独立短篇。",
+        "zh-Hant": "科阿米克斯的漫畫站以《終末的女武神》系列展開諸神與人類的擂台較量，也有新人漫畫獎得主的獨立短篇。",
+        "en": "Coamix’s Zenon Plus stages gods versus humanity in Record of Ragnarok and its spin-offs, alongside standalone shorts by manga award winners.",
+        "ja": "コアミックスのゼノンプラス。『終末のワルキューレ』シリーズでは神々と人類が対決し、漫画賞の受賞作では新しい才能の読切に出会えます。",
+        "ko": "코아믹스의 제논 플러스에서는 『종말의 발키리』 시리즈의 신과 인류가 맞붙습니다. 만화상 수상 신인들의 단편도 만날 수 있습니다."
       }
     }
   },

@@ -1,4 +1,12 @@
 {
+  "version": "0.1.1",
+  "localizedDescriptions": {
+    "zh-Hans": "法语独立作者把日常小事画成荒诞短漫，也有人连载死灵法师的奇幻故事，从几格的笑点到长篇各有自己的画风。",
+    "zh-Hant": "法語獨立作者把日常小事畫成荒誕短漫，也有人連載死靈法師的奇幻故事，從幾格的笑點到長篇各有自己的畫風。",
+    "en": "French-language indie creators turn everyday moments into absurd little comics and follow necromancers through fantasy serials, with distinctive styles from quick gags to long stories.",
+    "ja": "日常の小さな出来事を不条理なショート漫画にする作家も、死霊術師のファンタジーを連載する作家も。数コマの笑いから長編まで絵柄もさまざまなフランス語圏です。",
+    "ko": "프랑스어권 독립 작가들이 일상의 사소한 일을 엉뚱한 단편으로 그리고, 강령술사의 판타지를 연재합니다. 몇 컷짜리 개그와 장편에서 저마다의 그림체가 살아납니다."
+  },
   "icon": "icon.png",
   "localizedNames": {
     "zh-Hans": "Comic Fury（法语）",
@@ -13,11 +21,11 @@
     "defaultLocale": "en",
     "messages": {
       "source.description": {
-        "zh-Hans": "Comic Fury 上由创作者自行发布的法语网络漫画，包括《Quotidien Absurde》。部分作品附有作者逐话留下的创作附言。",
-        "zh-Hant": "Comic Fury 上由創作者自行發表的法語網路漫畫，包括《Quotidien Absurde》。部分作品附有作者逐話留下的創作附言。",
-        "en": "French webcomics self-published by creators on Comic Fury, including Quotidien Absurde. Some comics include notes posted by their authors alongside the originals.",
-        "ja": "Comic Fury で作者が自ら公開するフランス語のウェブ漫画を収録。『Quotidien Absurde』などの作品があり、一部には作者による各話の補足が付いています。",
-        "ko": "Comic Fury에서 창작자가 직접 공개하는 프랑스어 웹코믹으로, Quotidien Absurde 등의 작품을 만날 수 있습니다. 일부 작품에는 회차별 작가의 말이 있습니다."
+        "zh-Hans": "法语独立作者把日常小事画成荒诞短漫，也有人连载死灵法师的奇幻故事，从几格的笑点到长篇各有自己的画风。",
+        "zh-Hant": "法語獨立作者把日常小事畫成荒誕短漫，也有人連載死靈法師的奇幻故事，從幾格的笑點到長篇各有自己的畫風。",
+        "en": "French-language indie creators turn everyday moments into absurd little comics and follow necromancers through fantasy serials, with distinctive styles from quick gags to long stories.",
+        "ja": "日常の小さな出来事を不条理なショート漫画にする作家も、死霊術師のファンタジーを連載する作家も。数コマの笑いから長編まで絵柄もさまざまなフランス語圏です。",
+        "ko": "프랑스어권 독립 작가들이 일상의 사소한 일을 엉뚱한 단편으로 그리고, 강령술사의 판타지를 연재합니다. 몇 컷짜리 개그와 장편에서 저마다의 그림체가 살아납니다."
       },
       "listing.popular": {
         "zh-Hans": "热门",
@@ -358,11 +366,11 @@
         "ko": "Comic Fury (프랑스어)"
       },
       "description": {
-        "zh-Hans": "Comic Fury 上由创作者自行发布的法语网络漫画，包括《Quotidien Absurde》。部分作品附有作者逐话留下的创作附言。",
-        "zh-Hant": "Comic Fury 上由創作者自行發表的法語網路漫畫，包括《Quotidien Absurde》。部分作品附有作者逐話留下的創作附言。",
-        "en": "French webcomics self-published by creators on Comic Fury, including Quotidien Absurde. Some comics include notes posted by their authors alongside the originals.",
-        "ja": "Comic Fury で作者が自ら公開するフランス語のウェブ漫画を収録。『Quotidien Absurde』などの作品があり、一部には作者による各話の補足が付いています。",
-        "ko": "Comic Fury에서 창작자가 직접 공개하는 프랑스어 웹코믹으로, Quotidien Absurde 등의 작품을 만날 수 있습니다. 일부 작품에는 회차별 작가의 말이 있습니다."
+        "zh-Hans": "法语独立作者把日常小事画成荒诞短漫，也有人连载死灵法师的奇幻故事，从几格的笑点到长篇各有自己的画风。",
+        "zh-Hant": "法語獨立作者把日常小事畫成荒誕短漫，也有人連載死靈法師的奇幻故事，從幾格的笑點到長篇各有自己的畫風。",
+        "en": "French-language indie creators turn everyday moments into absurd little comics and follow necromancers through fantasy serials, with distinctive styles from quick gags to long stories.",
+        "ja": "日常の小さな出来事を不条理なショート漫画にする作家も、死霊術師のファンタジーを連載する作家も。数コマの笑いから長編まで絵柄もさまざまなフランス語圏です。",
+        "ko": "프랑스어권 독립 작가들이 일상의 사소한 일을 엉뚱한 단편으로 그리고, 강령술사의 판타지를 연재합니다. 몇 컷짜리 개그와 장편에서 저마다의 그림체가 살아납니다."
       }
     }
   }

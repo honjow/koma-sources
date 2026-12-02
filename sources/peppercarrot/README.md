@@ -1,5 +1,9 @@
 # Pepper&Carrot
 
+小女巫和橘猫在魔法世界里把咒语用出各种岔子。这部开源彩绘童话采用自由署名许可，由各地志愿者共同翻译。 [原站资料](https://www.peppercarrot.com/en/about/index.html)
+
+**v0.1.2 栏目与搜索。** 栏目直接进入原目录。关键词入口沿原实现处理，get_filters 返回空列表。
+
 David Revoy 创作的开放版权奇幻漫画，跟随小女巫 Pepper 和她的猫 Carrot。官网收录多语言译本、迷你短篇和作者的艺术作品档案。主页为 <https://www.peppercarrot.com>。源 ID 为 `com.peppercarrot.all.koma`，最低 Koma 版本声明为 1.4.1。
 
 ## 上游与 Koma 调用对照

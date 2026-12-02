@@ -11,12 +11,8 @@ fn listings(r: &[u8]) -> Result<Value> {
         json!({"listings":[{"id":"catalog","name":label(r,"listing.catalog")?,"supportsPaging":true,"supportsFilters":false}]}),
     )
 }
-fn filters(r: &[u8]) -> Result<Value> {
-    let mut x = json!({"filters":[{"id":"sort","type":"select","scope":"search","name":label(r,"filter.sort")?,"default":"site","options":[{"value":"site","label":label(r,"sort.site")?},{"value":"title","label":label(r,"sort.title")?}]}]});
-    if koma_source_sdk::source_protocol::feature(r, b"source_filter_search_without_query_v1") {
-        x["useSearchForFilters"] = json!(true)
-    };
-    Ok(x)
+fn filters(_: &[u8]) -> Result<Value> {
+    Ok(json!({"useSearchForFilters":false,"filters":[]}))
 }
 struct Book {
     m: Value,

@@ -1,8 +1,15 @@
 {
+  "localizedDescriptions": {
+    "zh-Hans": "在魔力由头发长度决定的国度，少女得在加入卫队与抗拒它之间作选择。剪发这件小事，牵出亲情和反抗的代价。",
+    "zh-Hant": "在魔力由頭髮長度決定的國度，少女得在加入衛隊與抗拒它之間作選擇。剪髮這件小事，牽出親情和反抗的代價。",
+    "en": "In a kingdom where hair length decides magical power, a girl must choose whether to join the Witch Guard. A haircut brings family and the cost of defiance into focus.",
+    "ja": "髪の長さが魔力を決める国で、少女は魔女の衛兵隊に入るか、抵抗するかを迫られる。髪を切る行為に家族への思いと反抗の代償が重なる。",
+    "ko": "머리카락 길이가 마력을 결정하는 나라에서 소녀는 마녀 경비대에 들어갈지 맞설지 선택해야 한다. 머리를 자르는 일에 가족과 저항의 대가가 얽힌다."
+  },
   "id": "com.witchy.en.koma",
   "sourceId": "com.witchy.en.koma",
   "name": "Witchy",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "language": "en",
   "homepage": "https://www.witchycomic.com/comic/archive",
   "author": "Koma source contributors",
@@ -10,7 +17,7 @@
   "contentRating": "safe",
   "minAppVersion": "1.5.5",
   "icon": "icon.png",
-  "useSearchForFilters": true,
+  "useSearchForFilters": false,
   "requestLimits": [
     {
       "group": "witchy-en-site",
@@ -39,11 +46,11 @@
         "ko": "Witchy"
       },
       "description": {
-        "zh-Hans": "在 Hyalin 王国，女巫的魔力取决于头发的长度。Ariel Slamet Ries 的原创奇幻漫画讲述年轻女巫 Nyneve 如何面对曾夺走她父亲的女巫卫队。",
-        "zh-Hant": "在 Hyalin 王國，女巫的魔力取決於頭髮的長度。Ariel Slamet Ries 的原創奇幻漫畫講述年輕女巫 Nyneve 如何面對曾奪走她父親的女巫衛隊。",
-        "en": "In Hyalin, a witch’s power depends on the length of her hair. Ariel Slamet Ries’s fantasy follows young Nyneve as she confronts the Witch Guard responsible for her father’s death.",
-        "ja": "髪の長さが魔力を決めるハイアリン王国。アリエル・スラメット・リースのファンタジー漫画で、若い魔女ナイニーヴが父の死に関わった魔女衛兵隊に立ち向かう。",
-        "ko": "머리카락 길이가 마력을 결정하는 하이알린 왕국. 아리엘 슬라멧 리스의 판타지 만화로, 어린 마녀 나이니브가 아버지의 죽음에 책임이 있는 마녀 경비대와 맞서는 이야기입니다."
+        "zh-Hans": "在魔力由头发长度决定的国度，少女得在加入卫队与抗拒它之间作选择。剪发这件小事，牵出亲情和反抗的代价。",
+        "zh-Hant": "在魔力由頭髮長度決定的國度，少女得在加入衛隊與抗拒它之間作選擇。剪髮這件小事，牽出親情和反抗的代價。",
+        "en": "In a kingdom where hair length decides magical power, a girl must choose whether to join the Witch Guard. A haircut brings family and the cost of defiance into focus.",
+        "ja": "髪の長さが魔力を決める国で、少女は魔女の衛兵隊に入るか、抵抗するかを迫られる。髪を切る行為に家族への思いと反抗の代償が重なる。",
+        "ko": "머리카락 길이가 마력을 결정하는 나라에서 소녀는 마녀 경비대에 들어갈지 맞설지 선택해야 한다. 머리를 자르는 일에 가족과 저항의 대가가 얽힌다."
       }
     }
   },
@@ -241,11 +248,11 @@
         "ko": "최신순"
       },
       "source.description": {
-        "zh-Hans": "在 Hyalin 王国，女巫的魔力取决于头发的长度。Ariel Slamet Ries 的原创奇幻漫画讲述年轻女巫 Nyneve 如何面对曾夺走她父亲的女巫卫队。",
-        "zh-Hant": "在 Hyalin 王國，女巫的魔力取決於頭髮的長度。Ariel Slamet Ries 的原創奇幻漫畫講述年輕女巫 Nyneve 如何面對曾奪走她父親的女巫衛隊。",
-        "en": "In Hyalin, a witch’s power depends on the length of her hair. Ariel Slamet Ries’s fantasy follows young Nyneve as she confronts the Witch Guard responsible for her father’s death.",
-        "ja": "髪の長さが魔力を決めるハイアリン王国。アリエル・スラメット・リースのファンタジー漫画で、若い魔女ナイニーヴが父の死に関わった魔女衛兵隊に立ち向かう。",
-        "ko": "머리카락 길이가 마력을 결정하는 하이알린 왕국. 아리엘 슬라멧 리스의 판타지 만화로, 어린 마녀 나이니브가 아버지의 죽음에 책임이 있는 마녀 경비대와 맞서는 이야기입니다."
+        "zh-Hans": "在魔力由头发长度决定的国度，少女得在加入卫队与抗拒它之间作选择。剪发这件小事，牵出亲情和反抗的代价。",
+        "zh-Hant": "在魔力由頭髮長度決定的國度，少女得在加入衛隊與抗拒它之間作選擇。剪髮這件小事，牽出親情和反抗的代價。",
+        "en": "In a kingdom where hair length decides magical power, a girl must choose whether to join the Witch Guard. A haircut brings family and the cost of defiance into focus.",
+        "ja": "髪の長さが魔力を決める国で、少女は魔女の衛兵隊に入るか、抵抗するかを迫られる。髪を切る行為に家族への思いと反抗の代償が重なる。",
+        "ko": "머리카락 길이가 마력을 결정하는 나라에서 소녀는 마녀 경비대에 들어갈지 맞설지 선택해야 한다. 머리를 자르는 일에 가족과 저항의 대가가 얽힌다."
       },
       "status.ongoing": {
         "zh-Hans": "连载中",

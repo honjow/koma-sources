@@ -2,7 +2,7 @@
   "id": "com.monkeyuser.en.koma",
   "sourceId": "com.monkeyuser.en.koma",
   "name": "MonkeyUser",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "language": "en",
   "homepage": "https://www.monkeyuser.com",
   "author": "Koma source contributors",
@@ -266,11 +266,11 @@
         "ko": "만화"
       },
       "source.description": {
-        "zh-Hans": "MonkeyUser 把程序员的工作日常画成彩色短篇，从《Null Pointer》到《10x》，用小猴子和开发团队调侃调试、备份、产品需求与技术更新。这里保留官网自2016年起公开的漫画及原作者图注。",
-        "zh-Hant": "MonkeyUser 將程式設計師的工作日常畫成彩色短篇，從《Null Pointer》到《10x》，用小猴子和開發團隊打趣除錯、備份、產品需求與技術更新。這裡保留官網自2016年起公開的漫畫及原作者圖說。",
-        "en": "MonkeyUser turns software development into colourful short comics, from Null Pointer to 10x. Its monkeys and development teams find humour in debugging, backups, product requirements and changing tools; this edition preserves the public archive and original captions dating back to 2016.",
-        "ja": "『Null Pointer』から『10x』まで、ソフトウェア開発の日々をカラフルな短編にするMonkeyUser。サルや開発チームがデバッグ、バックアップ、仕様変更に振り回される姿を、2016年からの公開漫画と作者の図注で楽しめます。",
-        "ko": "MonkeyUser는 『Null Pointer』부터 『10x』까지 소프트웨어 개발 일상을 컬러 단편으로 그립니다. 원숭이와 개발 팀이 디버깅, 백업, 제품 요구 사항, 바뀌는 도구를 겪는 모습을 2016년부터의 공개 만화와 원래 설명으로 만납니다."
+        "zh-Hans": "写代码的人才懂的冷幽默，把备份失手、产品需求和人工智能的胡话画成几格，让每次技术事故都多一个笑点。",
+        "zh-Hant": "寫程式的人才懂的冷幽默，把備份失手、產品需求和人工智慧的胡話畫成幾格，讓每次技術事故都多一個笑點。",
+        "en": "Deadpan developer humor in a few panels, where botched backups, product requests and AI nonsense turn everyday technical mishaps into punch lines.",
+        "ja": "バックアップの失敗、仕様の注文、AIの珍回答を数コマで描く、プログラマーなら身に覚えのある乾いたユーモアです。",
+        "ko": "백업 실수, 제품 요구 사항, 인공지능의 엉뚱한 답을 몇 컷에 담습니다. 개발자라면 익숙할 기술 사고가 무심한 농담으로 바뀝니다."
       }
     },
     "version": 1
@@ -287,15 +287,15 @@
         "ko": "MonkeyUser"
       },
       "description": {
-        "zh-Hans": "MonkeyUser 把程序员的工作日常画成彩色短篇，从《Null Pointer》到《10x》，用小猴子和开发团队调侃调试、备份、产品需求与技术更新。这里保留官网自2016年起公开的漫画及原作者图注。",
-        "zh-Hant": "MonkeyUser 將程式設計師的工作日常畫成彩色短篇，從《Null Pointer》到《10x》，用小猴子和開發團隊打趣除錯、備份、產品需求與技術更新。這裡保留官網自2016年起公開的漫畫及原作者圖說。",
-        "en": "MonkeyUser turns software development into colourful short comics, from Null Pointer to 10x. Its monkeys and development teams find humour in debugging, backups, product requirements and changing tools; this edition preserves the public archive and original captions dating back to 2016.",
-        "ja": "『Null Pointer』から『10x』まで、ソフトウェア開発の日々をカラフルな短編にするMonkeyUser。サルや開発チームがデバッグ、バックアップ、仕様変更に振り回される姿を、2016年からの公開漫画と作者の図注で楽しめます。",
-        "ko": "MonkeyUser는 『Null Pointer』부터 『10x』까지 소프트웨어 개발 일상을 컬러 단편으로 그립니다. 원숭이와 개발 팀이 디버깅, 백업, 제품 요구 사항, 바뀌는 도구를 겪는 모습을 2016년부터의 공개 만화와 원래 설명으로 만납니다."
+        "zh-Hans": "写代码的人才懂的冷幽默，把备份失手、产品需求和人工智能的胡话画成几格，让每次技术事故都多一个笑点。",
+        "zh-Hant": "寫程式的人才懂的冷幽默，把備份失手、產品需求和人工智慧的胡話畫成幾格，讓每次技術事故都多一個笑點。",
+        "en": "Deadpan developer humor in a few panels, where botched backups, product requests and AI nonsense turn everyday technical mishaps into punch lines.",
+        "ja": "バックアップの失敗、仕様の注文、AIの珍回答を数コマで描く、プログラマーなら身に覚えのある乾いたユーモアです。",
+        "ko": "백업 실수, 제품 요구 사항, 인공지능의 엉뚱한 답을 몇 컷에 담습니다. 개발자라면 익숙할 기술 사고가 무심한 농담으로 바뀝니다."
       }
     }
   },
-  "useSearchForFilters": true,
+  "useSearchForFilters": false,
   "requestLimits": [
     {
       "group": "monkeyuser-site",
@@ -321,5 +321,12 @@
       "outputSha256": "05433678ec66f5cdc828dd814551bc011e2e9488dd65196c001bb0b16bdfcb81",
       "processing": "官网原生251×250标识，保持图案和白色填色，仅补底部1px透明为251方，不放大、不重绘、不加圆角或阴影。"
     }
+  },
+  "localizedDescriptions": {
+    "zh-Hans": "写代码的人才懂的冷幽默，把备份失手、产品需求和人工智能的胡话画成几格，让每次技术事故都多一个笑点。",
+    "zh-Hant": "寫程式的人才懂的冷幽默，把備份失手、產品需求和人工智慧的胡話畫成幾格，讓每次技術事故都多一個笑點。",
+    "en": "Deadpan developer humor in a few panels, where botched backups, product requests and AI nonsense turn everyday technical mishaps into punch lines.",
+    "ja": "バックアップの失敗、仕様の注文、AIの珍回答を数コマで描く、プログラマーなら身に覚えのある乾いたユーモアです。",
+    "ko": "백업 실수, 제품 요구 사항, 인공지능의 엉뚱한 답을 몇 컷에 담습니다. 개발자라면 익숙할 기술 사고가 무심한 농담으로 바뀝니다."
   }
 }

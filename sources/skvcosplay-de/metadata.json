@@ -3,12 +3,12 @@
   "name": "skV-NET Cosplay",
   "language": "de",
   "homepage": "https://skv-net.ch/mobilegallery/allgallery.php",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "author": "Koma source contributors",
   "contentRating": "suggestive",
   "nsfw": false,
   "minAppVersion": "1.5.5",
-  "useSearchForFilters": true,
+  "useSearchForFilters": false,
   "icon": "icon.png",
   "localization": {
     "version": 1,
@@ -162,12 +162,11 @@
         "ko": "skV-NET 코스프레 사진"
       },
       "source.description": {
-        "zh-Hans": "skV-NET 的公开 Cosplay 摄影，包括 HeroFest、Chibi-Con 与 MCM London。",
-        "zh-Hant": "skV-NET 的公開 Cosplay 攝影，包括 HeroFest、Chibi-Con 和 MCM London。",
-        "en": "Public skV-NET cosplay photography from events such as HeroFest, Chibi-Con and MCM London.",
-        "ja": "skV-NETが公開するHeroFest、Chibi-Con、MCM Londonなどのコスプレ写真。",
-        "ko": "HeroFest, Chibi-Con, MCM London 등 skV-NET이 공개한 코스프레 사진입니다.",
-        "de": "Öffentliche Cosplay-Fotografie von skV-NET, darunter HeroFest, Chibi-Con und MCM London."
+        "zh-Hans": "瑞士漫展摄影社群把角色走秀、比赛和人像都拍进相册，在伯尔尼英雄节与小型同好聚会之间留下不同规模的现场。",
+        "zh-Hant": "瑞士漫展攝影社群把角色走秀、比賽和人像都拍進相簿，在伯恩英雄節與小型同好聚會之間留下不同規模的現場。",
+        "en": "A Swiss convention photography community captures cosplay catwalks, contests and portraits, from Bern’s HeroFest to smaller gatherings of fans.",
+        "ja": "スイスのイベント撮影コミュニティが、コスプレのランウェイ、コンテスト、ポートレートを撮影。ベルンのHeroFestから小さな交流会まで、現場の表情を伝えます。",
+        "ko": "스위스 행사 사진 커뮤니티가 코스프레 런웨이와 대회, 인물 사진을 담았습니다. 베른의 히어로페스트부터 작은 팬 모임까지 다양한 규모의 현장을 만날 수 있습니다."
       },
       "source.author": {
         "zh-Hans": "Koma source contributors",
@@ -215,5 +214,25 @@
       "permits": 3,
       "periodMs": 1000
     }
-  ]
+  ],
+  "localizedDescriptions": {
+    "zh-Hans": "瑞士漫展摄影社群把角色走秀、比赛和人像都拍进相册，在伯尔尼英雄节与小型同好聚会之间留下不同规模的现场。",
+    "zh-Hant": "瑞士漫展攝影社群把角色走秀、比賽和人像都拍進相簿，在伯恩英雄節與小型同好聚會之間留下不同規模的現場。",
+    "en": "A Swiss convention photography community captures cosplay catwalks, contests and portraits, from Bern’s HeroFest to smaller gatherings of fans.",
+    "ja": "スイスのイベント撮影コミュニティが、コスプレのランウェイ、コンテスト、ポートレートを撮影。ベルンのHeroFestから小さな交流会まで、現場の表情を伝えます。",
+    "ko": "스위스 행사 사진 커뮤니티가 코스프레 런웨이와 대회, 인물 사진을 담았습니다. 베른의 히어로페스트부터 작은 팬 모임까지 다양한 규모의 현장을 만날 수 있습니다."
+  },
+  "presentation": {
+    "version": 1,
+    "defaultLocale": "en",
+    "texts": {
+      "description": {
+        "zh-Hans": "瑞士漫展摄影社群把角色走秀、比赛和人像都拍进相册，在伯尔尼英雄节与小型同好聚会之间留下不同规模的现场。",
+        "zh-Hant": "瑞士漫展攝影社群把角色走秀、比賽和人像都拍進相簿，在伯恩英雄節與小型同好聚會之間留下不同規模的現場。",
+        "en": "A Swiss convention photography community captures cosplay catwalks, contests and portraits, from Bern’s HeroFest to smaller gatherings of fans.",
+        "ja": "スイスのイベント撮影コミュニティが、コスプレのランウェイ、コンテスト、ポートレートを撮影。ベルンのHeroFestから小さな交流会まで、現場の表情を伝えます。",
+        "ko": "스위스 행사 사진 커뮤니티가 코스프레 런웨이와 대회, 인물 사진을 담았습니다. 베른의 히어로페스트부터 작은 팬 모임까지 다양한 규모의 현장을 만날 수 있습니다."
+      }
+    }
+  }
 }

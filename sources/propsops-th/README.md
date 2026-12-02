@@ -1,5 +1,9 @@
 # Props&Ops Cosplay Site
 
+泰国角色扮演圈的多年现场记录，从漫展比赛的舞台表演到场边合影，还能看到社群早年专门拍下的手作道具。 [原站资料](https://propsops.com/gallery/all/)
+
+**v0.1.1 栏目与搜索。** 栏目直接进入原目录。关键词入口沿原实现处理，get_filters 返回空列表。
+
 泰國 Cosplay 展會攝影檔案，收錄 Maruya 等漫展的現場紀錄和競賽照片。只收錄 [官網公開活動照片](https://propsops.com/gallery/all/)。網站另有私人攝影、影音與社群區，均不在此源收錄範圍。分級為 `safe`，依據 [站方的公開活動檔案定位](https://propsops.com/about) 和實查樣本，原站未另行發布年齡級別。
 
 | 操作 | 原站對照與 Koma 行為 |

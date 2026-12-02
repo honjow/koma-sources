@@ -4,7 +4,7 @@
   "homepage": "https://entamenext.com/",
   "language": "ja",
   "author": "Koma source contributors",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "minAppVersion": "1.5.5",
   "icon": "icon.png",
   "nsfw": false,
@@ -215,11 +215,31 @@
         "ko": "ENTAME next"
       },
       "source.description": {
-        "zh-Hans": "ENTAME next 的日本偶像、采访、Cosplay 与漫画公开图片档案。",
-        "zh-Hant": "ENTAME next 的日本偶像、專訪、Cosplay 與漫畫公開圖片檔案。",
-        "en": "Public photo and comic features from ENTAME next, including Japanese idols, interviews, and cosplay.",
-        "ja": "ENTAME next のアイドル・インタビュー・コスプレ・コミックの公開画像。",
-        "ko": "ENTAME next의 아이돌, 인터뷰, 코스프레, 만화 공개 이미지."
+        "zh-Hans": "德间书店的偶像媒体，从坂道系成员的写真访谈到漫展角色扮演，镜头也跟着艺人走出舞台，记录她们拍摄与创作时的另一面。",
+        "zh-Hant": "德間書店的偶像媒體，從坂道系成員的寫真訪談到動漫展角色扮演，鏡頭也跟著藝人走出舞台，記錄她們拍攝與創作時的另一面。",
+        "en": "Tokuma Shoten’s idol news site takes its camera offstage, from Sakamichi members’ photobook interviews to convention cosplay and the people behind the photos.",
+        "ja": "徳間書店のアイドルメディア。坂道グループの写真集インタビューからイベントのコスプレまで、ステージの外で見せる表情や撮影の裏話が楽しめます。",
+        "ko": "도쿠마쇼텐의 아이돌 매체. 사카미치 멤버들의 화보 인터뷰부터 행사 코스프레까지, 무대 밖 표정과 촬영 뒷이야기를 만날 수 있습니다."
+      }
+    }
+  },
+  "localizedDescriptions": {
+    "zh-Hans": "德间书店的偶像媒体，从坂道系成员的写真访谈到漫展角色扮演，镜头也跟着艺人走出舞台，记录她们拍摄与创作时的另一面。",
+    "zh-Hant": "德間書店的偶像媒體，從坂道系成員的寫真訪談到動漫展角色扮演，鏡頭也跟著藝人走出舞台，記錄她們拍攝與創作時的另一面。",
+    "en": "Tokuma Shoten’s idol news site takes its camera offstage, from Sakamichi members’ photobook interviews to convention cosplay and the people behind the photos.",
+    "ja": "徳間書店のアイドルメディア。坂道グループの写真集インタビューからイベントのコスプレまで、ステージの外で見せる表情や撮影の裏話が楽しめます。",
+    "ko": "도쿠마쇼텐의 아이돌 매체. 사카미치 멤버들의 화보 인터뷰부터 행사 코스프레까지, 무대 밖 표정과 촬영 뒷이야기를 만날 수 있습니다."
+  },
+  "presentation": {
+    "version": 1,
+    "defaultLocale": "en",
+    "texts": {
+      "description": {
+        "zh-Hans": "德间书店的偶像媒体，从坂道系成员的写真访谈到漫展角色扮演，镜头也跟着艺人走出舞台，记录她们拍摄与创作时的另一面。",
+        "zh-Hant": "德間書店的偶像媒體，從坂道系成員的寫真訪談到動漫展角色扮演，鏡頭也跟著藝人走出舞台，記錄她們拍攝與創作時的另一面。",
+        "en": "Tokuma Shoten’s idol news site takes its camera offstage, from Sakamichi members’ photobook interviews to convention cosplay and the people behind the photos.",
+        "ja": "徳間書店のアイドルメディア。坂道グループの写真集インタビューからイベントのコスプレまで、ステージの外で見せる表情や撮影の裏話が楽しめます。",
+        "ko": "도쿠마쇼텐의 아이돌 매체. 사카미치 멤버들의 화보 인터뷰부터 행사 코스프레까지, 무대 밖 표정과 촬영 뒷이야기를 만날 수 있습니다."
       }
     }
   }

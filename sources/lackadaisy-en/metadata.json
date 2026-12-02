@@ -2,7 +2,7 @@
   "id": "com.lackadaisy.en.koma",
   "sourceId": "com.lackadaisy.en.koma",
   "name": "Lackadaisy",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "language": "en",
   "homepage": "https://lackadaisy.com/archive.php",
   "author": "Koma source contributors",
@@ -10,7 +10,7 @@
   "contentRating": "safe",
   "minAppVersion": "1.5.5",
   "icon": "icon.png",
-  "useSearchForFilters": true,
+  "useSearchForFilters": false,
   "requestLimits": [
     {
       "group": "lackadaisy-en-site",
@@ -40,11 +40,11 @@
         "ko": "Lackadaisy"
       },
       "description": {
-        "zh-Hans": "Tracy J. Butler 的犯罪喜剧。故事设在禁酒令时期的圣路易斯，以拟人猫角色讲述地下酒吧的生意与纷争，收录官网三卷公开正篇。",
-        "zh-Hant": "Tracy J. Butler 的犯罪喜劇。故事設在禁酒令時期的聖路易斯，以擬人貓角色描繪地下酒吧的生意與紛爭，收錄官網三卷公開正篇。",
-        "en": "Tracy J. Butler’s crime comedy follows the feline crew of a St. Louis speakeasy during Prohibition. Read the three volumes of the original comic published on the creator’s site.",
-        "ja": "トレイシー・J・バトラーによる犯罪コメディ。禁酒法時代のセントルイスを舞台に、猫たちが営むもぐり酒場の騒動を描く。作者サイトで公開中の本編3巻を収録。",
-        "ko": "트레이시 J. 버틀러의 범죄 코미디. 금주법 시대 세인트루이스에서 고양이들이 운영하는 밀주점의 소동을 그립니다. 작가 공식 사이트에 공개된 본편 세 권을 담았습니다."
+        "zh-Hans": "禁酒令时期的圣路易斯，一群猫替地下酒吧走私烈酒。复古笔触画出爵士时代的衣着与街景，黑帮斗争里还夹着冷幽默。",
+        "zh-Hant": "禁酒令時期的聖路易斯，一群貓替地下酒吧走私烈酒。復古筆觸畫出爵士時代的衣著與街景，黑幫鬥爭裡還夾著冷幽默。",
+        "en": "In Prohibition-era St. Louis, a crew of cats runs liquor for a speakeasy. Vintage linework evokes Jazz Age streets and clothes, with dry humor amid the gangland trouble.",
+        "ja": "禁酒法時代のセントルイスで、猫たちがもぐり酒場のために酒を密輸。ジャズ時代の街や装いをレトロな線で描き、抗争にドライな笑いを添えます。",
+        "ko": "금주법 시대 세인트루이스에서 고양이들이 비밀 술집을 위해 밀주를 나릅니다. 복고풍 선으로 재즈 시대의 거리와 옷차림을 그리고, 갱들의 다툼에 건조한 유머를 더합니다."
       }
     }
   },
@@ -242,11 +242,11 @@
         "ko": "최신순"
       },
       "source.description": {
-        "zh-Hans": "Tracy J. Butler 的犯罪喜剧。故事设在禁酒令时期的圣路易斯，以拟人猫角色讲述地下酒吧的生意与纷争，收录官网三卷公开正篇。",
-        "zh-Hant": "Tracy J. Butler 的犯罪喜劇。故事設在禁酒令時期的聖路易斯，以擬人貓角色描繪地下酒吧的生意與紛爭，收錄官網三卷公開正篇。",
-        "en": "Tracy J. Butler’s crime comedy follows the feline crew of a St. Louis speakeasy during Prohibition. Read the three volumes of the original comic published on the creator’s site.",
-        "ja": "トレイシー・J・バトラーによる犯罪コメディ。禁酒法時代のセントルイスを舞台に、猫たちが営むもぐり酒場の騒動を描く。作者サイトで公開中の本編3巻を収録。",
-        "ko": "트레이시 J. 버틀러의 범죄 코미디. 금주법 시대 세인트루이스에서 고양이들이 운영하는 밀주점의 소동을 그립니다. 작가 공식 사이트에 공개된 본편 세 권을 담았습니다."
+        "zh-Hans": "禁酒令时期的圣路易斯，一群猫替地下酒吧走私烈酒。复古笔触画出爵士时代的衣着与街景，黑帮斗争里还夹着冷幽默。",
+        "zh-Hant": "禁酒令時期的聖路易斯，一群貓替地下酒吧走私烈酒。復古筆觸畫出爵士時代的衣著與街景，黑幫鬥爭裡還夾著冷幽默。",
+        "en": "In Prohibition-era St. Louis, a crew of cats runs liquor for a speakeasy. Vintage linework evokes Jazz Age streets and clothes, with dry humor amid the gangland trouble.",
+        "ja": "禁酒法時代のセントルイスで、猫たちがもぐり酒場のために酒を密輸。ジャズ時代の街や装いをレトロな線で描き、抗争にドライな笑いを添えます。",
+        "ko": "금주법 시대 세인트루이스에서 고양이들이 비밀 술집을 위해 밀주를 나릅니다. 복고풍 선으로 재즈 시대의 거리와 옷차림을 그리고, 갱들의 다툼에 건조한 유머를 더합니다."
       },
       "status.ongoing": {
         "zh-Hans": "连载中",
@@ -279,5 +279,12 @@
       "outputSha256": "097212dff53fbdf7f4b7c0a03c9706f62609e4c579ae0d18d45a62a0d120fd32",
       "processing": "从作者角色页的原图裁取Rocky Rickaby 的右侧头像，原像素方形坐标 (591, 102, 765, 276)。保留画内原配色与背景，去掉画框或人物介绍。"
     }
+  },
+  "localizedDescriptions": {
+    "zh-Hans": "禁酒令时期的圣路易斯，一群猫替地下酒吧走私烈酒。复古笔触画出爵士时代的衣着与街景，黑帮斗争里还夹着冷幽默。",
+    "zh-Hant": "禁酒令時期的聖路易斯，一群貓替地下酒吧走私烈酒。復古筆觸畫出爵士時代的衣著與街景，黑幫鬥爭裡還夾著冷幽默。",
+    "en": "In Prohibition-era St. Louis, a crew of cats runs liquor for a speakeasy. Vintage linework evokes Jazz Age streets and clothes, with dry humor amid the gangland trouble.",
+    "ja": "禁酒法時代のセントルイスで、猫たちがもぐり酒場のために酒を密輸。ジャズ時代の街や装いをレトロな線で描き、抗争にドライな笑いを添えます。",
+    "ko": "금주법 시대 세인트루이스에서 고양이들이 비밀 술집을 위해 밀주를 나릅니다. 복고풍 선으로 재즈 시대의 거리와 옷차림을 그리고, 갱들의 다툼에 건조한 유머를 더합니다."
   }
 }

@@ -1,4 +1,25 @@
 {
+  "version": "0.1.35",
+  "localizedDescriptions": {
+    "zh-Hans": "动漫屋把国产仙侠和网文改编长连载放在显眼位置，也能逛到香港武侠漫画与日漫，几代华语读者的追更口味在此交会。",
+    "zh-Hant": "動漫屋把中國仙俠和網文改編長連載放在顯眼位置，也能逛到香港武俠漫畫與日漫，幾代華語讀者的追更口味在此交會。",
+    "en": "DM5 foregrounds Chinese cultivation fantasy and long-running web-novel adaptations. Hong Kong martial-arts comics and Japanese manga bring together tastes from different generations of Chinese-language readers.",
+    "ja": "中国の仙侠漫画やウェブ小説原作の長期連載が前面に並ぶ動漫屋。香港の武侠漫画や日本の漫画もそろい、中国語圏のさまざまな世代の好みが交わります。",
+    "ko": "중국 선협 만화와 웹소설을 각색한 장기 연재가 돋보이는 DM5입니다. 홍콩 무협 만화와 일본 만화까지 중국어권 여러 세대의 독서 취향이 만납니다."
+  },
+  "presentation": {
+    "version": 1,
+    "defaultLocale": "zh-Hant",
+    "texts": {
+      "description": {
+        "zh-Hans": "动漫屋把国产仙侠和网文改编长连载放在显眼位置，也能逛到香港武侠漫画与日漫，几代华语读者的追更口味在此交会。",
+        "zh-Hant": "動漫屋把中國仙俠和網文改編長連載放在顯眼位置，也能逛到香港武俠漫畫與日漫，幾代華語讀者的追更口味在此交會。",
+        "en": "DM5 foregrounds Chinese cultivation fantasy and long-running web-novel adaptations. Hong Kong martial-arts comics and Japanese manga bring together tastes from different generations of Chinese-language readers.",
+        "ja": "中国の仙侠漫画やウェブ小説原作の長期連載が前面に並ぶ動漫屋。香港の武侠漫画や日本の漫画もそろい、中国語圏のさまざまな世代の好みが交わります。",
+        "ko": "중국 선협 만화와 웹소설을 각색한 장기 연재가 돋보이는 DM5입니다. 홍콩 무협 만화와 일본 만화까지 중국어권 여러 세대의 독서 취향이 만납니다."
+      }
+    }
+  },
   "comments": {"version": 1, "scopes": ["chapter"]},
   "identity": {
     "mihon": {
@@ -30,9 +51,11 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "动漫屋既有《山海逆战》《百炼成神》等国创，也能找到《新著龙虎门》《风云》等港漫和《海贼王》等日漫。部分作品只开放试读或需付费。",
-        "zh-Hant": "動漫屋既有《山海逆戰》《百煉成神》等中國原創，也能找到《新著龍虎門》《風雲》等港漫和《航海王》等日漫。部分作品只開放試閱或須付費。",
-        "en": "DM5 brings together Chinese originals like Shan Hai Ni Zhan, Hong Kong martial-arts comics such as Dragon Tiger Gate, and Japanese manga including One Piece. Some titles are paid or offer a preview only."
+        "zh-Hans": "动漫屋把国产仙侠和网文改编长连载放在显眼位置，也能逛到香港武侠漫画与日漫，几代华语读者的追更口味在此交会。",
+        "zh-Hant": "動漫屋把中國仙俠和網文改編長連載放在顯眼位置，也能逛到香港武俠漫畫與日漫，幾代華語讀者的追更口味在此交會。",
+        "en": "DM5 foregrounds Chinese cultivation fantasy and long-running web-novel adaptations. Hong Kong martial-arts comics and Japanese manga bring together tastes from different generations of Chinese-language readers.",
+        "ja": "中国の仙侠漫画やウェブ小説原作の長期連載が前面に並ぶ動漫屋。香港の武侠漫画や日本の漫画もそろい、中国語圏のさまざまな世代の好みが交わります。",
+        "ko": "중국 선협 만화와 웹소설을 각색한 장기 연재가 돋보이는 DM5입니다. 홍콩 무협 만화와 일본 만화까지 중국어권 여러 세대의 독서 취향이 만납니다."
       }
     }
   }

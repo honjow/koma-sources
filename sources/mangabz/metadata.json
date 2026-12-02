@@ -74,9 +74,32 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "Mangabz 主要收中文日漫，从《篮球少年王》《极主夫道》到《名侦探柯南》，既有新话也有已完结的日漫。",
-        "zh-Hant": "Mangabz 主要收錄中文日漫，從《籃球少年王》《極道主夫》到《名偵探柯南》，連載新話與已完結的作品都能找到。",
-        "en": "Mangabz focuses on Japanese manga in Chinese, from Ahiru no Sora and The Way of the Househusband to Detective Conan. It carries both ongoing and completed works."
+        "zh-Hans": "以中文译本为主的日漫聚合站，从持续追更的长篇到可以一口气读完的单卷短篇，能找到节奏和篇幅各不相同的故事。",
+        "zh-Hant": "以中文譯本為主的日漫聚合站，從持續追更的長篇到可以一口氣讀完的單卷短篇，能找到節奏和篇幅各不相同的故事。",
+        "en": "A Japanese manga aggregator centered on Chinese translations, ranging from long-running series to single-volume stories you can finish in one sitting.",
+        "ja": "中国語翻訳の日本漫画を中心としたまとめサイト。続きが気になる長期連載から、一気に読める一巻完結の短編まで、さまざまな長さの作品が並びます。",
+        "ko": "중국어 번역 일본 만화를 중심으로 모은 사이트입니다. 다음 화가 기다려지는 장기 연재작부터 단숨에 읽을 수 있는 단권 작품까지 만날 수 있습니다."
+      }
+    }
+  },
+  "version": "0.1.20",
+  "localizedDescriptions": {
+    "zh-Hans": "以中文译本为主的日漫聚合站，从持续追更的长篇到可以一口气读完的单卷短篇，能找到节奏和篇幅各不相同的故事。",
+    "zh-Hant": "以中文譯本為主的日漫聚合站，從持續追更的長篇到可以一口氣讀完的單卷短篇，能找到節奏和篇幅各不相同的故事。",
+    "en": "A Japanese manga aggregator centered on Chinese translations, ranging from long-running series to single-volume stories you can finish in one sitting.",
+    "ja": "中国語翻訳の日本漫画を中心としたまとめサイト。続きが気になる長期連載から、一気に読める一巻完結の短編まで、さまざまな長さの作品が並びます。",
+    "ko": "중국어 번역 일본 만화를 중심으로 모은 사이트입니다. 다음 화가 기다려지는 장기 연재작부터 단숨에 읽을 수 있는 단권 작품까지 만날 수 있습니다."
+  },
+  "presentation": {
+    "version": 1,
+    "defaultLocale": "zh-Hant",
+    "texts": {
+      "description": {
+        "zh-Hans": "以中文译本为主的日漫聚合站，从持续追更的长篇到可以一口气读完的单卷短篇，能找到节奏和篇幅各不相同的故事。",
+        "zh-Hant": "以中文譯本為主的日漫聚合站，從持續追更的長篇到可以一口氣讀完的單卷短篇，能找到節奏和篇幅各不相同的故事。",
+        "en": "A Japanese manga aggregator centered on Chinese translations, ranging from long-running series to single-volume stories you can finish in one sitting.",
+        "ja": "中国語翻訳の日本漫画を中心としたまとめサイト。続きが気になる長期連載から、一気に読める一巻完結の短編まで、さまざまな長さの作品が並びます。",
+        "ko": "중국어 번역 일본 만화를 중심으로 모은 사이트입니다. 다음 화가 기다려지는 장기 연재작부터 단숨에 읽을 수 있는 단권 작품까지 만날 수 있습니다."
       }
     }
   }

@@ -6,8 +6,7 @@ const LANG_BYTES: &[u8] = b"zh-Hant";
 const BASE: &str = "https://www.tntb.gov.tw";
 const CLIENT: &str = "Koma-Source-tntb-comics-zh-hant/0.1.0";
 const HAS_FILTERS: bool = true;
-const DESCRIPTION: &str =
-    "臺南市政府財政稅務局公開展出的財稅短漫，收錄「稅漫情繪」與「漫活稅畫」得獎作品。";
+const DESCRIPTION: &str = "臺南財稅漫畫競賽的獲獎短篇，讓土地稅與日常生活裡的稅務問題走進故事。繁體中文對白配上手繪笑點，讀起來像鄰里小劇場。";
 const RATING: &str = "safe";
 const METADATA: &[u8] = include_bytes!("../metadata.json");
 const SOURCE_INFO: SourceInfo = SourceInfo {

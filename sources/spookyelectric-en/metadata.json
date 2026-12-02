@@ -1,15 +1,35 @@
 {
+  "presentation": {
+    "version": 1,
+    "defaultLocale": "en",
+    "texts": {
+      "description": {
+        "zh-Hans": "摄影师穿梭于北美动漫展，将会场里偶遇的角色与精心安排的主题拍摄并置，美少女战士的群像也是镜头下的一幕。",
+        "zh-Hant": "攝影師穿梭於北美動漫展，將會場裡偶遇的角色與精心安排的主題拍攝並置，美少女戰士的群像也是鏡頭下的一幕。",
+        "en": "SpookyElectric pairs chance encounters at North American anime conventions with planned cosplay shoots, including Sailor Moon group portraits.",
+        "ja": "SpookyElectricが北米のアニメイベントで出会ったコスプレイヤーと、セーラームーンの集合写真などテーマ撮影の両方を届ける。",
+        "ko": "스푸키일렉트릭은 북미 애니메이션 행사에서 우연히 만난 코스플레이어부터 세일러 문 단체 사진처럼 공들여 기획한 촬영까지 담는다."
+      }
+    }
+  },
+  "localizedDescriptions": {
+    "zh-Hans": "摄影师穿梭于北美动漫展，将会场里偶遇的角色与精心安排的主题拍摄并置，美少女战士的群像也是镜头下的一幕。",
+    "zh-Hant": "攝影師穿梭於北美動漫展，將會場裡偶遇的角色與精心安排的主題拍攝並置，美少女戰士的群像也是鏡頭下的一幕。",
+    "en": "SpookyElectric pairs chance encounters at North American anime conventions with planned cosplay shoots, including Sailor Moon group portraits.",
+    "ja": "SpookyElectricが北米のアニメイベントで出会ったコスプレイヤーと、セーラームーンの集合写真などテーマ撮影の両方を届ける。",
+    "ko": "스푸키일렉트릭은 북미 애니메이션 행사에서 우연히 만난 코스플레이어부터 세일러 문 단체 사진처럼 공들여 기획한 촬영까지 담는다."
+  },
   "id": "com.spookyelectric.en.koma",
   "name": "SpookyElectric",
   "homepage": "https://epii.info/anime/",
   "language": "en",
   "author": "Koma source contributors",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "nsfw": false,
   "contentRating": "suggestive",
   "minAppVersion": "1.5.5",
   "icon": "icon.png",
-  "useSearchForFilters": true,
+  "useSearchForFilters": false,
   "requestLimits": [
     {
       "group": "spookyelectric-en-public",
@@ -214,11 +234,11 @@
         "ko": "SpookyElectric"
       },
       "source.description": {
-        "zh-Hans": "SpookyElectric 的 Cosplay 摄影档案，收录 Katsucon、Sakuracon 等展会和《美少女战士》等主题摄影组照。",
-        "zh-Hant": "SpookyElectric 的 Cosplay 攝影檔案，收錄 Katsucon、Sakuracon 等展會與《美少女戰士》等主題組照。",
-        "en": "SpookyElectric’s cosplay photography archive, with themed shoots such as Sailor Moon and coverage from Katsucon and Sakuracon.",
-        "ja": "SpookyElectric のコスプレ写真アーカイブ。Katsucon や Sakuracon のイベント写真と「セーラームーン」などの作品別撮影を収録。",
-        "ko": "SpookyElectric의 코스프레 사진 기록입니다. 세일러 문 테마 촬영과 Katsucon, Sakuracon 행사 사진을 볼 수 있습니다."
+        "zh-Hans": "摄影师穿梭于北美动漫展，将会场里偶遇的角色与精心安排的主题拍摄并置，美少女战士的群像也是镜头下的一幕。",
+        "zh-Hant": "攝影師穿梭於北美動漫展，將會場裡偶遇的角色與精心安排的主題拍攝並置，美少女戰士的群像也是鏡頭下的一幕。",
+        "en": "SpookyElectric pairs chance encounters at North American anime conventions with planned cosplay shoots, including Sailor Moon group portraits.",
+        "ja": "SpookyElectricが北米のアニメイベントで出会ったコスプレイヤーと、セーラームーンの集合写真などテーマ撮影の両方を届ける。",
+        "ko": "스푸키일렉트릭은 북미 애니메이션 행사에서 우연히 만난 코스플레이어부터 세일러 문 단체 사진처럼 공들여 기획한 촬영까지 담는다."
       }
     }
   },

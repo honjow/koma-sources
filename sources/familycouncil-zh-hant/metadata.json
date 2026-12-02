@@ -3,12 +3,12 @@
   "name": "開心家庭網絡・連環漫畫",
   "language": "zh-Hant",
   "homepage": "https://www.familycouncil.gov.hk/tc/but_family/comic_strips.html",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "author": "Koma source contributors",
   "contentRating": "safe",
   "nsfw": false,
   "minAppVersion": "1.5.5",
-  "useSearchForFilters": true,
+  "useSearchForFilters": false,
   "icon": "icon.png",
   "localization": {
     "version": 1,
@@ -162,11 +162,11 @@
         "ko": "행복한 가족 만화"
       },
       "source.description": {
-        "zh-Hans": "香港家庭议会的繁中连环漫画，收录节日、亲子相处和家庭日常的短篇。",
-        "zh-Hant": "香港家庭議會的繁中連環漫畫，收錄節日、親子相處和家庭日常的短篇。",
-        "en": "Traditional Chinese comic strips about family life, holidays and parenting from Hong Kong’s Family Council.",
-        "ja": "香港家庭議会による繁体字の短編漫画。行事や親子の交流、家族の日常を描きます。",
-        "ko": "홍콩 가족위원회가 공개한 번체 중국어 단편 만화입니다. 가족의 일상과 명절, 부모와 자녀의 이야기를 담았습니다."
+        "zh-Hans": "香港家庭议会笔下的毕家，用粤语讲一家人的日常。团年饭、亲子露营和节日惊喜，在笑声里说出家人之间的牵挂。",
+        "zh-Hant": "香港家庭議會筆下的畢家，用粵語講一家人的日常。團年飯、親子露營和節日驚喜，在笑聲裡道出家人之間的牽掛。",
+        "en": "Hong Kong’s Family Council follows the But family in Cantonese. Reunion dinners, camping trips and holiday surprises find the affection in everyday family life.",
+        "ja": "香港の家庭議会が広東語で描く畢一家の日常。年越しの食卓や親子キャンプ、記念日のサプライズに、家族を思う気持ちがにじみます。",
+        "ko": "홍콩 가정의회가 광둥어로 그리는 빗 가족의 일상. 명절 식탁과 가족 캠핑, 깜짝 선물에 서로를 아끼는 마음이 묻어납니다."
       },
       "source.author": {
         "zh-Hans": "Koma source contributors",
@@ -214,5 +214,25 @@
       "permits": 3,
       "periodMs": 1000
     }
-  ]
+  ],
+  "localizedDescriptions": {
+    "zh-Hans": "香港家庭议会笔下的毕家，用粤语讲一家人的日常。团年饭、亲子露营和节日惊喜，在笑声里说出家人之间的牵挂。",
+    "zh-Hant": "香港家庭議會筆下的畢家，用粵語講一家人的日常。團年飯、親子露營和節日驚喜，在笑聲裡道出家人之間的牽掛。",
+    "en": "Hong Kong’s Family Council follows the But family in Cantonese. Reunion dinners, camping trips and holiday surprises find the affection in everyday family life.",
+    "ja": "香港の家庭議会が広東語で描く畢一家の日常。年越しの食卓や親子キャンプ、記念日のサプライズに、家族を思う気持ちがにじみます。",
+    "ko": "홍콩 가정의회가 광둥어로 그리는 빗 가족의 일상. 명절 식탁과 가족 캠핑, 깜짝 선물에 서로를 아끼는 마음이 묻어납니다."
+  },
+  "presentation": {
+    "version": 1,
+    "defaultLocale": "zh-Hant",
+    "texts": {
+      "description": {
+        "zh-Hans": "香港家庭议会笔下的毕家，用粤语讲一家人的日常。团年饭、亲子露营和节日惊喜，在笑声里说出家人之间的牵挂。",
+        "zh-Hant": "香港家庭議會筆下的畢家，用粵語講一家人的日常。團年飯、親子露營和節日驚喜，在笑聲裡道出家人之間的牽掛。",
+        "en": "Hong Kong’s Family Council follows the But family in Cantonese. Reunion dinners, camping trips and holiday surprises find the affection in everyday family life.",
+        "ja": "香港の家庭議会が広東語で描く畢一家の日常。年越しの食卓や親子キャンプ、記念日のサプライズに、家族を思う気持ちがにじみます。",
+        "ko": "홍콩 가정의회가 광둥어로 그리는 빗 가족의 일상. 명절 식탁과 가족 캠핑, 깜짝 선물에 서로를 아끼는 마음이 묻어납니다."
+      }
+    }
+  }
 }

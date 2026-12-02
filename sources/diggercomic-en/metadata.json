@@ -1,8 +1,15 @@
 {
+  "localizedDescriptions": {
+    "zh-Hans": "一只务实的袋熊挖进陌生神殿，卷入神祇和影子的纠葛。厄休拉弗农用黑白线条画出这部冷幽默十足的雨果奖奇幻长篇。",
+    "zh-Hant": "一隻務實的袋熊挖進陌生神殿，捲入神祇和影子的糾葛。厄休拉弗農用黑白線條畫出這部冷幽默十足的雨果獎奇幻長篇。",
+    "en": "A practical wombat digs into an unfamiliar temple and finds herself tangled up with gods and shadows. Ursula Vernon’s Hugo-winning fantasy pairs black-and-white art with dry humor.",
+    "ja": "現実的なウォンバットが掘り進んだ先は見知らぬ神殿。神々と影の因縁に巻き込まれる、アーシュラ・ヴァーノンのヒューゴー賞受賞作。モノクロの絵と乾いたユーモアが光ります。",
+    "ko": "실용적인 웜뱃이 땅을 파다 낯선 신전에 들어가 신들과 그림자의 얽힌 사연에 휘말립니다. 흑백 그림과 건조한 유머가 어우러진 어슐러 버넌의 휴고상 수상작입니다."
+  },
   "id": "com.diggercomic.en.koma",
   "sourceId": "com.diggercomic.en.koma",
   "name": "Digger",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "language": "en",
   "homepage": "https://diggercomic.com",
   "author": "Koma source contributors",
@@ -39,11 +46,11 @@
         "ko": "Digger"
       },
       "description": {
-        "zh-Hans": "Ursula Vernon 的黑白奇幻长篇。袋熊 Digger 挖进一座陌生神庙，就此卷入古神、影子与地下世界的故事。原刊主线已完结。",
-        "zh-Hant": "Ursula Vernon 的黑白奇幻長篇。袋熊 Digger 挖進一座陌生神廟，就此捲入古神、影子與地下世界的故事。原刊主線已完結。",
-        "en": "Ursula Vernon’s black-and-white fantasy follows Digger, a wombat whose digging takes her to an unfamiliar temple and into a story of gods and shadows. The original serial is complete.",
-        "ja": "アーシュラ・ヴァーノンの白黒ファンタジー長編。ウォンバットのディガーは、穴を掘るうちに見知らぬ神殿へたどり着き、神々と影をめぐる物語に巻き込まれます。ウェブ連載は完結しています。",
-        "ko": "어슐러 버넌의 흑백 판타지 장편. 땅을 파다 낯선 신전에 도착한 웜뱃 디거가 신과 그림자의 이야기에 휘말립니다. 웹 연재는 완결되었습니다."
+        "zh-Hans": "一只务实的袋熊挖进陌生神殿，卷入神祇和影子的纠葛。厄休拉弗农用黑白线条画出这部冷幽默十足的雨果奖奇幻长篇。",
+        "zh-Hant": "一隻務實的袋熊挖進陌生神殿，捲入神祇和影子的糾葛。厄休拉弗農用黑白線條畫出這部冷幽默十足的雨果獎奇幻長篇。",
+        "en": "A practical wombat digs into an unfamiliar temple and finds herself tangled up with gods and shadows. Ursula Vernon’s Hugo-winning fantasy pairs black-and-white art with dry humor.",
+        "ja": "現実的なウォンバットが掘り進んだ先は見知らぬ神殿。神々と影の因縁に巻き込まれる、アーシュラ・ヴァーノンのヒューゴー賞受賞作。モノクロの絵と乾いたユーモアが光ります。",
+        "ko": "실용적인 웜뱃이 땅을 파다 낯선 신전에 들어가 신들과 그림자의 얽힌 사연에 휘말립니다. 흑백 그림과 건조한 유머가 어우러진 어슐러 버넌의 휴고상 수상작입니다."
       }
     }
   },
@@ -248,11 +255,11 @@
         "ko": "휴재 중"
       },
       "source.description": {
-        "zh-Hans": "Ursula Vernon 的黑白奇幻长篇。袋熊 Digger 挖进一座陌生神庙，就此卷入古神、影子与地下世界的故事。原刊主线已完结。",
-        "zh-Hant": "Ursula Vernon 的黑白奇幻長篇。袋熊 Digger 挖進一座陌生神廟，就此捲入古神、影子與地下世界的故事。原刊主線已完結。",
-        "en": "Ursula Vernon’s black-and-white fantasy follows Digger, a wombat whose digging takes her to an unfamiliar temple and into a story of gods and shadows. The original serial is complete.",
-        "ja": "アーシュラ・ヴァーノンの白黒ファンタジー長編。ウォンバットのディガーは、穴を掘るうちに見知らぬ神殿へたどり着き、神々と影をめぐる物語に巻き込まれます。ウェブ連載は完結しています。",
-        "ko": "어슐러 버넌의 흑백 판타지 장편. 땅을 파다 낯선 신전에 도착한 웜뱃 디거가 신과 그림자의 이야기에 휘말립니다. 웹 연재는 완결되었습니다."
+        "zh-Hans": "一只务实的袋熊挖进陌生神殿，卷入神祇和影子的纠葛。厄休拉弗农用黑白线条画出这部冷幽默十足的雨果奖奇幻长篇。",
+        "zh-Hant": "一隻務實的袋熊挖進陌生神殿，捲入神祇和影子的糾葛。厄休拉弗農用黑白線條畫出這部冷幽默十足的雨果獎奇幻長篇。",
+        "en": "A practical wombat digs into an unfamiliar temple and finds herself tangled up with gods and shadows. Ursula Vernon’s Hugo-winning fantasy pairs black-and-white art with dry humor.",
+        "ja": "現実的なウォンバットが掘り進んだ先は見知らぬ神殿。神々と影の因縁に巻き込まれる、アーシュラ・ヴァーノンのヒューゴー賞受賞作。モノクロの絵と乾いたユーモアが光ります。",
+        "ko": "실용적인 웜뱃이 땅을 파다 낯선 신전에 들어가 신들과 그림자의 얽힌 사연에 휘말립니다. 흑백 그림과 건조한 유머가 어우러진 어슐러 버넌의 휴고상 수상작입니다."
       }
     }
   },

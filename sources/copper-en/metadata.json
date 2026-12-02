@@ -1,8 +1,15 @@
 {
+  "localizedDescriptions": {
+    "zh-Hans": "少年科珀和会说话又有些胆小的狗弗雷德作伴，从日常闲聊走进喷气背包和陌生风景组成的彩色短篇冒险。",
+    "zh-Hant": "少年科珀和會說話又有些膽小的狗弗雷德作伴，從日常閒聊走進噴氣背包和陌生風景組成的彩色短篇冒險。",
+    "en": "Kazu Kibuishi’s color comic follows quiet Copper and his nervous talking dog Fred. Everyday moments turn into daydreams of jetpacks and journeys through strange landscapes.",
+    "ja": "カズ・キブイシのカラー漫画。物静かな少年コッパーと心配性のしゃべる犬フレッドの日常が、ジェットパックで空を飛ぶような空想の冒険に変わります。",
+    "ko": "카즈 키부이시의 컬러 만화입니다. 조용한 소년 코퍼와 걱정 많은 말하는 개 프레드의 일상은 제트팩을 타고 낯선 풍경을 누비는 상상 속 모험으로 이어집니다."
+  },
   "id": "com.copper.en.koma",
   "sourceId": "com.copper.en.koma",
   "name": "Copper",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "language": "en",
   "homepage": "https://www.boltcityproductions.com/copper",
   "author": "Koma source contributors",
@@ -40,11 +47,11 @@
         "ko": "Copper"
       },
       "description": {
-        "zh-Hans": "Kazu Kibuishi 创作的彩色短篇。男孩 Copper 和会说话的狗 Fred 在奇异的城市与风景中结伴探险，偶尔也停下来想想人生。",
-        "zh-Hant": "Kazu Kibuishi 創作的全彩短篇。男孩 Copper 和會說話的小狗 Fred 在奇異的城市與風景中結伴冒險，偶爾也停下來想想人生。",
-        "en": "Kazu Kibuishi’s color strips follow a boy named Copper and his talking dog Fred on adventures through strange cities and landscapes.",
-        "ja": "カズ・キブイシのカラー短編漫画。少年コッパーとしゃべる犬のフレッドが、不思議な街や風景を旅します。",
-        "ko": "카즈 키부이시의 컬러 단편 만화. 소년 코퍼와 말하는 개 프레드가 낯선 도시와 풍경을 여행합니다."
+        "zh-Hans": "少年科珀和会说话又有些胆小的狗弗雷德作伴，从日常闲聊走进喷气背包和陌生风景组成的彩色短篇冒险。",
+        "zh-Hant": "少年科珀和會說話又有些膽小的狗弗雷德作伴，從日常閒聊走進噴氣背包和陌生風景組成的彩色短篇冒險。",
+        "en": "Kazu Kibuishi’s color comic follows quiet Copper and his nervous talking dog Fred. Everyday moments turn into daydreams of jetpacks and journeys through strange landscapes.",
+        "ja": "カズ・キブイシのカラー漫画。物静かな少年コッパーと心配性のしゃべる犬フレッドの日常が、ジェットパックで空を飛ぶような空想の冒険に変わります。",
+        "ko": "카즈 키부이시의 컬러 만화입니다. 조용한 소년 코퍼와 걱정 많은 말하는 개 프레드의 일상은 제트팩을 타고 낯선 풍경을 누비는 상상 속 모험으로 이어집니다."
       }
     }
   },
@@ -242,11 +249,11 @@
         "ko": "최신순"
       },
       "source.description": {
-        "zh-Hans": "Kazu Kibuishi 创作的彩色短篇。男孩 Copper 和会说话的狗 Fred 在奇异的城市与风景中结伴探险，偶尔也停下来想想人生。",
-        "zh-Hant": "Kazu Kibuishi 創作的全彩短篇。男孩 Copper 和會說話的小狗 Fred 在奇異的城市與風景中結伴冒險，偶爾也停下來想想人生。",
-        "en": "Kazu Kibuishi’s color strips follow a boy named Copper and his talking dog Fred on adventures through strange cities and landscapes.",
-        "ja": "カズ・キブイシのカラー短編漫画。少年コッパーとしゃべる犬のフレッドが、不思議な街や風景を旅します。",
-        "ko": "카즈 키부이시의 컬러 단편 만화. 소년 코퍼와 말하는 개 프레드가 낯선 도시와 풍경을 여행합니다."
+        "zh-Hans": "少年科珀和会说话又有些胆小的狗弗雷德作伴，从日常闲聊走进喷气背包和陌生风景组成的彩色短篇冒险。",
+        "zh-Hant": "少年科珀和會說話又有些膽小的狗弗雷德作伴，從日常閒聊走進噴氣背包和陌生風景組成的彩色短篇冒險。",
+        "en": "Kazu Kibuishi’s color comic follows quiet Copper and his nervous talking dog Fred. Everyday moments turn into daydreams of jetpacks and journeys through strange landscapes.",
+        "ja": "カズ・キブイシのカラー漫画。物静かな少年コッパーと心配性のしゃべる犬フレッドの日常が、ジェットパックで空を飛ぶような空想の冒険に変わります。",
+        "ko": "카즈 키부이시의 컬러 만화입니다. 조용한 소년 코퍼와 걱정 많은 말하는 개 프레드의 일상은 제트팩을 타고 낯선 풍경을 누비는 상상 속 모험으로 이어집니다."
       },
       "status.unknown": {
         "zh-Hans": "未标明",

@@ -1,4 +1,12 @@
 {
+  "version": "0.1.1",
+  "localizedDescriptions": {
+    "zh-Hans": "无对白短篇用眼神、动作和分镜讲故事，爱捡小东西的孩子与结识幽灵的小猫，都能让不同语言的读者会意。",
+    "zh-Hant": "無對白短篇用眼神、動作和分鏡講故事，愛撿小東西的孩子與結識幽靈的小貓，都能讓不同語言的讀者會意。",
+    "en": "Wordless comics use glances, gestures and panels to follow a child who treasures little finds and a curious cat who befriends a ghost. Their stories travel across languages.",
+    "ja": "せりふのない漫画では、小さな拾い物を大切にする子や幽霊と友達になるネコの物語が、視線やしぐさ、コマ割りで言葉の壁を越えて伝わります。",
+    "ko": "대사 없는 만화에서는 주워 온 작은 물건을 아끼는 아이와 유령과 친구가 되는 고양이의 이야기가 눈빛과 몸짓, 컷의 흐름을 타고 언어의 벽을 넘습니다."
+  },
   "icon": "icon.png",
   "localizedNames": {
     "zh-Hans": "Comic Fury（无文字）",
@@ -13,11 +21,11 @@
     "defaultLocale": "en",
     "messages": {
       "source.description": {
-        "zh-Hans": "Comic Fury 无文字专区的《Chamerion》等作品，以画面讲述故事。封面、作品介绍或作者附言仍可能含有文字。",
-        "zh-Hant": "Comic Fury 無文字專區的《Chamerion》等作品，以畫面講述故事。封面、作品介紹或作者附言仍可能含有文字。",
-        "en": "Wordless comics in Comic Fury’s No Text section, including Chamerion. Stories are told through images; covers, descriptions or author notes may still contain text.",
-        "ja": "Comic Fury の「文字なし」区分から『Chamerion』など、絵で物語を伝える作品を収録。表紙・作品紹介・作者コメントには文字が含まれる場合があります。",
-        "ko": "Comic Fury의 글 없는 만화 분류에서 Chamerion 등 그림으로 이야기를 전하는 작품을 모았습니다. 표지, 작품 소개나 작가의 말에는 글이 있을 수 있습니다."
+        "zh-Hans": "无对白短篇用眼神、动作和分镜讲故事，爱捡小东西的孩子与结识幽灵的小猫，都能让不同语言的读者会意。",
+        "zh-Hant": "無對白短篇用眼神、動作和分鏡講故事，愛撿小東西的孩子與結識幽靈的小貓，都能讓不同語言的讀者會意。",
+        "en": "Wordless comics use glances, gestures and panels to follow a child who treasures little finds and a curious cat who befriends a ghost. Their stories travel across languages.",
+        "ja": "せりふのない漫画では、小さな拾い物を大切にする子や幽霊と友達になるネコの物語が、視線やしぐさ、コマ割りで言葉の壁を越えて伝わります。",
+        "ko": "대사 없는 만화에서는 주워 온 작은 물건을 아끼는 아이와 유령과 친구가 되는 고양이의 이야기가 눈빛과 몸짓, 컷의 흐름을 타고 언어의 벽을 넘습니다."
       },
       "listing.popular": {
         "zh-Hans": "热门",
@@ -358,11 +366,11 @@
         "ko": "Comic Fury (글 없는 만화)"
       },
       "description": {
-        "zh-Hans": "Comic Fury 无文字专区的《Chamerion》等作品，以画面讲述故事。封面、作品介绍或作者附言仍可能含有文字。",
-        "zh-Hant": "Comic Fury 無文字專區的《Chamerion》等作品，以畫面講述故事。封面、作品介紹或作者附言仍可能含有文字。",
-        "en": "Wordless comics in Comic Fury’s No Text section, including Chamerion. Stories are told through images; covers, descriptions or author notes may still contain text.",
-        "ja": "Comic Fury の「文字なし」区分から『Chamerion』など、絵で物語を伝える作品を収録。表紙・作品紹介・作者コメントには文字が含まれる場合があります。",
-        "ko": "Comic Fury의 글 없는 만화 분류에서 Chamerion 등 그림으로 이야기를 전하는 작품을 모았습니다. 표지, 작품 소개나 작가의 말에는 글이 있을 수 있습니다."
+        "zh-Hans": "无对白短篇用眼神、动作和分镜讲故事，爱捡小东西的孩子与结识幽灵的小猫，都能让不同语言的读者会意。",
+        "zh-Hant": "無對白短篇用眼神、動作和分鏡講故事，愛撿小東西的孩子與結識幽靈的小貓，都能讓不同語言的讀者會意。",
+        "en": "Wordless comics use glances, gestures and panels to follow a child who treasures little finds and a curious cat who befriends a ghost. Their stories travel across languages.",
+        "ja": "せりふのない漫画では、小さな拾い物を大切にする子や幽霊と友達になるネコの物語が、視線やしぐさ、コマ割りで言葉の壁を越えて伝わります。",
+        "ko": "대사 없는 만화에서는 주워 온 작은 물건을 아끼는 아이와 유령과 친구가 되는 고양이의 이야기가 눈빛과 몸짓, 컷의 흐름을 타고 언어의 벽을 넘습니다."
       }
     }
   }

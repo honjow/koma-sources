@@ -2,7 +2,7 @@
   "id": "com.sakana.en.koma",
   "sourceId": "com.sakana.en.koma",
   "name": "Sakana",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "language": "en",
   "homepage": "https://www.sakana-comic.com/comic/archive",
   "author": "Koma source contributors",
@@ -10,7 +10,7 @@
   "contentRating": "safe",
   "minAppVersion": "1.5.5",
   "icon": "icon.png",
-  "useSearchForFilters": true,
+  "useSearchForFilters": false,
   "requestLimits": [
     {
       "group": "sakana-en-site",
@@ -39,11 +39,11 @@
         "ko": "Sakana"
       },
       "description": {
-        "zh-Hans": "Mad Rupert 的连载条漫，讲述东京筑地鱼市场的兄弟、同事和朋友在工作与恋爱中的日常。收录官网主线条漫。",
-        "zh-Hant": "Mad Rupert 的連載條漫，描繪東京築地魚市場的兄弟、同事與朋友在工作和戀愛中的日常。收錄官網主線條漫。",
-        "en": "Mad Rupert’s romantic comedy follows brothers, coworkers and friends at Tokyo’s Tsukiji Fish Market. Read the story in its original serialized strip format.",
-        "ja": "マッド・ルパートの恋愛コメディ。東京の築地魚市場を舞台に、兄弟や同僚、友人たちの仕事と恋の日常を描く。作者サイトの本編を収録。",
-        "ko": "매드 루퍼트의 로맨틱 코미디. 도쿄 쓰키지 수산시장의 형제와 동료, 친구들이 일과 사랑 사이에서 겪는 소동을 그립니다. 작가 공식 사이트의 연재 본편을 담았습니다."
+        "zh-Hans": "东京筑地鱼市的兄弟俩白天忙着卖鱼，下班又被同事和朋友卷进恋爱难题。几格一回的连载越读越有人情味。",
+        "zh-Hant": "東京築地魚市的兄弟倆白天忙著賣魚，下班又被同事和朋友捲進戀愛難題。幾格一回的連載越讀越有人情味。",
+        "en": "Two brothers sell fish at Tokyo’s Tsukiji Market and get drawn into romantic complications with friends and coworkers. The short strips build a warm, ongoing story.",
+        "ja": "東京・築地市場で魚を売る兄弟は、仕事の外でも同僚や友人たちの恋の騒動に巻き込まれます。数コマずつ読み進めるほど、人情味が増す連載です。",
+        "ko": "도쿄 쓰키지 시장에서 생선을 파는 형제는 퇴근 뒤에도 동료와 친구들의 연애 소동에 휘말립니다. 몇 컷씩 이어지는 이야기에 사람 사는 정이 쌓입니다."
       }
     }
   },
@@ -241,11 +241,11 @@
         "ko": "최신순"
       },
       "source.description": {
-        "zh-Hans": "Mad Rupert 的连载条漫，讲述东京筑地鱼市场的兄弟、同事和朋友在工作与恋爱中的日常。收录官网主线条漫。",
-        "zh-Hant": "Mad Rupert 的連載條漫，描繪東京築地魚市場的兄弟、同事與朋友在工作和戀愛中的日常。收錄官網主線條漫。",
-        "en": "Mad Rupert’s romantic comedy follows brothers, coworkers and friends at Tokyo’s Tsukiji Fish Market. Read the story in its original serialized strip format.",
-        "ja": "マッド・ルパートの恋愛コメディ。東京の築地魚市場を舞台に、兄弟や同僚、友人たちの仕事と恋の日常を描く。作者サイトの本編を収録。",
-        "ko": "매드 루퍼트의 로맨틱 코미디. 도쿄 쓰키지 수산시장의 형제와 동료, 친구들이 일과 사랑 사이에서 겪는 소동을 그립니다. 작가 공식 사이트의 연재 본편을 담았습니다."
+        "zh-Hans": "东京筑地鱼市的兄弟俩白天忙着卖鱼，下班又被同事和朋友卷进恋爱难题。几格一回的连载越读越有人情味。",
+        "zh-Hant": "東京築地魚市的兄弟倆白天忙著賣魚，下班又被同事和朋友捲進戀愛難題。幾格一回的連載越讀越有人情味。",
+        "en": "Two brothers sell fish at Tokyo’s Tsukiji Market and get drawn into romantic complications with friends and coworkers. The short strips build a warm, ongoing story.",
+        "ja": "東京・築地市場で魚を売る兄弟は、仕事の外でも同僚や友人たちの恋の騒動に巻き込まれます。数コマずつ読み進めるほど、人情味が増す連載です。",
+        "ko": "도쿄 쓰키지 시장에서 생선을 파는 형제는 퇴근 뒤에도 동료와 친구들의 연애 소동에 휘말립니다. 몇 컷씩 이어지는 이야기에 사람 사는 정이 쌓입니다."
       },
       "status.ongoing": {
         "zh-Hans": "连载中",
@@ -278,5 +278,12 @@
       "outputSha256": "134a1c934ec0e16a94365b4b476b66efddd0d58c0b11d582dc2a367de1cd0b48",
       "processing": "从作者角色页的原图裁取Jiro Sakana 的彩色头像，原像素方形坐标 (35, 40, 465, 470)。保留画内原配色与背景，去掉画框或人物介绍。"
     }
+  },
+  "localizedDescriptions": {
+    "zh-Hans": "东京筑地鱼市的兄弟俩白天忙着卖鱼，下班又被同事和朋友卷进恋爱难题。几格一回的连载越读越有人情味。",
+    "zh-Hant": "東京築地魚市的兄弟倆白天忙著賣魚，下班又被同事和朋友捲進戀愛難題。幾格一回的連載越讀越有人情味。",
+    "en": "Two brothers sell fish at Tokyo’s Tsukiji Market and get drawn into romantic complications with friends and coworkers. The short strips build a warm, ongoing story.",
+    "ja": "東京・築地市場で魚を売る兄弟は、仕事の外でも同僚や友人たちの恋の騒動に巻き込まれます。数コマずつ読み進めるほど、人情味が増す連載です。",
+    "ko": "도쿄 쓰키지 시장에서 생선을 파는 형제는 퇴근 뒤에도 동료와 친구들의 연애 소동에 휘말립니다. 몇 컷씩 이어지는 이야기에 사람 사는 정이 쌓입니다."
   }
 }

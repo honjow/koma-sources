@@ -238,12 +238,6 @@ fn is_picture(u: &Url) -> bool {
         .to_ascii_lowercase();
     matches!(ext.as_str(), "jpg" | "jpeg" | "png" | "webp" | "gif")
 }
-fn search_filters(r: &[u8], filters: Vec<Value>) -> Value {
-    json!({
-        "filters": filters,
-        "useSearchForFilters": koma_source_sdk::source_protocol::feature(r, b"source_filter_search_without_query_v1")
-    })
-}
 fn browse_page(v: &Value, items: Vec<Value>, size: usize) -> Result<Value> {
     let page = pg(v)?;
     let start = (page - 1) * size;
@@ -272,16 +266,6 @@ fn filter_value<'a>(v: &'a Value, name: &str, allowed: &[&str]) -> Result<&'a st
         .as_str()
         .filter(|s| s.is_empty() || allowed.contains(s))
         .ok_or("invalid_request")
-}
-
-fn localized_filter(r: &[u8], id: &str, title: &str, values: &[(&str, &str)]) -> Result<Value> {
-    let options = values
-        .iter()
-        .map(|(v, k)| Ok(json!({"value":v,"label":label(r,k)?})))
-        .collect::<Result<Vec<_>>>()?;
-    Ok(
-        json!({"type":"select","id":id,"name":label(r,title)?,"scope":"search","default":"","options":options}),
-    )
 }
 
 fn listing(r: &[u8], id: &str, key: &str) -> Result<Value> {

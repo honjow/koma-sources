@@ -14,8 +14,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description:
-        "漫画屋收录日本、港台、韩国及欧美漫画，包含连载与完结作品。",
+    description: "以中文网漫为主，修仙、玄幻和穿越连载占了相当篇幅，新话卡片直接写出这一回的标题，方便接上上次读到的剧情。",
     content_rating: "safe",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {
@@ -419,19 +418,40 @@ fn code(e: &str) -> &'static str {
     }
 }
 // The opaque token comes only from the particular challenged Host response.
-#[derive(Copy,Clone)]
-struct ChallengeId { raw:[u8;384], len:usize }
+#[derive(Copy, Clone)]
+struct ChallengeId {
+    raw: [u8; 384],
+    len: usize,
+}
 impl ChallengeId {
-    fn from_response(response:&[u8])->Self {
-        let mut id=Self{raw:[0;384],len:0};
-        if let Some(v)=json_object_member(response,b"challengeRequestId") {
-            if v.len()<=id.raw.len() && v.first()==Some(&b'"') && v.last()==Some(&b'"') && {let mut decoded=[0u8;384];unescape(&v[1..v.len()-1],&mut decoded).map(|x|!x.is_empty()&&x.len()<=64).unwrap_or(false)} {id.raw[..v.len()].copy_from_slice(v);id.len=v.len();}
-        } id
+    fn from_response(response: &[u8]) -> Self {
+        let mut id = Self {
+            raw: [0; 384],
+            len: 0,
+        };
+        if let Some(v) = json_object_member(response, b"challengeRequestId") {
+            if v.len() <= id.raw.len() && v.first() == Some(&b'"') && v.last() == Some(&b'"') && {
+                let mut decoded = [0u8; 384];
+                unescape(&v[1..v.len() - 1], &mut decoded)
+                    .map(|x| !x.is_empty() && x.len() <= 64)
+                    .unwrap_or(false)
+            } {
+                id.raw[..v.len()].copy_from_slice(v);
+                id.len = v.len();
+            }
+        }
+        id
     }
 }
-fn challenge_cause_enabled(r:&[u8])->bool {
-    let Some(v)=json_object_member(r,b"hostFeatures") else{return false};
-    v.starts_with(b"[") && v.ends_with(b"]") && v[1..v.len()-1].split(|c|*c==b',').any(|x|x.trim_ascii()==br#""source_http_challenge_cause_v1""#)
+fn challenge_cause_enabled(r: &[u8]) -> bool {
+    let Some(v) = json_object_member(r, b"hostFeatures") else {
+        return false;
+    };
+    v.starts_with(b"[")
+        && v.ends_with(b"]")
+        && v[1..v.len() - 1]
+            .split(|c| *c == b',')
+            .any(|x| x.trim_ascii() == br#""source_http_challenge_cause_v1""#)
 }
 #[derive(Copy, Clone)]
 enum OperationError {
@@ -440,7 +460,9 @@ enum OperationError {
     Challenge(u16, ChallengeId),
 }
 impl From<&'static str> for OperationError {
-    fn from(message: &'static str) -> Self { Self::Message(message) }
+    fn from(message: &'static str) -> Self {
+        Self::Message(message)
+    }
 }
 fn http_message(status: u16) -> &'static str {
     match status {
@@ -463,17 +485,32 @@ fn write_operation_error(op: &str, error: OperationError) -> u32 {
     };
     let mut envelope = [0u8; 1024];
     let mut n = 0;
-    let ok = write_bytes(&mut envelope, &mut n, br#"{"type":"response","version":1,"ok":false,"operation":""#)
-        && append_json_escaped(&mut envelope, &mut n, op.as_bytes())
+    let ok = write_bytes(
+        &mut envelope,
+        &mut n,
+        br#"{"type":"response","version":1,"ok":false,"operation":""#,
+    ) && append_json_escaped(&mut envelope, &mut n, op.as_bytes())
         && write_bytes(&mut envelope, &mut n, br#"","error":{"code":""#)
         && append_json_escaped(&mut envelope, &mut n, error_code.as_bytes())
         && write_bytes(&mut envelope, &mut n, br#"","message":""#)
         && append_json_escaped(&mut envelope, &mut n, message.as_bytes())
         && write_bytes(&mut envelope, &mut n, br#"","status":"#)
         && write_usize(&mut envelope, &mut n, status as usize)
-        && match error { OperationError::Challenge(_,id) if id.len>0 => write_bytes(&mut envelope,&mut n,br#", "challengeRequestId":"#) && write_bytes(&mut envelope,&mut n,&id.raw[..id.len]), _=>true }
-        && write_bytes(&mut envelope, &mut n, br#"},"hostHints":{"network":false},"warnings":[]}"#);
-    if !ok { return write_error(op, "internal_error", "error response overflow"); }
+        && match error {
+            OperationError::Challenge(_, id) if id.len > 0 => {
+                write_bytes(&mut envelope, &mut n, br#", "challengeRequestId":"#)
+                    && write_bytes(&mut envelope, &mut n, &id.raw[..id.len])
+            }
+            _ => true,
+        }
+        && write_bytes(
+            &mut envelope,
+            &mut n,
+            br#"},"hostHints":{"network":false},"warnings":[]}"#,
+        );
+    if !ok {
+        return write_error(op, "internal_error", "error response overflow");
+    }
     response_buffer().write(&envelope[..n], false)
 }
 fn execute<E: Into<OperationError>>(op: &str, r: Result<usize, E>) -> u32 {
@@ -501,7 +538,7 @@ fn execute<E: Into<OperationError>>(op: &str, r: Result<usize, E>) -> u32 {
 fn valid_status(s: &[u8]) -> Option<usize> {
     number(s).filter(|n| (100..=599).contains(n))
 }
-fn fetch(path: &[u8], request:&[u8]) -> Result<Node, OperationError> {
+fn fetch(path: &[u8], request: &[u8]) -> Result<Node, OperationError> {
     host::log_info(b"manhuawu stage=fetch_begin");
     let mut url = [0; 8192];
     let mut n = 0;
@@ -514,9 +551,13 @@ fn fetch(path: &[u8], request:&[u8]) -> Result<Node, OperationError> {
         },
     )?;
     let len = if challenge_cause_enabled(request) {
-        let b=http_req_buf();let mut n=len.checked_sub(1).ok_or("network failure")?;
-        bytes(b,&mut n,br#", "wantChallengeRequestId":true}"#)?;n
-    } else {len};
+        let b = http_req_buf();
+        let mut n = len.checked_sub(1).ok_or("network failure")?;
+        bytes(b, &mut n, br#", "wantChallengeRequestId":true}"#)?;
+        n
+    } else {
+        len
+    };
     let len = host::http_request(&http_req_buf()[..len], http_out()).map_err(|e| {
         diagnostic(
             b"http_return",
@@ -546,9 +587,20 @@ fn fetch(path: &[u8], request:&[u8]) -> Result<Node, OperationError> {
             // The Host emits only the standardized cf-mitigated: challenge signal.
             // HTTP refusal alone never identifies a website verification page.
             if matches!(status, 401 | 403 | 503)
-                && json_object_member(response, b"accessSignal") == Some(b"\"challenge_required\"".as_slice())
+                && json_object_member(response, b"accessSignal")
+                    == Some(b"\"challenge_required\"".as_slice())
             {
-                return Err(OperationError::Challenge(status as u16, if challenge_cause_enabled(request) {ChallengeId::from_response(response)} else {ChallengeId{raw:[0;384],len:0}}));
+                return Err(OperationError::Challenge(
+                    status as u16,
+                    if challenge_cause_enabled(request) {
+                        ChallengeId::from_response(response)
+                    } else {
+                        ChallengeId {
+                            raw: [0; 384],
+                            len: 0,
+                        }
+                    },
+                ));
             }
             return Err(OperationError::Http(status as u16));
         }
@@ -728,7 +780,11 @@ fn page_number(path: &[u8], prefix: &[u8]) -> Result<usize, &'static str> {
         .filter(|n| *n > 0)
         .ok_or("invalid pagination number")
 }
-fn pagination_control<'a>(pager: &Node, selector: &[u8], out: &'a mut [u8]) -> Result<Option<&'a [u8]>, &'static str> {
+fn pagination_control<'a>(
+    pager: &Node,
+    selector: &[u8],
+    out: &'a mut [u8],
+) -> Result<Option<&'a [u8]>, &'static str> {
     let nodes = Nodes::get(pager, selector)?;
     match nodes.n {
         0 => Ok(None),
@@ -744,10 +800,18 @@ fn search_page_number(path: &[u8], prefix: &[u8]) -> Result<usize, &'static str>
     if prefix.strip_suffix(b"/") == Some(path) {
         return Ok(1);
     }
-    path.strip_prefix(prefix).and_then(number).filter(|n| *n > 0)
+    path.strip_prefix(prefix)
+        .and_then(number)
+        .filter(|n| *n > 0)
         .ok_or("invalid search pagination")
 }
-fn desktop_list_has_more(root: &Node, path: &[u8], prefix: &[u8], pn: usize, search: bool) -> Result<bool, OperationError> {
+fn desktop_list_has_more(
+    root: &Node,
+    path: &[u8],
+    prefix: &[u8],
+    pn: usize,
+    search: bool,
+) -> Result<bool, OperationError> {
     let mut next_buf = [0; 1024];
     let mut current_buf = [0; 1024];
     let mut terminal_buf = [0; 1024];
@@ -758,15 +822,25 @@ fn desktop_list_has_more(root: &Node, path: &[u8], prefix: &[u8], pn: usize, sea
         .ok_or("pagination terminal missing")?;
     let next = pagination_control(&pager, b"a.next", &mut next_buf)?;
     let (current_page, terminal_page, next_page) = if !search {
-        (page_number(current, prefix)?, page_number(terminal, prefix)?,
-         next.map(|p| page_number(p, prefix)).transpose()?)
+        (
+            page_number(current, prefix)?,
+            page_number(terminal, prefix)?,
+            next.map(|p| page_number(p, prefix)).transpose()?,
+        )
     } else {
         // Search controls must stay on the exact requested query route.
-        let digits = path.rsplit(|c| *c == b'/').next().ok_or("invalid request")?.len();
+        let digits = path
+            .rsplit(|c| *c == b'/')
+            .next()
+            .ok_or("invalid request")?
+            .len();
         let mut decoded_prefix = [0; 8192];
         let prefix = url_decode(&path[..path.len() - digits], &mut decoded_prefix)?;
-        (search_page_number(current, prefix)?, search_page_number(terminal, prefix)?,
-         next.map(|p| search_page_number(p, prefix)).transpose()?)
+        (
+            search_page_number(current, prefix)?,
+            search_page_number(terminal, prefix)?,
+            next.map(|p| search_page_number(p, prefix)).transpose()?,
+        )
     };
     if current_page != pn || terminal_page < pn {
         return Err("pagination current mismatch".into());
@@ -774,9 +848,13 @@ fn desktop_list_has_more(root: &Node, path: &[u8], prefix: &[u8], pn: usize, sea
     // The next page can also be the last page. Its relation to the current
     // page, rather than equality with the terminal link, determines continuation.
     Ok(match next_page {
-        Some(target) if pn < terminal_page
-            && target == pn.checked_add(1).ok_or("invalid pagination number")?
-            && target <= terminal_page => true,
+        Some(target)
+            if pn < terminal_page
+                && target == pn.checked_add(1).ok_or("invalid pagination number")?
+                && target <= terminal_page =>
+        {
+            true
+        }
         Some(target) if pn == terminal_page && target == pn => false,
         None if pn == terminal_page => false,
         _ => return Err("pagination target mismatch".into()),
@@ -821,16 +899,19 @@ fn list(r: &[u8], search: bool) -> Result<usize, OperationError> {
             return Err("payload overflow".into());
         }
     }
-    let root = fetch(&path[..n],r)?;
+    let root = fetch(&path[..n], r)?;
     if root.select(b"#code-div").is_ok() {
         return Err("permission denied".into());
     }
     let mobile = root.select(b"ul.catagory-list").is_ok();
-    let nodes = Nodes::get(&root, if mobile {
-        b".catagory-list > li.comic-item"
-    } else {
-        b".common-comic-item"
-    })?;
+    let nodes = Nodes::get(
+        &root,
+        if mobile {
+            b".catagory-list > li.comic-item"
+        } else {
+            b".common-comic-item"
+        },
+    )?;
     if nodes.n == 0 && !mobile {
         return Err("listing structure missing".into());
     }
@@ -852,7 +933,11 @@ fn list(r: &[u8], search: bool) -> Result<usize, OperationError> {
         } else {
             card.select(b".comic__title > :first-child")?
         };
-        let title = if mobile { card.select(b".comic-name")?.text(&mut text)? } else { title_link.text(&mut text)? };
+        let title = if mobile {
+            card.select(b".comic-name")?.text(&mut text)?
+        } else {
+            title_link.text(&mut text)?
+        };
         if title.is_empty() {
             return Err("empty manga title".into());
         }
@@ -902,8 +987,14 @@ fn list(r: &[u8], search: bool) -> Result<usize, OperationError> {
     }
     Ok(n)
 }
-fn mobile_detail_cover<'a>(owner: &Node, src: &mut [u8], abs: &'a mut [u8]) -> Result<Option<&'a [u8]>, &'static str> {
-    let Ok(image) = owner.select(b"img") else { return Ok(None) };
+fn mobile_detail_cover<'a>(
+    owner: &Node,
+    src: &mut [u8],
+    abs: &'a mut [u8],
+) -> Result<Option<&'a [u8]>, &'static str> {
+    let Ok(image) = owner.select(b"img") else {
+        return Ok(None);
+    };
     for attr in [b"data-src".as_slice(), b"data-original", b"src"] {
         if let Some(candidate) = image.optional_attr(attr, src)? {
             if !candidate.starts_with(b"data:") {
@@ -916,11 +1007,21 @@ fn mobile_detail_cover<'a>(owner: &Node, src: &mut [u8], abs: &'a mut [u8]) -> R
 fn detail(r: &[u8]) -> Result<usize, OperationError> {
     let (id, slug) = manga_identity(r)?;
     let mut path = [0; 1024];
-    let root = fetch(detail_path(slug, &mut path)?,r)?;
+    let root = fetch(detail_path(slug, &mut path)?, r)?;
     let mobile = root.select(b"body.p-detail").is_ok();
-    let owner = root.select(if mobile { b".comic-info-box" } else { b".de-info__box" })?;
+    let owner = root.select(if mobile {
+        b".comic-info-box"
+    } else {
+        b".de-info__box"
+    })?;
     let mut text = [0; 32768];
-    let title = owner.select(if mobile { b".comic-info .comic-name" } else { b".comic-title" })?.text(&mut text)?;
+    let title = owner
+        .select(if mobile {
+            b".comic-info .comic-name"
+        } else {
+            b".comic-title"
+        })?
+        .text(&mut text)?;
     if title.is_empty() {
         return Err("empty manga title".into());
     }
@@ -935,7 +1036,10 @@ fn detail(r: &[u8]) -> Result<usize, OperationError> {
     let cover = if mobile {
         mobile_detail_cover(&owner, &mut src, &mut abs)?
     } else {
-        Some(absolute(owner.select(b"img")?.attr(b"src", &mut src)?, &mut abs)?)
+        Some(absolute(
+            owner.select(b"img")?.attr(b"src", &mut src)?,
+            &mut abs,
+        )?)
     };
     if let Some(cover) = cover {
         bytes(b, &mut n, b",\"cover\":{\"kind\":\"url\",\"url\":")?;
@@ -955,7 +1059,11 @@ fn detail(r: &[u8]) -> Result<usize, OperationError> {
         return Err("required HTML node missing".into());
     }
     bytes(b, &mut n, b"],\"tags\":[")?;
-    let tag_selector: &[u8] = if mobile { b".comic-tags a" } else { b".comic-status a" };
+    let tag_selector: &[u8] = if mobile {
+        b".comic-tags a"
+    } else {
+        b".comic-status a"
+    };
     let tags = Nodes::get(&owner, tag_selector)?;
     for i in 0..tags.n {
         if i > 0 {
@@ -968,7 +1076,11 @@ fn detail(r: &[u8]) -> Result<usize, OperationError> {
         q(b, &mut n, t)?;
     }
     bytes(b, &mut n, b"],\"status\":\"unknown\",\"summary\":")?;
-    let summary_selector: &[u8] = if mobile { b".detail-intro .comic-intro" } else { b".de-info__box .intro-total" };
+    let summary_selector: &[u8] = if mobile {
+        b".detail-intro .comic-intro"
+    } else {
+        b".de-info__box .intro-total"
+    };
     match root.select(summary_selector) {
         Ok(node) => q(b, &mut n, node.text(&mut text)?)?,
         Err(_) if mobile => q(b, &mut n, b"")?,
@@ -1002,13 +1114,16 @@ fn explicit_chapter_number(title: &[u8]) -> Option<&[u8]> {
 fn chapters(r: &[u8]) -> Result<usize, OperationError> {
     let (id, slug) = manga_identity(r)?;
     let mut path = [0; 1024];
-    let root = fetch(detail_path(slug, &mut path)?,r)?;
+    let root = fetch(detail_path(slug, &mut path)?, r)?;
     let mobile = root.select(b"body.p-detail").is_ok();
-    let nodes = Nodes::get(&root, if mobile {
-        b".catalog-list .chapter-item a[href*='/chapter/']"
-    } else {
-        b".chapter__list-box > li > :first-child"
-    })?;
+    let nodes = Nodes::get(
+        &root,
+        if mobile {
+            b".catalog-list .chapter-item a[href*='/chapter/']"
+        } else {
+            b".chapter__list-box > li > :first-child"
+        },
+    )?;
     if nodes.n == 0 {
         return Err("chapter structure missing".into());
     }
@@ -1053,7 +1168,7 @@ fn chapters(r: &[u8]) -> Result<usize, OperationError> {
 }
 fn pages(r: &[u8]) -> Result<usize, OperationError> {
     let cp = chapter_id(r)?;
-    let root = fetch(cp,r)?;
+    let root = fetch(cp, r)?;
     // The mobile template puts the real images in chapter rows. Its
     // standalone data-original image is a loading placeholder.
     let mobile = root.select(b"body.p-read").is_ok();
@@ -1114,7 +1229,7 @@ fn run_get_pages(r: &[u8]) -> u32 {
     execute("get_pages", pages(r))
 }
 fn run_get_listings(_: &[u8]) -> u32 {
-    let data="{\"listings\":[{\"id\":\"popular\",\"name\":\"热门漫画\",\"supportsPaging\":true},{\"id\":\"latest\",\"name\":\"最新漫画\",\"supportsPaging\":true}]}".as_bytes();
+    let data="{\"listings\":[{\"id\":\"popular\",\"name\":\"热门漫画\",\"supportsPaging\":true,\"supportsFilters\":false},{\"id\":\"latest\",\"name\":\"最新漫画\",\"supportsPaging\":true,\"supportsFilters\":false}]}".as_bytes();
     payload_buf()[..data.len()].copy_from_slice(data);
     write_success_payload("get_listings", data.len())
 }
@@ -1122,7 +1237,9 @@ fn run_get_home(_: &[u8]) -> u32 {
     write_error("get_home", "not_implemented", "not supported")
 }
 fn run_get_filters(_: &[u8]) -> u32 {
-    write_error("get_filters", "not_implemented", "not supported")
+    let data = br#"{"useSearchForFilters":false,"filters":[]}"#;
+    payload_buf()[..data.len()].copy_from_slice(data);
+    write_success_payload("get_filters", data.len())
 }
 fn run_get_settings(_: &[u8]) -> u32 {
     write_error("get_settings", "not_implemented", "not supported")

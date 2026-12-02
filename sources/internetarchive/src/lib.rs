@@ -33,7 +33,7 @@ const LIST_SIZE: usize = 24;
 const SOURCE_INFO: SourceInfo = SourceInfo {
     id:"org.archive.texts.koma",name:"Internet Archive",language:"all",
     version:env!("CARGO_PKG_VERSION"),api_version:"0.2",
-    description:"Browse publicly readable scans from the Internet Archive, including illustrated books, historical magazines, vintage comics and art albums.",
+    description:"Scans of vintage comics, illustrated books and old magazines preserve the look and layout of the printed pages. Panels, covers and period ads make for a rummage through print history.",
     author:"Koma source contributors",content_rating:"mixed",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {
@@ -325,7 +325,7 @@ fn run_get_listings(request: &[u8]) -> u32 {
             .iter()
             .map(|(id, name, _)| {
                 Ok(json!({"id":id,
-            "name":labels.text(&format!("listing.{id}"),name)?,"supportsPaging":true}))
+            "name":labels.text(&format!("listing.{id}"),name)?,"supportsPaging":true,"supportsFilters":false}))
             })
             .collect::<Result<Vec<_>>>()?;
         Ok(json!({"listings":listings}))
@@ -341,7 +341,7 @@ fn run_get_filters(request: &[u8]) -> u32 {
             })
             .collect::<Result<Vec<_>>>()?;
         Ok(
-            json!({"useSearchForFilters":true,"filters":[{"id":"collection","type":"select","scope":"search","default":"all",
+            json!({"useSearchForFilters":false,"filters":[{"id":"collection","type":"select","scope":"search","default":"all",
             "name":labels.text("filter.collection","Archive collection")?,"options":options}]}),
         )
     });

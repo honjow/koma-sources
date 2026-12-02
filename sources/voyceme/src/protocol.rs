@@ -242,6 +242,8 @@ fn reader(v: &Value) -> Result<Vec<String>> {
         .map(|x| image_request(x["image"].as_str().ok_or("parse_error")?))
         .collect()
 }
+// The host offers these combinations with a keyword. Earlier empty-query requests
+// are still handled in browse; the top-level listings use their own defaults.
 fn filters(r: &[u8]) -> Result<Value> {
     let mut fs = Vec::new();
     for (id, key, opts) in [
@@ -276,7 +278,5 @@ fn filters(r: &[u8]) -> Result<Value> {
         }
         fs.push(json!({"id":id,"name":label(r,key)?,"type":"select","scope":"search","default":if id=="order"{"popular"}else{""},"options":options}))
     }
-    Ok(
-        json!({"useSearchForFilters":koma_source_sdk::source_protocol::feature(r,b"source_filter_search_without_query_v1"),"filters":fs}),
-    )
+    Ok(json!({"useSearchForFilters":false,"filters":fs}))
 }

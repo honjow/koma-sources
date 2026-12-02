@@ -1,8 +1,8 @@
 # FoxTrot
 
-Bill Amend 的《FoxTrot》以 Fox 一家的生活、校园和科技趣事为主题。本源收录作者官网免费公开的周日彩图及早期归档，每条为独立短篇，不包含新闻和书籍促销。
+比尔阿门德画的是一个总被小儿子带偏的郊区家庭。游戏、科学实验和兄妹斗嘴，让普通周末也像一场失控的极客派对。 [原站资料](https://foxtrot.com/about-foxtrot/)
 
-0.1.0 / en / nsfw=false / contentRating=safe / minAppVersion=1.5.5。每个条目是一则官方独立短篇，不把单篇声称为多话长篇。
+0.1.1 / en / nsfw=false / contentRating=safe / minAppVersion=1.5.5。每个条目是一则官方独立短篇，不把单篇声称为多话长篇。
 
 ## 移植前的源码对照
 
@@ -13,7 +13,7 @@ Bill Amend 的《FoxTrot》以 Fox 一家的生活、校园和科技趣事为主
 | 安全范围 | REST categories中3=Comics、4=News、141=Mini Collections | posts强制categories=3、categories_exclude=4,141；逐条再次验证类别，详情/目录/页表直入也不放宽；无新闻或书籍促销 |
 | 目录 | /wp-json/wp/v2/posts + order/offset/per_page | browse；per_page=21，逻辑每页20，额外1条证明有后续。最后恰好20项也不会假next；不用headers或x-wp-total |
 | latest/归档 | 官方按发表日期排列 | get_listings只列真实latest(desc)和archive(asc)，不虚构热门排行；浏览忽略搜索默认filters |
-| 搜索+筛选 | REST search + after/before + order，categories同样强制 | search将关键词与年份边界在服务端相交；空词同路由；scope=search + feature(source_filter_search_without_query_v1)，supportsFilters=false |
+| 搜索+筛选 | REST search + after/before + order，categories同样强制 | search将关键词与年份边界在服务端相交；筛选项使用 scope=search，栏目 supportsFilters=false，旧空词请求仍按原路由处理 |
 | 年份 | /categories?per_page=100 中真实4位数字名 | filters只展示count>0年份；不把逗号categories的OR当AND，年份用after/before与Comics相交 |
 | 详情 | title.rendered、content.rendered真实图的alt/段落、作者官网Bill Amend | project；缺cover/content/可选标题降级，不令整页错误；稳定post ID与安全类别必须有效；独立短篇status=completed |
 | 章节/正文 | 每个post内容含完整独立漫画原图 | chapters单条；reader仅当前post GET，把正文实际图片原序全保留。无逐页HTML预扫；排除正文外广告，旧HTTP图片升级同域HTTPS已实测 |

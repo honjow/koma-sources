@@ -8,7 +8,7 @@ const CLIENT: &str = "Koma-Source-thegamercat-en/0.1.0";
 const HAS_SETTINGS: bool = true;
 const HAS_FILTERS: bool = true;
 const ORDER_KEY: &str = "chapterOrder_thegamercat";
-const DESCRIPTION: &str = "Samantha Whitten’s strips follow a black cat in a red bandanna and friends as they play and get drawn into video games. Read the strips from the creator’s official archive.";
+const DESCRIPTION: &str = "A black cat in a red bandanna and his friends dive into video games. Real life and game worlds collide in jokes for players and cat people alike.";
 const METADATA: &[u8] = include_bytes!("../metadata.json");
 const SOURCE_INFO: SourceInfo = SourceInfo {
     id: ID,

@@ -101,16 +101,8 @@ fn listings(r: &[u8]) -> Result<Value> {
     Ok(json!({"listings":[listing(r,"archive","listing.archive")?]}))
 }
 
-fn filters(r: &[u8]) -> Result<Value> {
-    Ok(search_filters(
-        r,
-        vec![localized_filter(
-            r,
-            "order",
-            "filter.order",
-            &[("", "filter.site"), ("reverse", "filter.reverse")],
-        )?],
-    ))
+fn filters(_: &[u8]) -> Result<Value> {
+    Ok(json!({"useSearchForFilters":false,"filters":[]}))
 }
 
 fn projection(c: &Card) -> Value {

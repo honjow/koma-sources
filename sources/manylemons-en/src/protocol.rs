@@ -7,16 +7,8 @@ fn listings(r: &[u8]) -> Result<Value> {
     Ok(json!({"listings":[listing(r,"archive","listing.archive")?]}))
 }
 
-fn filters(r: &[u8]) -> Result<Value> {
-    Ok(search_filters(
-        r,
-        vec![localized_filter(
-            r,
-            "order",
-            "filter.order",
-            &[("", "filter.site"), ("recent", "filter.recent")],
-        )?],
-    ))
+fn filters(_: &[u8]) -> Result<Value> {
+    Ok(json!({"useSearchForFilters":false,"filters":[]}))
 }
 
 fn api(method: &str, params: &[(&str, &str)]) -> Result<Value> {

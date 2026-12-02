@@ -8,7 +8,7 @@ const CLIENT: &str = "Koma-Source-ozyandmillie-en/0.1.0";
 const HAS_SETTINGS: bool = true;
 const HAS_FILTERS: bool = true;
 const ORDER_KEY: &str = "chapterOrder_om";
-const DESCRIPTION: &str = "Dana Simpson’s strip follows two young foxes, mischievous Millie and thoughtful Ozy, through school, friendship and the occasional dragon. Read the 1998–2008 author archive.";
+const DESCRIPTION: &str = "Mischievous Millie and thoughtful Ozy are two young foxes whose sharp schoolyard banter and a dragon parent’s odd wisdom make for a tender, prickly coming-of-age strip.";
 const METADATA: &[u8] = include_bytes!("../metadata.json");
 const SOURCE_INFO: SourceInfo = SourceInfo {
     id: ID,

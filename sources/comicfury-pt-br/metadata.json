@@ -1,4 +1,12 @@
 {
+  "version": "0.1.1",
+  "localizedDescriptions": {
+    "zh-Hans": "巴西葡语网漫在创作者小站各有声色，有少女为自己的巴西打击乐梦想奔走，也有小猫在冰封森林里对抗预言。",
+    "zh-Hant": "巴西葡語網漫在創作者小站各有聲色，有少女為自己的巴西打擊樂夢想奔走，也有小貓在冰封森林裡對抗預言。",
+    "en": "Brazilian Portuguese indie webcomics follow a young percussionist fighting for her music and a young cat struggling with a prophecy in a frozen forest.",
+    "ja": "ブラジル・ポルトガル語の個人ウェブ漫画。ブラジルの打楽器に打ち込む少女の奮闘や、凍った森で予言に向き合う若いネコの冒険が読めます。",
+    "ko": "브라질 포르투갈어 인디 웹코믹입니다. 브라질 타악기 연주에 꿈을 건 소녀와 얼어붙은 숲에서 예언에 맞서는 어린 고양이의 이야기를 만날 수 있습니다."
+  },
   "icon": "icon.png",
   "localizedNames": {
     "zh-Hans": "Comic Fury（巴西葡萄牙语）",
@@ -13,11 +21,11 @@
     "defaultLocale": "en",
     "messages": {
       "source.description": {
-        "zh-Hans": "Comic Fury 上由创作者发布的巴西葡萄牙语网漫，包括《Puara Vereda》。部分作品保留作者随原图发布的逐话附言。",
-        "zh-Hant": "Comic Fury 上由創作者發表的巴西葡萄牙語網路漫畫，包括《Puara Vereda》。部分作品保留作者隨原圖發表的逐話附言。",
-        "en": "Brazilian Portuguese webcomics published by creators on Comic Fury, including Puara Vereda. Some comics include notes posted by their authors alongside the originals.",
-        "ja": "Comic Fury で作者が公開するブラジルポルトガル語のウェブ漫画を収録。『Puara Vereda』などの作品があり、一部には作者による各話の補足が付いています。",
-        "ko": "Comic Fury에서 창작자가 공개하는 브라질 포르투갈어 웹코믹으로, Puara Vereda 등의 작품을 만날 수 있습니다. 일부 작품에는 회차별 작가의 말이 있습니다."
+        "zh-Hans": "巴西葡语网漫在创作者小站各有声色，有少女为自己的巴西打击乐梦想奔走，也有小猫在冰封森林里对抗预言。",
+        "zh-Hant": "巴西葡語網漫在創作者小站各有聲色，有少女為自己的巴西打擊樂夢想奔走，也有小貓在冰封森林裡對抗預言。",
+        "en": "Brazilian Portuguese indie webcomics follow a young percussionist fighting for her music and a young cat struggling with a prophecy in a frozen forest.",
+        "ja": "ブラジル・ポルトガル語の個人ウェブ漫画。ブラジルの打楽器に打ち込む少女の奮闘や、凍った森で予言に向き合う若いネコの冒険が読めます。",
+        "ko": "브라질 포르투갈어 인디 웹코믹입니다. 브라질 타악기 연주에 꿈을 건 소녀와 얼어붙은 숲에서 예언에 맞서는 어린 고양이의 이야기를 만날 수 있습니다."
       },
       "listing.popular": {
         "zh-Hans": "热门",
@@ -359,11 +367,11 @@
         "ko": "Comic Fury (브라질 포르투갈어)"
       },
       "description": {
-        "zh-Hans": "Comic Fury 上由创作者发布的巴西葡萄牙语网漫，包括《Puara Vereda》。部分作品保留作者随原图发布的逐话附言。",
-        "zh-Hant": "Comic Fury 上由創作者發表的巴西葡萄牙語網路漫畫，包括《Puara Vereda》。部分作品保留作者隨原圖發表的逐話附言。",
-        "en": "Brazilian Portuguese webcomics published by creators on Comic Fury, including Puara Vereda. Some comics include notes posted by their authors alongside the originals.",
-        "ja": "Comic Fury で作者が公開するブラジルポルトガル語のウェブ漫画を収録。『Puara Vereda』などの作品があり、一部には作者による各話の補足が付いています。",
-        "ko": "Comic Fury에서 창작자가 공개하는 브라질 포르투갈어 웹코믹으로, Puara Vereda 등의 작품을 만날 수 있습니다. 일부 작품에는 회차별 작가의 말이 있습니다."
+        "zh-Hans": "巴西葡语网漫在创作者小站各有声色，有少女为自己的巴西打击乐梦想奔走，也有小猫在冰封森林里对抗预言。",
+        "zh-Hant": "巴西葡語網漫在創作者小站各有聲色，有少女為自己的巴西打擊樂夢想奔走，也有小貓在冰封森林裡對抗預言。",
+        "en": "Brazilian Portuguese indie webcomics follow a young percussionist fighting for her music and a young cat struggling with a prophecy in a frozen forest.",
+        "ja": "ブラジル・ポルトガル語の個人ウェブ漫画。ブラジルの打楽器に打ち込む少女の奮闘や、凍った森で予言に向き合う若いネコの冒険が読めます。",
+        "ko": "브라질 포르투갈어 인디 웹코믹입니다. 브라질 타악기 연주에 꿈을 건 소녀와 얼어붙은 숲에서 예언에 맞서는 어린 고양이의 이야기를 만날 수 있습니다."
       }
     }
   }

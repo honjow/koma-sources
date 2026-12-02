@@ -1,4 +1,26 @@
 {
+  "presentation": {
+    "version": 1,
+    "defaultLocale": "zh-Hans",
+    "texts": {
+      "description": {
+        "zh-Hans": "星海社把原创四格带到推特每日连载，几格之内就从校园误会跳到日常奇想，让一转眼的小插曲变成想继续追的故事。",
+        "zh-Hant": "星海社把原創四格帶到推特每日連載，幾格之內就從校園誤會跳到日常奇想，讓一轉眼的小插曲變成想繼續追的故事。",
+        "en": "Seikaisha brought a daily dose of original four-panel comics to Twitter, turning school mix-ups and everyday flights of fancy into stories worth following.",
+        "ja": "星海社がTwitterで届けてきた、毎日読めるオリジナル４コマ。学園のすれ違いや日常の奇想が、ほんの数コマで続きの気になる物語になる。",
+        "ko": "세이카이샤가 트위터에서 매일 선보인 창작 네 컷 만화. 학교에서 생긴 오해부터 엉뚱한 일상까지, 작은 소동이 다음 편이 궁금한 이야기로 이어진다."
+      }
+    }
+  },
+  "localizedDescriptions": {
+    "zh-Hans": "星海社把原创四格带到推特每日连载，几格之内就从校园误会跳到日常奇想，让一转眼的小插曲变成想继续追的故事。",
+    "zh-Hant": "星海社把原創四格帶到推特每日連載，幾格之內就從校園誤會跳到日常奇想，讓一轉眼的小插曲變成想繼續追的故事。",
+    "en": "Seikaisha brought a daily dose of original four-panel comics to Twitter, turning school mix-ups and everyday flights of fancy into stories worth following.",
+    "ja": "星海社がTwitterで届けてきた、毎日読めるオリジナル４コマ。学園のすれ違いや日常の奇想が、ほんの数コマで続きの気になる物語になる。",
+    "ko": "세이카이샤가 트위터에서 매일 선보인 창작 네 컷 만화. 학교에서 생긴 오해부터 엉뚱한 일상까지, 작은 소동이 다음 편이 궁금한 이야기로 이어진다."
+  },
+  "useSearchForFilters": false,
+  "version": "0.1.2",
   "homepage": "https://sai-zen-sen.jp/comics/twi4/",
   "localizedNames": {
     "zh-Hans": "Twi4（星海社四格）",
@@ -29,11 +51,11 @@
     "defaultLocale": "zh-Hans",
     "messages": {
       "source.description": {
-        "zh-Hans": "星海社「最前線」的日文四格漫画栏目，刊载《トモちゃんは女の子！》等原创四格连载。",
-        "zh-Hant": "星海社「最前線」的日文四格漫畫專欄，刊載《トモちゃんは女の子！》等原創四格連載。",
-        "en": "Seikaisha’s Sai-zen-sen publishes Japanese four-panel serials, including Tomo-chan Is a Girl!",
-        "ja": "星海社「最前線」の4コマ漫画コーナー。『トモちゃんは女の子！』などのオリジナル作品を掲載しています。",
-        "ko": "세이카이샤 '최전선'의 일본 4컷 만화 코너로, 《토모 짱은 여자아이!》 등 오리지널 연재작을 제공합니다."
+        "zh-Hans": "星海社把原创四格带到推特每日连载，几格之内就从校园误会跳到日常奇想，让一转眼的小插曲变成想继续追的故事。",
+        "zh-Hant": "星海社把原創四格帶到推特每日連載，幾格之內就從校園誤會跳到日常奇想，讓一轉眼的小插曲變成想繼續追的故事。",
+        "en": "Seikaisha brought a daily dose of original four-panel comics to Twitter, turning school mix-ups and everyday flights of fancy into stories worth following.",
+        "ja": "星海社がTwitterで届けてきた、毎日読めるオリジナル４コマ。学園のすれ違いや日常の奇想が、ほんの数コマで続きの気になる物語になる。",
+        "ko": "세이카이샤가 트위터에서 매일 선보인 창작 네 컷 만화. 학교에서 생긴 오해부터 엉뚱한 일상까지, 작은 소동이 다음 편이 궁금한 이야기로 이어진다."
       },
       "listing.popular": {
         "zh-Hans": "作品目录",

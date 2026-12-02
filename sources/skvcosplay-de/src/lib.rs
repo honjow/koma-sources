@@ -6,8 +6,7 @@ const LANG_BYTES: &[u8] = b"de";
 const BASE: &str = "https://skv-net.ch";
 const CLIENT: &str = "Koma-Source-skvcosplay-de/0.1.0";
 const HAS_FILTERS: bool = true;
-const DESCRIPTION: &str =
-    "Öffentliche Cosplay-Fotografie von skV-NET, darunter HeroFest, Chibi-Con und MCM London.";
+const DESCRIPTION: &str = "A Swiss convention photography community captures cosplay catwalks, contests and portraits, from Bern’s HeroFest to smaller gatherings of fans.";
 const RATING: &str = "suggestive";
 const METADATA: &[u8] = include_bytes!("../metadata.json");
 const SOURCE_INFO: SourceInfo = SourceInfo {

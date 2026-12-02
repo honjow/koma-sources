@@ -1,6 +1,10 @@
 # Copper
 
-Kazu Kibuishi 的彩色短篇。作者把男孩 Copper 与小狗 Fred 的故事免费放在 Bolt City Productions 官网。出版方阅读指南将同名合集面向 11–13 岁。本源范围限 Copper 漫画画廊。 [作者归档](https://www.boltcityproductions.com/copper) [Scholastic 阅读指南](https://clubs.scholastic.com/on/demandware.static/-/Sites-rco-us-Library/default/pdfs/2022-23_PDP/Graphic-Novel-Discussion-Guide-2018.pdf)
+少年科珀和会说话又有些胆小的狗弗雷德作伴，从日常闲聊走进喷气背包和陌生风景组成的彩色短篇冒险。 [原站资料](https://www.boltcityproductions.com/copper)
+
+出版方阅读指南将同名合集面向 11–13 岁。 [Scholastic 阅读指南](https://clubs.scholastic.com/on/demandware.static/-/Sites-rco-us-Library/default/pdfs/2022-23_PDP/Graphic-Novel-Discussion-Guide-2018.pdf)
+
+当前筛选面板为空。搜索仍接受旧请求传入的单项参数，以兼容既有预设。
 
 ## 移植前的源码对照
 

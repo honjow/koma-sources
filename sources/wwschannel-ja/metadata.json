@@ -1,10 +1,30 @@
 {
+  "presentation": {
+    "version": 1,
+    "defaultLocale": "en",
+    "texts": {
+      "description": {
+        "zh-Hans": "日本现场娱乐摄影从时装秀的伸展台走到偶像演出和角色扮演活动，近距离捕捉灯光下的服装细节与登场时的神情。",
+        "zh-Hant": "日本現場娛樂攝影從時裝秀的伸展台走到偶像演出和角色扮演活動，近距離捕捉燈光下的服裝細節與登場時的神情。",
+        "en": "Japanese entertainment photography goes from fashion runways to idol stages and cosplay events, catching costume details and expressions under the lights.",
+        "ja": "ファッションショーのランウェイからアイドルのライブ、コスプレイベントまで。照明に映える衣装や登場時の表情を間近でとらえる。",
+        "ko": "일본 패션쇼 런웨이부터 아이돌 무대와 코스프레 행사까지, 조명 아래 의상 디테일과 등장 순간의 표정을 가까이에서 담는다."
+      }
+    }
+  },
+  "localizedDescriptions": {
+    "zh-Hans": "日本现场娱乐摄影从时装秀的伸展台走到偶像演出和角色扮演活动，近距离捕捉灯光下的服装细节与登场时的神情。",
+    "zh-Hant": "日本現場娛樂攝影從時裝秀的伸展台走到偶像演出和角色扮演活動，近距離捕捉燈光下的服裝細節與登場時的神情。",
+    "en": "Japanese entertainment photography goes from fashion runways to idol stages and cosplay events, catching costume details and expressions under the lights.",
+    "ja": "ファッションショーのランウェイからアイドルのライブ、コスプレイベントまで。照明に映える衣装や登場時の表情を間近でとらえる。",
+    "ko": "일본 패션쇼 런웨이부터 아이돌 무대와 코스프레 행사까지, 조명 아래 의상 디테일과 등장 순간의 표정을 가까이에서 담는다."
+  },
   "id": "com.wwschannel.ja.koma",
   "name": "WWSチャンネル",
   "homepage": "https://www.wws-channel.com/",
   "language": "ja",
   "author": "Koma source contributors",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "minAppVersion": "1.5.5",
   "icon": "icon.png",
   "nsfw": false,
@@ -320,11 +340,11 @@
         "ko": "WWS 채널"
       },
       "source.description": {
-        "zh-Hans": "WWSチャンネル的日本时尚、偶像、Cosplay 与活动公开图片。",
-        "zh-Hant": "WWSチャンネル的日本時尚、偶像、Cosplay 與活動公開圖片。",
-        "en": "Public Japanese entertainment, fashion, cosplay and event photography from WWS Channel.",
-        "ja": "WWSチャンネルによるファッション、アイドル、コスプレ、イベントの公開写真。",
-        "ko": "WWS 채널의 일본 패션, 아이돌, 코스프레, 이벤트 공개 사진."
+        "zh-Hans": "日本现场娱乐摄影从时装秀的伸展台走到偶像演出和角色扮演活动，近距离捕捉灯光下的服装细节与登场时的神情。",
+        "zh-Hant": "日本現場娛樂攝影從時裝秀的伸展台走到偶像演出和角色扮演活動，近距離捕捉燈光下的服裝細節與登場時的神情。",
+        "en": "Japanese entertainment photography goes from fashion runways to idol stages and cosplay events, catching costume details and expressions under the lights.",
+        "ja": "ファッションショーのランウェイからアイドルのライブ、コスプレイベントまで。照明に映える衣装や登場時の表情を間近でとらえる。",
+        "ko": "일본 패션쇼 런웨이부터 아이돌 무대와 코스프레 행사까지, 조명 아래 의상 디테일과 등장 순간의 표정을 가까이에서 담는다."
       }
     }
   }

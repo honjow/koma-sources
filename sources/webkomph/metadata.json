@@ -1,9 +1,17 @@
 {
+  "localizedDescriptions": {
+    "zh-Hans": "菲律宾漫画创作者把本地漫画传统带进网络连载，英文与他加禄语并排出现，街头日常、校园对白和民间奇想都有乡土味。",
+    "zh-Hant": "菲律賓漫畫創作者把在地漫畫傳統帶進網路連載，英文與他加祿語並排出現，街頭日常、校園對白和民間奇想都有鄉土味。",
+    "en": "Filipino creators carry local komiks into web serials in English and Tagalog, giving street life, school banter and folklore a distinct local voice.",
+    "ja": "フィリピンの作家が地元のコミック文化をウェブ連載へ。英語とタガログ語で描かれる街の日常や学校の会話、民間伝承に土地の色がにじむ。",
+    "ko": "필리핀 창작자들이 현지 코믹스 전통을 웹 연재로 잇는다. 영어와 타갈로그어로 거리 풍경, 학교의 대화, 민간 설화에 지역의 색을 담는다."
+  },
+  "version": "0.1.2",
   "icon": "icon.png",
   "nsfw": false,
   "contentRating": "mixed",
   "minAppVersion": "1.5.5",
-  "useSearchForFilters": true,
+  "useSearchForFilters": false,
   "homepage": "https://webkomph.com",
   "localizedNames": {
     "zh-Hans": "WebKom（菲律宾漫画）",
@@ -318,11 +326,11 @@
         "ko": "표기 없음"
       },
       "source.description": {
-        "zh-Hans": "菲律宾原创漫画平台，兼有英语与他加禄语作品，如 The Mob Prince 与 Unladylike。本源只收录公开漫画区，排除小说、视频、成人题材与需登录确认的章节。",
-        "zh-Hant": "菲律賓原創漫畫平台，兼有英語與他加祿語作品，如 The Mob Prince 與 Unladylike。本源只收錄公開漫畫區，排除小說、影片、成人題材及需登入確認的章節。",
-        "en": "Philippine creator-owned comics in English and Tagalog, including The Mob Prince and Unladylike. This edition covers public comics, excluding prose, videos, adult genres and episodes requiring a login confirmation.",
-        "ja": "『The Mob Prince』『Unladylike』など、英語とタガログ語のフィリピン発オリジナルマンガを掲載。公開マンガのみを扱い、小説・動画・成人向けジャンル・ログイン確認が必要な話は含みません。",
-        "ko": "The Mob Prince, Unladylike 등 영어와 타갈로그어로 연재되는 필리핀 창작 만화 플랫폼입니다. 공개 만화만 다루며 소설, 영상, 성인 장르와 로그인 확인이 필요한 회차는 제외합니다."
+        "zh-Hans": "菲律宾漫画创作者把本地漫画传统带进网络连载，英文与他加禄语并排出现，街头日常、校园对白和民间奇想都有乡土味。",
+        "zh-Hant": "菲律賓漫畫創作者把在地漫畫傳統帶進網路連載，英文與他加祿語並排出現，街頭日常、校園對白和民間奇想都有鄉土味。",
+        "en": "Filipino creators carry local komiks into web serials in English and Tagalog, giving street life, school banter and folklore a distinct local voice.",
+        "ja": "フィリピンの作家が地元のコミック文化をウェブ連載へ。英語とタガログ語で描かれる街の日常や学校の会話、民間伝承に土地の色がにじむ。",
+        "ko": "필리핀 창작자들이 현지 코믹스 전통을 웹 연재로 잇는다. 영어와 타갈로그어로 거리 풍경, 학교의 대화, 민간 설화에 지역의 색을 담는다."
       },
       "genre.youth": {
         "zh-Hans": "青春友情",
@@ -407,11 +415,11 @@
         "ko": "WebKom (필리핀 만화)"
       },
       "description": {
-        "zh-Hans": "菲律宾原创漫画平台，兼有英语与他加禄语作品，如 The Mob Prince 与 Unladylike。本源只收录公开漫画区，排除小说、视频、成人题材与需登录确认的章节。",
-        "zh-Hant": "菲律賓原創漫畫平台，兼有英語與他加祿語作品，如 The Mob Prince 與 Unladylike。本源只收錄公開漫畫區，排除小說、影片、成人題材及需登入確認的章節。",
-        "en": "Philippine creator-owned comics in English and Tagalog, including The Mob Prince and Unladylike. This edition covers public comics, excluding prose, videos, adult genres and episodes requiring a login confirmation.",
-        "ja": "『The Mob Prince』『Unladylike』など、英語とタガログ語のフィリピン発オリジナルマンガを掲載。公開マンガのみを扱い、小説・動画・成人向けジャンル・ログイン確認が必要な話は含みません。",
-        "ko": "The Mob Prince, Unladylike 등 영어와 타갈로그어로 연재되는 필리핀 창작 만화 플랫폼입니다. 공개 만화만 다루며 소설, 영상, 성인 장르와 로그인 확인이 필요한 회차는 제외합니다."
+        "zh-Hans": "菲律宾漫画创作者把本地漫画传统带进网络连载，英文与他加禄语并排出现，街头日常、校园对白和民间奇想都有乡土味。",
+        "zh-Hant": "菲律賓漫畫創作者把在地漫畫傳統帶進網路連載，英文與他加祿語並排出現，街頭日常、校園對白和民間奇想都有鄉土味。",
+        "en": "Filipino creators carry local komiks into web serials in English and Tagalog, giving street life, school banter and folklore a distinct local voice.",
+        "ja": "フィリピンの作家が地元のコミック文化をウェブ連載へ。英語とタガログ語で描かれる街の日常や学校の会話、民間伝承に土地の色がにじむ。",
+        "ko": "필리핀 창작자들이 현지 코믹스 전통을 웹 연재로 잇는다. 영어와 타갈로그어로 거리 풍경, 학교의 대화, 민간 설화에 지역의 색을 담는다."
       }
     }
   },

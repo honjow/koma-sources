@@ -10,11 +10,11 @@
     "ko": "Questionable Content"
   },
   "localizedDescriptions": {
-    "zh-Hans": "Jeph Jacques 自 2003 年连载的英文网漫，描绘友情、恋爱与机器人。",
-    "zh-Hant": "Jeph Jacques 自 2003 年連載的英文網漫，描寫友情、戀愛與機器人。",
-    "en": "Jeph Jacques’ English webcomic about friendship, romance and robots, running since 2003.",
-    "ja": "Jeph Jacquesが2003年から連載する、友情、恋愛、ロボットを描いた英語のウェブコミックです。",
-    "ko": "Jeph Jacques가 2003년부터 연재한 우정, 사랑, 로봇을 그린 영어 웹툰입니다."
+    "zh-Hans": "二十多年连载把咖啡馆熟客和有脾气的机器人写进同一个小镇，朋友、恋人和室友在日常对话里一点点改变彼此。",
+    "zh-Hant": "二十多年連載把咖啡館熟客和有脾氣的機器人寫進同一個小鎮，朋友、戀人和室友在日常對話裡一點點改變彼此。",
+    "en": "More than two decades of strips bring café regulars and opinionated robots together in one town, where friends, partners and roommates change each other one conversation at a time.",
+    "ja": "20年以上続く連載。カフェの常連と気の強いロボットが同じ町で暮らし、友人や恋人、ルームメイトが日々の会話を通して互いを少しずつ変えていきます。",
+    "ko": "20년 넘게 이어진 연재에서 카페 단골과 개성 강한 로봇이 한 동네에 삽니다. 친구, 연인, 룸메이트는 일상의 대화 속에서 조금씩 서로를 바꿉니다."
   },
   "requestLimits": [],
   "localization": {
@@ -29,11 +29,11 @@
         "ko": "Questionable Content"
       },
       "source.description": {
-        "zh-Hans": "Jeph Jacques 自 2003 年连载的英文网漫，描绘友情、恋爱与机器人。",
-        "zh-Hant": "Jeph Jacques 自 2003 年連載的英文網漫，描寫友情、戀愛與機器人。",
-        "en": "Jeph Jacques’ English webcomic about friendship, romance and robots, running since 2003.",
-        "ja": "Jeph Jacquesが2003年から連載する、友情、恋愛、ロボットを描いた英語のウェブコミックです。",
-        "ko": "Jeph Jacques가 2003년부터 연재한 우정, 사랑, 로봇을 그린 영어 웹툰입니다."
+        "zh-Hans": "二十多年连载把咖啡馆熟客和有脾气的机器人写进同一个小镇，朋友、恋人和室友在日常对话里一点点改变彼此。",
+        "zh-Hant": "二十多年連載把咖啡館熟客和有脾氣的機器人寫進同一個小鎮，朋友、戀人和室友在日常對話裡一點點改變彼此。",
+        "en": "More than two decades of strips bring café regulars and opinionated robots together in one town, where friends, partners and roommates change each other one conversation at a time.",
+        "ja": "20年以上続く連載。カフェの常連と気の強いロボットが同じ町で暮らし、友人や恋人、ルームメイトが日々の会話を通して互いを少しずつ変えていきます。",
+        "ko": "20년 넘게 이어진 연재에서 카페 단골과 개성 강한 로봇이 한 동네에 삽니다. 친구, 연인, 룸메이트는 일상의 대화 속에서 조금씩 서로를 바꿉니다."
       },
       "listing.popular": {
         "zh-Hans": "漫画归档",
@@ -99,5 +99,19 @@
         "ko": "사이트의 목록이 변경되었습니다. 회차를 다시 불러오세요."
       }
     }
-  }
+  },
+  "presentation": {
+    "version": 1,
+    "defaultLocale": "en",
+    "texts": {
+      "description": {
+        "zh-Hans": "二十多年连载把咖啡馆熟客和有脾气的机器人写进同一个小镇，朋友、恋人和室友在日常对话里一点点改变彼此。",
+        "zh-Hant": "二十多年連載把咖啡館熟客和有脾氣的機器人寫進同一個小鎮，朋友、戀人和室友在日常對話裡一點點改變彼此。",
+        "en": "More than two decades of strips bring café regulars and opinionated robots together in one town, where friends, partners and roommates change each other one conversation at a time.",
+        "ja": "20年以上続く連載。カフェの常連と気の強いロボットが同じ町で暮らし、友人や恋人、ルームメイトが日々の会話を通して互いを少しずつ変えていきます。",
+        "ko": "20년 넘게 이어진 연재에서 카페 단골과 개성 강한 로봇이 한 동네에 삽니다. 친구, 연인, 룸메이트는 일상의 대화 속에서 조금씩 서로를 바꿉니다."
+      }
+    }
+  },
+  "version": "0.1.2"
 }

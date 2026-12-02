@@ -1,4 +1,12 @@
 {
+  "version": "0.1.1",
+  "localizedDescriptions": {
+    "zh-Hans": "西语独立网漫从架空王国的长篇冒险写到岛屿故事，也有其他语言网漫的西语版本，每部作品都有自己的小站。",
+    "zh-Hant": "西語獨立網漫從架空王國的長篇冒險寫到島嶼故事，也有其他語言網漫的西語版本，每部作品都有自己的小站。",
+    "en": "Spanish-language indie webcomics range from sprawling adventures in invented kingdoms to island stories, alongside Spanish editions of other webcomics. Each comic has its own site.",
+    "ja": "架空の王国を巡る長編冒険譚から島の物語、海外ウェブ漫画のスペイン語版まで。作品ごとのサイトでスペイン語圏のインディー漫画に出会えます。",
+    "ko": "가상의 왕국을 무대로 한 장편 모험부터 섬 이야기, 다른 언어로 쓰인 웹코믹의 스페인어판까지 만날 수 있습니다. 작품마다 독립된 사이트를 운영합니다."
+  },
   "icon": "icon.png",
   "localizedNames": {
     "zh-Hans": "Comic Fury（西班牙语）",
@@ -13,11 +21,11 @@
     "defaultLocale": "en",
     "messages": {
       "source.description": {
-        "zh-Hans": "Comic Fury 上由创作者自行发布的西班牙语网络漫画，包括《Los Cinco Reinos》。部分作品附有作者逐话留下的创作附言。",
-        "zh-Hant": "Comic Fury 上由創作者自行發表的西班牙語網路漫畫，包括《Los Cinco Reinos》。部分作品附有作者逐話留下的創作附言。",
-        "en": "Spanish webcomics self-published by creators on Comic Fury, including Los Cinco Reinos. Some comics include notes posted by their authors alongside the originals.",
-        "ja": "Comic Fury で作者が自ら公開するスペイン語のウェブ漫画を収録。『Los Cinco Reinos』などの作品があり、一部には作者による各話の補足が付いています。",
-        "ko": "Comic Fury에서 창작자가 직접 공개하는 스페인어 웹코믹으로, Los Cinco Reinos 등의 작품을 만날 수 있습니다. 일부 작품에는 회차별 작가의 말이 있습니다."
+        "zh-Hans": "西语独立网漫从架空王国的长篇冒险写到岛屿故事，也有其他语言网漫的西语版本，每部作品都有自己的小站。",
+        "zh-Hant": "西語獨立網漫從架空王國的長篇冒險寫到島嶼故事，也有其他語言網漫的西語版本，每部作品都有自己的小站。",
+        "en": "Spanish-language indie webcomics range from sprawling adventures in invented kingdoms to island stories, alongside Spanish editions of other webcomics. Each comic has its own site.",
+        "ja": "架空の王国を巡る長編冒険譚から島の物語、海外ウェブ漫画のスペイン語版まで。作品ごとのサイトでスペイン語圏のインディー漫画に出会えます。",
+        "ko": "가상의 왕국을 무대로 한 장편 모험부터 섬 이야기, 다른 언어로 쓰인 웹코믹의 스페인어판까지 만날 수 있습니다. 작품마다 독립된 사이트를 운영합니다."
       },
       "listing.popular": {
         "zh-Hans": "热门",
@@ -358,11 +366,11 @@
         "ko": "Comic Fury (스페인어)"
       },
       "description": {
-        "zh-Hans": "Comic Fury 上由创作者自行发布的西班牙语网络漫画，包括《Los Cinco Reinos》。部分作品附有作者逐话留下的创作附言。",
-        "zh-Hant": "Comic Fury 上由創作者自行發表的西班牙語網路漫畫，包括《Los Cinco Reinos》。部分作品附有作者逐話留下的創作附言。",
-        "en": "Spanish webcomics self-published by creators on Comic Fury, including Los Cinco Reinos. Some comics include notes posted by their authors alongside the originals.",
-        "ja": "Comic Fury で作者が自ら公開するスペイン語のウェブ漫画を収録。『Los Cinco Reinos』などの作品があり、一部には作者による各話の補足が付いています。",
-        "ko": "Comic Fury에서 창작자가 직접 공개하는 스페인어 웹코믹으로, Los Cinco Reinos 등의 작품을 만날 수 있습니다. 일부 작품에는 회차별 작가의 말이 있습니다."
+        "zh-Hans": "西语独立网漫从架空王国的长篇冒险写到岛屿故事，也有其他语言网漫的西语版本，每部作品都有自己的小站。",
+        "zh-Hant": "西語獨立網漫從架空王國的長篇冒險寫到島嶼故事，也有其他語言網漫的西語版本，每部作品都有自己的小站。",
+        "en": "Spanish-language indie webcomics range from sprawling adventures in invented kingdoms to island stories, alongside Spanish editions of other webcomics. Each comic has its own site.",
+        "ja": "架空の王国を巡る長編冒険譚から島の物語、海外ウェブ漫画のスペイン語版まで。作品ごとのサイトでスペイン語圏のインディー漫画に出会えます。",
+        "ko": "가상의 왕국을 무대로 한 장편 모험부터 섬 이야기, 다른 언어로 쓰인 웹코믹의 스페인어판까지 만날 수 있습니다. 작품마다 독립된 사이트를 운영합니다."
       }
     }
   }

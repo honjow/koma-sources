@@ -1,6 +1,8 @@
 # Ichigokitty Cosplay
 
-[摄影师的公开角色图集](https://www.ichigokitty.com/gallery.html)收录《新世纪福音战士》《偶像大师》等主题服装与拍摄。按公开图集中较成熟造型标为 suggestive。
+同一位角色扮演者在镜头前变换造型，从福音战士的鲜明配色到偶像大师的舞台服，能看出演绎不同角色的巧思。 [原站资料](https://www.ichigokitty.com/gallery.html)
+
+部分成熟造型採 `suggestive` 分級。
 
 ## 移植前的源码对照
 

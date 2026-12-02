@@ -2,7 +2,7 @@
 
 ## 站点简介
 
-巴卡以中文翻译的韩国条漫为主，有独立的 BL 区，也收录英文版和全年龄作品。部分新章与外传需站点账号。
+以中文译本为主的韩国条漫站，男男恋爱从现代关系写到贵族宫廷，彩色长条分镜把人物之间的拉扯慢慢铺开。 [原站资料](https://bakamh.com/on-going/zh/)
 
 ## 0.1.3 上游搜索同步候选（2026-11-24）
 
@@ -76,7 +76,7 @@ WebHTTP/BrowserGrant 保持；无该能力保原会话回退，旧 descriptor �
 | 上游行为 | Koma 入口及实现 |
 | --- | --- |
 | 热门、更新、搜索走 `POST /wp-admin/admin-ajax.php` 的 `madara_load_more`，查 `wp-manga` 的漫画类条目。每页 25 条，满页才续 | `get_manga_list`／`search` → `browse`、`filters::archive_form`，取 `args.page.cursor` 并换算为上游从 0 起的 `page`。保留上游中文 Accept-Language 和每秒两次请求。 |
-| 作者、画师、年份、状态多选、排序、成人内容、题材多选和任一/全部匹配 | `get_filters` → `filters::schema`，题材选项延迟使用 `/manga/` 的真实链接。 `filters::search` 按上游的 taxonomy、meta 和排序形状组 POST。空词与词搜使用同一操作。 |
+| 作者、画师、年份、状态多选、排序、成人内容、题材多选和任一/全部匹配 | `get_filters` → `filters::schema`，题材选项延迟使用 `/manga/` 的真实链接。 `filters::search` 按上游的 taxonomy、meta 和排序形状组 POST。筛选面板仅用于关键词搜索，旧空词请求仍由同一操作处理。 |
 | 目录卡片的 WordPress 作品数字 ID 和路径提供详情；路径小写化，短链 `?p=` 用作补取。复制同站章节地址时通过其所属作品 ID 打开作品 | `get_manga` → `series`／`details`，保留标题、作者、画师、状态、封面、简介、别名和题材。普通 `search` 支持作品与章节地址，当前书源 ABI 无独立站点链接分派导出。 |
 | 相关作品按最多三个题材查询随机列表，过滤泛分类并排除当前作品 | 具备 `source_related_manga_v1` 的宿主可用 `get_manga` 的 `relatedManga`。此请求失效时保留作品详情。 |
 | 章节取作品页 `ul.version-chap > li`，以作品身份和章路径末段定位；日期优先采用图标 alt、提示 title、章节日期 | `get_chapters` 用 SDK 分组目录保留站点顺序和章身份。完整单平面 `no-volumn` 目录经身份、文档尾和第一章/最新章控制确认后，按站点最新优先数组赋予 `bakamh-main` 位置；无号也保前后。不完整、嵌套或多组尚未确认时保手动条目，不串独立版本。绝对中文日期和 Madara 相对日期都保留，后者按宿主时钟以 UTC 计算。 |

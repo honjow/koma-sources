@@ -1,8 +1,10 @@
-# 漫画柜 / Manhuagui 0.1.8
+# 漫画柜 / Manhuagui 0.1.18
 
 ## 书源简介
 
-收录国产、日韩及欧美漫画的中文漫画站。本源使用普通公开目录，不包含隐藏目录。
+从早年的国产连载到近年的日韩与欧美漫画，中文读者可以补看旧作，也能对照热门连载的最新话与下一话预告。 [原站资料](https://www.manhuagui.com/)
+
+**v0.1.18 栏目与搜索。** 固定上游的地区、题材、排序等条件只对应目录路由，关键词搜索走独立的 /s/。新版不再向宿主声明这组筛选，已有请求仍按原规则处理。
 
 源 ID `com.manhuagui.koma`，语言 `zh`，NSFW 标记保持。生产主站固定 `https://www.manhuagui.com`，没有 `settings.baseUrl` 或自由镜像。当前图标是用户已采用的满幅桌面快捷方式身份衍生图，不新增底板、阴影或圆角；具体素材依据见 [ASSET_SOURCES.md](ASSET_SOURCES.md)。
 
@@ -22,8 +24,6 @@ Host 的普通 HTTP、封面和 Reader 图片快取 miss 共用同一进程 owne
 ## 实现来源
 
 仅源普通公开 HTML 适配器，面向 https://www.manhuagui.com，基于 Keiyoushi extensions-source commit 10f06eb833af5990bc5470c84c5e93edc159ad4e（Apache-2.0）。LZ-string 算法归因：Keiyoushi LZString（Apache-2.0），并对 pieroxy/lz-string 1.5.0（参考文件许可 WTFPL v2）做独立算法核对；有界源本地实现。
-
-搜索筛选仅用于目录：沿参考提供排序、地区、剧情、受众、年份、字母与进度；未选择排序保留当前热门或最新原路由。排行仅输出网站真实标题和链接，不推断封面或分页；文字搜索不消费目录筛选。旧宿主不显示新筛选。
 
 ## 正文静态字典的进制
 

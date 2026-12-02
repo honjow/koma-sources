@@ -4,7 +4,7 @@
   "nsfw": false,
   "contentRating": "safe",
   "minAppVersion": "1.5.5",
-  "useSearchForFilters": true,
+  "useSearchForFilters": false,
   "localizedNames": {
     "zh-Hans": "MangaBox（日语）",
     "zh-Hant": "MangaBox（日語）",
@@ -339,11 +339,11 @@
         "ko": "현재 호스트에서 필요한 이미지 복원을 지원하지 않습니다."
       },
       "source.description": {
-        "zh-Hans": "日本官方漫画平台 MangaBox，刊载《俺の死亡フラグが留まるところを知らない》等原创连载。本源收录公开漫画章节，不包含租阅、购买及明确成人题材。",
-        "zh-Hant": "日本官方漫畫平台 MangaBox，刊載《俺の死亡フラグが留まるところを知らない》等原創連載。本源收錄公開漫畫章節，不包含租閱、購買及明確成人題材。",
-        "en": "MangaBox is a Japanese publisher platform featuring original serials such as 俺の死亡フラグが留まるところを知らない. This edition reads publicly available comic episodes and excludes rentals, purchases and explicitly adult titles.",
-        "ja": "日本の公式漫画サービスMangaBox。『俺の死亡フラグが留まるところを知らない』などのオリジナル連載を掲載。公開エピソードを収録し、レンタル・購入作品と明示的な成人向け作品は対象外です。",
-        "ko": "일본 공식 만화 플랫폼 MangaBox에서 俺の死亡フラグが留まるところを知らない 등의 오리지널 연재작을 읽을 수 있습니다. 공개 에피소드만 제공하며 대여·구매 전용 및 명시적인 성인 작품은 제외합니다."
+        "zh-Hans": "从日本手机漫画杂志起家的平台，原创连载能把反派注定一死的游戏剧本，翻成主角步步拆解死亡预告的悬念故事。",
+        "zh-Hant": "從日本手機漫畫雜誌起家的平台，原創連載能把反派注定一死的遊戲劇本，翻成主角步步拆解死亡預告的懸念故事。",
+        "en": "Launched by DeNA, MangaBox publishes original Japanese serials such as a suspenseful game-world story in which the villain fights to undo his scripted death.",
+        "ja": "DeNAが立ち上げた漫画サイト。悪役が死ぬはずのゲームの筋書きを、主人公が一つずつ覆していくサスペンスなど、オリジナル連載が楽しめます。",
+        "ko": "디엔에이가 시작한 일본 만화 플랫폼. 악역의 죽음이 예정된 게임에서 주인공이 사망 플래그를 하나씩 뒤집는 긴장감 넘치는 이야기 등 오리지널 연재를 선보입니다."
       },
       "filter.provider": {
         "zh-Hans": "原站顺序",
@@ -365,11 +365,11 @@
         "ko": "MangaBox (일본어)"
       },
       "description": {
-        "zh-Hans": "日本官方漫画平台 MangaBox，刊载《俺の死亡フラグが留まるところを知らない》等原创连载。本源收录公开漫画章节，不包含租阅、购买及明确成人题材。",
-        "zh-Hant": "日本官方漫畫平台 MangaBox，刊載《俺の死亡フラグが留まるところを知らない》等原創連載。本源收錄公開漫畫章節，不包含租閱、購買及明確成人題材。",
-        "en": "MangaBox is a Japanese publisher platform featuring original serials such as 俺の死亡フラグが留まるところを知らない. This edition reads publicly available comic episodes and excludes rentals, purchases and explicitly adult titles.",
-        "ja": "日本の公式漫画サービスMangaBox。『俺の死亡フラグが留まるところを知らない』などのオリジナル連載を掲載。公開エピソードを収録し、レンタル・購入作品と明示的な成人向け作品は対象外です。",
-        "ko": "일본 공식 만화 플랫폼 MangaBox에서 俺の死亡フラグが留まるところを知らない 등의 오리지널 연재작을 읽을 수 있습니다. 공개 에피소드만 제공하며 대여·구매 전용 및 명시적인 성인 작품은 제외합니다."
+        "zh-Hans": "从日本手机漫画杂志起家的平台，原创连载能把反派注定一死的游戏剧本，翻成主角步步拆解死亡预告的悬念故事。",
+        "zh-Hant": "從日本手機漫畫雜誌起家的平台，原創連載能把反派注定一死的遊戲劇本，翻成主角步步拆解死亡預告的懸念故事。",
+        "en": "Launched by DeNA, MangaBox publishes original Japanese serials such as a suspenseful game-world story in which the villain fights to undo his scripted death.",
+        "ja": "DeNAが立ち上げた漫画サイト。悪役が死ぬはずのゲームの筋書きを、主人公が一つずつ覆していくサスペンスなど、オリジナル連載が楽しめます。",
+        "ko": "디엔에이가 시작한 일본 만화 플랫폼. 악역의 죽음이 예정된 게임에서 주인공이 사망 플래그를 하나씩 뒤집는 긴장감 넘치는 이야기 등 오리지널 연재를 선보입니다."
       }
     }
   },
@@ -415,5 +415,13 @@
       "originalSha256": "a1dd13a244c09c089aabde2e686b93117401cab3b848e458c4823cee00710e96",
       "processing": "Official native 229x229 touch artwork. Retain the original white mark at native pixel scale; reconstruct only its blue underlay from unshadowed official background samples to remove the diagonal UI shadow/rounded mask, then crop blue padding to 159x159. No glyph redraw or upscaling. Original and reconstruction are reviewed together."
     }
+  },
+  "version": "0.1.2",
+  "localizedDescriptions": {
+    "zh-Hans": "从日本手机漫画杂志起家的平台，原创连载能把反派注定一死的游戏剧本，翻成主角步步拆解死亡预告的悬念故事。",
+    "zh-Hant": "從日本手機漫畫雜誌起家的平台，原創連載能把反派注定一死的遊戲劇本，翻成主角步步拆解死亡預告的懸念故事。",
+    "en": "Launched by DeNA, MangaBox publishes original Japanese serials such as a suspenseful game-world story in which the villain fights to undo his scripted death.",
+    "ja": "DeNAが立ち上げた漫画サイト。悪役が死ぬはずのゲームの筋書きを、主人公が一つずつ覆していくサスペンスなど、オリジナル連載が楽しめます。",
+    "ko": "디엔에이가 시작한 일본 만화 플랫폼. 악역의 죽음이 예정된 게임에서 주인공이 사망 플래그를 하나씩 뒤집는 긴장감 넘치는 이야기 등 오리지널 연재를 선보입니다."
   }
 }

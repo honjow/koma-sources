@@ -1,8 +1,15 @@
 {
+  "localizedDescriptions": {
+    "zh-Hans": "一只扎红头巾的黑猫比谁都爱打游戏，和伙伴捡起手柄就一头扎进冒险。现实和关卡互相串门，猫奴也能看懂玩家的笑点。",
+    "zh-Hant": "一隻紮紅頭巾的黑貓比誰都愛打電動，和夥伴拿起手把就一頭栽進冒險。現實和關卡互相串門，貓奴也能看懂玩家的笑點。",
+    "en": "A black cat in a red bandanna and his friends dive into video games. Real life and game worlds collide in jokes for players and cat people alike.",
+    "ja": "赤いバンダナの黒猫は大のゲーム好き。仲間とコントローラーを手に冒険へ。現実とゲームの境目が溶ける、猫好きにも楽しい短編コミック。",
+    "ko": "빨간 두건을 맨 검은 고양이와 친구들이 게임 속 모험에 뛰어든다. 현실과 게임 세계가 뒤섞여 게이머와 집사 모두 웃게 하는 만화다."
+  },
   "id": "com.thegamercat.en.koma",
   "sourceId": "com.thegamercat.en.koma",
   "name": "The GaMERCaT",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "language": "en",
   "homepage": "https://thegamercat.com/archives/",
   "author": "Koma source contributors",
@@ -10,7 +17,7 @@
   "contentRating": "safe",
   "minAppVersion": "1.5.5",
   "icon": "icon.png",
-  "useSearchForFilters": true,
+  "useSearchForFilters": false,
   "requestLimits": [
     {
       "group": "thegamercat-en-site",
@@ -39,11 +46,11 @@
         "ko": "The GaMERCaT"
       },
       "description": {
-        "zh-Hans": "Samantha Whitten 的游戏主题条漫，主角是戴红头巾的黑猫和它的伙伴。收录作者官网公开的短篇连载。",
-        "zh-Hant": "Samantha Whitten 的遊戲主題條漫，主角是戴紅頭巾的黑貓與牠的夥伴。收錄作者官網公開的短篇連載。",
-        "en": "Samantha Whitten’s strips follow a black cat in a red bandanna and friends as they play and get drawn into video games. Read the strips from the creator’s official archive.",
-        "ja": "赤いバンダナの黒猫と仲間たちがゲームで遊び、ときにはその世界に飛び込む。サマンサ・ウィッテンが作者サイトで公開する短編コミックを収録。",
-        "ko": "빨간 반다나를 두른 검은 고양이와 친구들이 게임을 즐기고 직접 게임 속으로 뛰어듭니다. 사만다 휘튼이 공식 사이트에 연재한 짧은 만화를 담았습니다."
+        "zh-Hans": "一只扎红头巾的黑猫比谁都爱打游戏，和伙伴捡起手柄就一头扎进冒险。现实和关卡互相串门，猫奴也能看懂玩家的笑点。",
+        "zh-Hant": "一隻紮紅頭巾的黑貓比誰都愛打電動，和夥伴拿起手把就一頭栽進冒險。現實和關卡互相串門，貓奴也能看懂玩家的笑點。",
+        "en": "A black cat in a red bandanna and his friends dive into video games. Real life and game worlds collide in jokes for players and cat people alike.",
+        "ja": "赤いバンダナの黒猫は大のゲーム好き。仲間とコントローラーを手に冒険へ。現実とゲームの境目が溶ける、猫好きにも楽しい短編コミック。",
+        "ko": "빨간 두건을 맨 검은 고양이와 친구들이 게임 속 모험에 뛰어든다. 현실과 게임 세계가 뒤섞여 게이머와 집사 모두 웃게 하는 만화다."
       }
     }
   },
@@ -241,11 +248,11 @@
         "ko": "최신순"
       },
       "source.description": {
-        "zh-Hans": "Samantha Whitten 的游戏主题条漫，主角是戴红头巾的黑猫和它的伙伴。收录作者官网公开的短篇连载。",
-        "zh-Hant": "Samantha Whitten 的遊戲主題條漫，主角是戴紅頭巾的黑貓與牠的夥伴。收錄作者官網公開的短篇連載。",
-        "en": "Samantha Whitten’s strips follow a black cat in a red bandanna and friends as they play and get drawn into video games. Read the strips from the creator’s official archive.",
-        "ja": "赤いバンダナの黒猫と仲間たちがゲームで遊び、ときにはその世界に飛び込む。サマンサ・ウィッテンが作者サイトで公開する短編コミックを収録。",
-        "ko": "빨간 반다나를 두른 검은 고양이와 친구들이 게임을 즐기고 직접 게임 속으로 뛰어듭니다. 사만다 휘튼이 공식 사이트에 연재한 짧은 만화를 담았습니다."
+        "zh-Hans": "一只扎红头巾的黑猫比谁都爱打游戏，和伙伴捡起手柄就一头扎进冒险。现实和关卡互相串门，猫奴也能看懂玩家的笑点。",
+        "zh-Hant": "一隻紮紅頭巾的黑貓比誰都愛打電動，和夥伴拿起手把就一頭栽進冒險。現實和關卡互相串門，貓奴也能看懂玩家的笑點。",
+        "en": "A black cat in a red bandanna and his friends dive into video games. Real life and game worlds collide in jokes for players and cat people alike.",
+        "ja": "赤いバンダナの黒猫は大のゲーム好き。仲間とコントローラーを手に冒険へ。現実とゲームの境目が溶ける、猫好きにも楽しい短編コミック。",
+        "ko": "빨간 두건을 맨 검은 고양이와 친구들이 게임 속 모험에 뛰어든다. 현실과 게임 세계가 뒤섞여 게이머와 집사 모두 웃게 하는 만화다."
       },
       "status.ongoing": {
         "zh-Hans": "连载中",

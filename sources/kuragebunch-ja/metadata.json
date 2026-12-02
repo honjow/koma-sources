@@ -279,11 +279,11 @@
         "ko": "くらげバンチ"
       },
       "source.description": {
-        "zh-Hans": "新潮社官方漫画站，刊载《极主夫道》《働かないふたり》等作品，并设有短篇及 KANATA 专栏。",
-        "zh-Hant": "新潮社官方漫畫站，刊載《極主夫道》《働かないふたり》等作品，並設有短篇及 KANATA 專欄。",
-        "en": "Shinchosha’s official manga site includes The Way of the Househusband and Hatarakanai Futari, alongside one-shots and the KANATA collection.",
-        "ja": "新潮社の公式マンガサイト。『極主夫道』『働かないふたり』などの連載に加え、読切や KANATA の作品を掲載しています。",
-        "ko": "신초샤 공식 만화 사이트로, 《극주부도》와 《일하지 않는 두 사람》 등 연재작, 단편과 KANATA 작품을 제공합니다."
+        "zh-Hans": "新潮社让《极主夫道》的家务大战和《不工作的两人》的悠闲日常并排，一个荒诞，一个松弛，都是角色撑起来的生活喜剧。",
+        "zh-Hant": "新潮社讓《極主夫道》的家務大戰和《不工作的兩人》的悠閒日常並排，一個荒誕，一個鬆弛，都是靠角色撐起來的生活喜劇。",
+        "en": "Shinchosha puts the household battles of The Way of the Househusband next to the easygoing days of Hatarakanai Futari, pairing absurd comedy with keen observation of everyday life.",
+        "ja": "新潮社のウェブ漫画誌。『極主夫道』の家事バトルと『働かないふたり』ののんびりした日常が並び、笑いの描き方にも作家の個性が光ります。",
+        "ko": "신초샤의 웹 만화 잡지. 《극주부도》의 살림 전쟁과 《일하지 않는 두 사람》의 느긋한 일상이 나란히 있어 작가마다 다른 웃음의 결을 느낄 수 있습니다."
       },
       "source.author": {
         "zh-Hans": "Koma 书源贡献者",
@@ -302,11 +302,11 @@
     "ko": "くらげバンチ"
   },
   "localizedDescriptions": {
-    "zh-Hans": "新潮社官方漫画站，刊载《极主夫道》《働かないふたり》等作品，并设有短篇及 KANATA 专栏。",
-    "zh-Hant": "新潮社官方漫畫站，刊載《極主夫道》《働かないふたり》等作品，並設有短篇及 KANATA 專欄。",
-    "en": "Shinchosha’s official manga site includes The Way of the Househusband and Hatarakanai Futari, alongside one-shots and the KANATA collection.",
-    "ja": "新潮社の公式マンガサイト。『極主夫道』『働かないふたり』などの連載に加え、読切や KANATA の作品を掲載しています。",
-    "ko": "신초샤 공식 만화 사이트로, 《극주부도》와 《일하지 않는 두 사람》 등 연재작, 단편과 KANATA 작품을 제공합니다."
+    "zh-Hans": "新潮社让《极主夫道》的家务大战和《不工作的两人》的悠闲日常并排，一个荒诞，一个松弛，都是角色撑起来的生活喜剧。",
+    "zh-Hant": "新潮社讓《極主夫道》的家務大戰和《不工作的兩人》的悠閒日常並排，一個荒誕，一個鬆弛，都是靠角色撐起來的生活喜劇。",
+    "en": "Shinchosha puts the household battles of The Way of the Househusband next to the easygoing days of Hatarakanai Futari, pairing absurd comedy with keen observation of everyday life.",
+    "ja": "新潮社のウェブ漫画誌。『極主夫道』の家事バトルと『働かないふたり』ののんびりした日常が並び、笑いの描き方にも作家の個性が光ります。",
+    "ko": "신초샤의 웹 만화 잡지. 《극주부도》의 살림 전쟁과 《일하지 않는 두 사람》의 느긋한 일상이 나란히 있어 작가마다 다른 웃음의 결을 느낄 수 있습니다."
   },
   "requestLimits": [
     {
@@ -317,5 +317,19 @@
         "kuragebunch.com"
       ]
     }
-  ]
+  ],
+  "version": "0.1.1",
+  "presentation": {
+    "version": 1,
+    "defaultLocale": "ja",
+    "texts": {
+      "description": {
+        "zh-Hans": "新潮社让《极主夫道》的家务大战和《不工作的两人》的悠闲日常并排，一个荒诞，一个松弛，都是角色撑起来的生活喜剧。",
+        "zh-Hant": "新潮社讓《極主夫道》的家務大戰和《不工作的兩人》的悠閒日常並排，一個荒誕，一個鬆弛，都是靠角色撐起來的生活喜劇。",
+        "en": "Shinchosha puts the household battles of The Way of the Househusband next to the easygoing days of Hatarakanai Futari, pairing absurd comedy with keen observation of everyday life.",
+        "ja": "新潮社のウェブ漫画誌。『極主夫道』の家事バトルと『働かないふたり』ののんびりした日常が並び、笑いの描き方にも作家の個性が光ります。",
+        "ko": "신초샤의 웹 만화 잡지. 《극주부도》의 살림 전쟁과 《일하지 않는 두 사람》의 느긋한 일상이 나란히 있어 작가마다 다른 웃음의 결을 느낄 수 있습니다."
+      }
+    }
+  }
 }

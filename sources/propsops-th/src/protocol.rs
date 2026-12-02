@@ -8,19 +8,8 @@ fn listings(r: &[u8]) -> Result<Value> {
     Ok(json!({"listings":[listing(r,"archive","listing.gallery")?]}))
 }
 
-fn filters(r: &[u8]) -> Result<Value> {
-    let mut options = vec![json!({"value":"","label":label(r,"filter.all")?})];
-    options.extend(
-        YEARS
-            .rev()
-            .map(|year| json!({"value":year.to_string(),"label":year.to_string()})),
-    );
-    Ok(search_filters(
-        r,
-        vec![
-            json!({"type":"select","id":"year","name":label(r,"filter.year")?,"scope":"search","default":"","options":options}),
-        ],
-    ))
+fn filters(_: &[u8]) -> Result<Value> {
+    Ok(json!({"useSearchForFilters":false,"filters":[]}))
 }
 
 fn event_path(path: &str) -> bool {

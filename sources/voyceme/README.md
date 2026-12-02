@@ -1,6 +1,6 @@
 # Voyce.Me Originals
 
-英语原创漫画精选，代表作The Mad Gate与God Game。只读平台Originals的图像漫画，排除小说/明确成人题材。保守遵守官网guestChapterAccessLimit=8，最多读取每作最早的8个未锁条目；后续显示访客范围外，不提取账号或付费凭据。
+原创企划让漫画创作者把热血打斗与超自然设定搬上全彩长卷，夸张的动作分镜和鲜明的人物造型让冲突迅速升温。
 
 ## 移植前的源码对照
 
@@ -22,7 +22,7 @@
 
 lib.rs固定SOURCE_INFO→runtime.rs导出SDK ABI→protocol.rs实现；port_support.rs是既有已验证工具的独立副本，没有修改任何旧源/共享模块。只读取HTTP状态与bodyText，不依赖响应headers。5语Catalog显式投影栏目/筛选/设置/错误；source_info零参为同一固定英文基准，元数据介绍保留简中/繁中/英/日/韩。
 
-所有筛选都由search消费，get_filters协商source_filter_search_without_query_v1并返回useSearchForFilters=true，组scope=search；get_listings支持分页但supportsFilters=false，榜单忽略默认搜索筛选。没有独立首页，不伪造get_home。列表已知封面直接附Referer，不为每张封面额外请求详情。optional source:// mangaUrl当作无URL，不用于身份拼接。
+`get_filters` 返回 `useSearchForFilters: false`，题材、状态和排序只在有关键词时由宿主以 `scope: search` 展示。`get_listings` 的热门和最新栏目仍支持分页，各自使用原有排序。旧的空词请求继续由 `search` 处理。没有独立首页，不伪造get_home。列表已知封面直接附Referer，不为每张封面额外请求详情。optional source:// mangaUrl当作无URL，不用于身份拼接。
 
 get_pages只读取指定章的现成页表或该章元数据；不进入阅读器前批量扫描各页。get_image_request只处理指定图像并限制HTTPS原站CDN，不执行站点JS、访问私有数据或发送流量/购买/点赞写操作。POST仅只读查询。宿主导入调用直接返回错误时最多重试1次；已返回响应信封的网络错误、HTTP拒绝、429与解析错误原样传回，不循环重试，取消优先。
 

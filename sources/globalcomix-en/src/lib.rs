@@ -19,7 +19,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "en",
     author: "Koma",
-    description: "English comics from publishers and independent creators on GlobalComix, including DC’s Absolute Batman. Reading is limited to free pages.",
+    description: "English-language comics put major publishers’ superheroes alongside the small-scale stories of independent creators, with plenty of room to discover a different pace and art style.",
     content_rating: "nsfw",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {
@@ -1143,10 +1143,14 @@ fn listings(request: &[u8]) -> Result<usize, &'static str> {
     bytes(
         out,
         &mut n,
-        br#","kind":"popular","supportsPaging":true},{"id":"latest","name":"#,
+        br#","kind":"popular","supportsPaging":true,"supportsFilters":false},{"id":"latest","name":"#,
     )?;
     ui.write(out, &mut n, "listing.latest", "Latest")?;
-    bytes(out, &mut n, br#","kind":"latest","supportsPaging":true}]}"#)?;
+    bytes(
+        out,
+        &mut n,
+        br#","kind":"latest","supportsPaging":true,"supportsFilters":false}]}"#,
+    )?;
     Ok(n)
 }
 
@@ -1157,7 +1161,9 @@ fn run_get_home(_: &[u8]) -> u32 {
     write_error("get_home", "not_implemented", "not supported")
 }
 fn run_get_filters(_: &[u8]) -> u32 {
-    write_error("get_filters", "not_implemented", "not supported")
+    let data = br#"{"filters":[],"useSearchForFilters":false}"#;
+    payload_buf()[..data.len()].copy_from_slice(data);
+    write_success_payload("get_filters", data.len())
 }
 fn settings(request: &[u8]) -> Result<usize, &'static str> {
     let ui = UiText::new(request)?;

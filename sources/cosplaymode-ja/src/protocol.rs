@@ -8,15 +8,9 @@ fn listings(r: &[u8]) -> Result<Value> {
     Ok(json!({"listings":[listing(r,"archive","listing.archive")?]}))
 }
 
-fn filters(r: &[u8]) -> Result<Value> {
-    let mut options = vec![json!({"value":"","label":label(r,"filter.all")?})];
-    options.extend(YEARS.iter().map(|y| json!({"value":y,"label":y})));
-    Ok(search_filters(
-        r,
-        vec![
-            json!({"type":"select","id":"year","name":label(r,"filter.year")?,"scope":"search","default":"","options":options}),
-        ],
-    ))
+fn filters(_: &[u8]) -> Result<Value> {
+    // Keep accepting the former option in search requests for saved presets.
+    Ok(json!({"filters":[],"useSearchForFilters":false}))
 }
 
 fn picture(raw: &str) -> Option<Url> {

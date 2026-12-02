@@ -2,7 +2,7 @@
   "id": "com.phdcomics.en.koma",
   "sourceId": "com.phdcomics.en.koma",
   "name": "PHD Comics",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "language": "en",
   "homepage": "https://phdcomics.com",
   "author": "Koma source contributors",
@@ -10,7 +10,7 @@
   "contentRating": "safe",
   "minAppVersion": "1.5.5",
   "icon": "icon.png",
-  "useSearchForFilters": true,
+  "useSearchForFilters": false,
   "requestLimits": [
     {
       "group": "phdcomics-en-site",
@@ -39,11 +39,11 @@
         "ko": "PHD Comics"
       },
       "description": {
-        "zh-Hans": "Jorge Cham 的《Piled Higher and Deeper》用四格等短篇描绘研究生生活，从论文拖延到实验室和导师。这一来源收录官网按日期列出的历史归档。",
-        "zh-Hant": "Jorge Cham 的《Piled Higher and Deeper》用四格等短篇描繪研究生生活，從論文拖延到實驗室和指導教授。此來源收錄官網按日期列出的歷史歸檔。",
-        "en": "Jorge Cham’s Piled Higher and Deeper follows grad students through lab life, advisor meetings, and thesis procrastination. This source follows the dated archive on his site.",
-        "ja": "ホルヘ・チャンの『Piled Higher and Deeper』は、研究室や指導教員、先延ばししがちな論文など、大学院生の日常を描く短編漫画です。公式サイトの日付付きアーカイブを収録します。",
-        "ko": "호르헤 챔의 《Piled Higher and Deeper》는 연구실 생활과 지도 교수, 미뤄 둔 논문 등 대학원생의 일상을 담은 단편 만화입니다. 공식 사이트의 날짜별 아카이브를 수록합니다."
+        "zh-Hans": "导师会议、实验室咖啡和永远写不完的论文，被画成研究生一看就懂的吐槽短漫，连拖延都能成为科研生活的笑料。",
+        "zh-Hant": "指導教授開會、實驗室咖啡和永遠寫不完的論文，被畫成研究生一看就懂的吐槽短漫，連拖延都能成為科研生活的笑料。",
+        "en": "Advisor meetings, lab coffee and the thesis that never gets finished become strips graduate students recognize immediately. Even procrastination gets a punch line.",
+        "ja": "指導教員との面談、研究室のコーヒー、いつまでも終わらない論文。院生ならひと目で分かる研究生活の風刺で、先延ばしさえ笑いの種になります。",
+        "ko": "지도 교수 면담, 연구실 커피, 끝나지 않는 논문을 대학원생이라면 단번에 알아볼 만화로 그립니다. 미루는 습관마저 연구 생활의 웃음거리가 됩니다."
       }
     }
   },
@@ -255,11 +255,11 @@
         "ko": "연재 상태 미표기"
       },
       "source.description": {
-        "zh-Hans": "Jorge Cham 的《Piled Higher and Deeper》用四格等短篇描绘研究生生活，从论文拖延到实验室和导师。这一来源收录官网按日期列出的历史归档。",
-        "zh-Hant": "Jorge Cham 的《Piled Higher and Deeper》用四格等短篇描繪研究生生活，從論文拖延到實驗室和指導教授。此來源收錄官網按日期列出的歷史歸檔。",
-        "en": "Jorge Cham’s Piled Higher and Deeper follows grad students through lab life, advisor meetings, and thesis procrastination. This source follows the dated archive on his site.",
-        "ja": "ホルヘ・チャンの『Piled Higher and Deeper』は、研究室や指導教員、先延ばししがちな論文など、大学院生の日常を描く短編漫画です。公式サイトの日付付きアーカイブを収録します。",
-        "ko": "호르헤 챔의 《Piled Higher and Deeper》는 연구실 생활과 지도 교수, 미뤄 둔 논문 등 대학원생의 일상을 담은 단편 만화입니다. 공식 사이트의 날짜별 아카이브를 수록합니다."
+        "zh-Hans": "导师会议、实验室咖啡和永远写不完的论文，被画成研究生一看就懂的吐槽短漫，连拖延都能成为科研生活的笑料。",
+        "zh-Hant": "指導教授開會、實驗室咖啡和永遠寫不完的論文，被畫成研究生一看就懂的吐槽短漫，連拖延都能成為科研生活的笑料。",
+        "en": "Advisor meetings, lab coffee and the thesis that never gets finished become strips graduate students recognize immediately. Even procrastination gets a punch line.",
+        "ja": "指導教員との面談、研究室のコーヒー、いつまでも終わらない論文。院生ならひと目で分かる研究生活の風刺で、先延ばしさえ笑いの種になります。",
+        "ko": "지도 교수 면담, 연구실 커피, 끝나지 않는 논문을 대학원생이라면 단번에 알아볼 만화로 그립니다. 미루는 습관마저 연구 생활의 웃음거리가 됩니다."
       }
     }
   },
@@ -278,5 +278,12 @@
       "outputSha256": "7d09361f2cdaa584fecc926f57509a6962b6212c40db67a45b6f1fe4e04481fe",
       "processing": "从官网页头 PNG 修剪透明外缘，保留原始不透明填色、细线和透明像素边，居中置于透明方形画布。"
     }
+  },
+  "localizedDescriptions": {
+    "zh-Hans": "导师会议、实验室咖啡和永远写不完的论文，被画成研究生一看就懂的吐槽短漫，连拖延都能成为科研生活的笑料。",
+    "zh-Hant": "指導教授開會、實驗室咖啡和永遠寫不完的論文，被畫成研究生一看就懂的吐槽短漫，連拖延都能成為科研生活的笑料。",
+    "en": "Advisor meetings, lab coffee and the thesis that never gets finished become strips graduate students recognize immediately. Even procrastination gets a punch line.",
+    "ja": "指導教員との面談、研究室のコーヒー、いつまでも終わらない論文。院生ならひと目で分かる研究生活の風刺で、先延ばしさえ笑いの種になります。",
+    "ko": "지도 교수 면담, 연구실 커피, 끝나지 않는 논문을 대학원생이라면 단번에 알아볼 만화로 그립니다. 미루는 습관마저 연구 생활의 웃음거리가 됩니다."
   }
 }

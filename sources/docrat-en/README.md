@@ -1,14 +1,14 @@
 # Doc Rat
 
-澳大利亚医生漫画家 Jenner 从 2006 年起连载的动物诊所故事。鼠医生 Ben、护士与病人之间既有医疗双关和日常笑话，也有围绕朋友、家庭与互助展开的连续剧情。
+澳洲医生把诊室见闻画成动物条漫，老鼠医生本用医学双关缓和尴尬，也陪病患与家人度过需要彼此照顾的日子。 [原站资料](https://www.docrat.com.au/)
 
-0.1.0 / en / nsfw=false / safe / minAppVersion=1.5.5。
+0.1.1 / en / nsfw=false / safe / minAppVersion=1.5.5。
 
 ## 移植前的源码对照
 
 固定 Keiyoushi `8d597e1bdbb0d9d961d941128703eaeb4bc8d1e3` 完整非截断源码树（evidence/upstream）。未见本站专属扩展；对照Hiveworks.kt/Filters.kt的目录→单页HTML→图片及可读范围分支，不冒认整个聚合源Mihon ID，不编造identity.mihon。实际请求以本站第一方页面/API为准。
 
-宿主输入经source_protocol::request严格解析，分页消费args.page.cursor，筛选消费args.filters，设置仅从settings读取，不导入get_setting。无词筛选由source_filter_search_without_query_v1协商，scope=search且listings supportsFilters=false；列表不受默认搜索筛选影响。空items统一next=None；封面/作者/标签缺失不让整页失败，cover退回kind:none。新章导出使用SDKtyped chapter macro及GroupedChapters，position取实际目录索引，不猜编号/日期。
+宿主输入经source_protocol::request严格解析，分页消费args.page.cursor，筛选消费args.filters，设置仅从settings读取，不导入get_setting。年份和排序只在关键词搜索时显示，旧空词请求仍可传入这些参数。空items统一next=None；封面/作者/标签缺失不让整页失败，cover退回kind:none。新章导出使用SDKtyped chapter macro及GroupedChapters，position取实际目录索引，不猜编号/日期。
 
 | 行为 | 第一方/参考契约 | Koma入口/源内消费 |
 | --- | --- | --- |

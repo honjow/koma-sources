@@ -1,8 +1,8 @@
 # Comic Fury（其他语言）
 
-Comic Fury 的其他语言专区，收录未归入已列语种的作品，如《Louhi》。部分条目附有作者随原图发布的附言。
+从丹麦语奇幻到印尼语网漫，还有两种生物相遇的无对白短篇。这里的独立小站让平常少见的语言和画风碰面。 [原站资料](https://comicfury.com/comicprofile.php?url=rovernefraclwydrhan) [作品或专题样本](https://comicfury.com/comicprofile.php?url=kalbartales) [补充样本](https://comicfury.com/comicprofile.php?url=louhi)
 
-ID `com.comicfury.other.koma`，宿主language=all，0.1.0，API0.2，minAppVersion1.5.5，nsfw=true、contentRating=unknown。其他语言/无文字不是一个BCP47语种，沿仓内peppercarrot/internetarchive的all声明，列表与章节不伪造具体语言。build.sh原样投影info.language到manifest.lang，source-dev不改写分组；五语名称由metadata/presentation投影。
+ID `com.comicfury.other.koma`，宿主language=all，0.1.1，API0.2，minAppVersion1.5.5，nsfw=true、contentRating=unknown。其他语言/无文字不是一个BCP47语种，沿仓内peppercarrot/internetarchive的all声明，列表与章节不伪造具体语言。build.sh原样投影info.language到manifest.lang，source-dev不改写分组；五语名称由metadata/presentation投影。
 
 ## 移植前的源码对照
 
@@ -11,7 +11,7 @@ ID `com.comicfury.other.koma`，宿主language=all，0.1.0，API0.2，minAppVers
 | 行为 | 上游 → Koma调用 → 本源消费 |
 | --- | --- |
 | 热门/最新/搜索 | getPopularManga/getLatestUpdates/getSearchMangaList → get_manga_list/search → comicfury_common.rs browse；search.php固定language=other，sort=1/2/0，args.page.cursor为1起页号；仅存在div.search-next-page时返回下一页。 |
-| 筛选 | TagsFilter/SortFilter/LastUpdatedFilter/CompletedComicFilter/四项Flags → get_filters → labels与browse；tags去除逗号后空格；completed勾选0、未勾选1；lastupdate默认0，fv/fn/fl/fs默认2；排序可覆盖栏目默认值。静态选项全部五语。 |
+| 筛选 | TagsFilter/SortFilter/LastUpdatedFilter/CompletedComicFilter/四项Flags → get_filters → 本源导出层 → labels；筛选面板用于关键词搜索，browse 仍消费原参数；tags去除逗号后空格；completed勾选0、未勾选1；lastupdate默认0，fv/fn/fl/fs默认2；搜索排序使用独立选项，栏目使用各自默认值。静态选项全部五语。 |
 | 详情 | getMangaDetails → get_manga → detail；保留/comicprofile.php?url=slug；归属read/slug校验、作者、标签与简介回退沿英文源。作品内容保持原文，输出language=all。 |
 | 目录 | getChapterList/collect → get_chapters → archive/archive_group；先归档分组再网页分页，128页上限、循环与取消检查；统一归档为空才读取同slug.webcomic.ws/archive/comics。去重后反向输出，以原归档位置表示阅读顺序，宿主结果分页用末条章节ID作cursor，输出LANG_BYTES=all。 |
 | 正文与图像 | getPageList → get_pages/get_image_request → pages；统一布局严格校验首个漫画块data-comicid与目标话一致，仅取该块原图，避免无限滚动混入下一话；自定义布局仅img#comicimage。图片只允许公开HTTPS comicfury.com/img.comicfury.com，返回Referer/Origin。无响应头读取，不依赖String/Array差异。 |

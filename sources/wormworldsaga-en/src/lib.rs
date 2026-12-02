@@ -8,7 +8,7 @@ const CLIENT: &str = "Koma-Source-wormworldsaga-en/0.1.0";
 const HAS_SETTINGS: bool = true;
 const HAS_FILTERS: bool = true;
 const ORDER_KEY: &str = "chapterOrder_wws";
-const DESCRIPTION: &str = "Daniel Lieske’s fantasy follows Jonas through a painting in his grandmother’s attic into another world. The official English chapters and anniversary specials are free to read.";
+const DESCRIPTION: &str = "A boy steps through a painting in his grandmother's attic into a world of forests and strange creatures. Detailed digital art unrolls in one continuous scroll.";
 const METADATA: &[u8] = include_bytes!("../metadata.json");
 const SOURCE_INFO: SourceInfo = SourceInfo {
     id: ID,

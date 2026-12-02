@@ -1,6 +1,8 @@
 # NovelCool
 
-NovelCool 的英文图像漫画目录，包含《One Piece》等连载。本源排除纯文字小说和成人分类，正文沿用原站分页阅读。
+从轻小说阅读站长出的英文漫画库，能看到亚洲网文改编的长篇条漫，也有从游戏世界衍生出来的同人短篇。 [原站资料](https://www.novelcool.com)
+
+**v0.1.2 栏目与搜索。** 栏目直接进入原目录。题材和连载状态仅在关键词搜索中组合使用，沿用搜索的原有参数。
 
 ID com.novelcool.koma；版本0.1.0，API0.2，language=en，safe/nsfw=false，minAppVersion1.5.5。Mihon计算核准为7570101320206504111，固定Keiyoushi提交8d597e1bdbb0d9d961d941128703eaeb4bc8d1e3；确切路径规则未完成双端验证者不虚填导入映射。
 
@@ -30,4 +32,4 @@ ID com.novelcool.koma；版本0.1.0，API0.2，language=en，safe/nsfw=false，m
 
 ## 筛选状态机兼容修正（197 / 237复验）
 
-两个榜单的supportsFilters=false，榜单只负责热门/最新。get_filters中所有项为scope=search；仅协商到source_filter_search_without_query_v1时声明useSearchForFilters=true，让宿主空词提交与带词搜索共用searchFilterValues。未协商时不声明该能力，仍可在关键词搜索使用这些搜索筛选。NovelCool的search仅按filters.order决定搜索排序，get_manga_list仅按listingId决定榜单端点，不允许默认popular筛选覆盖latest。依据为用户核实的SourceBrowsePage/BrowseViewModel状态机和jcomic/mycomic的SDK范本。验证证据dist/wave-34/filter-scope-fix；未改宿主、Comics Kingdom或其他既有源。
+热门与最新按各自栏目加载。关键词搜索可组合题材与状态，且保留上游结果顺序。

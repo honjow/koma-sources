@@ -135,11 +135,11 @@
         "ko": "NovelCool"
       },
       "source.description": {
-        "zh-Hans": "NovelCool 的英文图像漫画目录，包含《One Piece》等连载。本源排除纯文字小说和成人分类，正文沿用原站分页阅读。",
-        "zh-Hant": "NovelCool 的英文圖像漫畫目錄，包含《One Piece》等連載。本源排除純文字小說與成人分類，正文沿用原站分頁閱讀。",
-        "en": "NovelCool’s English image-comic catalog, including One Piece. This source excludes prose novels and adult categories and retains the original reader pagination.",
-        "ja": "One Pieceなどを収録するNovelCoolの英語漫画一覧です。文字だけの小説と成人向け分類を除き、原サイトのページ順で読み込みます。",
-        "ko": "One Piece 등을 수록한 NovelCool 영어 이미지 만화 목록입니다. 글로만 된 소설과 성인 분류를 제외하고 원본 사이트의 페이지 순서를 유지합니다."
+        "zh-Hans": "从轻小说阅读站长出的英文漫画库，能看到亚洲网文改编的长篇条漫，也有从游戏世界衍生出来的同人短篇。",
+        "zh-Hant": "從輕小說閱讀站長出的英文漫畫庫，能看到亞洲網文改編的長篇條漫，也有從遊戲世界衍生出來的同人短篇。",
+        "en": "An English-language comics collection grown out of a light-novel site, spanning long webtoons adapted from Asian web fiction and fan strips inspired by game worlds.",
+        "ja": "ライトノベルの読書サイトから生まれた英語漫画コレクション。アジアのウェブ小説を原作とする長編縦読み漫画や、ゲームの世界を題材にした同人短編があります。",
+        "ko": "라이트 노벨 사이트에서 자라난 영어 만화 모음입니다. 아시아 웹소설을 각색한 장편 웹툰과 게임 세계관에서 출발한 팬 단편을 만날 수 있습니다."
       },
       "filter.order": {
         "zh-Hans": "排序",
@@ -287,11 +287,11 @@
         "ko": "NovelCool"
       },
       "description": {
-        "zh-Hans": "NovelCool 的英文图像漫画目录，包含《One Piece》等连载。本源排除纯文字小说和成人分类，正文沿用原站分页阅读。",
-        "zh-Hant": "NovelCool 的英文圖像漫畫目錄，包含《One Piece》等連載。本源排除純文字小說與成人分類，正文沿用原站分頁閱讀。",
-        "en": "NovelCool’s English image-comic catalog, including One Piece. This source excludes prose novels and adult categories and retains the original reader pagination.",
-        "ja": "One Pieceなどを収録するNovelCoolの英語漫画一覧です。文字だけの小説と成人向け分類を除き、原サイトのページ順で読み込みます。",
-        "ko": "One Piece 등을 수록한 NovelCool 영어 이미지 만화 목록입니다. 글로만 된 소설과 성인 분류를 제외하고 원본 사이트의 페이지 순서를 유지합니다."
+        "zh-Hans": "从轻小说阅读站长出的英文漫画库，能看到亚洲网文改编的长篇条漫，也有从游戏世界衍生出来的同人短篇。",
+        "zh-Hant": "從輕小說閱讀站長出的英文漫畫庫，能看到亞洲網文改編的長篇條漫，也有從遊戲世界衍生出來的同人短篇。",
+        "en": "An English-language comics collection grown out of a light-novel site, spanning long webtoons adapted from Asian web fiction and fan strips inspired by game worlds.",
+        "ja": "ライトノベルの読書サイトから生まれた英語漫画コレクション。アジアのウェブ小説を原作とする長編縦読み漫画や、ゲームの世界を題材にした同人短編があります。",
+        "ko": "라이트 노벨 사이트에서 자라난 영어 만화 모음입니다. 아시아 웹소설을 각색한 장편 웹툰과 게임 세계관에서 출발한 팬 단편을 만날 수 있습니다."
       }
     }
   },
@@ -315,5 +315,13 @@
       "originalSha256": "46593db8536e4308d0e48f2a27d957394ec8198e9c665f2f2596e5143e1f637d",
       "processing": "Original official artwork saved as RGBA PNG at native resolution; no upscaling, redrawing, shadow or mask."
     }
-  }
+  },
+  "localizedDescriptions": {
+    "zh-Hans": "从轻小说阅读站长出的英文漫画库，能看到亚洲网文改编的长篇条漫，也有从游戏世界衍生出来的同人短篇。",
+    "zh-Hant": "從輕小說閱讀站長出的英文漫畫庫，能看到亞洲網文改編的長篇條漫，也有從遊戲世界衍生出來的同人短篇。",
+    "en": "An English-language comics collection grown out of a light-novel site, spanning long webtoons adapted from Asian web fiction and fan strips inspired by game worlds.",
+    "ja": "ライトノベルの読書サイトから生まれた英語漫画コレクション。アジアのウェブ小説を原作とする長編縦読み漫画や、ゲームの世界を題材にした同人短編があります。",
+    "ko": "라이트 노벨 사이트에서 자라난 영어 만화 모음입니다. 아시아 웹소설을 각색한 장편 웹툰과 게임 세계관에서 출발한 팬 단편을 만날 수 있습니다."
+  },
+  "version": "0.1.2"
 }

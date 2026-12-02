@@ -8,7 +8,7 @@ const CLIENT: &str = "Koma-Source-litterboxcomics-en/0.1.0";
 const HAS_SETTINGS: bool = false;
 const HAS_FILTERS: bool = true;
 const ORDER_KEY: &str = "chapterOrder_lb";
-const DESCRIPTION: &str = "Chesca Hause turns life with two boys into Litterbox Comics, a family of cats whose parenting mishaps mingle with odd animal facts. This edition follows the public main-comic archive, preserving the original panels and captions.";
+const DESCRIPTION: &str = "Chesca Hause turns life with two boys into a family of cats. Mealtime standoffs and impeccable kid logic give parents something to laugh about in just a few panels.";
 const METADATA: &[u8] = include_bytes!("../metadata.json");
 const SOURCE_INFO: SourceInfo = SourceInfo {
     id: ID,

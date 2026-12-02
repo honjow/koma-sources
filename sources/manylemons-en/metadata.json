@@ -3,12 +3,12 @@
   "name": "ManyLemons Cosplay Gallery",
   "language": "en",
   "homepage": "https://www.manylemons.co.uk/",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "author": "Koma source contributors",
   "contentRating": "suggestive",
   "nsfw": false,
   "minAppVersion": "1.5.5",
-  "useSearchForFilters": true,
+  "useSearchForFilters": false,
   "icon": "icon.png",
   "localization": {
     "version": 1,
@@ -190,11 +190,11 @@
         "ko": "ManyLemons 코스프레 사진"
       },
       "source.description": {
-        "zh-Hans": "英国摄影师 ManyLemons 的公开漫展相册，收录 MCM ComicCon、AmeCon 与 HyperJapan 等活动。",
-        "zh-Hant": "英國攝影師 ManyLemons 的公開漫展相簿，收錄 MCM ComicCon、AmeCon 與 HyperJapan 等活動。",
-        "en": "ManyLemons’ public convention photography from MCM ComicCon, AmeCon, HyperJapan and other UK events.",
-        "ja": "MCM ComicCon、AmeCon、HyperJapan など、ManyLemons が撮影した英国のイベント写真。",
-        "ko": "MCM ComicCon, AmeCon, HyperJapan 등 영국 행사에서 ManyLemons가 촬영한 공개 사진입니다."
+        "zh-Hans": "从伦敦漫展到盛装舞会，这位英国摄影师自二〇〇二年起记录角色扮演现场，既拍舞台亮相，也拍场边的即兴合影。",
+        "zh-Hant": "從倫敦漫展到盛裝舞會，這位英國攝影師自二〇〇二年起記錄角色扮演現場，既拍舞台亮相，也拍場邊的即興合照。",
+        "en": "Since 2002, this UK photographer has documented cosplay from London conventions to costume balls, capturing stage appearances and impromptu group portraits.",
+        "ja": "2002年から英国のコスプレシーンを撮影。ロンドンのコンベンションから仮装舞踏会まで、ステージでの出番や会場での即興の集合写真が並びます。",
+        "ko": "2002년부터 영국의 코스프레 현장을 기록해 온 사진가입니다. 런던의 행사와 코스프레 무도회에서 무대에 오른 순간과 즉석 단체 사진을 담았습니다."
       },
       "source.author": {
         "zh-Hans": "Koma source contributors",
@@ -221,5 +221,25 @@
       "permits": 4,
       "periodMs": 650
     }
-  ]
+  ],
+  "localizedDescriptions": {
+    "zh-Hans": "从伦敦漫展到盛装舞会，这位英国摄影师自二〇〇二年起记录角色扮演现场，既拍舞台亮相，也拍场边的即兴合影。",
+    "zh-Hant": "從倫敦漫展到盛裝舞會，這位英國攝影師自二〇〇二年起記錄角色扮演現場，既拍舞台亮相，也拍場邊的即興合照。",
+    "en": "Since 2002, this UK photographer has documented cosplay from London conventions to costume balls, capturing stage appearances and impromptu group portraits.",
+    "ja": "2002年から英国のコスプレシーンを撮影。ロンドンのコンベンションから仮装舞踏会まで、ステージでの出番や会場での即興の集合写真が並びます。",
+    "ko": "2002년부터 영국의 코스프레 현장을 기록해 온 사진가입니다. 런던의 행사와 코스프레 무도회에서 무대에 오른 순간과 즉석 단체 사진을 담았습니다."
+  },
+  "presentation": {
+    "version": 1,
+    "defaultLocale": "en",
+    "texts": {
+      "description": {
+        "zh-Hans": "从伦敦漫展到盛装舞会，这位英国摄影师自二〇〇二年起记录角色扮演现场，既拍舞台亮相，也拍场边的即兴合影。",
+        "zh-Hant": "從倫敦漫展到盛裝舞會，這位英國攝影師自二〇〇二年起記錄角色扮演現場，既拍舞台亮相，也拍場邊的即興合照。",
+        "en": "Since 2002, this UK photographer has documented cosplay from London conventions to costume balls, capturing stage appearances and impromptu group portraits.",
+        "ja": "2002年から英国のコスプレシーンを撮影。ロンドンのコンベンションから仮装舞踏会まで、ステージでの出番や会場での即興の集合写真が並びます。",
+        "ko": "2002년부터 영국의 코스프레 현장을 기록해 온 사진가입니다. 런던의 행사와 코스프레 무도회에서 무대에 오른 순간과 즉석 단체 사진을 담았습니다."
+      }
+    }
+  }
 }

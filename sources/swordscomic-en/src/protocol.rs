@@ -25,7 +25,7 @@ fn listings(r: &[u8]) -> Result<Value> {
     )
 }
 fn filters(_: &[u8]) -> Result<Value> {
-    Ok(json!({"filters":[]}))
+    Ok(json!({"filters":[],"useSearchForFilters":false}))
 }
 fn manga() -> Value {
     let mut m = item("swords:all", "Swords Comic", COVER_URL);

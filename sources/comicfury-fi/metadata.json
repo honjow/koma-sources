@@ -1,4 +1,12 @@
 {
+  "version": "0.1.1",
+  "localizedDescriptions": {
+    "zh-Hans": "芬兰语独立网漫里，野猫族群和狐狸的故事各有自己的天地，也能读到以动物传说为灵感的奇幻连载与同人漫画。",
+    "zh-Hant": "芬蘭語獨立網漫裡，野貓族群和狐狸的故事各有自己的天地，也能讀到以動物傳說為靈感的奇幻連載與同人漫畫。",
+    "en": "Finnish indie webcomics give wild-cat clans and foxes worlds of their own, alongside fantasy serials and fan comics inspired by animal legends.",
+    "ja": "フィンランド語のインディー漫画では、野生の猫の一族やキツネがそれぞれの世界を生きます。動物の伝承に着想を得た連載やファン漫画もあります。",
+    "ko": "핀란드어 독립 웹코믹에서는 야생 고양이 무리와 여우가 저마다의 세계를 살아갑니다. 동물 전설에서 영감을 얻은 판타지 연재와 팬 만화도 만날 수 있습니다."
+  },
   "icon": "icon.png",
   "localizedNames": {
     "zh-Hans": "Comic Fury（芬兰语）",
@@ -13,11 +21,11 @@
     "defaultLocale": "en",
     "messages": {
       "source.description": {
-        "zh-Hans": "Comic Fury 上由创作者发布的芬兰语网漫，包括《Mustaturkin tarina》。部分作品保留作者随原图发布的逐话附言。",
-        "zh-Hant": "Comic Fury 上由創作者發表的芬蘭語網路漫畫，包括《Mustaturkin tarina》。部分作品保留作者隨原圖發表的逐話附言。",
-        "en": "Finnish webcomics published by creators on Comic Fury, including Mustaturkin tarina. Some comics include notes posted by their authors alongside the originals.",
-        "ja": "Comic Fury で作者が公開するフィンランド語のウェブ漫画を収録。『Mustaturkin tarina』などの作品があり、一部には作者による各話の補足が付いています。",
-        "ko": "Comic Fury에서 창작자가 공개하는 핀란드어 웹코믹으로, Mustaturkin tarina 등의 작품을 만날 수 있습니다. 일부 작품에는 회차별 작가의 말이 있습니다."
+        "zh-Hans": "芬兰语独立网漫里，野猫族群和狐狸的故事各有自己的天地，也能读到以动物传说为灵感的奇幻连载与同人漫画。",
+        "zh-Hant": "芬蘭語獨立網漫裡，野貓族群和狐狸的故事各有自己的天地，也能讀到以動物傳說為靈感的奇幻連載與同人漫畫。",
+        "en": "Finnish indie webcomics give wild-cat clans and foxes worlds of their own, alongside fantasy serials and fan comics inspired by animal legends.",
+        "ja": "フィンランド語のインディー漫画では、野生の猫の一族やキツネがそれぞれの世界を生きます。動物の伝承に着想を得た連載やファン漫画もあります。",
+        "ko": "핀란드어 독립 웹코믹에서는 야생 고양이 무리와 여우가 저마다의 세계를 살아갑니다. 동물 전설에서 영감을 얻은 판타지 연재와 팬 만화도 만날 수 있습니다."
       },
       "listing.popular": {
         "zh-Hans": "热门",
@@ -358,11 +366,11 @@
         "ko": "Comic Fury (핀란드어)"
       },
       "description": {
-        "zh-Hans": "Comic Fury 上由创作者发布的芬兰语网漫，包括《Mustaturkin tarina》。部分作品保留作者随原图发布的逐话附言。",
-        "zh-Hant": "Comic Fury 上由創作者發表的芬蘭語網路漫畫，包括《Mustaturkin tarina》。部分作品保留作者隨原圖發表的逐話附言。",
-        "en": "Finnish webcomics published by creators on Comic Fury, including Mustaturkin tarina. Some comics include notes posted by their authors alongside the originals.",
-        "ja": "Comic Fury で作者が公開するフィンランド語のウェブ漫画を収録。『Mustaturkin tarina』などの作品があり、一部には作者による各話の補足が付いています。",
-        "ko": "Comic Fury에서 창작자가 공개하는 핀란드어 웹코믹으로, Mustaturkin tarina 등의 작품을 만날 수 있습니다. 일부 작품에는 회차별 작가의 말이 있습니다."
+        "zh-Hans": "芬兰语独立网漫里，野猫族群和狐狸的故事各有自己的天地，也能读到以动物传说为灵感的奇幻连载与同人漫画。",
+        "zh-Hant": "芬蘭語獨立網漫裡，野貓族群和狐狸的故事各有自己的天地，也能讀到以動物傳說為靈感的奇幻連載與同人漫畫。",
+        "en": "Finnish indie webcomics give wild-cat clans and foxes worlds of their own, alongside fantasy serials and fan comics inspired by animal legends.",
+        "ja": "フィンランド語のインディー漫画では、野生の猫の一族やキツネがそれぞれの世界を生きます。動物の伝承に着想を得た連載やファン漫画もあります。",
+        "ko": "핀란드어 독립 웹코믹에서는 야생 고양이 무리와 여우가 저마다의 세계를 살아갑니다. 동물 전설에서 영감을 얻은 판타지 연재와 팬 만화도 만날 수 있습니다."
       }
     }
   }

@@ -7,7 +7,7 @@ const BASE: &str = "https://www.girlsnews.tv";
 const CLIENT: &str = "Koma-Source-girlsnews-ja/0.1.0";
 const HAS_FILTERS: bool = true;
 const DESCRIPTION: &str =
-    "Public Japanese idol, actress, gravure and voice actor photo features from GirlsNews.";
+    "From small idol shows in Akihabara to voice actors’ photobook shoots, GirlsNews catches the nerves of a group’s first performance and the personalities beyond the choreography.";
 const RATING: &str = "suggestive";
 const METADATA: &[u8] = include_bytes!("../metadata.json");
 const SOURCE_INFO: SourceInfo = SourceInfo {

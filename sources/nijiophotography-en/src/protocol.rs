@@ -57,13 +57,10 @@ fn choice(r: &[u8], id: &str, opts: &[(&str, &str)]) -> Result<Value> {
 }
 
 fn filters(r: &[u8]) -> Result<Value> {
-    Ok(search_filters(
-        r,
-        alloc::vec![
-            choice(r, "orientation", ORIENTATION)?,
-            choice(r, "order", ORDER)?
-        ],
-    ))
+    Ok(search_filters(alloc::vec![
+        choice(r, "orientation", ORIENTATION)?,
+        choice(r, "order", ORDER)?
+    ]))
 }
 
 fn stable_id(s: &str) -> bool {

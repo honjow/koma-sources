@@ -2,7 +2,7 @@
   "id": "com.savagechickens.en.koma",
   "sourceId": "com.savagechickens.en.koma",
   "name": "Savage Chickens",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "language": "en",
   "homepage": "https://www.savagechickens.com",
   "nsfw": false,
@@ -27,11 +27,11 @@
         "ko": "Savage Chickens"
       },
       "description": {
-        "zh-Hans": "Doug Savage 从 2005 年起创作的便利贴漫画，以鸡、机器人与办公室生活的冷幽默见长。本源收录公开 Cartoons 漫画及附记，排除新闻、动画、幕后文章，以及站方明确标注粗口、性或裸露主题的内容。",
-        "zh-Hant": "Doug Savage 自 2005 年起創作的便利貼漫畫，以雞、機器人與辦公室生活的冷幽默見長。本源收錄公開 Cartoons 漫畫及附記，排除新聞、動畫、幕後文章，以及站方明確標註粗口、性或裸露主題的內容。",
-        "en": "Doug Savage has drawn Savage Chickens on sticky notes since 2005, finding deadpan humour in chickens, robots and office life. This edition includes public Cartoons entries and their notes, excluding news, animation, behind-the-scenes posts and entries explicitly tagged for profanity, sex or nudity.",
-        "ja": "Doug Savageが2005年から付箋に描き続ける漫画。ニワトリやロボット、オフィスの日常を独特のユーモアで描きます。公開Cartoonsと作者コメントが対象で、ニュース・動画・制作裏話や、暴言・性的内容・裸体のタグが明示された作品は除外します。",
-        "ko": "Doug Savage가 2005년부터 포스트잇에 그려 온 만화로, 닭과 로봇, 직장 생활을 무심한 유머로 풀어냅니다. 공개 Cartoons와 작가 메모를 제공하며 뉴스·애니메이션·제작 뒷이야기, 욕설·성적 내용·노출 태그가 명시된 작품은 제외합니다."
+        "zh-Hans": "黄色便签上的小鸡一本正经地说怪话，机器人和上班族也跟着出场。几笔简线就把办公室琐事画成冷面笑话。",
+        "zh-Hant": "黃色便利貼上的小雞一本正經地說怪話，機器人和上班族也跟著出場。幾筆簡線就把辦公室瑣事畫成冷面笑話。",
+        "en": "Chickens on yellow sticky notes say absurd things with a straight face, joined by robots and office workers. A few simple lines turn workplace trivia into deadpan jokes.",
+        "ja": "黄色い付箋のニワトリが真顔で変なことを言い、ロボットや会社員も登場。わずかな線で、職場の日常がとぼけた笑いに変わります。",
+        "ko": "노란 메모지 위 닭들이 진지한 얼굴로 엉뚱한 말을 하고, 로봇과 직장인도 등장합니다. 몇 개의 단순한 선으로 회사의 일상을 무심한 농담으로 바꿉니다."
       }
     }
   },
@@ -264,11 +264,11 @@
         "ko": "Savage Chickens"
       },
       "source.description": {
-        "zh-Hans": "Doug Savage 从 2005 年起创作的便利贴漫画，以鸡、机器人与办公室生活的冷幽默见长。本源收录公开 Cartoons 漫画及附记，排除新闻、动画、幕后文章，以及站方明确标注粗口、性或裸露主题的内容。",
-        "zh-Hant": "Doug Savage 自 2005 年起創作的便利貼漫畫，以雞、機器人與辦公室生活的冷幽默見長。本源收錄公開 Cartoons 漫畫及附記，排除新聞、動畫、幕後文章，以及站方明確標註粗口、性或裸露主題的內容。",
-        "en": "Doug Savage has drawn Savage Chickens on sticky notes since 2005, finding deadpan humour in chickens, robots and office life. This edition includes public Cartoons entries and their notes, excluding news, animation, behind-the-scenes posts and entries explicitly tagged for profanity, sex or nudity.",
-        "ja": "Doug Savageが2005年から付箋に描き続ける漫画。ニワトリやロボット、オフィスの日常を独特のユーモアで描きます。公開Cartoonsと作者コメントが対象で、ニュース・動画・制作裏話や、暴言・性的内容・裸体のタグが明示された作品は除外します。",
-        "ko": "Doug Savage가 2005년부터 포스트잇에 그려 온 만화로, 닭과 로봇, 직장 생활을 무심한 유머로 풀어냅니다. 공개 Cartoons와 작가 메모를 제공하며 뉴스·애니메이션·제작 뒷이야기, 욕설·성적 내용·노출 태그가 명시된 작품은 제외합니다."
+        "zh-Hans": "黄色便签上的小鸡一本正经地说怪话，机器人和上班族也跟着出场。几笔简线就把办公室琐事画成冷面笑话。",
+        "zh-Hant": "黃色便利貼上的小雞一本正經地說怪話，機器人和上班族也跟著出場。幾筆簡線就把辦公室瑣事畫成冷面笑話。",
+        "en": "Chickens on yellow sticky notes say absurd things with a straight face, joined by robots and office workers. A few simple lines turn workplace trivia into deadpan jokes.",
+        "ja": "黄色い付箋のニワトリが真顔で変なことを言い、ロボットや会社員も登場。わずかな線で、職場の日常がとぼけた笑いに変わります。",
+        "ko": "노란 메모지 위 닭들이 진지한 얼굴로 엉뚱한 말을 하고, 로봇과 직장인도 등장합니다. 몇 개의 단순한 선으로 회사의 일상을 무심한 농담으로 바꿉니다."
       },
       "listing.ongoing": {
         "zh-Hans": "连载中",
@@ -377,7 +377,7 @@
       }
     }
   },
-  "useSearchForFilters": true,
+  "useSearchForFilters": false,
   "requestLimits": [
     {
       "group": "savagechickens-en-site",
@@ -404,5 +404,12 @@
       "processing": "保持原生像素与填色，居中置于透明正方形画布；不放大、不重绘、不添加圆角/阴影。",
       "notes": "官网Cartoons导航使用的原生100px双鸡品牌图标；不放大16px favicon。"
     }
+  },
+  "localizedDescriptions": {
+    "zh-Hans": "黄色便签上的小鸡一本正经地说怪话，机器人和上班族也跟着出场。几笔简线就把办公室琐事画成冷面笑话。",
+    "zh-Hant": "黃色便利貼上的小雞一本正經地說怪話，機器人和上班族也跟著出場。幾筆簡線就把辦公室瑣事畫成冷面笑話。",
+    "en": "Chickens on yellow sticky notes say absurd things with a straight face, joined by robots and office workers. A few simple lines turn workplace trivia into deadpan jokes.",
+    "ja": "黄色い付箋のニワトリが真顔で変なことを言い、ロボットや会社員も登場。わずかな線で、職場の日常がとぼけた笑いに変わります。",
+    "ko": "노란 메모지 위 닭들이 진지한 얼굴로 엉뚱한 말을 하고, 로봇과 직장인도 등장합니다. 몇 개의 단순한 선으로 회사의 일상을 무심한 농담으로 바꿉니다."
   }
 }

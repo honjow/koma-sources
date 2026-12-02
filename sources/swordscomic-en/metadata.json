@@ -1,8 +1,16 @@
 {
+  "localizedDescriptions": {
+    "zh-Hans": "在这个万物皆可成剑的世界里，面包骑士和冒险小芽也能当主角。奇幻史诗的威风总在几格之间被双关笑话戳破。",
+    "zh-Hant": "在這個萬物皆可成劍的世界裡，麵包騎士和冒險小芽也能當主角。奇幻史詩的威風總在幾格之間被雙關笑話戳破。",
+    "en": "Anything can be a sword here, and Bread Knight and Quest Sprout get their turn in the spotlight. Puns puncture epic fantasy in just a few panels.",
+    "ja": "何でも剣になる世界では、パンの騎士やクエスト・スプラウトも主役。壮大なファンタジーが数コマでダジャレに転がる。",
+    "ko": "무엇이든 검이 되는 세계에서는 빵 기사와 퀘스트 새싹도 주인공이다. 몇 컷이면 장엄한 판타지가 말장난 한 방에 무너진다."
+  },
+  "useSearchForFilters": false,
   "id": "com.swordscomic.en.koma",
   "sourceId": "com.swordscomic.en.koma",
   "name": "Swords Comic",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "language": "en",
   "homepage": "https://swordscomic.com",
   "nsfw": false,
@@ -27,11 +35,11 @@
         "ko": "Swords Comic"
       },
       "description": {
-        "zh-Hans": "Matthew Wills 的奇幻幽默漫画《Swords》围绕持剑英雄与 Quest Sprout 展开，用短篇图像故事把史诗冒险化作轻巧笑料；本源提供作者官网按时间排列的完整漫画档案。",
-        "zh-Hant": "Matthew Wills 的奇幻幽默漫畫《Swords》圍繞持劍英雄與 Quest Sprout 展開，用短篇圖像故事把史詩冒險化作輕巧笑料；本源提供作者官網按時間排列的完整漫畫檔案。",
-        "en": "Matthew Wills’s Swords turns sword-bearing heroes and Quest Sprout’s adventures into short fantasy jokes. Read the creator’s chronological comic archive and original page images.",
-        "ja": "Matthew Willsによる『Swords』は、剣を携えた勇者やQuest Sproutの冒険を短いギャグに仕立てたファンタジー漫画。作者の公式サイトにある本編アーカイブを時系列で読めます。",
-        "ko": "Matthew Wills의 『Swords』는 검을 든 영웅들과 Quest Sprout의 모험을 짧은 판타지 개그로 풀어냅니다. 작가 공식 사이트의 만화 아카이브를 시간순으로 읽을 수 있습니다."
+        "zh-Hans": "在这个万物皆可成剑的世界里，面包骑士和冒险小芽也能当主角。奇幻史诗的威风总在几格之间被双关笑话戳破。",
+        "zh-Hant": "在這個萬物皆可成劍的世界裡，麵包騎士和冒險小芽也能當主角。奇幻史詩的威風總在幾格之間被雙關笑話戳破。",
+        "en": "Anything can be a sword here, and Bread Knight and Quest Sprout get their turn in the spotlight. Puns puncture epic fantasy in just a few panels.",
+        "ja": "何でも剣になる世界では、パンの騎士やクエスト・スプラウトも主役。壮大なファンタジーが数コマでダジャレに転がる。",
+        "ko": "무엇이든 검이 되는 세계에서는 빵 기사와 퀘스트 새싹도 주인공이다. 몇 컷이면 장엄한 판타지가 말장난 한 방에 무너진다."
       }
     }
   },
@@ -271,11 +279,11 @@
         "ko": "Swords Comic"
       },
       "source.description": {
-        "zh-Hans": "Matthew Wills 的奇幻幽默漫画《Swords》围绕持剑英雄与 Quest Sprout 展开，用短篇图像故事把史诗冒险化作轻巧笑料；本源提供作者官网按时间排列的完整漫画档案。",
-        "zh-Hant": "Matthew Wills 的奇幻幽默漫畫《Swords》圍繞持劍英雄與 Quest Sprout 展開，用短篇圖像故事把史詩冒險化作輕巧笑料；本源提供作者官網按時間排列的完整漫畫檔案。",
-        "en": "Matthew Wills’s Swords turns sword-bearing heroes and Quest Sprout’s adventures into short fantasy jokes. Read the creator’s chronological comic archive and original page images.",
-        "ja": "Matthew Willsによる『Swords』は、剣を携えた勇者やQuest Sproutの冒険を短いギャグに仕立てたファンタジー漫画。作者の公式サイトにある本編アーカイブを時系列で読めます。",
-        "ko": "Matthew Wills의 『Swords』는 검을 든 영웅들과 Quest Sprout의 모험을 짧은 판타지 개그로 풀어냅니다. 작가 공식 사이트의 만화 아카이브를 시간순으로 읽을 수 있습니다."
+        "zh-Hans": "在这个万物皆可成剑的世界里，面包骑士和冒险小芽也能当主角。奇幻史诗的威风总在几格之间被双关笑话戳破。",
+        "zh-Hant": "在這個萬物皆可成劍的世界裡，麵包騎士和冒險小芽也能當主角。奇幻史詩的威風總在幾格之間被雙關笑話戳破。",
+        "en": "Anything can be a sword here, and Bread Knight and Quest Sprout get their turn in the spotlight. Puns puncture epic fantasy in just a few panels.",
+        "ja": "何でも剣になる世界では、パンの騎士やクエスト・スプラウトも主役。壮大なファンタジーが数コマでダジャレに転がる。",
+        "ko": "무엇이든 검이 되는 세계에서는 빵 기사와 퀘스트 새싹도 주인공이다. 몇 컷이면 장엄한 판타지가 말장난 한 방에 무너진다."
       }
     }
   },

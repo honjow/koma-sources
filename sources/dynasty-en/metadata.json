@@ -1,4 +1,18 @@
 {
+  "version": "0.1.4",
+  "presentation": {
+    "version": 1,
+    "defaultLocale": "en",
+    "texts": {
+      "description": {
+        "zh-Hans": "英文译介以女性之间的感情故事为重心，百合长篇旁边还有杂志短篇、主题选集和同人志，能看见不同作者的笔触。",
+        "zh-Hant": "英文譯介以女性之間的感情故事為重心，百合長篇旁邊還有雜誌短篇、主題選集和同人誌，能看見不同作者的筆觸。",
+        "en": "A manga archive in English centered on relationships between women. Long-form yuri sits alongside magazine shorts, themed anthologies and doujinshi in a range of artists’ styles.",
+        "ja": "女性同士の関係を描く漫画が中心の英語アーカイブ。百合の長編に加えて、雑誌の短編やテーマ別アンソロジー、同人誌でさまざまな作家の筆致に触れられます。",
+        "ko": "여성 간의 관계를 그린 만화를 중심으로 한 영어 아카이브입니다. 백합 장편과 잡지 단편, 테마 앤솔러지, 동인지에서 다양한 작가의 개성을 만날 수 있습니다."
+      }
+    }
+  },
   "icon": "icon.png",
   "homepage": "https://dynasty-scans.com",
   "minAppVersion": "0.1.0",
@@ -10,11 +24,11 @@
     "ko": "Dynasty Scans"
   },
   "localizedDescriptions": {
-    "zh-Hans": "英文漫画阅读站，收录连载、选集、杂志刊物及同人志，以百合作品为特色，含成人内容。",
-    "zh-Hant": "英文漫畫閱讀站，收錄連載、選集、雜誌刊物及同人誌，以百合作品為特色，含成人內容。",
-    "en": "An English manga reader with series, anthologies, magazine issues, and doujinshi, with a focus on yuri. Some entries are adult.",
-    "ja": "百合作品を中心に、シリーズ、アンソロジー、雑誌号、同人誌を掲載する英語のマンガサイトです。成人向け作品を含みます。",
-    "ko": "백합을 중심으로 연재작, 앤솔러지, 잡지, 동인지를 제공하는 영어 만화 사이트입니다. 성인용 작품이 포함됩니다."
+    "zh-Hans": "英文译介以女性之间的感情故事为重心，百合长篇旁边还有杂志短篇、主题选集和同人志，能看见不同作者的笔触。",
+    "zh-Hant": "英文譯介以女性之間的感情故事為重心，百合長篇旁邊還有雜誌短篇、主題選集和同人誌，能看見不同作者的筆觸。",
+    "en": "A manga archive in English centered on relationships between women. Long-form yuri sits alongside magazine shorts, themed anthologies and doujinshi in a range of artists’ styles.",
+    "ja": "女性同士の関係を描く漫画が中心の英語アーカイブ。百合の長編に加えて、雑誌の短編やテーマ別アンソロジー、同人誌でさまざまな作家の筆致に触れられます。",
+    "ko": "여성 간의 관계를 그린 만화를 중심으로 한 영어 아카이브입니다. 백합 장편과 잡지 단편, 테마 앤솔러지, 동인지에서 다양한 작가의 개성을 만날 수 있습니다."
   },
   "requestLimits": [
     {
@@ -94,11 +108,11 @@
         "ko": "Dynasty Scans"
       },
       "source.description": {
-        "zh-Hans": "英文漫画阅读站，收录连载、选集、杂志刊物及同人志，以百合作品为特色，含成人内容。",
-        "zh-Hant": "英文漫畫閱讀站，收錄連載、選集、雜誌刊物及同人誌，以百合作品為特色，含成人內容。",
-        "en": "An English manga reader with series, anthologies, magazine issues, and doujinshi, with a focus on yuri. Some entries are adult.",
-        "ja": "百合作品を中心に、シリーズ、アンソロジー、雑誌号、同人誌を掲載する英語のマンガサイトです。成人向け作品を含みます。",
-        "ko": "백합을 중심으로 연재작, 앤솔러지, 잡지, 동인지를 제공하는 영어 만화 사이트입니다. 성인용 작품이 포함됩니다."
+        "zh-Hans": "英文译介以女性之间的感情故事为重心，百合长篇旁边还有杂志短篇、主题选集和同人志，能看见不同作者的笔触。",
+        "zh-Hant": "英文譯介以女性之間的感情故事為重心，百合長篇旁邊還有雜誌短篇、主題選集和同人誌，能看見不同作者的筆觸。",
+        "en": "A manga archive in English centered on relationships between women. Long-form yuri sits alongside magazine shorts, themed anthologies and doujinshi in a range of artists’ styles.",
+        "ja": "女性同士の関係を描く漫画が中心の英語アーカイブ。百合の長編に加えて、雑誌の短編やテーマ別アンソロジー、同人誌でさまざまな作家の筆致に触れられます。",
+        "ko": "여성 간의 관계를 그린 만화를 중심으로 한 영어 아카이브입니다. 백합 장편과 잡지 단편, 테마 앤솔러지, 동인지에서 다양한 작가의 개성을 만날 수 있습니다."
       },
       "listing.popular": {
         "zh-Hans": "七日热门",

@@ -1,6 +1,8 @@
 # まんがクレヨンしんちゃん.com
 
-双叶社《蜡笔小新》官方公开漫画，含《新クレヨンしんちゃん》《野原ひろし 昼メシの流儀》等八种连载/配信形式。只提供出版社当前公开的免费话，购买链接和宣传附页不作为漫画内容。
+双叶社的蜡笔小新漫画官站，野原家的吵闹日常之外，还有广志认真琢磨上班族午饭的故事。大人小孩都有自己的笑点。 [原站资料](https://manga-shinchan.com/hiroshi-hirumeshi/all_episodes)
+
+收录范围沿用出版社提供的可读漫画话；购买链接和宣传附页不作为漫画正文。
 
 ## 移植前的源码对照
 
@@ -20,7 +22,7 @@
 
 ## Koma 调用链与宿主边界
 
-`get_listings → get_manga_list(args.listingId,args.page.cursor)` 与 `get_filters → search(args.query,args.filters,args.page.cursor)` 分离；榜单 `supportsFilters=false`，筛选项 `scope=search`，仅协商 `source_filter_search_without_query_v1` 后返回 `useSearchForFilters=true`。请求在 `src/runtime.rs` 验证并分派至 `src/protocol.rs`。空结果统一在本源 `port_support::items` 终止游标，禁止宿主连续空页翻页。
+`get_listings → get_manga_list(args.listingId,args.page.cursor)` 与 `get_filters → search(args.query,args.filters,args.page.cursor)` 分离；榜单 `supportsFilters=false`，筛选项 `scope=search`，返回 `useSearchForFilters=false`，供关键词搜索使用。请求在 `src/runtime.rs` 验证并分派至 `src/protocol.rs`。空结果统一在本源 `port_support::items` 终止游标，禁止宿主连续空页翻页。
 
 设置只读取请求 `v["settings"]`。HTTP 仅消费状态码及 bodyText，不读取响应 headers，不使用任何未公开宿主导入。`get_pages` 一次读取章节接口/正文 HTML 中已经给出的整话 URL 数组，不逐页预扫；`get_image_request` 验证精确 HTTPS 图片主机与路径并添加 Referer，不扩大权限。新话为原站直出 JPEG；旧话为公开 SpeedBinb F 型瓦片 JPEG。随包 `koma_shinchan_speedbinb_processor` 仅支持已核实的 8×8、padding=4 格式，在 `image-processors/shinchan-speedbinb/` 独立实现，不修改旧处理器。`speedbinb.rs` 按固定上游 Crypto.kt 的公开共享随机串、表解码和文件名键选择规则处理匿名页表；严格遵从返回的 ContentServer，不提升非会员试读权限。`get_image_request` 协商 `source_required_image_decode_wasm_v1` 并返回 requiredImageDecode；图片是 JPEG/PNG，正式阅读必须执行随包还原。
 

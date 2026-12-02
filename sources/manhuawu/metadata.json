@@ -40,10 +40,33 @@
     "defaultLocale": "zh-Hans",
     "messages": {
       "source.description": {
-        "zh-Hans": "漫画屋收录日本、港台、韩国及欧美漫画，包含连载与完结作品。",
-        "zh-Hant": "漫畫屋收錄日本、港台、韓國及歐美漫畫，包含連載與完結作品。",
-        "en": "Japanese, Hong Kong, Taiwanese, Korean and Western comics from Manhuawu, including ongoing and completed series."
+        "zh-Hans": "以中文网漫为主，修仙、玄幻和穿越连载占了相当篇幅，新话卡片直接写出这一回的标题，方便接上上次读到的剧情。",
+        "zh-Hant": "以中文網漫為主，修仙、玄幻和穿越連載佔了相當篇幅，新話卡片直接寫出這一回的標題，方便接上上次讀到的劇情。",
+        "en": "Chinese webcomics take center stage, especially cultivation, fantasy and time-travel serials. Update cards show the chapter title so you can pick up the thread of the story.",
+        "ja": "中国のウェブ漫画が中心で、修仙・玄幻・時空転移ものの連載が豊富です。更新カードには各話の題名が出るので、前回の続きが分かりやすくなっています。",
+        "ko": "중국 웹툰이 중심이며 수선물, 동양 판타지, 시간 여행 연재작이 많습니다. 새 회차 카드에 부제가 함께 나와 읽던 이야기를 이어 가기 쉽습니다."
       }
     }
-  }
+  },
+  "localizedDescriptions": {
+    "zh-Hans": "以中文网漫为主，修仙、玄幻和穿越连载占了相当篇幅，新话卡片直接写出这一回的标题，方便接上上次读到的剧情。",
+    "zh-Hant": "以中文網漫為主，修仙、玄幻和穿越連載佔了相當篇幅，新話卡片直接寫出這一回的標題，方便接上上次讀到的劇情。",
+    "en": "Chinese webcomics take center stage, especially cultivation, fantasy and time-travel serials. Update cards show the chapter title so you can pick up the thread of the story.",
+    "ja": "中国のウェブ漫画が中心で、修仙・玄幻・時空転移ものの連載が豊富です。更新カードには各話の題名が出るので、前回の続きが分かりやすくなっています。",
+    "ko": "중국 웹툰이 중심이며 수선물, 동양 판타지, 시간 여행 연재작이 많습니다. 새 회차 카드에 부제가 함께 나와 읽던 이야기를 이어 가기 쉽습니다."
+  },
+  "presentation": {
+    "version": 1,
+    "defaultLocale": "zh-Hans",
+    "texts": {
+      "description": {
+        "zh-Hans": "以中文网漫为主，修仙、玄幻和穿越连载占了相当篇幅，新话卡片直接写出这一回的标题，方便接上上次读到的剧情。",
+        "zh-Hant": "以中文網漫為主，修仙、玄幻和穿越連載佔了相當篇幅，新話卡片直接寫出這一回的標題，方便接上上次讀到的劇情。",
+        "en": "Chinese webcomics take center stage, especially cultivation, fantasy and time-travel serials. Update cards show the chapter title so you can pick up the thread of the story.",
+        "ja": "中国のウェブ漫画が中心で、修仙・玄幻・時空転移ものの連載が豊富です。更新カードには各話の題名が出るので、前回の続きが分かりやすくなっています。",
+        "ko": "중국 웹툰이 중심이며 수선물, 동양 판타지, 시간 여행 연재작이 많습니다. 새 회차 카드에 부제가 함께 나와 읽던 이야기를 이어 가기 쉽습니다."
+      }
+    }
+  },
+  "version": "0.1.20"
 }

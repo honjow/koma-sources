@@ -110,27 +110,24 @@ fn listings(r: &[u8]) -> Result<Value> {
 }
 
 fn filters(r: &[u8]) -> Result<Value> {
-    Ok(search_filters(
-        r,
-        alloc::vec![
-            localized_filter(
-                r,
-                "orientation",
-                "filter.orientation",
-                &[
-                    ("", "filter.any"),
-                    ("portrait", "filter.portrait"),
-                    ("landscape", "filter.landscape")
-                ]
-            )?,
-            localized_filter(
-                r,
-                "order",
-                "filter.order",
-                &[("", "filter.site"), ("reverse", "filter.reverse")]
-            )?
-        ],
-    ))
+    Ok(search_filters(alloc::vec![
+        localized_filter(
+            r,
+            "orientation",
+            "filter.orientation",
+            &[
+                ("", "filter.any"),
+                ("portrait", "filter.portrait"),
+                ("landscape", "filter.landscape")
+            ]
+        )?,
+        localized_filter(
+            r,
+            "order",
+            "filter.order",
+            &[("", "filter.site"), ("reverse", "filter.reverse")]
+        )?
+    ]))
 }
 
 fn display(c: &Collection, orientation: &str) -> Value {

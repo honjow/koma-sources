@@ -1,8 +1,8 @@
 # Comic Fury（意大利语 / Italiano）
 
-Comic Fury 上由创作者自行发布的意大利语网漫，包括《Tangled River-  versione italiana》。部分作品提供作者随原图发布的逐话附言。
+意大利语独立网漫里，异星科幻长篇和本地作者的幻想连载并排生长，也能看到创作者为跨语种读者制作的译本。 [原站资料](https://comicfury.com/comicprofile.php?url=TangledRiver-it) [作品或专题样本](https://comicfury.com/comicprofile.php?url=carnualiaita)
 
-源ID `com.comicfury.it.koma`，语言`it`，版本0.1.0，API0.2，最低Koma1.5.5。内容评级沿用已发布英文入口unknown，安装登记nsfw=true，保留四种内容尺度的上游默认值2，不把平台所有作品标为安全。
+源ID `com.comicfury.it.koma`，语言`it`，版本0.1.1，API0.2，最低Koma1.5.5。内容评级沿用已发布英文入口unknown，安装登记nsfw=true，保留四种内容尺度的上游默认值2，不把平台所有作品标为安全。
 
 ## 移植前的源码对照
 
@@ -11,7 +11,7 @@ Comic Fury 上由创作者自行发布的意大利语网漫，包括《Tangled R
 | 行为 | 上游 → Koma调用 → 本源消费 |
 | --- | --- |
 | 热门/最新/搜索 | getPopularManga/getLatestUpdates/getSearchMangaList → get_manga_list/search → comicfury_common.rs browse；search.php固定language=it，sort=1/2/0，args.page.cursor为1起页号；仅存在div.search-next-page时返回下一页。 |
-| 筛选 | TagsFilter/SortFilter/LastUpdatedFilter/CompletedComicFilter/四项Flags → get_filters → labels与browse；tags去除逗号后空格；completed勾选0、未勾选1；lastupdate默认0，fv/fn/fl/fs默认2；排序可覆盖栏目默认值。静态选项全部五语。 |
+| 筛选 | TagsFilter/SortFilter/LastUpdatedFilter/CompletedComicFilter/四项Flags → get_filters → 本源导出层 → labels；筛选面板用于关键词搜索，browse 仍消费原参数；tags去除逗号后空格；completed勾选0、未勾选1；lastupdate默认0，fv/fn/fl/fs默认2；搜索排序使用独立选项，栏目使用各自默认值。静态选项全部五语。 |
 | 详情 | getMangaDetails → get_manga → detail；保留/comicprofile.php?url=slug；归属read/slug校验、作者、标签与简介回退沿英文源。作品内容保持原文，输出language=it。 |
 | 目录 | getChapterList/collect → get_chapters → archive/archive_group；先归档分组再网页分页，128页上限、循环与取消检查；统一归档为空才读取同slug.webcomic.ws/archive/comics。去重后反向输出，以原归档位置表示阅读顺序，宿主结果分页用末条章节ID作cursor，输出LANG_BYTES=it。 |
 | 正文与图像 | getPageList → get_pages/get_image_request → pages；统一布局严格校验首个漫画块data-comicid与目标话一致，仅取该块原图，避免无限滚动混入下一话；自定义布局仅img#comicimage。图片只允许公开HTTPS comicfury.com/img.comicfury.com，返回Referer/Origin。无响应头读取，不依赖String/Array差异。 |

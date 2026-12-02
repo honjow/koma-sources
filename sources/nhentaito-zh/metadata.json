@@ -27,10 +27,33 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hant": "NHentai.to 的中文漫畫圖集，作品標示作者與題材標籤，每冊圖集作為一部完整作品閱讀。",
-        "zh-Hans": "NHentai.to 的中文漫画图集，作品标示作者与题材标签，每册图集作为一部完整作品阅读。",
-        "en": "Chinese-language comic galleries from NHentai.to, with artist and subject tags. Each gallery is read as a complete book."
+        "zh-Hans": "面向成年读者的中文同人志与成人漫画图集，作者、社团和原作出处会随本子标注，译本也保留原有的画集脉络。",
+        "zh-Hant": "面向成年讀者的中文同人誌與成人漫畫圖集，作者、社團和原作出處會隨本子標註，譯本也保留原有的畫集脈絡。",
+        "en": "A Chinese-language collection of adult manga and doujinshi for adults, with creator, circle and source-series credits that help place translated books in context.",
+        "ja": "成人向け同人誌や漫画の中国語アーカイブ。作者・サークル・原作の情報が添えられ、翻訳版でも作品の背景をたどれます。",
+        "ko": "성인 독자를 위한 중국어 성인 만화와 동인지 모음입니다. 작가, 서클, 원작 정보가 함께 표시되어 번역본의 출처와 맥락도 살펴볼 수 있습니다."
       }
     }
-  }
+  },
+  "localizedDescriptions": {
+    "zh-Hans": "面向成年读者的中文同人志与成人漫画图集，作者、社团和原作出处会随本子标注，译本也保留原有的画集脉络。",
+    "zh-Hant": "面向成年讀者的中文同人誌與成人漫畫圖集，作者、社團和原作出處會隨本子標註，譯本也保留原有的畫集脈絡。",
+    "en": "A Chinese-language collection of adult manga and doujinshi for adults, with creator, circle and source-series credits that help place translated books in context.",
+    "ja": "成人向け同人誌や漫画の中国語アーカイブ。作者・サークル・原作の情報が添えられ、翻訳版でも作品の背景をたどれます。",
+    "ko": "성인 독자를 위한 중국어 성인 만화와 동인지 모음입니다. 작가, 서클, 원작 정보가 함께 표시되어 번역본의 출처와 맥락도 살펴볼 수 있습니다."
+  },
+  "presentation": {
+    "version": 1,
+    "defaultLocale": "zh-Hant",
+    "texts": {
+      "description": {
+        "zh-Hans": "面向成年读者的中文同人志与成人漫画图集，作者、社团和原作出处会随本子标注，译本也保留原有的画集脉络。",
+        "zh-Hant": "面向成年讀者的中文同人誌與成人漫畫圖集，作者、社團和原作出處會隨本子標註，譯本也保留原有的畫集脈絡。",
+        "en": "A Chinese-language collection of adult manga and doujinshi for adults, with creator, circle and source-series credits that help place translated books in context.",
+        "ja": "成人向け同人誌や漫画の中国語アーカイブ。作者・サークル・原作の情報が添えられ、翻訳版でも作品の背景をたどれます。",
+        "ko": "성인 독자를 위한 중국어 성인 만화와 동인지 모음입니다. 작가, 서클, 원작 정보가 함께 표시되어 번역본의 출처와 맥락도 살펴볼 수 있습니다."
+      }
+    }
+  },
+  "version": "0.1.12"
 }

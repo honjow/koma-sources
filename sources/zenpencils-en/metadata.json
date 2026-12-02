@@ -1,8 +1,15 @@
 {
+  "localizedDescriptions": {
+    "zh-Hans": "澳大利亚漫画家把作家与科学家留下的只言片语画成有起承转合的短故事，让勇气、好奇心与创作焦虑有了具体面孔。",
+    "zh-Hant": "澳洲漫畫家把作家與科學家留下的隻言片語畫成有起承轉合的短故事，讓勇氣、好奇心與創作焦慮有了具體面孔。",
+    "en": "An Australian cartoonist turns lines from writers and scientists into short visual stories, giving courage, curiosity and creative anxiety faces of their own.",
+    "ja": "オーストラリアの漫画家が作家や科学者の言葉を短い絵物語に。勇気や好奇心、創作の不安が、登場人物たちの姿をとって動き出す。",
+    "ko": "호주 만화가가 작가와 과학자가 남긴 한마디를 짧은 그림 이야기로 바꾼다. 용기와 호기심, 창작의 불안에 구체적인 얼굴을 입힌다."
+  },
   "id": "com.zenpencils.en.koma",
   "sourceId": "com.zenpencils.en.koma",
   "name": "Zen Pencils",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "language": "en",
   "homepage": "https://www.zenpencils.com",
   "author": "Koma source contributors",
@@ -10,7 +17,7 @@
   "contentRating": "safe",
   "minAppVersion": "1.5.5",
   "icon": "icon.png",
-  "useSearchForFilters": true,
+  "useSearchForFilters": false,
   "requestLimits": [
     {
       "group": "zenpencils-en-site",
@@ -39,11 +46,11 @@
         "ko": "Zen Pencils"
       },
       "description": {
-        "zh-Hans": "Gavin Aung Than 把作家、艺术家和科学家的话画成独立短篇，从 Helen Keller、Carl Sagan 到 Mary Shelley。官网保留了他在澳大利亚创作的原刊归档。",
-        "zh-Hant": "Gavin Aung Than 把作家、藝術家和科學家的話畫成獨立短篇，從 Helen Keller、Carl Sagan 到 Mary Shelley。官網保留了他在澳洲創作的原刊存檔。",
-        "en": "Australian cartoonist Gavin Aung Than turns quotations by writers, artists, and scientists into self-contained comics, from Helen Keller and Carl Sagan to Mary Shelley.",
-        "ja": "オーストラリアの漫画家ギャビン・アウン・タンが、ヘレン・ケラーやカール・セーガン、メアリー・シェリーらの言葉を読み切り漫画に仕立てた作品集です。",
-        "ko": "호주 만화가 개빈 아웅 탄이 헬렌 켈러, 칼 세이건, 메리 셸리 등 작가와 예술가, 과학자의 말을 한 편씩의 만화로 풀어낸 작품집입니다."
+        "zh-Hans": "澳大利亚漫画家把作家与科学家留下的只言片语画成有起承转合的短故事，让勇气、好奇心与创作焦虑有了具体面孔。",
+        "zh-Hant": "澳洲漫畫家把作家與科學家留下的隻言片語畫成有起承轉合的短故事，讓勇氣、好奇心與創作焦慮有了具體面孔。",
+        "en": "An Australian cartoonist turns lines from writers and scientists into short visual stories, giving courage, curiosity and creative anxiety faces of their own.",
+        "ja": "オーストラリアの漫画家が作家や科学者の言葉を短い絵物語に。勇気や好奇心、創作の不安が、登場人物たちの姿をとって動き出す。",
+        "ko": "호주 만화가가 작가와 과학자가 남긴 한마디를 짧은 그림 이야기로 바꾼다. 용기와 호기심, 창작의 불안에 구체적인 얼굴을 입힌다."
       }
     }
   },
@@ -248,11 +255,11 @@
         "ko": "휴재 중"
       },
       "source.description": {
-        "zh-Hans": "Gavin Aung Than 把作家、艺术家和科学家的话画成独立短篇，从 Helen Keller、Carl Sagan 到 Mary Shelley。官网保留了他在澳大利亚创作的原刊归档。",
-        "zh-Hant": "Gavin Aung Than 把作家、藝術家和科學家的話畫成獨立短篇，從 Helen Keller、Carl Sagan 到 Mary Shelley。官網保留了他在澳洲創作的原刊存檔。",
-        "en": "Australian cartoonist Gavin Aung Than turns quotations by writers, artists, and scientists into self-contained comics, from Helen Keller and Carl Sagan to Mary Shelley.",
-        "ja": "オーストラリアの漫画家ギャビン・アウン・タンが、ヘレン・ケラーやカール・セーガン、メアリー・シェリーらの言葉を読み切り漫画に仕立てた作品集です。",
-        "ko": "호주 만화가 개빈 아웅 탄이 헬렌 켈러, 칼 세이건, 메리 셸리 등 작가와 예술가, 과학자의 말을 한 편씩의 만화로 풀어낸 작품집입니다."
+        "zh-Hans": "澳大利亚漫画家把作家与科学家留下的只言片语画成有起承转合的短故事，让勇气、好奇心与创作焦虑有了具体面孔。",
+        "zh-Hant": "澳洲漫畫家把作家與科學家留下的隻言片語畫成有起承轉合的短故事，讓勇氣、好奇心與創作焦慮有了具體面孔。",
+        "en": "An Australian cartoonist turns lines from writers and scientists into short visual stories, giving courage, curiosity and creative anxiety faces of their own.",
+        "ja": "オーストラリアの漫画家が作家や科学者の言葉を短い絵物語に。勇気や好奇心、創作の不安が、登場人物たちの姿をとって動き出す。",
+        "ko": "호주 만화가가 작가와 과학자가 남긴 한마디를 짧은 그림 이야기로 바꾼다. 용기와 호기심, 창작의 불안에 구체적인 얼굴을 입힌다."
       }
     }
   },

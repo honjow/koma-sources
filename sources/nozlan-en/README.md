@@ -1,5 +1,9 @@
 # NoZLan
 
+从荷兰与比利时的漫展现场，到以单个角色为主角的摄影专题，既能回看同好聚会，也能细看服装和道具。 [原站资料](https://www.nozlan.com/cosplay)
+
+**v0.1.2 栏目与搜索。** 栏目直接进入原目录。相册类别和国家仅在关键词搜索中组合使用，沿用搜索的原有参数。
+
 Cosplay photography from the Netherlands and Belgium, including event albums from Abunai! and Dutch Comic Con and themed shoots. This source covers the team's two public archives. It excludes member profiles and privately submitted albums. Some costume photography warrants a conservative `suggestive` rating.
 
 ## Upstream comparison

@@ -1,6 +1,8 @@
 # GlobalComix 英文
 
-源 ID `com.globalcomix.en.koma`，面向出版社和独立创作者的英文漫画，包括 DC 的《Absolute Batman》。源级分级沿用 GlobalComix 中文源的 `nsfw`，正文只接受原站明确开放的免费页。
+在这个英文漫画站，美国大出版社的披风英雄和独立作者笔下的小人物相邻，一次能读到截然不同的笔触与叙事节奏。 [原站资料](https://globalcomix.com/creators/en/) [原站资料1](https://globalcomix.com/cms/7e15546b-56c5-485c-93b9-0035d8d2e1d8)
+
+源 ID 为 `com.globalcomix.en.koma`，分级沿用 GlobalComix 中文源的 `nsfw`。正文只接受原站明确开放的页面。
 
 ## 上游与宿主调用对照
 

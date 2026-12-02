@@ -1,4 +1,12 @@
 {
+  "version": "0.1.1",
+  "localizedDescriptions": {
+    "zh-Hans": "日语独立网漫既有乡下家庭的轻松日常，也有游戏角色的新冒险，原创和同人作品在各自的小站上慢慢展开。",
+    "zh-Hant": "日語獨立網漫既有鄉下家庭的輕鬆日常，也有遊戲角色的新冒險，原創和同人作品在各自的小站上慢慢展開。",
+    "en": "Japanese-language indie webcomics follow the quiet everyday life of a rural family and send video-game characters on new adventures. Originals and fan comics unfold on their own sites.",
+    "ja": "田舎の家族ののんびりした日常から、ゲームのキャラクターの新たな冒険まで。日本語のオリジナル漫画やファン漫画が、それぞれのサイトで展開します。",
+    "ko": "시골 가족의 느긋한 일상과 게임 캐릭터의 새로운 모험을 그린 일본어 인디 웹코믹입니다. 창작 만화와 팬 만화가 각자의 사이트에서 이야기를 이어갑니다."
+  },
   "icon": "icon.png",
   "localizedNames": {
     "zh-Hans": "Comic Fury（日语）",
@@ -13,11 +21,11 @@
     "defaultLocale": "en",
     "messages": {
       "source.description": {
-        "zh-Hans": "Comic Fury 上由创作者自行发布的日语网络漫画，包括《ササフラス・ロード》。部分作品附有作者逐话留下的创作附言。",
-        "zh-Hant": "Comic Fury 上由創作者自行發表的日語網路漫畫，包括《ササフラス・ロード》。部分作品附有作者逐話留下的創作附言。",
-        "en": "Japanese webcomics self-published by creators on Comic Fury, including ササフラス・ロード. Some comics include notes posted by their authors alongside the originals.",
-        "ja": "Comic Fury で作者が自ら公開する日本語のウェブ漫画を収録。『ササフラス・ロード』などの作品があり、一部には作者による各話の補足が付いています。",
-        "ko": "Comic Fury에서 창작자가 직접 공개하는 일본어 웹코믹으로, ササフラス・ロード 등의 작품을 만날 수 있습니다. 일부 작품에는 회차별 작가의 말이 있습니다."
+        "zh-Hans": "日语独立网漫既有乡下家庭的轻松日常，也有游戏角色的新冒险，原创和同人作品在各自的小站上慢慢展开。",
+        "zh-Hant": "日語獨立網漫既有鄉下家庭的輕鬆日常，也有遊戲角色的新冒險，原創和同人作品在各自的小站上慢慢展開。",
+        "en": "Japanese-language indie webcomics follow the quiet everyday life of a rural family and send video-game characters on new adventures. Originals and fan comics unfold on their own sites.",
+        "ja": "田舎の家族ののんびりした日常から、ゲームのキャラクターの新たな冒険まで。日本語のオリジナル漫画やファン漫画が、それぞれのサイトで展開します。",
+        "ko": "시골 가족의 느긋한 일상과 게임 캐릭터의 새로운 모험을 그린 일본어 인디 웹코믹입니다. 창작 만화와 팬 만화가 각자의 사이트에서 이야기를 이어갑니다."
       },
       "listing.popular": {
         "zh-Hans": "热门",
@@ -358,11 +366,11 @@
         "ko": "Comic Fury (일본어)"
       },
       "description": {
-        "zh-Hans": "Comic Fury 上由创作者自行发布的日语网络漫画，包括《ササフラス・ロード》。部分作品附有作者逐话留下的创作附言。",
-        "zh-Hant": "Comic Fury 上由創作者自行發表的日語網路漫畫，包括《ササフラス・ロード》。部分作品附有作者逐話留下的創作附言。",
-        "en": "Japanese webcomics self-published by creators on Comic Fury, including ササフラス・ロード. Some comics include notes posted by their authors alongside the originals.",
-        "ja": "Comic Fury で作者が自ら公開する日本語のウェブ漫画を収録。『ササフラス・ロード』などの作品があり、一部には作者による各話の補足が付いています。",
-        "ko": "Comic Fury에서 창작자가 직접 공개하는 일본어 웹코믹으로, ササフラス・ロード 등의 작품을 만날 수 있습니다. 일부 작품에는 회차별 작가의 말이 있습니다."
+        "zh-Hans": "日语独立网漫既有乡下家庭的轻松日常，也有游戏角色的新冒险，原创和同人作品在各自的小站上慢慢展开。",
+        "zh-Hant": "日語獨立網漫既有鄉下家庭的輕鬆日常，也有遊戲角色的新冒險，原創和同人作品在各自的小站上慢慢展開。",
+        "en": "Japanese-language indie webcomics follow the quiet everyday life of a rural family and send video-game characters on new adventures. Originals and fan comics unfold on their own sites.",
+        "ja": "田舎の家族ののんびりした日常から、ゲームのキャラクターの新たな冒険まで。日本語のオリジナル漫画やファン漫画が、それぞれのサイトで展開します。",
+        "ko": "시골 가족의 느긋한 일상과 게임 캐릭터의 새로운 모험을 그린 일본어 인디 웹코믹입니다. 창작 만화와 팬 만화가 각자의 사이트에서 이야기를 이어갑니다."
       }
     }
   }

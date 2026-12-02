@@ -1,4 +1,26 @@
 {
+  "presentation": {
+    "version": 1,
+    "defaultLocale": "en",
+    "texts": {
+      "description": {
+        "zh-Hans": "扎克·韦纳史密斯把物理悖论、哲学辩题和日常窘境画成出人意料的短漫，有时连原站红按钮里的加演也另藏一个包袱。",
+        "zh-Hant": "查克·韋納史密斯把物理悖論、哲學辯題和日常窘境畫成出人意料的短漫，有時連原站紅按鈕裡的加演也另藏一個包袱。",
+        "en": "Zach Weinersmith turns physics, philosophy and everyday awkwardness into absurd strips, sometimes topped off with a red-button gag on his site.",
+        "ja": "ザック・ワイナースミスが物理のパラドックスや哲学論争、日常の気まずさを短編ギャグに。公式サイトの赤いボタンにオチの続きが隠れることも。",
+        "ko": "잭 와이너스미스가 물리학의 역설과 철학 논쟁, 일상의 난처함을 엉뚱한 만화로 그린다. 원본 사이트의 빨간 버튼에 추가 농담이 숨어 있기도 하다."
+      }
+    }
+  },
+  "localizedDescriptions": {
+    "zh-Hans": "扎克·韦纳史密斯把物理悖论、哲学辩题和日常窘境画成出人意料的短漫，有时连原站红按钮里的加演也另藏一个包袱。",
+    "zh-Hant": "查克·韋納史密斯把物理悖論、哲學辯題和日常窘境畫成出人意料的短漫，有時連原站紅按鈕裡的加演也另藏一個包袱。",
+    "en": "Zach Weinersmith turns physics, philosophy and everyday awkwardness into absurd strips, sometimes topped off with a red-button gag on his site.",
+    "ja": "ザック・ワイナースミスが物理のパラドックスや哲学論争、日常の気まずさを短編ギャグに。公式サイトの赤いボタンにオチの続きが隠れることも。",
+    "ko": "잭 와이너스미스가 물리학의 역설과 철학 논쟁, 일상의 난처함을 엉뚱한 만화로 그린다. 원본 사이트의 빨간 버튼에 추가 농담이 숨어 있기도 하다."
+  },
+  "useSearchForFilters": false,
+  "version": "0.1.1",
   "icon": "icon.png",
   "localizedNames": {
     "zh-Hans": "SMBC",
@@ -13,11 +35,11 @@
     "defaultLocale": "en",
     "messages": {
       "source.description": {
-        "zh-Hans": "扎克·韦纳史密斯创作的英文网漫，常用短篇把科学、哲学和日常生活变成笑话。有些漫画另有红按钮彩蛋。",
-        "zh-Hant": "札克·韋納史密斯創作的英文網路漫畫，常用短篇把科學、哲學與日常生活變成笑話。有些漫畫另有紅按鈕彩蛋。",
-        "en": "Zach Weinersmith’s English comic turns science, philosophy and daily life into jokes. Some strips have an extra panel behind a red button.",
-        "ja": "ザック・ワイナースミスが科学や哲学、日常を笑いに変える英語の短編漫画です。一部の回には赤いボタンで読めるおまけがあります。",
-        "ko": "잭 와이너스미스가 과학과 철학, 일상을 농담으로 풀어낸 영어 만화입니다. 일부 회차에는 빨간 버튼으로 보는 보너스 컷이 있습니다."
+        "zh-Hans": "扎克·韦纳史密斯把物理悖论、哲学辩题和日常窘境画成出人意料的短漫，有时连原站红按钮里的加演也另藏一个包袱。",
+        "zh-Hant": "查克·韋納史密斯把物理悖論、哲學辯題和日常窘境畫成出人意料的短漫，有時連原站紅按鈕裡的加演也另藏一個包袱。",
+        "en": "Zach Weinersmith turns physics, philosophy and everyday awkwardness into absurd strips, sometimes topped off with a red-button gag on his site.",
+        "ja": "ザック・ワイナースミスが物理のパラドックスや哲学論争、日常の気まずさを短編ギャグに。公式サイトの赤いボタンにオチの続きが隠れることも。",
+        "ko": "잭 와이너스미스가 물리학의 역설과 철학 논쟁, 일상의 난처함을 엉뚱한 만화로 그린다. 원본 사이트의 빨간 버튼에 추가 농담이 숨어 있기도 하다."
       },
       "listing.popular": {
         "zh-Hans": "SMBC 漫画",

@@ -1,6 +1,8 @@
 # Journey Upstream
 
-Minna Sundberg 画的一群动物的彩色旅途，借它们的相遇和抉择讨论基督教信仰。作者建议青少年及以上阅读。书源读取作者官网已公开的连载批次。 [作者与分级](https://www.journeyupstreamcomic.com/) [Hummingfluff Studio](https://www.hummingfluff.com/)
+明娜松德贝里的彩色冒险，让一群脾气各异的动物结伴远行。旅途中的相遇与抉择，把基督教信仰里的难题变成故事。 [原站资料](https://www.journeyupstreamcomic.com/)
+
+作者建议青少年及以上阅读。
 
 ## 移植前的源码对照
 

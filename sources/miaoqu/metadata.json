@@ -21,10 +21,33 @@
     "defaultLocale": "zh-Hans",
     "messages": {
       "source.description": {
-        "zh-Hans": "喵趣漫画公开站，收录中文连载与完结漫画，按状态与题材分类浏览，无需登录。",
-        "zh-Hant": "喵趣漫畫公開站，收錄中文連載與完結漫畫，按狀態與題材分類瀏覽，無需登入。",
-        "en": "Public Miaoqu site carrying ongoing and completed Chinese comics by status and tag; no login required."
+        "zh-Hans": "把国产仙侠、韩国条漫和日本连载放在一起追，中文更新卡会写到具体季与话，长篇主线、番外和特别篇也容易分辨。",
+        "zh-Hant": "把國產仙俠、韓國條漫和日本連載放在一起追，中文更新卡會寫到具體季與話，長篇主線、番外和特別篇也容易分辨。",
+        "en": "Follow Chinese cultivation comics, Korean webtoons and Japanese serials together in Chinese. Update cards name the season and episode, making side stories and specials easy to spot.",
+        "ja": "中国の仙侠漫画、韓国の縦読み漫画、日本の連載を中国語で追えます。更新カードにシーズンや話数が出るため、本編と番外編・特別編を見分けやすいです。",
+        "ko": "중국 선협 만화, 한국 웹툰, 일본 연재 만화를 중국어로 함께 읽을 수 있습니다. 업데이트 카드에 시즌과 회차가 표시되어 본편과 외전, 특별편을 구분하기 쉽습니다."
       }
     }
-  }
+  },
+  "localizedDescriptions": {
+    "zh-Hans": "把国产仙侠、韩国条漫和日本连载放在一起追，中文更新卡会写到具体季与话，长篇主线、番外和特别篇也容易分辨。",
+    "zh-Hant": "把國產仙俠、韓國條漫和日本連載放在一起追，中文更新卡會寫到具體季與話，長篇主線、番外和特別篇也容易分辨。",
+    "en": "Follow Chinese cultivation comics, Korean webtoons and Japanese serials together in Chinese. Update cards name the season and episode, making side stories and specials easy to spot.",
+    "ja": "中国の仙侠漫画、韓国の縦読み漫画、日本の連載を中国語で追えます。更新カードにシーズンや話数が出るため、本編と番外編・特別編を見分けやすいです。",
+    "ko": "중국 선협 만화, 한국 웹툰, 일본 연재 만화를 중국어로 함께 읽을 수 있습니다. 업데이트 카드에 시즌과 회차가 표시되어 본편과 외전, 특별편을 구분하기 쉽습니다."
+  },
+  "presentation": {
+    "version": 1,
+    "defaultLocale": "zh-Hans",
+    "texts": {
+      "description": {
+        "zh-Hans": "把国产仙侠、韩国条漫和日本连载放在一起追，中文更新卡会写到具体季与话，长篇主线、番外和特别篇也容易分辨。",
+        "zh-Hant": "把國產仙俠、韓國條漫和日本連載放在一起追，中文更新卡會寫到具體季與話，長篇主線、番外和特別篇也容易分辨。",
+        "en": "Follow Chinese cultivation comics, Korean webtoons and Japanese serials together in Chinese. Update cards name the season and episode, making side stories and specials easy to spot.",
+        "ja": "中国の仙侠漫画、韓国の縦読み漫画、日本の連載を中国語で追えます。更新カードにシーズンや話数が出るため、本編と番外編・特別編を見分けやすいです。",
+        "ko": "중국 선협 만화, 한국 웹툰, 일본 연재 만화를 중국어로 함께 읽을 수 있습니다. 업데이트 카드에 시즌과 회차가 표시되어 본편과 외전, 특별편을 구분하기 쉽습니다."
+      }
+    }
+  },
+  "version": "0.1.11"
 }

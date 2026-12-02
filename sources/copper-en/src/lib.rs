@@ -6,9 +6,9 @@ const LANG_BYTES: &[u8] = b"en";
 const BASE: &str = "https://www.boltcityproductions.com";
 const CLIENT: &str = "Koma-Source-copper-en/0.1.0";
 const HAS_SETTINGS: bool = true;
-const HAS_FILTERS: bool = true;
+const HAS_FILTERS: bool = false;
 const ORDER_KEY: &str = "chapterOrder_cp";
-const DESCRIPTION: &str = "Kazu Kibuishi’s color strips follow a boy named Copper and his talking dog Fred on adventures through strange cities and landscapes.";
+const DESCRIPTION: &str = "Kazu Kibuishi’s color comic follows quiet Copper and his nervous talking dog Fred. Everyday moments turn into daydreams of jetpacks and journeys through strange landscapes.";
 const METADATA: &[u8] = include_bytes!("../metadata.json");
 const SOURCE_INFO: SourceInfo = SourceInfo {
     id: ID,

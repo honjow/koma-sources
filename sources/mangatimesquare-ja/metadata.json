@@ -132,11 +132,11 @@
         "ko": "망가 타임 스퀘어"
       },
       "source.description": {
-        "zh-Hans": "芳文社官方漫画站，汇集《まんがタイム》《まんがホーム》《まんがタイムオリジナル》三刊连载，并设 Extra 栏目。可阅读《夜の缶詰》等作品在原站免费公开的章节。",
-        "zh-Hant": "芳文社官方漫畫站，匯集《まんがタイム》《まんがホーム》《まんがタイムオリジナル》三刊連載，並設 Extra 欄目。可閱讀《夜の缶詰》等作品在原站免費公開的章節。",
-        "en": "Houbunsha’s official site brings together serials from Manga Time, Manga Home and Manga Time Original, plus an Extra section. Read chapters of titles such as 夜の缶詰 while they are available free on the site.",
-        "ja": "芳文社の公式マンガサイト。まんがタイム・まんがホーム・まんがタイムオリジナルの連載とExtraを掲載。『夜の缶詰』など、原サイトで無料公開中の話を読めます。",
-        "ko": "호분샤의 공식 만화 사이트로, 망가 타임·망가 홈·망가 타임 오리지널의 연재작과 Extra 코너를 모았습니다. 《夜の缶詰》 등 원래 사이트에서 무료로 공개한 회차를 읽을 수 있습니다."
+        "zh-Hans": "芳文社把三本漫画时间系杂志的连载搬到网上，从合住日常里的小误会，到在废土上把夜色当食物的奇想。",
+        "zh-Hant": "芳文社把三本漫畫時間系雜誌的連載搬到網上，從合住日常裡的小誤會，到在廢土上把夜色當食物的奇想。",
+        "en": "Houbunsha brings serials from three Manga Time magazines online, from small misunderstandings between housemates to a wasteland fantasy where night itself is food.",
+        "ja": "芳文社のまんがタイム系3誌の連載が集う公式サイト。同居生活の小さなすれ違いから、荒廃した地球で夜を食べる奇想まで楽しめます。",
+        "ko": "호분샤의 망가타임 계열 잡지 세 곳의 연재작이 모입니다. 동거 중 생긴 작은 오해부터 황폐한 지구에서 밤을 먹는 기발한 이야기까지 만날 수 있습니다."
       },
       "collection.all": {
         "zh-Hans": "全部作品",
@@ -204,11 +204,11 @@
         "ko": "망가 타임 스퀘어"
       },
       "description": {
-        "zh-Hans": "芳文社官方漫画站，汇集《まんがタイム》《まんがホーム》《まんがタイムオリジナル》三刊连载，并设 Extra 栏目。可阅读《夜の缶詰》等作品在原站免费公开的章节。",
-        "zh-Hant": "芳文社官方漫畫站，匯集《まんがタイム》《まんがホーム》《まんがタイムオリジナル》三刊連載，並設 Extra 欄目。可閱讀《夜の缶詰》等作品在原站免費公開的章節。",
-        "en": "Houbunsha’s official site brings together serials from Manga Time, Manga Home and Manga Time Original, plus an Extra section. Read chapters of titles such as 夜の缶詰 while they are available free on the site.",
-        "ja": "芳文社の公式マンガサイト。まんがタイム・まんがホーム・まんがタイムオリジナルの連載とExtraを掲載。『夜の缶詰』など、原サイトで無料公開中の話を読めます。",
-        "ko": "호분샤의 공식 만화 사이트로, 망가 타임·망가 홈·망가 타임 오리지널의 연재작과 Extra 코너를 모았습니다. 《夜の缶詰》 등 원래 사이트에서 무료로 공개한 회차를 읽을 수 있습니다."
+        "zh-Hans": "芳文社把三本漫画时间系杂志的连载搬到网上，从合住日常里的小误会，到在废土上把夜色当食物的奇想。",
+        "zh-Hant": "芳文社把三本漫畫時間系雜誌的連載搬到網上，從合住日常裡的小誤會，到在廢土上把夜色當食物的奇想。",
+        "en": "Houbunsha brings serials from three Manga Time magazines online, from small misunderstandings between housemates to a wasteland fantasy where night itself is food.",
+        "ja": "芳文社のまんがタイム系3誌の連載が集う公式サイト。同居生活の小さなすれ違いから、荒廃した地球で夜を食べる奇想まで楽しめます。",
+        "ko": "호분샤의 망가타임 계열 잡지 세 곳의 연재작이 모입니다. 동거 중 생긴 작은 오해부터 황폐한 지구에서 밤을 먹는 기발한 이야기까지 만날 수 있습니다."
       },
       "author": {
         "zh-Hans": "Koma 书源贡献者",
@@ -234,5 +234,13 @@
         "targetIdSegment": 3
       }
     }
-  }
+  },
+  "localizedDescriptions": {
+    "zh-Hans": "芳文社把三本漫画时间系杂志的连载搬到网上，从合住日常里的小误会，到在废土上把夜色当食物的奇想。",
+    "zh-Hant": "芳文社把三本漫畫時間系雜誌的連載搬到網上，從合住日常裡的小誤會，到在廢土上把夜色當食物的奇想。",
+    "en": "Houbunsha brings serials from three Manga Time magazines online, from small misunderstandings between housemates to a wasteland fantasy where night itself is food.",
+    "ja": "芳文社のまんがタイム系3誌の連載が集う公式サイト。同居生活の小さなすれ違いから、荒廃した地球で夜を食べる奇想まで楽しめます。",
+    "ko": "호분샤의 망가타임 계열 잡지 세 곳의 연재작이 모입니다. 동거 중 생긴 작은 오해부터 황폐한 지구에서 밤을 먹는 기발한 이야기까지 만날 수 있습니다."
+  },
+  "version": "0.1.1"
 }

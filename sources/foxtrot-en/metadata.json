@@ -2,7 +2,7 @@
   "id": "com.foxtrot.en.koma",
   "sourceId": "com.foxtrot.en.koma",
   "name": "FoxTrot",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "language": "en",
   "homepage": "https://foxtrot.com",
   "nsfw": false,
@@ -27,11 +27,11 @@
         "ko": "FoxTrot"
       },
       "description": {
-        "zh-Hans": "Bill Amend 的《FoxTrot》以 Fox 一家的生活、校园和科技趣事为主题。本源收录作者官网免费公开的周日彩图及早期归档，每条为独立短篇，不包含新闻和书籍促销。",
-        "zh-Hant": "Bill Amend 的《FoxTrot》以 Fox 一家的生活、校園和科技趣事為主題。本源收錄作者官網免費公開的週日彩圖與早期典藏，每則為獨立短篇，不包含新聞和書籍促銷。",
-        "en": "Bill Amend’s FoxTrot follows the Fox family through everyday life, school and geeky mischief. This edition contains the creator site’s free Sunday strips and early archival comics, one self-contained strip per entry; news and book promotions are excluded.",
-        "ja": "Bill Amendの『FoxTrot』は、Fox一家の日常や学校、テクノロジーをめぐるドタバタを描く漫画。作者の公式サイトで無料公開された日曜版カラー漫画と初期作品を、1本ずつ収録。ニュースや書籍の宣伝は含みません。",
-        "ko": "Bill Amend의 『FoxTrot』는 Fox 가족의 일상과 학교생활, 기술을 둘러싼 소동을 그립니다. 작가 공식 사이트의 무료 일요 컬러 만화와 초기 아카이브를 한 편씩 제공하며, 뉴스와 도서 광고는 제외합니다."
+        "zh-Hans": "比尔阿门德画的是一个总被小儿子带偏的郊区家庭。游戏、科学实验和兄妹斗嘴，让普通周末也像一场失控的极客派对。",
+        "zh-Hant": "比爾阿門德畫的是一個總被小兒子帶偏的郊區家庭。電玩、科學實驗和兄妹鬥嘴，讓普通週末也像一場失控的極客派對。",
+        "en": "In Bill Amend’s suburban family strip, the youngest Fox can derail any weekend. Video games, science experiments and sibling sniping make a party out of nerdy chaos.",
+        "ja": "ビル・アメンドが描く郊外の一家は、末っ子に振り回されがち。ゲームに科学実験、きょうだいの口げんかと、週末はいつもオタク騒ぎです。",
+        "ko": "빌 아멘드가 그리는 교외의 가족은 막내 때문에 늘 한바탕 소동을 겪습니다. 게임과 과학 실험, 형제자매의 말다툼이 평범한 주말을 뒤집어 놓습니다."
       }
     }
   },
@@ -250,11 +250,11 @@
         "ko": "FoxTrot"
       },
       "source.description": {
-        "zh-Hans": "Bill Amend 的《FoxTrot》以 Fox 一家的生活、校园和科技趣事为主题。本源收录作者官网免费公开的周日彩图及早期归档，每条为独立短篇，不包含新闻和书籍促销。",
-        "zh-Hant": "Bill Amend 的《FoxTrot》以 Fox 一家的生活、校園和科技趣事為主題。本源收錄作者官網免費公開的週日彩圖與早期典藏，每則為獨立短篇，不包含新聞和書籍促銷。",
-        "en": "Bill Amend’s FoxTrot follows the Fox family through everyday life, school and geeky mischief. This edition contains the creator site’s free Sunday strips and early archival comics, one self-contained strip per entry; news and book promotions are excluded.",
-        "ja": "Bill Amendの『FoxTrot』は、Fox一家の日常や学校、テクノロジーをめぐるドタバタを描く漫画。作者の公式サイトで無料公開された日曜版カラー漫画と初期作品を、1本ずつ収録。ニュースや書籍の宣伝は含みません。",
-        "ko": "Bill Amend의 『FoxTrot』는 Fox 가족의 일상과 학교생활, 기술을 둘러싼 소동을 그립니다. 작가 공식 사이트의 무료 일요 컬러 만화와 초기 아카이브를 한 편씩 제공하며, 뉴스와 도서 광고는 제외합니다."
+        "zh-Hans": "比尔阿门德画的是一个总被小儿子带偏的郊区家庭。游戏、科学实验和兄妹斗嘴，让普通周末也像一场失控的极客派对。",
+        "zh-Hant": "比爾阿門德畫的是一個總被小兒子帶偏的郊區家庭。電玩、科學實驗和兄妹鬥嘴，讓普通週末也像一場失控的極客派對。",
+        "en": "In Bill Amend’s suburban family strip, the youngest Fox can derail any weekend. Video games, science experiments and sibling sniping make a party out of nerdy chaos.",
+        "ja": "ビル・アメンドが描く郊外の一家は、末っ子に振り回されがち。ゲームに科学実験、きょうだいの口げんかと、週末はいつもオタク騒ぎです。",
+        "ko": "빌 아멘드가 그리는 교외의 가족은 막내 때문에 늘 한바탕 소동을 겪습니다. 게임과 과학 실험, 형제자매의 말다툼이 평범한 주말을 뒤집어 놓습니다."
       },
       "sort.site": {
         "zh-Hans": "官网顺序",
@@ -317,7 +317,7 @@
       "periodMs": 500
     }
   ],
-  "useSearchForFilters": true,
+  "useSearchForFilters": false,
   "assetProvenance": {
     "icon": {
       "sourceUrl": "https://foxtrot.com/wp-content/uploads/2020/05/cropped-favicon-quincy-1-192x192.png",
@@ -334,5 +334,12 @@
       "outputSha256": "8e4fc74ae2c58c10767c6946e2db7afbdd9920f538974ef04f8b9a0e63f17ed2",
       "processing": "官方原生192×192像素无损转存RGBA；不放大、不裁图、不重绘，不添加圆角、阴影或底板。保留原件透明背景与Quincy标识。"
     }
+  },
+  "localizedDescriptions": {
+    "zh-Hans": "比尔阿门德画的是一个总被小儿子带偏的郊区家庭。游戏、科学实验和兄妹斗嘴，让普通周末也像一场失控的极客派对。",
+    "zh-Hant": "比爾阿門德畫的是一個總被小兒子帶偏的郊區家庭。電玩、科學實驗和兄妹鬥嘴，讓普通週末也像一場失控的極客派對。",
+    "en": "In Bill Amend’s suburban family strip, the youngest Fox can derail any weekend. Video games, science experiments and sibling sniping make a party out of nerdy chaos.",
+    "ja": "ビル・アメンドが描く郊外の一家は、末っ子に振り回されがち。ゲームに科学実験、きょうだいの口げんかと、週末はいつもオタク騒ぎです。",
+    "ko": "빌 아멘드가 그리는 교외의 가족은 막내 때문에 늘 한바탕 소동을 겪습니다. 게임과 과학 실험, 형제자매의 말다툼이 평범한 주말을 뒤집어 놓습니다."
   }
 }

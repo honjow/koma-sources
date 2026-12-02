@@ -6,8 +6,7 @@ const LANG_BYTES: &[u8] = b"ja";
 const BASE: &str = "https://www.wws-channel.com";
 const CLIENT: &str = "Koma-Source-wwschannel-ja/0.1.0";
 const HAS_FILTERS: bool = true;
-const DESCRIPTION: &str =
-    "Public Japanese entertainment, fashion, cosplay and event photography from WWS Channel.";
+const DESCRIPTION: &str = "Japanese entertainment photography goes from fashion runways to idol stages and cosplay events, catching costume details and expressions under the lights.";
 const RATING: &str = "suggestive";
 const METADATA: &[u8] = include_bytes!("../metadata.json");
 const SOURCE_INFO: SourceInfo = SourceInfo {

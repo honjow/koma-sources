@@ -8,7 +8,7 @@ const CLIENT: &str = "Koma-Source-thepropertyofhate-en/0.1.0";
 const HAS_SETTINGS: bool = true;
 const HAS_FILTERS: bool = true;
 const ORDER_KEY: &str = "chapterOrder_tpoh";
-const DESCRIPTION: &str = "Sarah Jolley’s fantasy comic follows a girl named Hero and a television-headed monster called RGB through a world shaped by feelings and ideas. This source collects the original English story.";
+const DESCRIPTION: &str = "A TV-headed stranger invites a girl to be a hero in a world made of ideas and feelings, where vivid colors and talking metaphors turn the quest into a fable.";
 const METADATA: &[u8] = include_bytes!("../metadata.json");
 const SOURCE_INFO: SourceInfo = SourceInfo {
     id: ID,

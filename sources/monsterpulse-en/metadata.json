@@ -2,7 +2,7 @@
   "id": "com.monsterpulse.en.koma",
   "sourceId": "com.monsterpulse.en.koma",
   "name": "Monster Pulse",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "language": "en",
   "homepage": "https://www.monster-pulse.com/comic/archive",
   "author": "Koma source contributors",
@@ -10,7 +10,7 @@
   "contentRating": "safe",
   "minAppVersion": "1.5.5",
   "icon": "icon.png",
-  "useSearchForFilters": true,
+  "useSearchForFilters": false,
   "requestLimits": [
     {
       "group": "monsterpulse-en-site",
@@ -39,11 +39,11 @@
         "ko": "Monster Pulse"
       },
       "description": {
-        "zh-Hans": "Magnolia Porter Siddell 的奇幻冒险。Bina 和朋友的身体器官变成了怪物。他们必须在保护伙伴与追查实验真相之间作出选择。收录官网完结正篇。",
-        "zh-Hant": "Magnolia Porter Siddell 的奇幻冒險。Bina 和朋友的身體器官化為怪物。他們一面保護夥伴，一面追查實驗的真相。收錄官網完結正篇。",
-        "en": "Magnolia Porter Siddell’s fantasy adventure follows Bina and her friends after parts of their bodies turn into monsters. Read the finished main story from the creator’s site.",
-        "ja": "マグノリア・ポーター・シデルのファンタジー冒険漫画。ビーナたちの体の一部が怪物になり、仲間を守りながら実験の真相を追うことに。公式サイトの完結した本編を収録。",
-        "ko": "매그놀리아 포터 시델의 판타지 모험 만화. 비나와 친구들의 몸 일부가 괴물로 변합니다. 친구를 지키며 실험의 진실을 추적하는 완결 본편을 담았습니다."
+        "zh-Hans": "当心脏、眼睛等身体部位化成有超能力的伙伴，几个孩子一边躲避追捕，一边学着面对自己身体与友情的变化。",
+        "zh-Hant": "當心臟、眼睛等身體部位化成有超能力的夥伴，幾個孩子一邊躲避追捕，一邊學著面對自己身體與友情的變化。",
+        "en": "When hearts, eyes and other body parts turn into superpowered companions, a group of kids on the run must learn to live with changes in their bodies and friendships.",
+        "ja": "心臓や目など体の一部が超能力を持つ相棒に。追っ手から逃げる子どもたちは、自分の体と友情の変化に向き合っていきます。",
+        "ko": "심장과 눈 같은 신체 일부가 초능력을 지닌 동료로 변합니다. 쫓기는 아이들은 달라진 몸과 우정을 받아들이는 법을 배웁니다."
       }
     }
   },
@@ -241,11 +241,11 @@
         "ko": "최신순"
       },
       "source.description": {
-        "zh-Hans": "Magnolia Porter Siddell 的奇幻冒险。Bina 和朋友的身体器官变成了怪物。他们必须在保护伙伴与追查实验真相之间作出选择。收录官网完结正篇。",
-        "zh-Hant": "Magnolia Porter Siddell 的奇幻冒險。Bina 和朋友的身體器官化為怪物。他們一面保護夥伴，一面追查實驗的真相。收錄官網完結正篇。",
-        "en": "Magnolia Porter Siddell’s fantasy adventure follows Bina and her friends after parts of their bodies turn into monsters. Read the finished main story from the creator’s site.",
-        "ja": "マグノリア・ポーター・シデルのファンタジー冒険漫画。ビーナたちの体の一部が怪物になり、仲間を守りながら実験の真相を追うことに。公式サイトの完結した本編を収録。",
-        "ko": "매그놀리아 포터 시델의 판타지 모험 만화. 비나와 친구들의 몸 일부가 괴물로 변합니다. 친구를 지키며 실험의 진실을 추적하는 완결 본편을 담았습니다."
+        "zh-Hans": "当心脏、眼睛等身体部位化成有超能力的伙伴，几个孩子一边躲避追捕，一边学着面对自己身体与友情的变化。",
+        "zh-Hant": "當心臟、眼睛等身體部位化成有超能力的夥伴，幾個孩子一邊躲避追捕，一邊學著面對自己身體與友情的變化。",
+        "en": "When hearts, eyes and other body parts turn into superpowered companions, a group of kids on the run must learn to live with changes in their bodies and friendships.",
+        "ja": "心臓や目など体の一部が超能力を持つ相棒に。追っ手から逃げる子どもたちは、自分の体と友情の変化に向き合っていきます。",
+        "ko": "심장과 눈 같은 신체 일부가 초능력을 지닌 동료로 변합니다. 쫓기는 아이들은 달라진 몸과 우정을 받아들이는 법을 배웁니다."
       },
       "status.unknown": {
         "zh-Hans": "未标明",
@@ -271,5 +271,12 @@
       "outputSha256": "008f602a766c463a9feddef8fcf8200857bb7cf3c1f0e2cb7befd3d90c83c761",
       "processing": "从官网样式表指定的页头提取蓝色 Monster Pulse 标牌。沿标牌原白边分离相邻角色与页头底色，保留原色与轮廓，居中置入 204×204 透明方图。"
     }
+  },
+  "localizedDescriptions": {
+    "zh-Hans": "当心脏、眼睛等身体部位化成有超能力的伙伴，几个孩子一边躲避追捕，一边学着面对自己身体与友情的变化。",
+    "zh-Hant": "當心臟、眼睛等身體部位化成有超能力的夥伴，幾個孩子一邊躲避追捕，一邊學著面對自己身體與友情的變化。",
+    "en": "When hearts, eyes and other body parts turn into superpowered companions, a group of kids on the run must learn to live with changes in their bodies and friendships.",
+    "ja": "心臓や目など体の一部が超能力を持つ相棒に。追っ手から逃げる子どもたちは、自分の体と友情の変化に向き合っていきます。",
+    "ko": "심장과 눈 같은 신체 일부가 초능력을 지닌 동료로 변합니다. 쫓기는 아이들은 달라진 몸과 우정을 받아들이는 법을 배웁니다."
   }
 }

@@ -4,7 +4,7 @@
   "homepage": "https://www.girlsnews.tv/",
   "language": "ja",
   "author": "Koma source contributors",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "minAppVersion": "1.5.5",
   "icon": "icon.png",
   "nsfw": false,
@@ -221,11 +221,31 @@
         "ko": "GirlsNews"
       },
       "source.description": {
-        "zh-Hans": "GirlsNews 的日本偶像、女演员、写真与声优公开报道图集。",
-        "zh-Hant": "GirlsNews 的日本偶像、女演員、寫真與聲優公開報導圖集。",
-        "en": "Public Japanese idol, actress, gravure and voice actor photo features from GirlsNews.",
-        "ja": "GirlsNews によるアイドル・女優・グラビア・声優の公開写真記事。",
-        "ko": "GirlsNews의 일본 아이돌, 배우, 그라비아, 성우 공개 사진 기사."
+        "zh-Hans": "从秋叶原小剧场的偶像演出到声优写真拍摄，照片留住新团体初次登台的紧张，也让人看到唱跳之外的个人表达。",
+        "zh-Hant": "從秋葉原小劇場的偶像演出到聲優寫真拍攝，照片留住新團體初次登臺的緊張，也讓人看到唱跳之外的個人表達。",
+        "en": "From small idol shows in Akihabara to voice actors’ photobook shoots, GirlsNews catches the nerves of a group’s first performance and the personalities beyond the choreography.",
+        "ja": "秋葉原の小劇場でのアイドルライブから声優の写真集撮影まで。初ステージの緊張も、歌やダンスとは違う素顔も写真に残します。",
+        "ko": "아키하바라 소극장의 아이돌 공연부터 성우 화보 촬영까지, 첫 무대의 긴장감과 노래와 춤 뒤에 숨은 개성을 사진으로 전합니다."
+      }
+    }
+  },
+  "localizedDescriptions": {
+    "zh-Hans": "从秋叶原小剧场的偶像演出到声优写真拍摄，照片留住新团体初次登台的紧张，也让人看到唱跳之外的个人表达。",
+    "zh-Hant": "從秋葉原小劇場的偶像演出到聲優寫真拍攝，照片留住新團體初次登臺的緊張，也讓人看到唱跳之外的個人表達。",
+    "en": "From small idol shows in Akihabara to voice actors’ photobook shoots, GirlsNews catches the nerves of a group’s first performance and the personalities beyond the choreography.",
+    "ja": "秋葉原の小劇場でのアイドルライブから声優の写真集撮影まで。初ステージの緊張も、歌やダンスとは違う素顔も写真に残します。",
+    "ko": "아키하바라 소극장의 아이돌 공연부터 성우 화보 촬영까지, 첫 무대의 긴장감과 노래와 춤 뒤에 숨은 개성을 사진으로 전합니다."
+  },
+  "presentation": {
+    "version": 1,
+    "defaultLocale": "en",
+    "texts": {
+      "description": {
+        "zh-Hans": "从秋叶原小剧场的偶像演出到声优写真拍摄，照片留住新团体初次登台的紧张，也让人看到唱跳之外的个人表达。",
+        "zh-Hant": "從秋葉原小劇場的偶像演出到聲優寫真拍攝，照片留住新團體初次登臺的緊張，也讓人看到唱跳之外的個人表達。",
+        "en": "From small idol shows in Akihabara to voice actors’ photobook shoots, GirlsNews catches the nerves of a group’s first performance and the personalities beyond the choreography.",
+        "ja": "秋葉原の小劇場でのアイドルライブから声優の写真集撮影まで。初ステージの緊張も、歌やダンスとは違う素顔も写真に残します。",
+        "ko": "아키하바라 소극장의 아이돌 공연부터 성우 화보 촬영까지, 첫 무대의 긴장감과 노래와 춤 뒤에 숨은 개성을 사진으로 전합니다."
       }
     }
   }

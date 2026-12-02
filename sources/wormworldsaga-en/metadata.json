@@ -1,8 +1,15 @@
 {
+  "localizedDescriptions": {
+    "zh-Hans": "男孩穿过祖母阁楼的一幅画，跌进林木与奇兽交织的世界。细密的数字绘画向下无缝铺开，像卷轴一样带人走进异界。",
+    "zh-Hant": "男孩穿過祖母閣樓的一幅畫，跌進林木與奇獸交織的世界。細密的數位繪畫向下無縫鋪開，像卷軸一樣帶人走進異界。",
+    "en": "A boy steps through a painting in his grandmother's attic into a world of forests and strange creatures. Detailed digital art unrolls in one continuous scroll.",
+    "ja": "少年が祖母の屋根裏の絵を抜け、森と不思議な生き物の世界に迷い込む。精緻なデジタル絵が切れ目のない縦の巻物となって広がる。",
+    "ko": "소년이 할머니의 다락방에 걸린 그림을 통과해 숲과 기이한 생물의 세계에 들어선다. 세밀한 디지털 그림이 끊김 없는 세로 두루마리로 펼쳐진다."
+  },
   "id": "com.wormworldsaga.en.koma",
   "sourceId": "com.wormworldsaga.en.koma",
   "name": "The Wormworld Saga",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "language": "en",
   "homepage": "https://www.wormworldsaga.com",
   "author": "Koma source contributors",
@@ -10,7 +17,7 @@
   "contentRating": "safe",
   "minAppVersion": "1.5.5",
   "icon": "icon.png",
-  "useSearchForFilters": true,
+  "useSearchForFilters": false,
   "requestLimits": [
     {
       "group": "wormworldsaga-en-site",
@@ -39,11 +46,11 @@
         "ko": "The Wormworld Saga"
       },
       "description": {
-        "zh-Hans": "Daniel Lieske 的彩色奇幻漫画。男孩 Jonas 穿过祖母阁楼上的画，走进奇异世界。收录官网英文正篇与周年特辑。",
-        "zh-Hant": "Daniel Lieske 的全彩奇幻漫畫。男孩 Jonas 穿過祖母閣樓上的畫，走進奇異世界。收錄官網英文正篇與週年特輯。",
-        "en": "Daniel Lieske’s fantasy follows Jonas through a painting in his grandmother’s attic into another world. The official English chapters and anniversary specials are free to read.",
-        "ja": "ダニエル・リースケのカラー長編ファンタジー。少年ヨナスは祖母の屋根裏にある絵を通り抜け、異世界へ。公式サイトの英語版本編と記念特別編を収録。",
-        "ko": "다니엘 리스케의 컬러 판타지 만화. 소년 요나스는 할머니 댁 다락방에 걸린 그림을 통해 다른 세계로 들어갑니다. 공식 영어 본편과 기념 특별편을 읽을 수 있습니다."
+        "zh-Hans": "男孩穿过祖母阁楼的一幅画，跌进林木与奇兽交织的世界。细密的数字绘画向下无缝铺开，像卷轴一样带人走进异界。",
+        "zh-Hant": "男孩穿過祖母閣樓的一幅畫，跌進林木與奇獸交織的世界。細密的數位繪畫向下無縫鋪開，像卷軸一樣帶人走進異界。",
+        "en": "A boy steps through a painting in his grandmother's attic into a world of forests and strange creatures. Detailed digital art unrolls in one continuous scroll.",
+        "ja": "少年が祖母の屋根裏の絵を抜け、森と不思議な生き物の世界に迷い込む。精緻なデジタル絵が切れ目のない縦の巻物となって広がる。",
+        "ko": "소년이 할머니의 다락방에 걸린 그림을 통과해 숲과 기이한 생물의 세계에 들어선다. 세밀한 디지털 그림이 끊김 없는 세로 두루마리로 펼쳐진다."
       }
     }
   },
@@ -241,11 +248,11 @@
         "ko": "최신순"
       },
       "source.description": {
-        "zh-Hans": "Daniel Lieske 的彩色奇幻漫画。男孩 Jonas 穿过祖母阁楼上的画，走进奇异世界。收录官网英文正篇与周年特辑。",
-        "zh-Hant": "Daniel Lieske 的全彩奇幻漫畫。男孩 Jonas 穿過祖母閣樓上的畫，走進奇異世界。收錄官網英文正篇與週年特輯。",
-        "en": "Daniel Lieske’s fantasy follows Jonas through a painting in his grandmother’s attic into another world. The official English chapters and anniversary specials are free to read.",
-        "ja": "ダニエル・リースケのカラー長編ファンタジー。少年ヨナスは祖母の屋根裏にある絵を通り抜け、異世界へ。公式サイトの英語版本編と記念特別編を収録。",
-        "ko": "다니엘 리스케의 컬러 판타지 만화. 소년 요나스는 할머니 댁 다락방에 걸린 그림을 통해 다른 세계로 들어갑니다. 공식 영어 본편과 기념 특별편을 읽을 수 있습니다."
+        "zh-Hans": "男孩穿过祖母阁楼的一幅画，跌进林木与奇兽交织的世界。细密的数字绘画向下无缝铺开，像卷轴一样带人走进异界。",
+        "zh-Hant": "男孩穿過祖母閣樓的一幅畫，跌進林木與奇獸交織的世界。細密的數位繪畫向下無縫鋪開，像卷軸一樣帶人走進異界。",
+        "en": "A boy steps through a painting in his grandmother's attic into a world of forests and strange creatures. Detailed digital art unrolls in one continuous scroll.",
+        "ja": "少年が祖母の屋根裏の絵を抜け、森と不思議な生き物の世界に迷い込む。精緻なデジタル絵が切れ目のない縦の巻物となって広がる。",
+        "ko": "소년이 할머니의 다락방에 걸린 그림을 통과해 숲과 기이한 생물의 세계에 들어선다. 세밀한 디지털 그림이 끊김 없는 세로 두루마리로 펼쳐진다."
       },
       "status.unknown": {
         "zh-Hans": "未标明",

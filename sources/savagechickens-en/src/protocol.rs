@@ -233,9 +233,7 @@ fn filters(r: &[u8]) -> Result<Value> {
         categories.push(json!({"value":id,"label":label(r,key)?}));
     }
     v["filters"].as_array_mut().ok_or("internal_error")?.push(json!({"id":"category","type":"select","scope":"search","name":label(r,"filter.category")?,"default":"","options":categories}));
-    if koma_source_sdk::source_protocol::feature(r, b"source_filter_search_without_query_v1") {
-        v["useSearchForFilters"] = json!(true)
-    }
+    v["useSearchForFilters"] = json!(false);
     Ok(v)
 }
 fn browse(v: &Value, search: bool) -> Result<Value> {

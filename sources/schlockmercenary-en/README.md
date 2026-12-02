@@ -1,6 +1,8 @@
 # Schlock Mercenary
 
-Howard Tayler 的科幻喜剧《Schlock Mercenary》讲述 Tagon 雇佣兵团在星际冒险中的荒诞日常。本源按官网二十卷书目整理 2000–2020 年的每日连载，不收录完结后的商品公告。
+整整二十年不间断的每日太空歌剧，追随一队星际佣兵接活、闯祸，在异星战事和飞船科技之间见缝插针地讲冷笑话。 [原站资料](https://www.schlockmercenary.com/2020-07-24)
+
+**v0.1.1 栏目与搜索。** 栏目直接进入原目录。关键词入口沿原实现处理，get_filters 返回空列表。
 
 版本0.1.0，language=en，nsfw=false / contentRating=safe，minAppVersion=1.5.5。
 
@@ -22,7 +24,7 @@ Howard Tayler 的科幻喜剧《Schlock Mercenary》讲述 Tagon 雇佣兵团在
 
 SOURCE_INFO/metadata → get_listings/get_filters/get_settings → get_manga_list(args.listingId,args.page.cursor) / search(args.query,args.filters,args.page.cursor) → get_manga → get_chapters → get_pages → get_image_request。全部菜单、设置、错误及安装描述由同份metadata投影zh-Hans/zh-Hant/en/ja/ko；正文与章名保持原站语言。
 
-runtime.rs中的list_out在items为空时强制next=None。无词筛选仅在feature(source_filter_search_without_query_v1)协商后useSearchForFilters=true，scope=search，listings supportsFilters=false（有实际筛选者）。所有设置只读输入JSON；没有get_setting、响应headers、认证/JS旁路依赖。HTTP network_error至多重试一次，403/权限错误不绕过。稳定身份必需，可选封面/作者/标签缺失不令整页失败。
+runtime.rs中的list_out在items为空时强制next=None。（有实际筛选者）。所有设置只读输入JSON；没有get_setting、响应headers、认证/JS旁路依赖。HTTP network_error至多重试一次，403/权限错误不绕过。稳定身份必需，可选封面/作者/标签缺失不令整页失败。
 
 真实普通漫画图无需wasm_image_v1，不新增拼图或图片处理器。get_image_request只给同站HTTPS公开图片附Referer与非AVIF Accept。不依赖代理/特殊UA；本地主机物理en0无代理验证不代表所有运营商或真实设备网络已验收。
 

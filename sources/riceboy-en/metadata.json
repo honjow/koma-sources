@@ -2,7 +2,7 @@
   "id": "com.riceboy.en.koma",
   "sourceId": "com.riceboy.en.koma",
   "name": "Rice-Boy.com",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "language": "en",
   "homepage": "https://www.rice-boy.com",
   "nsfw": false,
@@ -27,11 +27,11 @@
         "ko": "Rice-Boy.com"
       },
       "description": {
-        "zh-Hans": "Evan Dahm 的原创奇幻漫画官网，完整免费公开《Rice Boy》《Order of Tales》《Vattu》及连载中的《3rd Voice》。从 Overside 的异境冒险到帝国与身份的冲突，各部长篇均保留作者的逐页阅读顺序。",
-        "zh-Hant": "Evan Dahm 的原創奇幻漫畫官網，完整免費公開《Rice Boy》《Order of Tales》《Vattu》及連載中的《3rd Voice》。從 Overside 的異境冒險到帝國與身分的衝突，各部長篇均保留作者的逐頁閱讀順序。",
-        "en": "Evan Dahm’s official archive offers Rice Boy, Order of Tales, Vattu and the ongoing 3rd Voice to read free. These long-form fantasy comics explore invented worlds, lost histories and identity, preserving the author’s page order.",
-        "ja": "Evan Dahmの公式サイト。『Rice Boy』『Order of Tales』『Vattu』と連載中の『3rd Voice』を無料公開しています。異世界の歴史や帝国とアイデンティティを描く長編を、作者のページ順で読めます。",
-        "ko": "Evan Dahm의 공식 아카이브로, 『Rice Boy』, 『Order of Tales』, 『Vattu』와 연재 중인 『3rd Voice』를 무료로 공개합니다. 가상의 세계와 잊힌 역사, 정체성을 다루는 장편을 작가가 정한 페이지 순서대로 제공합니다."
+        "zh-Hans": "小小的米粒男孩踏上预言之旅，失落王国与异族历史也随其他长篇展开。作者用鲜明的色彩画出几套各有来历的异世界。",
+        "zh-Hant": "小小的米粒男孩踏上預言之旅，失落王國與異族歷史也隨其他長篇展開。作者用鮮明的色彩畫出幾套各有來歷的異世界。",
+        "en": "A tiny Rice Boy sets out on a prophetic quest, while lost kingdoms and unfamiliar cultures unfold in other long-form comics. Evan Dahm paints each invented world in vivid color.",
+        "ja": "小さなライスボーイが予言の旅に出て、別の長編では失われた王国や異種族の歴史が広がります。エヴァン・ダームが鮮やかな色で、それぞれに来歴のある異世界を描きます。",
+        "ko": "작은 라이스 보이가 예언을 따라 길을 떠나고, 다른 장편에서는 잃어버린 왕국과 낯선 종족의 역사가 펼쳐집니다. 에번 담은 세계마다 고유한 이야기를 선명한 색으로 그립니다."
       }
     }
   },
@@ -264,11 +264,11 @@
         "ko": "Rice-Boy.com"
       },
       "source.description": {
-        "zh-Hans": "Evan Dahm 的原创奇幻漫画官网，完整免费公开《Rice Boy》《Order of Tales》《Vattu》及连载中的《3rd Voice》。从 Overside 的异境冒险到帝国与身份的冲突，各部长篇均保留作者的逐页阅读顺序。",
-        "zh-Hant": "Evan Dahm 的原創奇幻漫畫官網，完整免費公開《Rice Boy》《Order of Tales》《Vattu》及連載中的《3rd Voice》。從 Overside 的異境冒險到帝國與身分的衝突，各部長篇均保留作者的逐頁閱讀順序。",
-        "en": "Evan Dahm’s official archive offers Rice Boy, Order of Tales, Vattu and the ongoing 3rd Voice to read free. These long-form fantasy comics explore invented worlds, lost histories and identity, preserving the author’s page order.",
-        "ja": "Evan Dahmの公式サイト。『Rice Boy』『Order of Tales』『Vattu』と連載中の『3rd Voice』を無料公開しています。異世界の歴史や帝国とアイデンティティを描く長編を、作者のページ順で読めます。",
-        "ko": "Evan Dahm의 공식 아카이브로, 『Rice Boy』, 『Order of Tales』, 『Vattu』와 연재 중인 『3rd Voice』를 무료로 공개합니다. 가상의 세계와 잊힌 역사, 정체성을 다루는 장편을 작가가 정한 페이지 순서대로 제공합니다."
+        "zh-Hans": "小小的米粒男孩踏上预言之旅，失落王国与异族历史也随其他长篇展开。作者用鲜明的色彩画出几套各有来历的异世界。",
+        "zh-Hant": "小小的米粒男孩踏上預言之旅，失落王國與異族歷史也隨其他長篇展開。作者用鮮明的色彩畫出幾套各有來歷的異世界。",
+        "en": "A tiny Rice Boy sets out on a prophetic quest, while lost kingdoms and unfamiliar cultures unfold in other long-form comics. Evan Dahm paints each invented world in vivid color.",
+        "ja": "小さなライスボーイが予言の旅に出て、別の長編では失われた王国や異種族の歴史が広がります。エヴァン・ダームが鮮やかな色で、それぞれに来歴のある異世界を描きます。",
+        "ko": "작은 라이스 보이가 예언을 따라 길을 떠나고, 다른 장편에서는 잃어버린 왕국과 낯선 종족의 역사가 펼쳐집니다. 에번 담은 세계마다 고유한 이야기를 선명한 색으로 그립니다."
       },
       "listing.ongoing": {
         "zh-Hans": "连载中",
@@ -328,7 +328,7 @@
       }
     }
   },
-  "useSearchForFilters": true,
+  "useSearchForFilters": false,
   "requestLimits": [
     {
       "group": "riceboy-en-site",
@@ -356,5 +356,12 @@
       "processing": "保持原生像素与填色，居中置于透明正方形画布；不放大、不重绘、不添加圆角/阴影。",
       "notes": "Knifebeetle：作者官网使用的发行标识，不是Rice Boy封面或自绘替代标记。"
     }
+  },
+  "localizedDescriptions": {
+    "zh-Hans": "小小的米粒男孩踏上预言之旅，失落王国与异族历史也随其他长篇展开。作者用鲜明的色彩画出几套各有来历的异世界。",
+    "zh-Hant": "小小的米粒男孩踏上預言之旅，失落王國與異族歷史也隨其他長篇展開。作者用鮮明的色彩畫出幾套各有來歷的異世界。",
+    "en": "A tiny Rice Boy sets out on a prophetic quest, while lost kingdoms and unfamiliar cultures unfold in other long-form comics. Evan Dahm paints each invented world in vivid color.",
+    "ja": "小さなライスボーイが予言の旅に出て、別の長編では失われた王国や異種族の歴史が広がります。エヴァン・ダームが鮮やかな色で、それぞれに来歴のある異世界を描きます。",
+    "ko": "작은 라이스 보이가 예언을 따라 길을 떠나고, 다른 장편에서는 잃어버린 왕국과 낯선 종족의 역사가 펼쳐집니다. 에번 담은 세계마다 고유한 이야기를 선명한 색으로 그립니다."
   }
 }

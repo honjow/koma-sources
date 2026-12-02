@@ -8,7 +8,7 @@ const CLIENT: &str = "Koma-Source-riceboy/0.1.0";
 const HAS_SETTINGS: bool = true;
 const HAS_FILTERS: bool = true;
 const ORDER_KEY: &str = "chapterOrder_riceboy";
-const DESCRIPTION: &str = "Evan Dahm’s official archive offers Rice Boy, Order of Tales, Vattu and the ongoing 3rd Voice to read free. These long-form fantasy comics explore invented worlds, lost histories and identity, preserving the author’s page order.";
+const DESCRIPTION: &str = "A tiny Rice Boy sets out on a prophetic quest, while lost kingdoms and unfamiliar cultures unfold in other long-form comics. Evan Dahm paints each invented world in vivid color.";
 const METADATA: &[u8] = include_bytes!("../metadata.json");
 const SOURCE_INFO: SourceInfo = SourceInfo {
     id: ID,

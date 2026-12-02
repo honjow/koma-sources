@@ -2,7 +2,9 @@
 // Public contract: Keiyoushi Miaoqu.kt / MCCMSWeb.kt, Apache-2.0, revision
 // 1319949ca9bc456908196e3ba2d104e94182c5d6. No authentication/mirror/JS processing.
 use koma_source_sdk::{
-    chapters::{Chapter, ChapterNumber, ChapterPage, ChapterPlacement, ChapterResult, GroupedChapters},
+    chapters::{
+        Chapter, ChapterNumber, ChapterPage, ChapterPlacement, ChapterResult, GroupedChapters,
+    },
     host,
     json_utils::*,
     source::{SourceCapabilities, SourceInfo},
@@ -15,7 +17,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "喵趣漫画公开站，收录中文连载与完结漫画，按状态与题材分类浏览，无需登录。",
+    description: "把国产仙侠、韩国条漫和日本连载放在一起追，中文更新卡会写到具体季与话，长篇主线、番外和特别篇也容易分辨。",
     content_rating: "safe",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {
@@ -126,7 +128,10 @@ impl<const CAPACITY: usize> Drop for HtmlNodes<CAPACITY> {
     }
 }
 // A borrowed selected node must not be closed twice: at() transfers no ownership.
-fn selected<const CAPACITY: usize>(nodes: &HtmlNodes<CAPACITY>, i: usize) -> core::mem::ManuallyDrop<Node> {
+fn selected<const CAPACITY: usize>(
+    nodes: &HtmlNodes<CAPACITY>,
+    i: usize,
+) -> core::mem::ManuallyDrop<Node> {
     core::mem::ManuallyDrop::new(nodes.at(i))
 }
 fn bytes(b: &mut [u8], n: &mut usize, s: &[u8]) -> Result<(), &'static str> {
@@ -687,56 +692,59 @@ fn absolute<'a>(url: &[u8], base: &[u8], out: &'a mut [u8]) -> Result<&'a [u8], 
 // The reference uses empty-query search for category filtering. Keep old hosts
 // on their existing search and listing contract until all three capabilities exist.
 fn filters_supported(r: &[u8]) -> bool {
-    let Some(v) = json_object_member(r, b"hostFeatures").map(trim_ascii) else { return false; };
-    if !v.starts_with(b"[") || !v.ends_with(b"]") { return false; }
-    let has = |x: &[u8]| v[1..v.len()-1].split(|c| *c == b',').any(|i| trim_ascii(i) == x);
-    has(br#""source_filter_scope_header_v1""#) && has(br#""source_filter_fetching_v1""#)
+    let Some(v) = json_object_member(r, b"hostFeatures").map(trim_ascii) else {
+        return false;
+    };
+    if !v.starts_with(b"[") || !v.ends_with(b"]") {
+        return false;
+    }
+    let has = |x: &[u8]| {
+        v[1..v.len() - 1]
+            .split(|c| *c == b',')
+            .any(|i| trim_ascii(i) == x)
+    };
+    has(br#""source_filter_scope_header_v1""#)
+        && has(br#""source_filter_fetching_v1""#)
         && has(br#""source_filter_search_without_query_v1""#)
 }
 fn filter_path(r: &[u8], out: &mut [u8], n: &mut usize) -> Result<(), &'static str> {
     let f = json_object_member(args(r), b"filters").unwrap_or(b"{}");
-    if !f.starts_with(b"{") || !f.ends_with(b"}") { return Err("invalid request"); }
+    if !f.starts_with(b"{") || !f.ends_with(b"}") {
+        return Err("invalid request");
+    }
     let value = |key: &[u8], default: &'static [u8]| -> Result<&[u8], &'static str> {
         match json_object_member(f, key) {
             None | Some(b"null") => Ok(default),
             Some(_) => string(f, key).ok_or("invalid request"),
         }
     };
-    let status = value(b"status",b"all")?;
-    let sort = value(b"sort",b"hits")?;
-    let genre = value(b"genre",b"all")?;
-    bytes(out,n,b"/category/")?;
-    match status { b"all"=>(), b"ongoing"=>bytes(out,n,b"finish/1/")?, b"completed"=>bytes(out,n,b"finish/2/")?, _=>return Err("invalid request") }
-    match sort { b"hits"|b"addtime"|b"score"=>{bytes(out,n,b"order/")?;bytes(out,n,sort)?;bytes(out,n,b"/")?}, _=>return Err("invalid request") }
-    if genre!=b"all" { if genre.is_empty() || genre.len()>12 || !genre.iter().all(u8::is_ascii_digit) { return Err("invalid request"); } bytes(out,n,b"tags/")?;bytes(out,n,genre)?;bytes(out,n,b"/")?; }
-    bytes(out,n,b"page/")
-}
-fn filter_schema(r: &[u8]) -> Result<usize, &'static str> {
-    let b=payload_buf();let mut n=0;
-    bytes(b,&mut n,r#"{"useSearchForFilters":true,"supportsFilterFetching":true,"filters":[{"id":"status","name":"状态","type":"select","scope":"search","default":"all","options":[{"value":"all","label":"全部"},{"value":"ongoing","label":"连载"},{"value":"completed","label":"完结"}]},{"id":"sort","name":"排序","type":"select","scope":"search","default":"hits","options":[{"value":"hits","label":"热门"},{"value":"addtime","label":"最新"},{"value":"score","label":"评分"}]},{"id":"genre","name":"标签","type":"select","scope":"search","default":"all""#.as_bytes())?;
-    if json_object_member(args(r),b"fetchFilterData")==Some(b"true".as_slice()) {
-        // Miaoqu's reference fetches genres from the mobile category page;
-        // desktop category cards expose only a subset of those labels.
-        let root=fetch(MOBILE,b"/category/")?;
-        let category=root.select(b".cate-selector, .cy_list_l, .ticai, .stui-screen__list")?;
-        let boxes=Nodes::get(&category,b"a[href*='/tags/']")?;
-        let mut seen=[0usize;128];let mut count=0usize;
-        bytes(b,&mut n,r#", "options":[{"value":"all","label":"全部"}"#.as_bytes())?;
-        for i in 0..boxes.n {
-            let link=selected(&boxes,i);
-            let mut hb=[0u8;512];let href=link.attr(b"href",&mut hb)?;
-            let id=href.strip_prefix(b"/category/tags/").ok_or("invalid request")?;
-            if id.is_empty() || id.len()>12 || !id.iter().all(u8::is_ascii_digit) {return Err("invalid request")}
-            let value=number(id).filter(|v|*v>0).ok_or("invalid request")?;
-            if count>=seen.len() || seen[..count].contains(&value) {return Err("invalid request")}; seen[count]=value;count+=1;
-            let mut tb=[0u8;1024];let title=link.text(&mut tb)?;
-            if title.is_empty() {return Err("invalid request")}
-            bytes(b,&mut n,br#",{"value":"#)?;q(b,&mut n,id)?;bytes(b,&mut n,br#", "label":"#)?;q(b,&mut n,title)?;bytes(b,&mut n,b"}")?;
-        }
-        if count==0 { return Err("required HTML node missing"); }
-        bytes(b,&mut n,b"]")?;
+    let status = value(b"status", b"all")?;
+    let sort = value(b"sort", b"hits")?;
+    let genre = value(b"genre", b"all")?;
+    bytes(out, n, b"/category/")?;
+    match status {
+        b"all" => (),
+        b"ongoing" => bytes(out, n, b"finish/1/")?,
+        b"completed" => bytes(out, n, b"finish/2/")?,
+        _ => return Err("invalid request"),
     }
-    bytes(b,&mut n,b"}]}")?;Ok(n)
+    match sort {
+        b"hits" | b"addtime" | b"score" => {
+            bytes(out, n, b"order/")?;
+            bytes(out, n, sort)?;
+            bytes(out, n, b"/")?
+        }
+        _ => return Err("invalid request"),
+    }
+    if genre != b"all" {
+        if genre.is_empty() || genre.len() > 12 || !genre.iter().all(u8::is_ascii_digit) {
+            return Err("invalid request");
+        }
+        bytes(out, n, b"tags/")?;
+        bytes(out, n, genre)?;
+        bytes(out, n, b"/")?;
+    }
+    bytes(out, n, b"page/")
 }
 
 fn list(r: &[u8], search: bool) -> Result<usize, &'static str> {
@@ -750,12 +758,17 @@ fn list(r: &[u8], search: bool) -> Result<usize, &'static str> {
         let raw = string(args(r), b"query").ok_or("missing query")?;
         let mut tmp = [0; 2048];
         let query = trim_ascii(unescape(raw, &mut tmp)?);
+        // Preserve requests from older clients; the current schema only supports keyword search.
         if query.is_empty() && filters_supported(r) {
             filter_path(r, &mut path, &mut n)?;
         } else {
-            if query.is_empty() { return Err("empty query"); }
+            if query.is_empty() {
+                return Err("empty query");
+            }
             bytes(&mut path, &mut n, b"/search/")?;
-            if !write_url_encoded(&mut path, &mut n, query) { return Err("payload overflow"); }
+            if !write_url_encoded(&mut path, &mut n, query) {
+                return Err("payload overflow");
+            }
             bytes(&mut path, &mut n, b"/")?;
         }
     } else {
@@ -789,25 +802,27 @@ fn list(r: &[u8], search: bool) -> Result<usize, &'static str> {
             if search && pn == 1 && path[..n].strip_suffix(b"/page/1") == Some(raw) {
                 false
             } else {
-            let suffix = raw
-                .rsplit(|c| *c == b'/')
-                .next()
-                .and_then(number)
-                .ok_or("invalid pagination number")?;
-            let current_prefix = path[..n]
-                .rsplit(|c| *c == b'/')
-                .next()
-                .map(|s| n - s.len())
-                .ok_or("invalid pagination path")?;
-            let next_prefix = raw
-                .rsplit(|c| *c == b'/')
-                .next()
-                .map(|s| raw.len() - s.len())
-                .ok_or("invalid pagination path")?;
-            if raw[..next_prefix] != path[..current_prefix] || (suffix != pn && suffix != pn + 1) {
-                return Err("pagination target mismatch");
-            }
-            suffix != pn
+                let suffix = raw
+                    .rsplit(|c| *c == b'/')
+                    .next()
+                    .and_then(number)
+                    .ok_or("invalid pagination number")?;
+                let current_prefix = path[..n]
+                    .rsplit(|c| *c == b'/')
+                    .next()
+                    .map(|s| n - s.len())
+                    .ok_or("invalid pagination path")?;
+                let next_prefix = raw
+                    .rsplit(|c| *c == b'/')
+                    .next()
+                    .map(|s| raw.len() - s.len())
+                    .ok_or("invalid pagination path")?;
+                if raw[..next_prefix] != path[..current_prefix]
+                    || (suffix != pn && suffix != pn + 1)
+                {
+                    return Err("pagination target mismatch");
+                }
+                suffix != pn
             }
         }
         Err(_) => false,
@@ -1020,12 +1035,19 @@ fn chapters(r: &[u8]) -> ChapterResult<'static, &'static str> {
         chapter.language = Some(b"zh");
         // The site's Next link follows raw list order, including extras.
         // Preserve the source's reversed presentation in the returned array.
-        catalog.push(chapter, ChapterPlacement::InGroup {
-            group: b"source-catalog",
-            position: i as u64,
-        }).map_err(|e| e.message())?;
+        catalog
+            .push(
+                chapter,
+                ChapterPlacement::InGroup {
+                    group: b"source-catalog",
+                    position: i as u64,
+                },
+            )
+            .map_err(|e| e.message())?;
     }
-    let response = catalog.finish(ChapterPage::Complete).map_err(|e| e.message())?;
+    let response = catalog
+        .finish(ChapterPage::Complete)
+        .map_err(|e| e.message())?;
     diagnostic(b"operation_ok", b"get_chapters");
     Ok(response)
 }
@@ -1197,16 +1219,17 @@ fn run_get_pages(r: &[u8]) -> u32 {
     execute("get_pages", pages(r))
 }
 fn run_get_listings(_: &[u8]) -> u32 {
-    let d="{\"listings\":[{\"id\":\"popular\",\"name\":\"热门漫画\",\"supportsPaging\":true},{\"id\":\"latest\",\"name\":\"最新漫画\",\"supportsPaging\":true}]}".as_bytes();
+    let d="{\"listings\":[{\"id\":\"popular\",\"name\":\"热门漫画\",\"supportsPaging\":true,\"supportsFilters\":false},{\"id\":\"latest\",\"name\":\"最新漫画\",\"supportsPaging\":true,\"supportsFilters\":false}]}".as_bytes();
     payload_buf()[..d.len()].copy_from_slice(d);
     write_success_payload("get_listings", d.len())
 }
 fn run_get_home(_: &[u8]) -> u32 {
     write_error("get_home", "not_implemented", "not supported")
 }
-fn run_get_filters(r: &[u8]) -> u32 {
-    if filters_supported(r) { execute("get_filters", filter_schema(r)) }
-    else { write_success_payload("get_filters", { let b=payload_buf();let x=br#"{"filters":[]}"#;b[..x.len()].copy_from_slice(x);x.len() }) }
+fn run_get_filters(_: &[u8]) -> u32 {
+    let data = br#"{"useSearchForFilters":false,"filters":[]}"#;
+    payload_buf()[..data.len()].copy_from_slice(data);
+    write_success_payload("get_filters", data.len())
 }
 fn run_get_settings(_: &[u8]) -> u32 {
     write_error("get_settings", "not_implemented", "not supported")

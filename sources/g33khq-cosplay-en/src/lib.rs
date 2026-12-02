@@ -7,7 +7,7 @@ const BASE: &str = "https://g33khq.org";
 const CLIENT: &str = "Koma-Source-g33khq-cosplay-en/0.1.0";
 const HAS_FILTERS: bool = true;
 const DESCRIPTION: &str =
-    "Cosplay photography features from G33K-HQ, documenting Fanime and GalaxyCon.";
+    "At California conventions like Fanime, photographers follow the crowd from outdoor fan meetups to cosplay group shots, catching the bustle of impromptu teams and reunions.";
 const RATING: &str = "suggestive";
 const METADATA: &[u8] = include_bytes!("../metadata.json");
 const SOURCE_INFO: SourceInfo = SourceInfo {

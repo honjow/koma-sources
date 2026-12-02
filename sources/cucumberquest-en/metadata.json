@@ -1,8 +1,15 @@
 {
+  "localizedDescriptions": {
+    "zh-Hans": "胆怯的兔子少年和跃跃欲试的妹妹踏上旅程，在色彩明亮的梦境王国结交伙伴，也把勇者讨伐魔王的套路翻了个面。",
+    "zh-Hant": "膽怯的兔子少年和躍躍欲試的妹妹踏上旅程，在色彩明亮的夢境王國結交夥伴，也把勇者討伐魔王的套路翻了個面。",
+    "en": "In Cucumber Quest, a timid bunny and his fearless little sister make friends across the colorful kingdoms of Dreamside and turn the classic quest to defeat a dark lord on its head.",
+    "ja": "気弱なウサギの少年とやる気満々の妹が、色鮮やかなドリームサイドの王国を旅して仲間を見つけます。魔王を倒す王道の冒険をひっくり返す『Cucumber Quest』。",
+    "ko": "겁 많은 토끼 소년과 의욕 넘치는 여동생이 알록달록한 드림사이드 왕국을 여행하며 친구를 만납니다. 마왕을 물리치는 전형적인 용사 모험을 뒤집는 『Cucumber Quest』입니다."
+  },
   "id": "com.cucumberquest.en.koma",
   "sourceId": "com.cucumberquest.en.koma",
   "name": "Cucumber Quest",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "language": "en",
   "homepage": "https://cucumber.gigidigi.com",
   "author": "Koma source contributors",
@@ -45,11 +52,11 @@
         "ko": "Cucumber Quest"
       },
       "description": {
-        "zh-Hans": "Gigi D.G. 创作的童话冒险长篇，讲述兔子兄妹在梦幻王国结识伙伴，与噩梦骑士交锋。官网故事自 2019 年起暂停连载。",
-        "zh-Hant": "Gigi D.G. 創作的童話冒險長篇，講述兔子兄妹在夢幻王國結識夥伴，與噩夢騎士交鋒。官網故事自 2019 年起暫停連載。",
-        "en": "Gigi D.G.’s fantasy adventure follows bunny siblings who gather friends in the Dreamside kingdoms and confront the Nightmare Knight. The webcomic has been on hiatus since 2019.",
-        "ja": "ギギ・D.G.によるファンタジー長編。ウサギのきょうだいがドリームサイドの王国で仲間と出会い、ナイトメア・ナイトに立ち向かいます。ウェブ版は2019年から休載中です。",
-        "ko": "지지 D.G.의 판타지 장편. 토끼 남매가 드림사이드 왕국에서 친구들을 만나 악몽의 기사에 맞섭니다. 웹 연재는 2019년부터 휴재 중입니다."
+        "zh-Hans": "胆怯的兔子少年和跃跃欲试的妹妹踏上旅程，在色彩明亮的梦境王国结交伙伴，也把勇者讨伐魔王的套路翻了个面。",
+        "zh-Hant": "膽怯的兔子少年和躍躍欲試的妹妹踏上旅程，在色彩明亮的夢境王國結交夥伴，也把勇者討伐魔王的套路翻了個面。",
+        "en": "In Cucumber Quest, a timid bunny and his fearless little sister make friends across the colorful kingdoms of Dreamside and turn the classic quest to defeat a dark lord on its head.",
+        "ja": "気弱なウサギの少年とやる気満々の妹が、色鮮やかなドリームサイドの王国を旅して仲間を見つけます。魔王を倒す王道の冒険をひっくり返す『Cucumber Quest』。",
+        "ko": "겁 많은 토끼 소년과 의욕 넘치는 여동생이 알록달록한 드림사이드 왕국을 여행하며 친구를 만납니다. 마왕을 물리치는 전형적인 용사 모험을 뒤집는 『Cucumber Quest』입니다."
       }
     }
   },
@@ -303,11 +310,11 @@
         "ko": "Cucumber Quest"
       },
       "source.description": {
-        "zh-Hans": "Gigi D.G. 创作的童话冒险长篇，讲述兔子兄妹在梦幻王国结识伙伴，与噩梦骑士交锋。官网故事自 2019 年起暂停连载。",
-        "zh-Hant": "Gigi D.G. 創作的童話冒險長篇，講述兔子兄妹在夢幻王國結識夥伴，與噩夢騎士交鋒。官網故事自 2019 年起暫停連載。",
-        "en": "Gigi D.G.’s fantasy adventure follows bunny siblings who gather friends in the Dreamside kingdoms and confront the Nightmare Knight. The webcomic has been on hiatus since 2019.",
-        "ja": "ギギ・D.G.によるファンタジー長編。ウサギのきょうだいがドリームサイドの王国で仲間と出会い、ナイトメア・ナイトに立ち向かいます。ウェブ版は2019年から休載中です。",
-        "ko": "지지 D.G.의 판타지 장편. 토끼 남매가 드림사이드 왕국에서 친구들을 만나 악몽의 기사에 맞섭니다. 웹 연재는 2019년부터 휴재 중입니다."
+        "zh-Hans": "胆怯的兔子少年和跃跃欲试的妹妹踏上旅程，在色彩明亮的梦境王国结交伙伴，也把勇者讨伐魔王的套路翻了个面。",
+        "zh-Hant": "膽怯的兔子少年和躍躍欲試的妹妹踏上旅程，在色彩明亮的夢境王國結交夥伴，也把勇者討伐魔王的套路翻了個面。",
+        "en": "In Cucumber Quest, a timid bunny and his fearless little sister make friends across the colorful kingdoms of Dreamside and turn the classic quest to defeat a dark lord on its head.",
+        "ja": "気弱なウサギの少年とやる気満々の妹が、色鮮やかなドリームサイドの王国を旅して仲間を見つけます。魔王を倒す王道の冒険をひっくり返す『Cucumber Quest』。",
+        "ko": "겁 많은 토끼 소년과 의욕 넘치는 여동생이 알록달록한 드림사이드 왕국을 여행하며 친구를 만납니다. 마왕을 물리치는 전형적인 용사 모험을 뒤집는 『Cucumber Quest』입니다."
       }
     }
   },

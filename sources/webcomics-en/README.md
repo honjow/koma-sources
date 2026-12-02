@@ -1,6 +1,6 @@
 # WebComics 英语精选
 
-WebComics英语动作、奇幻、喜剧与科幻精选，代表作God-Tier Assassin: I Am the Shadow。只读图像漫画与匿名免费话，不读取小说或明确成人标签，不取WebView tk，不尝试付费解锁。
+同一英文漫画平台汇聚中韩日等地的网络漫画，让不同地区的画风在彩色长条里相遇，纵向分镜带出连载的动作和笑点。
 
 ## 移植前的源码对照
 
@@ -24,7 +24,7 @@ WebComics英语动作、奇幻、喜剧与科幻精选，代表作God-Tier Assas
 
 lib.rs固定SOURCE_INFO→runtime.rs导出SDK ABI→protocol.rs实现；port_support.rs是既有已验证工具的独立副本，没有修改任何旧源/共享模块。只读取HTTP状态与bodyText，不依赖响应headers。5语Catalog显式投影栏目/筛选/设置/错误；source_info零参为同一固定英文基准，元数据介绍保留简中/繁中/英/日/韩。
 
-所有筛选都由search消费，get_filters协商source_filter_search_without_query_v1并返回useSearchForFilters=true，组scope=search；get_listings支持分页但supportsFilters=false，榜单忽略默认搜索筛选。没有独立首页，不伪造get_home。列表已知封面直接附Referer，不为每张封面额外请求详情。optional source:// mangaUrl当作无URL，不用于身份拼接。
+`get_filters` 返回 `useSearchForFilters: false`，题材和状态只在有关键词时由宿主以 `scope: search` 展示。热门和最新栏目按原有目录和分页规则加载。旧的空词请求继续由 `search` 处理。没有独立首页，不伪造get_home。列表已知封面直接附Referer，不为每张封面额外请求详情。optional source:// mangaUrl当作无URL，不用于身份拼接。
 
 get_pages只读取指定章的现成页表或该章元数据；不进入阅读器前批量扫描各页。get_image_request只处理指定图像并限制HTTPS原站CDN，不执行站点JS、访问私有数据或发送流量/购买/点赞写操作。POST仅只读查询。宿主导入调用直接返回错误时最多重试1次；已返回响应信封的网络错误、HTTP拒绝、429与解析错误原样传回，不循环重试，取消优先。
 

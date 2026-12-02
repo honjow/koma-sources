@@ -1,6 +1,8 @@
 # Questionable Content
 
-Jeph Jacques 自 2003 年连载的英文网漫，以友情、恋爱与机器人为主题。官网全部漫画归档为一本连载。
+二十多年连载把咖啡馆熟客和有脾气的机器人写进同一个小镇，朋友、恋人和室友在日常对话里一点点改变彼此。 [原站资料](https://www.questionablecontent.net/about.php)
+
+**v0.1.2 栏目与搜索。** 栏目直接进入原目录。关键词入口沿原实现处理，get_filters 返回空列表。
 
 ## 移植对照
 

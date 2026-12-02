@@ -2,7 +2,7 @@
   "id": "com.housepets.en.koma",
   "sourceId": "com.housepets.en.koma",
   "name": "Housepets!",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "language": "en",
   "homepage": "https://rickgriffinstudios.com/housepets/archive/",
   "author": "Koma source contributors",
@@ -10,7 +10,7 @@
   "contentRating": "safe",
   "minAppVersion": "1.5.5",
   "icon": "icon.png",
-  "useSearchForFilters": true,
+  "useSearchForFilters": false,
   "requestLimits": [
     {
       "group": "housepets-en-site",
@@ -39,11 +39,11 @@
         "ko": "Housepets!"
       },
       "description": {
-        "zh-Hans": "Rick Griffin 的长篇日常漫画，讲述会说话的狗 Peanut、猫 Grape 和邻居们的趣事。收录作者官网主线条漫。",
-        "zh-Hant": "Rick Griffin 的長篇日常漫畫，講述會說話的狗 Peanut、貓 Grape 與鄰居們的趣事。收錄作者官網主線條漫。",
-        "en": "Peanut the dog, Grape the cat, and their neighbors get into trouble in Rick Griffin’s long-running comedy. Read the original strips from Rick Griffin Studios.",
-        "ja": "犬のピーナッツと猫のグレープが近所の仲間たちと騒動を繰り広げる、リック・グリフィンの長編日常コメディ。作者サイトの本編を収録。",
-        "ko": "말하는 개 피넛과 고양이 그레이프, 이웃들이 소동을 벌이는 릭 그리핀의 장편 일상 코미디입니다. 작가 공식 사이트에 공개된 본편을 담았습니다."
+        "zh-Hans": "瑞克格里芬让猫格蕾普和狗花生像邻居一样串门斗嘴，原本只是宠物间的小事，经常闹成连人类都招架不住的喜剧。",
+        "zh-Hant": "瑞克格里芬讓貓葛蕾普和狗花生像鄰居一樣串門鬥嘴，原本只是寵物間的小事，經常鬧成連人類都招架不住的喜劇。",
+        "en": "Rick Griffin’s Grape the cat and Peanut the dog banter and visit their neighbors. Small pet problems regularly spiral into comedy that leaves the humans out of their depth.",
+        "ja": "リック・グリフィンが描く猫のグレープと犬のピーナッツは、ご近所づきあいに口げんか。ペットの小さな揉め事は、人間もお手上げの騒動に発展します。",
+        "ko": "릭 그리핀의 고양이 그레이프와 개 피넛은 이웃을 찾아다니며 티격태격합니다. 반려동물 사이의 사소한 일이 사람도 감당 못 할 소동으로 번집니다."
       }
     }
   },
@@ -241,11 +241,11 @@
         "ko": "최신순"
       },
       "source.description": {
-        "zh-Hans": "Rick Griffin 的长篇日常漫画，讲述会说话的狗 Peanut、猫 Grape 和邻居们的趣事。收录作者官网主线条漫。",
-        "zh-Hant": "Rick Griffin 的長篇日常漫畫，講述會說話的狗 Peanut、貓 Grape 與鄰居們的趣事。收錄作者官網主線條漫。",
-        "en": "Peanut the dog, Grape the cat, and their neighbors get into trouble in Rick Griffin’s long-running comedy. Read the original strips from Rick Griffin Studios.",
-        "ja": "犬のピーナッツと猫のグレープが近所の仲間たちと騒動を繰り広げる、リック・グリフィンの長編日常コメディ。作者サイトの本編を収録。",
-        "ko": "말하는 개 피넛과 고양이 그레이프, 이웃들이 소동을 벌이는 릭 그리핀의 장편 일상 코미디입니다. 작가 공식 사이트에 공개된 본편을 담았습니다."
+        "zh-Hans": "瑞克格里芬让猫格蕾普和狗花生像邻居一样串门斗嘴，原本只是宠物间的小事，经常闹成连人类都招架不住的喜剧。",
+        "zh-Hant": "瑞克格里芬讓貓葛蕾普和狗花生像鄰居一樣串門鬥嘴，原本只是寵物間的小事，經常鬧成連人類都招架不住的喜劇。",
+        "en": "Rick Griffin’s Grape the cat and Peanut the dog banter and visit their neighbors. Small pet problems regularly spiral into comedy that leaves the humans out of their depth.",
+        "ja": "リック・グリフィンが描く猫のグレープと犬のピーナッツは、ご近所づきあいに口げんか。ペットの小さな揉め事は、人間もお手上げの騒動に発展します。",
+        "ko": "릭 그리핀의 고양이 그레이프와 개 피넛은 이웃을 찾아다니며 티격태격합니다. 반려동물 사이의 사소한 일이 사람도 감당 못 할 소동으로 번집니다."
       },
       "status.ongoing": {
         "zh-Hans": "连载中",
@@ -278,5 +278,12 @@
     "width": 162,
     "height": 162,
     "sha256": "47b0672278dd1721220bea11ecbac1dede7e3bf0aa4128364ddced6622e78a8f"
+  },
+  "localizedDescriptions": {
+    "zh-Hans": "瑞克格里芬让猫格蕾普和狗花生像邻居一样串门斗嘴，原本只是宠物间的小事，经常闹成连人类都招架不住的喜剧。",
+    "zh-Hant": "瑞克格里芬讓貓葛蕾普和狗花生像鄰居一樣串門鬥嘴，原本只是寵物間的小事，經常鬧成連人類都招架不住的喜劇。",
+    "en": "Rick Griffin’s Grape the cat and Peanut the dog banter and visit their neighbors. Small pet problems regularly spiral into comedy that leaves the humans out of their depth.",
+    "ja": "リック・グリフィンが描く猫のグレープと犬のピーナッツは、ご近所づきあいに口げんか。ペットの小さな揉め事は、人間もお手上げの騒動に発展します。",
+    "ko": "릭 그리핀의 고양이 그레이프와 개 피넛은 이웃을 찾아다니며 티격태격합니다. 반려동물 사이의 사소한 일이 사람도 감당 못 할 소동으로 번집니다."
   }
 }

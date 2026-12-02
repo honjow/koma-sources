@@ -1,6 +1,8 @@
 # ManyLemons Cosplay Gallery
 
-ManyLemons 的公开英国漫展摄影。收录 MCM ComicCon、AmeCon 与 HyperJapan 等活动相册。服装及人像风格多样，原站未提供逐图年龄分级，保守标注为 `suggestive`。
+从伦敦漫展到盛装舞会，这位英国摄影师自二〇〇二年起记录角色扮演现场，既拍舞台亮相，也拍场边的即兴合影。 [原站资料](https://www.manylemons.co.uk/)
+
+**v0.1.2 栏目与搜索。** 栏目直接进入原目录。关键词入口沿原实现处理，get_filters 返回空列表。
 
 ## 移植前的源码对照
 

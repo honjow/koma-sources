@@ -69,7 +69,7 @@ fn listings(r: &[u8]) -> Result<Value> {
     )
 }
 fn filters(_: &[u8]) -> Result<Value> {
-    Ok(json!({"filters":[]}))
+    Ok(json!({"useSearchForFilters":false,"filters":[]}))
 }
 fn browse(v: &Value, search: bool) -> Result<Value> {
     if !search && v["args"]["listingId"].as_str().unwrap_or("catalog") != "catalog" {

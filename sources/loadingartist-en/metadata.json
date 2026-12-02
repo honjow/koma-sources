@@ -2,7 +2,7 @@
   "id": "com.loadingartist.en.koma",
   "sourceId": "com.loadingartist.en.koma",
   "name": "Loading Artist",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "language": "en",
   "homepage": "https://loadingartist.com",
   "author": "Koma source contributors",
@@ -17,7 +17,7 @@
     "ja": "Loading Artist",
     "ko": "Loading Artist"
   },
-  "useSearchForFilters": true,
+  "useSearchForFilters": false,
   "assetProvenance": {
     "icon": {
       "sourceUrl": "https://loadingartist.com/img/bg/logo-char.png",
@@ -45,11 +45,11 @@
         "ko": "Loading Artist"
       },
       "description": {
-        "zh-Hans": "Gregor Czaykowski 自 2011 年起创作的原创彩色短篇，从想成名的画家出发，把职场、猫咪和种种生活意外画成漫画。",
-        "zh-Hant": "Gregor Czaykowski 自 2011 年起創作的原創彩色短篇，從想成名的畫家出發，把職場、貓咪和種種生活意外畫成漫畫。",
-        "en": "Gregor Czaykowski has drawn these original full-color strips since 2011, turning an artist’s ambitions, office life, cats, and everyday mishaps into comics.",
-        "ja": "グレゴール・チャイコフスキーが2011年から描くカラー短編。アーティストの夢や職場、猫との暮らしを、思いがけないオチのある漫画に。",
-        "ko": "그레고르 차이콥스키가 2011년부터 그린 컬러 단편 만화. 화가의 꿈과 직장 생활, 고양이와 보내는 일상 속 뜻밖의 순간을 담습니다."
+        "zh-Hans": "格雷戈尔把画画时的拖延、办公室的尴尬和猫的捣乱画成彩色短漫，前几格越像真实日常，最后一格的转折就越出人意料。",
+        "zh-Hant": "格雷戈爾把畫畫時的拖延、辦公室的尷尬和貓的搗亂畫成彩色短漫，前幾格越像真實日常，最後一格的轉折就越出人意料。",
+        "en": "Gregor Czaykowski draws procrastinating artists, awkward office moments and cats making trouble. The more familiar his colorful strips start out, the stranger the final panel gets.",
+        "ja": "グレゴル・チャイコフスキが、絵描きの先延ばしや職場の気まずさ、猫のいたずらをカラー短編に。身近な出だしから最後のコマで意外な方向へ転がります。",
+        "ko": "그레고르 차이코프스키는 그림을 미루는 버릇과 직장의 어색함, 고양이의 장난을 컬러 단편으로 그립니다. 익숙하게 시작할수록 마지막 칸의 반전이 엉뚱합니다."
       }
     }
   },
@@ -303,11 +303,11 @@
         "ko": "Loading Artist"
       },
       "source.description": {
-        "zh-Hans": "Gregor Czaykowski 自 2011 年起创作的原创彩色短篇，从想成名的画家出发，把职场、猫咪和种种生活意外画成漫画。",
-        "zh-Hant": "Gregor Czaykowski 自 2011 年起創作的原創彩色短篇，從想成名的畫家出發，把職場、貓咪和種種生活意外畫成漫畫。",
-        "en": "Gregor Czaykowski has drawn these original full-color strips since 2011, turning an artist’s ambitions, office life, cats, and everyday mishaps into comics.",
-        "ja": "グレゴール・チャイコフスキーが2011年から描くカラー短編。アーティストの夢や職場、猫との暮らしを、思いがけないオチのある漫画に。",
-        "ko": "그레고르 차이콥스키가 2011년부터 그린 컬러 단편 만화. 화가의 꿈과 직장 생활, 고양이와 보내는 일상 속 뜻밖의 순간을 담습니다."
+        "zh-Hans": "格雷戈尔把画画时的拖延、办公室的尴尬和猫的捣乱画成彩色短漫，前几格越像真实日常，最后一格的转折就越出人意料。",
+        "zh-Hant": "格雷戈爾把畫畫時的拖延、辦公室的尷尬和貓的搗亂畫成彩色短漫，前幾格越像真實日常，最後一格的轉折就越出人意料。",
+        "en": "Gregor Czaykowski draws procrastinating artists, awkward office moments and cats making trouble. The more familiar his colorful strips start out, the stranger the final panel gets.",
+        "ja": "グレゴル・チャイコフスキが、絵描きの先延ばしや職場の気まずさ、猫のいたずらをカラー短編に。身近な出だしから最後のコマで意外な方向へ転がります。",
+        "ko": "그레고르 차이코프스키는 그림을 미루는 버릇과 직장의 어색함, 고양이의 장난을 컬러 단편으로 그립니다. 익숙하게 시작할수록 마지막 칸의 반전이 엉뚱합니다."
       }
     }
   },
@@ -320,5 +320,12 @@
       "permits": 4,
       "periodMs": 500
     }
-  ]
+  ],
+  "localizedDescriptions": {
+    "zh-Hans": "格雷戈尔把画画时的拖延、办公室的尴尬和猫的捣乱画成彩色短漫，前几格越像真实日常，最后一格的转折就越出人意料。",
+    "zh-Hant": "格雷戈爾把畫畫時的拖延、辦公室的尷尬和貓的搗亂畫成彩色短漫，前幾格越像真實日常，最後一格的轉折就越出人意料。",
+    "en": "Gregor Czaykowski draws procrastinating artists, awkward office moments and cats making trouble. The more familiar his colorful strips start out, the stranger the final panel gets.",
+    "ja": "グレゴル・チャイコフスキが、絵描きの先延ばしや職場の気まずさ、猫のいたずらをカラー短編に。身近な出だしから最後のコマで意外な方向へ転がります。",
+    "ko": "그레고르 차이코프스키는 그림을 미루는 버릇과 직장의 어색함, 고양이의 장난을 컬러 단편으로 그립니다. 익숙하게 시작할수록 마지막 칸의 반전이 엉뚱합니다."
+  }
 }

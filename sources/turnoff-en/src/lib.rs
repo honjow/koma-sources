@@ -8,7 +8,7 @@ const CLIENT: &str = "Koma-Source-turnoff-en/0.1.0";
 const HAS_SETTINGS: bool = false;
 const HAS_FILTERS: bool = true;
 const ORDER_KEY: &str = "chapterOrder_to";
-const DESCRIPTION: &str = "Daniel Stori draws short comics about Linux commands, operating systems and enterprise software development. Shell pipes, Git submodules and the Blue Screen of Death get their turn as the punchline.";
+const DESCRIPTION: &str = "Command-line pipes throw tantrums and blue screens steal the show. Daniel Stori makes geek jokes out of system failures and life as a developer.";
 const METADATA: &[u8] = include_bytes!("../metadata.json");
 const SOURCE_INFO: SourceInfo = SourceInfo {
     id: ID,

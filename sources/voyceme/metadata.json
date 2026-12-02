@@ -1,9 +1,17 @@
 {
+  "localizedDescriptions": {
+    "zh-Hans": "原创企划让漫画创作者把热血打斗与超自然设定搬上全彩长卷，夸张的动作分镜和鲜明的人物造型让冲突迅速升温。",
+    "zh-Hant": "原創企劃讓漫畫創作者把熱血打鬥與超自然設定搬上全彩長卷，誇張的動作分鏡和鮮明的人物造型讓衝突迅速升溫。",
+    "en": "VoyceMe Originals brings explosive fights and supernatural worlds to full-color scroll comics, with bold character designs and fast-moving action.",
+    "ja": "VoyceMeのオリジナル企画では、超常の世界と激しい戦いをフルカラーの縦読み漫画に。大胆なアクションと鮮烈なキャラクター造形が光る。",
+    "ko": "보이스미 오리지널은 초자연적 세계와 격렬한 전투를 컬러 세로형 만화에 담는다. 과감한 액션 연출과 뚜렷한 캐릭터 디자인이 돋보인다."
+  },
+  "version": "0.1.2",
   "icon": "icon.png",
   "nsfw": false,
   "contentRating": "safe",
   "minAppVersion": "1.5.5",
-  "useSearchForFilters": true,
+  "useSearchForFilters": false,
   "homepage": "https://www.voyce.me",
   "localizedNames": {
     "zh-Hans": "Voyce.Me（原创漫画）",
@@ -339,11 +347,11 @@
         "ko": "일요일"
       },
       "source.description": {
-        "zh-Hans": "Voyce.Me 的英语原创漫画专区，包含《The Mad Gate》《God Game》等奇幻动作连载。本源聚焦平台 Originals，排除小说、明确成人内容；匿名阅读限无锁的前 8 个条目。",
-        "zh-Hant": "Voyce.Me 的英語原創漫畫專區，包含《The Mad Gate》《God Game》等奇幻動作連載。本源聚焦平台 Originals，排除小說、明確成人內容；匿名閱讀限無鎖的前 8 個條目。",
-        "en": "Voyce.Me Originals features English-language serials such as The Mad Gate and God Game. This edition focuses on the platform’s original comics, excludes prose novels and explicit adult content, and limits guest reading to the first eight unlocked entries.",
-        "ja": "『The Mad Gate』『God Game』など、英語のオリジナル漫画を掲載するVoyce.Me。プラットフォームのOriginalsを対象とし、小説と明示的な成人向け作品を除外。ゲストで読める範囲は、ロックされていない最初の8話です。",
-        "ko": "The Mad Gate, God Game 등 영어 오리지널 만화를 제공하는 Voyce.Me입니다. 플랫폼의 Originals 작품을 중심으로 하며 소설과 명시적인 성인 콘텐츠는 제외합니다. 비로그인 열람은 잠기지 않은 첫 8개 회차로 제한됩니다."
+        "zh-Hans": "原创企划让漫画创作者把热血打斗与超自然设定搬上全彩长卷，夸张的动作分镜和鲜明的人物造型让冲突迅速升温。",
+        "zh-Hant": "原創企劃讓漫畫創作者把熱血打鬥與超自然設定搬上全彩長卷，誇張的動作分鏡和鮮明的人物造型讓衝突迅速升溫。",
+        "en": "VoyceMe Originals brings explosive fights and supernatural worlds to full-color scroll comics, with bold character designs and fast-moving action.",
+        "ja": "VoyceMeのオリジナル企画では、超常の世界と激しい戦いをフルカラーの縦読み漫画に。大胆なアクションと鮮烈なキャラクター造形が光る。",
+        "ko": "보이스미 오리지널은 초자연적 세계와 격렬한 전투를 컬러 세로형 만화에 담는다. 과감한 액션 연출과 뚜렷한 캐릭터 디자인이 돋보인다."
       },
       "chapter.limited": {
         "zh-Hans": "[访客范围外]",
@@ -365,11 +373,11 @@
         "ko": "Voyce.Me (오리지널)"
       },
       "description": {
-        "zh-Hans": "Voyce.Me 的英语原创漫画专区，包含《The Mad Gate》《God Game》等奇幻动作连载。本源聚焦平台 Originals，排除小说、明确成人内容；匿名阅读限无锁的前 8 个条目。",
-        "zh-Hant": "Voyce.Me 的英語原創漫畫專區，包含《The Mad Gate》《God Game》等奇幻動作連載。本源聚焦平台 Originals，排除小說、明確成人內容；匿名閱讀限無鎖的前 8 個條目。",
-        "en": "Voyce.Me Originals features English-language serials such as The Mad Gate and God Game. This edition focuses on the platform’s original comics, excludes prose novels and explicit adult content, and limits guest reading to the first eight unlocked entries.",
-        "ja": "『The Mad Gate』『God Game』など、英語のオリジナル漫画を掲載するVoyce.Me。プラットフォームのOriginalsを対象とし、小説と明示的な成人向け作品を除外。ゲストで読める範囲は、ロックされていない最初の8話です。",
-        "ko": "The Mad Gate, God Game 등 영어 오리지널 만화를 제공하는 Voyce.Me입니다. 플랫폼의 Originals 작품을 중심으로 하며 소설과 명시적인 성인 콘텐츠는 제외합니다. 비로그인 열람은 잠기지 않은 첫 8개 회차로 제한됩니다."
+        "zh-Hans": "原创企划让漫画创作者把热血打斗与超自然设定搬上全彩长卷，夸张的动作分镜和鲜明的人物造型让冲突迅速升温。",
+        "zh-Hant": "原創企劃讓漫畫創作者把熱血打鬥與超自然設定搬上全彩長卷，誇張的動作分鏡和鮮明的人物造型讓衝突迅速升溫。",
+        "en": "VoyceMe Originals brings explosive fights and supernatural worlds to full-color scroll comics, with bold character designs and fast-moving action.",
+        "ja": "VoyceMeのオリジナル企画では、超常の世界と激しい戦いをフルカラーの縦読み漫画に。大胆なアクションと鮮烈なキャラクター造形が光る。",
+        "ko": "보이스미 오리지널은 초자연적 세계와 격렬한 전투를 컬러 세로형 만화에 담는다. 과감한 액션 연출과 뚜렷한 캐릭터 디자인이 돋보인다."
       }
     }
   },

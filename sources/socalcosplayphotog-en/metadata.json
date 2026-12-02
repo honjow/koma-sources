@@ -1,15 +1,35 @@
 {
+  "presentation": {
+    "version": 1,
+    "defaultLocale": "en",
+    "texts": {
+      "description": {
+        "zh-Hans": "南加州摄影师把镜头交给动漫博览会上的角色扮演者，再走近一位位扮演者，用人物专题细看服装、妆容与角色神态。",
+        "zh-Hant": "南加州攝影師把鏡頭交給動漫博覽會上的角色扮演者，再走近一位位扮演者，用人物專題細看服裝、妝容與角色神態。",
+        "en": "Southern California photographer JC spotlights Anime Expo cosplayers, getting close to the costumes, makeup and expressions that bring characters to life.",
+        "ja": "南カリフォルニアの写真家JCがアニメ・エキスポのコスプレイヤーに密着。個人特集では衣装やメイク、役になりきった表情に迫る。",
+        "ko": "남부 캘리포니아 사진가 JC가 애니메 엑스포의 코스플레이어를 조명한다. 인물별 화보에서 의상과 분장, 캐릭터를 살린 표정이 돋보인다."
+      }
+    }
+  },
+  "localizedDescriptions": {
+    "zh-Hans": "南加州摄影师把镜头交给动漫博览会上的角色扮演者，再走近一位位扮演者，用人物专题细看服装、妆容与角色神态。",
+    "zh-Hant": "南加州攝影師把鏡頭交給動漫博覽會上的角色扮演者，再走近一位位扮演者，用人物專題細看服裝、妝容與角色神態。",
+    "en": "Southern California photographer JC spotlights Anime Expo cosplayers, getting close to the costumes, makeup and expressions that bring characters to life.",
+    "ja": "南カリフォルニアの写真家JCがアニメ・エキスポのコスプレイヤーに密着。個人特集では衣装やメイク、役になりきった表情に迫る。",
+    "ko": "남부 캘리포니아 사진가 JC가 애니메 엑스포의 코스플레이어를 조명한다. 인물별 화보에서 의상과 분장, 캐릭터를 살린 표정이 돋보인다."
+  },
   "id": "com.socalcosplayphotog.en.koma",
   "name": "SoCal Cosplay Photog",
   "homepage": "https://socalcosplayphotog.com/featuredcosplayer/",
   "language": "en",
   "author": "Koma source contributors",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "nsfw": false,
   "contentRating": "suggestive",
   "minAppVersion": "1.5.5",
   "icon": "icon.png",
-  "useSearchForFilters": true,
+  "useSearchForFilters": false,
   "requestLimits": [
     {
       "group": "socalcosplayphotog-en-public",
@@ -201,11 +221,11 @@
         "ko": "SoCal 코스프레 사진"
       },
       "source.description": {
-        "zh-Hans": "摄影者 JC 的南加州 Cosplay 档案，收录 Anime Expo 现场图库和 Featured Cosplayer 人物摄影。",
-        "zh-Hant": "攝影者 JC 的南加州 Cosplay 檔案，收錄 Anime Expo 現場圖庫和 Featured Cosplayer 人物攝影。",
-        "en": "JC’s Southern California cosplay photography archive includes the Anime Expo gallery and Featured Cosplayer profiles.",
-        "ja": "JC による南カリフォルニアのコスプレ写真。Anime Expo や注目コスプレイヤーのポートレートを収録。",
-        "ko": "JC의 남부 캘리포니아 코스프레 사진입니다. Anime Expo 현장과 코스플레이어 인물 사진을 수록합니다."
+        "zh-Hans": "南加州摄影师把镜头交给动漫博览会上的角色扮演者，再走近一位位扮演者，用人物专题细看服装、妆容与角色神态。",
+        "zh-Hant": "南加州攝影師把鏡頭交給動漫博覽會上的角色扮演者，再走近一位位扮演者，用人物專題細看服裝、妝容與角色神態。",
+        "en": "Southern California photographer JC spotlights Anime Expo cosplayers, getting close to the costumes, makeup and expressions that bring characters to life.",
+        "ja": "南カリフォルニアの写真家JCがアニメ・エキスポのコスプレイヤーに密着。個人特集では衣装やメイク、役になりきった表情に迫る。",
+        "ko": "남부 캘리포니아 사진가 JC가 애니메 엑스포의 코스플레이어를 조명한다. 인물별 화보에서 의상과 분장, 캐릭터를 살린 표정이 돋보인다."
       },
       "source.author": {
         "zh-Hans": "Koma source contributors",

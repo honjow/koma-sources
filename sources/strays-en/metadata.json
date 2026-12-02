@@ -1,8 +1,15 @@
 {
+  "localizedDescriptions": {
+    "zh-Hans": "能化身为狼的孤儿米拉缠上沉默的佣兵，两人在异族共居的奇幻大陆结伴求生，也逐渐拼起彼此不愿提起的往事。",
+    "zh-Hant": "能化身為狼的孤兒米拉纏上沉默的傭兵，兩人在異族共居的奇幻大陸結伴求生，也逐漸拼起彼此不願提起的往事。",
+    "en": "Meela, an orphan who can turn into a wolf, tags along with a taciturn mercenary. Their fantasy journey slowly reveals the pasts they rarely speak of.",
+    "ja": "狼に変身できる孤児ミーラは無口な傭兵についていく。さまざまな種族が暮らす異世界を旅するうち、二人の語られなかった過去が見えてくる。",
+    "ko": "늑대로 변하는 고아 밀라는 말수 적은 용병을 따라나선다. 여러 종족이 사는 판타지 대륙을 함께 떠돌며 서로의 말 못 할 과거를 맞춰 간다."
+  },
   "id": "com.strays.en.koma",
   "sourceId": "com.strays.en.koma",
   "name": "Strays",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "language": "en",
   "homepage": "https://www.straysonline.com/chapters/archives/",
   "author": "Koma source contributors",
@@ -10,7 +17,7 @@
   "contentRating": "safe",
   "minAppVersion": "1.5.5",
   "icon": "icon.png",
-  "useSearchForFilters": true,
+  "useSearchForFilters": false,
   "requestLimits": [
     {
       "group": "strays-en-site",
@@ -39,11 +46,11 @@
         "ko": "Strays"
       },
       "description": {
-        "zh-Hans": "狼族孤儿 Meela 与沉默的佣兵 Feral 结伴，在奇幻大陆 Meoley 追查各自的往事。收录作者官网已完结的三卷正篇与尾声。",
-        "zh-Hant": "狼族孤女 Meela 與沉默的傭兵 Feral 結伴，在奇幻大陸 Meoley 探尋彼此的往事。收錄作者官網已完結的三卷正篇與尾聲。",
-        "en": "A young wolf-shifter named Meela and a taciturn mercenary named Feral uncover their pasts in the world of Meoley. The creators’ site has all three volumes and the epilogue.",
-        "ja": "狼に変身する少女ミーラと寡黙な傭兵フェラルが、異世界メオリーでそれぞれの過去に向き合う。作者サイトで完結した全3巻とエピローグを収録。",
-        "ko": "늑대로 변할 수 있는 소녀 밀라와 말 없는 용병 페럴이 메올리에서 각자의 과거를 마주합니다. 작가 공식 사이트에 공개된 완결 본편 세 권과 에필로그를 담았습니다."
+        "zh-Hans": "能化身为狼的孤儿米拉缠上沉默的佣兵，两人在异族共居的奇幻大陆结伴求生，也逐渐拼起彼此不愿提起的往事。",
+        "zh-Hant": "能化身為狼的孤兒米拉纏上沉默的傭兵，兩人在異族共居的奇幻大陸結伴求生，也逐漸拼起彼此不願提起的往事。",
+        "en": "Meela, an orphan who can turn into a wolf, tags along with a taciturn mercenary. Their fantasy journey slowly reveals the pasts they rarely speak of.",
+        "ja": "狼に変身できる孤児ミーラは無口な傭兵についていく。さまざまな種族が暮らす異世界を旅するうち、二人の語られなかった過去が見えてくる。",
+        "ko": "늑대로 변하는 고아 밀라는 말수 적은 용병을 따라나선다. 여러 종족이 사는 판타지 대륙을 함께 떠돌며 서로의 말 못 할 과거를 맞춰 간다."
       }
     }
   },
@@ -241,11 +248,11 @@
         "ko": "최신순"
       },
       "source.description": {
-        "zh-Hans": "狼族孤儿 Meela 与沉默的佣兵 Feral 结伴，在奇幻大陆 Meoley 追查各自的往事。收录作者官网已完结的三卷正篇与尾声。",
-        "zh-Hant": "狼族孤女 Meela 與沉默的傭兵 Feral 結伴，在奇幻大陸 Meoley 探尋彼此的往事。收錄作者官網已完結的三卷正篇與尾聲。",
-        "en": "A young wolf-shifter named Meela and a taciturn mercenary named Feral uncover their pasts in the world of Meoley. The creators’ site has all three volumes and the epilogue.",
-        "ja": "狼に変身する少女ミーラと寡黙な傭兵フェラルが、異世界メオリーでそれぞれの過去に向き合う。作者サイトで完結した全3巻とエピローグを収録。",
-        "ko": "늑대로 변할 수 있는 소녀 밀라와 말 없는 용병 페럴이 메올리에서 각자의 과거를 마주합니다. 작가 공식 사이트에 공개된 완결 본편 세 권과 에필로그를 담았습니다."
+        "zh-Hans": "能化身为狼的孤儿米拉缠上沉默的佣兵，两人在异族共居的奇幻大陆结伴求生，也逐渐拼起彼此不愿提起的往事。",
+        "zh-Hant": "能化身為狼的孤兒米拉纏上沉默的傭兵，兩人在異族共居的奇幻大陸結伴求生，也逐漸拼起彼此不願提起的往事。",
+        "en": "Meela, an orphan who can turn into a wolf, tags along with a taciturn mercenary. Their fantasy journey slowly reveals the pasts they rarely speak of.",
+        "ja": "狼に変身できる孤児ミーラは無口な傭兵についていく。さまざまな種族が暮らす異世界を旅するうち、二人の語られなかった過去が見えてくる。",
+        "ko": "늑대로 변하는 고아 밀라는 말수 적은 용병을 따라나선다. 여러 종족이 사는 판타지 대륙을 함께 떠돌며 서로의 말 못 할 과거를 맞춰 간다."
       },
       "status.ongoing": {
         "zh-Hans": "连载中",

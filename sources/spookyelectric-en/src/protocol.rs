@@ -88,23 +88,8 @@ fn listings(r: &[u8]) -> Result<Value> {
     Ok(json!({"listings":[listing(r,"archive","listing.archive")?]}))
 }
 
-fn filters(r: &[u8]) -> Result<Value> {
-    let all = label(r, "filter.all")?;
-    let years = [
-        "2019", "2017", "2016", "2015", "2014", "2013", "2012", "2011", "2010", "2009", "2008",
-        "2007", "2006", "2005",
-    ];
-    let mut options = alloc::vec![("", all.as_str())];
-    options.extend(years.into_iter().map(|y| (y, y)));
-    Ok(search_filters(
-        r,
-        alloc::vec![port_support::select(
-            "year",
-            &label(r, "filter.year")?,
-            "search",
-            &options
-        )],
-    ))
+fn filters(_: &[u8]) -> Result<Value> {
+    Ok(json!({"filters":[],"useSearchForFilters":false}))
 }
 
 fn browse(v: &Value, search: bool) -> Result<Value> {

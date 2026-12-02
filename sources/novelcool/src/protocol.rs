@@ -141,14 +141,11 @@ fn browse(v: &Value, search: bool) -> Result<Value> {
     Ok(list_out(out, next))
 }
 fn filters(r: &[u8]) -> Result<Value> {
-    let mut out = json!({"filters":[select(r,"order","filter.order",&[("popular","filter.popular"),("latest","filter.latest")],"popular")?, select(r,"genre","filter.genre",&[("","filter.any"),("4","filter.action"),("11","filter.comedy"),("2","filter.fantasy"),("1","filter.adventure"),("9","filter.romance"),("3","filter.scifi")],"")?, select(r,"status","filter.status",&[("","filter.any"),("ongoing","filter.ongoing"),("completed","filter.completed")],"")?]} );
+    let mut out = json!({"filters":[select(r,"genre","filter.genre",&[("","filter.any"),("4","filter.action"),("11","filter.comedy"),("2","filter.fantasy"),("1","filter.adventure"),("9","filter.romance"),("3","filter.scifi")],"")?, select(r,"status","filter.status",&[("","filter.any"),("ongoing","filter.ongoing"),("completed","filter.completed")],"")?]} );
     for filter in out["filters"].as_array_mut().ok_or("internal_error")? {
         filter["scope"] = json!("search");
     }
-    // Opt in only on hosts which route empty-query search/filter state together.
-    if koma_source_sdk::source_protocol::feature(r, b"source_filter_search_without_query_v1") {
-        out["useSearchForFilters"] = json!(true);
-    }
+    out["useSearchForFilters"] = json!(false);
     Ok(out)
 }
 fn book(v: &Value) -> Result<(String, Node)> {

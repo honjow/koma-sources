@@ -8,7 +8,7 @@ const CLIENT: &str = "Koma-Source-superherogirl-en/0.1.0";
 const HAS_SETTINGS: bool = true;
 const HAS_FILTERS: bool = true;
 const ORDER_KEY: &str = "chapterOrder_shg";
-const DESCRIPTION: &str = "Faith Erin Hicks’s black-and-white strips follow a young superhero as she juggles monsters, rent and everyday life. The archive is the original web edition.";
+const DESCRIPTION: &str = "A hero in a secondhand cape can beat alien monsters but melts around kittens. This black-and-white Eisner winner finds humor in the everyday trials of hero life.";
 const METADATA: &[u8] = include_bytes!("../metadata.json");
 const SOURCE_INFO: SourceInfo = SourceInfo {
     id: ID,

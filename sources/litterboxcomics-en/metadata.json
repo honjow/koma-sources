@@ -2,7 +2,7 @@
   "id": "com.litterboxcomics.en.koma",
   "sourceId": "com.litterboxcomics.en.koma",
   "name": "Litterbox Comics",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "language": "en",
   "homepage": "https://www.litterboxcomics.com",
   "author": "Koma source contributors",
@@ -266,11 +266,11 @@
         "ko": "만화"
       },
       "source.description": {
-        "zh-Hans": "Chesca Hause 用猫咪一家描绘养育两个男孩的日常，把夫妻相处、儿童的奇思妙想与动物冷知识画成短篇。这里收录官网公开的主线漫画，保留原版分镜与说明。",
-        "zh-Hant": "Chesca Hause 用貓咪一家描繪養育兩個男孩的日常，把夫妻相處、孩子的奇思妙想與動物冷知識畫成短篇。這裡收錄官網公開的主線漫畫，保留原版分鏡與說明。",
-        "en": "Chesca Hause turns life with two boys into Litterbox Comics, a family of cats whose parenting mishaps mingle with odd animal facts. This edition follows the public main-comic archive, preserving the original panels and captions.",
-        "ja": "Chesca Hauseが二人の男の子を育てる日常を、猫の家族の短編に。夫婦のやり取りや子どもの発想に動物の豆知識が加わります。公式サイトで公開中の本編を、元のコマと説明で読めます。",
-        "ko": "Chesca Hause가 두 아들을 키우는 일상을 고양이 가족의 짧은 만화로 그립니다. 육아의 소동에 동물에 관한 뜻밖의 상식을 곁들이며, 공식 사이트에서 공개한 본편의 원래 컷과 설명을 담습니다."
+        "zh-Hans": "切斯卡豪斯把养育两个男孩的趣事画成猫咪一家的生活，饭桌上的较劲和孩子自成一套的逻辑，几格就能让家长会心一笑。",
+        "zh-Hant": "切斯卡豪斯把養育兩個男孩的趣事畫成貓咪一家的生活，飯桌上的較勁和孩子自成一套的邏輯，幾格就能讓家長會心一笑。",
+        "en": "Chesca Hause turns life with two boys into a family of cats. Mealtime standoffs and impeccable kid logic give parents something to laugh about in just a few panels.",
+        "ja": "チェスカ・ハウズが二人の息子との暮らしを猫一家の漫画に。食卓での攻防や子ども独自の理屈に、親なら数コマで思わず笑ってしまいます。",
+        "ko": "체스카 하우스는 두 아들을 키우며 겪은 일을 고양이 가족의 이야기로 그립니다. 식탁에서의 실랑이와 아이들만의 논리에 부모라면 몇 컷 만에 웃음이 납니다."
       }
     },
     "version": 1
@@ -287,15 +287,15 @@
         "ko": "Litterbox Comics"
       },
       "description": {
-        "zh-Hans": "Chesca Hause 用猫咪一家描绘养育两个男孩的日常，把夫妻相处、儿童的奇思妙想与动物冷知识画成短篇。这里收录官网公开的主线漫画，保留原版分镜与说明。",
-        "zh-Hant": "Chesca Hause 用貓咪一家描繪養育兩個男孩的日常，把夫妻相處、孩子的奇思妙想與動物冷知識畫成短篇。這裡收錄官網公開的主線漫畫，保留原版分鏡與說明。",
-        "en": "Chesca Hause turns life with two boys into Litterbox Comics, a family of cats whose parenting mishaps mingle with odd animal facts. This edition follows the public main-comic archive, preserving the original panels and captions.",
-        "ja": "Chesca Hauseが二人の男の子を育てる日常を、猫の家族の短編に。夫婦のやり取りや子どもの発想に動物の豆知識が加わります。公式サイトで公開中の本編を、元のコマと説明で読めます。",
-        "ko": "Chesca Hause가 두 아들을 키우는 일상을 고양이 가족의 짧은 만화로 그립니다. 육아의 소동에 동물에 관한 뜻밖의 상식을 곁들이며, 공식 사이트에서 공개한 본편의 원래 컷과 설명을 담습니다."
+        "zh-Hans": "切斯卡豪斯把养育两个男孩的趣事画成猫咪一家的生活，饭桌上的较劲和孩子自成一套的逻辑，几格就能让家长会心一笑。",
+        "zh-Hant": "切斯卡豪斯把養育兩個男孩的趣事畫成貓咪一家的生活，飯桌上的較勁和孩子自成一套的邏輯，幾格就能讓家長會心一笑。",
+        "en": "Chesca Hause turns life with two boys into a family of cats. Mealtime standoffs and impeccable kid logic give parents something to laugh about in just a few panels.",
+        "ja": "チェスカ・ハウズが二人の息子との暮らしを猫一家の漫画に。食卓での攻防や子ども独自の理屈に、親なら数コマで思わず笑ってしまいます。",
+        "ko": "체스카 하우스는 두 아들을 키우며 겪은 일을 고양이 가족의 이야기로 그립니다. 식탁에서의 실랑이와 아이들만의 논리에 부모라면 몇 컷 만에 웃음이 납니다."
       }
     }
   },
-  "useSearchForFilters": true,
+  "useSearchForFilters": false,
   "requestLimits": [
     {
       "group": "litterboxcomics-en-site",
@@ -321,5 +321,12 @@
       "outputSha256": "75f9094fa526b5a61d938943056e009ca118c99b4556b554bf4b9239e791f1da",
       "processing": "保持官方原生像素、填色与图形；仅居中置于最小透明方画布，不放大、不重绘、不另加圆角、阴影或底板。"
     }
+  },
+  "localizedDescriptions": {
+    "zh-Hans": "切斯卡豪斯把养育两个男孩的趣事画成猫咪一家的生活，饭桌上的较劲和孩子自成一套的逻辑，几格就能让家长会心一笑。",
+    "zh-Hant": "切斯卡豪斯把養育兩個男孩的趣事畫成貓咪一家的生活，飯桌上的較勁和孩子自成一套的邏輯，幾格就能讓家長會心一笑。",
+    "en": "Chesca Hause turns life with two boys into a family of cats. Mealtime standoffs and impeccable kid logic give parents something to laugh about in just a few panels.",
+    "ja": "チェスカ・ハウズが二人の息子との暮らしを猫一家の漫画に。食卓での攻防や子ども独自の理屈に、親なら数コマで思わず笑ってしまいます。",
+    "ko": "체스카 하우스는 두 아들을 키우며 겪은 일을 고양이 가족의 이야기로 그립니다. 식탁에서의 실랑이와 아이들만의 논리에 부모라면 몇 컷 만에 웃음이 납니다."
   }
 }

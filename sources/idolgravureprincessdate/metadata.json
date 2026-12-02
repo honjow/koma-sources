@@ -10,11 +10,11 @@
     "ko": "Idol.gravureprincess.date"
   },
   "localizedDescriptions": {
-    "zh-Hans": "日本偶像与声优的写真档案，按团体与杂志刊号收录，包括《Young Champion》和《声优大奖赛》。",
-    "zh-Hant": "日本偶像與聲優的寫真檔案，按團體與雜誌刊號收錄，包括《Young Champion》和《聲優大獎賽》。",
-    "en": "A Japanese idol and voice-actor photo archive organized by groups and magazine issues, including Young Champion and Seigura.",
-    "ja": "日本のアイドルと声優のグラビアを、グループや『ヤングチャンピオン』『声優グランプリ』などの雑誌号別に収録したアーカイブです。",
-    "ko": "일본 아이돌과 성우의 화보를 그룹과 잡지 호수별로 모은 아카이브로, 영 챔피언과 성우 그랑프리 등을 수록합니다."
+    "zh-Hans": "把日本偶像和声优的旧刊写真放在一起看，从青年漫画杂志的取景到声优刊物的肖像，能看到不同年代的造型审美。",
+    "zh-Hant": "把日本偶像和聲優的舊刊寫真放在一起看，從青年漫畫雜誌的取景到聲優刊物的肖像，能看到不同年代的造型審美。",
+    "en": "Older Japanese idol and voice-actor shoots bring different eras of styling into view, from the locations chosen by manga magazines to the portraits in voice-acting publications.",
+    "ja": "日本のアイドルや声優の懐かしいグラビア。青年漫画誌のロケ写真と声優誌のポートレートを見比べると、時代ごとの装いが見えてきます。",
+    "ko": "일본 아이돌과 성우의 예전 화보를 모았습니다. 청년 만화 잡지의 로케이션 촬영과 성우 잡지의 인물 사진에서 시대마다 다른 스타일을 볼 수 있습니다."
   },
   "requestLimits": [
     {
@@ -38,11 +38,11 @@
         "ko": "Idol.gravureprincess.date"
       },
       "source.description": {
-        "zh-Hans": "日本偶像与声优的写真档案，按团体与杂志刊号收录，包括《Young Champion》和《声优大奖赛》。",
-        "zh-Hant": "日本偶像與聲優的寫真檔案，按團體與雜誌刊號收錄，包括《Young Champion》和《聲優大獎賽》。",
-        "en": "A Japanese idol and voice-actor photo archive organized by groups and magazine issues, including Young Champion and Seigura.",
-        "ja": "日本のアイドルと声優のグラビアを、グループや『ヤングチャンピオン』『声優グランプリ』などの雑誌号別に収録したアーカイブです。",
-        "ko": "일본 아이돌과 성우의 화보를 그룹과 잡지 호수별로 모은 아카이브로, 영 챔피언과 성우 그랑프리 등을 수록합니다."
+        "zh-Hans": "把日本偶像和声优的旧刊写真放在一起看，从青年漫画杂志的取景到声优刊物的肖像，能看到不同年代的造型审美。",
+        "zh-Hant": "把日本偶像和聲優的舊刊寫真放在一起看，從青年漫畫雜誌的取景到聲優刊物的肖像，能看到不同年代的造型審美。",
+        "en": "Older Japanese idol and voice-actor shoots bring different eras of styling into view, from the locations chosen by manga magazines to the portraits in voice-acting publications.",
+        "ja": "日本のアイドルや声優の懐かしいグラビア。青年漫画誌のロケ写真と声優誌のポートレートを見比べると、時代ごとの装いが見えてきます。",
+        "ko": "일본 아이돌과 성우의 예전 화보를 모았습니다. 청년 만화 잡지의 로케이션 촬영과 성우 잡지의 인물 사진에서 시대마다 다른 스타일을 볼 수 있습니다."
       },
       "listing.latest": {
         "zh-Hans": "最新发布",
@@ -127,6 +127,20 @@
         "en": "Filter by people and other labels supplied by the website.",
         "ja": "配信元の人物などのラベルで絞り込みます。",
         "ko": "사이트의 인물 및 기타 라벨로 필터링합니다."
+      }
+    }
+  },
+  "version": "0.1.2",
+  "presentation": {
+    "version": 1,
+    "defaultLocale": "ja",
+    "texts": {
+      "description": {
+        "zh-Hans": "把日本偶像和声优的旧刊写真放在一起看，从青年漫画杂志的取景到声优刊物的肖像，能看到不同年代的造型审美。",
+        "zh-Hant": "把日本偶像和聲優的舊刊寫真放在一起看，從青年漫畫雜誌的取景到聲優刊物的肖像，能看到不同年代的造型審美。",
+        "en": "Older Japanese idol and voice-actor shoots bring different eras of styling into view, from the locations chosen by manga magazines to the portraits in voice-acting publications.",
+        "ja": "日本のアイドルや声優の懐かしいグラビア。青年漫画誌のロケ写真と声優誌のポートレートを見比べると、時代ごとの装いが見えてきます。",
+        "ko": "일본 아이돌과 성우의 예전 화보를 모았습니다. 청년 만화 잡지의 로케이션 촬영과 성우 잡지의 인물 사진에서 시대마다 다른 스타일을 볼 수 있습니다."
       }
     }
   }

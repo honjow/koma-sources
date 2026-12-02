@@ -29,8 +29,7 @@ const ARCHIVE: &str = "https://xkcd.com/archive/";
 const COVER: &str = "https://xkcd.com/s/0b7742.png";
 const CHAPTERS_PER_RESPONSE: usize = 1000;
 const ARCHIVE_SELECTION_SIZE: usize = 2048;
-const DESCRIPTION: &str =
-    "Randall Munroe’s original English webcomic about math, language and dry humor. Open interactive comics on the official site.";
+const DESCRIPTION: &str = "Randall Munroe's stick figures find dry humor in math, science and programmer obsessions, often with an extra joke in the original site's hover text.";
 const SOURCE_INFO: SourceInfo = SourceInfo {
     id: "com.xkcd.en.koma",
     name: "xkcd",
@@ -495,7 +494,8 @@ fn localized(request: &[u8], settings: bool) -> Result<Value> {
     }
     Ok(json!({"listings":[{
         "id":"popular", "name":label("listing.popular","xkcd Comics")?,
-        "supportsPaging":Organization::from_settings(&input) != Organization::Single
+        "supportsPaging":Organization::from_settings(&input) != Organization::Single,
+        "supportsFilters":false
     }]}))
 }
 
@@ -536,7 +536,10 @@ fn run_get_home(_: &[u8]) -> u32 {
     write_error("get_home", "unsupported", "home unsupported")
 }
 fn run_get_filters(_: &[u8]) -> u32 {
-    write_error("get_filters", "unsupported", "filters unsupported")
+    port::write_result(
+        "get_filters",
+        Ok(json!({"filters":[],"useSearchForFilters":false})),
+    )
 }
 fn run_search(_: &[u8]) -> u32 {
     write_error("search", "unsupported", "search unsupported")

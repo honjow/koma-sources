@@ -48,15 +48,12 @@ fn filters(r: &[u8]) -> Result<Value> {
         .iter()
         .map(|(id, name)| (*id, name.as_str()))
         .collect();
-    Ok(search_filters(
-        r,
-        alloc::vec![port_support::select(
-            "category",
-            &label(r, "filter.category")?,
-            "search",
-            &options,
-        )],
-    ))
+    Ok(search_filters(alloc::vec![port_support::select(
+        "category",
+        &label(r, "filter.category")?,
+        "search",
+        &options,
+    )]))
 }
 
 // WORKS is the photographer's literal portfolio data. Decode its string/number fields,

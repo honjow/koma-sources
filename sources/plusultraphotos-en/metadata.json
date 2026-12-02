@@ -3,12 +3,12 @@
   "name": "Plus Ultra Event Photos",
   "language": "en",
   "homepage": "https://plusultraentertainment.com/photos/",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "author": "Koma source contributors",
   "contentRating": "suggestive",
   "nsfw": false,
   "minAppVersion": "1.5.5",
-  "useSearchForFilters": true,
+  "useSearchForFilters": false,
   "icon": "icon.png",
   "localization": {
     "version": 1,
@@ -162,11 +162,11 @@
         "ko": "Plus Ultra 행사 사진"
       },
       "source.description": {
-        "zh-Hans": "Plus Ultra Entertainment 官网的公开漫展活动与角色扮演现场照片。",
-        "zh-Hant": "Plus Ultra Entertainment 官網的公開漫展活動與角色扮演現場照片。",
-        "en": "Public convention event and cosplay photography hosted by Plus Ultra Entertainment.",
-        "ja": "Plus Ultra Entertainment が公開するイベントやコスプレの写真。",
-        "ko": "Plus Ultra Entertainment가 공개하는 행사와 코스프레 사진입니다."
+        "zh-Hans": "纽约动漫展派对、华盛顿漫展走秀与会场摄影棚尽收镜头，不同摄影师拍下的造型和舞台风格各有辨识度。",
+        "zh-Hant": "紐約動漫展派對、華盛頓漫展走秀與會場攝影棚盡收鏡頭，不同攝影師拍下的造型和舞台風格各有辨識度。",
+        "en": "From AnimeNYC after-parties and Awesome Con catwalks to convention photo booths, different photographers give costumes and stage moments their own look.",
+        "ja": "AnimeNYCのアフターパーティー、ワシントンのAwesome Conのランウェイ、会場のフォトブースまで。衣装やステージを撮る写真家それぞれの持ち味が見えます。",
+        "ko": "애니메 NYC 뒤풀이, 워싱턴 어썸콘 런웨이, 행사장 포토 부스를 담았습니다. 여러 사진가가 의상과 무대의 순간을 각자의 스타일로 보여 줍니다."
       },
       "source.author": {
         "zh-Hans": "Koma source contributors",
@@ -214,5 +214,25 @@
       "permits": 3,
       "periodMs": 1000
     }
-  ]
+  ],
+  "localizedDescriptions": {
+    "zh-Hans": "纽约动漫展派对、华盛顿漫展走秀与会场摄影棚尽收镜头，不同摄影师拍下的造型和舞台风格各有辨识度。",
+    "zh-Hant": "紐約動漫展派對、華盛頓漫展走秀與會場攝影棚盡收鏡頭，不同攝影師拍下的造型和舞台風格各有辨識度。",
+    "en": "From AnimeNYC after-parties and Awesome Con catwalks to convention photo booths, different photographers give costumes and stage moments their own look.",
+    "ja": "AnimeNYCのアフターパーティー、ワシントンのAwesome Conのランウェイ、会場のフォトブースまで。衣装やステージを撮る写真家それぞれの持ち味が見えます。",
+    "ko": "애니메 NYC 뒤풀이, 워싱턴 어썸콘 런웨이, 행사장 포토 부스를 담았습니다. 여러 사진가가 의상과 무대의 순간을 각자의 스타일로 보여 줍니다."
+  },
+  "presentation": {
+    "version": 1,
+    "defaultLocale": "en",
+    "texts": {
+      "description": {
+        "zh-Hans": "纽约动漫展派对、华盛顿漫展走秀与会场摄影棚尽收镜头，不同摄影师拍下的造型和舞台风格各有辨识度。",
+        "zh-Hant": "紐約動漫展派對、華盛頓漫展走秀與會場攝影棚盡收鏡頭，不同攝影師拍下的造型和舞台風格各有辨識度。",
+        "en": "From AnimeNYC after-parties and Awesome Con catwalks to convention photo booths, different photographers give costumes and stage moments their own look.",
+        "ja": "AnimeNYCのアフターパーティー、ワシントンのAwesome Conのランウェイ、会場のフォトブースまで。衣装やステージを撮る写真家それぞれの持ち味が見えます。",
+        "ko": "애니메 NYC 뒤풀이, 워싱턴 어썸콘 런웨이, 행사장 포토 부스를 담았습니다. 여러 사진가가 의상과 무대의 순간을 각자의 스타일로 보여 줍니다."
+      }
+    }
+  }
 }

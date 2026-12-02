@@ -16,12 +16,9 @@ fn listings(r: &[u8]) -> Result<Value> {
         json!({"listings":[{"id":"catalog","name":label(r,"listing.catalog")?,"supportsPaging":false,"supportsFilters":false}]}),
     )
 }
-fn filters(r: &[u8]) -> Result<Value> {
-    let mut out = json!({"filters":[{"id":"version","type":"select","name":label(r,"filter.version")?,"scope":"search","default":"all","options":[{"value":"all","label":label(r,"version.all")?},{"value":"page","label":label(r,"version.main")?},{"value":"dbm-colors","label":label(r,"version.color")?}]}]});
-    if koma_source_sdk::source_protocol::feature(r, b"source_filter_search_without_query_v1") {
-        out["useSearchForFilters"] = json!(true)
-    };
-    Ok(out)
+fn filters(_: &[u8]) -> Result<Value> {
+    // Keep accepting the former option in search requests for saved presets.
+    Ok(json!({"filters":[],"useSearchForFilters":false}))
 }
 fn books() -> Result<Vec<Value>> {
     let doc = document(&format!("{BASE}/en/read.html"))?;

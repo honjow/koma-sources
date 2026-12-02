@@ -6,9 +6,9 @@ const LANG_BYTES: &[u8] = b"en";
 const BASE: &str = "https://diggercomic.com";
 const CLIENT: &str = "Koma-Source-diggercomic-en/0.1.0";
 const HAS_SETTINGS: bool = true;
-const HAS_FILTERS: bool = true;
+const HAS_FILTERS: bool = false;
 const ORDER_KEY: &str = "chapterOrder_dg";
-const DESCRIPTION: &str = "Ursula Vernon’s black-and-white fantasy follows Digger, a wombat whose digging takes her to an unfamiliar temple and into a story of gods and shadows. The original serial is complete.";
+const DESCRIPTION: &str = "A practical wombat digs into an unfamiliar temple and finds herself tangled up with gods and shadows. Ursula Vernon’s Hugo-winning fantasy pairs black-and-white art with dry humor.";
 const METADATA: &[u8] = include_bytes!("../metadata.json");
 const SOURCE_INFO: SourceInfo = SourceInfo {
     id: ID,

@@ -1,4 +1,12 @@
 {
+  "version": "0.1.1",
+  "localizedDescriptions": {
+    "zh-Hans": "意大利语独立网漫里，异星科幻长篇和本地作者的幻想连载并排生长，也能看到创作者为跨语种读者制作的译本。",
+    "zh-Hant": "義大利語獨立網漫裡，異星科幻長篇和本地作者的幻想連載並排生長，也能看到創作者為跨語種讀者製作的譯本。",
+    "en": "Italian-language indie webcomics bring planetary science fiction together with fantasy by Italian creators, including editions made to carry stories across languages.",
+    "ja": "イタリア語のインディー漫画が集まる場所です。異星を舞台にした長編SFやイタリアの作家によるファンタジー、言語の壁を越えて届けられた翻訳版が並びます。",
+    "ko": "이탈리아어 인디 웹코믹에는 낯선 행성을 무대로 한 장편 SF와 현지 창작자의 판타지 연재, 작품을 다른 언어권 독자에게 전하는 번역판이 모여 있습니다."
+  },
   "icon": "icon.png",
   "localizedNames": {
     "zh-Hans": "Comic Fury（意大利语）",
@@ -13,11 +21,11 @@
     "defaultLocale": "en",
     "messages": {
       "source.description": {
-        "zh-Hans": "Comic Fury 上由创作者发布的意大利语网漫，包括《Tangled River-  versione italiana》。部分作品保留作者随原图发布的逐话附言。",
-        "zh-Hant": "Comic Fury 上由創作者發表的義大利語網路漫畫，包括《Tangled River-  versione italiana》。部分作品保留作者隨原圖發表的逐話附言。",
-        "en": "Italian webcomics published by creators on Comic Fury, including Tangled River-  versione italiana. Some comics include notes posted by their authors alongside the originals.",
-        "ja": "Comic Fury で作者が公開するイタリア語のウェブ漫画を収録。『Tangled River-  versione italiana』などの作品があり、一部には作者による各話の補足が付いています。",
-        "ko": "Comic Fury에서 창작자가 공개하는 이탈리아어 웹코믹으로, Tangled River-  versione italiana 등의 작품을 만날 수 있습니다. 일부 작품에는 회차별 작가의 말이 있습니다."
+        "zh-Hans": "意大利语独立网漫里，异星科幻长篇和本地作者的幻想连载并排生长，也能看到创作者为跨语种读者制作的译本。",
+        "zh-Hant": "義大利語獨立網漫裡，異星科幻長篇和本地作者的幻想連載並排生長，也能看到創作者為跨語種讀者製作的譯本。",
+        "en": "Italian-language indie webcomics bring planetary science fiction together with fantasy by Italian creators, including editions made to carry stories across languages.",
+        "ja": "イタリア語のインディー漫画が集まる場所です。異星を舞台にした長編SFやイタリアの作家によるファンタジー、言語の壁を越えて届けられた翻訳版が並びます。",
+        "ko": "이탈리아어 인디 웹코믹에는 낯선 행성을 무대로 한 장편 SF와 현지 창작자의 판타지 연재, 작품을 다른 언어권 독자에게 전하는 번역판이 모여 있습니다."
       },
       "listing.popular": {
         "zh-Hans": "热门",
@@ -358,11 +366,11 @@
         "ko": "Comic Fury (이탈리아어)"
       },
       "description": {
-        "zh-Hans": "Comic Fury 上由创作者发布的意大利语网漫，包括《Tangled River-  versione italiana》。部分作品保留作者随原图发布的逐话附言。",
-        "zh-Hant": "Comic Fury 上由創作者發表的義大利語網路漫畫，包括《Tangled River-  versione italiana》。部分作品保留作者隨原圖發表的逐話附言。",
-        "en": "Italian webcomics published by creators on Comic Fury, including Tangled River-  versione italiana. Some comics include notes posted by their authors alongside the originals.",
-        "ja": "Comic Fury で作者が公開するイタリア語のウェブ漫画を収録。『Tangled River-  versione italiana』などの作品があり、一部には作者による各話の補足が付いています。",
-        "ko": "Comic Fury에서 창작자가 공개하는 이탈리아어 웹코믹으로, Tangled River-  versione italiana 등의 작품을 만날 수 있습니다. 일부 작품에는 회차별 작가의 말이 있습니다."
+        "zh-Hans": "意大利语独立网漫里，异星科幻长篇和本地作者的幻想连载并排生长，也能看到创作者为跨语种读者制作的译本。",
+        "zh-Hant": "義大利語獨立網漫裡，異星科幻長篇和本地作者的幻想連載並排生長，也能看到創作者為跨語種讀者製作的譯本。",
+        "en": "Italian-language indie webcomics bring planetary science fiction together with fantasy by Italian creators, including editions made to carry stories across languages.",
+        "ja": "イタリア語のインディー漫画が集まる場所です。異星を舞台にした長編SFやイタリアの作家によるファンタジー、言語の壁を越えて届けられた翻訳版が並びます。",
+        "ko": "이탈리아어 인디 웹코믹에는 낯선 행성을 무대로 한 장편 SF와 현지 창작자의 판타지 연재, 작품을 다른 언어권 독자에게 전하는 번역판이 모여 있습니다."
       }
     }
   }

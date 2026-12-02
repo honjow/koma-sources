@@ -6,7 +6,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     version: env!("CARGO_PKG_VERSION"),
     api_version: "0.2",
     author: "Koma source contributors",
-    description: "XArt Hunter collects X-Art photo sets such as Nikki Hill’s Darling Nikki and Isabella’s Sweet Memories. It presents still-photo galleries and excludes the site’s video entries.",
+    description: "Photo essays featuring models from the adult photography brand X-Art, with series that use indoor settings, soft light and sequential framing to create an intimate atmosphere.",
     content_rating: "nsfw",
 };
 const BASE: &str = "https://www.xarthunter.com";
@@ -15,6 +15,36 @@ const METADATA: &[u8] = include_bytes!("../metadata.json");
 const HAS_LATEST: bool = true;
 const POPULAR_KEY: &str = "listing.popular";
 macro_rules! export_source {
-    () => { koma_source_sdk::koma_source_exports!(@common "xarthunter"); };
+    () => {
+        mod exports {
+            use super::*;
+
+            // The shared adapter applies quality, tags and order only to empty-query
+            // requests. Keep accepting those requests through its existing search handler.
+            fn run_get_filters(r: &[u8]) -> u32 {
+                output(
+                    r,
+                    "get_filters",
+                    port::input(r).map(|_| json!({"filters":[],"useSearchForFilters":false})),
+                )
+            }
+
+            fn run_get_listings(r: &[u8]) -> u32 {
+                output(
+                    r,
+                    "get_listings",
+                    (|| {
+                        port::input(r)?;
+                        Ok(json!({"listings":[
+                            {"id":"popular","kind":"popular","name":label(r,POPULAR_KEY)?,"supportsPaging":true,"supportsFilters":false},
+                            {"id":"latest","kind":"latest","name":label(r,"listing.latest")?,"supportsPaging":true,"supportsFilters":false}
+                        ]}))
+                    })(),
+                )
+            }
+
+            koma_source_sdk::koma_source_exports!(@common "xarthunter");
+        }
+    };
 }
 include!("../../masonry_hunter.rs");

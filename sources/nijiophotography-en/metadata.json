@@ -4,12 +4,12 @@
   "homepage": "https://www.nijiophotography.com/portfolio.php",
   "language": "en",
   "author": "Koma source contributors",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "nsfw": false,
   "contentRating": "suggestive",
   "minAppVersion": "1.5.5",
   "icon": "icon.png",
-  "useSearchForFilters": true,
+  "useSearchForFilters": false,
   "requestLimits": [
     {
       "group": "public-nijiophotography",
@@ -172,11 +172,11 @@
         "ko": "Nijio Photography"
       },
       "source.description": {
-        "zh-Hans": "捷克摄影师 Nijio 的公开角色摄影作品集，收录 Soraka、Naruto 等棚拍与外景 Cosplay 照片。",
-        "zh-Hant": "捷克攝影師 Nijio 的公開角色攝影作品集，收錄 Soraka、Naruto 等棚拍與外景 Cosplay 照片。",
-        "en": "The public cosplay portfolio of Czech photographer Nijio, with studio and location portraits of characters such as Soraka and Naruto.",
-        "ja": "チェコの写真家 Nijio の公開コスプレ作品集。ソラカやナルトなどのスタジオ・ロケ写真を収録。",
-        "ko": "체코 사진작가 Nijio의 공개 코스프레 포트폴리오로 소라카, 나루토 등의 스튜디오 및 야외 인물 사진을 수록합니다."
+        "zh-Hans": "捷克摄影师以电影感灯光与特效妆容拍角色肖像，把森林、地牢等实景化成角色的世界，定格施法与出招的瞬间。",
+        "zh-Hant": "捷克攝影師以電影感燈光與特效妝容拍角色肖像，把森林、地牢等實景化成角色的世界，定格施法與出招的瞬間。",
+        "en": "A Czech photographer uses cinematic lighting and special-effects makeup to turn forests and dungeons into character worlds, catching spells and action poses in mid-motion.",
+        "ja": "チェコの写真家が映画のような照明と特殊メイクで、森や地下牢をキャラクターの世界に変え、呪文や技を放つ瞬間を切り取ります。",
+        "ko": "체코 사진가가 영화 같은 조명과 특수 분장으로 숲과 지하 감옥을 캐릭터의 세계로 바꾸고, 주문을 쓰거나 기술을 펼치는 순간을 포착합니다."
       },
       "source.author": {
         "zh-Hans": "Koma source contributors",
@@ -240,6 +240,26 @@
         "en": "Reverse order",
         "ja": "逆順",
         "ko": "역순"
+      }
+    }
+  },
+  "localizedDescriptions": {
+    "zh-Hans": "捷克摄影师以电影感灯光与特效妆容拍角色肖像，把森林、地牢等实景化成角色的世界，定格施法与出招的瞬间。",
+    "zh-Hant": "捷克攝影師以電影感燈光與特效妝容拍角色肖像，把森林、地牢等實景化成角色的世界，定格施法與出招的瞬間。",
+    "en": "A Czech photographer uses cinematic lighting and special-effects makeup to turn forests and dungeons into character worlds, catching spells and action poses in mid-motion.",
+    "ja": "チェコの写真家が映画のような照明と特殊メイクで、森や地下牢をキャラクターの世界に変え、呪文や技を放つ瞬間を切り取ります。",
+    "ko": "체코 사진가가 영화 같은 조명과 특수 분장으로 숲과 지하 감옥을 캐릭터의 세계로 바꾸고, 주문을 쓰거나 기술을 펼치는 순간을 포착합니다."
+  },
+  "presentation": {
+    "version": 1,
+    "defaultLocale": "en",
+    "texts": {
+      "description": {
+        "zh-Hans": "捷克摄影师以电影感灯光与特效妆容拍角色肖像，把森林、地牢等实景化成角色的世界，定格施法与出招的瞬间。",
+        "zh-Hant": "捷克攝影師以電影感燈光與特效妝容拍角色肖像，把森林、地牢等實景化成角色的世界，定格施法與出招的瞬間。",
+        "en": "A Czech photographer uses cinematic lighting and special-effects makeup to turn forests and dungeons into character worlds, catching spells and action poses in mid-motion.",
+        "ja": "チェコの写真家が映画のような照明と特殊メイクで、森や地下牢をキャラクターの世界に変え、呪文や技を放つ瞬間を切り取ります。",
+        "ko": "체코 사진가가 영화 같은 조명과 특수 분장으로 숲과 지하 감옥을 캐릭터의 세계로 바꾸고, 주문을 쓰거나 기술을 펼치는 순간을 포착합니다."
       }
     }
   }

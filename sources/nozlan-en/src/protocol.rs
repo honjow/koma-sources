@@ -24,27 +24,24 @@ fn listings(r: &[u8]) -> Result<Value> {
 }
 
 fn filters(r: &[u8]) -> Result<Value> {
-    Ok(search_filters(
-        r,
-        vec![
-            localized_filter(
-                r,
-                "collection",
-                "filter.collection",
-                &[
-                    ("", "filter.all"),
-                    ("conventions", "listing.conventions"),
-                    ("galleries", "listing.galleries"),
-                ],
-            )?,
-            localized_filter(
-                r,
-                "country",
-                "filter.country",
-                &[("", "filter.all"), ("nl", "filter.nl"), ("be", "filter.be")],
-            )?,
-        ],
-    ))
+    Ok(search_filters(vec![
+        localized_filter(
+            r,
+            "collection",
+            "filter.collection",
+            &[
+                ("", "filter.all"),
+                ("conventions", "listing.conventions"),
+                ("galleries", "listing.galleries"),
+            ],
+        )?,
+        localized_filter(
+            r,
+            "country",
+            "filter.country",
+            &[("", "filter.all"), ("nl", "filter.nl"), ("be", "filter.be")],
+        )?,
+    ]))
 }
 
 fn allowed_image_host(host: &str) -> bool {

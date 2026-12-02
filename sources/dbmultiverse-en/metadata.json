@@ -1,8 +1,15 @@
 {
+  "localizedDescriptions": {
+    "zh-Hans": "《龙珠多元宇宙》把不同世界线的战士请上同一座擂台。同人团队让熟悉的人物走向新的命运，也绘制了彩色版。",
+    "zh-Hant": "《龍珠多元宇宙》把不同世界線的戰士請上同一座擂台。同人團隊讓熟悉的人物走向新的命運，也繪製了彩色版。",
+    "en": "Dragon Ball Multiverse brings fighters from divergent timelines into one tournament. Its fan creators give familiar characters new destinies and revisit the action in a color edition.",
+    "ja": "『ドラゴンボール・マルチバース』では、別々の世界線の戦士が同じ武舞台へ。ファン制作の漫画が、おなじみの人物の別の運命を描き、カラー版も展開します。",
+    "ko": "『드래곤볼 멀티버스』에서는 다른 세계선의 전사들이 한 대회에서 겨룹니다. 팬 제작진이 익숙한 인물에게 새로운 운명을 그리고 컬러판도 선보입니다."
+  },
   "id": "com.dragonballmultiverse.en.koma",
   "sourceId": "com.dragonballmultiverse.en.koma",
   "name": "Dragon Ball Multiverse (English)",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "language": "en",
   "homepage": "https://www.dragonball-multiverse.com/en/read.html",
   "nsfw": false,
@@ -27,11 +34,11 @@
         "ko": "Dragon Ball Multiverse (영어)"
       },
       "description": {
-        "zh-Hans": "Dragon Ball Multiverse 官网的英语漫画区，以跨越《龙珠Z》不同时间线的武道大会为主线；本源收录英文黑白主线与高清彩色版，排除文字同人小说。",
-        "zh-Hant": "Dragon Ball Multiverse 官網的英語漫畫區，以跨越《七龍珠Z》不同時間線的武道大會為主線；本源收錄英文黑白主線與高清彩色版，排除文字同人小說。",
-        "en": "The English edition of Dragon Ball Multiverse follows a tournament between divergent Dragon Ball Z timelines. Read the creator site’s main comic and HD color edition; text fanfiction is excluded.",
-        "ja": "Dragon Ball Multiverseの英語版。『ドラゴンボールZ』から分岐した世界が集う武道大会を描くファン漫画で、本編と高精細カラー版を収録。文章のファンフィクションは対象外です。",
-        "ko": "Dragon Ball Multiverse의 영어판입니다. 『드래곤볼 Z』에서 갈라진 여러 세계가 모이는 무술 대회를 다루며, 공식 창작자 사이트의 본편과 고화질 컬러판을 제공합니다. 글로 된 팬픽은 제외합니다."
+        "zh-Hans": "《龙珠多元宇宙》把不同世界线的战士请上同一座擂台。同人团队让熟悉的人物走向新的命运，也绘制了彩色版。",
+        "zh-Hant": "《龍珠多元宇宙》把不同世界線的戰士請上同一座擂台。同人團隊讓熟悉的人物走向新的命運，也繪製了彩色版。",
+        "en": "Dragon Ball Multiverse brings fighters from divergent timelines into one tournament. Its fan creators give familiar characters new destinies and revisit the action in a color edition.",
+        "ja": "『ドラゴンボール・マルチバース』では、別々の世界線の戦士が同じ武舞台へ。ファン制作の漫画が、おなじみの人物の別の運命を描き、カラー版も展開します。",
+        "ko": "『드래곤볼 멀티버스』에서는 다른 세계선의 전사들이 한 대회에서 겨룹니다. 팬 제작진이 익숙한 인물에게 새로운 운명을 그리고 컬러판도 선보입니다."
       }
     }
   },
@@ -271,11 +278,11 @@
         "ko": "Dragon Ball Multiverse (영어)"
       },
       "source.description": {
-        "zh-Hans": "Dragon Ball Multiverse 官网的英语漫画区，以跨越《龙珠Z》不同时间线的武道大会为主线；本源收录英文黑白主线与高清彩色版，排除文字同人小说。",
-        "zh-Hant": "Dragon Ball Multiverse 官網的英語漫畫區，以跨越《七龍珠Z》不同時間線的武道大會為主線；本源收錄英文黑白主線與高清彩色版，排除文字同人小說。",
-        "en": "The English edition of Dragon Ball Multiverse follows a tournament between divergent Dragon Ball Z timelines. Read the creator site’s main comic and HD color edition; text fanfiction is excluded.",
-        "ja": "Dragon Ball Multiverseの英語版。『ドラゴンボールZ』から分岐した世界が集う武道大会を描くファン漫画で、本編と高精細カラー版を収録。文章のファンフィクションは対象外です。",
-        "ko": "Dragon Ball Multiverse의 영어판입니다. 『드래곤볼 Z』에서 갈라진 여러 세계가 모이는 무술 대회를 다루며, 공식 창작자 사이트의 본편과 고화질 컬러판을 제공합니다. 글로 된 팬픽은 제외합니다."
+        "zh-Hans": "《龙珠多元宇宙》把不同世界线的战士请上同一座擂台。同人团队让熟悉的人物走向新的命运，也绘制了彩色版。",
+        "zh-Hant": "《龍珠多元宇宙》把不同世界線的戰士請上同一座擂台。同人團隊讓熟悉的人物走向新的命運，也繪製了彩色版。",
+        "en": "Dragon Ball Multiverse brings fighters from divergent timelines into one tournament. Its fan creators give familiar characters new destinies and revisit the action in a color edition.",
+        "ja": "『ドラゴンボール・マルチバース』では、別々の世界線の戦士が同じ武舞台へ。ファン制作の漫画が、おなじみの人物の別の運命を描き、カラー版も展開します。",
+        "ko": "『드래곤볼 멀티버스』에서는 다른 세계선의 전사들이 한 대회에서 겨룹니다. 팬 제작진이 익숙한 인물에게 새로운 운명을 그리고 컬러판도 선보입니다."
       },
       "filter.version": {
         "zh-Hans": "漫画版本",

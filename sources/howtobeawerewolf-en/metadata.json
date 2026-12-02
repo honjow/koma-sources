@@ -2,7 +2,7 @@
   "id": "com.howtobeawerewolf.en.koma",
   "sourceId": "com.howtobeawerewolf.en.koma",
   "name": "How to Be a Werewolf",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "language": "en",
   "homepage": "https://www.howtobeawerewolf.com/comic/archive",
   "author": "Koma source contributors",
@@ -10,7 +10,7 @@
   "contentRating": "safe",
   "minAppVersion": "1.5.5",
   "icon": "icon.png",
-  "useSearchForFilters": true,
+  "useSearchForFilters": false,
   "requestLimits": [
     {
       "group": "howtobeawerewolf-en-site",
@@ -39,11 +39,11 @@
         "ko": "How to Be a Werewolf"
       },
       "description": {
-        "zh-Hans": "Malaya 儿时被狼咬伤，自此努力隐藏自己的变化。Shawn Lenore 的都市奇幻漫画从一家咖啡店展开，讲述她和其他狼人逐渐了解彼此的故事。",
-        "zh-Hant": "Malaya 兒時被狼咬傷，自此努力隱藏自己的變化。Shawn Lenore 的都市奇幻漫畫從一家咖啡店展開，講述她與其他狼人逐漸了解彼此的故事。",
-        "en": "Malaya has kept her werewolf side hidden since childhood. Shawn Lenore’s urban fantasy begins in a family coffee shop, where a visitor draws her into a community of other werewolves.",
-        "ja": "幼いころから狼に変身する力を隠してきたマラヤ。家族の喫茶店を訪ねた客をきっかけに、ほかの人狼たちと出会う。ショーン・レノアの都市ファンタジー。",
-        "ko": "어릴 때부터 늑대인간이라는 사실을 숨겨 온 말라야는 가족의 카페에 찾아온 손님을 계기로 다른 늑대인간들을 만납니다. 숀 레노어의 도시 판타지입니다."
+        "zh-Hans": "从小藏着狼人身份的玛拉雅在自家咖啡店遇见同类，终于有人陪她面对满月。小镇奇幻写的是如何重新学会信任。",
+        "zh-Hant": "從小藏著狼人身分的瑪拉雅在自家咖啡店遇見同類，從此不必再獨自面對每次滿月。小鎮奇幻寫的是歸屬與信任。",
+        "en": "Malaya has hidden her werewolf side since childhood. Meeting another werewolf in her family’s café means she can finally face the full moon with help, in a small-town story about trust and belonging.",
+        "ja": "幼い頃から人狼であることを隠してきたマラヤは、家族のカフェで同類に出会います。満月を一人で迎えてきた彼女が、信頼と居場所を見つける町のファンタジーです。",
+        "ko": "어릴 때부터 늑대인간임을 숨긴 말라야는 가족 카페에서 동족을 만납니다. 보름달을 혼자 견뎌 온 주인공이 신뢰와 소속감을 찾아가는 소도시 판타지입니다."
       }
     }
   },
@@ -241,11 +241,11 @@
         "ko": "최신순"
       },
       "source.description": {
-        "zh-Hans": "Malaya 儿时被狼咬伤，自此努力隐藏自己的变化。Shawn Lenore 的都市奇幻漫画从一家咖啡店展开，讲述她和其他狼人逐渐了解彼此的故事。",
-        "zh-Hant": "Malaya 兒時被狼咬傷，自此努力隱藏自己的變化。Shawn Lenore 的都市奇幻漫畫從一家咖啡店展開，講述她與其他狼人逐漸了解彼此的故事。",
-        "en": "Malaya has kept her werewolf side hidden since childhood. Shawn Lenore’s urban fantasy begins in a family coffee shop, where a visitor draws her into a community of other werewolves.",
-        "ja": "幼いころから狼に変身する力を隠してきたマラヤ。家族の喫茶店を訪ねた客をきっかけに、ほかの人狼たちと出会う。ショーン・レノアの都市ファンタジー。",
-        "ko": "어릴 때부터 늑대인간이라는 사실을 숨겨 온 말라야는 가족의 카페에 찾아온 손님을 계기로 다른 늑대인간들을 만납니다. 숀 레노어의 도시 판타지입니다."
+        "zh-Hans": "从小藏着狼人身份的玛拉雅在自家咖啡店遇见同类，终于有人陪她面对满月。小镇奇幻写的是如何重新学会信任。",
+        "zh-Hant": "從小藏著狼人身分的瑪拉雅在自家咖啡店遇見同類，從此不必再獨自面對每次滿月。小鎮奇幻寫的是歸屬與信任。",
+        "en": "Malaya has hidden her werewolf side since childhood. Meeting another werewolf in her family’s café means she can finally face the full moon with help, in a small-town story about trust and belonging.",
+        "ja": "幼い頃から人狼であることを隠してきたマラヤは、家族のカフェで同類に出会います。満月を一人で迎えてきた彼女が、信頼と居場所を見つける町のファンタジーです。",
+        "ko": "어릴 때부터 늑대인간임을 숨긴 말라야는 가족 카페에서 동족을 만납니다. 보름달을 혼자 견뎌 온 주인공이 신뢰와 소속감을 찾아가는 소도시 판타지입니다."
       },
       "status.ongoing": {
         "zh-Hans": "连载中",
@@ -271,5 +271,12 @@
     "width": 415,
     "height": 415,
     "sha256": "b23ebbd2e71ad54938f4137e326ccbd9a480e9ff4ec9f781411aa8636e337165"
+  },
+  "localizedDescriptions": {
+    "zh-Hans": "从小藏着狼人身份的玛拉雅在自家咖啡店遇见同类，终于有人陪她面对满月。小镇奇幻写的是如何重新学会信任。",
+    "zh-Hant": "從小藏著狼人身分的瑪拉雅在自家咖啡店遇見同類，從此不必再獨自面對每次滿月。小鎮奇幻寫的是歸屬與信任。",
+    "en": "Malaya has hidden her werewolf side since childhood. Meeting another werewolf in her family’s café means she can finally face the full moon with help, in a small-town story about trust and belonging.",
+    "ja": "幼い頃から人狼であることを隠してきたマラヤは、家族のカフェで同類に出会います。満月を一人で迎えてきた彼女が、信頼と居場所を見つける町のファンタジーです。",
+    "ko": "어릴 때부터 늑대인간임을 숨긴 말라야는 가족 카페에서 동족을 만납니다. 보름달을 혼자 견뎌 온 주인공이 신뢰와 소속감을 찾아가는 소도시 판타지입니다."
   }
 }

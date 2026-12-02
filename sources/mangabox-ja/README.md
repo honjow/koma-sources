@@ -1,6 +1,8 @@
 # MangaBox（日语）
 
-MangaBox日本官方原创漫画平台，代表作《俺の死亡フラグが留まるところを知らない》。只读原站公开非成人漫画话；租阅、购买与成人条目不纳入本源阅读范围。
+从日本手机漫画杂志起家的平台，原创连载能把反派注定一死的游戏剧本，翻成主角步步拆解死亡预告的悬念故事。 [原站资料](https://www.mangabox.me/reader/127460/episodes/) [原站资料1](https://dena.com/jp/news/004617/)
+
+访问权限由出版社的阅读接口判定，收录范围见下方移植对照。
 
 ## 移植前的源码对照
 
@@ -25,7 +27,7 @@ metadata声明wasm_image_v1、minAppVersion1.5.5和imageProcessorCrate=koma_kado
 
 本源lib.rs声明身份，runtime.rs通过SDK导出→protocol.rs实现；port_support.rs为仓内已验证工具的独立副本。既有源与共享模块零修改。只读HTTP状态和bodyText，不读取响应headers。列表直接提供封面及Referer，不为封面额外拉详情。
 
-所有筛选统一由search消费，空词与有词同样处理交集；get_filters协商source_filter_search_without_query_v1，作用域search；metadata useSearchForFilters=true；热门/最新supportsFilters=false且忽略默认搜索筛选。五语名称、简介、栏目、筛选、章节和错误显式从metadata投影；零参source_info固定英文基准。无独立首页，不把热门首屏伪装首页。
+所有筛选统一由search消费，旧空词请求与有词请求同样处理交集。get_filters 声明 scope=search、useSearchForFilters=false，热门和最新声明 supportsFilters=false。五语名称、简介、栏目、筛选、章节和错误显式从metadata投影；零参source_info固定英文基准。无独立首页，不把热门首屏伪装首页。
 
 页表仅处理指定章的一份现有完整图片表，不进入章节前逐页取HTML/图片。get_image_request只处理指定原图；optional mangaUrl为source://时不参与解析，身份以mangaId/chapterId校验。
 

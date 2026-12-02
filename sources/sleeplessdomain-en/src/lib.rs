@@ -8,7 +8,7 @@ const CLIENT: &str = "Koma-Source-sleeplessdomain-en/0.1.0";
 const HAS_SETTINGS: bool = true;
 const HAS_FILTERS: bool = true;
 const ORDER_KEY: &str = "chapterOrder_sd";
-const DESCRIPTION: &str = "Mary Cagle’s magical-girl serial follows Undine and her companions in an isolated city. Each night the streets fill with monsters, and the girls who defend the city begin to question what keeps it safe.";
+const DESCRIPTION: &str = "Magical girls defend an isolated city from nightly monsters. After disaster strikes their team, new bonds help them uncover the city's secrets.";
 const METADATA: &[u8] = include_bytes!("../metadata.json");
 const SOURCE_INFO: SourceInfo = SourceInfo {
     id: ID,

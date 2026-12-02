@@ -1,10 +1,30 @@
 {
+  "localizedDescriptions": {
+    "zh-Hans": "日本东出版社的漫画站，让巨蛾成为家里的伙伴，让妖怪和人类做邻居。奇幻从这些有点怪又温暖的日常里长出来。",
+    "zh-Hant": "日本東出版社的漫畫站，讓巨蛾成為家裡的夥伴，讓妖怪和人類做鄰居。奇幻從這些有點怪又溫暖的日常裡長出來。",
+    "en": "East Press’s COMIC Porta finds whimsy in everyday life, with giant moths as household companions and human neighbors sharing a town with yokai.",
+    "ja": "イースト・プレスのCOMICポルタ。大きな蛾と暮らしたり、妖怪と人間がご近所づきあいをしたり。不思議がすぐそばにある日常を描く漫画が並びます。",
+    "ko": "이스트 프레스의 COMIC 포르타에서는 커다란 나방과 한집에 살고 요괴가 이웃이 됩니다. 평범한 하루에 스며든 신비를 그리는 만화를 만날 수 있습니다."
+  },
+  "presentation": {
+    "version": 1,
+    "defaultLocale": "en",
+    "texts": {
+      "description": {
+        "zh-Hans": "日本东出版社的漫画站，让巨蛾成为家里的伙伴，让妖怪和人类做邻居。奇幻从这些有点怪又温暖的日常里长出来。",
+        "zh-Hant": "日本東出版社的漫畫站，讓巨蛾成為家裡的夥伴，讓妖怪和人類做鄰居。奇幻從這些有點怪又溫暖的日常裡長出來。",
+        "en": "East Press’s COMIC Porta finds whimsy in everyday life, with giant moths as household companions and human neighbors sharing a town with yokai.",
+        "ja": "イースト・プレスのCOMICポルタ。大きな蛾と暮らしたり、妖怪と人間がご近所づきあいをしたり。不思議がすぐそばにある日常を描く漫画が並びます。",
+        "ko": "이스트 프레스의 COMIC 포르타에서는 커다란 나방과 한집에 살고 요괴가 이웃이 됩니다. 평범한 하루에 스며든 신비를 그리는 만화를 만날 수 있습니다."
+      }
+    }
+  },
   "id": "com.comicporta.ja.koma",
   "name": "COMICポルタ",
   "homepage": "https://comic-porta.com/",
   "language": "ja",
   "author": "Koma source contributors",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "minAppVersion": "1.5.5",
   "icon": "icon.png",
   "nsfw": false,
@@ -172,11 +192,11 @@
         "ko": "COMIC 포르타"
       },
       "source.description": {
-        "zh-Hans": "East Press 官方日语漫画，提供公开连载和试读章节。",
-        "zh-Hant": "East Press 官方日語漫畫，提供公開連載與試閱章節。",
-        "en": "Public chapters of Japanese manga published by East Press’s COMIC Porta.",
-        "ja": "イースト・プレスの公式マンガサイト。公開連載や試し読みを収録。",
-        "ko": "이스트프레스 공식 일본 만화의 공개 연재 및 미리보기."
+        "zh-Hans": "日本东出版社的漫画站，让巨蛾成为家里的伙伴，让妖怪和人类做邻居。奇幻从这些有点怪又温暖的日常里长出来。",
+        "zh-Hant": "日本東出版社的漫畫站，讓巨蛾成為家裡的夥伴，讓妖怪和人類做鄰居。奇幻從這些有點怪又溫暖的日常裡長出來。",
+        "en": "East Press’s COMIC Porta finds whimsy in everyday life, with giant moths as household companions and human neighbors sharing a town with yokai.",
+        "ja": "イースト・プレスのCOMICポルタ。大きな蛾と暮らしたり、妖怪と人間がご近所づきあいをしたり。不思議がすぐそばにある日常を描く漫画が並びます。",
+        "ko": "이스트 프레스의 COMIC 포르타에서는 커다란 나방과 한집에 살고 요괴가 이웃이 됩니다. 평범한 하루에 스며든 신비를 그리는 만화를 만날 수 있습니다."
       },
       "listing.latest": {
         "zh-Hans": "最近更新",
