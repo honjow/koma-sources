@@ -1238,6 +1238,16 @@ dependencies = [
 ]
 
 [[package]]
+name = "koma_abukuma_zh_hant_source"
+version = "0.1.2"
+dependencies = [
+ "dlmalloc",
+ "koma_source_sdk",
+ "serde_json",
+ "url",
+]
+
+[[package]]
 name = "koma_acgn_source"
 version = "0.1.7"
 dependencies = [
@@ -1289,8 +1299,38 @@ dependencies = [
 ]
 
 [[package]]
+name = "koma_aimanga_zh_hans_source"
+version = "0.1.2"
+dependencies = [
+ "dlmalloc",
+ "koma_source_sdk",
+ "serde_json",
+ "url",
+]
+
+[[package]]
 name = "koma_akitoscosplay_zh_hant_source"
 version = "0.1.3"
+dependencies = [
+ "dlmalloc",
+ "koma_source_sdk",
+ "serde_json",
+ "url",
+]
+
+[[package]]
+name = "koma_animatetimescosplay_ja_source"
+version = "0.1.2"
+dependencies = [
+ "dlmalloc",
+ "koma_source_sdk",
+ "serde_json",
+ "url",
+]
+
+[[package]]
+name = "koma_animeanimecosplay_ja_source"
+version = "0.1.2"
 dependencies = [
  "dlmalloc",
  "koma_source_sdk",
@@ -1309,8 +1349,28 @@ dependencies = [
 ]
 
 [[package]]
+name = "koma_animefreakscosplay_ja_source"
+version = "0.1.2"
+dependencies = [
+ "dlmalloc",
+ "koma_source_sdk",
+ "serde_json",
+ "url",
+]
+
+[[package]]
 name = "koma_aralosbd_fr_source"
 version = "0.1.2"
+dependencies = [
+ "dlmalloc",
+ "koma_source_sdk",
+ "serde_json",
+ "url",
+]
+
+[[package]]
+name = "koma_aruepc_zh_hant_source"
+version = "0.1.3"
 dependencies = [
  "dlmalloc",
  "koma_source_sdk",
@@ -1355,6 +1415,16 @@ dependencies = [
  "dlmalloc",
  "koma_source_sdk",
  "md-5",
+ "serde_json",
+ "url",
+]
+
+[[package]]
+name = "koma_baobua_source"
+version = "0.1.3"
+dependencies = [
+ "dlmalloc",
+ "koma_source_sdk",
  "serde_json",
  "url",
 ]
@@ -1508,6 +1578,16 @@ dependencies = [
  "aes",
  "base64 0.22.1",
  "dlmalloc",
+]
+
+[[package]]
+name = "koma_chafumi_ja_source"
+version = "0.1.1"
+dependencies = [
+ "dlmalloc",
+ "koma_source_sdk",
+ "serde_json",
+ "url",
 ]
 
 [[package]]
@@ -1747,6 +1827,16 @@ dependencies = [
 ]
 
 [[package]]
+name = "koma_comicmeteor_ja_source"
+version = "0.1.2"
+dependencies = [
+ "dlmalloc",
+ "koma_source_sdk",
+ "serde_json",
+ "url",
+]
+
+[[package]]
 name = "koma_comicnettai_ja_source"
 version = "0.1.2"
 dependencies = [
@@ -1773,6 +1863,16 @@ name = "koma_comicpolaris_ja_source"
 version = "0.1.2"
 dependencies = [
  "base64 0.22.1",
+ "dlmalloc",
+ "koma_source_sdk",
+ "serde_json",
+ "url",
+]
+
+[[package]]
+name = "koma_comicporta_ja_source"
+version = "0.1.2"
+dependencies = [
  "dlmalloc",
  "koma_source_sdk",
  "serde_json",
@@ -1985,6 +2085,26 @@ dependencies = [
 ]
 
 [[package]]
+name = "koma_dengekicosplay_ja_source"
+version = "0.1.2"
+dependencies = [
+ "dlmalloc",
+ "koma_source_sdk",
+ "serde_json",
+ "url",
+]
+
+[[package]]
+name = "koma_dennomavo_ja_source"
+version = "0.1.1"
+dependencies = [
+ "dlmalloc",
+ "koma_source_sdk",
+ "serde_json",
+ "url",
+]
+
+[[package]]
 name = "koma_diggercomic_en_source"
 version = "0.1.2"
 dependencies = [
@@ -2098,6 +2218,16 @@ dependencies = [
 ]
 
 [[package]]
+name = "koma_entamenext_ja_source"
+version = "0.1.2"
+dependencies = [
+ "dlmalloc",
+ "koma_source_sdk",
+ "serde_json",
+ "url",
+]
+
+[[package]]
 name = "koma_everiaclub_source"
 version = "0.1.2"
 dependencies = [
@@ -2135,7 +2265,7 @@ dependencies = [
 ]
 
 [[package]]
-name = "koma_fantuanmanhua_zh_hant_source"
+name = "koma_fandomspotlite_en_source"
 version = "0.1.2"
 dependencies = [
  "dlmalloc",
@@ -2145,7 +2275,7 @@ dependencies = [
 ]
 
 [[package]]
-name = "koma_fandomspotlite_en_source"
+name = "koma_fantuanmanhua_zh_hant_source"
 version = "0.1.2"
 dependencies = [
  "dlmalloc",
@@ -2222,6 +2352,16 @@ dependencies = [
 [[package]]
 name = "koma_foamgirl_source"
 version = "0.1.3"
+dependencies = [
+ "dlmalloc",
+ "koma_source_sdk",
+ "serde_json",
+ "url",
+]
+
+[[package]]
+name = "koma_forgottenorder_en_source"
+version = "0.1.0"
 dependencies = [
  "dlmalloc",
  "koma_source_sdk",
@@ -2319,6 +2459,16 @@ dependencies = [
 [[package]]
 name = "koma_gigaviewer_tile_processor"
 version = "0.1.0"
+
+[[package]]
+name = "koma_girlsnews_ja_source"
+version = "0.1.2"
+dependencies = [
+ "dlmalloc",
+ "koma_source_sdk",
+ "serde_json",
+ "url",
+]
 
 [[package]]
 name = "koma_globalcomix_ar_source"
@@ -2579,6 +2729,16 @@ dependencies = [
 ]
 
 [[package]]
+name = "koma_historyofhyrule_ja_source"
+version = "0.1.0"
+dependencies = [
+ "dlmalloc",
+ "koma_source_sdk",
+ "serde_json",
+ "url",
+]
+
+[[package]]
 name = "koma_hivetoons_source"
 version = "0.1.2"
 dependencies = [
@@ -2651,6 +2811,16 @@ dependencies = [
 ]
 
 [[package]]
+name = "koma_ichigokitty_en_source"
+version = "0.1.2"
+dependencies = [
+ "dlmalloc",
+ "koma_source_sdk",
+ "serde_json",
+ "url",
+]
+
+[[package]]
 name = "koma_idolgravureprincessdate_source"
 version = "0.1.3"
 dependencies = [
@@ -2682,6 +2852,16 @@ name = "koma_immark_zh_hant_source"
 version = "0.1.7"
 dependencies = [
  "koma_source_sdk",
+]
+
+[[package]]
+name = "koma_insidegamescosplay_ja_source"
+version = "0.1.2"
+dependencies = [
+ "dlmalloc",
+ "koma_source_sdk",
+ "serde_json",
+ "url",
 ]
 
 [[package]]
@@ -3068,6 +3248,16 @@ dependencies = [
 ]
 
 [[package]]
+name = "koma_mangano_ja_source"
+version = "0.1.2"
+dependencies = [
+ "dlmalloc",
+ "koma_source_sdk",
+ "serde_json",
+ "url",
+]
+
+[[package]]
 name = "koma_mangapill_en_source"
 version = "0.1.2"
 dependencies = [
@@ -3219,6 +3409,16 @@ dependencies = [
 [[package]]
 name = "koma_manylemons_en_source"
 version = "0.1.3"
+dependencies = [
+ "dlmalloc",
+ "koma_source_sdk",
+ "serde_json",
+ "url",
+]
+
+[[package]]
+name = "koma_martinwongphoto_en_source"
+version = "0.1.2"
 dependencies = [
  "dlmalloc",
  "koma_source_sdk",
@@ -3543,6 +3743,16 @@ dependencies = [
 [[package]]
 name = "koma_nijiophotography_en_source"
 version = "0.1.2"
+dependencies = [
+ "dlmalloc",
+ "koma_source_sdk",
+ "serde_json",
+ "url",
+]
+
+[[package]]
+name = "koma_nikkangecchan_ja_source"
+version = "0.1.1"
 dependencies = [
  "dlmalloc",
  "koma_source_sdk",
@@ -3974,6 +4184,16 @@ dependencies = [
 ]
 
 [[package]]
+name = "koma_smacmag_source"
+version = "0.1.2"
+dependencies = [
+ "dlmalloc",
+ "koma_source_sdk",
+ "serde_json",
+ "url",
+]
+
+[[package]]
 name = "koma_smbc_en_source"
 version = "0.1.2"
 dependencies = [
@@ -4015,8 +4235,28 @@ name = "koma_source_sdk"
 version = "0.2.0"
 
 [[package]]
+name = "koma_spookyelectric_en_source"
+version = "0.1.2"
+dependencies = [
+ "dlmalloc",
+ "koma_source_sdk",
+ "serde_json",
+ "url",
+]
+
+[[package]]
 name = "koma_standstillstaysilent_en_source"
 version = "0.1.3"
+dependencies = [
+ "dlmalloc",
+ "koma_source_sdk",
+ "serde_json",
+ "url",
+]
+
+[[package]]
+name = "koma_starimpact_en_source"
+version = "0.1.0"
 dependencies = [
  "dlmalloc",
  "koma_source_sdk",
@@ -4202,6 +4442,16 @@ dependencies = [
  "dlmalloc",
  "koma_source_sdk",
  "serde_core",
+ "serde_json",
+ "url",
+]
+
+[[package]]
+name = "koma_torchcomics_ja_source"
+version = "0.1.2"
+dependencies = [
+ "dlmalloc",
+ "koma_source_sdk",
  "serde_json",
  "url",
 ]
@@ -4421,6 +4671,26 @@ dependencies = [
 [[package]]
 name = "koma_wormworldsaga_en_source"
 version = "0.1.3"
+dependencies = [
+ "dlmalloc",
+ "koma_source_sdk",
+ "serde_json",
+ "url",
+]
+
+[[package]]
+name = "koma_wpbgravure_ja_source"
+version = "0.1.2"
+dependencies = [
+ "dlmalloc",
+ "koma_source_sdk",
+ "serde_json",
+ "url",
+]
+
+[[package]]
+name = "koma_wwschannel_ja_source"
+version = "0.1.2"
 dependencies = [
  "dlmalloc",
  "koma_source_sdk",
@@ -6534,244 +6804,4 @@ checksum = "91e19ebc2adc8f83e43039e79776e3fda8ca919132d68a1fed6a5faca2683748"
 dependencies = [
  "cc",
  "pkg-config",
-]
-
-[[package]]
-name = "koma_abukuma_zh_hant_source"
-version = "0.1.2"
-dependencies = [
- "dlmalloc",
- "koma_source_sdk",
- "serde_json",
- "url",
-]
-
-[[package]]
-name = "koma_aruepc_zh_hant_source"
-version = "0.1.3"
-dependencies = [
- "dlmalloc",
- "koma_source_sdk",
- "serde_json",
- "url",
-]
-
-[[package]]
-name = "koma_spookyelectric_en_source"
-version = "0.1.2"
-dependencies = [
- "dlmalloc",
- "koma_source_sdk",
- "serde_json",
- "url",
-]
-
-[[package]]
-name = "koma_aimanga_zh_hans_source"
-version = "0.1.2"
-dependencies = [
- "dlmalloc",
- "koma_source_sdk",
- "serde_json",
- "url",
-]
-
-[[package]]
-name = "koma_martinwongphoto_en_source"
-version = "0.1.2"
-dependencies = [
- "dlmalloc",
- "koma_source_sdk",
- "serde_json",
- "url",
-]
-
-[[package]]
-name = "koma_ichigokitty_en_source"
-version = "0.1.2"
-dependencies = [
- "dlmalloc",
- "koma_source_sdk",
- "serde_json",
- "url",
-]
-
-[[package]]
-name = "koma_torchcomics_ja_source"
-version = "0.1.2"
-dependencies = [
- "dlmalloc",
- "koma_source_sdk",
- "serde_json",
- "url",
-]
-
-[[package]]
-name = "koma_animatetimescosplay_ja_source"
-version = "0.1.2"
-dependencies = [
- "dlmalloc",
- "koma_source_sdk",
- "serde_json",
- "url",
-]
-
-[[package]]
-name = "koma_comicmeteor_ja_source"
-version = "0.1.2"
-dependencies = [
- "dlmalloc",
- "koma_source_sdk",
- "serde_json",
- "url",
-]
-
-[[package]]
-name = "koma_mangano_ja_source"
-version = "0.1.2"
-dependencies = [
- "dlmalloc",
- "koma_source_sdk",
- "serde_json",
- "url",
-]
-
-[[package]]
-name = "koma_baobua_source"
-version = "0.1.3"
-dependencies = [
- "dlmalloc",
- "koma_source_sdk",
- "serde_json",
- "url",
-]
-
-[[package]]
-name = "koma_insidegamescosplay_ja_source"
-version = "0.1.2"
-dependencies = [
- "dlmalloc",
- "koma_source_sdk",
- "serde_json",
- "url",
-]
-
-[[package]]
-name = "koma_smacmag_source"
-version = "0.1.2"
-dependencies = [
- "dlmalloc",
- "koma_source_sdk",
- "serde_json",
- "url",
-]
-
-[[package]]
-name = "koma_animeanimecosplay_ja_source"
-version = "0.1.2"
-dependencies = [
- "dlmalloc",
- "koma_source_sdk",
- "serde_json",
- "url",
-]
-
-[[package]]
-name = "koma_wpbgravure_ja_source"
-version = "0.1.2"
-dependencies = [
- "dlmalloc",
- "koma_source_sdk",
- "serde_json",
- "url",
-]
-
-[[package]]
-name = "koma_girlsnews_ja_source"
-version = "0.1.2"
-dependencies = [
- "dlmalloc",
- "koma_source_sdk",
- "serde_json",
- "url",
-]
-
-[[package]]
-name = "koma_entamenext_ja_source"
-version = "0.1.2"
-dependencies = [
- "dlmalloc",
- "koma_source_sdk",
- "serde_json",
- "url",
-]
-
-[[package]]
-name = "koma_wwschannel_ja_source"
-version = "0.1.2"
-dependencies = [
- "dlmalloc",
- "koma_source_sdk",
- "serde_json",
- "url",
-]
-
-[[package]]
-name = "koma_comicporta_ja_source"
-version = "0.1.2"
-dependencies = [
- "dlmalloc",
- "koma_source_sdk",
- "serde_json",
- "url",
-]
-
-[[package]]
-name = "koma_animefreakscosplay_ja_source"
-version = "0.1.2"
-dependencies = [
- "dlmalloc",
- "koma_source_sdk",
- "serde_json",
- "url",
-]
-
-[[package]]
-name = "koma_dengekicosplay_ja_source"
-version = "0.1.2"
-dependencies = [
- "dlmalloc",
- "koma_source_sdk",
- "serde_json",
- "url",
-]
-
-[[package]]
-name = "koma_chafumi_ja_source"
-version = "0.1.1"
-dependencies = [
- "dlmalloc",
- "koma_source_sdk",
- "serde_json",
- "url",
-]
-
-[[package]]
-name = "koma_dennomavo_ja_source"
-version = "0.1.1"
-dependencies = [
- "dlmalloc",
- "koma_source_sdk",
- "serde_json",
- "url",
-]
-
-[[package]]
-name = "koma_nikkangecchan_ja_source"
-version = "0.1.1"
-dependencies = [
- "dlmalloc",
- "koma_source_sdk",
- "serde_json",
- "url",
 ]

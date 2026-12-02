@@ -410,6 +410,9 @@ internetarchive|internetarchive|false|0.1.0
 chafumi-ja|chafumi-ja|false|1.5.5
 dennomavo-ja|dennomavo-ja|false|1.5.5
 nikkangecchan-ja|nikkangecchan-ja|false|1.5.5
+historyofhyrule-ja|historyofhyrule-ja|false|1.5.5
+starimpact-en|starimpact-en|false|1.5.5
+forgottenorder-en|forgottenorder-en|false|1.5.5
 '
 
 SOURCE_APP_VERSION_RE='^(0|[1-9][0-9]{0,8})\.(0|[1-9][0-9]{0,8})\.(0|[1-9][0-9]{0,8})$'
