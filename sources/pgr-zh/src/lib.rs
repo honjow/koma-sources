@@ -6,11 +6,11 @@ use koma_source_sdk::{decode_json_body_into, host};
 const SOURCE_INFO: SourceInfo = SourceInfo {
     id: "com.kurogame.pgr.zh.koma",
     name: "战双帕弥什官方漫画",
-    version: "0.1.5",
+    version: env!("CARGO_PKG_VERSION"),
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "战双帕弥什官网公开中文漫画，保留接口实际作者字段。",
+    description: "库洛官方《战双帕弥什》漫画里，可以看灰鸦小队的作战间隙，也可以跟着赛利卡换个视角，或从《间章旧闻》和《多米尼克的孤儿》补读游戏之外的往事。",
     content_rating: "unknown",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {
@@ -1100,7 +1100,9 @@ fn run_get_manga_list(req: &[u8]) -> u32 {
     result("get_manga_list", list(req, false))
 }
 fn run_get_listings(_: &[u8]) -> u32 {
-    let v = "{\"listings\":[{\"id\":\"listing:all\",\"name\":\"官方漫画\"}]}".as_bytes();
+    let v =
+        "{\"listings\":[{\"id\":\"listing:all\",\"name\":\"官方漫画\",\"supportsFilters\":false}]}"
+            .as_bytes();
     payload_buf()[..v.len()].copy_from_slice(v);
     write_success_payload("get_listings", v.len())
 }
@@ -1108,7 +1110,9 @@ fn run_get_home(_: &[u8]) -> u32 {
     write_error("get_home", "not_implemented", "")
 }
 fn run_get_filters(_: &[u8]) -> u32 {
-    write_error("get_filters", "not_implemented", "")
+    let payload = br#"{"filters":[],"useSearchForFilters":false}"#;
+    payload_buf()[..payload.len()].copy_from_slice(payload);
+    write_success_payload("get_filters", payload.len())
 }
 fn run_get_settings(_: &[u8]) -> u32 {
     write_error("get_settings", "not_implemented", "")

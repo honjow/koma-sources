@@ -20,6 +20,11 @@ mod tags;
 use port_support::{self as port, Node, Result};
 use tags::TAGS;
 
+// A representative set of original photo shelves. Direct links open other tags.
+const LISTING_TAGS: &[&str] = &[
+    "t140", "t173", "t196", "t187", "t160", "t126", "t92", "t155", "t165", "t108", "t180", "t90",
+    "t156", "t147", "t111", "t174", "t181", "t188",
+];
 const BASE: &str = "https://m.xsnvshen.com";
 const UA: &str ="Mozilla/5.0 (Linux; Android 13; Mobile) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36";
 const SOURCE_INFO: SourceInfo = SourceInfo {
@@ -29,7 +34,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "秀色女神的模特寫真相冊，可按模特、服飾、風格、地區與拍攝機構尋找圖集。",
+    description: "秀色女神收錄亞洲模特兒的成套攝影，從中港台棚拍寫真到日本雜誌的編號特輯，一組造型和取景可以連著看完整本相簿。",
     content_rating: "nsfw",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {
@@ -94,10 +99,33 @@ fn can_continue(doc: &Node) -> Result<bool> {
         .position(|option| option.attr("selected").is_ok())
         .is_some_and(|idx| idx + 1 < options.len()))
 }
+fn listings() -> Result<Value> {
+    let mut output = port::listing_list(true, true, false);
+    if let Some(listings) = output["listings"].as_array_mut() {
+        for id in LISTING_TAGS {
+            let (_, name) = TAGS
+                .iter()
+                .find(|(value, _)| value == id)
+                .ok_or("internal_error")?;
+            listings.push(json!({"id":format!("tag:{id}"),"name":name,
+                "supportsPaging":true,"supportsFilters":false}));
+        }
+    }
+    Ok(output)
+}
+
 fn browse(req: &[u8], args: &Value, search: bool) -> Result<Value> {
     let page = request_page_number(req);
     let query = args["query"].as_str().unwrap_or("").trim();
-    let tag = port::filter(args, "tag", TAGS)?;
+    let listing = args["listingId"].as_str().unwrap_or("popular");
+    let tag = if let Some(id) = listing.strip_prefix("tag:").filter(|_| !search) {
+        if !LISTING_TAGS.contains(&id) {
+            return Err("invalid_request");
+        }
+        id
+    } else {
+        port::filter(args, "tag", TAGS)?
+    };
     let mut method = "list";
     let mut path = if !tag.is_empty() {
         format!("/album/{tag}/")
@@ -312,8 +340,8 @@ fn dispatch(op: &str, req: &[u8]) -> Result<Value> {
     let input = port::input(req)?;
     let args = &input["args"];
     match op {
-        "get_listings" => Ok(port::listing_list(true, true, true)),
-        "get_filters" => Ok(json!({"filters":[port::select("tag","分类","browse",TAGS)]})),
+        "get_listings" => listings(),
+        "get_filters" => Ok(json!({"filters":[],"useSearchForFilters":false})),
         "get_manga_list" => browse(req, args, false),
         "search" => browse(req, args, true),
         "get_manga" => {

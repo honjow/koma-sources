@@ -1,4 +1,26 @@
 {
+  "version": "0.1.20",
+  "supportsFilters": false,
+  "localizedDescriptions": {
+    "zh-Hans": "在 pixiv 读创作者自己发的全年龄漫画。可以先看一篇独立短作，喜欢这个画风或人物，再顺着作者和系列接着读。",
+    "zh-Hant": "在 pixiv 讀創作者自己發表的全年齡漫畫。可以先看一篇獨立短作，喜歡這個畫風或人物，再順著作者和系列接著讀。",
+    "en": "Read all-ages comics posted by their creators on pixiv. Start with a standalone short, then follow the artist or series if you want more of the same art or characters.",
+    "ja": "pixivに作家が投稿した全年齢向け漫画を楽しめます。まずは読み切りを一つ。絵柄や登場人物が気に入ったら、作家やシリーズをたどって続けて読めます。",
+    "ko": "pixiv에서 창작자가 직접 올린 전 연령 만화를 읽을 수 있습니다. 짧은 단편부터 읽어 보고, 그림체나 인물이 마음에 들면 작가나 시리즈를 따라가 보세요."
+  },
+  "presentation": {
+    "version": 1,
+    "defaultLocale": "zh-Hant",
+    "texts": {
+      "description": {
+        "zh-Hans": "在 pixiv 读创作者自己发的全年龄漫画。可以先看一篇独立短作，喜欢这个画风或人物，再顺着作者和系列接着读。",
+        "zh-Hant": "在 pixiv 讀創作者自己發表的全年齡漫畫。可以先看一篇獨立短作，喜歡這個畫風或人物，再順著作者和系列接著讀。",
+        "en": "Read all-ages comics posted by their creators on pixiv. Start with a standalone short, then follow the artist or series if you want more of the same art or characters.",
+        "ja": "pixivに作家が投稿した全年齢向け漫画を楽しめます。まずは読み切りを一つ。絵柄や登場人物が気に入ったら、作家やシリーズをたどって続けて読めます。",
+        "ko": "pixiv에서 창작자가 직접 올린 전 연령 만화를 읽을 수 있습니다. 짧은 단편부터 읽어 보고, 그림체나 인물이 마음에 들면 작가나 시리즈를 따라가 보세요."
+      }
+    }
+  },
   "comments": {"version": 1, "scopes": ["chapter"]},
   "identity": {
     "mihon": {
@@ -26,9 +48,11 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hant": "pixiv 創作者公開發表的全年齡漫畫，包含獨立作品與系列。此入口不收錄成人、私人或僅限登入可見的作品，正文語言不限中文。",
-        "zh-Hans": "pixiv 创作者公开发表的全年龄漫画，包含独立作品与系列。此入口不收录成人、私人或仅限登录可见的作品，正文语言不限中文。",
-        "en": "Public all-ages manga and series by pixiv creators, in any language. Adult, private and sign-in-only works are excluded."
+        "zh-Hans": "在 pixiv 读创作者自己发的全年龄漫画。可以先看一篇独立短作，喜欢这个画风或人物，再顺着作者和系列接着读。",
+        "zh-Hant": "在 pixiv 讀創作者自己發表的全年齡漫畫。可以先看一篇獨立短作，喜歡這個畫風或人物，再順著作者和系列接著讀。",
+        "en": "Read all-ages comics posted by their creators on pixiv. Start with a standalone short, then follow the artist or series if you want more of the same art or characters.",
+        "ja": "pixivに作家が投稿した全年齢向け漫画を楽しめます。まずは読み切りを一つ。絵柄や登場人物が気に入ったら、作家やシリーズをたどって続けて読めます。",
+        "ko": "pixiv에서 창작자가 직접 올린 전 연령 만화를 읽을 수 있습니다. 짧은 단편부터 읽어 보고, 그림체나 인물이 마음에 들면 작가나 시리즈를 따라가 보세요."
       }
     }
   }

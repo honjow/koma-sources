@@ -5,9 +5,9 @@ const LANG: &str = "zh-Hant";
 const LANG_BYTES: &[u8] = b"zh-Hant";
 const BASE: &str = "https://www.4gamers.com.tw";
 const CLIENT: &str = "Koma-Source-4gamerscosplay-zh-hant/0.1.1";
-const HAS_FILTERS: bool = true;
+const HAS_FILTERS: bool = false;
 const DESCRIPTION: &str =
-    "4Gamers 的公開 Cosplay 報導，包含 WirForce 比賽圖集、角色攝影與原站標為 18+ 的相關報導。";
+    "從 WirForce Cosplay 大賽決賽走秀到 Coser 見面會，跟著台灣 4Gamers 的現場照看選手用道具還原角色。部分內容限成人。";
 const RATING: &str = "explicit";
 const METADATA: &[u8] = include_bytes!("../metadata.json");
 const SOURCE_INFO: SourceInfo = SourceInfo {

@@ -20,9 +20,32 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "MYCOMIC 的简繁中文书库有《航海王》《葬送的芙莉莲》《鬼灭之刃》等日漫，也收录《美丽新世界》等成人韩漫。部分作品另有卷本或番外。",
-        "zh-Hant": "MYCOMIC 的簡繁中文書庫有《航海王》《葬送的芙莉蓮》《鬼滅之刃》等日漫，也收錄《美麗新世界》等成人韓漫。部分作品另有卷本或番外。",
-        "en": "MYCOMIC carries Chinese editions of titles like One Piece, Frieren and Demon Slayer, alongside mature Korean webcomics. Some series also have collected volumes or side stories."
+        "zh-Hans": "MYCOMIC 提供简繁中文书库，兼顾热门日漫与韩漫长篇，不少日漫还完整收录单行本与番外。",
+        "zh-Hant": "MYCOMIC 提供繁簡中文書庫，兼顧熱門日漫與韓漫長篇，不少日漫還完整收錄單行本與番外。",
+        "en": "MYCOMIC offers Simplified and Traditional Chinese catalogs with popular Japanese manga and long-running Korean comics. Many Japanese series also include complete volumes and side stories.",
+        "ja": "MYCOMICの簡体字・繁体字の書庫には、人気の日本漫画と韓国の長編漫画がそろっています。単行本を全巻読めて、番外編も楽しめる日本漫画が数多くあります。",
+        "ko": "MYCOMIC은 간체·번체 중국어 서고에서 인기 일본 만화와 한국 장편 만화를 함께 제공합니다. 단행본 전권과 번외편까지 모아 둔 일본 만화도 많습니다."
+      }
+    }
+  },
+  "version": "0.1.37",
+  "localizedDescriptions": {
+    "zh-Hans": "MYCOMIC 提供简繁中文书库，兼顾热门日漫与韩漫长篇，不少日漫还完整收录单行本与番外。",
+    "zh-Hant": "MYCOMIC 提供繁簡中文書庫，兼顧熱門日漫與韓漫長篇，不少日漫還完整收錄單行本與番外。",
+    "en": "MYCOMIC offers Simplified and Traditional Chinese catalogs with popular Japanese manga and long-running Korean comics. Many Japanese series also include complete volumes and side stories.",
+    "ja": "MYCOMICの簡体字・繁体字の書庫には、人気の日本漫画と韓国の長編漫画がそろっています。単行本を全巻読めて、番外編も楽しめる日本漫画が数多くあります。",
+    "ko": "MYCOMIC은 간체·번체 중국어 서고에서 인기 일본 만화와 한국 장편 만화를 함께 제공합니다. 단행본 전권과 번외편까지 모아 둔 일본 만화도 많습니다."
+  },
+  "presentation": {
+    "version": 1,
+    "defaultLocale": "zh-Hant",
+    "texts": {
+      "description": {
+        "zh-Hans": "MYCOMIC 提供简繁中文书库，兼顾热门日漫与韩漫长篇，不少日漫还完整收录单行本与番外。",
+        "zh-Hant": "MYCOMIC 提供繁簡中文書庫，兼顧熱門日漫與韓漫長篇，不少日漫還完整收錄單行本與番外。",
+        "en": "MYCOMIC offers Simplified and Traditional Chinese catalogs with popular Japanese manga and long-running Korean comics. Many Japanese series also include complete volumes and side stories.",
+        "ja": "MYCOMICの簡体字・繁体字の書庫には、人気の日本漫画と韓国の長編漫画がそろっています。単行本を全巻読めて、番外編も楽しめる日本漫画が数多くあります。",
+        "ko": "MYCOMIC은 간체·번체 중국어 서고에서 인기 일본 만화와 한국 장편 만화를 함께 제공합니다. 단행본 전권과 번외편까지 모아 둔 일본 만화도 많습니다."
       }
     }
   }

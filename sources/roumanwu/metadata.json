@@ -33,9 +33,32 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hant": "肉漫屋收錄韓國漫畫，包含劇情、現代奇幻等分類，兼有連載與完結作品。",
-        "zh-Hans": "肉漫屋收录韩国漫画，包含剧情、现代奇幻等分类，兼有连载与完结作品。",
-        "en": "Roumanwu carries Korean comics, including drama and urban-fantasy titles, with ongoing and completed series."
+        "zh-Hans": "肉漫屋的中文韩漫以成人向为主，除了都会关系剧，也能看到现代奇幻和宫廷故事。新上架的作品有些已经攒了几十话，遇上喜欢的可以连着看下去。",
+        "zh-Hant": "肉漫屋的中文韓漫以成人向為主，除了都會關係劇，也能看到現代奇幻和宮廷故事。有些新上架的作品已經累積幾十話，遇上喜歡的可以一口氣看下去。",
+        "en": "Roumanwu’s Korean comics in Chinese are geared toward adults, with modern fantasy and palace stories alongside urban relationship drama. Some recent additions already have dozens of episodes to read back to back.",
+        "ja": "肉漫屋の中国語版韓国漫画は大人向けが中心で、都会の人間関係を描くドラマのほか、現代ファンタジーや宮廷ものもあります。新着でも数十話たまっていて、一気に読める作品があります。",
+        "ko": "러우만우의 중국어 한국 만화는 성인 독자층을 중심으로 도시 로맨스, 현대 판타지, 궁중 이야기를 다룹니다. 새로 올라온 작품 중에도 수십 회가 쌓여 있어 마음에 들면 이어 읽을 수 있습니다."
+      }
+    }
+  },
+  "version": "0.1.2",
+  "localizedDescriptions": {
+    "zh-Hans": "肉漫屋的中文韩漫以成人向为主，除了都会关系剧，也能看到现代奇幻和宫廷故事。新上架的作品有些已经攒了几十话，遇上喜欢的可以连着看下去。",
+    "zh-Hant": "肉漫屋的中文韓漫以成人向為主，除了都會關係劇，也能看到現代奇幻和宮廷故事。有些新上架的作品已經累積幾十話，遇上喜歡的可以一口氣看下去。",
+    "en": "Roumanwu’s Korean comics in Chinese are geared toward adults, with modern fantasy and palace stories alongside urban relationship drama. Some recent additions already have dozens of episodes to read back to back.",
+    "ja": "肉漫屋の中国語版韓国漫画は大人向けが中心で、都会の人間関係を描くドラマのほか、現代ファンタジーや宮廷ものもあります。新着でも数十話たまっていて、一気に読める作品があります。",
+    "ko": "러우만우의 중국어 한국 만화는 성인 독자층을 중심으로 도시 로맨스, 현대 판타지, 궁중 이야기를 다룹니다. 새로 올라온 작품 중에도 수십 회가 쌓여 있어 마음에 들면 이어 읽을 수 있습니다."
+  },
+  "presentation": {
+    "version": 1,
+    "defaultLocale": "zh-Hant",
+    "texts": {
+      "description": {
+        "zh-Hans": "肉漫屋的中文韩漫以成人向为主，除了都会关系剧，也能看到现代奇幻和宫廷故事。新上架的作品有些已经攒了几十话，遇上喜欢的可以连着看下去。",
+        "zh-Hant": "肉漫屋的中文韓漫以成人向為主，除了都會關係劇，也能看到現代奇幻和宮廷故事。有些新上架的作品已經累積幾十話，遇上喜歡的可以一口氣看下去。",
+        "en": "Roumanwu’s Korean comics in Chinese are geared toward adults, with modern fantasy and palace stories alongside urban relationship drama. Some recent additions already have dozens of episodes to read back to back.",
+        "ja": "肉漫屋の中国語版韓国漫画は大人向けが中心で、都会の人間関係を描くドラマのほか、現代ファンタジーや宮廷ものもあります。新着でも数十話たまっていて、一気に読める作品があります。",
+        "ko": "러우만우의 중국어 한국 만화는 성인 독자층을 중심으로 도시 로맨스, 현대 판타지, 궁중 이야기를 다룹니다. 새로 올라온 작품 중에도 수십 회가 쌓여 있어 마음에 들면 이어 읽을 수 있습니다."
       }
     }
   }

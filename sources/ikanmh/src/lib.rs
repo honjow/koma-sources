@@ -37,7 +37,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "漫小肆韓漫的漫畫書庫，地區分類包含韓國、日本與台灣，作品依題材及連載進度整理。",
+    description: "漫小肆以中文譯本的成人向韓漫為主。喜歡彩色條漫裡曖昧拉扯與情感糾葛的讀者，可以在這裡找到不少長篇連載。",
     content_rating: "nsfw",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {
@@ -272,8 +272,6 @@ fn list(input: &Value, request: &[u8], search: bool) -> Result<Value> {
         if let Some(item) = search_link(base, query)? {
             return Ok(port::items(alloc::vec![item], None));
         }
-    } else if !matches!(listing, "latest" | "popular") {
-        return Err("invalid_request");
     }
     let path = if text_search {
         "/search"
@@ -286,7 +284,15 @@ fn list(input: &Value, request: &[u8], search: bool) -> Result<Value> {
     if text_search {
         url.query_pairs_mut().append_pair("keyword", query);
     } else {
-        if listing == "popular" {
+        if listing != "latest" {
+            let (kind, value) = listing.split_once(':').unwrap_or(("", ""));
+            match kind {
+                "" if listing == "popular" => {}
+                "tag" if TAGS[1..].contains(&value) => {}
+                "area" if AREAS[1..].iter().any(|(id, _)| *id == value) => {}
+                "end" if STATES[1..].iter().any(|(id, _)| *id == value) => {}
+                _ => return Err("invalid_request"),
+            }
             let tag = filter_value(args, "tag", "全部", |v| TAGS.contains(&v))?;
             let area = filter_value(args, "area", "-1", |v| {
                 AREAS.iter().any(|(key, _)| *key == v)
@@ -295,9 +301,9 @@ fn list(input: &Value, request: &[u8], search: bool) -> Result<Value> {
                 STATES.iter().any(|(key, _)| *key == v)
             })?;
             url.query_pairs_mut()
-                .append_pair("tag", tag)
-                .append_pair("area", area)
-                .append_pair("end", end);
+                .append_pair("tag", if kind == "tag" { value } else { tag })
+                .append_pair("area", if kind == "area" { value } else { area })
+                .append_pair("end", if kind == "end" { value } else { end });
         }
         if page > 1 {
             url.query_pairs_mut().append_pair("page", &page.to_string());
@@ -402,25 +408,37 @@ fn pages(input: &Value) -> Result<Value> {
     Ok(json!({"pages":images}))
 }
 
-fn select(id: &str, title: &str, choices: &[(&str, &str)]) -> Value {
-    let mut f = port::select(id, title, "listing", choices);
-    f["default"] = json!(choices[0].0);
-    f
+fn listings() -> Value {
+    let mut output = port::listing_list(true, true, false);
+    if let Some(listings) = output["listings"].as_array_mut() {
+        for (kind, choices) in [
+            ("area", &AREAS[1..]),
+            ("end", &STATES[1..]),
+            (
+                "tag",
+                &[
+                    ("青春", "青春"),
+                    ("暧昧", "暧昧"),
+                    ("新婚", "新婚"),
+                    ("同居", "同居"),
+                    ("好友", "好友"),
+                ][..],
+            ),
+        ] {
+            for (id, name) in choices {
+                listings.push(json!({"id":format!("{kind}:{id}"),"name":name,
+                    "supportsPaging":true,"supportsFilters":false}));
+            }
+        }
+    }
+    output
 }
 
 fn dispatch(operation: &str, request: &[u8]) -> Result<Value> {
     let input = port::input(request)?;
     match operation {
-        "get_listings" => Ok(json!({"listings":[
-            {"id":"popular","name":"热门","supportsPaging":true,"supportsFilters":true},
-            {"id":"latest","name":"最近更新","supportsPaging":true,"supportsFilters":false}
-        ]})),
-        "get_filters" => {
-            let tags = TAGS.iter().map(|tag| (*tag, *tag)).collect::<Vec<_>>();
-            Ok(
-                json!({"filters":[select("tag","分类",&tags),select("area","地区",AREAS),select("end","进度",STATES)]}),
-            )
-        }
+        "get_listings" => Ok(listings()),
+        "get_filters" => Ok(json!({"filters":[],"useSearchForFilters":false})),
         "get_settings" => {
             let options = MIRRORS
                 .iter()

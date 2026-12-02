@@ -24,7 +24,7 @@ static ALLOCATOR: dlmalloc::GlobalDlmalloc = dlmalloc::GlobalDlmalloc;
 
 const SITE: &str = "https://comicfury.com";
 const PROFILE: &str = "/comicprofile.php?url=";
-const DESCRIPTION: &str = "English webcomics self-published by creators on Comic Fury. Some comics include notes posted by their authors alongside the originals.";
+const DESCRIPTION: &str = "On Comic Fury, independent creators publish English-language webcomics on sites they design themselves. Follow a serial and you’ll often find the artist’s own notes alongside the pages.";
 const SOURCE_INFO: SourceInfo = SourceInfo {
     id: "com.comicfury.en.koma",
     name: "Comic Fury (English)",
@@ -185,6 +185,7 @@ fn browse(input: &Value, search: bool) -> Result<Value> {
         match args["listingId"].as_str() {
             None | Some("popular") => "1",
             Some("latest") => "2",
+            Some("completed") => "1",
             _ => return Err("invalid_request"),
         }
     };
@@ -207,10 +208,12 @@ fn browse(input: &Value, search: bool) -> Result<Value> {
             .append_pair("tags", &tags.replace(", ", ","))
             .append_pair("completed", completed);
         for (id, _, values, default) in FILTERS {
-            params.append_pair(
-                id,
-                option(filters, id, values.len(), default.unwrap_or(sort))?,
-            );
+            let fallback = if !search && args["listingId"] == "completed" && *id == "lastupdate" {
+                "4"
+            } else {
+                default.unwrap_or(sort)
+            };
+            params.append_pair(id, option(filters, id, values.len(), fallback)?);
         }
     }
     let doc = fetch(url.as_str())?;
@@ -708,8 +711,9 @@ fn labels(request: &[u8], operation: &str) -> Result<Value> {
     };
     match operation {
         "get_listings" => Ok(json!({"listings":[
-            {"id":"popular","kind":"popular","name":label("listing.popular")?,"supportsPaging":true,"supportsFilters":true},
-            {"id":"latest","kind":"latest","name":label("listing.latest")?,"supportsPaging":true,"supportsFilters":true}
+            {"id":"popular","kind":"popular","name":label("listing.popular")?,"supportsPaging":true,"supportsFilters":false},
+            {"id":"latest","kind":"latest","name":label("listing.latest")?,"supportsPaging":true,"supportsFilters":false},
+            {"id":"completed","name":label("filter.completed_only")?,"supportsPaging":true,"supportsFilters":false}
         ]})),
         "get_settings" if supports_notes(request) => Ok(json!({"settings":[{
             "id":"showAuthorsNotes","kind":"toggle","default":"false",
@@ -717,25 +721,25 @@ fn labels(request: &[u8], operation: &str) -> Result<Value> {
         }]})),
         "get_settings" => Ok(json!({"settings":[]})),
         _ => {
-            let mut filters =
-                alloc::vec![json!({"id":"tags","name":label("filter.tags")?,"type":"text"})];
+            let mut filters = alloc::vec![
+                json!({"id":"tags","scope":"search","name":label("filter.tags")?,"type":"text"})
+            ];
             for (id, key, values, default) in FILTERS {
                 let options = values
                     .iter()
                     .enumerate()
                     .map(|(index, key)| Ok(json!({"value":format!("{index}"),"label":label(key)?})))
                     .collect::<Result<Vec<_>>>()?;
-                let mut filter =
-                    json!({"id":id,"name":label(key)?,"type":"select","options":options});
+                let mut filter = json!({"id":id,"scope":"search","name":label(key)?,"type":"select","options":options});
                 if let Some(default) = default {
                     filter["default"] = json!(default);
                 }
                 filters.push(filter);
                 if *id == "lastupdate" {
-                    filters.push(json!({"id":"completed","name":label("filter.completed")?,"type":"check","default":false}));
+                    filters.push(json!({"id":"completed","scope":"search","name":label("filter.completed")?,"type":"check","default":false}));
                 }
             }
-            Ok(json!({"filters":filters}))
+            Ok(json!({"filters":filters,"useSearchForFilters":false}))
         }
     }
 }

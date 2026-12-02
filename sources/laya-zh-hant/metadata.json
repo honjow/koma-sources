@@ -5,9 +5,32 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "雷亚医师与两元老师创作的《医院也疯狂》。用短篇漫画画医护工作的日常，也讲医院里常见的小知识。",
-        "zh-Hant": "雷亞醫師與兩元老師創作的《醫院也瘋狂》。用短篇漫畫畫醫護工作的日常，也講醫院裡常見的小知識。",
-        "en": "Hospital Life, by physician Laya and illustrator Two Yuan, tells short stories about hospital staff and everyday medical topics."
+        "zh-Hans": "精神科医生雷亚和漫画家两元把台湾医院里的看诊、值班和病人提问画成四格。金漫奖作品《医院也疯狂》用一个笑点讲明白一件健康小事。",
+        "zh-Hant": "精神科醫師雷亞和漫畫家兩元把台灣醫院裡的看診、值班和病人提問畫成四格。金漫獎作品《醫院也瘋狂》用一個笑點講明白一件健康小事。",
+        "en": "Psychiatrist Laya and cartoonist Liang Yuan turn consultations, shifts and patients’ questions into four-panel comics. The Golden Comic Award–winning series finds a punchline in Taiwanese hospital life and makes everyday health questions easier to understand.",
+        "ja": "精神科医の雷亞と漫画家の兩元が、台湾の病院での診察や当直、患者の疑問を四コマに。金漫奨受賞作『醫院也瘋狂』は、笑いを通じて身近な健康の話を伝えます。",
+        "ko": "정신건강의학과 의사 레이야와 만화가 량위안이 대만 병원의 진료와 당직, 환자의 질문을 네 컷으로 그립니다. 대만 금만상 수상작 《醫院也瘋狂》은 웃음과 함께 생활 속 건강 이야기를 전합니다."
+      }
+    }
+  },
+  "version": "0.1.5",
+  "localizedDescriptions": {
+    "zh-Hans": "精神科医生雷亚和漫画家两元把台湾医院里的看诊、值班和病人提问画成四格。金漫奖作品《医院也疯狂》用一个笑点讲明白一件健康小事。",
+    "zh-Hant": "精神科醫師雷亞和漫畫家兩元把台灣醫院裡的看診、值班和病人提問畫成四格。金漫獎作品《醫院也瘋狂》用一個笑點講明白一件健康小事。",
+    "en": "Psychiatrist Laya and cartoonist Liang Yuan turn consultations, shifts and patients’ questions into four-panel comics. The Golden Comic Award–winning series finds a punchline in Taiwanese hospital life and makes everyday health questions easier to understand.",
+    "ja": "精神科医の雷亞と漫画家の兩元が、台湾の病院での診察や当直、患者の疑問を四コマに。金漫奨受賞作『醫院也瘋狂』は、笑いを通じて身近な健康の話を伝えます。",
+    "ko": "정신건강의학과 의사 레이야와 만화가 량위안이 대만 병원의 진료와 당직, 환자의 질문을 네 컷으로 그립니다. 대만 금만상 수상작 《醫院也瘋狂》은 웃음과 함께 생활 속 건강 이야기를 전합니다."
+  },
+  "presentation": {
+    "version": 1,
+    "defaultLocale": "zh-Hant",
+    "texts": {
+      "description": {
+        "zh-Hans": "精神科医生雷亚和漫画家两元把台湾医院里的看诊、值班和病人提问画成四格。金漫奖作品《医院也疯狂》用一个笑点讲明白一件健康小事。",
+        "zh-Hant": "精神科醫師雷亞和漫畫家兩元把台灣醫院裡的看診、值班和病人提問畫成四格。金漫獎作品《醫院也瘋狂》用一個笑點講明白一件健康小事。",
+        "en": "Psychiatrist Laya and cartoonist Liang Yuan turn consultations, shifts and patients’ questions into four-panel comics. The Golden Comic Award–winning series finds a punchline in Taiwanese hospital life and makes everyday health questions easier to understand.",
+        "ja": "精神科医の雷亞と漫画家の兩元が、台湾の病院での診察や当直、患者の疑問を四コマに。金漫奨受賞作『醫院也瘋狂』は、笑いを通じて身近な健康の話を伝えます。",
+        "ko": "정신건강의학과 의사 레이야와 만화가 량위안이 대만 병원의 진료와 당직, 환자의 질문을 네 컷으로 그립니다. 대만 금만상 수상작 《醫院也瘋狂》은 웃음과 함께 생활 속 건강 이야기를 전합니다."
       }
     }
   }

@@ -1,4 +1,26 @@
 {
+  "version": "0.1.3",
+  "supportsFilters": false,
+  "localizedDescriptions": {
+    "zh-Hans": "JComic 的成人漫画兼顾适合随手翻的全彩短篇与整本单行本，同人二创与画师原创本都能找到。",
+    "zh-Hant": "JComic 的成人漫畫既有適合隨手翻的全彩短篇，也有整本單行本。同人創作和繪師的原創本都找得到。",
+    "en": "JComic has quick full-color reads and full volumes of adult comics, with both fan works and artists’ original books.",
+    "ja": "JComicでは、気軽に読めるフルカラーの短編から単行本まで、成人向け漫画を楽しめます。二次創作も作家のオリジナル作品も見つかります。",
+    "ko": "JComic에는 가볍게 읽을 수 있는 풀컬러 성인 단편과 한 권 분량의 단행본이 있습니다. 팬 창작물과 작가의 오리지널 작품을 모두 찾아볼 수 있습니다."
+  },
+  "presentation": {
+    "version": 1,
+    "defaultLocale": "zh-Hans",
+    "texts": {
+      "description": {
+        "zh-Hans": "JComic 的成人漫画兼顾适合随手翻的全彩短篇与整本单行本，同人二创与画师原创本都能找到。",
+        "zh-Hant": "JComic 的成人漫畫既有適合隨手翻的全彩短篇，也有整本單行本。同人創作和繪師的原創本都找得到。",
+        "en": "JComic has quick full-color reads and full volumes of adult comics, with both fan works and artists’ original books.",
+        "ja": "JComicでは、気軽に読めるフルカラーの短編から単行本まで、成人向け漫画を楽しめます。二次創作も作家のオリジナル作品も見つかります。",
+        "ko": "JComic에는 가볍게 읽을 수 있는 풀컬러 성인 단편과 한 권 분량의 단행본이 있습니다. 팬 창작물과 작가의 오리지널 작품을 모두 찾아볼 수 있습니다."
+      }
+    }
+  },
   "homepage": "https://jcomic.net",
   "chapterOrder": "newest_first",
   "localization": {
@@ -6,9 +28,11 @@
     "defaultLocale": "zh-Hans",
     "messages": {
       "source.description": {
-        "zh-Hans": "JComic 的成人图集按全彩、单行本、短篇和同人志分栏，也设有《碧蓝幻想》《Fate》等作品的同人专区。",
-        "zh-Hant": "JComic 的成人圖集按全彩、單行本、短篇和同人誌分欄，也有《碧藍幻想》《Fate》等作品的同人專區。",
-        "en": "JComic organises adult galleries into full-colour, collected volumes, shorts and doujinshi, with fandom sections for series such as Granblue Fantasy and Fate."
+        "zh-Hans": "JComic 的成人漫画兼顾适合随手翻的全彩短篇与整本单行本，同人二创与画师原创本都能找到。",
+        "zh-Hant": "JComic 的成人漫畫既有適合隨手翻的全彩短篇，也有整本單行本。同人創作和繪師的原創本都找得到。",
+        "en": "JComic has quick full-color reads and full volumes of adult comics, with both fan works and artists’ original books.",
+        "ja": "JComicでは、気軽に読めるフルカラーの短編から単行本まで、成人向け漫画を楽しめます。二次創作も作家のオリジナル作品も見つかります。",
+        "ko": "JComic에는 가볍게 읽을 수 있는 풀컬러 성인 단편과 한 권 분량의 단행본이 있습니다. 팬 창작물과 작가의 오리지널 작품을 모두 찾아볼 수 있습니다."
       }
     }
   }

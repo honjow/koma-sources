@@ -1,4 +1,5 @@
 {
+  "version": "0.1.4",
  "homepage":"https://m.xsnvshen.com",
  "localizedNames":{"zh-Hans":"秀色女神","zh-Hant":"秀色女神","en":"Xsnvshen"},
   "localization": {
@@ -6,9 +7,11 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hant": "秀色女神的模特寫真相冊，可按模特、服飾、風格、地區與拍攝機構尋找圖集。",
-        "zh-Hans": "秀色女神的模特写真相册，可按模特、服饰、风格、地区与拍摄机构寻找图集。",
-        "en": "Model photography albums on Xsnvshen, organized by model, clothing, style, region and studio."
+        "zh-Hans": "秀色女神收录亚洲模特的成套摄影，从中港台影棚写真到日本杂志的编号特辑，一组造型和取景可以连着看完整本相册。",
+        "zh-Hant": "秀色女神收錄亞洲模特兒的成套攝影，從中港台棚拍寫真到日本雜誌的編號特輯，一組造型和取景可以連著看完整本相簿。",
+        "en": "Xsnvshen collects photo sets of Asian models, from studio shoots in mainland China, Hong Kong and Taiwan to numbered Japanese magazine galleries. Browse an entire shoot as one album.",
+        "ja": "中国本土・香港・台湾のスタジオ撮影や、日本の雑誌の号数付き特集など、アジアのモデル写真を収録。衣装やロケーションを一冊のアルバムでまとめて楽しめます。",
+        "ko": "중국 본토·홍콩·대만의 스튜디오 촬영부터 일본 잡지의 번호가 붙은 특집까지 아시아 모델 화보를 모았습니다. 한 촬영분을 사진 앨범으로 이어 볼 수 있습니다."
       }
     }
   }

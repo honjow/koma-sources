@@ -1,10 +1,30 @@
 {
+  "presentation": {
+    "version": 1,
+    "defaultLocale": "en",
+    "texts": {
+      "description": {
+        "zh-Hans": "台湾摄影师 Akito.S 的漫展场外相册。从 FF、PF 到 CWT，一场往往有数百张现场人像，可以慢慢看同一场活动里不同 Coser 的造型和演绎。",
+        "zh-Hant": "台灣攝影師 Akito.S 的漫展場外相簿。從 FF、PF 到 CWT，一場往往有數百張現場人像，可以慢慢看同一場活動裡不同 Coser 的造型和演繹。",
+        "en": "Taiwanese photographer Akito.S shoots cosplay outside conventions such as FF, PF and CWT. With hundreds of portraits from many individual outings, you can linger over how different cosplayers interpret their characters at the same event.",
+        "ja": "台湾の写真家Akito.Sが、FF・PF・CWTなどの会場外で撮ったコスプレ写真。数百枚に及ぶ回も多く、同じイベントで出会ったさまざまな衣装やキャラクター表現をじっくり見られます。",
+        "ko": "대만 사진가 Akito.S가 FF·PF·CWT 행사장 밖에서 찍은 코스프레 앨범입니다. 한 행사에 수백 장씩 담긴 사진을 넘기며 코스어마다 다른 의상과 캐릭터 해석을 살펴볼 수 있습니다."
+      }
+    }
+  },
+  "localizedDescriptions": {
+    "zh-Hans": "台湾摄影师 Akito.S 的漫展场外相册。从 FF、PF 到 CWT，一场往往有数百张现场人像，可以慢慢看同一场活动里不同 Coser 的造型和演绎。",
+    "zh-Hant": "台灣攝影師 Akito.S 的漫展場外相簿。從 FF、PF 到 CWT，一場往往有數百張現場人像，可以慢慢看同一場活動裡不同 Coser 的造型和演繹。",
+    "en": "Taiwanese photographer Akito.S shoots cosplay outside conventions such as FF, PF and CWT. With hundreds of portraits from many individual outings, you can linger over how different cosplayers interpret their characters at the same event.",
+    "ja": "台湾の写真家Akito.Sが、FF・PF・CWTなどの会場外で撮ったコスプレ写真。数百枚に及ぶ回も多く、同じイベントで出会ったさまざまな衣装やキャラクター表現をじっくり見られます。",
+    "ko": "대만 사진가 Akito.S가 FF·PF·CWT 행사장 밖에서 찍은 코스프레 앨범입니다. 한 행사에 수백 장씩 담긴 사진을 넘기며 코스어마다 다른 의상과 캐릭터 해석을 살펴볼 수 있습니다."
+  },
   "id": "com.akitoscosplay.zh-hant.koma",
   "name": "Akito.S Cosplay（PIXNET）",
   "homepage": "https://akitosbus.pixnet.net/albums",
   "language": "zh-Hant",
   "author": "Koma source contributors",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "nsfw": false,
   "contentRating": "suggestive",
   "minAppVersion": "1.5.5",
@@ -223,11 +243,11 @@
         "ko": "Akito.S 코스프레 사진 (PIXNET)"
       },
       "source.description": {
-        "zh-Hans": "台湾摄影作者 Akito.S 的公开 Cosplay 相簿，收录 PF、FF、CWT 等展会的场外组照。按官网相簿分页读取。",
-        "zh-Hant": "臺灣攝影作者 Akito.S 的公開 Cosplay 相簿，收錄 PF、FF、CWT 等展會的場外組照。依官網相簿分頁閱讀。",
-        "en": "Public cosplay albums from Taiwanese photographer Akito.S, including outdoor sessions at PF, FF and CWT. Browse photos in the site's album order.",
-        "ja": "台湾の撮影者 Akito.S が公開するコスプレ写真集。PF、FF、CWT などの会場外写真を公式アルバム順に閲覧できます。",
-        "ko": "대만 사진가 Akito.S의 공개 코스프레 앨범입니다. PF, FF, CWT 행사장의 야외 촬영 사진을 공식 앨범 순서로 볼 수 있습니다."
+        "zh-Hans": "台湾摄影师 Akito.S 的漫展场外相册。从 FF、PF 到 CWT，一场往往有数百张现场人像，可以慢慢看同一场活动里不同 Coser 的造型和演绎。",
+        "zh-Hant": "台灣攝影師 Akito.S 的漫展場外相簿。從 FF、PF 到 CWT，一場往往有數百張現場人像，可以慢慢看同一場活動裡不同 Coser 的造型和演繹。",
+        "en": "Taiwanese photographer Akito.S shoots cosplay outside conventions such as FF, PF and CWT. With hundreds of portraits from many individual outings, you can linger over how different cosplayers interpret their characters at the same event.",
+        "ja": "台湾の写真家Akito.Sが、FF・PF・CWTなどの会場外で撮ったコスプレ写真。数百枚に及ぶ回も多く、同じイベントで出会ったさまざまな衣装やキャラクター表現をじっくり見られます。",
+        "ko": "대만 사진가 Akito.S가 FF·PF·CWT 행사장 밖에서 찍은 코스프레 앨범입니다. 한 행사에 수백 장씩 담긴 사진을 넘기며 코스어마다 다른 의상과 캐릭터 해석을 살펴볼 수 있습니다."
       }
     }
   },

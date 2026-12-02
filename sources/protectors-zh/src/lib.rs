@@ -5,11 +5,11 @@ use koma_source_sdk::{build_get_request, decode_json_body_into, host};
 const SOURCE_INFO: SourceInfo = SourceInfo {
     id: "com.protectors.zh.koma",
     name: "那些需要守护的中文・官方漫画",
-    version: "0.1.1",
+    version: env!("CARGO_PKG_VERSION"),
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "《那些需要守护的》官方漫画。收录当前栏目中5篇有明确官方发布标记的漫画。创作者和作品评级尚未确认。",
+    description: "《那些需要守护的》官方四格小剧场。到具现灵的课堂听一课，再跟着伽利略部长过一天，看看这群伙伴离开防线后的日常。",
     content_rating: "unknown",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {
@@ -1138,7 +1138,7 @@ fn run_get_image_request(req: &[u8]) -> u32 {
     result("get_image_request", inner(req))
 }
 fn run_get_listings(_req: &[u8]) -> u32 {
-    let b="{\"listings\":[{\"id\":\"listing:official-comics\",\"name\":\"官方漫画・当前5篇\",\"supportsPaging\":false}]}".as_bytes();
+    let b="{\"listings\":[{\"id\":\"listing:official-comics\",\"name\":\"官方漫画・当前5篇\",\"supportsPaging\":false,\"supportsFilters\":false}]}".as_bytes();
     payload_buf()[..b.len()].copy_from_slice(b);
     write_success_payload("get_listings", b.len())
 }
@@ -1146,7 +1146,9 @@ fn run_get_home(_req: &[u8]) -> u32 {
     write_error("get_home", "not_implemented", "")
 }
 fn run_get_filters(_req: &[u8]) -> u32 {
-    write_error("get_filters", "not_implemented", "")
+    let payload = br#"{"filters":[],"useSearchForFilters":false}"#;
+    payload_buf()[..payload.len()].copy_from_slice(payload);
+    write_success_payload("get_filters", payload.len())
 }
 fn run_get_settings(_req: &[u8]) -> u32 {
     write_error("get_settings", "not_implemented", "")

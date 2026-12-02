@@ -44,3 +44,7 @@ get_image_request每次fresh Module再次1目录JSON GET：严格sourceId（空�
 自然Back后读回pageId=honorofkingspage:dp:lixin:0:1、pageIndex1、totalPages20、completed=false。只接受上述具名短篇前两页及普通返回/自然进度落盘，不冒全20页、其他作品、全目录、下载、cold或无缓存在线首取。未登录、匿名建号、重试、收藏、改模式或更改源/App/Kit代码。
 
 原件在Koma/.hvigor/outputs/user-flow-audit/device237__VDE-AL00/unfolded/portrait-1320x2120/category-membership/：hok010-public-list237-001、hok010-lixin-{detail,first,second,natural-return}237-001、hok010-session-restored237-001。恢复回执记录原Browse末端及AWAKE/OverrideTimeout10000ms；52项registry全bytes同，原45条progress/17条sourceHistory/56条chapters各对象保持，仅自然新增李信progress/chapter各一条。d6cf003a已释放，全部设备回执关闭哈希，无清数据或缓存。
+
+## v0.1.3 站点依据与浏览入口
+
+[王者荣耀世界观体验站](https://pvp.qq.com/ip/) 的[漫画目录](https://pvp.qq.com/zlkdatasys/yuzhouzhan/cartoonlist.json) 返回李信和镜等英雄短篇及连载。保留全部、短篇和连载三个直达栏目，源返回空筛选。

@@ -122,7 +122,7 @@ fn run_get_listings(r: &[u8]) -> u32 {
         (move || {
             input(r)?;
             Ok(
-                json!({"listings":[{"id":"popular","kind":"popular","name":label(r,"listing.popular")?,"supportsPaging":true,"supportsFilters":true},{"id":"latest","kind":"latest","name":label(r,"listing.latest")?,"supportsPaging":true,"supportsFilters":true}]}),
+                json!({"listings":[{"id":"popular","kind":"popular","name":label(r,"listing.popular")?,"supportsPaging":true,"supportsFilters":false},{"id":"latest","kind":"latest","name":label(r,"listing.latest")?,"supportsPaging":true,"supportsFilters":false},{"id":"title","name":label(r,"filter.title")?,"supportsPaging":true,"supportsFilters":false}]}),
             )
         })(),
     )

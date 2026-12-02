@@ -26,7 +26,7 @@ static ALLOCATOR: dlmalloc::GlobalDlmalloc = dlmalloc::GlobalDlmalloc;
 const SITE: &str = "https://manga.nicovideo.jp/";
 const API: &str = "https://api.nicomanga.jp/api/v1/app/manga/";
 const METADATA: &[u8] = include_bytes!("../metadata.json");
-const SOURCE_INFO: SourceInfo = SourceInfo {id:"com.nicovideoseiga.ja.koma",name:"ニコニコ漫画",version:env!("CARGO_PKG_VERSION"),api_version:"0.2",language:"ja",description:"出版社の公式連載とユーザー投稿が集まるニコニコ漫画。『ワンパンマン』『蜘蛛ですが、なにか？』などの公開話を読めます。",author:"Koma source contributors",content_rating:"mixed"};
+const SOURCE_INFO: SourceInfo = SourceInfo {id:"com.nicovideoseiga.ja.koma",name:"ニコニコ漫画",version:env!("CARGO_PKG_VERSION"),api_version:"0.2",language:"ja",description:"ニコニコ静画のイラスト投稿文化から生まれたニコニコ漫画。出版社の公式連載とユーザーの4コマや二次創作が並び、原サイトでは画面を流れるコメントで読者のツッコミも楽しめます。",author:"Koma source contributors",content_rating:"mixed"};
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {
     search: true,
     manga_detail: true,
@@ -223,11 +223,21 @@ fn list(args: &Value, search: bool) -> Result<Value> {
         });
         return Ok(port::items(items, next.then_some(page + 1)));
     }
-    let category = selection(args, "category", CATEGORIES, "")?;
     let listing = args["listingId"].as_str().unwrap_or("popular");
     let listing = listing.strip_prefix("listing:").unwrap_or(listing);
+    let listing_category = listing.strip_prefix("category:");
+    let category = if let Some(id) = listing_category {
+        CATEGORIES[1..]
+            .iter()
+            .find(|(value, _)| *value == id)
+            .map(|entry| entry.0)
+            .ok_or("invalid_request")?
+    } else {
+        selection(args, "category", CATEGORIES, "")?
+    };
     let path = match listing {
         "popular" => "contents/ranking",
+        _ if listing_category.is_some() => "contents/ranking",
         "latest" => "contents",
         _ => return Err("invalid_request"),
     };
@@ -445,27 +455,27 @@ fn run_get_image_request(r: &[u8]) -> u32 {
 fn run_get_listings(r: &[u8]) -> u32 {
     call("get_listings", r, |_| {
         let l = Labels::new(METADATA, r)?;
-        Ok(
-            json!({"listings":[{"id":"popular","name":l.text("listing.popular","Popular")?,"supportsPaging":true,"supportsFilters":true},{"id":"latest","name":l.text("listing.latest","Latest updates")?,"supportsPaging":true,"supportsFilters":true}]}),
-        )
+        let mut listings = alloc::vec![
+            json!({"id":"popular","name":l.text("listing.popular","Popular")?,"supportsPaging":true,"supportsFilters":false}),
+            json!({"id":"latest","name":l.text("listing.latest","Latest updates")?,"supportsPaging":true,"supportsFilters":false}),
+        ];
+        for (id, name) in &CATEGORIES[1..] {
+            listings.push(json!({"id":format!("category:{id}"),"name":l.text(&format!("option.category.{id}"),name)?,
+                "supportsPaging":true,"supportsFilters":false}));
+        }
+        Ok(json!({"listings":listings}))
     })
 }
 fn run_get_filters(r: &[u8]) -> u32 {
-    call("get_filters", r, |args| {
+    call("get_filters", r, |_| {
         let l = Labels::new(METADATA, r)?;
-        let listing = args["listingId"].as_str().unwrap_or("");
-        let catalogue = matches!(listing.trim_start_matches("listing:"), "popular" | "latest");
-        let (id, opts, default) = if catalogue {
-            ("category", CATEGORIES, "")
-        } else {
-            ("sort", SORT, "score")
-        };
-        let options = opts
+        let options = SORT
             .iter()
-            .map(|(v, t)| Ok(json!({"value":v,"label":l.text(&format!("option.{id}.{v}"),t)?})))
+            .map(|(v, t)| Ok(json!({"value":v,"label":l.text(&format!("option.sort.{v}"),t)?})))
             .collect::<Result<Vec<_>>>()?;
         Ok(
-            json!({"filters":[{"type":"select","id":id,"name":l.text(&format!("filter.{id}"),id)?,"default":default,"options":options}]}),
+            json!({"filters":[{"type":"select","scope":"search","id":"sort","name":l.text("filter.sort","Sort")?,
+            "default":"score","options":options}],"useSearchForFilters":false}),
         )
     })
 }

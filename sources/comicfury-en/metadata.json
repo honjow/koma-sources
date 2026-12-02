@@ -1,4 +1,5 @@
 {
+  "version": "0.1.1",
   "icon": "icon.png",
   "localizedNames": {
     "zh-Hans": "Comic Fury（英文）",
@@ -13,11 +14,11 @@
     "defaultLocale": "en",
     "messages": {
       "source.description": {
-        "zh-Hans": "Comic Fury 由创作者自行发布作品，本源收录英文网络漫画。部分作品保留作者在原站逐页发布的附言。",
-        "zh-Hant": "Comic Fury 由創作者自行發表作品，本源收錄英文網路漫畫。部分作品保留作者在原站逐頁發表的附言。",
-        "en": "English webcomics self-published by creators on Comic Fury. Some comics include notes posted by their authors alongside the originals.",
-        "ja": "Comic Fury で作者が自ら公開する英語のウェブ漫画を収録しています。一部の作品には作者による各話の補足があります。",
-        "ko": "Comic Fury에서 창작자가 직접 공개하는 영어 웹코믹을 모았습니다. 일부 작품에는 회차별 작가의 말이 있습니다."
+        "zh-Hans": "Comic Fury 让英语独立漫画作者把连载放在自己设计的网站上。顺着连载读下去，还常能看到作者写给读者的创作后记。",
+        "zh-Hant": "Comic Fury 讓英語獨立漫畫作者把連載放在自己設計的網站上。跟著連載讀下去，還常能看到作者寫給讀者的創作後記。",
+        "en": "On Comic Fury, independent creators publish English-language webcomics on sites they design themselves. Follow a serial and you’ll often find the artist’s own notes alongside the pages.",
+        "ja": "英語圏のインディー作家が、自分でデザインしたサイトでウェブ漫画を連載。ページに添えられた作者のコメントから、制作の裏話に出会うこともあります。",
+        "ko": "영어권 독립 작가들이 직접 꾸민 사이트에서 웹만화를 연재합니다. 작품을 따라 읽다 보면 페이지마다 작가가 독자에게 남긴 이야기도 만날 수 있습니다."
       },
       "listing.popular": {
         "zh-Hans": "热门",

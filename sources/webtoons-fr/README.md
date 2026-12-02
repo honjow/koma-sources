@@ -1,11 +1,11 @@
 # WEBTOON（法语）
 
-源 ID `com.webtoons.fr.koma`，语言 `fr`。WEBTOON 法语分区，收录《Operation : True Love》等官方连载及 CANVAS 创作者漫画。阅读限原站匿名公开章节。
+源 ID `com.webtoons.fr.koma`，语言 `fr`。在法语 WEBTOON，韩国恋爱奇幻有法文译本，法语圈作者也在 CANVAS 上连载自己的故事。想看看法语漫画作者怎样画竖屏长条，这里正合适。
 
 | 行为 | 固定上游 → 宿主 → 本源消费位置 |
 | --- | --- |
 | 热门与今日更新 | `getPopularManga` / `getLatestUpdates` → `get_manga_list` → `list`。四榜 trending/popular/originals/canvas 分页；最新使用只读本地 clock 得出的星期名，访问 `/fr/originals/{weekday}?sortOrder=UPDATE`。仅在宿主协商 source_private_session_v1 时显示最新；没有账号会话读写。 |
-| 筛选与搜索 | `Filters.kt`、原站题材抓取 → `get_filters` / `search` → `browse.rs`。独立现场配置 26 个题材组合，Originals 与 CANVAS 单方栏目有明确提示；星期 monday 到 sunday、complete，排序 MANA/LIKEIT/UPDATE。空词日期优先、再题材；非空词仅 Type 生效。CANVAS 按真实页码续页，协商空词筛选能力才返回 useSearchForFilters。 |
+| 筛选与搜索 | `get_manga_list → browse::list` 处理官方连载、CANVAS、各星期及完结、官方题材栏目。CANVAS 保留分页，其他新增栏目读取独立原站页面；热门四榜和依赖本地时钟的今日更新沿 `list`。关键词搜索只提供作品类型。 |
 | 详情和身份 | `mangaFromElement` 的站内 list URL → `get_manga` → `detail` / `manga_parts`。新源作品 ID 使用 `manga:webtoons:fr:` 加原站完整相对 list URL（含 title_no），浏览和 Mihon 导入生成相同 ID；这是新增语言的独立约定，绝不改变已验收西语及其他旧源。 |
 | 目录 | `fetchChapterList` → `get_chapters` → `chapter_list`。移动站 episodes API 用 pageSize=99999，必须终止游标为0/null，不输出截断目录。CANVAS 使用 readingLanguageCode=fr；仅允许带此参数的真实英语 canonical viewer，不能混入英语原章。 |
 | 正文与图片 | `getPageList` → `get_pages` → `page_list`。只抽取 #_imageList 的正文图，保留原站随章警告页；get_image_request 返回原站 Referer。章 ID `chapter:webtoons:fr:{viewerPath}`，页 ID `page:webtoons:fr:`，无瓦片处理。 |
@@ -23,4 +23,6 @@ Mihon source ID `8251758253314457060`，ExtensionPlugin.kt 实际计算键 `webt
 
 五语（简中、繁中、英、日、韩）覆盖名称、简介、栏目、筛选、设置、错误和作者后记提示；作品和站方动态标签保留站点内容。固定 source_info 基准简介等于 metadata 的英文 source.description。无独立首页；没有把热门首屏声明为首页。没有读取 HTTP 响应头；不假设响应头只能是字符串。
 
-版本 0.1.0，最低 Koma 1.5.5，safe。候选包、原始联网请求与响应、图像 HTTP/MIME/像素尺寸/SHA-256 及五语结果在 dist/wave-15/verification.json 和 evidence 中。图标见 [ASSET_SOURCES.md](ASSET_SOURCES.md)。本轮不操作设备，不发布；App 书源列表图标呈现等待后续真机 QA。
+首版 0.1.0，最低 Koma 1.5.5，safe。候选包、原始联网请求与响应、图像 HTTP/MIME/像素尺寸/SHA-256 及五语结果在 dist/wave-15/verification.json 和 evidence 中。图标见 [ASSET_SOURCES.md](ASSET_SOURCES.md)。本轮不操作设备，不发布；App 书源列表图标呈现等待后续真机 QA。
+
+本次版本 0.1.1 的简介参考[站点资料](https://www.webtoons.com/fr/canvas)。宿主按栏目 ID 恢复浏览位置，普通栏目请求不携带筛选；搜索筛选仅用于有关键词的入口。

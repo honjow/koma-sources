@@ -17,11 +17,12 @@ fn selected_base(r: &[u8]) -> &'static [u8] {
 const SOURCE_INFO: SourceInfo = SourceInfo {
     id: "org.goda.koma",
     name: "GoDa漫画",
-    version: "0.1.11",
+    version: "0.1.12",
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "G站漫画的中文连载作品，涵盖玄幻、言情、都市等站内分类。",
+    description:
+        "G站漫画更新覆盖校园喜剧、悬疑科幻与古风怪奇，想换口味时总能翻到风格截然不同的新作。",
     content_rating: "safe",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {
@@ -1214,76 +1215,20 @@ fn run_get_chapters(r: &[u8]) -> u32 {
 fn run_get_pages(r: &[u8]) -> u32 {
     execute("get_pages", pages(r))
 }
-fn run_get_listings(r: &[u8]) -> u32 {
-    let p: &[u8] = if category_filters_supported(r) {
-        br#"{"listings":[{"id":"popular","name":"Popular"},{"id":"latest","name":"Latest","supportsFilters":false}]}"#
-    } else {
-        br#"{"listings":[{"id":"popular","name":"Popular"},{"id":"latest","name":"Latest"}]}"#
-    };
-    payload_buf()[..p.len()].copy_from_slice(p);
-    write_success_payload("get_listings", p.len())
+fn run_get_listings(_: &[u8]) -> u32 {
+    let listings = br#"{"listings":[{"id":"popular","name":"Popular","supportsFilters":false},{"id":"latest","name":"Latest","supportsFilters":false}]}"#;
+    payload_buf()[..listings.len()].copy_from_slice(listings);
+    write_success_payload("get_listings", listings.len())
 }
 fn run_get_home(_: &[u8]) -> u32 {
     write_error("get_home", "not_implemented", "not supported")
 }
-fn category_filter_schema(request: &[u8]) -> Result<usize, &'static str> {
-    let out = payload_buf();
-    let mut size = 0;
-    if !category_filters_supported(request) {
-        bytes(out, &mut size, br#"{"filters":[]}"#)?;
-        return Ok(size);
-    }
 
-    bytes(out, &mut size,
-        r#"{"supportsFilterFetching":true,"filters":[{"id":"category","name":"分类","type":"select","scope":"browse","default":"popular""#.as_bytes())?;
-    if json_object_member(args(request), b"fetchFilterData") == Some(b"true") {
-        // A deferred select row must mount with its real options: the 1.5.5
-        // sheet retains the menu builder for a row that is already visible.
-        bytes(out, &mut size, r#","options":[{"value":"popular","label":"默认热门"}"#.as_bytes())?;
-        let home = fetch(selected_base(request), b"/hots/page/1")?;
-        let links = Nodes::get(&home, b"main .container .scrollbar-hide a")?;
-        let mut seen = [[0u8; 128]; 128];
-        let mut count = 0;
-        for index in 0..links.n {
-            let link = selected(&links, index);
-            let mut raw = [0; 128];
-            let Some(route) = link.optional_attr(b"href", &mut raw)? else { continue; };
-            if !is_category_route(route) {
-                continue;
-            }
-            let mut key = [0; 128];
-            key[..route.len()].copy_from_slice(route);
-            if seen[..count].contains(&key) {
-                continue;
-            }
-            let mut label = [0; 256];
-            let label = link.text(&mut label)?;
-            let label = trim_ascii(label.strip_prefix(b"#").unwrap_or(label));
-            if label.is_empty() {
-                continue;
-            }
-            if count == seen.len() {
-                return Err("category options capacity");
-            }
-            seen[count] = key;
-            count += 1;
-            bytes(out, &mut size, br#",{"value":"#)?;
-            q(out, &mut size, route)?;
-            bytes(out, &mut size, br#","label":"#)?;
-            q(out, &mut size, label)?;
-            bytes(out, &mut size, b"}")?;
-        }
-        if count == 0 {
-            return Err("category options missing");
-        }
-        bytes(out, &mut size, b"]")?;
-    }
-    bytes(out, &mut size, b"}]}")?;
-    Ok(size)
-}
-
-fn run_get_filters(request: &[u8]) -> u32 {
-    execute("get_filters", category_filter_schema(request))
+fn run_get_filters(_: &[u8]) -> u32 {
+    // These site filters only apply to category feeds.
+    let schema = br#"{"useSearchForFilters":false,"filters":[]}"#;
+    payload_buf()[..schema.len()].copy_from_slice(schema);
+    write_success_payload("get_filters", schema.len())
 }
 fn run_get_settings(_: &[u8]) -> u32 {
     let p = r#"{"settings":[{"id":"preferredMirror","name":"首选镜像","kind":"select","default":"https://baozimh.org","options":[{"value":"https://baozimh.org","label":"baozimh.org"},{"value":"https://godamh.com","label":"godamh.com"},{"value":"https://m.baozimh.one","label":"m.baozimh.one"},{"value":"https://bzmh.org","label":"bzmh.org"},{"value":"https://g-mh.org","label":"g-mh.org"},{"value":"https://m.g-mh.org","label":"m.g-mh.org"}]}]}"#.as_bytes();

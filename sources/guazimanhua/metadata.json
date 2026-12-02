@@ -1,4 +1,26 @@
 {
+  "version": "0.1.14",
+  "supportsFilters": false,
+  "localizedDescriptions": {
+    "zh-Hans": "瓜子漫画专注国产长篇网漫，从民俗奇幻到重生逆袭与修炼升级，适合挑一部慢慢追。",
+    "zh-Hant": "瓜子漫畫主打中國長篇網路漫畫，從民俗奇幻到重生逆襲、修練升級，適合挑一部慢慢追。",
+    "en": "Guazi Manhua focuses on long-running Chinese webcomics. Pick a folklore fantasy, a tale of rebirth and a comeback, or a cultivation adventure to follow at your own pace.",
+    "ja": "瓜子漫画は中国の長編ウェブ漫画が中心です。民間伝承を題材にしたファンタジーや、転生からの逆転劇、修行で強くなる物語をじっくり追えます。",
+    "ko": "과쯔만화는 중국 장편 웹만화가 중심입니다. 민속 판타지부터 환생 후 역전극, 수련을 통한 성장물까지 천천히 따라갈 작품을 고르기 좋습니다."
+  },
+  "presentation": {
+    "version": 1,
+    "defaultLocale": "zh-Hans",
+    "texts": {
+      "description": {
+        "zh-Hans": "瓜子漫画专注国产长篇网漫，从民俗奇幻到重生逆袭与修炼升级，适合挑一部慢慢追。",
+        "zh-Hant": "瓜子漫畫主打中國長篇網路漫畫，從民俗奇幻到重生逆襲、修練升級，適合挑一部慢慢追。",
+        "en": "Guazi Manhua focuses on long-running Chinese webcomics. Pick a folklore fantasy, a tale of rebirth and a comeback, or a cultivation adventure to follow at your own pace.",
+        "ja": "瓜子漫画は中国の長編ウェブ漫画が中心です。民間伝承を題材にしたファンタジーや、転生からの逆転劇、修行で強くなる物語をじっくり追えます。",
+        "ko": "과쯔만화는 중국 장편 웹만화가 중심입니다. 민속 판타지부터 환생 후 역전극, 수련을 통한 성장물까지 천천히 따라갈 작품을 고르기 좋습니다."
+      }
+    }
+  },
   "identity": {
     "mihon": {
       "sourceIds": [
@@ -26,9 +48,11 @@
     "defaultLocale": "zh-Hans",
     "messages": {
       "source.description": {
-        "zh-Hans": "瓜子漫画的热门榜以国漫长篇为主，能找到《从姑获鸟开始》《原来，她们才是主角》等作品。书库还按男频、女频分区。",
-        "zh-Hant": "瓜子漫畫的熱門榜以中國長篇漫畫為主，能找到《從姑獲鳥開始》《原來，她們才是主角》等作品。書庫另按男頻、女頻分區。",
-        "en": "Guazi's popularity charts feature long-running Chinese comics, including Cong Guhuo Niao Kaishi and It Turns Out, They Were the Protagonists. Its catalogue also groups titles by intended audience."
+        "zh-Hans": "瓜子漫画专注国产长篇网漫，从民俗奇幻到重生逆袭与修炼升级，适合挑一部慢慢追。",
+        "zh-Hant": "瓜子漫畫主打中國長篇網路漫畫，從民俗奇幻到重生逆襲、修練升級，適合挑一部慢慢追。",
+        "en": "Guazi Manhua focuses on long-running Chinese webcomics. Pick a folklore fantasy, a tale of rebirth and a comeback, or a cultivation adventure to follow at your own pace.",
+        "ja": "瓜子漫画は中国の長編ウェブ漫画が中心です。民間伝承を題材にしたファンタジーや、転生からの逆転劇、修行で強くなる物語をじっくり追えます。",
+        "ko": "과쯔만화는 중국 장편 웹만화가 중심입니다. 민속 판타지부터 환생 후 역전극, 수련을 통한 성장물까지 천천히 따라갈 작품을 고르기 좋습니다."
       }
     }
   }

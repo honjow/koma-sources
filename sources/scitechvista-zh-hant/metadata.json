@@ -1,13 +1,36 @@
 {
+  "version": "0.1.6",
+  "localizedDescriptions": {
+    "zh-Hans": "台湾国科会科技大观园的科普漫画竞赛作品，用小故事回答日常问题。蚊子叮了为什么痒，农业废料怎么变成燃料，都能顺着画格看懂。",
+    "zh-Hant": "臺灣國科會科技大觀園的科普漫畫競賽作品，用小故事回答日常問題。蚊子叮了為什麼癢、農業廢料怎麼變成燃料，都能順著畫格看懂。",
+    "en": "Entries from Taiwan’s SciTechVista science comics contest answer everyday questions in stories. Follow the panels to learn why mosquito bites itch or how agricultural waste can become fuel.",
+    "ja": "台湾の科技大観園による科学漫画コンテストの作品集。蚊に刺されるとなぜかゆいのか、農業廃棄物はどう燃料になるのか、身近な疑問を漫画でひもときます。",
+    "ko": "대만 과학기술대관원의 과학 만화 공모전 작품입니다. 모기에 물리면 왜 가려운지, 농업 폐기물이 어떻게 연료가 되는지 만화로 쉽게 이해할 수 있습니다."
+  },
+  "presentation": {
+    "version": 1,
+    "defaultLocale": "zh-Hant",
+    "texts": {
+      "description": {
+        "zh-Hans": "台湾国科会科技大观园的科普漫画竞赛作品，用小故事回答日常问题。蚊子叮了为什么痒，农业废料怎么变成燃料，都能顺着画格看懂。",
+        "zh-Hant": "臺灣國科會科技大觀園的科普漫畫競賽作品，用小故事回答日常問題。蚊子叮了為什麼癢、農業廢料怎麼變成燃料，都能順著畫格看懂。",
+        "en": "Entries from Taiwan’s SciTechVista science comics contest answer everyday questions in stories. Follow the panels to learn why mosquito bites itch or how agricultural waste can become fuel.",
+        "ja": "台湾の科技大観園による科学漫画コンテストの作品集。蚊に刺されるとなぜかゆいのか、農業廃棄物はどう燃料になるのか、身近な疑問を漫画でひもときます。",
+        "ko": "대만 과학기술대관원의 과학 만화 공모전 작품입니다. 모기에 물리면 왜 가려운지, 농업 폐기물이 어떻게 연료가 되는지 만화로 쉽게 이해할 수 있습니다."
+      }
+    }
+  },
   "homepage": "https://scitechvista.nat.gov.tw",
   "localization": {
     "version": 1,
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "科技大观园的科普漫画比赛选集。参赛者用漫画解释生活里的科学，例如蚊子为什么让人发痒、农业废料怎么变成燃料。",
-        "zh-Hant": "科技大觀園的科普漫畫比賽選集。參賽者用漫畫解釋生活裡的科學，例如蚊子為什麼讓人發癢、農業廢料怎麼變成燃料。",
-        "en": "Science comics from SciTechVista's competition. Entrants explain everyday science, from why mosquito bites itch to how agricultural waste can become fuel."
+        "zh-Hans": "台湾国科会科技大观园的科普漫画竞赛作品，用小故事回答日常问题。蚊子叮了为什么痒，农业废料怎么变成燃料，都能顺着画格看懂。",
+        "zh-Hant": "臺灣國科會科技大觀園的科普漫畫競賽作品，用小故事回答日常問題。蚊子叮了為什麼癢、農業廢料怎麼變成燃料，都能順著畫格看懂。",
+        "en": "Entries from Taiwan’s SciTechVista science comics contest answer everyday questions in stories. Follow the panels to learn why mosquito bites itch or how agricultural waste can become fuel.",
+        "ja": "台湾の科技大観園による科学漫画コンテストの作品集。蚊に刺されるとなぜかゆいのか、農業廃棄物はどう燃料になるのか、身近な疑問を漫画でひもときます。",
+        "ko": "대만 과학기술대관원의 과학 만화 공모전 작품입니다. 모기에 물리면 왜 가려운지, 농업 폐기물이 어떻게 연료가 되는지 만화로 쉽게 이해할 수 있습니다."
       }
     }
   }

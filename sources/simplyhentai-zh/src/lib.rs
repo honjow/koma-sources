@@ -760,7 +760,7 @@ fn run_get_image_request(r: &[u8]) -> u32 {
     execute("get_image_request", image_request(r))
 }
 fn run_get_listings(_: &[u8]) -> u32 {
-    let s="{\"listings\":[{\"id\":\"listing:chinese\",\"name\":\"中文列表\",\"kind\":\"popular\",\"supportsPaging\":true},{\"id\":\"listing:latest\",\"name\":\"最新\",\"kind\":\"latest\",\"supportsPaging\":true}]}".as_bytes();
+    let s="{\"listings\":[{\"id\":\"listing:chinese\",\"name\":\"中文列表\",\"kind\":\"popular\",\"supportsPaging\":true,\"supportsFilters\":false},{\"id\":\"listing:latest\",\"name\":\"最新\",\"kind\":\"latest\",\"supportsPaging\":true,\"supportsFilters\":false}]}".as_bytes();
     payload_buf()[..s.len()].copy_from_slice(s);
     write_success_payload("get_listings", s.len())
 }
@@ -769,8 +769,10 @@ fn run_get_home(_: &[u8]) -> u32 {
 }
 fn run_get_filters(r: &[u8]) -> u32 {
     let data = if filter_search_supported(r) {
-        r#"{"useSearchForFilters":true,"filters":[{"id":"sort","name":"排序","type":"select","scope":"search","default":"","options":[{"value":"","label":"相关性"},{"value":"upload-date","label":"上传日期"},{"value":"popularity","label":"人气"}]},{"id":"series","name":"系列","type":"text","scope":"search"},{"id":"tags","name":"标签（逗号分隔）","type":"text","scope":"search"},{"id":"artists","name":"作者（逗号分隔）","type":"text","scope":"search"},{"id":"translators","name":"翻译者（逗号分隔）","type":"text","scope":"search"},{"id":"characters","name":"角色（逗号分隔）","type":"text","scope":"search"}]}"#.as_bytes()
-    } else { br#"{"filters":[]}"#.as_slice() };
+        r#"{"useSearchForFilters":false,"filters":[{"id":"sort","name":"排序","type":"select","scope":"search","default":"","options":[{"value":"","label":"相关性"},{"value":"upload-date","label":"上传日期"},{"value":"popularity","label":"人气"}]},{"id":"series","name":"系列","type":"text","scope":"search"},{"id":"tags","name":"标签（逗号分隔）","type":"text","scope":"search"},{"id":"artists","name":"作者（逗号分隔）","type":"text","scope":"search"},{"id":"translators","name":"翻译者（逗号分隔）","type":"text","scope":"search"},{"id":"characters","name":"角色（逗号分隔）","type":"text","scope":"search"}]}"#.as_bytes()
+    } else {
+        br#"{"useSearchForFilters":false,"filters":[]}"#.as_slice()
+    };
     payload_buf()[..data.len()].copy_from_slice(data);
     write_success_payload("get_filters", data.len())
 }
@@ -780,7 +782,7 @@ fn run_get_settings(_: &[u8]) -> u32 {
     write_success_payload("get_settings", schema.len())
 }
 
-const INFO_JSON: &str = r#"{"sourceInfo":{"id":"com.simplyhentai.zh.koma","name":"Simply Hentai","version":"0.1.11","apiVersion":"0.2","language":"zh","author":"Koma","contentRating":"nsfw","description":"以单册图集收录的成人漫画站。本源选择中文作品，搜索可排除指定标签。","localizedNames":{"zh-Hans":"Simply Hentai","zh-Hant":"Simply Hentai","en":"Simply Hentai"}},"capabilities":{"search":true,"mangaDetail":true,"chapters":true,"pages":true,"listings":true,"mangaList":true,"imageRequest":true,"home":false,"filters":true,"settings":true,"future":{"login":false,"auth":false,"process_page_image":false,"page_description":false,"base_url":false,"deeplink":false,"migration":false}}}"#;
+const INFO_JSON: &str = r#"{"sourceInfo":{"id":"com.simplyhentai.zh.koma","name":"Simply Hentai","version":"0.1.13","apiVersion":"0.2","language":"zh","author":"Koma","contentRating":"nsfw","description":"Simply Hentai 是成人同人志和漫画图集库。想找某位画师的作品，或看看熟悉的角色还有哪些同人画法，可以从画师、系列和角色名入手。","localizedNames":{"zh-Hans":"Simply Hentai","zh-Hant":"Simply Hentai","en":"Simply Hentai"}},"capabilities":{"search":true,"mangaDetail":true,"chapters":true,"pages":true,"listings":true,"mangaList":true,"imageRequest":true,"home":false,"filters":true,"settings":true,"future":{"login":false,"auth":false,"process_page_image":false,"page_description":false,"base_url":false,"deeplink":false,"migration":false}}}"#;
 // Source-local ABI gate; SDK remains byte-identical. Check before helper forms a slice.
 fn checked_request(ptr: u32, len: u32) -> Option<&'static [u8]> {
     let cap = core::arch::wasm32::memory_size::<0>().checked_mul(65536)?;

@@ -2,7 +2,9 @@
 
 ## 站点简介
 
-台灣圖文作家輔大猴的部落格四格漫畫專欄，以作者的日常觀察和生活笑點為主。
+輔大猴用四格記下台灣生活裡的小尷尬和臨時冒出的怪點子。短短幾格就抖出包袱，讀起來像朋友在講自己今天又碰到什麼怪事。
+
+简介资料见[原站](https://fjumonkey.pixnet.net/blog)。
 
 作者原部落格「[專欄]四格漫畫」：https://fjumonkey.pixnet.net/blog/categories/1708975 。僅這個個人漫畫分類，按實際next逐頁瀏覽，不掃6頁、不把頁數乘每頁數當總量。每post獨立作品、一個完整閱讀單元，原標題不改；chapterNumber/volumeNumber=null，readingGroup=該作品MID，continuationEligible=false。Holly Plus標題中的59等數字不作全源章序。作者自署「輔大猴部落格」，正式作品評級/連載狀態/usage unknown。
 

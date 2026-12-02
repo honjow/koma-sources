@@ -7,9 +7,32 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hant": "如漫畫收錄都市、玄幻、冒險、戀愛、穿越與古風等題材，兼有連載及完結漫畫。",
-        "zh-Hans": "如漫画收录都市、玄幻、冒险、恋爱、穿越与古风等题材，兼有连载及完结漫画。",
-        "en": "Rumanhua carries urban, fantasy, adventure, romance, time-travel and historical comics, including ongoing and completed series."
+        "zh-Hans": "如漫画的中文书库兼顾长篇玄幻连载与轻松脑洞短篇，追完大长篇也能随时翻几话短故事换换口味。",
+        "zh-Hant": "如漫畫的中文書庫兼顧玄幻長篇連載和輕鬆有想像力的短篇。追完一部長篇，也能隨手翻幾話短故事換換口味。",
+        "en": "Rumanhua’s Chinese catalog pairs long-running fantasy series with light, imaginative shorts. After finishing a long series, you can dip into a few short stories for a change of pace.",
+        "ja": "如漫畫の中国語書庫には、長編ファンタジー連載も、気軽に読める発想豊かな短編もあります。長いシリーズを読み終えたら、気分転換に短編を何話か楽しめます。",
+        "ko": "루만화의 중국어 서고에는 판타지 장편 연재와 가볍고 기발한 단편이 함께 있습니다. 장편을 다 읽은 뒤 짧은 이야기 몇 편으로 기분을 바꾸기 좋습니다."
+      }
+    }
+  },
+  "version": "0.1.3",
+  "localizedDescriptions": {
+    "zh-Hans": "如漫画的中文书库兼顾长篇玄幻连载与轻松脑洞短篇，追完大长篇也能随时翻几话短故事换换口味。",
+    "zh-Hant": "如漫畫的中文書庫兼顧玄幻長篇連載和輕鬆有想像力的短篇。追完一部長篇，也能隨手翻幾話短故事換換口味。",
+    "en": "Rumanhua’s Chinese catalog pairs long-running fantasy series with light, imaginative shorts. After finishing a long series, you can dip into a few short stories for a change of pace.",
+    "ja": "如漫畫の中国語書庫には、長編ファンタジー連載も、気軽に読める発想豊かな短編もあります。長いシリーズを読み終えたら、気分転換に短編を何話か楽しめます。",
+    "ko": "루만화의 중국어 서고에는 판타지 장편 연재와 가볍고 기발한 단편이 함께 있습니다. 장편을 다 읽은 뒤 짧은 이야기 몇 편으로 기분을 바꾸기 좋습니다."
+  },
+  "presentation": {
+    "version": 1,
+    "defaultLocale": "zh-Hant",
+    "texts": {
+      "description": {
+        "zh-Hans": "如漫画的中文书库兼顾长篇玄幻连载与轻松脑洞短篇，追完大长篇也能随时翻几话短故事换换口味。",
+        "zh-Hant": "如漫畫的中文書庫兼顧玄幻長篇連載和輕鬆有想像力的短篇。追完一部長篇，也能隨手翻幾話短故事換換口味。",
+        "en": "Rumanhua’s Chinese catalog pairs long-running fantasy series with light, imaginative shorts. After finishing a long series, you can dip into a few short stories for a change of pace.",
+        "ja": "如漫畫の中国語書庫には、長編ファンタジー連載も、気軽に読める発想豊かな短編もあります。長いシリーズを読み終えたら、気分転換に短編を何話か楽しめます。",
+        "ko": "루만화의 중국어 서고에는 판타지 장편 연재와 가볍고 기발한 단편이 함께 있습니다. 장편을 다 읽은 뒤 짧은 이야기 몇 편으로 기분을 바꾸기 좋습니다."
       }
     }
   }

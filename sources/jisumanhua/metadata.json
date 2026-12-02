@@ -1,4 +1,25 @@
 {
+  "version": "0.1.5",
+  "localizedDescriptions": {
+    "zh-Hans": "极速漫画兼收日漫长篇与经典港漫武侠，想从历史战国换到港风功夫江湖都很顺手。",
+    "zh-Hant": "極速漫畫兼收日本長篇漫畫與經典香港武俠漫畫，從戰國歷史讀到港式功夫江湖，想換口味很方便。",
+    "en": "Jisu Manga brings together long-running Japanese series and classic Hong Kong martial arts comics. Switch from Warring States history to Hong Kong kung fu whenever the mood strikes.",
+    "ja": "极速漫画では、日本の長編漫画と香港の名作武侠漫画がそろいます。戦国時代の歴史ものから香港らしいカンフーの世界へ、気分に合わせて読み替えられます。",
+    "ko": "지수만화에서는 일본 장편 만화와 고전 홍콩 무협 만화를 함께 볼 수 있습니다. 전국시대 역사물에서 홍콩식 무협으로 기분에 따라 바꿔 읽기 좋습니다."
+  },
+  "presentation": {
+    "version": 1,
+    "defaultLocale": "zh-Hant",
+    "texts": {
+      "description": {
+        "zh-Hans": "极速漫画兼收日漫长篇与经典港漫武侠，想从历史战国换到港风功夫江湖都很顺手。",
+        "zh-Hant": "極速漫畫兼收日本長篇漫畫與經典香港武俠漫畫，從戰國歷史讀到港式功夫江湖，想換口味很方便。",
+        "en": "Jisu Manga brings together long-running Japanese series and classic Hong Kong martial arts comics. Switch from Warring States history to Hong Kong kung fu whenever the mood strikes.",
+        "ja": "极速漫画では、日本の長編漫画と香港の名作武侠漫画がそろいます。戦国時代の歴史ものから香港らしいカンフーの世界へ、気分に合わせて読み替えられます。",
+        "ko": "지수만화에서는 일본 장편 만화와 고전 홍콩 무협 만화를 함께 볼 수 있습니다. 전국시대 역사물에서 홍콩식 무협으로 기분에 따라 바꿔 읽기 좋습니다."
+      }
+    }
+  },
   "homepage":"https://www.1kkk.com",
   "localizedNames":{"zh-Hans":"极速漫画","zh-Hant":"極速漫畫","en":"Jisu Manhua"},
   "comments":{"version":1,"scopes":["chapter"]},
@@ -7,9 +28,11 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hant": "極速漫畫的原創與日本漫畫，包含熱血冒險、奇幻、戀愛及校園等題材；原站鎖定或下架章節依其狀態保留。",
-        "zh-Hans": "极速漫画的原创与日本漫画，包含热血冒险、奇幻、恋爱及校园等题材；原站锁定或下架章节依其状态保留。",
-        "en": "Original and Japanese comics from Jisu Manhua. Action, fantasy and romance; locked or removed chapters retain their status."
+        "zh-Hans": "极速漫画兼收日漫长篇与经典港漫武侠，想从历史战国换到港风功夫江湖都很顺手。",
+        "zh-Hant": "極速漫畫兼收日本長篇漫畫與經典香港武俠漫畫，從戰國歷史讀到港式功夫江湖，想換口味很方便。",
+        "en": "Jisu Manga brings together long-running Japanese series and classic Hong Kong martial arts comics. Switch from Warring States history to Hong Kong kung fu whenever the mood strikes.",
+        "ja": "极速漫画では、日本の長編漫画と香港の名作武侠漫画がそろいます。戦国時代の歴史ものから香港らしいカンフーの世界へ、気分に合わせて読み替えられます。",
+        "ko": "지수만화에서는 일본 장편 만화와 고전 홍콩 무협 만화를 함께 볼 수 있습니다. 전국시대 역사물에서 홍콩식 무협으로 기분에 따라 바꿔 읽기 좋습니다."
       }
     }
   }

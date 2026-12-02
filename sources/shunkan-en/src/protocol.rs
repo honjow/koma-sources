@@ -42,36 +42,14 @@ fn picture(raw: &str) -> Result<Url> {
     }
 }
 
-fn listings(r: &[u8]) -> Result<Value> {
-    Ok(json!({"listings":[listing(r,"archive","listing.archive")?]}))
-}
-
-fn filters(r: &[u8]) -> Result<Value> {
-    let any = label(r, "filter.any")?;
-    let forward = label(r, "filter.site")?;
-    let reverse = label(r, "filter.reverse")?;
-    Ok(search_filters(
-        r,
-        alloc::vec![
-            port_support::select(
-                "gallery",
-                &label(r, "filter.gallery")?,
-                "search",
-                &[
-                    ("", &any),
-                    ("superheroes", GALLERIES[0].1),
-                    ("cosplay", GALLERIES[1].1),
-                    ("sdcc", GALLERIES[2].1)
-                ]
-            ),
-            port_support::select(
-                "order",
-                &label(r, "filter.order")?,
-                "search",
-                &[("", &forward), ("reverse", &reverse)]
-            )
-        ],
-    ))
+fn listings() -> Value {
+    let listings: Vec<_> = GALLERIES
+        .iter()
+        .map(|&(id, title, _, _)| {
+            json!({"id":id,"name":title,"supportsPaging":false,"supportsFilters":false})
+        })
+        .collect();
+    json!({"listings":listings})
 }
 
 fn photos(path: &str) -> Result<Vec<Photo>> {
@@ -104,6 +82,20 @@ fn display(id: &str, title: &str, path: &str, thumbnail: &str) -> Value {
 fn browse(v: &Value, search: bool) -> Result<Value> {
     let page = pg(v)?;
     let args = &v["args"];
+    if !search {
+        // Keep the previous aggregate route for callers with a saved listing ID.
+        let listing_id = args["listingId"].as_str().unwrap_or("archive");
+        if listing_id != "archive" {
+            let (id, title, path, thumb) = gallery(listing_id)?;
+            let items = (page == 1)
+                .then(|| display(id, title, path, thumb))
+                .into_iter()
+                .collect();
+            return Ok(list_out(items, None));
+        }
+    }
+
+    // Existing search presets can still send these values after the filters are hidden.
     let gallery = if search {
         port_support::filter(
             args,

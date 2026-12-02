@@ -21,9 +21,32 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "TOPTOON 的官方繁中条漫平台，主要发行韩国漫画，有爱情、职场和成人连载。可试看部分章节，后续按站点规则解锁。",
-        "zh-Hant": "TOPTOON 的官方繁中條漫平台，主要發行韓國漫畫，有愛情、職場與成人連載。部分章節可試閱，後續依站方規則解鎖。",
-        "en": "TOPTOON's official Traditional Chinese service publishes Korean webcomics, including romance, workplace dramas and mature series. Some episodes are previews, while others require unlocking."
+        "zh-Hans": "顶通是 TOPTOON 的官方繁中韩漫平台。《美丽新世界》这样的职场长篇有成人版，也有全年龄版，两版的开头都可以试读。",
+        "zh-Hant": "頂通是 TOPTOON 的官方繁中韓漫平台。《美麗新世界》這類職場長篇有成人版，也有全年齡版，兩版的開頭都可以試閱。",
+        "en": "TOPTOON publishes its Korean webtoons in an official Traditional Chinese edition. The workplace drama Brave New World is available in adult and all-ages editions, and you can sample the opening of either edition.",
+        "ja": "TOPTOONの公式繁体字版で韓国ウェブトゥーンを読めます。職場ドラマ『美麗新世界』には成人向け版と全年齢版があり、どちらも冒頭を試し読みできます。",
+        "ko": "탑툰의 공식 번체 중국어판에서 한국 웹툰을 읽을 수 있습니다. 직장 드라마 《멋진 신세계》는 성인판과 전 연령판이 있으며, 두 판본 모두 초반을 먼저 읽어 볼 수 있습니다."
+      }
+    }
+  },
+  "version": "0.1.2",
+  "localizedDescriptions": {
+    "zh-Hans": "顶通是 TOPTOON 的官方繁中韩漫平台。《美丽新世界》这样的职场长篇有成人版，也有全年龄版，两版的开头都可以试读。",
+    "zh-Hant": "頂通是 TOPTOON 的官方繁中韓漫平台。《美麗新世界》這類職場長篇有成人版，也有全年齡版，兩版的開頭都可以試閱。",
+    "en": "TOPTOON publishes its Korean webtoons in an official Traditional Chinese edition. The workplace drama Brave New World is available in adult and all-ages editions, and you can sample the opening of either edition.",
+    "ja": "TOPTOONの公式繁体字版で韓国ウェブトゥーンを読めます。職場ドラマ『美麗新世界』には成人向け版と全年齢版があり、どちらも冒頭を試し読みできます。",
+    "ko": "탑툰의 공식 번체 중국어판에서 한국 웹툰을 읽을 수 있습니다. 직장 드라마 《멋진 신세계》는 성인판과 전 연령판이 있으며, 두 판본 모두 초반을 먼저 읽어 볼 수 있습니다."
+  },
+  "presentation": {
+    "version": 1,
+    "defaultLocale": "zh-Hant",
+    "texts": {
+      "description": {
+        "zh-Hans": "顶通是 TOPTOON 的官方繁中韩漫平台。《美丽新世界》这样的职场长篇有成人版，也有全年龄版，两版的开头都可以试读。",
+        "zh-Hant": "頂通是 TOPTOON 的官方繁中韓漫平台。《美麗新世界》這類職場長篇有成人版，也有全年齡版，兩版的開頭都可以試閱。",
+        "en": "TOPTOON publishes its Korean webtoons in an official Traditional Chinese edition. The workplace drama Brave New World is available in adult and all-ages editions, and you can sample the opening of either edition.",
+        "ja": "TOPTOONの公式繁体字版で韓国ウェブトゥーンを読めます。職場ドラマ『美麗新世界』には成人向け版と全年齢版があり、どちらも冒頭を試し読みできます。",
+        "ko": "탑툰의 공식 번체 중국어판에서 한국 웹툰을 읽을 수 있습니다. 직장 드라마 《멋진 신세계》는 성인판과 전 연령판이 있으며, 두 판본 모두 초반을 먼저 읽어 볼 수 있습니다."
       }
     }
   }

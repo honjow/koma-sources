@@ -137,7 +137,11 @@ fn run_search(r: &[u8]) -> u32 {
     out(r, "search", input(r).and_then(|v| browse(&v, true)))
 }
 fn run_get_filters(r: &[u8]) -> u32 {
-    out(r, "get_filters", input(r).and_then(|_| filters(r)))
+    out(
+        r,
+        "get_filters",
+        input(r).map(|_| json!({"filters":[],"useSearchForFilters":false})),
+    )
 }
 fn run_get_settings(r: &[u8]) -> u32 {
     out(r, "get_settings", input(r).map(|_| json!({"settings":[]})))
@@ -235,13 +239,6 @@ fn is_picture(u: &Url) -> bool {
         .to_ascii_lowercase();
     matches!(ext.as_str(), "jpg" | "jpeg" | "png" | "webp" | "gif")
 }
-fn search_filters(_r: &[u8], filters: Vec<Value>) -> Value {
-    json!({
-        "filters": filters,
-        "useSearchForFilters": false
-    })
-}
-
 fn listing(r: &[u8], id: &str, key: &str) -> Result<Value> {
     Ok(json!({"id":id,"name":label(r,key)?,"supportsPaging":true,"supportsFilters":false}))
 }

@@ -14,7 +14,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh-Hant",
     author: "Koma",
-    description: "NamiComi 是漫畫創作者發表作品的平台，此入口收錄繁體中文章節。正文限匿名開放內容，顯示鎖定章節不代表已取得付費權限。",
+    description: "在 NamiComi 讀繁體中文漫畫，可以發現作者自己發表的原創故事。有些作者會為同一部作品發表多種語言版本，習慣讀繁體的讀者也能跟上。",
     content_rating: "safe",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {
@@ -820,29 +820,137 @@ fn apply_filters(f: &[u8], b: &mut [u8], n: &mut usize) -> Result<(), E> {
     } Ok(())
 }
 fn filter_schema(r: &[u8]) -> Result<usize, E> {
-    if !filter_feature(r) { let data=b"{\"filters\":[]}"; payload_buf()[..data.len()].copy_from_slice(data); return Ok(data.len()); }
-    let dynamic_features=has_feature(r,b"source_filter_fetching_v1") && has_feature(r,b"source_filter_tristate_v1");
-    let dynamic=dynamic_features && member(args(r)?,b"fetchFilterData")?==Some(b"true".as_slice());
-    let tags=if dynamic { let t=fetch(b"https://api.namicomi.com/title/tags",None)?; if text(t,b"type")?!=b"collection" {return Err("invalid collection");} Some(t) } else {None};
-    let out=payload_buf(); let mut n=0;
-    bytes(out,&mut n,r#"{"supportsFilterFetching":true,"filters":[{"id":"availableBrowse","name":"有可閱讀章節","scope":"browse","type":"select","default":"all","options":[{"value":"all","label":"全部"},{"value":"available","label":"有可閱讀章節"}]},{"id":"availableSearch","name":"有可閱讀章節","scope":"search","type":"select","default":"available","options":[{"value":"all","label":"全部"},{"value":"available","label":"有可閱讀章節"}]},{"id":"rating","name":"內容分級","type":"multiselect","options":[{"value":"safe","label":"安全"},{"value":"restricted","label":"受限"},{"value":"mature","label":"成熟"}]},{"id":"status","name":"狀態","type":"multiselect","options":[{"value":"ongoing","label":"連載中"},{"value":"completed","label":"已完結"},{"value":"hiatus","label":"暫停"},{"value":"cancelled","label":"已取消"}]},{"id":"sort","name":"排序","type":"select","options":["#.as_bytes())?;
-    let sorts=[("標題".as_bytes(),b"title".as_slice()),("章節數".as_bytes(),b"chapterCount"),("關注數".as_bytes(),b"followCount"),("按讚數".as_bytes(),b"reactions"),("評論數".as_bytes(),b"commentCount"),("發布日期".as_bytes(),b"publishedAt"),("瀏覽量".as_bytes(),b"views"),("年份".as_bytes(),b"year"),("評分".as_bytes(),b"rating")];
-    let mut first=true; for (label,value) in sorts { for (suffix,dir) in [(" 升序".as_bytes(),b"asc".as_slice()),(" 降序".as_bytes(),b"desc".as_slice())] { if !first { bytes(out,&mut n,b",")?; } first=false; bytes(out,&mut n,b"{\"value\":\"")?; bytes(out,&mut n,value)?; bytes(out,&mut n,b":")?; bytes(out,&mut n,dir)?; bytes(out,&mut n,b"\",\"label\":\"")?; bytes(out,&mut n,label)?; bytes(out,&mut n,suffix)?; bytes(out,&mut n,b"\"}")?; } }
-    bytes(out,&mut n,b"]}")?;
-    if dynamic_features {
-        bytes(out,&mut n,r#",{"id":"includedMode","name":"包含標籤的匹配方式","type":"select","default":"and","options":[{"value":"and","label":"全部符合"},{"value":"or","label":"符合任一"}]},{"id":"excludedMode","name":"排除標籤的匹配方式","type":"select","default":"or","options":[{"value":"and","label":"全部符合"},{"value":"or","label":"符合任一"}]}"#.as_bytes())?;
-    if let Some(tags)=tags {
-    for (group,title,id) in [(b"content-warnings".as_slice(),"內容警告".as_bytes(),b"tags_content".as_slice()),(b"format","形式".as_bytes(),b"tags_format"),(b"genre","題材".as_bytes(),b"tags_genre"),(b"theme","主題".as_bytes(),b"tags_theme")] {
-        let mut items: [(&[u8],&[u8]); 128]=[(&[],&[]);128]; let mut count=0; let mut a=Array::new(required(tags,b"data")?)?;
-        while let Some(t)=a.next()? { let attr=required(t,b"attributes")?; if text(attr,b"group")?!=group {continue;} if count==items.len(){return Err("payload overflow");} let tag=text(t,b"id")?; if tag.is_empty() || !tag.iter().all(|x| x.is_ascii_alphanumeric() || *x==b'-') {return Err("invalid request");} let label=localized(required(attr,b"name")?,false)?.ok_or("required field missing")?; items[count]=(tag,label); count+=1; }
-        items[..count].sort_unstable_by(|a,b| a.1.cmp(b.1)); bytes(out,&mut n,b",{\"id\":")?; q(out,&mut n,id)?; bytes(out,&mut n,b",\"type\":\"tristate\",\"name\":")?; q(out,&mut n,title)?; bytes(out,&mut n,b",\"options\":[")?;
-        for (index,(tag,label)) in items[..count].iter().enumerate() { if index>0 {bytes(out,&mut n,b",")?;} bytes(out,&mut n,b"{\"value\":")?; q(out,&mut n,tag)?; bytes(out,&mut n,b",\"label\":")?; bytes(out,&mut n,label)?; bytes(out,&mut n,b"}")?; }
-        bytes(out,&mut n,b"]}")?;
-    } } else {
-        for (id,title) in [(b"tags_content".as_slice(),"內容警告".as_bytes()),(b"tags_format","形式".as_bytes()),(b"tags_genre","題材".as_bytes()),(b"tags_theme","主題".as_bytes())] {
-            bytes(out,&mut n,b",{\"id\":")?; q(out,&mut n,id)?; bytes(out,&mut n,b",\"type\":\"tristate\",\"name\":")?; q(out,&mut n,title)?; bytes(out,&mut n,b"}")?;
+    if !filter_feature(r) {
+        let data = b"{\"useSearchForFilters\":false,\"filters\":[]}";
+        payload_buf()[..data.len()].copy_from_slice(data);
+        return Ok(data.len());
+    }
+    let dynamic_features = has_feature(r, b"source_filter_fetching_v1")
+        && has_feature(r, b"source_filter_tristate_v1");
+    let dynamic =
+        dynamic_features && member(args(r)?, b"fetchFilterData")? == Some(b"true".as_slice());
+    let tags = if dynamic {
+        let t = fetch(b"https://api.namicomi.com/title/tags", None)?;
+        if text(t, b"type")? != b"collection" {
+            return Err("invalid collection");
         }
-    } } bytes(out,&mut n,b"]}")?; Ok(n)
+        Some(t)
+    } else {
+        None
+    };
+    let out = payload_buf();
+    let mut n = 0;
+    bytes(out,&mut n,r#"{"supportsFilterFetching":true,"useSearchForFilters":false,"filters":[{"id":"availableSearch","name":"有可閱讀章節","scope":"search","type":"select","default":"available","options":[{"value":"all","label":"全部"},{"value":"available","label":"有可閱讀章節"}]},{"id":"rating","scope":"search","name":"內容分級","type":"multiselect","options":[{"value":"safe","label":"安全"},{"value":"restricted","label":"受限"},{"value":"mature","label":"成熟"}]},{"id":"status","scope":"search","name":"狀態","type":"multiselect","options":[{"value":"ongoing","label":"連載中"},{"value":"completed","label":"已完結"},{"value":"hiatus","label":"暫停"},{"value":"cancelled","label":"已取消"}]},{"id":"sort","scope":"search","name":"排序","type":"select","options":["#.as_bytes())?;
+    let sorts = [
+        ("標題".as_bytes(), b"title".as_slice()),
+        ("章節數".as_bytes(), b"chapterCount"),
+        ("關注數".as_bytes(), b"followCount"),
+        ("按讚數".as_bytes(), b"reactions"),
+        ("評論數".as_bytes(), b"commentCount"),
+        ("發布日期".as_bytes(), b"publishedAt"),
+        ("瀏覽量".as_bytes(), b"views"),
+        ("年份".as_bytes(), b"year"),
+        ("評分".as_bytes(), b"rating"),
+    ];
+    let mut first = true;
+    for (label, value) in sorts {
+        for (suffix, dir) in [
+            (" 升序".as_bytes(), b"asc".as_slice()),
+            (" 降序".as_bytes(), b"desc".as_slice()),
+        ] {
+            if !first {
+                bytes(out, &mut n, b",")?;
+            }
+            first = false;
+            bytes(out, &mut n, b"{\"value\":\"")?;
+            bytes(out, &mut n, value)?;
+            bytes(out, &mut n, b":")?;
+            bytes(out, &mut n, dir)?;
+            bytes(out, &mut n, b"\",\"label\":\"")?;
+            bytes(out, &mut n, label)?;
+            bytes(out, &mut n, suffix)?;
+            bytes(out, &mut n, b"\"}")?;
+        }
+    }
+    bytes(out, &mut n, b"]}")?;
+    if dynamic_features {
+        bytes(out,&mut n,r#",{"id":"includedMode","scope":"search","name":"包含標籤的匹配方式","type":"select","default":"and","options":[{"value":"and","label":"全部符合"},{"value":"or","label":"符合任一"}]},{"id":"excludedMode","scope":"search","name":"排除標籤的匹配方式","type":"select","default":"or","options":[{"value":"and","label":"全部符合"},{"value":"or","label":"符合任一"}]}"#.as_bytes())?;
+        if let Some(tags) = tags {
+            for (group, title, id) in [
+                (
+                    b"content-warnings".as_slice(),
+                    "內容警告".as_bytes(),
+                    b"tags_content".as_slice(),
+                ),
+                (b"format", "形式".as_bytes(), b"tags_format"),
+                (b"genre", "題材".as_bytes(), b"tags_genre"),
+                (b"theme", "主題".as_bytes(), b"tags_theme"),
+            ] {
+                let mut items: [(&[u8], &[u8]); 128] = [(&[], &[]); 128];
+                let mut count = 0;
+                let mut a = Array::new(required(tags, b"data")?)?;
+                while let Some(t) = a.next()? {
+                    let attr = required(t, b"attributes")?;
+                    if text(attr, b"group")? != group {
+                        continue;
+                    }
+                    if count == items.len() {
+                        return Err("payload overflow");
+                    }
+                    let tag = text(t, b"id")?;
+                    if tag.is_empty()
+                        || !tag.iter().all(|x| x.is_ascii_alphanumeric() || *x == b'-')
+                    {
+                        return Err("invalid request");
+                    }
+                    let label = localized(required(attr, b"name")?, false)?
+                        .ok_or("required field missing")?;
+                    items[count] = (tag, label);
+                    count += 1;
+                }
+                items[..count].sort_unstable_by(|a, b| a.1.cmp(b.1));
+                bytes(out, &mut n, b",{\"id\":")?;
+                q(out, &mut n, id)?;
+                bytes(
+                    out,
+                    &mut n,
+                    b",\"scope\":\"search\",\"type\":\"tristate\",\"name\":",
+                )?;
+                q(out, &mut n, title)?;
+                bytes(out, &mut n, b",\"options\":[")?;
+                for (index, (tag, label)) in items[..count].iter().enumerate() {
+                    if index > 0 {
+                        bytes(out, &mut n, b",")?;
+                    }
+                    bytes(out, &mut n, b"{\"value\":")?;
+                    q(out, &mut n, tag)?;
+                    bytes(out, &mut n, b",\"label\":")?;
+                    bytes(out, &mut n, label)?;
+                    bytes(out, &mut n, b"}")?;
+                }
+                bytes(out, &mut n, b"]}")?;
+            }
+        } else {
+            for (id, title) in [
+                (b"tags_content".as_slice(), "內容警告".as_bytes()),
+                (b"tags_format", "形式".as_bytes()),
+                (b"tags_genre", "題材".as_bytes()),
+                (b"tags_theme", "主題".as_bytes()),
+            ] {
+                bytes(out, &mut n, b",{\"id\":")?;
+                q(out, &mut n, id)?;
+                bytes(
+                    out,
+                    &mut n,
+                    b",\"scope\":\"search\",\"type\":\"tristate\",\"name\":",
+                )?;
+                q(out, &mut n, title)?;
+                bytes(out, &mut n, b"}")?;
+            }
+        }
+    }
+    bytes(out, &mut n, b"]}")?;
+    Ok(n)
 }
 
 fn list(r: &[u8], search: bool) -> Result<usize, E> {
@@ -1439,14 +1547,16 @@ fn run_get_image_request(r: &[u8]) -> u32 {
     execute("get_image_request", image_request(r))
 }
 fn run_get_listings(_: &[u8]) -> u32 {
-    let data="{\"listings\":[{\"id\":\"popular\",\"name\":\"熱門漫畫\",\"supportsPaging\":true},{\"id\":\"latest\",\"name\":\"最新漫畫\",\"supportsPaging\":true}]}".as_bytes();
+    let data="{\"listings\":[{\"id\":\"popular\",\"name\":\"熱門漫畫\",\"supportsPaging\":true,\"supportsFilters\":false},{\"id\":\"latest\",\"name\":\"最新漫畫\",\"supportsPaging\":true,\"supportsFilters\":false}]}".as_bytes();
     payload_buf()[..data.len()].copy_from_slice(data);
     write_success_payload("get_listings", data.len())
 }
 fn run_get_home(_: &[u8]) -> u32 {
     write_error("get_home", "not_implemented", "not supported")
 }
-fn run_get_filters(r: &[u8]) -> u32 { execute("get_filters", filter_schema(r)) }
+fn run_get_filters(r: &[u8]) -> u32 {
+    execute("get_filters", filter_schema(r))
+}
 fn run_get_settings(r: &[u8]) -> u32 {
     let data = r#"{"settings":[{"id":"thumbnailQuality_zh-hant","name":"封面品質","kind":"select","options":[{"value":"original","label":"原圖"},{"value":".512.jpg","label":"中等"},{"value":".256.jpg","label":"低"}],"default":"original"},{"id":"dataSaver_zh-hant","name":"省流量","kind":"toggle","default":"false"}]}"#.as_bytes();
     if !exclusions_supported(r){payload_buf()[..data.len()].copy_from_slice(data);return write_success_payload("get_settings",data.len());}

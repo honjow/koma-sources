@@ -10,7 +10,7 @@ type E = &'static str;
 type R<T> = Result<T, E>;
 const MAX: usize = 1048576;
 const WEB: &[u8] = b"https://www.cartoon18.com";
-const SOURCE_INFO:SourceInfo=SourceInfo{id:"com.cartoon18.zh.koma",name:"Cartoon18",version:"0.1.5",api_version:"0.2",language:"zh",author:"Koma",description:"成人漫画站Cartoon18（色漫网）。可选择简体或繁体网站界面，漫画保留作品原语言。",content_rating:"nsfw"};
+const SOURCE_INFO:SourceInfo=SourceInfo{id:"com.cartoon18.zh.koma",name:"Cartoon18",version:"0.1.6",api_version:"0.2",language:"zh",author:"Koma",description:"色漫网既有多话连读的成人韩漫，也有日系成人同人志。想找全彩作品或已经完结的长篇，可以认准作品旁的标签。",content_rating:"nsfw"};
 #[allow(dead_code)]
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {
     search: true,
@@ -1190,7 +1190,7 @@ fn run_get_image_request(r: &[u8]) -> u32 {
 fn run_get_listings(_: &[u8]) -> u32 {
     let p = payload_buf();
     let v =
-        "{\"listings\":[{\"id\":\"listing:popular\",\"name\":\"热门\",\"supportsPaging\":true},{\"id\":\"listing:latest\",\"name\":\"最新\",\"supportsPaging\":true}]}"
+        "{\"listings\":[{\"id\":\"listing:popular\",\"name\":\"热门\",\"supportsPaging\":true,\"supportsFilters\":false},{\"id\":\"listing:latest\",\"name\":\"最新\",\"supportsPaging\":true,\"supportsFilters\":false}]}"
             .as_bytes();
     p[..v.len()].copy_from_slice(v);
     write_success_payload("get_listings", v.len())
@@ -1211,58 +1211,22 @@ fn filter_feature(r: &[u8], feature: &[u8]) -> bool {
 fn filters_supported(r: &[u8]) -> bool {
     filter_feature(r, b"source_filter_scope_header_v1") && filter_feature(r, b"source_filter_fetching_v1") && filter_feature(r, b"source_filter_search_without_query_v1")
 }
-fn category_value<'a>(href: &[u8], prefix: &[u8], out: &'a mut [u8]) -> R<&'a [u8]> {
-    let mut route = [0; 64];
-    let stem = make(&[prefix, b"/q/"], &mut route)?;
-    let raw = href.strip_prefix(WEB).unwrap_or(href).strip_prefix(stem).ok_or("category route")?;
-    if raw.is_empty() || raw.contains(&b'/') || raw.contains(&b'?') || raw.contains(&b'#') { return Err("category identity"); }
-    let mut i = 0; let mut n = 0;
-    while i < raw.len() {
-        let v = if raw[i] == b'%' {
-            if i + 2 >= raw.len() { return Err("category escape"); }
-            let hex = |c| match c { b'0'..=b'9' => Some(c-b'0'), b'a'..=b'f' => Some(c-b'a'+10), b'A'..=b'F' => Some(c-b'A'+10), _ => None };
-            let v = hex(raw[i+1]).zip(hex(raw[i+2])).map(|(a,b)| a*16+b).ok_or("category escape")?;
-            i += 3; v
-        } else { let v = if raw[i] == b'+' { b' ' } else { raw[i] }; i += 1; v };
-        if v < 32 || n >= out.len() { return Err("category capacity"); }
-        out[n] = v; n += 1;
-    }
-    core::str::from_utf8(&out[..n]).map_err(|_| "category UTF8")?;
-    Ok(&out[..n])
-}
 fn filter_schema(r: &[u8]) -> R<usize> {
-    let out = payload_buf(); let mut n = 0;
-    if !filters_supported(r) { bytes(out, &mut n, b"{\"filters\":[]}")?; return Ok(n); }
-    // Filtering is a distinct source search, including an empty-query search;
-    // unfiltered popular/latest remain independent feeds as in the reference.
-    let schema = if language_prefix(r).is_empty() {
-        r#"{"supportsFilterFetching":true,"useSearchForFilters":true,"filters":[{"id":"sort","name":"排序","type":"select","scope":"search","options":[{"value":"created","label":"最新"},{"value":"hits","label":"熱門"},{"value":"score","label":"推薦"},{"value":"likes","label":"最受喜愛"}]},{"id":"keyword","name":"關鍵詞","type":"select","scope":"search""#
+    // Category keywords only replace an empty query; sorting also works with a keyword.
+    let schema = if !filters_supported(r) {
+        br#"{"useSearchForFilters":false,"filters":[]}"#.as_slice()
+    } else if language_prefix(r).is_empty() {
+        r#"{"useSearchForFilters":false,"filters":[{"id":"sort","name":"排序","type":"select","scope":"search","options":[{"value":"created","label":"最新"},{"value":"hits","label":"熱門"},{"value":"score","label":"推薦"},{"value":"likes","label":"最受喜愛"}]}]}"#.as_bytes()
     } else {
-        r#"{"supportsFilterFetching":true,"useSearchForFilters":true,"filters":[{"id":"sort","name":"排序","type":"select","scope":"search","options":[{"value":"created","label":"最新"},{"value":"hits","label":"热门"},{"value":"score","label":"推荐"},{"value":"likes","label":"最受喜爱"}]},{"id":"keyword","name":"关键词","type":"select","scope":"search""#
+        r#"{"useSearchForFilters":false,"filters":[{"id":"sort","name":"排序","type":"select","scope":"search","options":[{"value":"created","label":"最新"},{"value":"hits","label":"热门"},{"value":"score","label":"推荐"},{"value":"likes","label":"最受喜爱"}]}]}"#.as_bytes()
     };
-    bytes(out, &mut n, schema.as_bytes())?;
-    if member(args(r)?, b"fetchFilterData")? == Some(b"true".as_slice()) {
-        let mut url = [0; 256]; let prefix = language_prefix(r);
-        let doc = fetch(make(&[WEB, prefix, b"/category"], &mut url)?)?;
-        let nodes = All::new(doc.0, b"div.content a.btn")?;
-        if nodes.len == 0 { return Err("category structure missing"); }
-        bytes(out, &mut n, b",\"options\":[")?; let mut count = 0;
-        for i in 0..nodes.len {
-            let mut h = [0; 2048]; let mut v = [0; 1024]; let mut t = [0; 1024];
-            let href = attr(nodes.at(i), b"href", &mut h)?;
-            let title = trim_ascii(txt(nodes.at(i), &mut t)?);
-            if title.is_empty() || href.is_empty() { continue; }
-            let value = category_value(href, prefix, &mut v)?;
-            if count > 0 { bytes(out, &mut n, b",")?; }
-            bytes(out, &mut n, b"{\"value\":")?; q(out, &mut n, value)?;
-            bytes(out, &mut n, b",\"label\":")?; q(out, &mut n, title)?; bytes(out, &mut n, b"}")?; count += 1;
-        }
-        if count == 0 { return Err("category empty"); }
-        bytes(out, &mut n, b"]")?;
-    }
-    bytes(out, &mut n, b"}]}")?; Ok(n)
+    let mut n = 0;
+    bytes(payload_buf(), &mut n, schema)?;
+    Ok(n)
 }
-fn run_get_filters(r: &[u8]) -> u32 { execute("get_filters", filter_schema(r)) }
+fn run_get_filters(r: &[u8]) -> u32 {
+    execute("get_filters", filter_schema(r))
+}
 fn checked_request(ptr: u32, len: u32) -> Option<&'static [u8]> {
     let cap = core::arch::wasm32::memory_size::<0>().checked_mul(65536)?;
     let start = ptr as usize;

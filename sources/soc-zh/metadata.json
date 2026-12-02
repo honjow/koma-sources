@@ -1,13 +1,36 @@
 {
+  "version": "0.1.3",
+  "localizedDescriptions": {
+    "zh-Hans": "《铃兰之剑》的官方连载《伊利亚没问题！》。跟科尔等熟悉的角色走出战棋关卡，从他们的日常和特别篇看看游戏里的伊利亚。",
+    "zh-Hant": "《鈴蘭之劍》的官方連載《伊利亞沒問題！》。跟科爾等熟悉的角色走出戰棋關卡，從他們的日常和特別篇看看遊戲裡的伊利亞。",
+    "en": "The official Sword of Convallaria comic follows Col and other familiar faces away from the tactical maps. Everyday episodes and specials give you another look at Iria.",
+    "ja": "『鈴蘭の剣』の公式連載漫画。コルたちおなじみのキャラクターと戦場を離れ、日常回や特別編からイリヤの別の顔をのぞけます。",
+    "ko": "《소드 오브 콘발라리아》 공식 연재 만화입니다. 콜을 비롯한 익숙한 인물들과 전장을 벗어나 일상 에피소드와 특별편으로 일리아의 다른 모습을 만나 보세요."
+  },
+  "presentation": {
+    "version": 1,
+    "defaultLocale": "zh-Hans",
+    "texts": {
+      "description": {
+        "zh-Hans": "《铃兰之剑》的官方连载《伊利亚没问题！》。跟科尔等熟悉的角色走出战棋关卡，从他们的日常和特别篇看看游戏里的伊利亚。",
+        "zh-Hant": "《鈴蘭之劍》的官方連載《伊利亞沒問題！》。跟科爾等熟悉的角色走出戰棋關卡，從他們的日常和特別篇看看遊戲裡的伊利亞。",
+        "en": "The official Sword of Convallaria comic follows Col and other familiar faces away from the tactical maps. Everyday episodes and specials give you another look at Iria.",
+        "ja": "『鈴蘭の剣』の公式連載漫画。コルたちおなじみのキャラクターと戦場を離れ、日常回や特別編からイリヤの別の顔をのぞけます。",
+        "ko": "《소드 오브 콘발라리아》 공식 연재 만화입니다. 콜을 비롯한 익숙한 인물들과 전장을 벗어나 일상 에피소드와 특별편으로 일리아의 다른 모습을 만나 보세요."
+      }
+    }
+  },
   "homepage": "https://www.taptap.cn/app/209866/topic?group_label_id=946587&type=group_label",
   "localization": {
     "version": 1,
     "defaultLocale": "zh-Hans",
     "messages": {
       "source.description": {
-        "zh-Hans": "铃兰之剑官方在 TapTap 发布的《伊利亚没问题！》中文漫画，约 57 部作品，公开浏览无需登录。",
-        "zh-Hant": "鈴蘭之劍官方在 TapTap 發布的《伊利亞沒問題！》中文漫畫，約 57 部作品，公開瀏覽無需登入。",
-        "en": "Official Sword of Convallaria Chinese comics on TapTap; around 57 titles, public browsing."
+        "zh-Hans": "《铃兰之剑》的官方连载《伊利亚没问题！》。跟科尔等熟悉的角色走出战棋关卡，从他们的日常和特别篇看看游戏里的伊利亚。",
+        "zh-Hant": "《鈴蘭之劍》的官方連載《伊利亞沒問題！》。跟科爾等熟悉的角色走出戰棋關卡，從他們的日常和特別篇看看遊戲裡的伊利亞。",
+        "en": "The official Sword of Convallaria comic follows Col and other familiar faces away from the tactical maps. Everyday episodes and specials give you another look at Iria.",
+        "ja": "『鈴蘭の剣』の公式連載漫画。コルたちおなじみのキャラクターと戦場を離れ、日常回や特別編からイリヤの別の顔をのぞけます。",
+        "ko": "《소드 오브 콘발라리아》 공식 연재 만화입니다. 콜을 비롯한 익숙한 인물들과 전장을 벗어나 일상 에피소드와 특별편으로 일리아의 다른 모습을 만나 보세요."
       }
     }
   }

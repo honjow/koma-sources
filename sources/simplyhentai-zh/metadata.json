@@ -1,4 +1,26 @@
 {
+  "version": "0.1.13",
+  "supportsFilters": false,
+  "localizedDescriptions": {
+    "zh-Hans": "Simply Hentai 是成人同人志和漫画图集库。想找某位画师的作品，或看看熟悉的角色还有哪些同人画法，可以从画师、系列和角色名入手。",
+    "zh-Hant": "Simply Hentai 是成人同人誌和漫畫圖集庫。想找某位畫師的作品，或看看熟悉角色的其他同人詮釋，可以從畫師、系列和角色名入手。",
+    "en": "Simply Hentai is an adult doujinshi and manga gallery. Use an artist, series or character name to find more work by a favorite creator or other fan takes on a familiar character.",
+    "ja": "Simply Hentaiは成人向けの同人誌や漫画のギャラリーです。作家名、シリーズ名、キャラクター名を手がかりに、好きな作家の別作品や見慣れたキャラクターの二次創作を探せます。",
+    "ko": "Simply Hentai는 성인 동인지와 만화 갤러리입니다. 작가, 시리즈, 캐릭터 이름으로 좋아하는 작가의 다른 작품이나 익숙한 캐릭터의 팬 만화를 찾아볼 수 있습니다."
+  },
+  "presentation": {
+    "version": 1,
+    "defaultLocale": "zh-Hans",
+    "texts": {
+      "description": {
+        "zh-Hans": "Simply Hentai 是成人同人志和漫画图集库。想找某位画师的作品，或看看熟悉的角色还有哪些同人画法，可以从画师、系列和角色名入手。",
+        "zh-Hant": "Simply Hentai 是成人同人誌和漫畫圖集庫。想找某位畫師的作品，或看看熟悉角色的其他同人詮釋，可以從畫師、系列和角色名入手。",
+        "en": "Simply Hentai is an adult doujinshi and manga gallery. Use an artist, series or character name to find more work by a favorite creator or other fan takes on a familiar character.",
+        "ja": "Simply Hentaiは成人向けの同人誌や漫画のギャラリーです。作家名、シリーズ名、キャラクター名を手がかりに、好きな作家の別作品や見慣れたキャラクターの二次創作を探せます。",
+        "ko": "Simply Hentai는 성인 동인지와 만화 갤러리입니다. 작가, 시리즈, 캐릭터 이름으로 좋아하는 작가의 다른 작품이나 익숙한 캐릭터의 팬 만화를 찾아볼 수 있습니다."
+      }
+    }
+  },
   "localizedNames": {
     "zh-Hans": "Simply Hentai",
     "zh-Hant": "Simply Hentai",
@@ -19,9 +41,11 @@
     "defaultLocale": "zh-Hans",
     "messages": {
       "source.description": {
-        "zh-Hans": "以单册图集收录的成人漫画站。本源选择中文作品，搜索可排除指定标签。",
-        "zh-Hant": "以單冊圖集收錄的成人漫畫站。本源選擇中文作品，搜尋可排除指定標籤。",
-        "en": "Adult comics collected as album-style galleries. This source selects Chinese works and lets searches exclude chosen tags."
+        "zh-Hans": "Simply Hentai 是成人同人志和漫画图集库。想找某位画师的作品，或看看熟悉的角色还有哪些同人画法，可以从画师、系列和角色名入手。",
+        "zh-Hant": "Simply Hentai 是成人同人誌和漫畫圖集庫。想找某位畫師的作品，或看看熟悉角色的其他同人詮釋，可以從畫師、系列和角色名入手。",
+        "en": "Simply Hentai is an adult doujinshi and manga gallery. Use an artist, series or character name to find more work by a favorite creator or other fan takes on a familiar character.",
+        "ja": "Simply Hentaiは成人向けの同人誌や漫画のギャラリーです。作家名、シリーズ名、キャラクター名を手がかりに、好きな作家の別作品や見慣れたキャラクターの二次創作を探せます。",
+        "ko": "Simply Hentai는 성인 동인지와 만화 갤러리입니다. 작가, 시리즈, 캐릭터 이름으로 좋아하는 작가의 다른 작품이나 익숙한 캐릭터의 팬 만화를 찾아볼 수 있습니다."
       }
     }
   }

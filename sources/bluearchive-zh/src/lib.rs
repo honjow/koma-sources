@@ -5,11 +5,11 @@ use koma_source_sdk::{build_get_request, decode_json_body_into, host};
 const SOURCE_INFO: SourceInfo = SourceInfo {
     id: "com.yostar.bluearchive.zh.koma",
     name: "蔚蓝档案官方漫画",
-    version: "0.1.3",
+    version: "0.1.4",
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "蔚蓝档案官网发布的中文四格漫画合集，当前收录 15 话，公开浏览无需登录。",
+    description: "《蔚蓝档案》中国官网的中文四格漫画。任务之外，基沃托斯的学生们也有校园日常和小插曲，几格就能读完一话。",
     content_rating: "unknown",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

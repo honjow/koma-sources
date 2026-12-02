@@ -5,7 +5,6 @@ const LANG: &str = "en";
 const LANG_BYTES: &[u8] = b"en";
 const BASE: &str = "https://www.shunkan.org";
 const CLIENT: &str = "Koma-Source-shunkan-en/0.1.0";
-const HAS_FILTERS: bool = true;
 const DESCRIPTION: &str = "Frank Duenzl’s three-part Superheroes & Cosplay portfolio, from San Diego Comic-Con to street and studio portraits in Tokyo.";
 const RATING: &str = "suggestive";
 const METADATA: &[u8] = include_bytes!("../metadata.json");

@@ -1,6 +1,6 @@
 # 4Gamers Cosplay
 
-4Gamers 的公開 Cosplay 報導，包含 WirForce 比賽圖集、角色攝影與原站標為 18+ 的相關報導。
+從 WirForce Cosplay 大賽的決賽走秀到 Coser 見面會，跟著台灣 4Gamers 的現場照片，看選手怎麼用盔甲、道具和動作還原角色。部分報導限成人閱讀。
 
 ## 移植前的源码对照
 
@@ -14,3 +14,7 @@
 | 图组与 HTML 段落按站方顺序提供原始 JPEG 版链接 | `reader` 按内容段取图，排除广告和视频，保留官网水印。对无图报道返回不可读状态 |
 
 目录保留官网公开的成人标签文章，整包标为 `explicit` 且 `nsfw=true`。作品项沿原站 `adultContent` 或 18 禁标签分级。阅读实现只访问正常网站 API，不发出登录、成人偏好写入或付费请求。
+
+## v0.1.2 站点依据与浏览入口
+
+[Cosplay 專題](https://www.4gamers.com.tw/news/tag/Cosplay) 可核對見面會與 [WirForce 決賽走秀照片](https://www.4gamers.com.tw/news/detail/82289/wirforce2026-cosplay-results)。最新與大賽欄目直接瀏覽，原搜尋介面的大賽單選已由大賽欄目承接，來源回傳空篩選。

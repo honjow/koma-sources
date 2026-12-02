@@ -14,7 +14,7 @@ const SORT: &[&str] = &[
 const ORDER: &[&str] = &["Descending", "Ascending"];
 const FLAG: &[&str] = &["Any", "True", "False"];
 const STATUS: &[&str] = &["Ongoing", "Complete", "Hiatus", "Canceled"];
-const TYPES: &[&str] = &["Manga", "Manhwa", "Manhua", "OEL"];
+pub(super) const TYPES: &[&str] = &["Manga", "Manhwa", "Manhua", "OEL"];
 const TAGS: &[&str] = &[
     "Action",
     "Adult",
@@ -133,7 +133,7 @@ const FILTERS: &[Filter] = &[
 pub(super) fn describe(labels: &Labels<'_>) -> Result<Value> {
     let mut filters = Vec::new();
     for filter in FILTERS {
-        let mut item = json!({"id":filter.id,"name":labels.text(&format!("filter.{}",filter.id),filter.name)?,"type":filter.kind});
+        let mut item = json!({"id":filter.id,"name":labels.text(&format!("filter.{}",filter.id),filter.name)?,"type":filter.kind,"scope":"search"});
         if !filter.options.is_empty() {
             let mut options = Vec::new();
             if filter.id == "sort" {
@@ -154,7 +154,7 @@ pub(super) fn describe(labels: &Labels<'_>) -> Result<Value> {
         }
         filters.push(item);
     }
-    Ok(json!({"filters":filters}))
+    Ok(json!({"filters":filters,"useSearchForFilters":false}))
 }
 
 pub(super) fn append<T: url::form_urlencoded::Target>(

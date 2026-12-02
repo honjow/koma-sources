@@ -19,7 +19,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "es",
     author: "Koma source contributors",
-    description: "WEBTOON’s Spanish catalogue combines translated Korean series such as Lector omnisciente with creator-published CANVAS comics. Reading is limited to chapters available without signing in.",
+    description: "WEBTOON’s Spanish edition pairs translated Korean webtoons with stories by Spanish-speaking creators. Follow epic fantasy or discover everyday life through the eyes of Latin American artists.",
     content_rating: "safe",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {
@@ -760,19 +760,6 @@ fn search_filter_supported(r: &[u8]) -> bool {
         })
         .unwrap_or(false)
 }
-fn empty_filter_search_supported(r: &[u8]) -> bool {
-    search_filter_supported(r)
-        && json_object_member(r, b"hostFeatures")
-            .map(|v| {
-                let v = trim_ascii(v);
-                v.starts_with(b"[")
-                    && v.ends_with(b"]")
-                    && v[1..v.len() - 1]
-                        .split(|c| *c == b',')
-                        .any(|v| trim_ascii(v) == br#""source_filter_search_without_query_v1""#)
-            })
-            .unwrap_or(false)
-}
 fn search_category(r: &[u8]) -> Result<&[u8], &'static str> {
     if !search_filter_supported(r) {
         return Ok(b"all");
@@ -1075,7 +1062,7 @@ fn list(r: &[u8], search: bool) -> Result<usize, &'static str> {
     if search {
         let raw = string(a, b"query").ok_or("missing query")?;
         let query = unescape(raw, &mut query_buf)?;
-        if trim_ascii(query).is_empty() && !empty_filter_search_supported(r) {
+        if trim_ascii(query).is_empty() {
             return Err("empty query");
         };
         query_len = query.len();
@@ -1696,14 +1683,7 @@ fn run_search(r: &[u8]) -> u32 {
     if host::check_cancel() {
         return ui::error("search", "cancelled", "");
     }
-    execute(
-        "search",
-        match browse::list(r) {
-            Ok(Some(n)) => Ok(n),
-            Ok(None) => list(r, true),
-            Err(e) => Err(e),
-        },
-    )
+    execute("search", list(r, true))
 }
 fn run_get_manga_list(r: &[u8]) -> u32 {
     ui::remember(r);
@@ -1734,29 +1714,7 @@ fn run_get_image_request(r: &[u8]) -> u32 {
 }
 fn run_get_listings(r: &[u8]) -> u32 {
     ui::remember(r);
-    execute("get_listings", ui_listings(r))
-}
-fn ui_listings(r: &[u8]) -> Result<usize, &'static str> {
-    let b = payload_buf();
-    let mut n = 0;
-    bytes(
-        b,
-        &mut n,
-        br#"{"listings":[{"id":"popular","supportsPaging":true,"supportsFilters":true,"name":"#,
-    )?;
-    ui::write(r, b, &mut n, "listing.popular")?;
-    bytes(b, &mut n, b"}")?;
-    if clock_supported(r) {
-        bytes(
-            b,
-            &mut n,
-            br#",{"id":"latest","supportsPaging":false,"name":"#,
-        )?;
-        ui::write(r, b, &mut n, "listing.latest")?;
-        bytes(b, &mut n, b"}")?;
-    }
-    bytes(b, &mut n, b"]}")?;
-    Ok(n)
+    execute("get_listings", browse::listings(r))
 }
 fn run_get_home(r: &[u8]) -> u32 {
     ui::remember(r);

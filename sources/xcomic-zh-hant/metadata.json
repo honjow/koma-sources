@@ -1,4 +1,26 @@
 {
+  "version": "0.1.23",
+  "supportsFilters": false,
+  "localizedDescriptions": {
+    "zh-Hans": "XCOMIC.ME 把日本漫画和韩国条漫放在同一个书架上。看惯了分页漫画，想换一部竖着读的长篇时，可以来这里找。",
+    "zh-Hant": "XCOMIC.ME 把日本漫畫和韓國條漫放在同一個書架上。看慣了分頁漫畫，想換一部直式長篇時，可以來這裡找。",
+    "en": "XCOMIC.ME puts Japanese manga and Korean webtoons on the same shelf. It’s a place to look when you feel like switching from page-based manga to a long vertical-scroll series.",
+    "ja": "XCOMIC.MEでは日本の漫画と韓国の縦読み漫画が一つの本棚に並びます。ページをめくる漫画の次に、縦スクロールの長編を読みたいときにも探せます。",
+    "ko": "XCOMIC.ME에서는 일본 만화와 한국 웹툰을 한곳에서 볼 수 있습니다. 페이지를 넘겨 읽는 만화에서 세로로 읽는 장편으로 바꿔 보고 싶을 때 찾아보세요."
+  },
+  "presentation": {
+    "version": 1,
+    "defaultLocale": "zh-Hant",
+    "texts": {
+      "description": {
+        "zh-Hans": "XCOMIC.ME 把日本漫画和韩国条漫放在同一个书架上。看惯了分页漫画，想换一部竖着读的长篇时，可以来这里找。",
+        "zh-Hant": "XCOMIC.ME 把日本漫畫和韓國條漫放在同一個書架上。看慣了分頁漫畫，想換一部直式長篇時，可以來這裡找。",
+        "en": "XCOMIC.ME puts Japanese manga and Korean webtoons on the same shelf. It’s a place to look when you feel like switching from page-based manga to a long vertical-scroll series.",
+        "ja": "XCOMIC.MEでは日本の漫画と韓国の縦読み漫画が一つの本棚に並びます。ページをめくる漫画の次に、縦スクロールの長編を読みたいときにも探せます。",
+        "ko": "XCOMIC.ME에서는 일본 만화와 한국 웹툰을 한곳에서 볼 수 있습니다. 페이지를 넘겨 읽는 만화에서 세로로 읽는 장편으로 바꿔 보고 싶을 때 찾아보세요."
+      }
+    }
+  },
   "identity": {
     "mihon": {
       "sourceIds": [
@@ -26,9 +48,11 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "漫画与译本平台XCOMIC。本源收录公开的繁体中文章节，保留同作品的不同发布版本。",
-        "zh-Hant": "漫畫與譯本平台XCOMIC。本源收錄公開的繁體中文章節，保留同作品的不同發布版本。",
-        "en": "Manga and translated editions from XCOMIC. This source selects public Traditional Chinese chapters and keeps separate editions."
+        "zh-Hans": "XCOMIC.ME 把日本漫画和韩国条漫放在同一个书架上。看惯了分页漫画，想换一部竖着读的长篇时，可以来这里找。",
+        "zh-Hant": "XCOMIC.ME 把日本漫畫和韓國條漫放在同一個書架上。看慣了分頁漫畫，想換一部直式長篇時，可以來這裡找。",
+        "en": "XCOMIC.ME puts Japanese manga and Korean webtoons on the same shelf. It’s a place to look when you feel like switching from page-based manga to a long vertical-scroll series.",
+        "ja": "XCOMIC.MEでは日本の漫画と韓国の縦読み漫画が一つの本棚に並びます。ページをめくる漫画の次に、縦スクロールの長編を読みたいときにも探せます。",
+        "ko": "XCOMIC.ME에서는 일본 만화와 한국 웹툰을 한곳에서 볼 수 있습니다. 페이지를 넘겨 읽는 만화에서 세로로 읽는 장편으로 바꿔 보고 싶을 때 찾아보세요."
       }
     }
   }

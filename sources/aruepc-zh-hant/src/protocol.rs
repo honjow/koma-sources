@@ -99,19 +99,6 @@ fn listings(r: &[u8]) -> Result<Value> {
     }))
 }
 
-fn filters(r: &[u8]) -> Result<Value> {
-    let all = label(r, "filter.all")?;
-    Ok(search_filters(
-        r,
-        alloc::vec![port_support::select(
-            "genre",
-            &label(r, "filter.genre")?,
-            "search",
-            &[("", &all), ("bl", "BL"), ("gl", "GL")]
-        )],
-    ))
-}
-
 fn browse(v: &Value, search: bool) -> Result<Value> {
     let page = pg(v)?;
     let args = &v["args"];

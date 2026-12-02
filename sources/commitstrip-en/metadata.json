@@ -1,4 +1,5 @@
 {
+  "version": "0.1.1",
   "icon": "icon.png",
   "homepage": "https://www.commitstrip.com/en/",
   "minAppVersion": "0.1.0",
@@ -10,11 +11,11 @@
     "ko": "CommitStrip"
   },
   "localizedDescriptions": {
-    "zh-Hans": "CommitStrip 的英文网漫，以程序员和网站开发公司的日常为题材。",
-    "zh-Hant": "CommitStrip 的英文網漫，以程式設計師和網站開發公司的日常為題材。",
-    "en": "English edition of CommitStrip’s webcomic about programmers and life in a web agency.",
-    "ja": "プログラマーやウェブ制作会社の日常を描く CommitStrip の英語版です。",
-    "ko": "프로그래머와 웹 제작사의 일상을 그리는 CommitStrip 영어판입니다."
+    "zh-Hans": "一群做网站的程序员和一位插画师，把客户改需求、代码出故障和科技圈新闻画成了英文短漫画。写过代码的人，很难不在里面认出自己。",
+    "zh-Hant": "一群做網站的程式設計師和一位插畫家，把客戶改需求、程式出錯和科技圈新聞畫成了英文短漫畫。寫過程式的人，很難不在裡頭認出自己。",
+    "en": "Web developers and an illustrator turn shifting client requests, broken code and tech headlines into quick English-language comic strips any coder can relate to.",
+    "ja": "ウェブ開発者とイラストレーターが、突然の仕様変更やバグ、テック業界のニュースを英語のショート漫画に。コードを書いたことがある人ほど身に覚えのある笑いです。",
+    "ko": "웹 개발자들과 일러스트레이터가 고객의 요구 변경, 버그, 기술 업계 소식을 짧은 영어 만화로 그립니다. 코드를 써 본 사람이라면 웃으며 공감할 이야기입니다."
   },
   "requestLimits": [
     {
@@ -66,11 +67,11 @@
         "ko": "CommitStrip"
       },
       "source.description": {
-        "zh-Hans": "CommitStrip 的英文网漫，以程序员和网站开发公司的日常为题材。",
-        "zh-Hant": "CommitStrip 的英文網漫，以程式設計師和網站開發公司的日常為題材。",
-        "en": "English edition of CommitStrip’s webcomic about programmers and life in a web agency.",
-        "ja": "プログラマーやウェブ制作会社の日常を描く CommitStrip の英語版です。",
-        "ko": "프로그래머와 웹 제작사의 일상을 그리는 CommitStrip 영어판입니다."
+        "zh-Hans": "一群做网站的程序员和一位插画师，把客户改需求、代码出故障和科技圈新闻画成了英文短漫画。写过代码的人，很难不在里面认出自己。",
+        "zh-Hant": "一群做網站的程式設計師和一位插畫家，把客戶改需求、程式出錯和科技圈新聞畫成了英文短漫畫。寫過程式的人，很難不在裡頭認出自己。",
+        "en": "Web developers and an illustrator turn shifting client requests, broken code and tech headlines into quick English-language comic strips any coder can relate to.",
+        "ja": "ウェブ開発者とイラストレーターが、突然の仕様変更やバグ、テック業界のニュースを英語のショート漫画に。コードを書いたことがある人ほど身に覚えのある笑いです。",
+        "ko": "웹 개발자들과 일러스트레이터가 고객의 요구 변경, 버그, 기술 업계 소식을 짧은 영어 만화로 그립니다. 코드를 써 본 사람이라면 웃으며 공감할 이야기입니다."
       },
       "listing.latest": {
         "zh-Hans": "最新短漫",

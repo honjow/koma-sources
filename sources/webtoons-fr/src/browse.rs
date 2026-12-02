@@ -6,41 +6,32 @@ use alloc::{
 };
 use serde_json::{json, Value};
 type Result<T> = core::result::Result<T, &'static str>;
-const GENRES: &[(&str, Option<&str>, Option<&str>)] = &[
-    ("drama", Some("/fr/genres/drama"), Some("DRAMA")),
-    ("fantasy", Some("/fr/genres/fantasy"), Some("FANTASY")),
-    ("comedy", Some("/fr/genres/comedy"), Some("COMEDY")),
-    ("action", Some("/fr/genres/action"), Some("ACTION")),
-    (
-        "slice_of_life",
-        Some("/fr/genres/slice_of_life"),
-        Some("SLICE_OF_LIFE"),
-    ),
-    ("romance", Some("/fr/genres/romance"), Some("ROMANCE")),
-    (
-        "super_hero",
-        Some("/fr/genres/super_hero"),
-        Some("SUPER_HERO"),
-    ),
-    ("thriller", Some("/fr/genres/thriller"), Some("THRILLER")),
-    ("sports", Some("/fr/genres/sports"), Some("SPORTS")),
-    ("sf", Some("/fr/genres/sf"), Some("SF")),
-    ("horror", Some("/fr/genres/horror"), Some("HORROR")),
-    ("tiptoon", Some("/fr/genres/tiptoon"), Some("TIPTOON")),
-    ("local", Some("/fr/genres/local"), None),
-    ("heartwarming", None, Some("HEARTWARMING")),
-    ("historical", None, Some("HISTORICAL")),
-    ("supernatural", None, Some("SUPERNATURAL")),
-    ("short_story", None, Some("SHORT_STORY")),
-    ("post_apocalyptic", None, Some("POST_APOCALYPTIC")),
-    ("zombies", None, Some("ZOMBIES")),
-    ("school", None, Some("SCHOOL")),
-    ("animals", None, Some("ANIMALS")),
-    ("crime_mystery", None, Some("CRIME_MYSTERY")),
-    ("inspirational", None, Some("INSPIRATIONAL")),
-    ("all_ages", None, Some("ALL_AGES")),
-    ("romantic_fantasy", None, Some("ROMANTIC_FANTASY")),
-    ("bl_gl", None, Some("BL_GL")),
+// The original site provides these full catalogue pages. CANVAS uses its
+// own pageable shelf and keyword searches keep their separate cursor chain.
+const GENRES: &[(&str, &str)] = &[
+    ("drama", "/fr/genres/drama"),
+    ("fantasy", "/fr/genres/fantasy"),
+    ("comedy", "/fr/genres/comedy"),
+    ("action", "/fr/genres/action"),
+    ("slice_of_life", "/fr/genres/slice_of_life"),
+    ("romance", "/fr/genres/romance"),
+    ("super_hero", "/fr/genres/super_hero"),
+    ("thriller", "/fr/genres/thriller"),
+    ("sports", "/fr/genres/sports"),
+    ("sf", "/fr/genres/sf"),
+    ("horror", "/fr/genres/horror"),
+    ("tiptoon", "/fr/genres/tiptoon"),
+    ("local", "/fr/genres/local"),
+];
+const DAYS: &[&str] = &[
+    "monday",
+    "tuesday",
+    "wednesday",
+    "thursday",
+    "friday",
+    "saturday",
+    "sunday",
+    "complete",
 ];
 fn label(r: &[u8], key: &str) -> Result<String> {
     let c =
@@ -68,107 +59,69 @@ fn opt(r: &[u8], value: &str, key: &str) -> Result<Value> {
     Ok(json!({"value":value,"label":label(r,key)?}))
 }
 pub(super) fn filters(r: &[u8]) -> Result<usize> {
-    let mut f = Vec::new();
-    let mut t = Vec::new();
-    for v in ["all", "originals", "canvas"] {
-        t.push(opt(r, v, &format!("option.type.{v}"))?);
+    let mut options = Vec::new();
+    for value in ["all", "originals", "canvas"] {
+        options.push(opt(r, value, &format!("option.type.{value}"))?);
     }
-    f.push(json!({"id":"searchType","type":"select","scope":"search","name":label(r,"filter.type")?,"description":label(r,"filter.hint")?,"default":"all","options":t}));
-    let mut days = alloc::vec![opt(r, "", "option.any")?];
-    for v in [
-        "monday",
-        "tuesday",
-        "wednesday",
-        "thursday",
-        "friday",
-        "saturday",
-        "sunday",
-        "complete",
+    put(
+        json!({"filters":[{"id":"searchType","type":"select","scope":"search",
+        "name":label(r,"filter.type")?,"default":"all","options":options}],"useSearchForFilters":false}),
+    )
+}
+
+pub(super) fn listings(r: &[u8]) -> Result<usize> {
+    let mut listings = alloc::vec![
+        json!({"id":"popular","name":label(r,"listing.popular")?,"supportsPaging":true,"supportsFilters":false}),
+    ];
+    if super::clock_supported(r) {
+        listings.push(json!({"id":"latest","name":label(r,"listing.latest")?,"supportsPaging":false,"supportsFilters":false}));
+    }
+    for (id, key, paging) in [
+        ("originals", "option.type.originals", false),
+        ("canvas", "option.type.canvas", true),
     ] {
-        days.push(opt(r, v, &format!("option.day.{v}"))?);
+        listings.push(
+            json!({"id":id,"name":label(r,key)?,"supportsPaging":paging,"supportsFilters":false}),
+        );
     }
-    f.push(json!({"id":"day","type":"select","name":label(r,"filter.day")?,"default":"","options":days}));
-    let mut gs = alloc::vec![opt(r, "", "option.any")?];
-    for (k, original, canvas) in GENRES {
-        let mut name = label(r, &format!("option.genre.{k}"))?;
-        if original.is_none() {
-            name.push_str(&label(r, "option.canvas_only")?);
-        }
-        if canvas.is_none() {
-            name.push_str(&label(r, "option.originals_only")?);
-        }
-        gs.push(json!({"value":k,"label":name}));
+    for day in DAYS {
+        listings.push(
+            json!({"id":format!("day:{day}"),"name":label(r,&format!("option.day.{day}"))?,
+            "supportsPaging":false,"supportsFilters":false}),
+        );
     }
-    f.push(json!({"id":"genre","type":"select","name":label(r,"filter.genre")?,"default":"","options":gs}));
-    let mut sort = Vec::new();
-    for v in ["MANA", "LIKEIT", "UPDATE"] {
-        sort.push(opt(r, v, &format!("option.sort.{v}"))?);
+    for (genre, _) in GENRES {
+        listings.push(
+            json!({"id":format!("genre:{genre}"),"name":label(r,&format!("option.genre.{genre}"))?,
+            "supportsPaging":false,"supportsFilters":false}),
+        );
     }
-    f.push(json!({"id":"sort","type":"select","name":label(r,"filter.sort")?,"default":"MANA","options":sort}));
-    let mut out = json!({"filters":f});
-    if super::empty_filter_search_supported(r) {
-        out["useSearchForFilters"] = json!(true);
-    }
-    put(out)
+    put(json!({"listings":listings}))
 }
-fn value<'a>(a: &'a Value, key: &str, default: &'a str) -> Result<&'a str> {
-    match &a["filters"][key] {
-        Value::Null => Ok(default),
-        Value::String(v) => Ok(v),
-        _ => Err("invalid request"),
-    }
-}
+
 pub(super) fn list(r: &[u8]) -> Result<Option<usize>> {
     let req: Value = serde_json::from_slice(r).map_err(|_| "invalid request")?;
-    let a = &req["args"];
-    if a["query"].as_str().is_some_and(|q| !q.trim().is_empty()) || a["listingId"] == "latest" {
-        return Ok(None);
-    }
-    let typ = value(a, "searchType", "all")?;
-    if !["all", "originals", "canvas"].contains(&typ) {
-        return Err("invalid request");
-    }
-    let day = value(a, "day", "")?;
-    let genre = value(a, "genre", "")?;
-    let sort = value(a, "sort", "MANA")?;
-    if !["MANA", "LIKEIT", "UPDATE"].contains(&sort) {
-        return Err("invalid request");
-    }
-    let path = if !day.is_empty() {
-        if ![
-            "monday",
-            "tuesday",
-            "wednesday",
-            "thursday",
-            "friday",
-            "saturday",
-            "sunday",
-            "complete",
-        ]
-        .contains(&day)
-        {
-            return Err("invalid request");
+    let id = req["args"]["listingId"].as_str().unwrap_or("popular");
+    let path: String = match id {
+        "popular" | "latest" => return Ok(None),
+        "originals" => "/fr/ranking/originals".into(),
+        "canvas" => "/fr/canvas/list?genreTab=ALL".into(),
+        id if id.starts_with("day:") => {
+            let day = &id["day:".len()..];
+            if !DAYS.contains(&day) {
+                return Err("invalid request");
+            }
+            format!("/fr/originals/{day}")
         }
-        format!("/fr/originals/{day}")
-    } else if !genre.is_empty() {
-        let (_, original, canvas) = GENRES
-            .iter()
-            .find(|(id, _, _)| *id == genre)
-            .ok_or("invalid request")?;
-        if (typ == "canvas" && canvas.is_some()) || original.is_none() {
-            format!(
-                "/fr/canvas/list?genreTab={}",
-                canvas.ok_or("invalid request")?
-            )
-        } else {
-            original.ok_or("invalid request")?.into()
+        id if id.starts_with("genre:") => {
+            let genre = &id["genre:".len()..];
+            GENRES
+                .iter()
+                .find(|(id, _)| *id == genre)
+                .map(|(_, path)| String::from(*path))
+                .ok_or("invalid request")?
         }
-    } else {
-        match typ {
-            "originals" => "/fr/ranking/originals".into(),
-            "canvas" => "/fr/canvas/list?genreTab=ALL".into(),
-            _ => return Ok(None),
-        }
+        _ => return Err("invalid request"),
     };
     let pn = super::page(r)?;
     let canvas = path.contains("/canvas/");
@@ -176,7 +129,7 @@ pub(super) fn list(r: &[u8]) -> Result<Option<usize>> {
         return Err("invalid page cursor");
     }
     let sep = if path.contains('?') { "&" } else { "?" };
-    let url = format!("https://www.webtoons.com{path}{sep}sortOrder={sort}&page={pn}");
+    let url = format!("https://www.webtoons.com{path}{sep}sortOrder=MANA&page={pn}");
     let root = doc(url.as_bytes())?;
     let nodes = Nodes::get(&root, b".webtoon_list li a, .challenge_lst li a")?;
     if nodes.n == 0 {

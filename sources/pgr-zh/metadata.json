@@ -1,4 +1,38 @@
 {
+  "presentation": {
+    "version": 1,
+    "defaultLocale": "zh-Hans",
+    "texts": {
+      "description": {
+        "zh-Hans": "库洛官方《战双帕弥什》漫画里，可以看灰鸦小队的作战间隙，也可以跟着赛利卡换个视角，或从《间章旧闻》和《多米尼克的孤儿》补读游戏之外的往事。",
+        "zh-Hant": "庫洛官方《戰雙帕彌什》漫畫裡，可以看灰鴉小隊的作戰空檔，也可以跟著賽利卡換個視角，或從《間章舊聞》和《多米尼克的孤兒》補讀遊戲之外的往事。",
+        "en": "Kuro’s official Punishing: Gray Raven comics spend time with the Gray Raven squad between missions, give Celica the spotlight, and dig into the world’s past in the interlude stories and The Orphans of Dominik.",
+        "ja": "Kuro公式の『パニシング：グレイレイヴン』漫画。灰鴉小隊の任務の合間をのぞいたり、セリカの視点で世界を見たり。間章やドミニクの孤児たちを描く物語では、ゲームの外で語られる過去にも触れられます。",
+        "ko": "쿠로의 《퍼니싱: 그레이 레이븐》 공식 만화에서 회색 까마귀 소대의 임무 사이 일상을 보고, 세리카의 시선으로 세계를 둘러보세요. 막간 이야기와 도미니크의 고아들로 게임 밖의 과거도 읽을 수 있습니다."
+      }
+    }
+  },
+  "localization": {
+    "version": 1,
+    "defaultLocale": "zh-Hans",
+    "messages": {
+      "source.description": {
+        "zh-Hans": "库洛官方《战双帕弥什》漫画里，可以看灰鸦小队的作战间隙，也可以跟着赛利卡换个视角，或从《间章旧闻》和《多米尼克的孤儿》补读游戏之外的往事。",
+        "zh-Hant": "庫洛官方《戰雙帕彌什》漫畫裡，可以看灰鴉小隊的作戰空檔，也可以跟著賽利卡換個視角，或從《間章舊聞》和《多米尼克的孤兒》補讀遊戲之外的往事。",
+        "en": "Kuro’s official Punishing: Gray Raven comics spend time with the Gray Raven squad between missions, give Celica the spotlight, and dig into the world’s past in the interlude stories and The Orphans of Dominik.",
+        "ja": "Kuro公式の『パニシング：グレイレイヴン』漫画。灰鴉小隊の任務の合間をのぞいたり、セリカの視点で世界を見たり。間章やドミニクの孤児たちを描く物語では、ゲームの外で語られる過去にも触れられます。",
+        "ko": "쿠로의 《퍼니싱: 그레이 레이븐》 공식 만화에서 회색 까마귀 소대의 임무 사이 일상을 보고, 세리카의 시선으로 세계를 둘러보세요. 막간 이야기와 도미니크의 고아들로 게임 밖의 과거도 읽을 수 있습니다."
+      }
+    }
+  },
+  "localizedDescriptions": {
+    "zh-Hans": "库洛官方《战双帕弥什》漫画里，可以看灰鸦小队的作战间隙，也可以跟着赛利卡换个视角，或从《间章旧闻》和《多米尼克的孤儿》补读游戏之外的往事。",
+    "zh-Hant": "庫洛官方《戰雙帕彌什》漫畫裡，可以看灰鴉小隊的作戰空檔，也可以跟著賽利卡換個視角，或從《間章舊聞》和《多米尼克的孤兒》補讀遊戲之外的往事。",
+    "en": "Kuro’s official Punishing: Gray Raven comics spend time with the Gray Raven squad between missions, give Celica the spotlight, and dig into the world’s past in the interlude stories and The Orphans of Dominik.",
+    "ja": "Kuro公式の『パニシング：グレイレイヴン』漫画。灰鴉小隊の任務の合間をのぞいたり、セリカの視点で世界を見たり。間章やドミニクの孤児たちを描く物語では、ゲームの外で語られる過去にも触れられます。",
+    "ko": "쿠로의 《퍼니싱: 그레이 레이븐》 공식 만화에서 회색 까마귀 소대의 임무 사이 일상을 보고, 세리카의 시선으로 세계를 둘러보세요. 막간 이야기와 도미니크의 고아들로 게임 밖의 과거도 읽을 수 있습니다."
+  },
+  "version": "0.1.6",
   "homepage": "https://pns.kurogames.com/comics/comicsOfficial/",
   "chapterOrder": "oldest_first"
 }

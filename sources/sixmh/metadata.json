@@ -1,4 +1,26 @@
 {
+  "version": "0.1.13",
+  "supportsFilters": false,
+  "localizedDescriptions": {
+    "zh-Hans": "六漫画兼顾都市异能、玄幻长篇国漫与日式异世界冒险，两种世界观随时换着追。",
+    "zh-Hant": "六漫畫既有都市異能、玄幻題材的中國長篇漫畫，也有日式異世界冒險，兩種風格可以換著追。",
+    "en": "Six Manga has long-running Chinese comics about urban superpowers and fantasy alongside Japanese isekai adventures. Switch between the two styles whenever you feel like it.",
+    "ja": "六漫画では、現代の街を舞台にした異能ものや中国の長編ファンタジー、日本の異世界冒険漫画を楽しめます。気分に合わせて中国と日本の作品を行き来できます。",
+    "ko": "육만화에는 도시 초능력물과 판타지 중국 장편, 일본 이세계 모험물이 함께 있습니다. 기분에 따라 두 스타일을 번갈아 보기 좋습니다."
+  },
+  "presentation": {
+    "version": 1,
+    "defaultLocale": "zh-Hans",
+    "texts": {
+      "description": {
+        "zh-Hans": "六漫画兼顾都市异能、玄幻长篇国漫与日式异世界冒险，两种世界观随时换着追。",
+        "zh-Hant": "六漫畫既有都市異能、玄幻題材的中國長篇漫畫，也有日式異世界冒險，兩種風格可以換著追。",
+        "en": "Six Manga has long-running Chinese comics about urban superpowers and fantasy alongside Japanese isekai adventures. Switch between the two styles whenever you feel like it.",
+        "ja": "六漫画では、現代の街を舞台にした異能ものや中国の長編ファンタジー、日本の異世界冒険漫画を楽しめます。気分に合わせて中国と日本の作品を行き来できます。",
+        "ko": "육만화에는 도시 초능력물과 판타지 중국 장편, 일본 이세계 모험물이 함께 있습니다. 기분에 따라 두 스타일을 번갈아 보기 좋습니다."
+      }
+    }
+  },
   "identity": {
     "mihon": {
       "sourceIds": [
@@ -28,9 +50,11 @@
     "defaultLocale": "zh-Hans",
     "messages": {
       "source.description": {
-        "zh-Hans": "六漫画的中文连载漫画，包含《全职法师》等作品，按分话目录收录。",
-        "zh-Hant": "六漫畫的中文連載漫畫，包含《全職法師》等作品，按分話目錄收錄。",
-        "en": "Chinese serial comics from SixMH, including Versatile Mage, with episode-based catalogues."
+        "zh-Hans": "六漫画兼顾都市异能、玄幻长篇国漫与日式异世界冒险，两种世界观随时换着追。",
+        "zh-Hant": "六漫畫既有都市異能、玄幻題材的中國長篇漫畫，也有日式異世界冒險，兩種風格可以換著追。",
+        "en": "Six Manga has long-running Chinese comics about urban superpowers and fantasy alongside Japanese isekai adventures. Switch between the two styles whenever you feel like it.",
+        "ja": "六漫画では、現代の街を舞台にした異能ものや中国の長編ファンタジー、日本の異世界冒険漫画を楽しめます。気分に合わせて中国と日本の作品を行き来できます。",
+        "ko": "육만화에는 도시 초능력물과 판타지 중국 장편, 일본 이세계 모험물이 함께 있습니다. 기분에 따라 두 스타일을 번갈아 보기 좋습니다."
       }
     }
   }

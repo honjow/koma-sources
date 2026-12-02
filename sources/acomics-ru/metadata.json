@@ -1,4 +1,5 @@
 {
+  "version": "0.1.1",
   "icon": "icon.png",
   "localizedNames": {
     "zh-Hans": "AComics（俄语）",
@@ -13,11 +14,11 @@
     "defaultLocale": "en",
     "messages": {
       "source.description": {
-        "zh-Hans": "AComics 是俄语独立网络漫画平台，刊登原创连载及译作。编辑推荐与新人作品各有专栏。",
-        "zh-Hant": "AComics 是俄語獨立網路漫畫平台，刊登原創連載及譯作。編輯推薦與新人作品各有專欄。",
-        "en": "AComics publishes independent webcomics in Russian, including originals and translations, with sections for staff picks and new creators.",
-        "ja": "AComics はロシア語の自主制作ウェブ漫画や翻訳作品を掲載するサイトです。編集部のおすすめや新人作品のコーナーもあります。",
-        "ko": "AComics는 러시아어 독립 웹코믹의 창작물과 번역작을 연재합니다. 편집부 추천과 신인 작가 작품을 따로 볼 수 있습니다."
+        "zh-Hans": "从 2008 年起，俄语画师和译者就在这里连载独立漫画。除了本土原创，也能读到爱好者带来的世界各地作品俄译版。",
+        "zh-Hant": "自 2008 年起，俄語畫師和譯者就在這裡連載獨立漫畫。除了本土原創，也能讀到愛好者帶來的各國作品俄譯版。",
+        "en": "Since 2008, Russian-speaking artists and translators have shared independent webcomics here, from homegrown serials to fan translations from around the world.",
+        "ja": "2008年からロシア語圏の作家や翻訳者が集うウェブコミックの投稿サイト。地元のオリジナル連載も、ファンがロシア語に訳した海外作品も読めます。",
+        "ko": "2008년부터 러시아어권 작가와 번역자가 독립 웹만화를 선보이는 곳입니다. 러시아어 창작 연재와 팬들이 번역한 해외 작품을 함께 만날 수 있습니다."
       },
       "listing.popular": {
         "zh-Hans": "热门",

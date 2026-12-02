@@ -2,7 +2,9 @@
 
 ## 站点简介
 
-從《CCC創作集》發展而來的台灣原創漫畫平台。能讀到取材台灣歷史、民俗與社會的作品，也有和台灣出版社合作引進的紙本漫畫。
+CCC 追漫台從台灣的數位典藏和《CCC 創作集》起步，把在地歷史、民俗與社會故事交給台灣漫畫家重新講述。除了平台孵育的原創連載，也能讀到本地出版社帶來的紙本漫畫電子版。
+
+简介资料见[原站](https://www.creative-comic.tw/publisher/2)。 数位典藏背景见[中央研究院出版资料](https://ascdc.sinica.edu.tw/download/2018_AS_DADHRP_Monograph.pdf#page=19)。
 
 参考：[Keiyoushi `Creativecomic.kt`、DTO 及构建配置](https://github.com/keiyoushi/extensions-source/tree/8947c372cd87f546a0b80cb0e4b0a5a8add5ef88/src/zh/creativecomic)。上游 `zh-Hant` v4 来源 ID `8346821279138091413`；作品和章节沿用同一个数字 ID，章节图片采用相同页序。分发原件见 `ASSET_SOURCES.md`，上游许可见 `LICENSE` 和 `NOTICE`。
 

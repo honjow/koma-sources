@@ -1,4 +1,5 @@
 {
+  "version": "0.1.1",
   "localizedNames": {
     "zh-Hans": "WEBTOON（泰语）",
     "zh-Hant": "WEBTOON（泰語）",
@@ -19,11 +20,11 @@
     "defaultLocale": "en",
     "messages": {
       "source.description": {
-        "zh-Hans": "WEBTOON 泰语分区，收录《Siamese Creepy Story》等官方连载及 CANVAS 创作者漫画。阅读限原站匿名公开章节。",
-        "zh-Hant": "WEBTOON 泰語分區，收錄《Siamese Creepy Story》等官方連載及 CANVAS 創作者漫畫。閱讀限原站免登入公開章節。",
-        "en": "WEBTOON’s Thai catalogue brings together Originals such as Siamese Creepy Story and creator-published CANVAS comics. Reading is limited to chapters available without signing in.",
-        "ja": "『Siamese Creepy Story』などの公式連載と、作家が投稿する CANVAS 作品を掲載する WEBTOON のタイ語版。ログイン不要の公開話を読めます。",
-        "ko": "《Siamese Creepy Story》 등 공식 연재작과 창작자의 CANVAS 만화를 제공하는 WEBTOON 태국어판입니다. 로그인 없이 공개된 회차만 읽을 수 있습니다."
+        "zh-Hans": "泰语 WEBTOON 既有译成泰语的韩国动作奇幻，也有泰国作者把本地传说和鬼故事画成条漫。喜欢泰式怪谈的读者尤其值得一看。",
+        "zh-Hant": "泰語 WEBTOON 既有譯成泰語的韓國動作奇幻，也有泰國作者把本地傳說與鬼故事畫成條漫。喜歡泰式怪談的讀者尤其值得一看。",
+        "en": "WEBTOON’s Thai edition combines Korean action fantasy in Thai translation with local creators’ webtoons inspired by Thai folklore and ghost stories.",
+        "ja": "韓国のアクションファンタジーをタイ語で読めるほか、タイの作家が地元の伝承や怪談を縦読み漫画にしています。タイならではのホラーが好きな方にも。",
+        "ko": "한국 액션 판타지의 태국어 번역과 함께, 태국 작가들이 현지 전설과 귀신 이야기를 바탕으로 그린 웹툰을 즐길 수 있습니다."
       },
       "error.locked": {
         "zh-Hans": "该章节当前未公开。",

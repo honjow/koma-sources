@@ -74,9 +74,19 @@ fn browse(v: &Value, search: bool) -> Result<Value> {
     Ok(list_out(xs, more.then_some(n + 1)))
 }
 fn filters(r: &[u8]) -> Result<Value> {
-    Ok(
-        json!({"filters":[select(r,"order","filter.order",&[("popular","filter.popular"),("latest","filter.latest"),("title","filter.title")],"popular")?]}),
-    )
+    let mut order = select(
+        r,
+        "order",
+        "filter.order",
+        &[
+            ("popular", "filter.popular"),
+            ("latest", "filter.latest"),
+            ("title", "filter.title"),
+        ],
+        "popular",
+    )?;
+    order["scope"] = json!("search");
+    Ok(json!({"filters":[order],"useSearchForFilters":false}))
 }
 fn details(v: &Value) -> Result<Value> {
     let id = args_id(v, "mangaId")?;

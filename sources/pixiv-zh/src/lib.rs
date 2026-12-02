@@ -6,7 +6,7 @@ use koma_source_sdk::{
     json_utils::*,
     source::{SourceCapabilities, SourceInfo},
 };
-const SOURCE_INFO:SourceInfo=SourceInfo{id:"com.pixiv.zh.koma",name:"pixiv",version:"0.1.19",api_version:"0.2",language:"zh",author:"Koma",description: "pixiv 创作者公开发表的全年龄漫画，包含独立作品与系列。此入口不收录成人、私人或仅限登录可见的作品，正文语言不限中文。",content_rating:"nsfw"};
+const SOURCE_INFO:SourceInfo=SourceInfo{id:"com.pixiv.zh.koma",name:"pixiv",version:"0.1.20",api_version:"0.2",language:"zh",author:"Koma",description: "在 pixiv 讀創作者自己發表的全年齡漫畫。可以先看一篇獨立短作，喜歡這個畫風或人物，再順著作者和系列接著讀。",content_rating:"nsfw"};
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {
     search: true,
     manga_detail: true,
@@ -1444,14 +1444,22 @@ macro_rules! unsupported {
     };
 }
 fn run_get_listings(_: &[u8]) -> u32 {
-    let data = "{\"listings\":[{\"id\":\"popular\",\"name\":\"热门\",\"supportsPaging\":true},{\"id\":\"latest\",\"name\":\"最新\",\"supportsPaging\":true}]}".as_bytes();
-    payload_buf()[..data.len()].copy_from_slice(data); write_success_payload("get_listings", data.len())
+    let data = "{\"listings\":[{\"id\":\"popular\",\"name\":\"热门\",\"supportsPaging\":true,\"supportsFilters\":false},{\"id\":\"latest\",\"name\":\"最新\",\"supportsPaging\":true,\"supportsFilters\":false}]}".as_bytes();
+    payload_buf()[..data.len()].copy_from_slice(data);
+    write_success_payload("get_listings", data.len())
 }
 fn run_get_manga_list(r: &[u8]) -> u32 { execute("get_manga_list", feed(r)) }
 unsupported!(run_get_home, "get_home");
 fn run_get_filters(r: &[u8]) -> u32 {
-    let schema = if extended_search_supported(r) { r#"{"useSearchForFilters":true,"filters":[{"id":"tags","name":"标签","type":"text","scope":"search"},{"id":"tagsMode","name":"标签匹配","type":"select","scope":"search","default":"partial","options":[{"value":"partial","label":"部分匹配"},{"value":"full","label":"完整匹配"}]},{"id":"order","name":"排序","type":"select","scope":"search","options":[{"value":"default","label":"默认"},{"value":"date","label":"发布日期"}]},{"id":"dateBefore","name":"发布早于","type":"text","scope":"search"},{"id":"dateAfter","name":"发布晚于","type":"text","scope":"search"}]}"#.as_bytes() } else if filter_host(r) { r#"{"filters":[{"id":"dateBefore","name":"发布早于","type":"text","scope":"search"},{"id":"dateAfter","name":"发布晚于","type":"text","scope":"search"}]}"#.as_bytes() } else { br#"{"filters":[]}"#.as_slice() };
-    payload_buf()[..schema.len()].copy_from_slice(schema); write_success_payload("get_filters",schema.len())
+    let schema = if extended_search_supported(r) {
+        r#"{"useSearchForFilters":false,"filters":[{"id":"tags","name":"标签","type":"text","scope":"search"},{"id":"tagsMode","name":"标签匹配","type":"select","scope":"search","default":"partial","options":[{"value":"partial","label":"部分匹配"},{"value":"full","label":"完整匹配"}]},{"id":"order","name":"排序","type":"select","scope":"search","options":[{"value":"default","label":"默认"},{"value":"date","label":"发布日期"}]},{"id":"dateBefore","name":"发布早于","type":"text","scope":"search"},{"id":"dateAfter","name":"发布晚于","type":"text","scope":"search"}]}"#.as_bytes()
+    } else if filter_host(r) {
+        r#"{"useSearchForFilters":false,"filters":[{"id":"dateBefore","name":"发布早于","type":"text","scope":"search"},{"id":"dateAfter","name":"发布晚于","type":"text","scope":"search"}]}"#.as_bytes()
+    } else {
+        br#"{"useSearchForFilters":false,"filters":[]}"#.as_slice()
+    };
+    payload_buf()[..schema.len()].copy_from_slice(schema);
+    write_success_payload("get_filters", schema.len())
 }
 fn run_get_settings(_: &[u8]) -> u32 {
     let p = "{\"settings\":[{\"id\":\"pref_image_quality\",\"name\":\"图片品质\",\"kind\":\"select\",\"options\":[{\"value\":\"thumb_mini\",\"label\":\"最小缩图\"},{\"value\":\"small\",\"label\":\"小图\"},{\"value\":\"regular\",\"label\":\"标准\"},{\"value\":\"original\",\"label\":\"原图\"}],\"default\":\"original\"}]}".as_bytes();

@@ -115,7 +115,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh-Hans",
     author: "Koma",
-    description: "Hikarinagi 的漫画区以日本漫画为主，能找到《胆大党》《终将成为你》等作品。书目带原文书名和连载杂志，读漫画需要站点账号。",
+    description: "Hikarinagi 的日漫书目像一本漫画图鉴，每部作品标注日文原名、连载杂志与出版社，方便顺着刊物挖宝。",
     content_rating: "unknown",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {
@@ -190,8 +190,7 @@ fn card(item: &Value, req: &[u8]) -> Result<Value> {
             .map(|s| s.chars().take(10).collect::<String>())
             .filter(|s| !s.is_empty())
         {
-            manga["listInfo"] =
-                json!([{"type":"text","text":format!("◷ {stamp}")}]);
+            manga["listInfo"] = json!([{"type":"text","text":format!("◷ {stamp}")}]);
         }
     }
     Ok(manga)
@@ -502,17 +501,11 @@ fn dispatch(op: &str, request: &[u8]) -> Result<Value> {
     let args = &input["args"];
     match op {
         "get_listings" => Ok(json!({"listings":[
-            {"id":"popular","name":"热门","supportsPaging":true},
-            {"id":"latest","name":"最近更新","supportsPaging":true}
+            {"id":"popular","name":"热门","supportsPaging":true,"supportsFilters":false},
+            {"id":"latest","name":"最近更新","supportsPaging":true,"supportsFilters":false}
         ]})),
-        "get_filters" => Ok(json!({"filters":FILTERS.iter().map(|(id,name,choices)|{
-            let mut filter = port::select(id,name,"browse",choices);
-            if !source_protocol::feature(request,b"source_filter_scope_header_v1") {
-                filter.as_object_mut().unwrap().remove("scope");
-            }
-            // An untouched filter preserves each listing's own default sort.
-            filter
-        }).collect::<Vec<_>>()})),
+        // The current /api/pages/search route does not accept browse facets.
+        "get_filters" => Ok(json!({"filters":[],"useSearchForFilters":false})),
         "get_manga_list" => browse(&input, request, false),
         "search" => browse(&input, request, true),
         "get_manga" => details(args),

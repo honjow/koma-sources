@@ -4,12 +4,12 @@
   "homepage": "https://to-ti.in/",
   "language": "ja",
   "author": "Koma source contributors",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "nsfw": false,
   "contentRating": "safe",
   "minAppVersion": "1.5.5",
   "icon": "icon.png",
-  "useSearchForFilters": true,
+  "useSearchForFilters": false,
   "requestLimits": [
     {
       "group": "torchcomics-ja-public",
@@ -172,11 +172,11 @@
         "ko": "업데이트 작품"
       },
       "source.description": {
-        "zh-Hans": "リイド社的日语原创网络漫画，收录《自転車屋さんの高橋くん》与《龍子 RYUKO》等公开连载和短篇。",
-        "zh-Hant": "リイド社的日語原創網路漫畫，收錄《自転車屋さんの高橋くん》與《龍子 RYUKO》等公開連載和短篇。",
-        "en": "LEED Publishing’s Japanese web manga label, with public chapters of 自転車屋さんの高橋くん and 龍子 RYUKO alongside one-shots.",
-        "ja": "リイド社のウェブマンガ。『自転車屋さんの高橋くん』『龍子 RYUKO』などの公開連載や読み切りを掲載。",
-        "ko": "리이드사의 일본어 웹 만화 레이블입니다. 『自転車屋さんの高橋くん』과 『龍子 RYUKO』 등의 공개 연재와 단편을 제공합니다."
+        "zh-Hans": "リイド社的トーチweb给不常见的漫画表达留了位置。这里的日语连载和短篇既写普通人的生活，也有作者用画面和叙事做的大胆实验。",
+        "zh-Hant": "リイド社的トーチweb為少見的漫畫表現留了位置。這裡的日語連載和短篇既寫普通人的生活，也有作者在畫面與敘事上的大膽實驗。",
+        "en": "LEED Publishing’s Torch Web makes room for alternative Japanese manga. Its serials and one-shots range from close observations of daily life to bold experiments in art and storytelling.",
+        "ja": "リイド社のトーチwebはオルタナティブな表現を照らすウェブ漫画誌。何気ない日常を描く連載から、絵や語り口に大胆な試みを取り入れた読み切りまで出会えます。",
+        "ko": "리이드 출판사의 토치웹은 대안적인 일본 만화 표현에 주목합니다. 평범한 일상을 세밀하게 그린 연재와 그림과 서사를 대담하게 실험한 단편을 함께 만날 수 있습니다."
       },
       "source.name": {
         "zh-Hans": "トーチweb",

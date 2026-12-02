@@ -38,7 +38,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh-Hant",
     author: "Koma",
-    description: "肉漫屋收錄韓國漫畫，包含劇情、現代奇幻等分類，兼有連載與完結作品。",
+    description: "肉漫屋的中文韓漫以成人向為主，除了都會關係劇，也能看到現代奇幻和宮廷故事。有些新上架的作品已經累積幾十話，遇上喜歡的可以一口氣看下去。",
     content_rating: "nsfw",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {
@@ -538,20 +538,11 @@ fn dispatch(op: &str, request: &[u8]) -> Result<Value> {
     let input = port::input(request)?;
     match op {
         "get_listings" => Ok(json!({"listings":[
-            {"id":"popular","name":"熱門","supportsPaging":true},
+            {"id":"popular","name":"熱門","supportsPaging":true,"supportsFilters":false},
             {"id":"latest","name":"最近更新","supportsPaging":false,"supportsFilters":false}
         ]})),
-        "get_filters" => {
-            let mut status = port::select("status", "狀態", "browse", STATUS);
-            status["default"] = json!("all");
-            let filters = if source_protocol::feature(request, b"source_filter_scope_header_v1") {
-                json!([{"type":"header","scope":"browse","name":"提示：搜尋時篩選無效"},status])
-            } else {
-                status.as_object_mut().unwrap().remove("scope");
-                json!([status])
-            };
-            Ok(json!({"filters":filters}))
-        }
+        // The continued parameter is only supported by /books.
+        "get_filters" => Ok(json!({"filters":[],"useSearchForFilters":false})),
         "get_settings" => Ok(
             json!({"settings":[{"id":"baseUrl","name":"自訂基礎 URL","kind":"text","default":"",
             "description":"留空使用 rouman5.com，或輸入原站公告的 HTTPS 網站網址。"}]}),

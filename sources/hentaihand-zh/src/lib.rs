@@ -9,11 +9,11 @@ const MAX: usize = 1048576;
 const INFO: SourceInfo = SourceInfo {
     id: "com.hentaihand.zh.koma",
     name: "HentaiHand",
-    version: "0.1.6",
+    version: env!("CARGO_PKG_VERSION"),
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "按单册图集收录的中文成人漫画。可按标签筛选作品，区分热门与最近上传。",
+    description: "HentaiHand 的中文成人图集中有全彩作品，也有不靠对白讲故事的短篇。每册独立打开，可在彩色漫画和纯画面作品之间换换口味。",
     content_rating: "nsfw",
 };
 const CAPS: SourceCapabilities = SourceCapabilities {
@@ -913,7 +913,7 @@ fn run_get_image_request(r: &[u8]) -> u32 {
     execute("get_image_request", image_request(r))
 }
 fn run_get_listings(_: &[u8]) -> u32 {
-    let s="{\"listings\":[{\"id\":\"listing:popular\",\"name\":\"人气较多（全部时间）\",\"kind\":\"popular\",\"supportsPaging\":true},{\"id\":\"listing:latest\",\"name\":\"最近更新\",\"kind\":\"latest\",\"supportsPaging\":true}]}".as_bytes();
+    let s="{\"listings\":[{\"id\":\"listing:popular\",\"name\":\"人气较多（全部时间）\",\"kind\":\"popular\",\"supportsPaging\":true,\"supportsFilters\":false},{\"id\":\"listing:latest\",\"name\":\"最近更新\",\"kind\":\"latest\",\"supportsPaging\":true,\"supportsFilters\":false}]}".as_bytes();
     payload_buf()[..s.len()].copy_from_slice(s);
     write_success_payload("get_listings", s.len())
 }
@@ -922,8 +922,10 @@ fn run_get_home(_: &[u8]) -> u32 {
 }
 fn run_get_filters(r: &[u8]) -> u32 {
     let data = if filter_search_supported(r) {
-        r#"{"useSearchForFilters":true,"filters":[{"id":"sort","name":"排序","type":"select","scope":"search","default":"uploaded_at","options":[{"value":"uploaded_at","label":"上传日期"},{"value":"title","label":"标题"},{"value":"pages","label":"页数"},{"value":"favorites","label":"收藏"},{"value":"popularity","label":"人气"}]},{"id":"order","name":"顺序","type":"select","scope":"search","default":"desc","options":[{"value":"desc","label":"降序"},{"value":"asc","label":"升序"}]},{"id":"duration","name":"时间范围","type":"select","scope":"search","default":"day","options":[{"value":"day","label":"今天"},{"value":"week","label":"本周"},{"value":"month","label":"本月"},{"value":"year","label":"今年"},{"value":"all","label":"全部时间"}]},{"id":"categories","name":"分类（逗号分隔）","type":"text","scope":"search"},{"id":"tags","name":"标签（逗号分隔）","type":"text","scope":"search"},{"id":"artists","name":"作者（逗号分隔）","type":"text","scope":"search"},{"id":"groups","name":"社团（逗号分隔）","type":"text","scope":"search"},{"id":"characters","name":"角色（逗号分隔）","type":"text","scope":"search"},{"id":"parodies","name":"原作（逗号分隔）","type":"text","scope":"search"},{"id":"languages","name":"其他语言（逗号分隔）","type":"text","scope":"search"},{"id":"attributes","name":"属性","type":"multiselect","scope":"search","options":[{"value":"translated","label":"翻译"},{"value":"speechless","label":"无对白"},{"value":"rewritten","label":"改写"}]},{"id":"statuses","name":"状态","type":"multiselect","scope":"search","options":[{"value":"ongoing","label":"连载"},{"value":"complete","label":"完结"},{"value":"onhold","label":"暂停"},{"value":"canceled","label":"取消"}]}]}"#.as_bytes()
-    } else { br#"{"filters":[]}"#.as_slice() };
+        r#"{"useSearchForFilters":false,"filters":[{"id":"sort","name":"排序","type":"select","scope":"search","default":"uploaded_at","options":[{"value":"uploaded_at","label":"上传日期"},{"value":"title","label":"标题"},{"value":"pages","label":"页数"},{"value":"favorites","label":"收藏"},{"value":"popularity","label":"人气"}]},{"id":"order","name":"顺序","type":"select","scope":"search","default":"desc","options":[{"value":"desc","label":"降序"},{"value":"asc","label":"升序"}]},{"id":"duration","name":"时间范围","type":"select","scope":"search","default":"day","options":[{"value":"day","label":"今天"},{"value":"week","label":"本周"},{"value":"month","label":"本月"},{"value":"year","label":"今年"},{"value":"all","label":"全部时间"}]},{"id":"categories","name":"分类（逗号分隔）","type":"text","scope":"search"},{"id":"tags","name":"标签（逗号分隔）","type":"text","scope":"search"},{"id":"artists","name":"作者（逗号分隔）","type":"text","scope":"search"},{"id":"groups","name":"社团（逗号分隔）","type":"text","scope":"search"},{"id":"characters","name":"角色（逗号分隔）","type":"text","scope":"search"},{"id":"parodies","name":"原作（逗号分隔）","type":"text","scope":"search"},{"id":"languages","name":"其他语言（逗号分隔）","type":"text","scope":"search"},{"id":"attributes","name":"属性","type":"multiselect","scope":"search","options":[{"value":"translated","label":"翻译"},{"value":"speechless","label":"无对白"},{"value":"rewritten","label":"改写"}]},{"id":"statuses","name":"状态","type":"multiselect","scope":"search","options":[{"value":"ongoing","label":"连载"},{"value":"complete","label":"完结"},{"value":"onhold","label":"暂停"},{"value":"canceled","label":"取消"}]}]}"#.as_bytes()
+    } else {
+        br#"{"filters":[],"useSearchForFilters":false}"#.as_slice()
+    };
     payload_buf()[..data.len()].copy_from_slice(data);
     write_success_payload("get_filters", data.len())
 }
@@ -931,7 +933,7 @@ fn run_get_settings(_: &[u8]) -> u32 {
     write_error("get_settings", "not_supported", "not supported")
 }
 
-const INFO_JSON: &str = r#"{"sourceInfo":{"id":"com.hentaihand.zh.koma","name":"HentaiHand","version":"0.1.5","apiVersion":"0.2","language":"zh","author":"Koma","contentRating":"nsfw","description":"按单册图集收录的中文成人漫画。可按标签筛选作品，区分热门与最近上传。","localizedNames":{"zh-Hans":"HentaiHand","zh-Hant":"HentaiHand","en":"HentaiHand"}},"capabilities":{"search":true,"mangaDetail":true,"chapters":true,"pages":true,"listings":true,"mangaList":true,"imageRequest":true,"home":false,"filters":true,"settings":false,"future":{"login":false,"auth":false,"process_page_image":false,"page_description":false,"base_url":false,"deeplink":false,"migration":false}}}"#;
+const INFO_JSON: &str = r#"{"sourceInfo":{"id":"com.hentaihand.zh.koma","name":"HentaiHand","version":"0.1.7","apiVersion":"0.2","language":"zh","author":"Koma","contentRating":"nsfw","description":"HentaiHand 的中文成人图集中有全彩作品，也有不靠对白讲故事的短篇。每册独立打开，可在彩色漫画和纯画面作品之间换换口味。","localizedNames":{"zh-Hans":"HentaiHand","zh-Hant":"HentaiHand","en":"HentaiHand"}},"capabilities":{"search":true,"mangaDetail":true,"chapters":true,"pages":true,"listings":true,"mangaList":true,"imageRequest":true,"home":false,"filters":true,"settings":false,"future":{"login":false,"auth":false,"process_page_image":false,"page_description":false,"base_url":false,"deeplink":false,"migration":false}}}"#;
 // Source-local ABI gate; SDK remains byte-identical. Check before helper forms a slice.
 fn checked_request(ptr: u32, len: u32) -> Option<&'static [u8]> {
     let cap = core::arch::wasm32::memory_size::<0>().checked_mul(65536)?;

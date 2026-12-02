@@ -28,7 +28,7 @@ use port_catalog::Labels;
 static ALLOCATOR: dlmalloc::GlobalDlmalloc = dlmalloc::GlobalDlmalloc;
 const SITE: &str = "https://mangataro.org/";
 const METADATA: &[u8] = include_bytes!("../metadata.json");
-const SOURCE_INFO:SourceInfo=SourceInfo{id:"com.mangataro.en.koma",name:"MangaTaro",language:"en",version:env!("CARGO_PKG_VERSION"),api_version:"0.2",description:"English manga, manhwa and manhua, including One Piece and Gachiakuta, with catalogues organized by genre, format and publication status.",author:"Koma source contributors",content_rating:"mixed"};
+const SOURCE_INFO:SourceInfo=SourceInfo{id:"com.mangataro.en.koma",name:"MangaTaro",language:"en",version:env!("CARGO_PKG_VERSION"),api_version:"0.2",description:"MangaTaro’s English-language library pairs traditional Japanese manga with binge-worthy Korean murim webtoons and Chinese cultivation sagas.",author:"Koma source contributors",content_rating:"mixed"};
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {
     search: true,
     manga_detail: true,
@@ -207,6 +207,13 @@ fn list(a: &Value, search: bool) -> Result<Value> {
         match listing {
             "popular" => "popular_desc",
             "latest" => "post_desc",
+            "recent" => "release_desc",
+            _ if listing.starts_with("genre:")
+                || listing.starts_with("type:")
+                || listing == "completed" =>
+            {
+                "popular_desc"
+            }
             _ => return Err("invalid_request"),
         }
     };
@@ -225,7 +232,21 @@ fn list(a: &Value, search: bool) -> Result<Value> {
             json!([s]).to_string()
         }
     };
-    let genre = choice(a, "genre", GENRES, "")?;
+    // Browse IDs bind one catalogue facet. Keyword searches keep combinable filters.
+    let facet = |key, options: &[(&str, &str)]| match listing.split_once(':') {
+        Some((kind, id)) if !search && kind == key => options[1..]
+            .iter()
+            .find(|(value, _)| *value == id)
+            .map(|_| id)
+            .ok_or("invalid_request"),
+        _ => choice(a, key, options, ""),
+    };
+    let genre = facet("genre", GENRES)?;
+    let status_filter = if !search && listing == "completed" {
+        "Completed"
+    } else {
+        facet("status", STATUS)?
+    };
     let genre = if genre.is_empty() {
         json!([])
     } else {
@@ -234,7 +255,7 @@ fn list(a: &Value, search: bool) -> Result<Value> {
     let root = api(
         "wp-json/manga/v1/load",
         Some(
-            &json!({"page":page,"search":q,"sort":sort,"years":"[]","genres":genre.to_string(),"types":as_list(choice(a,"type",TYPES,"")?),"statuses":as_list(choice(a,"status",STATUS,"")?),"genreMatchMode":"any"}),
+            &json!({"page":page,"search":q,"sort":sort,"years":"[]","genres":genre.to_string(),"types":as_list(facet("type",TYPES)?),"statuses":as_list(status_filter),"genreMatchMode":"any"}),
         ),
     )?;
     let rows = root.as_array().ok_or("parse_error")?;
@@ -562,31 +583,39 @@ fn run_get_image_request(r: &[u8]) -> u32 {
 fn run_get_listings(r: &[u8]) -> u32 {
     call("get_listings", r, |_| {
         let l = Labels::new(METADATA, r)?;
-        Ok(
-            json!({"listings":[{"id":"popular","name":l.text("listing.popular","Popular")?,"supportsPaging":true,"supportsFilters":true},{"id":"latest","name":l.text("listing.latest","Latest updates")?,"supportsPaging":true,"supportsFilters":true}]}),
-        )
+        let mut listings = alloc::vec![
+            json!({"id":"popular","name":l.text("listing.popular","Popular")?,"supportsPaging":true,"supportsFilters":false}),
+            json!({"id":"latest","name":l.text("listing.latest","Latest updates")?,"supportsPaging":true,"supportsFilters":false}),
+            json!({"id":"recent","name":l.text("option.sort.release_desc","Newest releases")?,"supportsPaging":true,"supportsFilters":false}),
+            json!({"id":"completed","name":l.text("option.status.Completed","Completed")?,"supportsPaging":true,"supportsFilters":false}),
+        ];
+        for (kind, choices) in [("genre", GENRES), ("type", TYPES)] {
+            for (id, name) in &choices[1..] {
+                listings.push(json!({"id":format!("{kind}:{id}"),"name":l.text(&format!("option.{kind}.{id}"),name)?,
+                    "supportsPaging":true,"supportsFilters":false}));
+            }
+        }
+        Ok(json!({"listings":listings}))
     })
 }
 fn run_get_filters(r: &[u8]) -> u32 {
-    call("get_filters", r, |a| {
+    call("get_filters", r, |_| {
         let l = Labels::new(METADATA, r)?;
-        let mut out = Vec::new();
+        let mut filters = Vec::new();
         for (id, opts) in [
             ("genre", GENRES),
             ("type", TYPES),
             ("status", STATUS),
             ("sort", SORT),
         ] {
-            if id == "sort" && a["listingId"].as_str().is_some_and(|s| !s.is_empty()) {
-                continue;
-            }
             let options = opts
                 .iter()
                 .map(|(v, t)| Ok(json!({"value":v,"label":l.text(&format!("option.{id}.{v}"),t)?})))
                 .collect::<Result<Vec<_>>>()?;
-            out.push(json!({"type":"select","id":id,"name":l.text(&format!("filter.{id}"),id)?,"default":if id=="sort"{"post_desc"}else{""},"options":options}));
+            filters.push(json!({"type":"select","scope":"search","id":id,"name":l.text(&format!("filter.{id}"),id)?,
+                "default":if id=="sort"{"post_desc"}else{""},"options":options}));
         }
-        Ok(json!({"filters":out}))
+        Ok(json!({"filters":filters,"useSearchForFilters":false}))
     })
 }
 fn run_get_settings(r: &[u8]) -> u32 {

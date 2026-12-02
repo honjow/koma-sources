@@ -22,7 +22,7 @@ use port_support::{self as port, Node, Result};
 static ALLOCATOR: dlmalloc::GlobalDlmalloc = dlmalloc::GlobalDlmalloc;
 
 const SITE: &str = "https://acomics.ru";
-const DESCRIPTION: &str = "AComics publishes independent webcomics in Russian, including originals and translations, with sections for staff picks and new creators.";
+const DESCRIPTION: &str = "Since 2008, Russian-speaking artists and translators have shared independent webcomics here, from homegrown serials to fan translations from around the world.";
 const SOURCE_INFO: SourceInfo = SourceInfo {
     id: "com.acomics.ru.koma",
     name: "AComics",
@@ -220,10 +220,16 @@ fn browse_url(input: &Value, search: bool) -> Result<(Url, usize)> {
     let sort = match args["listingId"].as_str() {
         None | Some("popular") => "subscr_count",
         Some("latest") => "last_update",
+        Some("sandbox" | "featured" | "originals" | "translations") => "last_update",
         _ => return Err("invalid_request"),
     };
     let path = if query.is_empty() {
-        choice(filters, "catalog", CATALOGUES, "comics")?
+        let fallback = match args["listingId"].as_str() {
+            Some("sandbox") => "sandbox",
+            Some("featured") => "featured",
+            _ => "comics",
+        };
+        choice(filters, "catalog", CATALOGUES, fallback)?
     } else {
         "search"
     };
@@ -237,7 +243,12 @@ fn browse_url(input: &Value, search: bool) -> Result<(Url, usize)> {
                 ("updatable", STATUSES),
                 ("subscribe", SUBSCRIPTIONS),
             ] {
-                params.append_pair(id, choice(filters, id, options, "0")?);
+                let fallback = match (id, args["listingId"].as_str()) {
+                    ("type", Some("originals")) => "orig",
+                    ("type", Some("translations")) => "trans",
+                    _ => "0",
+                };
+                params.append_pair(id, choice(filters, id, options, fallback)?);
             }
             let minimum = filters["issue_count"]
                 .as_str()
@@ -415,7 +426,7 @@ fn pages(input: &Value) -> Result<Value> {
     Ok(json!({"chapterId":id,"pages":[port::page(0,id,original)]}))
 }
 
-fn labels(request: &[u8], operation: &str) -> Result<Value> {
+fn listings(request: &[u8]) -> Result<Value> {
     port::input(request)?;
     let context = Context::from_request(request);
     let catalog =
@@ -427,58 +438,33 @@ fn labels(request: &[u8], operation: &str) -> Result<Value> {
             .map(String::from)
             .map_err(|_| "internal_error")
     };
-    if operation == "get_listings" {
-        return Ok(json!({"listings":[
-            {"id":"popular","name":label("listing.popular")?,"kind":"popular","supportsPaging":true,"supportsFilters":true},
-            {"id":"latest","name":label("listing.latest")?,"kind":"latest","supportsPaging":true,"supportsFilters":true}
-        ]}));
-    }
-    let mut filters = Vec::new();
-    for (id, key, kind, options, default) in [
-        (
-            "catalog",
-            "filter.catalog",
-            "select",
-            CATALOGUES,
-            Some("comics"),
-        ),
-        ("sort", "filter.sort", "select", SORTS, None),
-        ("categories", "filter.genres", "multiselect", GENRES, None),
-        ("ratings", "filter.ratings", "multiselect", RATINGS, None),
-        ("type", "filter.type", "select", TYPES, Some("0")),
-        ("updatable", "filter.status", "select", STATUSES, Some("0")),
-        (
-            "subscribe",
-            "filter.subscription",
-            "select",
-            SUBSCRIPTIONS,
-            Some("0"),
-        ),
+    let mut listings = alloc::vec![
+        json!({"id":"popular","name":label("listing.popular")?,"kind":"popular","supportsPaging":true,"supportsFilters":false}),
+        json!({"id":"latest","name":label("listing.latest")?,"kind":"latest","supportsPaging":true,"supportsFilters":false}),
+    ];
+    // These catalogue choices have their own routes or selectors. The keyword
+    // endpoint only accepts text, so it must not advertise them as filters.
+    for (id, key) in [
+        ("sandbox", "filter.sandbox"),
+        ("featured", "filter.featured"),
+        ("originals", "filter.original"),
+        ("translations", "filter.translation"),
     ] {
-        let options = options
-            .iter()
-            .map(|(value, key)| Ok(json!({"value":value,"label":label(key)?})))
-            .collect::<Result<Vec<_>>>()?;
-        let mut filter =
-            json!({"id":id,"name":label(key)?,"type":kind,"scope":"browse","options":options});
-        if let Some(default) = default {
-            filter["default"] = json!(default);
-        } else if id == "ratings" {
-            filter["default"] = json!(DEFAULT_RATINGS);
-        } else if kind == "multiselect" {
-            filter["default"] = json!([]);
-        }
-        filters.push(filter);
+        listings.push(
+            json!({"id":id,"name":label(key)?,"supportsPaging":true,"supportsFilters":false}),
+        );
     }
-    filters.push(json!({"id":"issue_count","name":label("filter.min_issues")?,"type":"text","scope":"browse","default":"2"}));
-    Ok(json!({"filters":filters}))
+    Ok(json!({"listings":listings}))
 }
 
 fn run_get_listings(request: &[u8]) -> u32 {
-    port::write_result("get_listings", labels(request, "get_listings"))
+    port::write_result("get_listings", listings(request))
 }
 fn run_get_filters(request: &[u8]) -> u32 {
-    port::write_result("get_filters", labels(request, "get_filters"))
+    port::write_result(
+        "get_filters",
+        port::input(request).map(|_| json!({"filters":[],"useSearchForFilters":false})),
+    )
 }
 fn run_get_settings(_: &[u8]) -> u32 {
     port::write_result("get_settings", Ok(json!({"settings":[]})))

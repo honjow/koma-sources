@@ -8,11 +8,11 @@ const BASE: &[u8] = b"https://www.liumanhua.com";
 const SOURCE_INFO: SourceInfo = SourceInfo {
     id: "com.sixmh.koma",
     name: "六漫画",
-    version: "0.1.12",
+    version: "0.1.13",
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "六漫画的中文连载漫画，包含《全职法师》等作品，按分话目录收录。",
+    description: "六漫画兼顾都市异能、玄幻长篇国漫与日式异世界冒险，两种世界观随时换着追。",
     content_rating: "nsfw",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {
@@ -690,56 +690,6 @@ fn filter_route(r: &[u8], out: &mut [u8], n: &mut usize) -> Result<(), &'static 
     bytes(out, n, b"page/")
 }
 
-fn filter_schema(r: &[u8]) -> Result<usize, &'static str> {
-    let out = payload_buf();
-    let mut n = 0;
-    if !filters_supported(r) {
-        bytes(out, &mut n, b"{\"filters\":[]}")?;
-        return Ok(n);
-    }
-    // The genre ID is present before fetching; the host keeps its saved value
-    // if the optional category request fails or has not yet run.
-    let basic = concat!(
-        r#"{"supportsFilterFetching":true,"useSearchForFilters":true,"filters":["#,
-        r#"{"id":"status","name":"状态","type":"select","scope":"search","default":"all","options":["#,
-        r#"{"value":"all","label":"全部"},{"value":"ongoing","label":"连载"},{"value":"completed","label":"完结"}]},"#,
-        r#"{"id":"sort","name":"排序","type":"select","scope":"search","default":"hits","options":["#,
-        r#"{"value":"hits","label":"热门"},{"value":"addtime","label":"最新"},{"value":"score","label":"评分"}]},"#,
-        r#"{"id":"genre","name":"标签","type":"select","scope":"search","default":"all""#,
-    );
-    bytes(out, &mut n, basic.as_bytes())?;
-    if json_object_member(args(r), b"fetchFilterData") == Some(b"true".as_slice()) {
-        let root = fetch_doc(b"/category/")?;
-        let category = root.select(b".cate-selector, .cy_list_l, .ticai, .stui-screen__list")?;
-        let nodes = Nodes::get(&category, b"a[href*='/tags/']")?;
-        if nodes.n == 0 {
-            return Err("category tags missing");
-        }
-        bytes(out, &mut n, r#", "options":[{"value":"all","label":"全部"}"#.as_bytes())?;
-        for i in 0..nodes.n {
-            let node = selected(&nodes, i);
-            let mut href_buf = [0u8; 2048];
-            let href = node.attr(b"href", &mut href_buf)?;
-            let id = href.strip_prefix(b"/category/tags/").ok_or("invalid category tag")?;
-            if id.is_empty() || id.len() > 12 || !id.iter().all(u8::is_ascii_digit) {
-                return Err("invalid category tag");
-            }
-            let mut title_buf = [0u8; 2048];
-            let title = node.text(&mut title_buf)?;
-            if title.is_empty() {
-                return Err("empty category tag");
-            }
-            bytes(out, &mut n, b",{\"value\":")?;
-            q(out, &mut n, id)?;
-            bytes(out, &mut n, b",\"label\":")?;
-            q(out, &mut n, title)?;
-            bytes(out, &mut n, b"}")?;
-        }
-        bytes(out, &mut n, b"]")?;
-    }
-    bytes(out, &mut n, b"}]}")?;
-    Ok(n)
-}
 fn listing_prefix(r: &[u8]) -> Result<&'static [u8], &'static str> {
     match string(args(r), b"listingId").unwrap_or(b"popular") {
         b"popular" => Ok(b"/category/order/hits/page/"),
@@ -1335,15 +1285,18 @@ fn run_get_image_request(r: &[u8]) -> u32 {
     execute("get_image_request", image_request(r))
 }
 fn run_get_listings(_: &[u8]) -> u32 {
-    let data=r#"{"listings":[{"id":"popular","name":"热门人气","supportsPaging":true},{"id":"latest","name":"更新时间","supportsPaging":true}]}"#.as_bytes();
+    let data=r#"{"listings":[{"id":"popular","name":"热门人气","supportsPaging":true,"supportsFilters":false},{"id":"latest","name":"更新时间","supportsPaging":true,"supportsFilters":false}]}"#.as_bytes();
     payload_buf()[..data.len()].copy_from_slice(data);
     write_success_payload("get_listings", data.len())
 }
 fn run_get_home(_: &[u8]) -> u32 {
     write_error("get_home", "not_implemented", "not supported")
 }
-fn run_get_filters(r: &[u8]) -> u32 {
-    execute("get_filters", filter_schema(r))
+fn run_get_filters(_: &[u8]) -> u32 {
+    // These site filters only apply to category feeds.
+    let schema = br#"{"useSearchForFilters":false,"filters":[]}"#;
+    payload_buf()[..schema.len()].copy_from_slice(schema);
+    write_success_payload("get_filters", schema.len())
 }
 fn run_get_settings(_: &[u8]) -> u32 {
     write_error("get_settings", "not_implemented", "not supported")

@@ -39,7 +39,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "東立电子书的漫画书库，按卷册与连载话数收录；部分内容需付费或受地区限制。",
+    description: "东立出版社的繁体中文电子漫画书城，可以跟着《新少年快报》追连载，也能找东立出版的单行本，重温喜欢的作品。",
     content_rating: "safe",
 };
 

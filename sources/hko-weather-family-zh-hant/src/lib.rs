@@ -5,8 +5,8 @@ use koma_source_sdk::{build_get_request, decode_json_body_into, host};
 const SOURCE_INFO: SourceInfo = SourceInfo {
     id: "com.hko.weatherfamily.zh-hant.koma",
     name: "天氣家族漫畫廊・精選六期",
-    version: "0.1.4", api_version: "0.2", language: "zh-Hant", author: "Koma",
-    description: "香港天文台的「天氣家族」漫畫選集，收錄《談天說地》第 77 至 82 期，以擬人化的天氣角色講氣象與防災。",
+    version: "0.1.5", api_version: "0.2", language: "zh-Hant", author: "Koma",
+    description: "香港天文台把天氣畫成了會說話的角色。《天氣家族》的幾格小故事，從香港日常聊到氣象現象，也讓天氣安全知識更好記。",
     content_rating: "unknown",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

@@ -26,9 +26,32 @@
     "defaultLocale": "zh-Hans",
     "messages": {
       "source.description": {
-        "zh-Hans": "漫画与译本平台XCOMIC。本源收录公开的简体中文章节，保留同作品的不同发布版本。",
-        "zh-Hant": "漫畫與譯本平台XCOMIC。本源收錄公開的簡體中文章節，保留同作品的不同發布版本。",
-        "en": "Manga and translated editions from XCOMIC. This source selects public Simplified Chinese chapters and keeps separate editions."
+        "zh-Hans": "XCOMIC 的简中书目能读到日漫、韩式彩色条漫和耽美作品。同一话有时会有不同发布版本，追到一半也能认出自己在读的译本。",
+        "zh-Hant": "XCOMIC 的簡中書目能讀到日漫、韓式彩色條漫和耽美作品。同一話有時會有不同發布版本，追到一半也能認出自己在讀的譯本。",
+        "en": "XCOMIC’s Simplified Chinese collection includes Japanese manga, full-color Korean webtoons and BL. Some chapters have several releases, so you can recognize the translation you’ve been following.",
+        "ja": "XCOMICの簡体字版では、日本の漫画、韓国のフルカラーウェブトゥーン、BLを読めます。同じ話に複数の公開版がある場合には、読み続けてきた翻訳版を見分けられます。",
+        "ko": "XCOMIC의 중국어 간체 목록에는 일본 만화, 한국 풀컬러 웹툰, BL 작품이 있습니다. 한 회차에 여러 번역판이 올라올 때도 있어 읽던 판본을 알아볼 수 있습니다."
+      }
+    }
+  },
+  "version": "0.1.21",
+  "localizedDescriptions": {
+    "zh-Hans": "XCOMIC 的简中书目能读到日漫、韩式彩色条漫和耽美作品。同一话有时会有不同发布版本，追到一半也能认出自己在读的译本。",
+    "zh-Hant": "XCOMIC 的簡中書目能讀到日漫、韓式彩色條漫和耽美作品。同一話有時會有不同發布版本，追到一半也能認出自己在讀的譯本。",
+    "en": "XCOMIC’s Simplified Chinese collection includes Japanese manga, full-color Korean webtoons and BL. Some chapters have several releases, so you can recognize the translation you’ve been following.",
+    "ja": "XCOMICの簡体字版では、日本の漫画、韓国のフルカラーウェブトゥーン、BLを読めます。同じ話に複数の公開版がある場合には、読み続けてきた翻訳版を見分けられます。",
+    "ko": "XCOMIC의 중국어 간체 목록에는 일본 만화, 한국 풀컬러 웹툰, BL 작품이 있습니다. 한 회차에 여러 번역판이 올라올 때도 있어 읽던 판본을 알아볼 수 있습니다."
+  },
+  "presentation": {
+    "version": 1,
+    "defaultLocale": "zh-Hans",
+    "texts": {
+      "description": {
+        "zh-Hans": "XCOMIC 的简中书目能读到日漫、韩式彩色条漫和耽美作品。同一话有时会有不同发布版本，追到一半也能认出自己在读的译本。",
+        "zh-Hant": "XCOMIC 的簡中書目能讀到日漫、韓式彩色條漫和耽美作品。同一話有時會有不同發布版本，追到一半也能認出自己在讀的譯本。",
+        "en": "XCOMIC’s Simplified Chinese collection includes Japanese manga, full-color Korean webtoons and BL. Some chapters have several releases, so you can recognize the translation you’ve been following.",
+        "ja": "XCOMICの簡体字版では、日本の漫画、韓国のフルカラーウェブトゥーン、BLを読めます。同じ話に複数の公開版がある場合には、読み続けてきた翻訳版を見分けられます。",
+        "ko": "XCOMIC의 중국어 간체 목록에는 일본 만화, 한국 풀컬러 웹툰, BL 작품이 있습니다. 한 회차에 여러 번역판이 올라올 때도 있어 읽던 판본을 알아볼 수 있습니다."
       }
     }
   }

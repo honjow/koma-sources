@@ -2,7 +2,7 @@
 
 ## 书源简介
 
-优酷漫画的中文连载漫画，保留同一作品的不同版本。本源提供原站公开免费章节。
+适合追中文日漫，也能翻到轻小说改编、百合同人短篇和韩漫。遇到同一作品有多个版本时，可以按各版本的目录接着往下读。
 
 ## 当前0.1.8候选与最低版本
 
@@ -144,3 +144,7 @@ URL 数字猜方向，全部无号章节和同名不同ID保留。临时诊断�
 仍需设备owner独立复核，源侧回放不能替代普通旅程。所有旧候选、诊断包及失败原件保留。
 证据在本轮 youku-investigation/mobile-order/actual-mobile/counterexample-witness.json，
 原始 checked hilog 位于 native-host-validation 的38-diagnostic-full-bounded-public-log。
+
+## v0.1.9 站点依据与浏览入口
+
+实网探测中，[移动首页](https://m.ykmh.net/) 和[桌面首页](https://www.ykmh.net/) 均拿到实际漫画页面，桌面首页另一次请求返回 502。[移动热门](https://m.ykmh.net/list/click/?page=1) 返回 502，部分作品和章节请求超时。题材参照[站方更新目录](https://www.ykmh.net/list/update/)的可检索页面，分组参照前文两个版本的真实目录。原热门栏目直接取列表，源返回空筛选。

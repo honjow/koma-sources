@@ -1,4 +1,5 @@
 {
+  "version": "0.1.2",
   "homepage": "https://m.90mh.cc",
   "localizedNames": {
     "zh-Hans": "90漫画网",
@@ -12,9 +13,11 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hant": "90漫畫網收錄日本、韓國、國漫、港台及歐美漫畫，題材包含戀愛、校園、冒險與科幻，兼有連載及完結作品。",
-        "zh-Hans": "90漫画网收录日本、韩国、国漫、港台及欧美漫画，题材包含恋爱、校园、冒险与科幻，兼有连载及完结作品。",
-        "en": "90 Manhua carries Asian and Western comics, from school romance to adventure and science fiction, both ongoing and completed."
+        "zh-Hans": "想翻找旧日漫单行本和短篇，或接着追新近译成中文的韩漫，都可以来 90 漫画网。既有成卷的旧作，也有近期逐话更新的新连载。",
+        "zh-Hant": "想翻找早期的日漫單行本與短篇，或接著追新近譯成中文的韓漫，都可以來 90 漫畫網。既有成冊的舊作，也有近期逐話更新的新連載。",
+        "en": "90 Manhua brings older Japanese volumes and stand-alone stories together with Korean series recently translated into Chinese. Browse past print-era titles or catch up with newer serials one chapter at a time.",
+        "ja": "昔の日本漫画の単行本や読み切りから、最近中国語に訳された韓国漫画まで。懐かしい作品を探したり、新しい連載を一話ずつ追ったりできます。",
+        "ko": "예전 일본 만화 단행본과 단편부터 최근 중국어로 번역된 한국 만화까지 모여 있습니다. 지난 작품을 찾아보거나 새 연재를 한 화씩 따라가기 좋습니다."
       }
     }
   }

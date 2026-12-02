@@ -4,12 +4,12 @@
   "homepage": "https://www.shunkan.org/superheroes.html",
   "language": "en",
   "author": "Koma source contributors",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "nsfw": false,
   "contentRating": "suggestive",
   "minAppVersion": "1.5.5",
   "icon": "icon.png",
-  "useSearchForFilters": true,
+  "useSearchForFilters": false,
   "requestLimits": [
     {
       "group": "shunkan-en-public",
@@ -184,48 +184,6 @@
         "en": "Koma source contributors",
         "ja": "Koma source contributors",
         "ko": "Koma source contributors"
-      },
-      "listing.archive": {
-        "zh-Hans": "摄影图集",
-        "zh-Hant": "攝影圖集",
-        "en": "Photo galleries",
-        "ja": "写真ギャラリー",
-        "ko": "사진 갤러리"
-      },
-      "filter.any": {
-        "zh-Hans": "全部",
-        "zh-Hant": "全部",
-        "en": "Any",
-        "ja": "すべて",
-        "ko": "전체"
-      },
-      "filter.order": {
-        "zh-Hans": "排序",
-        "zh-Hant": "排序",
-        "en": "Order",
-        "ja": "表示順",
-        "ko": "정렬"
-      },
-      "filter.site": {
-        "zh-Hans": "原站顺序",
-        "zh-Hant": "原站順序",
-        "en": "Site order",
-        "ja": "掲載順",
-        "ko": "사이트 순서"
-      },
-      "filter.reverse": {
-        "zh-Hans": "倒序",
-        "zh-Hant": "倒序",
-        "en": "Reverse order",
-        "ja": "逆順",
-        "ko": "역순"
-      },
-      "filter.gallery": {
-        "zh-Hans": "图集",
-        "zh-Hant": "圖集",
-        "en": "Gallery",
-        "ja": "ギャラリー",
-        "ko": "갤러리"
       }
     }
   }

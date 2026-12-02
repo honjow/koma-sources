@@ -17,7 +17,7 @@ const INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "CManhua 的中文連載漫畫書庫，包含歐美漫畫；長篇作品保留原站分段編排的目錄。",
+    description: "CManhua 有讀者翻譯的海外漫畫，想從熟悉的日漫讀到歐美漫畫時，可以在同一處找中文版本。",
     content_rating: "nsfw",
 };
 const SOURCE_INFO: SourceInfo = INFO;
@@ -465,7 +465,7 @@ fn browse(req: &[u8], op: &str) -> u32 {
     page_end(op, &mut n, c)
 }
 fn run_get_listings(_: &[u8]) -> u32 {
-    let d=r#"{"listings":[{"id":"popular","kind":"popular","name":"热门"},{"id":"latest","kind":"latest","name":"最近更新"}]}"#.as_bytes();
+    let d=r#"{"listings":[{"id":"popular","kind":"popular","name":"热门","supportsFilters":false},{"id":"latest","kind":"latest","name":"最近更新","supportsFilters":false}]}"#.as_bytes();
     payload_buf()[..d.len()].copy_from_slice(d);
     write_success_payload("get_listings", d.len())
 }
@@ -875,8 +875,9 @@ fn run_get_image_request(r: &[u8]) -> u32 {
 fn run_get_home(_: &[u8]) -> u32 {
     write_error("get_home", "not_implemented", "not supported")
 }
-fn run_get_filters(req: &[u8]) -> u32 {
-    let schema = if browse_filters_supported(req) { br#"{"filters":[{"type":"header","scope":"browse","name":"Filters are ignored when searching by name."},{"id":"sort","type":"select","scope":"browse","name":"Order by","options":[{"value":"updated_desc","label":"Update time"},{"value":"views_desc","label":"Views"},{"value":"bookmark_desc","label":"Bookmarks"},{"value":"chapter_desc","label":"Number of chapters"}]},{"id":"status","type":"select","scope":"browse","name":"Status","options":[{"value":"all","label":"All"},{"value":"ongoing","label":"Ongoing"},{"value":"completed","label":"Completed"},{"value":"hiatus","label":"Hiatus"}]}]}"#.as_slice() } else { b"{\"filters\":[]}" };
+fn run_get_filters(_: &[u8]) -> u32 {
+    // These site filters only apply to category feeds.
+    let schema = br#"{"useSearchForFilters":false,"filters":[]}"#;
     payload_buf()[..schema.len()].copy_from_slice(schema);
     write_success_payload("get_filters", schema.len())
 }

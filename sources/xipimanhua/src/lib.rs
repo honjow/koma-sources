@@ -51,7 +51,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "嬉皮的书库混合国漫和韩漫，热门里既有《一人之下》，也有《剑尊归来》《某天成为魔神》这类韩国武侠条漫。",
+    description: "嬉皮漫畫把中國玄幻與韓式武林條漫放在同一個書庫。想追重生逆襲、門派恩怨與闖關升級的長篇，兩邊都有得選。",
     content_rating: "nsfw",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {
@@ -186,6 +186,26 @@ fn work_for_url(url: &Url) -> Result<String> {
     }
     Err("not_found")
 }
+fn listings() -> Value {
+    let mut output = port::listing_list(true, true, false);
+    if let Some(listings) = output["listings"].as_array_mut() {
+        listings.push(
+            json!({"id":"recent","name":"最新上架","supportsPaging":true,"supportsFilters":false}),
+        );
+        for (kind, choices) in [
+            ("category", &AREAS[1..]),
+            ("genre", &GENRES[1..]),
+            ("status", &STATES[1..]),
+        ] {
+            for (id, name) in choices {
+                listings.push(json!({"id":format!("{kind}:{id}"),"name":name,
+                    "supportsPaging":true,"supportsFilters":false}));
+            }
+        }
+    }
+    output
+}
+
 fn list(input: &Value, request: &[u8], search: bool) -> Result<Value> {
     let args = &input["args"];
     let page = request_page_number(request);
@@ -203,12 +223,13 @@ fn list(input: &Value, request: &[u8], search: bool) -> Result<Value> {
             &[("q", keyword), ("page", &page_param), ("page_size", "20")],
         )?
     } else {
+        let listing = args["listingId"].as_str().unwrap_or("popular");
         let sort = port::filter(args, "sort", SORTS)?;
         let sort = if sort.is_empty() {
-            if args["listingId"] == "latest" {
-                "updated"
-            } else {
-                "popular"
+            match listing {
+                "latest" => "updated",
+                "recent" => "latest",
+                _ => "popular",
             }
         } else {
             sort
@@ -219,15 +240,24 @@ fn list(input: &Value, request: &[u8], search: bool) -> Result<Value> {
             ("per_page", "18"),
         ];
         for (key, options) in [("category", AREAS), ("genre", GENRES), ("status", STATES)] {
-            let selected = port::filter(args, key, options)?;
+            let selected = match listing.split_once(':') {
+                Some((kind, value)) if kind == key => options[1..]
+                    .iter()
+                    .find(|(id, _)| *id == value)
+                    .map(|entry| entry.0)
+                    .ok_or("invalid_request")?,
+                _ => port::filter(args, key, options)?,
+            };
             if !selected.is_empty() {
                 query.push((key, selected));
             }
         }
         api("v1/mangas", &query)?
     };
-    let include_summary =
-        koma_source_sdk::source_protocol::feature(request, koma_source_sdk::list_info::HOST_FEATURE);
+    let include_summary = koma_source_sdk::source_protocol::feature(
+        request,
+        koma_source_sdk::list_info::HOST_FEATURE,
+    );
     let mut seen = BTreeSet::new();
     let mut items = Vec::new();
     for row in data[if typed { "data" } else { "items" }]
@@ -244,18 +274,34 @@ fn list(input: &Value, request: &[u8], search: bool) -> Result<Value> {
             // fetch detail or alter legacy fields and their fallback behavior.
             if include_summary {
                 let authors: Vec<&str> = if typed {
-                    row["authors"].as_array().into_iter().flatten()
-                        .filter_map(|v| v["name"].as_str()).map(str::trim)
-                        .filter(|s| !s.is_empty()).collect()
+                    row["authors"]
+                        .as_array()
+                        .into_iter()
+                        .flatten()
+                        .filter_map(|v| v["name"].as_str())
+                        .map(str::trim)
+                        .filter(|s| !s.is_empty())
+                        .collect()
                 } else {
-                    row["author_names"].as_array().into_iter().flatten()
-                        .filter_map(Value::as_str).map(str::trim)
-                        .filter(|s| !s.is_empty()).collect()
+                    row["author_names"]
+                        .as_array()
+                        .into_iter()
+                        .flatten()
+                        .filter_map(Value::as_str)
+                        .map(str::trim)
+                        .filter(|s| !s.is_empty())
+                        .collect()
                 };
                 let author = authors.join(", ");
-                let tags: Vec<&str> = row["genres"].as_array().into_iter().flatten()
-                    .filter_map(|v| v.as_str().or_else(|| v["name"].as_str())).map(str::trim)
-                    .filter(|s| !s.is_empty() && s.len() <= 96).take(8).collect();
+                let tags: Vec<&str> = row["genres"]
+                    .as_array()
+                    .into_iter()
+                    .flatten()
+                    .filter_map(|v| v.as_str().or_else(|| v["name"].as_str()))
+                    .map(str::trim)
+                    .filter(|s| !s.is_empty() && s.len() <= 96)
+                    .take(8)
+                    .collect();
                 let mut info = Vec::new();
                 if !author.is_empty() && author.len() <= 512 {
                     info.push(json!({"type":"text","text":author}));
@@ -417,12 +463,8 @@ fn dispatch(op: &str, request: &[u8]) -> Result<Value> {
     let input = port::input(request)?;
     let args = &input["args"];
     match op {
-        "get_listings" => Ok(port::listing_list(true, true, true)),
-        "get_filters" => Ok(
-            json!({"filters":[port::select("sort","排序","browse",SORTS),
-            port::select("category","地区","browse",AREAS),port::select("genre","类型","browse",GENRES),
-            port::select("status","状态","browse",STATES)]}),
-        ),
+        "get_listings" => Ok(listings()),
+        "get_filters" => Ok(json!({"filters":[],"useSearchForFilters":false})),
         "get_settings" => Ok(
             json!({"settings":[{"id":"line","name":"线路","kind":"select","default":"line1",
             "options":[{"value":"line1","label":"线路 1"},{"value":"line2","label":"线路 2"}]}]}),

@@ -10,7 +10,7 @@ use koma_source_sdk::{
 mod chapter_chronology;
 type E = &'static str;
 const MAX: usize = 1048576;
-const SOURCE_INFO:SourceInfo=SourceInfo{id:"org.mangadex.zh-hant.koma",name:"MangaDex",version:env!("CARGO_PKG_VERSION"),api_version:"0.2",language:"zh-Hant",author:"Koma",description:"MangaDex站內標記為繁體中文的漫畫章節版本。只收錄站內託管章節，不包含外站閱讀連結。",content_rating:"nsfw"};
+const SOURCE_INFO:SourceInfo=SourceInfo{id:"org.mangadex.zh-hant.koma",name:"MangaDex",version:env!("CARGO_PKG_VERSION"),api_version:"0.2",language:"zh-Hant",author:"Koma",description:"在 MangaDex 找繁體中文漢化。作品可以用別名來查，同一話如果有多個組發布，也能按漢化組挑自己習慣的版本。",content_rating:"nsfw"};
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {
     search: true,
     manga_detail: true,
@@ -1430,9 +1430,9 @@ fn run_get_image_request(r: &[u8]) -> u32 {
 }
 fn run_get_listings(r: &[u8]) -> u32 {
     let data = if listing_scope_supported(r) {
-        r#"{"listings":[{"id":"listing:followed","name":"關注較多","kind":"popular","supportsPaging":true},{"id":"listing:latest","name":"最近更新","kind":"latest","supportsPaging":true,"supportsFilters":false}]}"#
+        r#"{"listings":[{"id":"listing:followed","name":"關注較多","kind":"popular","supportsPaging":true,"supportsFilters":false},{"id":"listing:latest","name":"最近更新","kind":"latest","supportsPaging":true,"supportsFilters":false}]}"#
     } else {
-        r#"{"listings":[{"id":"listing:followed","name":"關注較多","kind":"popular","supportsPaging":true}]}"#
+        r#"{"listings":[{"id":"listing:followed","name":"關注較多","kind":"popular","supportsPaging":true,"supportsFilters":false}]}"#
     }.as_bytes();
     payload_buf()[..data.len()].copy_from_slice(data);
     write_success_payload("get_listings", data.len())
@@ -1441,8 +1441,13 @@ fn run_get_home(_: &[u8]) -> u32 {
     write_error("get_home", "not_supported", "not supported")
 }
 fn run_get_filters(r: &[u8]) -> u32 {
-    let schema=if filter_host(r) { r#"{"filters":[{"id":"status","name":"狀態","type":"multiselect","options":[{"value":"ongoing","label":"連載中"},{"value":"completed","label":"已完結"},{"value":"hiatus","label":"暫停更新"},{"value":"cancelled","label":"已取消"}]}]}"#.as_bytes() } else { br#"{"filters":[]}"#.as_slice() };
-    payload_buf()[..schema.len()].copy_from_slice(schema);write_success_payload("get_filters",schema.len())
+    let schema = if filter_host(r) {
+        r#"{"useSearchForFilters":false,"filters":[{"id":"status","scope":"search","name":"狀態","type":"multiselect","options":[{"value":"ongoing","label":"連載中"},{"value":"completed","label":"已完結"},{"value":"hiatus","label":"暫停更新"},{"value":"cancelled","label":"已取消"}]}]}"#.as_bytes()
+    } else {
+        br#"{"useSearchForFilters":false,"filters":[]}"#.as_slice()
+    };
+    payload_buf()[..schema.len()].copy_from_slice(schema);
+    write_success_payload("get_filters", schema.len())
 }
 fn run_get_settings(req: &[u8]) -> u32 {
     let data = r#"{"settings":[{"id":"thumbnailQuality_zh-hk","name":"封面品質","kind":"select","options":[{"value":"original","label":"原圖"},{"value":".512.jpg","label":"中等"},{"value":".256.jpg","label":"低"}],"default":"original"},{"id":"dataSaverV5_zh-hk","name":"省流量","kind":"toggle","default":"false"},{"id":"altTitlesInDesc_zh-hk","name":"在簡介中顯示其他標題","kind":"toggle","description":"在作品簡介末尾顯示其他標題","default":"false"},{"id":"usePort443_zh-hk","name":"僅使用 HTTPS 443 連接埠","kind":"toggle","description":"僅請求使用 443 連接埠的圖片伺服器，便於受到嚴格防火牆限制時載入圖片","default":"false"},{"id":"tryUsingFirstVolumeCover_zh-hk","name":"嘗試使用第一卷封面","kind":"toggle","description":"書架中的作品可能需要手動重新整理才能顯示更換後的封面","default":"false"},{"id":"originalLanguage_zh-hk","name":"篩選原作語言","kind":"multiselect","description":"在最新和瀏覽中僅顯示以所選語言原始發布的作品","default":[],"options":[{"value":"ja","label":"日語"},{"value":"zh","label":"中文"},{"value":"ko","label":"韓語"}]},{"id":"contentRating_zh-hk","name":"預設內容分級","kind":"multiselect","description":"預設顯示所選分級的內容","default":["safe","suggestive"],"options":[{"value":"safe","label":"全年齡"},{"value":"suggestive","label":"暗示性內容"},{"value":"erotica","label":"色情"},{"value":"pornographic","label":"露骨色情"}]},{"id":"finalChapterInDesc_zh-hk","name":"在簡介中顯示最終章節","kind":"toggle","description":"在作品簡介末尾顯示最終章節號","default":"false"},{"id":"preferExtensionLangTitle_zh-hk","name":"使用其他標題","kind":"toggle","description":"優先使用與書源語言相同的其他標題","default":"true"}]}"#.as_bytes();

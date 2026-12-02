@@ -8,7 +8,7 @@ Tom Siddell 的官方科幻奇幻长篇。安蒂莫妮在寄宿学校遇见机�
 
 | 操作 | Koma 入口与适配 |
 | --- | --- |
-| 目录与搜索 | `get_listings` 提供单作品目录。 `search` 以作品名和简介匹配，消费 `args.filters.status`。空词筛选经宿主能力门控，单作品没有热门榜或独立最新榜 |
+| 目录与搜索 | `get_listings` 提供单作品目录，`supportsFilters` 为 false。输入关键词后，`search` 以作品名和简介匹配，可叠加 `args.filters.status`。单作品没有热门榜或独立最新榜 |
 | 详情 | `get_manga` 采用固定官方书目身份 `gkc:archives`、作者及作品简介，封面使用经官网首章阅读页验证的 600×800 原始章封，省去一次逻辑封面解析 |
 | 章节 | `get_chapters` 解析 `a.chapter_button`，用首个已发布页号构成稳定 ID，`args.page.cursor` 每 100 章翻页，`settings.chapterOrder_gkc` 控制显示顺序，不改变原阅读顺序 |
 | 页表 | `get_pages` 仅读一次归档，选取该章按钮之后的下拉选项，返回逻辑页地址 |

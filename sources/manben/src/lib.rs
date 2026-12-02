@@ -54,13 +54,6 @@ const AREA: &[(&str, &str)] = &[
     ("37", "大陆"),
     ("52", "欧美"),
 ];
-const FILTERS: &[(&str, &str, &[(&str, &str)])] = &[
-    ("sort", "排序", SORT),
-    ("status", "状态", STATUS),
-    ("genre", "题材", GENRE),
-    ("reader", "读者", READER),
-    ("area", "地区", AREA),
-];
 const SOURCE_INFO: SourceInfo = SourceInfo {
     id: "com.manben.koma",
     name: "漫本",
@@ -68,7 +61,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "漫本是中國原創漫畫發行站。首頁原創專區有《山海逆戰》《妖神記》《少帥你老婆又跑了》，從玄幻長篇到民國愛情都有。",
+    description: "漫本是中國原創漫畫發行平台。愛讀長篇的話，可以從本土工作室的武道玄幻一路讀到民國愛情，找到不少已連載數百回的作品。",
     content_rating: "safe",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {
@@ -162,6 +155,24 @@ fn direct_path(raw: &str) -> Result<String> {
         .0;
     work(reference)
 }
+fn listings() -> Value {
+    let mut output = port::listing_list(true, true, false);
+    if let Some(listings) = output["listings"].as_array_mut() {
+        for (kind, choices) in [
+            ("genre", &GENRE[1..]),
+            ("status", &STATUS[1..]),
+            ("reader", &READER[1..]),
+            ("area", &AREA[1..]),
+        ] {
+            for (id, name) in choices {
+                listings.push(json!({"id":format!("{kind}:{id}"),"name":name,
+                    "supportsPaging":true,"supportsFilters":false}));
+            }
+        }
+    }
+    output
+}
+
 fn listing(req: &[u8], args: &Value, search: bool) -> Result<Value> {
     let page = request_page_number(req);
     let page_no = page.to_string();
@@ -205,7 +216,15 @@ fn listing(req: &[u8], args: &Value, search: bool) -> Result<Value> {
             ("reader", "tgroup", READER),
             ("area", "tarea", AREA),
         ] {
-            let choice = port::filter(args, filter, options)?;
+            let listing = args["listingId"].as_str().unwrap_or_default();
+            let choice = match listing.split_once(':') {
+                Some((kind, value)) if kind == filter => options[1..]
+                    .iter()
+                    .find(|(id, _)| *id == value)
+                    .map(|entry| entry.0)
+                    .ok_or("invalid_request")?,
+                _ => port::filter(args, filter, options)?,
+            };
             pairs.push((param, if choice.is_empty() { "0" } else { choice }));
         }
         ("/mh-list/pagerdata.ashx", "/mh-list/", pairs)
@@ -356,10 +375,8 @@ fn dispatch(op: &str, req: &[u8]) -> Result<Value> {
     let input = port::input(req)?;
     let args = &input["args"];
     match op {
-        "get_listings" => Ok(port::listing_list(true, true, true)),
-        "get_filters" => Ok(
-            json!({"filters":FILTERS.iter().map(|(key,label,values)|port::select(key,label,"browse",values)).collect::<Vec<_>>()}),
-        ),
+        "get_listings" => Ok(listings()),
+        "get_filters" => Ok(json!({"filters":[],"useSearchForFilters":false})),
         "get_manga_list" => listing(req, args, false),
         "search" => listing(req, args, true),
         "get_manga" => Ok(

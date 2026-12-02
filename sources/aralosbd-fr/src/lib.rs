@@ -35,7 +35,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     version: env!("CARGO_PKG_VERSION"),
     api_version: "0.2",
     language: "fr",
-    description: "French-language comics with original works and translations, including GhostBlade and Ramia-Yana.",
+    description: "Independent French comics meet French translations of international work. Explore full-color fantasy and cyberpunk alongside vertical-scroll comics, with no charge or ads.",
     author: "Koma source contributors",
     content_rating: "sfw",
 };
@@ -135,16 +135,31 @@ fn catalog(args: &Value, search: bool) -> Result<Value> {
         return Err("invalid_request");
     }
     let listing = args["listingId"].as_str().unwrap_or("latest");
+    let listing = listing.strip_prefix("listing:").unwrap_or(listing);
+    let listing_tag = if search {
+        None
+    } else {
+        listing.strip_prefix("tag:")
+    };
     let sort = if search {
         "id"
     } else {
-        match listing.strip_prefix("listing:").unwrap_or(listing) {
+        match listing {
             "popular" => "allviews",
             "latest" => "id",
+            _ if listing_tag.is_some() => "allviews",
             _ => return Err("invalid_request"),
         }
     };
-    let tag = port::filter(args, "tag", TAGS)?;
+    let tag = if let Some(tag) = listing_tag {
+        TAGS[1..]
+            .iter()
+            .find(|(value, _)| *value == tag)
+            .map(|entry| entry.0)
+            .ok_or("invalid_request")?
+    } else {
+        port::filter(args, "tag", TAGS)?
+    };
     let query = match (&args["query"], search) {
         (_, false) | (Value::Null, true) => "",
         (Value::String(query), true)
@@ -327,10 +342,17 @@ fn chapter_failure((code, message): (&str, String)) -> u32 {
 fn run_get_listings(request: &[u8]) -> u32 {
     call("get_listings", request, |_| {
         let labels = Labels::new(METADATA, request)?;
-        Ok(json!({"listings":[
-            {"id":"popular","name":labels.text("listing.popular", "Popular")?,"supportsPaging":true,"supportsFilters":true},
-            {"id":"latest","name":labels.text("listing.latest", "New series")?,"supportsPaging":true,"supportsFilters":true}
-        ]}))
+        let mut listings = vec![
+            json!({"id":"popular","name":labels.text("listing.popular","Popular")?,"supportsPaging":true,"supportsFilters":false}),
+            json!({"id":"latest","name":labels.text("listing.latest","New series")?,"supportsPaging":true,"supportsFilters":false}),
+        ];
+        for (id, name) in &TAGS[1..] {
+            listings.push(
+                json!({"id":format!("tag:{id}"),"name":labels.text(&format!("tag.{id}"),name)?,
+                "supportsPaging":true,"supportsFilters":false}),
+            );
+        }
+        Ok(json!({"listings":listings}))
     })
 }
 
@@ -342,7 +364,7 @@ fn run_get_filters(request: &[u8]) -> u32 {
             options.push(json!({"value":id,"label":labels.text(&format!("tag.{id}"), name)?}));
         }
         Ok(
-            json!({"filters":[{"type":"select","id":"tag","name":labels.text("filter.tag","Genre or tag")?,
+            json!({"useSearchForFilters":false,"filters":[{"type":"select","scope":"search","id":"tag","name":labels.text("filter.tag","Genre or tag")?,
             "default":"","options":options}]}),
         )
     })

@@ -60,7 +60,7 @@ fn listings(r: &[u8]) -> Result<Value> {
 }
 
 fn filters(_: &[u8]) -> Result<Value> {
-    Ok(json!({"filters":[]}))
+    Ok(json!({"filters":[],"useSearchForFilters":false}))
 }
 
 fn browse(v: &Value, search: bool) -> Result<Value> {

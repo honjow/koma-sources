@@ -1,10 +1,30 @@
 {
+  "presentation": {
+    "version": 1,
+    "defaultLocale": "en",
+    "texts": {
+      "description": {
+        "zh-Hans": "台湾漫画家阿卢EPC的原创试阅。读《詇虎为患》里多年未见的竹马重新同住，也看《楼下的姐姐》里小邻居如何把漫画家姐姐逗得团团转。部分为成人向。",
+        "zh-Hant": "台灣漫畫家阿盧EPC的原創試閱。讀《詇虎為患》裡多年不見的竹馬重新同住，也看《樓下的姊姊》裡小鄰居如何把漫畫家姊姊逗得團團轉。部分為成人向。",
+        "en": "Sample original comics by Taiwanese creator ARUEPC. In 詇虎為患, estranged childhood friends wind up living together. In 樓下的姊姊, a young neighbor keeps an older manga artist on her toes. Some titles are for adults.",
+        "ja": "台湾の漫画家・阿盧EPCによるオリジナル作品の試し読み。『詇虎為患』では疎遠になった幼なじみが再び同居し、『樓下的姊姊』では年下の隣人が漫画家のお姉さんを振り回します。一部は成人向けです。",
+        "ko": "대만 만화가 아루EPC의 창작 만화 미리보기입니다. 《詇虎為患》에서는 멀어졌던 소꿉친구가 한집에서 다시 만나고, 《樓下的姊姊》에서는 어린 이웃이 만화가 언니를 쩔쩔매게 합니다. 일부 작품은 성인용입니다."
+      }
+    }
+  },
+  "localizedDescriptions": {
+    "zh-Hans": "台湾漫画家阿卢EPC的原创试阅。读《詇虎为患》里多年未见的竹马重新同住，也看《楼下的姐姐》里小邻居如何把漫画家姐姐逗得团团转。部分为成人向。",
+    "zh-Hant": "台灣漫畫家阿盧EPC的原創試閱。讀《詇虎為患》裡多年不見的竹馬重新同住，也看《樓下的姊姊》裡小鄰居如何把漫畫家姊姊逗得團團轉。部分為成人向。",
+    "en": "Sample original comics by Taiwanese creator ARUEPC. In 詇虎為患, estranged childhood friends wind up living together. In 樓下的姊姊, a young neighbor keeps an older manga artist on her toes. Some titles are for adults.",
+    "ja": "台湾の漫画家・阿盧EPCによるオリジナル作品の試し読み。『詇虎為患』では疎遠になった幼なじみが再び同居し、『樓下的姊姊』では年下の隣人が漫画家のお姉さんを振り回します。一部は成人向けです。",
+    "ko": "대만 만화가 아루EPC의 창작 만화 미리보기입니다. 《詇虎為患》에서는 멀어졌던 소꿉친구가 한집에서 다시 만나고, 《樓下的姊姊》에서는 어린 이웃이 만화가 언니를 쩔쩔매게 합니다. 일부 작품은 성인용입니다."
+  },
   "id": "com.aruepc.zh-hant.koma",
   "name": "阿盧EPC",
   "homepage": "https://aruepc.github.io/aruepc_officesite/",
   "language": "zh-Hant",
   "author": "Koma source contributors",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "nsfw": true,
   "contentRating": "explicit",
   "minAppVersion": "1.5.5",
@@ -235,11 +255,11 @@
         "ko": "阿盧EPC"
       },
       "source.description": {
-        "zh-Hans": "台湾漫画作者阿盧EPC 的繁中原创漫画试阅，含《詇虎为患》和《楼下的姊姊》。部分作品由作者标为 R18。",
-        "zh-Hant": "台灣漫畫作者阿盧EPC 的繁中原創漫畫試閱，含《詇虎為患》和《樓下的姊姊》。部分作品由作者標為 R18。",
-        "en": "Traditional Chinese preview comics from Taiwanese creator ARUEPC, including 詇虎為患 and 樓下的姊姊. Some works are marked R18 by the creator.",
-        "ja": "台湾の漫画家阿盧EPCによる繁体字中国語の試し読み。「詇虎為患」「樓下的姊姊」など、一部に作者指定の R18 作品あり。",
-        "ko": "대만 작가 ARUEPC의 번체 중국어 만화 미리보기입니다. 「詇虎為患」과 「樓下的姊姊」 등이 있으며 일부 작품은 작가가 R18로 분류했습니다."
+        "zh-Hans": "台湾漫画家阿卢EPC的原创试阅。读《詇虎为患》里多年未见的竹马重新同住，也看《楼下的姐姐》里小邻居如何把漫画家姐姐逗得团团转。部分为成人向。",
+        "zh-Hant": "台灣漫畫家阿盧EPC的原創試閱。讀《詇虎為患》裡多年不見的竹馬重新同住，也看《樓下的姊姊》裡小鄰居如何把漫畫家姊姊逗得團團轉。部分為成人向。",
+        "en": "Sample original comics by Taiwanese creator ARUEPC. In 詇虎為患, estranged childhood friends wind up living together. In 樓下的姊姊, a young neighbor keeps an older manga artist on her toes. Some titles are for adults.",
+        "ja": "台湾の漫画家・阿盧EPCによるオリジナル作品の試し読み。『詇虎為患』では疎遠になった幼なじみが再び同居し、『樓下的姊姊』では年下の隣人が漫画家のお姉さんを振り回します。一部は成人向けです。",
+        "ko": "대만 만화가 아루EPC의 창작 만화 미리보기입니다. 《詇虎為患》에서는 멀어졌던 소꿉친구가 한집에서 다시 만나고, 《樓下的姊姊》에서는 어린 이웃이 만화가 언니를 쩔쩔매게 합니다. 일부 작품은 성인용입니다."
       }
     }
   },

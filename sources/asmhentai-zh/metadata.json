@@ -27,9 +27,32 @@
     "defaultLocale": "zh-Hans",
     "messages": {
       "source.description": {
-        "zh-Hans": "成人漫画与同人志图集站。本源按站内中文标记筛选作品，可按标签查找。",
-        "zh-Hant": "成人漫畫與同人誌圖集站。本源按站內中文標記篩選作品，可按標籤尋找。",
-        "en": "Adult manga and doujinshi galleries. This source selects Chinese-tagged works and supports tag browsing."
+        "zh-Hans": "AsmHentai 的中文成人漫画里，既有同人社团的独立成册作品，也能看到漫画杂志或选集中的单篇译作。适合想从一个短篇认识新画师的读者。",
+        "zh-Hant": "AsmHentai 的中文成人漫畫裡，既有同人社團獨立成冊的作品，也有漫畫雜誌或選集中的單篇譯作。適合想從一篇短作認識新畫師的讀者。",
+        "en": "AsmHentai’s Chinese-language adult comics range from standalone books by doujin circles to individual translated stories from manga magazines and anthologies. It’s a place to discover a new artist one short story at a time.",
+        "ja": "AsmHentaiの中国語版成人向け漫画には、同人サークルの一冊ものに加え、漫画雑誌や短編集から翻訳された読み切りもあります。短編をきっかけに新しい作家と出会えます。",
+        "ko": "AsmHentai의 중국어 성인 만화에는 동인 서클이 낸 독립 작품과 만화 잡지나 앤솔러지에서 번역한 단편이 함께 있습니다. 짧은 작품 한 편으로 새로운 작가를 만나기 좋습니다."
+      }
+    }
+  },
+  "version": "0.1.11",
+  "localizedDescriptions": {
+    "zh-Hans": "AsmHentai 的中文成人漫画里，既有同人社团的独立成册作品，也能看到漫画杂志或选集中的单篇译作。适合想从一个短篇认识新画师的读者。",
+    "zh-Hant": "AsmHentai 的中文成人漫畫裡，既有同人社團獨立成冊的作品，也有漫畫雜誌或選集中的單篇譯作。適合想從一篇短作認識新畫師的讀者。",
+    "en": "AsmHentai’s Chinese-language adult comics range from standalone books by doujin circles to individual translated stories from manga magazines and anthologies. It’s a place to discover a new artist one short story at a time.",
+    "ja": "AsmHentaiの中国語版成人向け漫画には、同人サークルの一冊ものに加え、漫画雑誌や短編集から翻訳された読み切りもあります。短編をきっかけに新しい作家と出会えます。",
+    "ko": "AsmHentai의 중국어 성인 만화에는 동인 서클이 낸 독립 작품과 만화 잡지나 앤솔러지에서 번역한 단편이 함께 있습니다. 짧은 작품 한 편으로 새로운 작가를 만나기 좋습니다."
+  },
+  "presentation": {
+    "version": 1,
+    "defaultLocale": "zh-Hans",
+    "texts": {
+      "description": {
+        "zh-Hans": "AsmHentai 的中文成人漫画里，既有同人社团的独立成册作品，也能看到漫画杂志或选集中的单篇译作。适合想从一个短篇认识新画师的读者。",
+        "zh-Hant": "AsmHentai 的中文成人漫畫裡，既有同人社團獨立成冊的作品，也有漫畫雜誌或選集中的單篇譯作。適合想從一篇短作認識新畫師的讀者。",
+        "en": "AsmHentai’s Chinese-language adult comics range from standalone books by doujin circles to individual translated stories from manga magazines and anthologies. It’s a place to discover a new artist one short story at a time.",
+        "ja": "AsmHentaiの中国語版成人向け漫画には、同人サークルの一冊ものに加え、漫画雑誌や短編集から翻訳された読み切りもあります。短編をきっかけに新しい作家と出会えます。",
+        "ko": "AsmHentai의 중국어 성인 만화에는 동인 서클이 낸 독립 작품과 만화 잡지나 앤솔러지에서 번역한 단편이 함께 있습니다. 짧은 작품 한 편으로 새로운 작가를 만나기 좋습니다."
       }
     }
   }

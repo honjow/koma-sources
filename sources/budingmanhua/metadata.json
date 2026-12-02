@@ -1,4 +1,26 @@
 {
+  "version": "0.1.4",
+  "supportsFilters": false,
+  "localizedDescriptions": {
+    "zh-Hans": "布丁漫画里，日式异世界冒险和韩式穿书恋爱常能在同一页遇到。刚读完刀光剑影的武士故事，下一本就能换成靠写小说闯出名堂的穿越故事。",
+    "zh-Hant": "布丁漫畫裡，日式異世界冒險和韓式穿書戀愛常能在同一頁遇到。剛讀完刀光劍影的武士故事，下一本就能換成靠寫小說闖出名堂的穿越故事。",
+    "en": "On Buding Manga, Japanese otherworld adventures sit alongside Korean romances set inside novels. Go from sword-wielding samurai to a heroine who makes her name as a novelist in another world.",
+    "ja": "布丁漫画には日本の異世界冒険ものと、韓国の小説転生ロマンスが並びます。剣を振るう侍の物語の次は、異世界で小説家として名を上げる主人公の話へ。",
+    "ko": "부딩만화에서는 일본 이세계 모험과 한국의 소설 빙의 로맨스를 함께 만날 수 있습니다. 검을 휘두르는 사무라이 이야기 다음에는 소설을 써서 이름을 알리는 주인공의 이야기를 읽어 보세요."
+  },
+  "presentation": {
+    "version": 1,
+    "defaultLocale": "zh-Hant",
+    "texts": {
+      "description": {
+        "zh-Hans": "布丁漫画里，日式异世界冒险和韩式穿书恋爱常能在同一页遇到。刚读完刀光剑影的武士故事，下一本就能换成靠写小说闯出名堂的穿越故事。",
+        "zh-Hant": "布丁漫畫裡，日式異世界冒險和韓式穿書戀愛常能在同一頁遇到。剛讀完刀光劍影的武士故事，下一本就能換成靠寫小說闖出名堂的穿越故事。",
+        "en": "On Buding Manga, Japanese otherworld adventures sit alongside Korean romances set inside novels. Go from sword-wielding samurai to a heroine who makes her name as a novelist in another world.",
+        "ja": "布丁漫画には日本の異世界冒険ものと、韓国の小説転生ロマンスが並びます。剣を振るう侍の物語の次は、異世界で小説家として名を上げる主人公の話へ。",
+        "ko": "부딩만화에서는 일본 이세계 모험과 한국의 소설 빙의 로맨스를 함께 만날 수 있습니다. 검을 휘두르는 사무라이 이야기 다음에는 소설을 써서 이름을 알리는 주인공의 이야기를 읽어 보세요."
+      }
+    }
+  },
   "homepage": "https://hxy4.com",
   "localizedNames": {
     "zh-Hans": "布丁漫画",
@@ -15,9 +37,11 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hant": "布丁漫畫收錄國漫、日漫與韓漫，題材包含戀愛、校園、玄幻、熱血與日常生活。",
-        "zh-Hans": "布丁漫画收录国漫、日漫与韩漫，题材包含恋爱、校园、玄幻、热血与日常生活。",
-        "en": "Buding Manhua carries Chinese, Japanese and Korean comics, including romance, school stories, fantasy, action and slice of life."
+        "zh-Hans": "布丁漫画里，日式异世界冒险和韩式穿书恋爱常能在同一页遇到。刚读完刀光剑影的武士故事，下一本就能换成靠写小说闯出名堂的穿越故事。",
+        "zh-Hant": "布丁漫畫裡，日式異世界冒險和韓式穿書戀愛常能在同一頁遇到。剛讀完刀光劍影的武士故事，下一本就能換成靠寫小說闖出名堂的穿越故事。",
+        "en": "On Buding Manga, Japanese otherworld adventures sit alongside Korean romances set inside novels. Go from sword-wielding samurai to a heroine who makes her name as a novelist in another world.",
+        "ja": "布丁漫画には日本の異世界冒険ものと、韓国の小説転生ロマンスが並びます。剣を振るう侍の物語の次は、異世界で小説家として名を上げる主人公の話へ。",
+        "ko": "부딩만화에서는 일본 이세계 모험과 한국의 소설 빙의 로맨스를 함께 만날 수 있습니다. 검을 휘두르는 사무라이 이야기 다음에는 소설을 써서 이름을 알리는 주인공의 이야기를 읽어 보세요."
       }
     }
   }

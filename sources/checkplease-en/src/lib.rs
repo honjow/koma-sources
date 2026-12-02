@@ -8,7 +8,7 @@ const CLIENT: &str = "Koma-Source-checkplease-en/0.1.0";
 const HAS_SETTINGS: bool = true;
 const HAS_FILTERS: bool = true;
 const ORDER_KEY: &str = "chapterOrder_cpl";
-const DESCRIPTION: &str = "Ngozi Ukazu’s coming-of-age comic follows pie baker and former figure skater Eric Bittle as he joins Samwell’s hockey team and develops feelings for its captain Jack. Read the original four college years.";
+const DESCRIPTION: &str = "In Ngozi Ukazu’s college hockey comic, former figure skater and pie baker Eric finds his place on the team and falls for its captain, Jack.";
 const METADATA: &[u8] = include_bytes!("../metadata.json");
 const SOURCE_INFO: SourceInfo = SourceInfo {
     id: ID,

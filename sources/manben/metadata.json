@@ -1,4 +1,5 @@
 {
+  "version": "0.1.5",
   "comments": {"version": 1, "scopes": ["manga"]},
  "homepage":"https://www.manben.com",
  "localizedNames":{"zh-Hans":"漫本","zh-Hant":"漫本","en":"Manben"},
@@ -7,9 +8,11 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "漫本是国漫原创发行站。首页的原创专区有《山海逆战》《妖神记》《少帅你老婆又跑了》，从玄幻长篇到民国爱情都有。",
-        "zh-Hant": "漫本是中國原創漫畫發行站。首頁原創專區有《山海逆戰》《妖神記》《少帥你老婆又跑了》，從玄幻長篇到民國愛情都有。",
-        "en": "Manben publishes original Chinese comics, including the long-running fantasy series Shan Hai Ni Zhan and Tales of Demons and Gods, as well as period romance."
+        "zh-Hans": "漫本是国漫原创发行平台。爱读长篇的话，可以从本土工作室的武道玄幻一路读到民国爱情，找到不少已经连载数百回的作品。",
+        "zh-Hant": "漫本是中國原創漫畫發行平台。愛讀長篇的話，可以從本土工作室的武道玄幻一路讀到民國愛情，找到不少已連載數百回的作品。",
+        "en": "Manben publishes original Chinese comics. Local studios offer martial-arts epics and Republican-era romances, many already hundreds of installments deep.",
+        "ja": "中国のオリジナル漫画を刊行する漫本。地元のスタジオによる武術ファンタジーや民国時代の恋愛ものなど、数百話にわたる長編がそろいます。",
+        "ko": "중국 창작 만화를 발행하는 만번입니다. 현지 스튜디오가 만든 무협 판타지와 중화민국 시기 로맨스 가운데 수백 화에 이르는 장편이 여럿 있습니다."
       }
     }
   }

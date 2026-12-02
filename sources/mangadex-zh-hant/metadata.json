@@ -1,4 +1,26 @@
 {
+  "version": "0.1.20",
+  "supportsFilters": false,
+  "localizedDescriptions": {
+    "zh-Hans": "在 MangaDex 找繁体中文汉化。作品可以用别名来查，同一话如果有多个组发布，也能按汉化组挑自己习惯的版本。",
+    "zh-Hant": "在 MangaDex 找繁體中文漢化。作品可以用別名來查，同一話如果有多個組發布，也能按漢化組挑自己習慣的版本。",
+    "en": "Find Traditional Chinese fan translations on MangaDex. Look up a manga by an alternate title and choose your preferred group when more than one has translated a chapter.",
+    "ja": "MangaDexの繁体字中国語版。別名から作品を探し、同じ話に複数の翻訳があれば好みの翻訳グループを選べます。",
+    "ko": "MangaDex에서 번체 중국어 번역판을 찾아보세요. 다른 제목으로도 작품을 찾을 수 있고, 같은 회차의 번역이 여럿이면 선호하는 팀의 판본을 고를 수 있습니다."
+  },
+  "presentation": {
+    "version": 1,
+    "defaultLocale": "zh-Hant",
+    "texts": {
+      "description": {
+        "zh-Hans": "在 MangaDex 找繁体中文汉化。作品可以用别名来查，同一话如果有多个组发布，也能按汉化组挑自己习惯的版本。",
+        "zh-Hant": "在 MangaDex 找繁體中文漢化。作品可以用別名來查，同一話如果有多個組發布，也能按漢化組挑自己習慣的版本。",
+        "en": "Find Traditional Chinese fan translations on MangaDex. Look up a manga by an alternate title and choose your preferred group when more than one has translated a chapter.",
+        "ja": "MangaDexの繁体字中国語版。別名から作品を探し、同じ話に複数の翻訳があれば好みの翻訳グループを選べます。",
+        "ko": "MangaDex에서 번체 중국어 번역판을 찾아보세요. 다른 제목으로도 작품을 찾을 수 있고, 같은 회차의 번역이 여럿이면 선호하는 팀의 판본을 고를 수 있습니다."
+      }
+    }
+  },
   "identity": {
     "mihon": {
       "sourceIds": [
@@ -27,9 +49,11 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "MangaDex站内标记为繁体中文的漫画章节版本。只收录站内托管章节，不包含外站阅读链接。",
-        "zh-Hant": "MangaDex站內標記為繁體中文的漫畫章節版本。只收錄站內託管章節，不包含外站閱讀連結。",
-        "en": "MangaDex chapters tagged as Traditional Chinese. Only on-site chapters are included, not external reading links."
+        "zh-Hans": "在 MangaDex 找繁体中文汉化。作品可以用别名来查，同一话如果有多个组发布，也能按汉化组挑自己习惯的版本。",
+        "zh-Hant": "在 MangaDex 找繁體中文漢化。作品可以用別名來查，同一話如果有多個組發布，也能按漢化組挑自己習慣的版本。",
+        "en": "Find Traditional Chinese fan translations on MangaDex. Look up a manga by an alternate title and choose your preferred group when more than one has translated a chapter.",
+        "ja": "MangaDexの繁体字中国語版。別名から作品を探し、同じ話に複数の翻訳があれば好みの翻訳グループを選べます。",
+        "ko": "MangaDex에서 번체 중국어 번역판을 찾아보세요. 다른 제목으로도 작품을 찾을 수 있고, 같은 회차의 번역이 여럿이면 선호하는 팀의 판본을 고를 수 있습니다."
       }
     }
   }

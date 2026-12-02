@@ -13,3 +13,7 @@
 | `getPageList` 和 `getImageRequest` | `get_pages` 使用 `reading_style=long_strip` 及原始页序。图片请求保留原始 URI，图片类型由实际字节解码。目录文档采用普通桌面 UA，站内频率按上游 1 次 / 2 秒。 |
 
 Koma 调用分别来自发现页、详情目录 resolver、页表 hydrator 和图片描述解析器。相关作品和追踪站点在详情简介内链接，上游独立推荐列表及账号交互未纳入本源。
+
+`get_manga_list → listing` 使用站点搜索表单的 `sort` 和 `included_type` 打开订阅榜、字母索引及漫画类型栏目。`search` 继续使用站点高级搜索条件。
+
+本次版本 0.1.1 的简介参考[站点资料](https://weebcentral.com/search)。宿主按栏目 ID 恢复浏览位置，普通栏目请求不携带筛选；搜索筛选仅用于有关键词的入口。

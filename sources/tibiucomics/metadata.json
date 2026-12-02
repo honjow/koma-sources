@@ -1,4 +1,5 @@
 {
+  "version": "0.1.5",
   "homepage": "https://comic.tibiu.net",
   "requestLimits": [{"group":"tibiu-web","hosts":["comic.tibiu.net"],"permits":2,"periodMs":1000}],
   "identity": {
@@ -14,9 +15,11 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "TIBIU 专注 BL 漫画，站上既有韩国条漫《PASSION／受难曲》，也能找到中国作者的《19天》。",
-        "zh-Hant": "TIBIU 專注 BL 漫畫，站上既有韓國條漫《PASSION／受難曲》，也能找到中國作者的《19天》。",
-        "en": "TIBIU specialises in boys' love comics, from Korean series such as PASSION to Chinese comics such as 19 Days."
+        "zh-Hans": "TIBIU 的主角是 BL。想读彩色韩漫里的哨向、娱乐圈故事，或换一本国产耽美漫画，可以在这里找到两边的作品。",
+        "zh-Hant": "TIBIU 以 BL 為主。想讀彩色韓漫裡的嚮導哨兵、演藝圈故事，或換一本中國原創耽美漫畫，這裡兩種都找得到。",
+        "en": "BL takes center stage at TIBIU, from glossy Korean guideverse and showbiz webtoons to original Chinese danmei comics.",
+        "ja": "BLが主役のTIBIU。ガイドバースや芸能界を描く韓国のカラーウェブトゥーンから、中国オリジナルの耽美漫画まで楽しめます。",
+        "ko": "BL이 중심인 TIBIU입니다. 가이드버스와 연예계를 그리는 한국 컬러 웹툰부터 중국 창작 BL 만화까지 만날 수 있습니다."
       }
     }
   }

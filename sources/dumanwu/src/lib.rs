@@ -3,11 +3,43 @@ extern crate alloc;
 
 use koma_source_sdk::source::{SourceCapabilities, SourceInfo};
 
-const SITE: mmlook::Site = mmlook::Site {
+struct SourceSite(mmlook::Site);
+
+impl core::ops::Deref for SourceSite {
+    type Target = mmlook::Site;
+
+    fn deref(&self) -> &Self::Target {
+        &self.0
+    }
+}
+
+impl SourceSite {
+    fn dispatch(&self, operation: &str, request: &[u8]) -> port_support::Result<serde_json::Value> {
+        // The shared adapter only applies these filters on category feeds.
+        // Keep its requests intact and omit those controls for this source.
+        let mut result = self.0.dispatch(operation, request)?;
+        match operation {
+            "get_listings" => {
+                if let Some(listings) = result["listings"].as_array_mut() {
+                    for listing in listings {
+                        listing["supportsFilters"] = serde_json::Value::Bool(false);
+                    }
+                }
+            }
+            "get_filters" => {
+                result = serde_json::json!({"useSearchForFilters": false, "filters": []})
+            }
+            _ => {}
+        }
+        Ok(result)
+    }
+}
+
+const SITE: SourceSite = SourceSite(mmlook::Site {
     desktop: "http://www.dumanwu1.com",
     mobile: "http://m.dumanwu1.com",
     legacy_work_id: false,
-};
+});
 
 const SOURCE_INFO: SourceInfo = SourceInfo {
     id: "com.dumanwu.koma",
@@ -16,7 +48,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "讀漫屋收錄都市、玄幻、冒險、戀愛及古風等題材漫畫，書庫包含連載與完結作品。",
+    description: "讀漫屋主打人氣網路小說改編的長篇中國漫畫，修練升級、搞笑吐槽和熱血打鬥，一話接一話看得過癮。",
     content_rating: "safe",
 };
 

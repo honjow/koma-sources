@@ -2,7 +2,7 @@
   "id": "com.gunnerkrigg.en.koma",
   "sourceId": "com.gunnerkrigg.en.koma",
   "name": "Gunnerkrigg Court",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "language": "en",
   "homepage": "https://www.gunnerkrigg.com",
   "author": "Koma source contributors",
@@ -17,7 +17,7 @@
     "ja": "Gunnerkrigg Court",
     "ko": "Gunnerkrigg Court"
   },
-  "useSearchForFilters": true,
+  "useSearchForFilters": false,
   "assetProvenance": {
     "icon": {
       "sourceUrl": "https://www.gunnerkrigg.com/favicon.ico",

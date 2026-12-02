@@ -35,7 +35,7 @@ const LIST_SIZE: usize = 32;
 const SOURCE_INFO: SourceInfo = SourceInfo {
     id: "com.weebcentral.en.koma", name: "Weeb Central", language: "en",
     version: env!("CARGO_PKG_VERSION"), api_version: "0.2",
-    description: "An English catalogue of manga, manhwa and manhua, including Kingdom and other long-running series.",
+    description: "Weeb Central’s English-language library brings together Japanese manga volumes and full-color Chinese and Korean webtoons, making it easy to pick up the original manga after watching the anime.",
     author: "Koma source contributors", content_rating: "mixed",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {
@@ -118,13 +118,17 @@ fn cover(node: &Node) -> Result<Value> {
 
 fn listing(input: &Value, search: bool) -> Result<Value> {
     let args = &input["args"];
+    let listing_id = args["listingId"].as_str().unwrap_or("popular");
     let default_sort = if search {
         "Best Match"
     } else {
-        match args["listingId"].as_str().unwrap_or("popular") {
+        match listing_id {
             "popular" => "Popularity",
             "latest" => "Latest Updates",
             "recent" => "Recently Added",
+            "subscribers" => "Subscribers",
+            "alphabet" => "Alphabet",
+            _ if listing_id.starts_with("type:") => "Popularity",
             _ => return Err("invalid_request"),
         }
     };
@@ -144,7 +148,23 @@ fn listing(input: &Value, search: bool) -> Result<Value> {
     {
         let mut pairs = url.query_pairs_mut();
         pairs.append_pair("text", query.trim());
-        filters::append(&args["filters"], default_sort, &mut pairs)?;
+        let mut choices = args["filters"].clone();
+        if let Some(kind) = listing_id.strip_prefix("type:").filter(|_| !search) {
+            if !filters::TYPES.contains(&kind) {
+                return Err("invalid_request");
+            }
+            if !choices.is_null() && !choices.is_object() {
+                return Err("invalid_request");
+            }
+            choices["included_type"] = json!([kind]);
+        }
+        if !search && listing_id == "alphabet" && choices["order"].is_null() {
+            if !choices.is_null() && !choices.is_object() {
+                return Err("invalid_request");
+            }
+            choices["order"] = json!("Ascending");
+        }
+        filters::append(&choices, default_sort, &mut pairs)?;
         pairs
             .append_pair("limit", "32")
             .append_pair("offset", &format!("{offset}"))
@@ -500,19 +520,30 @@ fn run_get_image_request(request: &[u8]) -> u32 {
 }
 fn run_get_listings(request: &[u8]) -> u32 {
     let result = Labels::new(METADATA, request).and_then(|labels| {
-        let listings = [
+        let mut listings = [
             ("popular", "Popular"),
             ("latest", "Latest updates"),
             ("recent", "Recently added"),
+            ("subscribers", "Most subscribed"),
+            ("alphabet", "A–Z"),
         ]
         .into_iter()
         .map(|(id, name)| {
+            let key = match id {
+                "subscribers" => "option.sort.3".into(),
+                "alphabet" => "option.sort.1".into(),
+                _ => format!("listing.{id}"),
+            };
             Ok(
-                json!({"id":id,"name":labels.text(&format!("listing.{id}"),name)?,
-                "supportsPaging":true,"supportsFilters":true}),
+                json!({"id":id,"name":labels.text(&key,name)?,
+                "supportsPaging":true,"supportsFilters":false}),
             )
         })
         .collect::<Result<Vec<_>>>()?;
+        for (index, kind) in filters::TYPES.iter().enumerate() {
+            listings.push(json!({"id":format!("type:{kind}"),"name":labels.text(&format!("option.type.{index}"),kind)?,
+                "supportsPaging":true,"supportsFilters":false}));
+        }
         Ok(json!({"listings":listings}))
     });
     port::write_result("get_listings", result)

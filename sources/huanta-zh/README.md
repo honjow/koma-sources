@@ -42,3 +42,7 @@ SDK普通metadata请求使用其原User-Agent与官网BASE Referer，不修改SD
 ## 源树恢复边界
 
 上述原实现及其带日期的阶段说明保持保留。这次恢复使用当前规范 SDK，不添加素材、标准包注册或新 HTTP/native 验收。原具名运行时证据仍单独绑定其原版本和包。
+
+## v0.1.3 站点依据与浏览入口
+
+[幻塔官网漫画](https://ht.wanmei.com/videostation/cartoon/index.html) 返回两页共 16 篇，首屏可核对奈美西斯、滑板和足球的短篇。列表沿用原漫画栏目，宿主直接取列表，源返回空筛选。

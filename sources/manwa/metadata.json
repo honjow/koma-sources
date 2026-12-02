@@ -1,4 +1,38 @@
 {
+  "presentation": {
+    "version": 1,
+    "defaultLocale": "zh-Hans",
+    "texts": {
+      "description": {
+        "zh-Hans": "喜欢用中文追韩漫的话，可以在这里找耽美和女性向恋爱，也能换口味翻翻百合或日漫短篇。这里既能找篇幅不长的完结故事，也能接着追分季连载。",
+        "zh-Hant": "喜歡用中文追韓漫的話，可以在這裡找耽美和女性向戀愛，也能換口味翻翻百合或日漫短篇。這裡既能找篇幅不長的完結故事，也能接著追分季連載。",
+        "en": "Read Korean BL and romance in Chinese, or try something different with GL and Japanese manga one-shots. Pick up a short, finished story or settle into a series with multiple seasons.",
+        "ja": "中国語で読める韓国コミックを探すなら、BLや百合、女性向け恋愛ものから、日本の読み切り漫画まで。短めの完結作も、シーズンを重ねる連載も楽しめます。",
+        "ko": "BL·GL과 여성향 로맨스부터 일본 단편 만화까지 중국어로 읽을 수 있습니다. 짧게 완결된 이야기를 골라도 좋고, 여러 시즌에 걸친 연재작을 이어 봐도 좋습니다."
+      }
+    }
+  },
+  "localization": {
+    "version": 1,
+    "defaultLocale": "zh-Hans",
+    "messages": {
+      "source.description": {
+        "zh-Hans": "喜欢用中文追韩漫的话，可以在这里找耽美和女性向恋爱，也能换口味翻翻百合或日漫短篇。这里既能找篇幅不长的完结故事，也能接着追分季连载。",
+        "zh-Hant": "喜歡用中文追韓漫的話，可以在這裡找耽美和女性向戀愛，也能換口味翻翻百合或日漫短篇。這裡既能找篇幅不長的完結故事，也能接著追分季連載。",
+        "en": "Read Korean BL and romance in Chinese, or try something different with GL and Japanese manga one-shots. Pick up a short, finished story or settle into a series with multiple seasons.",
+        "ja": "中国語で読める韓国コミックを探すなら、BLや百合、女性向け恋愛ものから、日本の読み切り漫画まで。短めの完結作も、シーズンを重ねる連載も楽しめます。",
+        "ko": "BL·GL과 여성향 로맨스부터 일본 단편 만화까지 중국어로 읽을 수 있습니다. 짧게 완결된 이야기를 골라도 좋고, 여러 시즌에 걸친 연재작을 이어 봐도 좋습니다."
+      }
+    }
+  },
+  "localizedDescriptions": {
+    "zh-Hans": "喜欢用中文追韩漫的话，可以在这里找耽美和女性向恋爱，也能换口味翻翻百合或日漫短篇。这里既能找篇幅不长的完结故事，也能接着追分季连载。",
+    "zh-Hant": "喜歡用中文追韓漫的話，可以在這裡找耽美和女性向戀愛，也能換口味翻翻百合或日漫短篇。這裡既能找篇幅不長的完結故事，也能接著追分季連載。",
+    "en": "Read Korean BL and romance in Chinese, or try something different with GL and Japanese manga one-shots. Pick up a short, finished story or settle into a series with multiple seasons.",
+    "ja": "中国語で読める韓国コミックを探すなら、BLや百合、女性向け恋愛ものから、日本の読み切り漫画まで。短めの完結作も、シーズンを重ねる連載も楽しめます。",
+    "ko": "BL·GL과 여성향 로맨스부터 일본 단편 만화까지 중국어로 읽을 수 있습니다. 짧게 완결된 이야기를 골라도 좋고, 여러 시즌에 걸친 연재작을 이어 봐도 좋습니다."
+  },
+  "version": "0.1.1",
   "homepage": "https://manwa.me",
   "chapterOrder": "newest_first",
   "requiredImageDecodes": ["wasm_image_v1"],

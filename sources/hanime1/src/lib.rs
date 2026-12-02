@@ -35,7 +35,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "Hanime1 成人站的漫画专区。作品页会标注作者或社团，系列可在同一作品下找到关联集数。",
+    description: "Hanime1 的成人漫画区有日文原作和带汉化署名的版本。看到喜欢的画风，可以顺着作品旁的作者或社团名找同一批创作者的其他漫画。",
     content_rating: "nsfw",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {
@@ -362,7 +362,7 @@ fn dispatch(operation: &str, request: &[u8]) -> Result<Value> {
     match operation {
         "get_listings" => Ok(port::listing_list(true, false, false)),
         "get_filters" => Ok(
-            json!({"filters":[port::select("sort","排序","search",SORTS)],"useSearchForFilters":true}),
+            json!({"filters":[port::select("sort","排序","search",SORTS)],"useSearchForFilters":false}),
         ),
         "get_manga_list" => list(request, args, false),
         "search" => list(request, args, true),

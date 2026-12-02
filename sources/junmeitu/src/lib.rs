@@ -22,8 +22,9 @@ const SITE: &str = "https://www.junmeitu.com/";
 const MAX_GALLERY_PARTS: usize = 1000;
 const LANGUAGE: &str = "zh-Hans";
 const METADATA: &[u8] = include_bytes!("../metadata.json");
-const SOURCE_INFO:koma_source_sdk::source::SourceInfo=info("com.junmeitu.koma","俊美图","按模特、写真机构与主题整理的真人写真图库，也收录街拍与男士写真。套图按原站分页合并，含成人内容。");
+const SOURCE_INFO:koma_source_sdk::source::SourceInfo=info("com.junmeitu.koma","俊美图","从街头穿搭抓拍到古风男士写真，再到日系杂志人像、韩系写真和 Cosplay 套图，俊美图让你在影棚造型之外也能看到街头的光线和衣着细节。含成人内容。");
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {
+    filters: false,
     image_request: true,
     ..CAPS
 };
@@ -38,7 +39,6 @@ const CATEGORIES: &[(&str, &str)] = &[
     ("handsome", "Men’s photo sets"),
     ("street", "Street photography"),
 ];
-const SORT: &[(&str, &str)] = &[("index", "Latest"), ("hot", "Popular")];
 koma_source_sdk::koma_source_buffers! {payload:512*1024,http_out:2*1024*1024,body:1024*1024,http_req:4096,scratch:8192,}
 koma_source_sdk::koma_source_helpers!();
 fn safe(s: &str) -> bool {
@@ -236,23 +236,8 @@ fn browse(a: &Value, search: bool, _: &[u8]) -> Result<Value> {
     });
     Ok(port::items(items, next.then_some(page + 1)))
 }
-fn filters(a: &Value, _: &[u8], l: &Labels<'_>) -> Result<Value> {
-    let mut filters = Vec::new();
-    let search = a["listingId"].as_str().is_none_or(str::is_empty);
-    for (id, choices) in [("category", CATEGORIES), ("sort", SORT)] {
-        if id == "sort" && !search {
-            continue;
-        };
-        let options = choices
-            .iter()
-            .map(|(v, t)| Ok(option(v, &l.text(&format!("option.{id}.{v}"), t)?)))
-            .collect::<Result<Vec<_>>>()?;
-        filters.push(json!({"id":id,"type":"select","scope":"search","name":l.text(&format!("filter.{id}"),id)?,"default":if id=="category"{"beauty"}else{"index"},"options":options}));
-    }
-    for id in ["tag", "model", "group"] {
-        filters.push(json!({"id":id,"type":"text","scope":"search","name":l.text(&format!("filter.{id}"),id)?,"description":l.text("filter.hint","Use one site code; leave the keyword empty.")?,"default":""}));
-    }
-    Ok(json!({"useSearchForFilters":false,"filters":filters}))
+fn filters(_: &Value, _: &[u8], _: &Labels<'_>) -> Result<Value> {
+    Ok(json!({"filters":[],"useSearchForFilters":false}))
 }
 fn total(d: &Node, root: &Url) -> Result<usize> {
     let mut max = 1;
@@ -335,8 +320,7 @@ fn get_pages(raw: &str) -> Result<Value> {
         let mut url = part_url(&root, part)?;
         // These hints bind lazy pages to the directory just read. The image
         // resolver strips them before requesting the original HTML route.
-        url.query_pairs_mut()
-            .append_pair("koma_pages", &count_hint)
+        url.query_pairs_mut().append_pair("koma_pages", &count_hint)
             .append_pair("koma_title", &title);
         urls.push(url);
     }
@@ -354,14 +338,9 @@ fn resolve_paged_image(raw: &str, page_id: &str) -> Result<Url> {
         let (count_key, count) = query.next().ok_or("invalid_request")?;
         let (title_key, title) = query.next().ok_or("invalid_request")?;
         let count = count.parse::<usize>().map_err(|_| "invalid_request")?;
-        if count_key != "koma_pages"
-            || title_key != "koma_title"
-            || query.next().is_some()
-            || title.len() != 64
-            || !title.bytes().all(|b| b.is_ascii_hexdigit())
-            || part < 2
-            || part > count
-            || count > MAX_GALLERY_PARTS
+        if count_key != "koma_pages" || title_key != "koma_title" || query.next().is_some()
+            || title.len() != 64 || !title.bytes().all(|b| b.is_ascii_hexdigit())
+            || part < 2 || part > count || count > MAX_GALLERY_PARTS
         {
             return Err("invalid_request");
         }

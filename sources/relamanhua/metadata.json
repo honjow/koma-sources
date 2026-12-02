@@ -1,4 +1,5 @@
 {
+  "version": "0.1.4",
   "homepage": "https://m.2024manga.com",
   "localizedNames": {
     "zh-Hans": "热辣漫画",
@@ -10,9 +11,11 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hant": "熱辣漫畫收錄戀愛、冒險、奇幻、校園等題材。普通瀏覽為免費作品，搜尋亦可能列出付費作品，其鎖定預覽不等於完整正文。",
-        "zh-Hans": "热辣漫画收录恋爱、冒险、奇幻、校园等题材。普通浏览为免费作品，搜索亦可能列出付费作品，其锁定预览不等于完整正文。",
-        "en": "Rela’s romance, fantasy and adventure comics. Browse lists free titles; search may show paid works with locked previews."
+        "zh-Hans": "热辣漫画的中文书库里，除了异世界冒险和校园恋爱，还有丰富的耽美、百合与 TL 作品。",
+        "zh-Hant": "熱辣漫畫的中文書庫裡，除了異世界冒險和校園戀愛，還有豐富的耽美、百合與 TL 作品。",
+        "en": "Rela’s Chinese-language library offers otherworld adventures and school romances alongside a wide selection of BL, yuri and TL comics.",
+        "ja": "熱辣漫畫の中国語の本棚には、異世界冒険や学園ラブストーリーのほか、BL・百合・TL作品も豊富にそろっています。",
+        "ko": "러라 만화의 중국어 서가에는 이세계 모험과 학원 로맨스는 물론, BL·백합·TL 작품도 풍부합니다."
       }
     }
   }

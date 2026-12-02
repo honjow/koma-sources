@@ -8,7 +8,7 @@
 
 | 行为 | 上游及 Koma 路径 |
 | --- | --- |
-| 榜单与搜索 | `getPopularManga`、`getLatestUpdates`、`getSearchMangaList` → `get_manga_list`、`search` → `browse`。固定 `language=en`，搜索、热门、最新的排序分别默认为 0、1、2。标签、完结、更新时间和四项内容尺度都按上游查询参数传递。内容尺度沿英文上游默认为 2，可通过筛选收紧。根据站点的 `div.search-next-page` 决定是否返回下一游标。 |
+| 榜单与搜索 | `get_manga_list → browse` 保留热门和更新，并用站点 `lastupdate=4` 提供完结书目。`search` 保留标签、完结、更新时间、排序及四项内容尺度；默认尺度仍为 2。按 `div.search-next-page` 判断续页。 |
 | 详情与目录 | `getMangaDetails`、`getChapterList` → `get_manga`、`get_chapters` → `detail`、`archive`。保留 `/comicprofile.php?url=…`，按作品的归档分组和网页分页抓取正文条目，反向输出并按原归档顺序计算阅读位置。以末章身份续页。内置归档无条目时尝试同一作品的 `webcomic.ws/archive/comics`。 |
 | 正文 | `getPageList` → `get_pages` → `pages`。统一布局读取与章节 ID 一致的第一个漫画块，只取该块内的原图。自定义布局取 `img#comicimage`。正文与封面由 `get_image_request` 返回公开图像请求。 |
 | 设置 | 上游只有 `showAuthorsNotes`，默认关闭。宿主声明 `text_page_image_v1` 时展示设置，启用后保留原图顺序并追加 `webtoon-author-notes` 文字页。作品正文和作者附言使用原文。 |
@@ -16,3 +16,5 @@
 | Mihon | 英文扩展 `6251704791239468278` 映射到同一作品档案和标准 `/read/…/comics/…` 章节路径。不同版式及作者文字页可能改动分页，因此未声明相同页序。 |
 
 栏目、设置和静态筛选提供简中、繁中、英、日、韩文案。图标出处见 [ASSET_SOURCES.md](ASSET_SOURCES.md)。
+
+本次版本 0.1.1 的简介参考[站点资料](https://comicfury.com/)。宿主按栏目 ID 恢复浏览位置，普通栏目请求不携带筛选；搜索筛选仅用于有关键词的入口。

@@ -1,4 +1,25 @@
 {
+  "presentation": {
+    "version": 1,
+    "defaultLocale": "zh-Hans",
+    "texts": {
+      "description": {
+        "zh-Hans": "兼收中文日漫、轻小说改编、百合同人短篇与韩漫，同一作品还能挑选不同版本来读。",
+        "zh-Hant": "兼收中文日漫、輕小說改編、百合同人短篇與韓漫，同一作品還能挑選不同版本來讀。",
+        "en": "Browse Japanese manga in Chinese, light-novel adaptations, yuri fan one-shots and Korean comics. Where a title has several editions, pick the one you want to read.",
+        "ja": "中国語で読める日本の漫画、ライトノベルの漫画化、百合同人短編、韓国コミックを収録。同じ作品に複数の版があれば、好きな版を選べます。",
+        "ko": "중국어로 읽는 일본 만화, 라이트노벨 원작 만화, 백합 동인 단편과 한국 만화를 만날 수 있습니다. 여러 판본이 있는 작품은 원하는 판본을 골라 읽을 수 있습니다."
+      }
+    }
+  },
+  "localizedDescriptions": {
+    "zh-Hans": "兼收中文日漫、轻小说改编、百合同人短篇与韩漫，同一作品还能挑选不同版本来读。",
+    "zh-Hant": "兼收中文日漫、輕小說改編、百合同人短篇與韓漫，同一作品還能挑選不同版本來讀。",
+    "en": "Browse Japanese manga in Chinese, light-novel adaptations, yuri fan one-shots and Korean comics. Where a title has several editions, pick the one you want to read.",
+    "ja": "中国語で読める日本の漫画、ライトノベルの漫画化、百合同人短編、韓国コミックを収録。同じ作品に複数の版があれば、好きな版を選べます。",
+    "ko": "중국어로 읽는 일본 만화, 라이트노벨 원작 만화, 백합 동인 단편과 한국 만화를 만날 수 있습니다. 여러 판본이 있는 작품은 원하는 판본을 골라 읽을 수 있습니다."
+  },
+  "version": "0.1.9",
   "localizedNames": {
     "zh-Hans": "优酷漫画",
     "zh-Hant": "優酷漫畫",
@@ -32,9 +53,11 @@
     "defaultLocale": "zh-Hans",
     "messages": {
       "source.description": {
-        "zh-Hans": "优酷漫画的中文连载漫画，保留同一作品的不同版本。本源提供原站公开免费章节。",
-        "zh-Hant": "優酷漫畫的中文連載漫畫，保留同一作品的不同版本。本源提供原站公開免費章節。",
-        "en": "Chinese serial comics from Manhuadui (Youku Manga), retaining separate editions and offering the site’s public free chapters."
+        "zh-Hans": "兼收中文日漫、轻小说改编、百合同人短篇与韩漫，同一作品还能挑选不同版本来读。",
+        "zh-Hant": "兼收中文日漫、輕小說改編、百合同人短篇與韓漫，同一作品還能挑選不同版本來讀。",
+        "en": "Browse Japanese manga in Chinese, light-novel adaptations, yuri fan one-shots and Korean comics. Where a title has several editions, pick the one you want to read.",
+        "ja": "中国語で読める日本の漫画、ライトノベルの漫画化、百合同人短編、韓国コミックを収録。同じ作品に複数の版があれば、好きな版を選べます。",
+        "ko": "중국어로 읽는 일본 만화, 라이트노벨 원작 만화, 백합 동인 단편과 한국 만화를 만날 수 있습니다. 여러 판본이 있는 작품은 원하는 판본을 골라 읽을 수 있습니다."
       }
     }
   }

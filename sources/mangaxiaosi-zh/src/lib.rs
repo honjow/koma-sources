@@ -18,7 +18,7 @@ fn request_origin(r: &[u8]) -> &'static [u8] {
         _ => WEB,
     }
 }
-const SOURCE_INFO:SourceInfo=SourceInfo{id:"com.mangaxiaosi.zh.koma",name:"Manga Xiao Si",version:"0.1.11",api_version:"0.2",language:"zh",author:"Koma",description:"漫小肆的成人韩漫与都市漫画，按作品分话连载，并按题材、地区及进度分类。",content_rating:"nsfw"};
+const SOURCE_INFO:SourceInfo=SourceInfo{id:"com.mangaxiaosi.zh.koma",name:"Manga Xiao Si",version:env!("CARGO_PKG_VERSION"),api_version:"0.2",language:"zh",author:"Koma",description:"漫小肆偏爱发生在现代都市里的成人韩漫，从居酒屋打工到公司办公室，熟悉的场景常是故事的起点。作品卡上有剧情梗概，挑新连载时就能先看看故事怎么开场。",content_rating:"nsfw"};
 #[allow(dead_code)]
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {
     search: true,
@@ -1079,9 +1079,9 @@ fn run_get_image_request(r: &[u8]) -> u32 {
 }
 fn run_get_listings(r: &[u8]) -> u32 {
     let s = if listing_scope_supported(r) {
-        r#"{"listings":[{"id":"listing:popular","name":"人气榜","kind":"popular","supportsPaging":false},{"id":"listing:latest","name":"最近更新","kind":"latest","supportsPaging":true,"supportsFilters":false}]}"#
+        r#"{"listings":[{"id":"listing:popular","name":"人气榜","kind":"popular","supportsPaging":false,"supportsFilters":false},{"id":"listing:latest","name":"最近更新","kind":"latest","supportsPaging":true,"supportsFilters":false}]}"#
     } else {
-        r#"{"listings":[{"id":"listing:popular","name":"人气榜","kind":"popular","supportsPaging":false}]}"#
+        r#"{"listings":[{"id":"listing:popular","name":"人气榜","kind":"popular","supportsPaging":false,"supportsFilters":false}]}"#
     }.as_bytes();
     payload_buf()[..s.len()].copy_from_slice(s);
     write_success_payload("get_listings", s.len())
@@ -1094,9 +1094,11 @@ fn run_get_settings(_: &[u8]) -> u32 {
     payload_buf()[..data.len()].copy_from_slice(data);
     write_success_payload("get_settings",data.len())
 }
-fn run_get_filters(r: &[u8]) -> u32 {
-    let data=if filter_feature(r) {r###"{"filters":[{"id":"notice","type":"header","name":"注意：搜索时不支持分类过滤","scope":"browse"},{"id":"tag","name":"题材","type":"select","scope":"browse","options":[{"label":"全部","value":"全部"},{"label":"青春","value":"青春"},{"label":"性感","value":"性感"},{"label":"长腿","value":"长腿"},{"label":"多人","value":"多人"},{"label":"御姐","value":"御姐"},{"label":"巨乳","value":"巨乳"},{"label":"新婚","value":"新婚"},{"label":"媳妇","value":"媳妇"},{"label":"暧昧","value":"暧昧"},{"label":"清纯","value":"清纯"},{"label":"调教","value":"调教"},{"label":"少妇","value":"少妇"},{"label":"风骚","value":"风骚"},{"label":"同居","value":"同居"},{"label":"淫乱","value":"淫乱"},{"label":"好友","value":"好友"},{"label":"女神","value":"女神"},{"label":"诱惑","value":"诱惑"},{"label":"偷情","value":"偷情"},{"label":"出轨","value":"出轨"},{"label":"正妹","value":"正妹"},{"label":"家教","value":"家教"}]},{"id":"area","name":"地区","type":"select","scope":"browse","options":[{"label":"全部","value":"-1"},{"label":"韩国","value":"1"},{"label":"日本","value":"2"},{"label":"台湾","value":"3"}]},{"id":"status","name":"进度","type":"select","scope":"browse","options":[{"label":"全部","value":"-1"},{"label":"连载","value":"0"},{"label":"完结","value":"1"}]}]}"###.as_bytes()} else {b"{\"filters\":[]}"};
-    payload_buf()[..data.len()].copy_from_slice(data);write_success_payload("get_filters",data.len())
+fn run_get_filters(_: &[u8]) -> u32 {
+    // The keyword endpoint does not accept the directory parameters.
+    let data = br#"{"filters":[],"useSearchForFilters":false}"#;
+    payload_buf()[..data.len()].copy_from_slice(data);
+    write_success_payload("get_filters", data.len())
 }
 // Source-local ABI gate; SDK remains byte-identical. Check before helper forms a slice.
 fn checked_request(ptr: u32, len: u32) -> Option<&'static [u8]> {

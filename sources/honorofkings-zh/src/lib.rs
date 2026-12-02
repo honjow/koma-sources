@@ -5,11 +5,11 @@ use koma_source_sdk::{build_get_request, decode_json_body_into, host};
 const SOURCE_INFO: SourceInfo = SourceInfo {
     id: "com.tencent.honorofkings.zh.koma",
     name: "王者荣耀世界观漫画",
-    version: "0.1.2",
+    version: env!("CARGO_PKG_VERSION"),
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "王者荣耀官网世界观体验站公开中文漫画，保留原作品作者。",
+    description: "在《王者荣耀》世界观体验站读英雄的前史与羁绊。跟李信走上长城，随镜踏进玄雍的军营，也能从英雄短篇接着读到多话连载。",
     content_rating: "unknown",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {
@@ -928,7 +928,7 @@ fn run_get_manga_list(req: &[u8]) -> u32 {
     result("get_manga_list", list(req, false))
 }
 fn run_get_listings(_: &[u8]) -> u32 {
-    let v="{\"listings\":[{\"id\":\"listing:all\",\"name\":\"全部漫画\"},{\"id\":\"listing:dp\",\"name\":\"短篇漫画\"},{\"id\":\"listing:lz\",\"name\":\"连载漫画\"}]}".as_bytes();
+    let v="{\"listings\":[{\"id\":\"listing:all\",\"name\":\"全部漫画\",\"supportsFilters\":false},{\"id\":\"listing:dp\",\"name\":\"短篇漫画\",\"supportsFilters\":false},{\"id\":\"listing:lz\",\"name\":\"连载漫画\",\"supportsFilters\":false}]}".as_bytes();
     payload_buf()[..v.len()].copy_from_slice(v);
     write_success_payload("get_listings", v.len())
 }
@@ -936,7 +936,9 @@ fn run_get_home(_: &[u8]) -> u32 {
     write_error("get_home", "not_implemented", "")
 }
 fn run_get_filters(_: &[u8]) -> u32 {
-    write_error("get_filters", "not_implemented", "")
+    let payload = br#"{"filters":[],"useSearchForFilters":false}"#;
+    payload_buf()[..payload.len()].copy_from_slice(payload);
+    write_success_payload("get_filters", payload.len())
 }
 fn run_get_settings(_: &[u8]) -> u32 {
     write_error("get_settings", "not_implemented", "")

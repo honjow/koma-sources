@@ -1,3 +1,37 @@
 {
+  "presentation": {
+    "version": 1,
+    "defaultLocale": "zh-Hans",
+    "texts": {
+      "description": {
+        "zh-Hans": "奈美西斯的小插曲、踢足球和玩滑板闹出的笑话，都画在《幻塔》官网的短篇漫画里。想看看艾达星轻松的一面，随手点开一篇就是一个完整的小故事。",
+        "zh-Hant": "奈美西斯的小插曲、踢足球和玩滑板鬧出的笑話，都畫在《幻塔》官網的短篇漫畫裡。想看看艾達星輕鬆的一面，隨手點開一篇就是一個完整的小故事。",
+        "en": "The official Tower of Fantasy shorts show a playful side of planet Aida, from Nemesis to friends getting into scrapes with soccer balls and skateboards. Each comic tells a story of its own.",
+        "ja": "ネメシスの小話からサッカーやスケボーの珍騒動まで。『幻塔』公式の読み切り漫画で、惑星アイダの気軽な日常を一話ずつ楽しめます。",
+        "ko": "네메시스의 소소한 이야기부터 축구와 스케이트보드 소동까지, 《타워 오브 판타지》 공식 단편 만화로 아이다의 유쾌한 일상을 한 편씩 만나 보세요."
+      }
+    }
+  },
+  "localization": {
+    "version": 1,
+    "defaultLocale": "zh-Hans",
+    "messages": {
+      "source.description": {
+        "zh-Hans": "奈美西斯的小插曲、踢足球和玩滑板闹出的笑话，都画在《幻塔》官网的短篇漫画里。想看看艾达星轻松的一面，随手点开一篇就是一个完整的小故事。",
+        "zh-Hant": "奈美西斯的小插曲、踢足球和玩滑板鬧出的笑話，都畫在《幻塔》官網的短篇漫畫裡。想看看艾達星輕鬆的一面，隨手點開一篇就是一個完整的小故事。",
+        "en": "The official Tower of Fantasy shorts show a playful side of planet Aida, from Nemesis to friends getting into scrapes with soccer balls and skateboards. Each comic tells a story of its own.",
+        "ja": "ネメシスの小話からサッカーやスケボーの珍騒動まで。『幻塔』公式の読み切り漫画で、惑星アイダの気軽な日常を一話ずつ楽しめます。",
+        "ko": "네메시스의 소소한 이야기부터 축구와 스케이트보드 소동까지, 《타워 오브 판타지》 공식 단편 만화로 아이다의 유쾌한 일상을 한 편씩 만나 보세요."
+      }
+    }
+  },
+  "localizedDescriptions": {
+    "zh-Hans": "奈美西斯的小插曲、踢足球和玩滑板闹出的笑话，都画在《幻塔》官网的短篇漫画里。想看看艾达星轻松的一面，随手点开一篇就是一个完整的小故事。",
+    "zh-Hant": "奈美西斯的小插曲、踢足球和玩滑板鬧出的笑話，都畫在《幻塔》官網的短篇漫畫裡。想看看艾達星輕鬆的一面，隨手點開一篇就是一個完整的小故事。",
+    "en": "The official Tower of Fantasy shorts show a playful side of planet Aida, from Nemesis to friends getting into scrapes with soccer balls and skateboards. Each comic tells a story of its own.",
+    "ja": "ネメシスの小話からサッカーやスケボーの珍騒動まで。『幻塔』公式の読み切り漫画で、惑星アイダの気軽な日常を一話ずつ楽しめます。",
+    "ko": "네메시스의 소소한 이야기부터 축구와 스케이트보드 소동까지, 《타워 오브 판타지》 공식 단편 만화로 아이다의 유쾌한 일상을 한 편씩 만나 보세요."
+  },
+  "version": "0.1.3",
   "homepage": "https://ht.wanmei.com/videostation/cartoon/index.html"
 }

@@ -2,7 +2,9 @@
 
 ## 书源简介
 
-漫画160的国漫与日漫连载，包含《斗破苍穹》《海贼王》等作品。
+漫画160 兼收国产网文改编长篇与日本少年漫画，想在热血修真和王道日漫之间换着追都很顺手。
+
+简介资料见[原站](https://www.mh160mh.com/)。
 
 公开合同参考：Keiyoushi extensions-source `src/zh/mh160/.../Mh160.kt`，修订 `10f06eb833af5990bc5470c84c5e93edc159ad4e`，Apache-2.0：https://github.com/keiyoushi/extensions-source/blob/10f06eb833af5990bc5470c84c5e93edc159ad4e/LICENSE 。保留上游归因。适配器代码使用 Koma 源 SDK 和源助手模式。
 
@@ -57,3 +59,7 @@ Root 亲看同站官方 280×95 原件及小槽浅深对照后接受原像素完
 ## 0.1.2 用户批准的图标派生
 
 用户在 2026-10-22 从 source-icons-four-proposals.png 明确批准了这个资源处理。使用批准的 114×96 RGBA 原红字形排成「漫画」在「160」上方；它是两行派生，不是官方原横向布局。完整 280×95 原件保留为 official-header-logo-original.png 不覆盖；原 190×51 主字标保留为 official-primary-wordmark-original.png。这个显式选择取代先前的不重排保留；不引入字体替换或字形重绘。不添加额外背景底板、阴影或外部遮罩。App 30vp/R7 和源顺序保持不变。只把源资源交付版本对齐到 0.1.2；提供方请求、身份、章节/页、本地化元数据和其他业务行为不变。离线/锁定单源构建和实际 WASM info 0.1.2 通过；21301B 标准包恰好是 manifest.json/source.wasm/icon.png，完整注册评级/minAppVersion/本地化元数据和批准的候选字节。图标校验和 diff 检查无哈希通过；dist/index 不变。Root 完成普通 237 选择器 0.1.1→0.1.2 更新并审查完整浅色主题管理/Browse 图像：批准的身份完整清晰。证据：Koma `.hvigor/outputs/user-flow-audit/device237__VDE-AL00/unfolded/portrait-1320x2120/category-membership/three-icons-package237-001/{manager-mh160012,browse-mh160012}.png`。这只验收这两个浅色主题图标消费者；不确立深色主题渲染或源内容。最终 registry 读回：59→60 项，只有 H-Comic 新增；原相对顺序和所有无关项保持不变。Manhuashe/MH160 变化限于其预期包引用和版本。原系统主题/Browse 组和 10000ms/AWAKE/window208 恢复，只移除三个上传安装器文件并核不存在，租约释放。回执：`three-icons-final-restored237-001` 和 `three-icons-package237-001/browse-original-restored.png`。
+
+## 当前栏目与搜索筛选
+
+原分类选择器已迁到顶层栏目。宿主通过 `args.listingId` 选择分类，`list` 沿用固定 Keiyoushi 参考的移动站分类路径和单页合同。`全部分类` 保持原默认选项的人气榜回退；关键词搜索沿用桌面站原接口。

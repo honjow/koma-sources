@@ -58,7 +58,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "熱辣漫畫收錄戀愛、冒險、奇幻、校園等題材。普通瀏覽為免費作品，搜尋亦可能列出付費作品，其鎖定預覽不等於完整正文。",
+    description: "熱辣漫畫的中文書庫裡，除了異世界冒險和校園戀愛，還有豐富的耽美、百合與 TL 作品。",
     content_rating: "nsfw",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {
@@ -215,6 +215,22 @@ fn work_from_url(url: &Url) -> Result<&str> {
     Ok(slug)
 }
 
+fn listings() -> Value {
+    let mut output = port::listing_list(true, true, false);
+    if let Some(listings) = output["listings"].as_array_mut() {
+        for (kind, choices) in [("theme", &THEME[1..])] {
+            for (id, name) in choices {
+                if matches!(*id, "qingxiaoshuo" | "qita") {
+                    continue;
+                }
+                listings.push(json!({"id":format!("{kind}:{id}"),"name":name,
+                    "supportsPaging":true,"supportsFilters":false}));
+            }
+        }
+    }
+    output
+}
+
 fn list(request: &[u8], args: &Value, search: bool) -> Result<Value> {
     const PAGE_SIZE: usize = 30;
     let page = request_page_number(request);
@@ -245,9 +261,17 @@ fn list(request: &[u8], args: &Value, search: bool) -> Result<Value> {
             ],
         )?
     } else {
-        let theme = port::filter(args, "theme", THEME)?;
-        let ordering = port::filter(args, "ordering", ORDER)?;
         let listing = args["listingId"].as_str().unwrap_or("popular");
+        let theme = if let Some(id) = listing.strip_prefix("theme:").filter(|_| !search) {
+            THEME[1..]
+                .iter()
+                .find(|(value, _)| *value == id)
+                .map(|entry| entry.0)
+                .ok_or("invalid_request")?
+        } else {
+            port::filter(args, "theme", THEME)?
+        };
+        let ordering = port::filter(args, "ordering", ORDER)?;
         let ordering = if !ordering.is_empty() {
             ordering
         } else if search || listing == "latest" {
@@ -387,11 +411,8 @@ fn dispatch(operation: &str, request: &[u8]) -> Result<Value> {
     let input = port::input(request)?;
     let args = &input["args"];
     match operation {
-        "get_listings" => Ok(port::listing_list(true, true, true)),
-        "get_filters" => Ok(json!({"filters":[
-            port::select("ordering","排序","browse",ORDER),
-            port::select("theme","題材","browse",THEME),
-        ]})),
+        "get_listings" => Ok(listings()),
+        "get_filters" => Ok(json!({"filters":[],"useSearchForFilters":false})),
         "search" => list(request, args, true),
         "get_manga_list" => list(request, args, false),
         "get_manga" => Ok(json!({"manga":manga(&detail(id(&args["mangaId"])?)?["comic"],true)?})),

@@ -29,7 +29,8 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "极速漫画的原创与日本漫画，包含热血冒险、奇幻、恋爱及校园等题材；原站锁定或下架章节依其状态保留。",
+    description:
+        "極速漫畫兼收日本長篇漫畫與經典香港武俠漫畫，從戰國歷史讀到港式功夫江湖，想換口味很方便。",
     content_rating: "nsfw",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

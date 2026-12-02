@@ -91,26 +91,6 @@ fn listings(r: &[u8]) -> Result<Value> {
     }))
 }
 
-fn filters(r: &[u8]) -> Result<Value> {
-    let labels = EVENTS
-        .iter()
-        .map(|(id, key)| label(r, key).map(|l| (*id, l)))
-        .collect::<Result<Vec<_>>>()?;
-    let options: Vec<_> = labels
-        .iter()
-        .map(|(id, name)| (*id, name.as_str()))
-        .collect();
-    Ok(search_filters(
-        r,
-        alloc::vec![port_support::select(
-            "event",
-            &label(r, "filter.event")?,
-            "search",
-            &options,
-        )],
-    ))
-}
-
 fn display(id: &str, title: &str, cover: &str, description: &str) -> Result<Value> {
     let image = picture(cover).ok();
     let mut m = item(id, title, image.as_ref().map_or("", Url::as_str));

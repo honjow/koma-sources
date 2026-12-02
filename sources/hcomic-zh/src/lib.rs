@@ -10,11 +10,12 @@ const MAX: usize = 1048576;
 const SOURCE_INFO: SourceInfo = SourceInfo {
     id: "com.hcomic.zh.koma",
     name: "H-Comic",
-    version: "0.1.5",
+    version: env!("CARGO_PKG_VERSION"),
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "中文成人漫画图集，包含全彩作品；可按标签挑选，或浏览随机目录。",
+    description:
+        "H-Comic 的招牌是中文全彩成人漫画。翻开就是一整册图文，适合想在一次阅读里看完一个故事的人。",
     content_rating: "nsfw",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {
@@ -907,7 +908,8 @@ fn listing(r: &[u8], search: bool) -> Result<usize, E> {
     if search && (query.is_empty() || query.iter().any(|c| *c < 32)) {
         return Err("query invalid");
     };
-    // Keep the published cursor unchanged when no filters are selected. Filtered
+    // The search endpoint accepts keyword, tag and sort together. Keep the
+    // published cursor unchanged when no filters are selected. Filtered
     // cursors also bind their selection, so a later edit cannot reuse an old page.
     let filters = match if random_listing { None } else { member(a, b"filters")? } {
         None | Some(b"null") => b"{}".as_slice(),
@@ -1126,9 +1128,9 @@ fn run_get_image_request(r: &[u8]) -> u32 {
 }
 fn run_get_listings(r: &[u8]) -> u32 {
     let data = if listing_scope_supported(r) {
-        r#"{"listings":[{"id":"listing:latest","name":"最新","kind":"latest","supportsPaging":true},{"id":"listing:random","name":"隨機","supportsPaging":true,"supportsFilters":false}]}"#
+        r#"{"listings":[{"id":"listing:latest","name":"最新","kind":"latest","supportsPaging":true,"supportsFilters":false},{"id":"listing:random","name":"隨機","supportsPaging":true,"supportsFilters":false}]}"#
     } else {
-        r#"{"listings":[{"id":"listing:latest","name":"最新","kind":"latest","supportsPaging":true}]}"#
+        r#"{"listings":[{"id":"listing:latest","name":"最新","kind":"latest","supportsPaging":true,"supportsFilters":false}]}"#
     }.as_bytes();
     payload_buf()[..data.len()].copy_from_slice(data);
     write_success_payload("get_listings", data.len())
@@ -1137,7 +1139,7 @@ fn run_get_home(_: &[u8]) -> u32 {
     write_error("get_home", "not_supported", "not supported")
 }
 fn run_get_filters(_: &[u8]) -> u32 {
-    let data = r#"{"filters":[{"id":"sort","name":"排序","type":"select","options":[{"value":"latest","label":"最近更新"},{"value":"random","label":"隨機排序"}]},{"id":"tags","name":"人氣標籤","type":"multiselect","options":[{"value":"full color","label":"全彩"},{"value":"big breasts","label":"巨乳"},{"value":"stockings","label":"黑絲 / 白襪"},{"value":"netorare","label":"NTR"},{"value":"footjob","label":"足交 / 腳交"},{"value":"schoolgirl uniform","label":"女學生"},{"value":"glasses","label":"眼鏡控"},{"value":"blowjob","label":"口交"},{"value":"shotacon","label":"正太控"},{"value":"incest","label":"亂倫"},{"value":"milf","label":"熟女 / 人妻"},{"value":"yaoi","label":"同志 BL"},{"value":"dark skin","label":"黑肉"},{"value":"swimsuit","label":"泳裝"},{"value":"masturbation","label":"手淫"},{"value":"muscle","label":"肌肉"},{"value":"sister","label":"姐姐 / 妹妹"},{"value":"bondage","label":"捆綁"},{"value":"femdom","label":"調教"},{"value":"mind control","label":"催眠"},{"value":"exhibitionism","label":"露出"},{"value":"group","label":"群交"},{"value":"anal","label":"肛交"},{"value":"bestiality","label":"獸交"}]}]}"#.as_bytes();
+    let data = r#"{"filters":[{"id":"sort","name":"排序","type":"select","options":[{"value":"latest","label":"最近更新"},{"value":"random","label":"隨機排序"}],"scope":"search"},{"id":"tags","name":"人氣標籤","type":"multiselect","options":[{"value":"full color","label":"全彩"},{"value":"big breasts","label":"巨乳"},{"value":"stockings","label":"黑絲 / 白襪"},{"value":"netorare","label":"NTR"},{"value":"footjob","label":"足交 / 腳交"},{"value":"schoolgirl uniform","label":"女學生"},{"value":"glasses","label":"眼鏡控"},{"value":"blowjob","label":"口交"},{"value":"shotacon","label":"正太控"},{"value":"incest","label":"亂倫"},{"value":"milf","label":"熟女 / 人妻"},{"value":"yaoi","label":"同志 BL"},{"value":"dark skin","label":"黑肉"},{"value":"swimsuit","label":"泳裝"},{"value":"masturbation","label":"手淫"},{"value":"muscle","label":"肌肉"},{"value":"sister","label":"姐姐 / 妹妹"},{"value":"bondage","label":"捆綁"},{"value":"femdom","label":"調教"},{"value":"mind control","label":"催眠"},{"value":"exhibitionism","label":"露出"},{"value":"group","label":"群交"},{"value":"anal","label":"肛交"},{"value":"bestiality","label":"獸交"}],"scope":"search"}],"useSearchForFilters":false}"#.as_bytes();
     payload_buf()[..data.len()].copy_from_slice(data);
     write_success_payload("get_filters", data.len())
 }
@@ -1164,7 +1166,7 @@ pub extern "C" fn koma_source_init(ptr: u32, len: u32) -> i32 {
 }
 #[no_mangle]
 pub extern "C" fn koma_source_info() -> u32 {
-    let data=r#"{"sourceInfo":{"id":"com.hcomic.zh.koma","name":"H-Comic","version":"0.1.5","apiVersion":"0.2","language":"zh","author":"Koma","description":"中文成人漫画图集，包含全彩作品；可按标签挑选，或浏览随机目录。","contentRating":"nsfw","localizedNames":{"zh-Hans":"H-Comic","zh-Hant":"H-Comic","en":"H-Comic"}},"capabilities":{"search":true,"mangaDetail":true,"chapters":true,"pages":true,"listings":true,"mangaList":true,"imageRequest":true,"home":false,"filters":true,"settings":false,"future":{"login":false,"auth":false,"process_page_image":false,"page_description":false,"base_url":false,"deeplink":false,"migration":false}}}"#.as_bytes();
+    let data=r#"{"sourceInfo":{"id":"com.hcomic.zh.koma","name":"H-Comic","version":"0.1.6","apiVersion":"0.2","language":"zh","author":"Koma","description":"H-Comic 的招牌是中文全彩成人漫画。翻开就是一整册图文，适合想在一次阅读里看完一个故事的人。","contentRating":"nsfw","localizedNames":{"zh-Hans":"H-Comic","zh-Hant":"H-Comic","en":"H-Comic"}},"capabilities":{"search":true,"mangaDetail":true,"chapters":true,"pages":true,"listings":true,"mangaList":true,"imageRequest":true,"home":false,"filters":true,"settings":false,"future":{"login":false,"auth":false,"process_page_image":false,"page_description":false,"base_url":false,"deeplink":false,"migration":false}}}"#.as_bytes();
     response_buffer().write_success_parts("source_info", &[data])
 }
 macro_rules! export_op {

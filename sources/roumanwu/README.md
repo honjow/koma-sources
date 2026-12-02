@@ -1,10 +1,12 @@
 # 肉漫屋
 
-## 0.1.1 簡介與多語言顯示
+## 簡介與多語言顯示
 
-肉漫屋收錄韓國漫畫，包含劇情、現代奇幻等分類，兼有連載與完結作品。
+肉漫屋的中文韓漫以成人向為主，除了都會關係劇，也能看到現代奇幻和宮廷故事。有些新上架的作品已經累積幾十話，遇上喜歡的可以一口氣看下去。
 
-零參 `source_info` 固定使用以上基準簡介；`metadata.localization` 僅新增 `source.description` 的繁中、簡中與英文文案，供支援的宿主顯示。
+简介资料见[原站](https://rouman5.com/books/new)。 题材另见[全部漫画](https://rouman5.com/books?continued=undefined&page=15)。
+
+零參 `source_info` 固定使用以上基準簡介；`metadata.localization` 僅新增 `source.description` 的繁中、簡中、英文、日文與韓文文案，供支援的宿主顯示。
 
 Koma `com.roumanwu.koma`，Mihon 来源 `3647420805839021718`。行为移植自 [Keiyoushi 固定版本](https://github.com/keiyoushi/extensions-source/tree/8947c372cd87f546a0b80cb0e4b0a5a8add5ef88/src/zh/roumanwu) 与其 [Apache-2.0 许可](https://github.com/keiyoushi/extensions-source/blob/8947c372cd87f546a0b80cb0e4b0a5a8add5ef88/LICENSE)。
 
@@ -18,3 +20,7 @@ Koma `com.roumanwu.koma`，Mihon 来源 `3647420805839021718`。行为移植自 
 本机默认域连接被拒。配置官网公告的 `https://roum29.xyz` 后，开发宿主跑通最新、热门分页、状态过滤、搜索、详情、18 章目录、38 页页表。首张真实 `sr:1` 图为 720×3600，5 块还原的 RGBA 与独立参考逐字一致。同章另有普通图描述透传。旧 Next.js 的 Pages Router、拆分 Flight 及引用 URL 已用受控回放验证，暂无现站样本。源登记最低 Koma 版本 1.5.5。图标依据见 [ASSET_SOURCES.md](ASSET_SOURCES.md)。
 
 默认站原生响应偶尔在正文页表之前结束。只在默认域收到不完整的 TanStack 阅读文档时，按完全相同的章节路径请求官网公告备用域 `roum29.xyz`，核备站文档的 canonical 后解析。备站的 `/books/` 使用宿主已支持的 HTTP 配置，其余正文错误、显式选择的其他域、作品及章节身份沿用原逻辑。
+
+## 当前栏目与搜索筛选
+
+当前两个栏目关闭筛选。`continued` 仅适用于 `/books`，关键词走 `/search`，因此 `get_filters` 返回空列表。既有显式状态请求仍按原目录参数处理。

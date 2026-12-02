@@ -1,4 +1,26 @@
 {
+  "version": "0.1.11",
+  "supportsFilters": false,
+  "localizedDescriptions": {
+    "zh-Hans": "在 NamiComi，用简体中文发现漫画创作者自己发表的故事。有些作品也发了其他语言版，读完简中版还能对照自己熟悉的另一种语言。",
+    "zh-Hant": "在 NamiComi，用簡體中文發現漫畫創作者自己發表的故事。有些作品也發表了其他語言版本，讀完簡中版還能對照自己熟悉的另一種語言。",
+    "en": "Discover comics published by their creators on NamiComi in Simplified Chinese. Some artists publish the same story in several languages, so you can also read it in another language you know.",
+    "ja": "NamiComiで、作家自身が発表する漫画を簡体字中国語で楽しめます。多言語で公開している作品なら、なじみのある別の言語版と読み比べることもできます。",
+    "ko": "NamiComi에서 창작자가 직접 올린 만화를 간체 중국어로 만나 보세요. 여러 언어로 공개된 작품은 익숙한 다른 언어판과 함께 읽을 수도 있습니다."
+  },
+  "presentation": {
+    "version": 1,
+    "defaultLocale": "zh-Hant",
+    "texts": {
+      "description": {
+        "zh-Hans": "在 NamiComi，用简体中文发现漫画创作者自己发表的故事。有些作品也发了其他语言版，读完简中版还能对照自己熟悉的另一种语言。",
+        "zh-Hant": "在 NamiComi，用簡體中文發現漫畫創作者自己發表的故事。有些作品也發表了其他語言版本，讀完簡中版還能對照自己熟悉的另一種語言。",
+        "en": "Discover comics published by their creators on NamiComi in Simplified Chinese. Some artists publish the same story in several languages, so you can also read it in another language you know.",
+        "ja": "NamiComiで、作家自身が発表する漫画を簡体字中国語で楽しめます。多言語で公開している作品なら、なじみのある別の言語版と読み比べることもできます。",
+        "ko": "NamiComi에서 창작자가 직접 올린 만화를 간체 중국어로 만나 보세요. 여러 언어로 공개된 작품은 익숙한 다른 언어판과 함께 읽을 수도 있습니다."
+      }
+    }
+  },
   "identity": {
     "mihon": {
       "sourceIds": [
@@ -27,9 +49,11 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hant": "NamiComi 是漫畫創作者發表作品的平台，此入口收錄簡體中文章節。正文限匿名開放內容，顯示鎖定章節不代表已取得付費權限。",
-        "zh-Hans": "NamiComi 是漫画创作者发表作品的平台，此入口收录简体中文章节。正文限匿名开放内容，显示锁定章节不代表已取得付费权限。",
-        "en": "NamiComi creators’ Simplified Chinese comics. Public chapters only; visible locked entries do not grant paid access."
+        "zh-Hans": "在 NamiComi，用简体中文发现漫画创作者自己发表的故事。有些作品也发了其他语言版，读完简中版还能对照自己熟悉的另一种语言。",
+        "zh-Hant": "在 NamiComi，用簡體中文發現漫畫創作者自己發表的故事。有些作品也發表了其他語言版本，讀完簡中版還能對照自己熟悉的另一種語言。",
+        "en": "Discover comics published by their creators on NamiComi in Simplified Chinese. Some artists publish the same story in several languages, so you can also read it in another language you know.",
+        "ja": "NamiComiで、作家自身が発表する漫画を簡体字中国語で楽しめます。多言語で公開している作品なら、なじみのある別の言語版と読み比べることもできます。",
+        "ko": "NamiComi에서 창작자가 직접 올린 만화를 간체 중국어로 만나 보세요. 여러 언어로 공개된 작품은 익숙한 다른 언어판과 함께 읽을 수도 있습니다."
       }
     }
   }

@@ -3,11 +3,45 @@ extern crate alloc;
 
 use koma_source_sdk::source::{SourceCapabilities, SourceInfo};
 
-const SITE: mmlook::Site = mmlook::Site {
+const SITE: Site = Site(mmlook::Site {
     desktop: "http://www.rumanhua2.com",
     mobile: "http://m.rumanhua2.com",
     legacy_work_id: true,
-};
+});
+
+struct Site(mmlook::Site);
+
+impl core::ops::Deref for Site {
+    type Target = mmlook::Site;
+
+    fn deref(&self) -> &Self::Target {
+        &self.0
+    }
+}
+
+impl Site {
+    fn dispatch(&self, operation: &str, request: &[u8]) -> port_support::Result<serde_json::Value> {
+        match operation {
+            // The shared MMLook keyword route ignores directory filters.
+            "get_listings" => {
+                port_support::input(request)?;
+                Ok(port_support::listing_list(false, false, false))
+            }
+            "get_filters" => {
+                port_support::input(request)?;
+                Ok(serde_json::json!({"filters":[],"useSearchForFilters":false}))
+            }
+            _ => self.0.dispatch(operation, request),
+        }
+    }
+
+    fn chapters(
+        &self,
+        request: &[u8],
+    ) -> koma_source_sdk::chapters::ChapterResult<'static, &'static str> {
+        self.0.chapters(request)
+    }
+}
 
 const SOURCE_INFO: SourceInfo = SourceInfo {
     id: "com.rumanhua.koma",
@@ -16,7 +50,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "如漫畫收錄都市、玄幻、冒險、戀愛、穿越與古風等題材，兼有連載及完結漫畫。",
+    description: "如漫畫的中文書庫兼顧玄幻長篇連載和輕鬆有想像力的短篇。追完一部長篇，也能隨手翻幾話短故事換換口味。",
     content_rating: "safe",
 };
 

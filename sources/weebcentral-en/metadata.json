@@ -1,4 +1,5 @@
 {
+  "version": "0.1.1",
   "icon": "icon.png",
   "homepage": "https://weebcentral.com",
   "requestLimits": [
@@ -24,11 +25,11 @@
         "ko": "Weeb Central (영어)"
       },
       "source.description": {
-        "zh-Hans": "汇集英文日漫、韩漫和华语漫画，包括《王者天下》等长篇连载。",
-        "zh-Hant": "匯集英文日漫、韓漫和華語漫畫，包括《王者天下》等長篇連載。",
-        "en": "An English catalogue of manga, manhwa and manhua, including Kingdom and other long-running series.",
-        "ja": "『キングダム』などの長期連載を含む、日本・韓国・中華圏の英語版マンガを掲載しています。",
-        "ko": "《킹덤》 같은 장기 연재작을 포함해 일본·한국·중화권 만화를 영어로 제공합니다."
+        "zh-Hans": "Weeb Central 的英语书库兼收日漫单行本与中韩彩色条漫，看完动画想回头补原作漫画也很顺手。",
+        "zh-Hant": "Weeb Central 的英語書庫兼收日本漫畫單行本與中韓彩色條漫，看完動畫想回頭補原作漫畫也很方便。",
+        "en": "Weeb Central’s English-language library brings together Japanese manga volumes and full-color Chinese and Korean webtoons, making it easy to pick up the original manga after watching the anime.",
+        "ja": "Weeb Centralでは、日本の漫画の単行本と中国・韓国のフルカラー縦読み漫画を英語で楽しめます。アニメを見終えたあとに原作漫画を読みたいときにも便利です。",
+        "ko": "Weeb Central의 영어 서가에는 일본 만화 단행본과 중국·한국의 컬러 웹툰이 함께 있습니다. 애니메이션을 다 본 뒤 원작 만화를 찾아 읽기도 편합니다."
       },
       "listing.popular": {
         "zh-Hans": "热门",

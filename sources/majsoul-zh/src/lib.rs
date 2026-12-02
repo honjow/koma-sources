@@ -9,7 +9,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh-Hant",
     author: "Koma",
-    description: "雀魂官网公开漫画合集，每条官方漫画记录一张原图。",
+    description: "一姬的零食妙招、二阶堂在牌桌上的疑神疑鬼，还有魂天神社的小动物。雀魂官方 150 话四格，把麻将桌内外的小事都画成了笑话。",
     content_rating: "unknown",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {
@@ -871,7 +871,7 @@ fn run_get_image_request(req: &[u8]) -> u32 {
 }
 
 fn run_get_listings(_req: &[u8]) -> u32 {
-    let v = "{\"listings\":[{\"id\":\"listing:official\",\"name\":\"官方漫画合集\"}]}".as_bytes();
+    let v = "{\"listings\":[{\"id\":\"listing:official\",\"name\":\"官方漫画合集\",\"supportsFilters\":false}]}".as_bytes();
     payload_buf()[..v.len()].copy_from_slice(v);
     write_success_payload("get_listings", v.len())
 }
@@ -879,7 +879,9 @@ fn run_get_home(_req: &[u8]) -> u32 {
     write_error("get_home", "not_implemented", "")
 }
 fn run_get_filters(_req: &[u8]) -> u32 {
-    write_error("get_filters", "not_implemented", "")
+    let payload = br#"{"filters":[],"useSearchForFilters":false}"#;
+    payload_buf()[..payload.len()].copy_from_slice(payload);
+    write_success_payload("get_filters", payload.len())
 }
 fn run_get_settings(_req: &[u8]) -> u32 {
     write_error("get_settings", "not_implemented", "")

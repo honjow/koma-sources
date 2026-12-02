@@ -1,13 +1,36 @@
 {
+  "version": "0.1.7",
+  "localizedDescriptions": {
+    "zh-Hans": "菇菇方吉在游戏里等你来采，在官方繁中四格里也有自己的日常。看菇菇们一本正经地闹出小乌龙，几格就能读完一则。",
+    "zh-Hant": "菇菇在遊戲裡等你來採，在官方繁中四格裡也有自己的日常。看菇菇們一本正經地鬧出小烏龍，幾格就能讀完一則。",
+    "en": "The mushrooms from Mushroom Garden have an off-duty life in these official Traditional Chinese four-panel comics. Their little mishaps make for a quick, gentle laugh.",
+    "ja": "栽培ゲームでおなじみのなめこたちの日常を描く、公式4コマの繁体字中国語版。まじめな顔で巻き起こす小さな騒動を、すきま時間に楽しめます。",
+    "ko": "재배 게임 속 버섯들의 일상을 그린 공식 4컷 만화의 번체 중국어판입니다. 진지한 얼굴로 벌이는 작은 소동을 짧게 즐길 수 있습니다."
+  },
+  "presentation": {
+    "version": 1,
+    "defaultLocale": "zh-Hant",
+    "texts": {
+      "description": {
+        "zh-Hans": "菇菇方吉在游戏里等你来采，在官方繁中四格里也有自己的日常。看菇菇们一本正经地闹出小乌龙，几格就能读完一则。",
+        "zh-Hant": "菇菇在遊戲裡等你來採，在官方繁中四格裡也有自己的日常。看菇菇們一本正經地鬧出小烏龍，幾格就能讀完一則。",
+        "en": "The mushrooms from Mushroom Garden have an off-duty life in these official Traditional Chinese four-panel comics. Their little mishaps make for a quick, gentle laugh.",
+        "ja": "栽培ゲームでおなじみのなめこたちの日常を描く、公式4コマの繁体字中国語版。まじめな顔で巻き起こす小さな騒動を、すきま時間に楽しめます。",
+        "ko": "재배 게임 속 버섯들의 일상을 그린 공식 4컷 만화의 번체 중국어판입니다. 진지한 얼굴로 벌이는 작은 소동을 짧게 즐길 수 있습니다."
+      }
+    }
+  },
   "homepage": "https://namepara.com/zh/info/comic/",
   "localization": {
     "version": 1,
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "《菇菇栽培研究室》官网的繁中四格漫画。每篇用一则小故事画菇菇们的日常。",
-        "zh-Hant": "《菇菇栽培研究室》官網的繁中四格漫畫。每篇用一則小故事畫菇菇們的日常。",
-        "en": "The official Traditional Chinese Mushroom Garden four-panel comics follow Nameko and friends through short everyday stories."
+        "zh-Hans": "菇菇方吉在游戏里等你来采，在官方繁中四格里也有自己的日常。看菇菇们一本正经地闹出小乌龙，几格就能读完一则。",
+        "zh-Hant": "菇菇在遊戲裡等你來採，在官方繁中四格裡也有自己的日常。看菇菇們一本正經地鬧出小烏龍，幾格就能讀完一則。",
+        "en": "The mushrooms from Mushroom Garden have an off-duty life in these official Traditional Chinese four-panel comics. Their little mishaps make for a quick, gentle laugh.",
+        "ja": "栽培ゲームでおなじみのなめこたちの日常を描く、公式4コマの繁体字中国語版。まじめな顔で巻き起こす小さな騒動を、すきま時間に楽しめます。",
+        "ko": "재배 게임 속 버섯들의 일상을 그린 공식 4컷 만화의 번체 중국어판입니다. 진지한 얼굴로 벌이는 작은 소동을 짧게 즐길 수 있습니다."
       }
     }
   }

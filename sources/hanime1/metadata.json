@@ -1,4 +1,26 @@
 {
+  "version": "0.1.2",
+  "supportsFilters": false,
+  "localizedDescriptions": {
+    "zh-Hans": "Hanime1 的成人漫画区有日文原作和带汉化署名的版本。看到喜欢的画风，可以顺着作品旁的作者或社团名找同一批创作者的其他漫画。",
+    "zh-Hant": "Hanime1 的成人漫畫區有日文原作和附漢化署名的版本。看到喜歡的畫風，可以順著作品旁的作者或社團名找同一批創作者的其他漫畫。",
+    "en": "Hanime1’s adult comics section has Japanese originals and credited Chinese translations. If you like the art, the artist or circle credit gives you a lead on more of their work.",
+    "ja": "Hanime1の成人向け漫画コーナーでは、日本語の原作や翻訳者名の付いた中国語版が見つかります。絵柄が気に入ったら、作家名やサークル名を手がかりに別の作品も探せます。",
+    "ko": "Hanime1의 성인 만화 코너에는 일본어 원작과 번역자 이름이 표시된 중국어판이 있습니다. 그림체가 마음에 들면 작가나 동인 서클 이름으로 다른 작품도 찾아볼 수 있습니다."
+  },
+  "presentation": {
+    "version": 1,
+    "defaultLocale": "zh-Hans",
+    "texts": {
+      "description": {
+        "zh-Hans": "Hanime1 的成人漫画区有日文原作和带汉化署名的版本。看到喜欢的画风，可以顺着作品旁的作者或社团名找同一批创作者的其他漫画。",
+        "zh-Hant": "Hanime1 的成人漫畫區有日文原作和附漢化署名的版本。看到喜歡的畫風，可以順著作品旁的作者或社團名找同一批創作者的其他漫畫。",
+        "en": "Hanime1’s adult comics section has Japanese originals and credited Chinese translations. If you like the art, the artist or circle credit gives you a lead on more of their work.",
+        "ja": "Hanime1の成人向け漫画コーナーでは、日本語の原作や翻訳者名の付いた中国語版が見つかります。絵柄が気に入ったら、作家名やサークル名を手がかりに別の作品も探せます。",
+        "ko": "Hanime1의 성인 만화 코너에는 일본어 원작과 번역자 이름이 표시된 중국어판이 있습니다. 그림체가 마음에 들면 작가나 동인 서클 이름으로 다른 작품도 찾아볼 수 있습니다."
+      }
+    }
+  },
   "homepage": "https://hanimeone.me/comics",
   "localizedNames": {"zh-Hans":"Hanime1.me","zh-Hant":"Hanime1.me","en":"Hanime1.me"},
   "localization": {
@@ -6,9 +28,11 @@
     "defaultLocale": "zh-Hans",
     "messages": {
       "source.description": {
-        "zh-Hans": "Hanime1 成人站的漫画专区。作品页会标注作者或社团，系列可在同一作品下找到关联集数。",
-        "zh-Hant": "Hanime1 成人網站的漫畫專區。作品頁會標註作者或社團，系列作品會列出相關集數。",
-        "en": "The comics section of Hanime1's adult site lists creators or circles, and groups related instalments for series."
+        "zh-Hans": "Hanime1 的成人漫画区有日文原作和带汉化署名的版本。看到喜欢的画风，可以顺着作品旁的作者或社团名找同一批创作者的其他漫画。",
+        "zh-Hant": "Hanime1 的成人漫畫區有日文原作和附漢化署名的版本。看到喜歡的畫風，可以順著作品旁的作者或社團名找同一批創作者的其他漫畫。",
+        "en": "Hanime1’s adult comics section has Japanese originals and credited Chinese translations. If you like the art, the artist or circle credit gives you a lead on more of their work.",
+        "ja": "Hanime1の成人向け漫画コーナーでは、日本語の原作や翻訳者名の付いた中国語版が見つかります。絵柄が気に入ったら、作家名やサークル名を手がかりに別の作品も探せます。",
+        "ko": "Hanime1의 성인 만화 코너에는 일본어 원작과 번역자 이름이 표시된 중국어판이 있습니다. 그림체가 마음에 들면 작가나 동인 서클 이름으로 다른 작품도 찾아볼 수 있습니다."
       }
     }
   }

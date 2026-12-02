@@ -11,7 +11,7 @@ ID com.comicskingdom.koma；版本0.1.0，API0.2，language=en，safe/nsfw=false
 
 | 上游/站方行为 | Koma操作与源内消费 |
 |---|---|
-| wp-json/wp/v2/ck_feature英文作品，20条分页、search/order过滤 | get_manga_list/search→browse/all：读取公开完整书目，按真实ck_favorite_count排序热门、modified排序最新、title排序标题；本地按20条args.page.cursor分页。上游orderBy=relevance对WP排序存在歧义，本源不把默认date排序假称人气；使用公开收藏计数。 |
+| wp-json/wp/v2/ck_feature英文作品，20条分页、search/order过滤 | `get_manga_list/search → browse` 读取英文书目。热门按 `ck_favorite_count`，更新按 `modified`，新增标题栏目按 `title`，每次切出 20 条。排序仍可用于关键词结果。 |
 | 详情title/content/meta/yoast缩略 | get_manga→manga/details，简介HTML转纯文本。 |
 | 默认compactPref=true，每100天刊载合为一章 | get_chapters→chapters：从官网正文中的对应ck_comic查询精确统计归档块；不依赖响应头；get_pages→reader保留日期asc的原始块ID、范围和页序；原站深asc页实测429，因此按公开desc分页取出同一范围再反转（末块不足100按实际），不改分组含义。不以猜测章数代替完整目录，不返回缺assets的付费/不可读页。 |
 | 公开single.url图片 | get_image_request→精确comicskingdom.com/wp.comicskingdom.com HTTPS白名单，不登录、不解挑战。 |
@@ -27,3 +27,5 @@ ID com.comicskingdom.koma；版本0.1.0，API0.2，language=en，safe/nsfw=false
 生产宿主1.5.5不暴露响应头，归档数量改从官网script#__NEXT_DATA__的props.pageProps.fallback中精确匹配postType=ck_comic及本站feature的pageInfo.totalItems；绝不读取headers/responseMetadata。Zits实测10340条，仍分104个原归档块，desc读取后反转保留日期顺序。官网JSON超过64KiB，源内文本缓冲明确扩至1MiB。详情使用真实ck_genre taxonomy、byline及活跃归档标记填充标签/作者/状态。
 
 依据为用户103/197/237真机结果及dist/wave-34/qa-fix实网证据。修复后从最终.koma提取WASM复验；本机模拟/构建不替代用户后续真机复验。
+
+本次版本 0.1.1 的简介参考[站点资料](https://comicskingdom.com/popeye/archive)。宿主按栏目 ID 恢复浏览位置，普通栏目请求不携带筛选；搜索筛选仅用于有关键词的入口。

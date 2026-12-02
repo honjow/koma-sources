@@ -17,9 +17,32 @@
     "defaultLocale": "zh-Hans",
     "messages": {
       "source.description": {
-        "zh-Hans": "迷雾漫画收录中文翻译的韩国条漫，另设 BL、GL、全年龄和英文专区。登录后可查看作品，部分作品的后记和番外也单独列章。",
-        "zh-Hant": "迷霧漫畫收錄中文翻譯的韓國條漫，另設 BL、GL、全年齡和英文專區。登入後可查看作品，部分作品的後記和番外也單獨列章。",
-        "en": "MIWU Manga hosts Chinese-translated Korean webcomics, with BL, GL, all-ages, and English sections. Sign-in is required to view the catalogue, which also lists afterwords and side stories for some series."
+        "zh-Hans": "迷雾漫画以中文译制的韩国条漫为主，想读 BL 或 GL 都有各自的书目。有些连载读到正篇完结，还能继续看番外和作者后记。",
+        "zh-Hant": "迷霧漫畫以中文譯製的韓國條漫為主，想讀 BL 或 GL 都有各自的書目。有些連載讀到正篇完結，還能繼續看番外和作者後記。",
+        "en": "Miwu Manga focuses on Korean webtoons in Chinese, with dedicated BL and GL catalogs. Some series continue beyond the finale with side stories and notes from the creators.",
+        "ja": "迷霧漫畫は中国語に翻訳された韓国ウェブトゥーンが中心で、BLとGLの作品もそれぞれ楽しめます。本編の完結後に、番外編や作者のあとがきまで読める連載もあります。",
+        "ko": "미우만화는 중국어로 번역된 한국 웹툰이 중심이며 BL과 GL 작품도 각각 만날 수 있습니다. 본편이 끝난 뒤 외전과 작가 후기를 더 읽을 수 있는 연재작도 있습니다."
+      }
+    }
+  },
+  "version": "0.1.10",
+  "localizedDescriptions": {
+    "zh-Hans": "迷雾漫画以中文译制的韩国条漫为主，想读 BL 或 GL 都有各自的书目。有些连载读到正篇完结，还能继续看番外和作者后记。",
+    "zh-Hant": "迷霧漫畫以中文譯製的韓國條漫為主，想讀 BL 或 GL 都有各自的書目。有些連載讀到正篇完結，還能繼續看番外和作者後記。",
+    "en": "Miwu Manga focuses on Korean webtoons in Chinese, with dedicated BL and GL catalogs. Some series continue beyond the finale with side stories and notes from the creators.",
+    "ja": "迷霧漫畫は中国語に翻訳された韓国ウェブトゥーンが中心で、BLとGLの作品もそれぞれ楽しめます。本編の完結後に、番外編や作者のあとがきまで読める連載もあります。",
+    "ko": "미우만화는 중국어로 번역된 한국 웹툰이 중심이며 BL과 GL 작품도 각각 만날 수 있습니다. 본편이 끝난 뒤 외전과 작가 후기를 더 읽을 수 있는 연재작도 있습니다."
+  },
+  "presentation": {
+    "version": 1,
+    "defaultLocale": "zh-Hans",
+    "texts": {
+      "description": {
+        "zh-Hans": "迷雾漫画以中文译制的韩国条漫为主，想读 BL 或 GL 都有各自的书目。有些连载读到正篇完结，还能继续看番外和作者后记。",
+        "zh-Hant": "迷霧漫畫以中文譯製的韓國條漫為主，想讀 BL 或 GL 都有各自的書目。有些連載讀到正篇完結，還能繼續看番外和作者後記。",
+        "en": "Miwu Manga focuses on Korean webtoons in Chinese, with dedicated BL and GL catalogs. Some series continue beyond the finale with side stories and notes from the creators.",
+        "ja": "迷霧漫畫は中国語に翻訳された韓国ウェブトゥーンが中心で、BLとGLの作品もそれぞれ楽しめます。本編の完結後に、番外編や作者のあとがきまで読める連載もあります。",
+        "ko": "미우만화는 중국어로 번역된 한국 웹툰이 중심이며 BL과 GL 작품도 각각 만날 수 있습니다. 본편이 끝난 뒤 외전과 작가 후기를 더 읽을 수 있는 연재작도 있습니다."
       }
     }
   }

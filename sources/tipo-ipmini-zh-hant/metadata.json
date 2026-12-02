@@ -1,13 +1,36 @@
 {
+  "version": "0.1.6",
+  "localizedDescriptions": {
+    "zh-Hans": "台湾智慧财产局把商标、专利这些容易听糊涂的概念画成小故事。给店铺取名或想保护一个新点子时，可以先从这些短篇读起。",
+    "zh-Hant": "臺灣智慧財產局把商標、專利這些容易聽糊塗的概念畫成小故事。替店鋪取名或想保護一個新點子時，可以先從這些短篇讀起。",
+    "en": "Taiwan’s Intellectual Property Office turns trademarks and patents into short comics. They’re a quick introduction if you’re naming a shop or wondering how to protect an invention.",
+    "ja": "台湾の智慧財産局が、商標や特許の話を短編漫画にしました。お店の名前を決めたいときや、発明をどう守るか気になったときの入門に。",
+    "ko": "대만 지식재산국이 상표와 특허를 짧은 만화로 풀어냅니다. 가게 이름을 짓거나 새 발명을 보호하는 방법이 궁금할 때 읽기 좋습니다."
+  },
+  "presentation": {
+    "version": 1,
+    "defaultLocale": "zh-Hant",
+    "texts": {
+      "description": {
+        "zh-Hans": "台湾智慧财产局把商标、专利这些容易听糊涂的概念画成小故事。给店铺取名或想保护一个新点子时，可以先从这些短篇读起。",
+        "zh-Hant": "臺灣智慧財產局把商標、專利這些容易聽糊塗的概念畫成小故事。替店鋪取名或想保護一個新點子時，可以先從這些短篇讀起。",
+        "en": "Taiwan’s Intellectual Property Office turns trademarks and patents into short comics. They’re a quick introduction if you’re naming a shop or wondering how to protect an invention.",
+        "ja": "台湾の智慧財産局が、商標や特許の話を短編漫画にしました。お店の名前を決めたいときや、発明をどう守るか気になったときの入門に。",
+        "ko": "대만 지식재산국이 상표와 특허를 짧은 만화로 풀어냅니다. 가게 이름을 짓거나 새 발명을 보호하는 방법이 궁금할 때 읽기 좋습니다."
+      }
+    }
+  },
   "homepage": "https://www.tipo.gov.tw/tw/tipo1/295.html",
   "localization": {
     "version": 1,
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "台湾智慧财产局的《IP手札mini!》，以短漫画解释日常会遇到的商标、专利和营业秘密问题。",
-        "zh-Hant": "台灣智慧財產局的《IP手札mini!》，以短漫畫解釋日常會遇到的商標、專利和營業秘密問題。",
-        "en": "The Taiwan Intellectual Property Office's IP Notes mini uses short comics to explain everyday trademark, patent and trade-secret questions."
+        "zh-Hans": "台湾智慧财产局把商标、专利这些容易听糊涂的概念画成小故事。给店铺取名或想保护一个新点子时，可以先从这些短篇读起。",
+        "zh-Hant": "臺灣智慧財產局把商標、專利這些容易聽糊塗的概念畫成小故事。替店鋪取名或想保護一個新點子時，可以先從這些短篇讀起。",
+        "en": "Taiwan’s Intellectual Property Office turns trademarks and patents into short comics. They’re a quick introduction if you’re naming a shop or wondering how to protect an invention.",
+        "ja": "台湾の智慧財産局が、商標や特許の話を短編漫画にしました。お店の名前を決めたいときや、発明をどう守るか気になったときの入門に。",
+        "ko": "대만 지식재산국이 상표와 특허를 짧은 만화로 풀어냅니다. 가게 이름을 짓거나 새 발명을 보호하는 방법이 궁금할 때 읽기 좋습니다."
       }
     }
   }

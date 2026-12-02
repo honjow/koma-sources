@@ -1,10 +1,12 @@
 # Xiutaku
 
-## 0.1.6 簡介與多語言顯示
+## 簡介與多語言顯示
 
-Xiutaku 的多語言圖集，包含成人內容；各冊保留題材標籤、發布日期與原站分頁編排。
+想成套看秀人網的棚拍寫真，可以沿著連續編號一期一期看。這裡也收錄畫語界、尤蜜薈等旗下品牌的成人向攝影。
 
-零參 `source_info` 固定使用以上基準簡介；`metadata.localization` 僅新增 `source.description` 的繁中、簡中與英文文案，供支援的宿主顯示。
+简介资料见[原站](https://xiutaku.com/)。
+
+零參 `source_info` 固定使用以上基準簡介；`metadata.localization` 僅新增 `source.description` 的繁中、簡中、英文、日文與韓文文案，供支援的宿主顯示。
 
 书源 ID `com.xiutaku.koma`，多语言，标记为成人内容。参考 [Keiyoushi Xiutaku](https://github.com/keiyoushi/extensions-source/blob/b647c92fd14801fda23e866d5a7da7d5fdd7ec92/src/all/xiutaku/src/eu/kanade/tachiyomi/extension/all/xiutaku/Xiutaku.kt)，扩展 1.6 (versionCode 2)，上游源 ID `6520733892888572506`。
 

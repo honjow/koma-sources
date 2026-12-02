@@ -2,7 +2,7 @@
   "id": "com.checkplease.en.koma",
   "sourceId": "com.checkplease.en.koma",
   "name": "Check, Please!",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "language": "en",
   "homepage": "https://www.checkpleasecomic.com/archive/",
   "author": "Koma source contributors",
@@ -10,7 +10,7 @@
   "contentRating": "safe",
   "minAppVersion": "1.5.5",
   "icon": "icon.png",
-  "useSearchForFilters": true,
+  "useSearchForFilters": false,
   "requestLimits": [
     {
       "group": "checkplease-en-site",
@@ -29,6 +29,13 @@
     "ja": "Check, Please!",
     "ko": "Check, Please!"
   },
+  "localizedDescriptions": {
+    "zh-Hans": "Ngozi Ukazu 的大学冰球成长漫画：曾练花滑、爱烤派的 Eric 加入冰球队后找到归属，也对队长 Jack 动了心。",
+    "zh-Hant": "Ngozi Ukazu 的大學冰球成長漫畫：曾練花式滑冰、愛烤派的 Eric 加入冰球隊後找到歸屬，也對隊長 Jack 動了心。",
+    "en": "In Ngozi Ukazu’s college hockey comic, former figure skater and pie baker Eric finds his place on the team and falls for its captain, Jack.",
+    "ja": "ンゴジ・ウカズの大学アイスホッケー青春漫画。元フィギュア選手でパイ作りが好きなエリックは、チームに居場所を見つけ、主将のジャックに恋をする。",
+    "ko": "응고지 우카주의 대학 아이스하키 성장 만화. 파이 굽기를 좋아하는 전 피겨 선수 에릭은 팀에서 제자리를 찾고 주장 잭에게 반한다."
+  },
   "presentation": {
     "version": 1,
     "texts": {
@@ -40,11 +47,11 @@
         "ko": "Check, Please!"
       },
       "description": {
-        "zh-Hans": "Ngozi Ukazu 的大学冰球成长故事。曾练花样滑冰、爱做派的 Eric Bittle 加入 Samwell 冰球队，逐渐找到自己的位置，也对队长 Jack 动了心。收录原著四学年正篇。",
-        "zh-Hant": "Ngozi Ukazu 的大學冰球成長故事。曾練花式滑冰、愛做派的 Eric Bittle 加入 Samwell 冰球隊，慢慢找到自己的位置，也對隊長 Jack 動了心。收錄原著四學年正篇。",
-        "en": "Ngozi Ukazu’s coming-of-age comic follows pie baker and former figure skater Eric Bittle as he joins Samwell’s hockey team and develops feelings for its captain Jack. Read the original four college years.",
-        "ja": "ンゴジ・ウカズの大学アイスホッケー青春漫画。元フィギュア選手でパイ作りが好きなエリックは、チームで居場所を見つけ、主将のジャックに惹かれていきます。原作の大学四年間を収録。",
-        "ko": "응고지 우카주의 대학 아이스하키 성장 만화. 파이 굽기를 좋아하는 전 피겨 선수 에릭이 팀에서 자신의 자리를 찾고 주장 잭에게 마음을 엽니다. 원작의 대학 4년 이야기를 담았습니다."
+        "zh-Hans": "Ngozi Ukazu 的大学冰球成长漫画：曾练花滑、爱烤派的 Eric 加入冰球队后找到归属，也对队长 Jack 动了心。",
+        "zh-Hant": "Ngozi Ukazu 的大學冰球成長漫畫：曾練花式滑冰、愛烤派的 Eric 加入冰球隊後找到歸屬，也對隊長 Jack 動了心。",
+        "en": "In Ngozi Ukazu’s college hockey comic, former figure skater and pie baker Eric finds his place on the team and falls for its captain, Jack.",
+        "ja": "ンゴジ・ウカズの大学アイスホッケー青春漫画。元フィギュア選手でパイ作りが好きなエリックは、チームに居場所を見つけ、主将のジャックに恋をする。",
+        "ko": "응고지 우카주의 대학 아이스하키 성장 만화. 파이 굽기를 좋아하는 전 피겨 선수 에릭은 팀에서 제자리를 찾고 주장 잭에게 반한다."
       }
     }
   },
@@ -242,11 +249,11 @@
         "ko": "최신순"
       },
       "source.description": {
-        "zh-Hans": "Ngozi Ukazu 的大学冰球成长故事。曾练花样滑冰、爱做派的 Eric Bittle 加入 Samwell 冰球队，逐渐找到自己的位置，也对队长 Jack 动了心。收录原著四学年正篇。",
-        "zh-Hant": "Ngozi Ukazu 的大學冰球成長故事。曾練花式滑冰、愛做派的 Eric Bittle 加入 Samwell 冰球隊，慢慢找到自己的位置，也對隊長 Jack 動了心。收錄原著四學年正篇。",
-        "en": "Ngozi Ukazu’s coming-of-age comic follows pie baker and former figure skater Eric Bittle as he joins Samwell’s hockey team and develops feelings for its captain Jack. Read the original four college years.",
-        "ja": "ンゴジ・ウカズの大学アイスホッケー青春漫画。元フィギュア選手でパイ作りが好きなエリックは、チームで居場所を見つけ、主将のジャックに惹かれていきます。原作の大学四年間を収録。",
-        "ko": "응고지 우카주의 대학 아이스하키 성장 만화. 파이 굽기를 좋아하는 전 피겨 선수 에릭이 팀에서 자신의 자리를 찾고 주장 잭에게 마음을 엽니다. 원작의 대학 4년 이야기를 담았습니다."
+        "zh-Hans": "Ngozi Ukazu 的大学冰球成长漫画：曾练花滑、爱烤派的 Eric 加入冰球队后找到归属，也对队长 Jack 动了心。",
+        "zh-Hant": "Ngozi Ukazu 的大學冰球成長漫畫：曾練花式滑冰、愛烤派的 Eric 加入冰球隊後找到歸屬，也對隊長 Jack 動了心。",
+        "en": "In Ngozi Ukazu’s college hockey comic, former figure skater and pie baker Eric finds his place on the team and falls for its captain, Jack.",
+        "ja": "ンゴジ・ウカズの大学アイスホッケー青春漫画。元フィギュア選手でパイ作りが好きなエリックは、チームに居場所を見つけ、主将のジャックに恋をする。",
+        "ko": "응고지 우카주의 대학 아이스하키 성장 만화. 파이 굽기를 좋아하는 전 피겨 선수 에릭은 팀에서 제자리를 찾고 주장 잭에게 반한다."
       },
       "status.unknown": {
         "zh-Hans": "未标明",

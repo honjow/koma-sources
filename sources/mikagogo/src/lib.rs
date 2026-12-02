@@ -51,7 +51,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "米卡插畫收錄插畫、畫師圖集、畫冊、壁紙與 COSPLAY 相冊。此入口閱讀公開圖集，會員或積分下載的高清檔案由原站提供。",
+    description: "米卡插畫是次元小鎮的動漫圖冊。從 Pixiv 繪師專題到遊戲角色的同人桌布與真人 Cosplay，喜歡同一個角色也能看見不同的演繹。",
     content_rating: "nsfw",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {
@@ -117,10 +117,35 @@ fn cards(html: &str) -> Result<Vec<Value>> {
     }
     Ok(items)
 }
+fn listings() -> Value {
+    let mut output = port::listing_list(true, true, false);
+    if let Some(listings) = output["listings"].as_array_mut() {
+        listings.push(
+            json!({"id":"liked","name":"点赞最多","supportsPaging":true,"supportsFilters":false}),
+        );
+        for (kind, choices) in [("category", &CATEGORIES[1..9])] {
+            for (id, name) in choices {
+                listings.push(json!({"id":format!("{kind}:{id}"),"name":name,
+                    "supportsPaging":true,"supportsFilters":false}));
+            }
+        }
+    }
+    output
+}
+
 fn list(args: &Value, request: &[u8], search: bool) -> Result<Value> {
     let page = request_page_number(request);
     let query = args["query"].as_str().unwrap_or("").trim();
-    let category = port::filter(args, "category", CATEGORIES)?;
+    let listing = args["listingId"].as_str().unwrap_or("popular");
+    let category = if let Some(id) = listing.strip_prefix("category:").filter(|_| !search) {
+        CATEGORIES[1..9]
+            .iter()
+            .find(|(value, _)| *value == id)
+            .map(|entry| entry.0)
+            .ok_or("invalid_request")?
+    } else {
+        port::filter(args, "category", CATEGORIES)?
+    };
     if search && !query.is_empty() {
         if let Ok(url) = Url::parse(query) {
             if matches!(url.scheme(), "http" | "https") {
@@ -142,8 +167,9 @@ fn list(args: &Value, request: &[u8], search: bool) -> Result<Value> {
         return Ok(port::items(cards(&html)?, next_page(has_next, page)));
     }
     let sort = port::filter(args, "sort", SORTS)?;
-    let sort = match (sort, args["listingId"].as_str()) {
-        ("", Some("latest")) => "date",
+    let sort = match (sort, listing) {
+        ("", "latest") => "date",
+        ("", "liked") => "zan",
         ("", _) => "views",
         _ => sort,
     };
@@ -276,11 +302,10 @@ fn dispatch(operation: &str, request: &[u8]) -> Result<Value> {
     let input = port::input(request)?;
     let args = &input["args"];
     match operation {
-        "get_listings" => Ok(port::listing_list(true, true, true)),
-        "get_filters" => Ok(json!({"filters":[
-            port::select("category", "分类", "both", CATEGORIES),
-            port::select("sort", "排序", "browse", SORTS)
-        ]})),
+        "get_listings" => Ok(listings()),
+        "get_filters" => Ok(
+            json!({"filters":[port::select("category","分类","search",CATEGORIES)],"useSearchForFilters":false}),
+        ),
         "get_manga_list" => list(args, request, false),
         "search" => list(args, request, true),
         "get_manga" => {

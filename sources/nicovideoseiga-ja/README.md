@@ -21,3 +21,7 @@
 ## 验证
 
 复现命令与逐项证据保存在本地 `dist/wave-9/verification.json` 与 `dist/wave-9/research/`。最终包中图标另有浅深底核查；受本任务禁止触碰 Koma 的约束，App 列表呈现和真机普通阅读路径待验。
+
+`get_manga_list → list` 通过 `contents/ranking` 的 `category` 打开少年、青年、少女、女性、四格、同人和其他漫画。关键词仍用网页 `/search` 的排序。简介所述弹幕是原站阅读体验。
+
+本次版本 0.1.1 的简介参考[站点资料](https://dwango.co.jp/news/5190510830419968/)。宿主按栏目 ID 恢复浏览位置，普通栏目请求不携带筛选；搜索筛选仅用于有关键词的入口。

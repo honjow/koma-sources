@@ -1,4 +1,26 @@
 {
+  "version": "0.1.6",
+  "supportsFilters": false,
+  "localizedDescriptions": {
+    "zh-Hans": "色漫网既有多话连读的成人韩漫，也有日系成人同人志。想找全彩作品或已经完结的长篇，可以认准作品旁的标签。",
+    "zh-Hant": "色漫網既有多話連讀的成人韓漫，也有日系成人同人誌。想找全彩作品或已經完結的長篇，可以認準作品旁的標籤。",
+    "en": "Cartoon18 has multi-chapter Korean adult comics and Japanese adult doujinshi. Look for color and completion tags if you’re after full-color art or a finished series.",
+    "ja": "色漫網には複数話の韓国成人向け漫画や、日本の成人向け同人誌があります。フルカラーや完結済みの長編は、作品タグを目印に探せます。",
+    "ko": "색만망에는 여러 회차로 이어지는 한국 성인 만화와 일본 성인 동인지가 있습니다. 풀컬러 작품이나 완결 장편을 찾을 때는 작품 태그를 참고하세요."
+  },
+  "presentation": {
+    "version": 1,
+    "defaultLocale": "zh-Hans",
+    "texts": {
+      "description": {
+        "zh-Hans": "色漫网既有多话连读的成人韩漫，也有日系成人同人志。想找全彩作品或已经完结的长篇，可以认准作品旁的标签。",
+        "zh-Hant": "色漫網既有多話連讀的成人韓漫，也有日系成人同人誌。想找全彩作品或已經完結的長篇，可以認準作品旁的標籤。",
+        "en": "Cartoon18 has multi-chapter Korean adult comics and Japanese adult doujinshi. Look for color and completion tags if you’re after full-color art or a finished series.",
+        "ja": "色漫網には複数話の韓国成人向け漫画や、日本の成人向け同人誌があります。フルカラーや完結済みの長編は、作品タグを目印に探せます。",
+        "ko": "색만망에는 여러 회차로 이어지는 한국 성인 만화와 일본 성인 동인지가 있습니다. 풀컬러 작품이나 완결 장편을 찾을 때는 작품 태그를 참고하세요."
+      }
+    }
+  },
   "identity": {
     "mihon": {
       "sourceIds": [
@@ -22,9 +44,11 @@
     "defaultLocale": "zh-Hans",
     "messages": {
       "source.description": {
-        "zh-Hans": "成人漫画站Cartoon18（色漫网）。可选择简体或繁体网站界面，漫画保留作品原语言。",
-        "zh-Hant": "成人漫畫站Cartoon18（色漫網）。可選擇簡體或繁體網站介面，漫畫保留作品原語言。",
-        "en": "Adult comics from Cartoon18. Choose a Simplified or Traditional Chinese site interface; artwork keeps its original language."
+        "zh-Hans": "色漫网既有多话连读的成人韩漫，也有日系成人同人志。想找全彩作品或已经完结的长篇，可以认准作品旁的标签。",
+        "zh-Hant": "色漫網既有多話連讀的成人韓漫，也有日系成人同人誌。想找全彩作品或已經完結的長篇，可以認準作品旁的標籤。",
+        "en": "Cartoon18 has multi-chapter Korean adult comics and Japanese adult doujinshi. Look for color and completion tags if you’re after full-color art or a finished series.",
+        "ja": "色漫網には複数話の韓国成人向け漫画や、日本の成人向け同人誌があります。フルカラーや完結済みの長編は、作品タグを目印に探せます。",
+        "ko": "색만망에는 여러 회차로 이어지는 한국 성인 만화와 일본 성인 동인지가 있습니다. 풀컬러 작품이나 완결 장편을 찾을 때는 작품 태그를 참고하세요."
       }
     }
   }

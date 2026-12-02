@@ -1,10 +1,14 @@
 # 如漫画
 
-## 0.1.1 簡介與多語言顯示
+## 簡介與多語言顯示
 
-如漫畫收錄都市、玄幻、冒險、戀愛、穿越與古風等題材，兼有連載及完結漫畫。
+如漫畫的中文書庫兼顧玄幻長篇連載和輕鬆有想像力的短篇。追完一部長篇，也能隨手翻幾話短故事換換口味。
 
-零參 `source_info` 固定使用以上基準簡介；`metadata.localization` 僅新增 `source.description` 的繁中、簡中與英文文案，供支援的宿主顯示。
+简介资料见[原站](https://www.rumanhua2.com/)。
+
+共享 MMLook 的词搜只向官网提交关键词。排行和分类原先只作用于浏览，故本源关闭顶层筛选并返回空筛选表，沿用共享实现的目录与搜索路由。
+
+零參 `source_info` 固定使用以上基準簡介；`metadata.localization` 提供 `source.description` 的繁中、簡中、英文、日文與韓文文案，供支援的宿主顯示。
 
 参考 [Keiyoushi 如漫画](https://github.com/keiyoushi/extensions-source/tree/f1d882a93ef34a33dc4f4467753ad5f99eab43f4/src/zh/rumanhua) 与同提交的 MMLook 模板。
 

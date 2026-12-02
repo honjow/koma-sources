@@ -5,11 +5,11 @@ use koma_source_sdk::{build_get_request, decode_json_body_into, host};
 const SOURCE_INFO: SourceInfo = SourceInfo {
     id: "com.tencent.lol.zh.koma",
     name: "英雄联盟官方漫画",
-    version: "0.1.2",
+    version: env!("CARGO_PKG_VERSION"),
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "腾讯英雄联盟宇宙的六个已核对中文漫画系列；原站图片合同变更时须重审更新。",
+    description: "《英雄联盟》宇宙官方中文漫画，读拉克丝与艾希的身世、劫与慎的恩怨，也看 K/DA 幕后与星之守护者的故事。",
     content_rating: "unknown",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {
@@ -694,7 +694,7 @@ fn run_get_image_request(req: &[u8]) -> u32 {
     result("get_image_request", inner(req))
 }
 fn run_get_listings(_req: &[u8]) -> u32 {
-    let v = "{\"listings\":[{\"id\":\"listing:official\",\"name\":\"官方中文系列\"}]}".as_bytes();
+    let v = "{\"listings\":[{\"id\":\"listing:official\",\"name\":\"官方中文系列\",\"supportsFilters\":false}]}".as_bytes();
     payload_buf()[..v.len()].copy_from_slice(v);
     write_success_payload("get_listings", v.len())
 }
@@ -702,7 +702,9 @@ fn run_get_home(_req: &[u8]) -> u32 {
     write_error("get_home", "not_implemented", "")
 }
 fn run_get_filters(_req: &[u8]) -> u32 {
-    write_error("get_filters", "not_implemented", "")
+    let payload = br#"{"filters":[],"useSearchForFilters":false}"#;
+    payload_buf()[..payload.len()].copy_from_slice(payload);
+    write_success_payload("get_filters", payload.len())
 }
 fn run_get_settings(_req: &[u8]) -> u32 {
     write_error("get_settings", "not_implemented", "")

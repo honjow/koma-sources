@@ -1,4 +1,5 @@
 {
+  "version": "0.1.1",
   "icon": "icon.png",
   "homepage": "https://comicskingdom.com",
   "nsfw": false,
@@ -135,11 +136,11 @@
         "ko": "Comics Kingdom"
       },
       "source.description": {
-        "zh-Hans": "报刊漫画与政治漫画的官方平台，收录 Blondie、Hägar the Horrible 等经典连载，按日期保存每日刊载。",
-        "zh-Hant": "報刊漫畫與政治漫畫的官方平台，收錄 Blondie、Hägar the Horrible 等經典連載，按日期保存每日刊載。",
-        "en": "Official newspaper strips and editorial cartoons, including Blondie and Hägar the Horrible, with daily publication archives.",
-        "ja": "BlondieやHägar the Horribleなどの新聞連載漫画を日付別のアーカイブで読める公式サイトです。",
-        "ko": "Blondie와 Hägar the Horrible 등 신문 연재만화를 날짜별로 제공하는 공식 플랫폼입니다."
+        "zh-Hans": "King Features 的报刊漫画档案，从近百年前的《金发女郎》和《大力水手》，到今天仍在刊载的日更连环画和时事漫画，都保留了报纸连载的风味。",
+        "zh-Hant": "King Features 的報刊漫畫檔案，從近百年前的《金髮女郎》和《大力水手》，到今天仍在刊載的日更短篇和時事漫畫，都保留了報紙連載的風味。",
+        "en": "King Features’ newspaper-comics archive spans nearly a century, from Blondie and Popeye to the daily strips and editorial cartoons still running today.",
+        "ja": "キング・フィーチャーズの新聞漫画アーカイブ。『ブロンディ』や『ポパイ』など約一世紀前の名作から、今も掲載される日刊の短編漫画や時事漫画まで楽しめます。",
+        "ko": "킹 피처스의 신문 만화 아카이브입니다. 약 한 세기 전의 《블론디》와 《뽀빠이》부터 지금도 실리는 일간 연재 만화와 시사 만평까지 만날 수 있습니다."
       },
       "filter.order": {
         "zh-Hans": "排序",

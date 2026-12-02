@@ -2,9 +2,9 @@
 
 ## 0.1.1 簡介與多語言顯示
 
-極速漫畫的原創與日本漫畫，包含熱血冒險、奇幻、戀愛及校園等題材；原站鎖定或下架章節依其狀態保留。
+極速漫畫兼收日本長篇漫畫與經典香港武俠漫畫，從戰國歷史讀到港式功夫江湖，想換口味很方便。
 
-零參 `source_info` 固定使用以上基準簡介；`metadata.localization` 僅新增 `source.description` 的繁中、簡中與英文文案，供支援的宿主顯示。
+零參 `source_info` 固定使用以上基準簡介。支援在地化的宿主可從 `metadata.localization` 的 `source.description` 取得簡中、繁中、英文、日文及韓文文案。
 
 参考 [Keiyoushi Jisu Manhua](https://github.com/keiyoushi/extensions-source/tree/f1d882a93ef34a33dc4f4467753ad5f99eab43f4/src/zh/jisumanhua) 与同一提交的 DM5 模板。
 

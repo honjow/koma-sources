@@ -6,9 +6,32 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "台湾图文创作者人2的生活部落格漫画，这里能看到作者明确列作漫画的短篇与随附文字。",
-        "zh-Hant": "台灣圖文創作者人2的生活部落格漫畫，這裡能看到作者明確列為漫畫的短篇與隨附文字。",
-        "en": "Short comics and accompanying notes from Taiwanese illustrator People2's personal blog."
+        "zh-Hans": "人2把台湾节日和日常琐事画成轻松的图文短篇。连春节生肖换班都能变成一个交接工作的笑话，画完还会写几句自己的感想。",
+        "zh-Hant": "人2把台灣節日和生活瑣事畫成輕鬆的圖文短篇。連過年生肖換班都能變成交接工作的笑話，畫完還會寫幾句自己的感想。",
+        "en": "People2 turns Taiwanese holidays and everyday minutiae into short illustrated stories. Even the Lunar New Year zodiac handover becomes a workplace joke, with a few personal observations after the comic.",
+        "ja": "人2は台湾の行事や日々の小さな出来事を、絵と文章で気軽に読める短編にします。旧正月の干支交代も仕事の引き継ぎネタに。漫画には作者自身のひと言が添えられます。",
+        "ko": "런얼은 대만의 명절과 일상의 자잘한 일을 가벼운 그림 이야기로 엮습니다. 설날에 띠가 바뀌는 일도 업무 인수인계 농담이 되고, 만화 뒤에는 작가의 짧은 감상이 붙습니다."
+      }
+    }
+  },
+  "version": "0.1.6",
+  "localizedDescriptions": {
+    "zh-Hans": "人2把台湾节日和日常琐事画成轻松的图文短篇。连春节生肖换班都能变成一个交接工作的笑话，画完还会写几句自己的感想。",
+    "zh-Hant": "人2把台灣節日和生活瑣事畫成輕鬆的圖文短篇。連過年生肖換班都能變成交接工作的笑話，畫完還會寫幾句自己的感想。",
+    "en": "People2 turns Taiwanese holidays and everyday minutiae into short illustrated stories. Even the Lunar New Year zodiac handover becomes a workplace joke, with a few personal observations after the comic.",
+    "ja": "人2は台湾の行事や日々の小さな出来事を、絵と文章で気軽に読める短編にします。旧正月の干支交代も仕事の引き継ぎネタに。漫画には作者自身のひと言が添えられます。",
+    "ko": "런얼은 대만의 명절과 일상의 자잘한 일을 가벼운 그림 이야기로 엮습니다. 설날에 띠가 바뀌는 일도 업무 인수인계 농담이 되고, 만화 뒤에는 작가의 짧은 감상이 붙습니다."
+  },
+  "presentation": {
+    "version": 1,
+    "defaultLocale": "zh-Hant",
+    "texts": {
+      "description": {
+        "zh-Hans": "人2把台湾节日和日常琐事画成轻松的图文短篇。连春节生肖换班都能变成一个交接工作的笑话，画完还会写几句自己的感想。",
+        "zh-Hant": "人2把台灣節日和生活瑣事畫成輕鬆的圖文短篇。連過年生肖換班都能變成交接工作的笑話，畫完還會寫幾句自己的感想。",
+        "en": "People2 turns Taiwanese holidays and everyday minutiae into short illustrated stories. Even the Lunar New Year zodiac handover becomes a workplace joke, with a few personal observations after the comic.",
+        "ja": "人2は台湾の行事や日々の小さな出来事を、絵と文章で気軽に読める短編にします。旧正月の干支交代も仕事の引き継ぎネタに。漫画には作者自身のひと言が添えられます。",
+        "ko": "런얼은 대만의 명절과 일상의 자잘한 일을 가벼운 그림 이야기로 엮습니다. 설날에 띠가 바뀌는 일도 업무 인수인계 농담이 되고, 만화 뒤에는 작가의 짧은 감상이 붙습니다."
       }
     }
   }

@@ -2,7 +2,7 @@
 
 ## 书源简介
 
-六漫画的中文连载漫画，包含《全职法师》等作品，按分话目录收录。
+六漫画兼顾都市异能、玄幻长篇国漫与日式异世界冒险，两种世界观随时换着追。
 
 规范源 `com.sixmh.koma`，中文内容，按当前 Keiyoushi 元数据为 NSFW；实测用量未知。实现参考：Keiyoushi extensions-source `10f06eb833af5990bc5470c84c5e93edc159ad4e` 的 SixMH.kt/Crypto.kt 与 MCCMSWeb.kt/config（上游 Apache-2.0）。源合同与有限原生验收边界分别记录如下。
 

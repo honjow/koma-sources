@@ -36,6 +36,17 @@ const SORTS: &[(&str, &str)] = &[
     ("click", "按点击量"),
     ("-click", "按点击量升序"),
 ];
+// Stable slugs from the site's area and publication status links.
+const LISTING_CATEGORIES: &[(&str, &str)] = &[
+    ("riben", "日本"),
+    ("dalu", "大陆"),
+    ("hongkong", "香港"),
+    ("taiwan", "台湾"),
+    ("oumei", "欧美"),
+    ("hanguo", "韩国"),
+    ("wanjie", "已完结"),
+    ("lianzai", "连载中"),
+];
 const CATEGORY_FIELDS: &[(&str, &str)] = &[
     ("type", "按类型"),
     ("area", "按地区"),
@@ -53,7 +64,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "90漫畫網收錄日本、韓國、國漫、港台及歐美漫畫，題材包含戀愛、校園、冒險與科幻，兼有連載及完結作品。",
+    description: "想翻找早期的日漫單行本與短篇，或接著追新近譯成中文的韓漫，都可以來 90 漫畫網。既有成冊的舊作，也有近期逐話更新的新連載。",
     content_rating: "nsfw",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {
@@ -239,33 +250,41 @@ fn browse(args: &Value, request: &[u8], search: bool) -> Result<Value> {
         url.query_pairs_mut().append_pair("keywords", query);
         url
     } else {
-        let mut sort = port::filter(args, "sort", SORTS)?;
-        if sort.is_empty() {
-            sort = if args["listingId"] == "latest" {
-                "update"
-            } else {
-                "click"
-            };
-        }
-        let mut categories = String::new();
-        for (id, _) in CATEGORY_FIELDS {
-            if let Some(value) = args["filters"][id]
-                .as_str()
-                .filter(|value| !value.is_empty())
-            {
-                if !key(value) || value.contains(['%', '-']) {
-                    return Err("invalid_request");
-                }
-                categories.push_str(value);
-                categories.push('-');
+        let listing = args["listingId"].as_str().unwrap_or("popular");
+        if let Some(category) = listing.strip_prefix("category:") {
+            if !LISTING_CATEGORIES.iter().any(|(id, _)| *id == category) {
+                return Err("invalid_request");
             }
-        }
-        let path = if categories.is_empty() {
-            format!("/list/{sort}/")
+            port::absolute(BASE, &format!("/list/{category}/"))?
         } else {
-            format!("/list/{categories}/{sort}/")
-        };
-        port::absolute(BASE, &path)?
+            let mut sort = port::filter(args, "sort", SORTS)?;
+            if sort.is_empty() {
+                sort = match listing {
+                    "latest" => "update",
+                    "recent" => "post",
+                    _ => "click",
+                };
+            }
+            let mut categories = String::new();
+            for (id, _) in CATEGORY_FIELDS {
+                if let Some(value) = args["filters"][id]
+                    .as_str()
+                    .filter(|value| !value.is_empty())
+                {
+                    if !key(value) || value.contains(['%', '-']) {
+                        return Err("invalid_request");
+                    }
+                    categories.push_str(value);
+                    categories.push('-');
+                }
+            }
+            let path = if categories.is_empty() {
+                format!("/list/{sort}/")
+            } else {
+                format!("/list/{categories}/{sort}/")
+            };
+            port::absolute(BASE, &path)?
+        }
     };
     let mut url = url;
     url.query_pairs_mut().append_pair("page", &page.to_string());
@@ -303,33 +322,22 @@ fn browse(args: &Value, request: &[u8], search: bool) -> Result<Value> {
     };
     Ok(port::items(rows, next))
 }
-fn filters() -> Result<Value> {
-    let doc = doc(&format!("{BASE}/list/"))?;
-    let mut filters = Vec::new();
-    let mut seen = BTreeSet::new();
-    for group in doc.all(".filter-nav .filter-item")? {
-        let name = group.require("label")?.text()?;
-        let Some((id, _)) = CATEGORY_FIELDS.iter().find(|(_, label)| *label == name) else {
-            continue;
-        };
-        if !seen.insert(*id) {
-            continue;
+fn listings() -> Value {
+    let mut output = port::listing_list(true, true, false);
+    if let Some(listings) = output["listings"].as_array_mut() {
+        listings.push(
+            json!({"id":"recent","name":"最新上架","supportsPaging":true,"supportsFilters":false}),
+        );
+        for (kind, choices) in [("category", LISTING_CATEGORIES)] {
+            for (id, name) in choices {
+                listings.push(json!({"id":format!("{kind}:{id}"),"name":name,
+                    "supportsPaging":true,"supportsFilters":false}));
+            }
         }
-        let mut options = Vec::new();
-        for link in group.all("a[href]")? {
-            let url = port::absolute(BASE, &link.attr("href")?)?;
-            let value = url
-                .path()
-                .strip_prefix("/list/")
-                .ok_or("parse_error")?
-                .trim_matches('/');
-            options.push(json!({"value":value,"label":link.text()?}));
-        }
-        filters.push(json!({"type":"select","scope":"browse","id":id,"name":name,"default":"","options":options}));
     }
-    filters.push(port::select("sort", "排序", "browse", SORTS));
-    Ok(json!({"filters":filters}))
+    output
 }
+
 struct CatalogueChapter {
     id: String,
     title: String,
@@ -535,8 +543,8 @@ fn dispatch(operation: &str, request: &[u8]) -> Result<Value> {
     let input = port::input(request)?;
     let args = &input["args"];
     match operation {
-        "get_listings" => Ok(port::listing_list(true, true, true)),
-        "get_filters" => filters(),
+        "get_listings" => Ok(listings()),
+        "get_filters" => Ok(json!({"filters":[],"useSearchForFilters":false})),
         "get_manga_list" => browse(args, request, false),
         "search" => browse(args, request, true),
         "get_manga" => manga_data(

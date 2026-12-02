@@ -1,6 +1,6 @@
 # BaoBua
 
-Public multi-language photo galleries from BaoBua, including Asian portraits, cosplay and adult photography. The original archive contains adult categories and is classified `explicit`. An original post maps to one chapter.
+Browse portraits of Vietnamese entertainers and cosplay by local creators on BaoBua, or switch things up with Xiuren shoots and other Asian photo sets. Includes adult content. An original post maps to one chapter.
 
 ## Upstream comparison
 
@@ -14,3 +14,7 @@ Reference [Keiyoushi BaoBua](https://github.com/keiyoushi/extensions-source/tree
 | Page list and image | In-post picture selector and same-post gallery pages, preserving original order and ignoring video and related-post markup. The official HTML supplies the original CDN host inside its WordPress proxy URLs. The adapter uses proven origin paths and supports direct Blogger images. |
 
 The source uses only public GET and HTML. Mihon imports map the upstream relative `/spot/{token}.html` to `bao:{token}` and `bao-gallery:{token}`.
+
+## v0.1.2 website evidence and browsing
+
+The [site index](https://baobua.net/) shows Vietnamese entertainers and Xiuren sets, and the [Cosplay archive](https://baobua.net/category/Cosplay) shows local shoots. The seven existing listings open directly. The archive has no native category-and-keyword search, so the source returns an empty filter schema.

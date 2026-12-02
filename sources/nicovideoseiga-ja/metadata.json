@@ -1,4 +1,5 @@
 {
+  "version": "0.1.1",
   "icon": "icon.png",
   "homepage": "https://seiga.nicovideo.jp/manga/",
   "minAppVersion": "1.5.5",
@@ -10,11 +11,11 @@
     "ko": "니코니코 만화"
   },
   "localizedDescriptions": {
-    "zh-Hans": "汇集出版社官方连载与用户投稿的日本漫画平台，可阅读《一拳超人》《转生成蜘蛛又怎样！》等作品的公开章节。",
-    "zh-Hant": "匯集出版社官方連載與使用者投稿的日本漫畫平台，可閱讀《一拳超人》《轉生成蜘蛛又怎樣！》等作品的公開話。",
-    "en": "Japanese manga from publishers and independent creators, including publicly available episodes of One-Punch Man and So I’m a Spider, So What?",
-    "ja": "出版社の公式連載とユーザー投稿が集まるニコニコ漫画。『ワンパンマン』『蜘蛛ですが、なにか？』などの公開話を読めます。",
-    "ko": "출판사 공식 연재와 창작자 투고작을 함께 볼 수 있는 일본 만화 플랫폼입니다. 《원펀맨》과 《거미입니다만, 문제라도?》 등의 공개 회차를 제공합니다."
+    "zh-Hans": "从 Niconico 静画的插画投稿社区走出来，Niconico 漫画把出版社连载和读者自创的四格、同人放在一起。原站弹幕里，读者会跟着情节接梗和吐槽。",
+    "zh-Hant": "從 Niconico 靜畫的插畫投稿社群走出來，Niconico 漫畫讓出版社連載和讀者自創的四格、同人作品同台。原站彈幕裡，讀者會跟著劇情接梗、吐槽。",
+    "en": "Born from Niconico Seiga’s illustration-sharing community, Niconico Manga puts publisher serials alongside user-made four-panel and fan comics. On Niconico itself, readers riff on the story through scrolling comments.",
+    "ja": "ニコニコ静画のイラスト投稿文化から生まれたニコニコ漫画。出版社の公式連載とユーザーの4コマや二次創作が並び、原サイトでは画面を流れるコメントで読者のツッコミも楽しめます。",
+    "ko": "니코니코 정화의 일러스트 투고 문화에서 출발했습니다. 출판사 연재와 이용자의 네 컷 만화·팬 만화가 함께 올라오며, 원 사이트에서는 화면을 흐르는 댓글로 독자들의 재치 있는 반응을 볼 수 있습니다."
   },
   "localization": {
     "version": 1,
@@ -119,11 +120,11 @@
         "ko": "니코니코 만화"
       },
       "source.description": {
-        "zh-Hans": "汇集出版社官方连载与用户投稿的日本漫画平台，可阅读《一拳超人》《转生成蜘蛛又怎样！》等作品的公开章节。",
-        "zh-Hant": "匯集出版社官方連載與使用者投稿的日本漫畫平台，可閱讀《一拳超人》《轉生成蜘蛛又怎樣！》等作品的公開話。",
-        "en": "Japanese manga from publishers and independent creators, including publicly available episodes of One-Punch Man and So I’m a Spider, So What?",
-        "ja": "出版社の公式連載とユーザー投稿が集まるニコニコ漫画。『ワンパンマン』『蜘蛛ですが、なにか？』などの公開話を読めます。",
-        "ko": "출판사 공식 연재와 창작자 투고작을 함께 볼 수 있는 일본 만화 플랫폼입니다. 《원펀맨》과 《거미입니다만, 문제라도?》 등의 공개 회차를 제공합니다."
+        "zh-Hans": "从 Niconico 静画的插画投稿社区走出来，Niconico 漫画把出版社连载和读者自创的四格、同人放在一起。原站弹幕里，读者会跟着情节接梗和吐槽。",
+        "zh-Hant": "從 Niconico 靜畫的插畫投稿社群走出來，Niconico 漫畫讓出版社連載和讀者自創的四格、同人作品同台。原站彈幕裡，讀者會跟著劇情接梗、吐槽。",
+        "en": "Born from Niconico Seiga’s illustration-sharing community, Niconico Manga puts publisher serials alongside user-made four-panel and fan comics. On Niconico itself, readers riff on the story through scrolling comments.",
+        "ja": "ニコニコ静画のイラスト投稿文化から生まれたニコニコ漫画。出版社の公式連載とユーザーの4コマや二次創作が並び、原サイトでは画面を流れるコメントで読者のツッコミも楽しめます。",
+        "ko": "니코니코 정화의 일러스트 투고 문화에서 출발했습니다. 출판사 연재와 이용자의 네 컷 만화·팬 만화가 함께 올라오며, 원 사이트에서는 화면을 흐르는 댓글로 독자들의 재치 있는 반응을 볼 수 있습니다."
       },
       "option.category.": {
         "zh-Hans": "不限",

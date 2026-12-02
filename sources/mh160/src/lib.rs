@@ -18,7 +18,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     language: "zh",
     author: "Koma",
     description:
-        "漫画160的国漫与日漫连载，包含《斗破苍穹》《海贼王》等作品。",
+        "漫画160 兼收国产网文改编长篇与日本少年漫画，想在热血修真和王道日漫之间换着追都很顺手。",
     content_rating: "unknown",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {
@@ -634,15 +634,97 @@ fn manga_doc(id: &[u8], r:&[u8]) -> Result<Node, OperationError> {
     bytes(&mut out, &mut n, b"/")?;
     fetch_doc(BASE, &out[..n],r)
 }
-// The reference category is browse-only; an unset selection keeps each listing's original URL.
-fn supports_browse_filters(r: &[u8]) -> bool {
-    json_object_member(r,b"hostFeatures").map(trim_ascii).map_or(false,|v| v.starts_with(b"[") && v.ends_with(b"]") && v[1..v.len()-1].split(|b|*b==b',').any(|p|trim_ascii(p)==br#""source_filter_scope_header_v1""#))
-}
+// Keep the provider's first-page-only category paths used by the old selector.
+const LISTINGS: &[(&str, &str)] = &[
+    ("popular", "最高人气"),
+    ("latest", "最近更新"),
+    ("category:all", "全部分类"),
+    ("category:lianzai", "连载中"),
+    ("category:wanjie", "完结"),
+    ("category:zaixian_rhmh", "日韩"),
+    ("category:zaixian_dlmh", "内地"),
+    ("category:zaixian_gtmh", "港台"),
+    ("category:zaixian_ommh", "欧美"),
+    ("category:zaixian_qita", "其他"),
+    ("category:shaonianqu", "少年"),
+    ("category:shaonvqu", "少女"),
+    ("category:qingnian", "青年"),
+    ("category:shaoer", "少儿"),
+    ("category:rexue", "热血"),
+    ("category:gedou", "格斗"),
+    ("category:kehuan", "科幻"),
+    ("category:jingji", "竞技"),
+    ("category:gaoxiao", "搞笑"),
+    ("category:tuili", "推理"),
+    ("category:kongbu", "恐怖"),
+    ("category:danmei", "耽美"),
+    ("category:lianai", "恋爱"),
+    ("category:shenghuo", "生活"),
+    ("category:zhanzheng", "战争"),
+    ("category:gushi", "故事"),
+    ("category:maoxian", "冒险"),
+    ("category:mohuan", "魔幻"),
+    ("category:xuanhuan", "玄幻"),
+    ("category:xiaoyuan", "校园"),
+    ("category:xuanyi", "悬疑"),
+    ("category:mengxi", "萌系"),
+    ("category:chuanyue", "穿越"),
+    ("category:hougong", "后宫"),
+    ("category:dushi", "都市"),
+    ("category:wuxia", "武侠"),
+    ("category:lishi", "历史"),
+    ("category:tongren", "同人"),
+    ("category:lizhi", "励志"),
+    ("category:baihe", "百合"),
+    ("category:zhiyu", "治愈"),
+    ("category:jijia", "机甲"),
+    ("category:chunai", "纯爱"),
+    ("category:meishi", "美食"),
+    ("category:xuexing", "血腥"),
+    ("category:jiangshi", "僵尸"),
+    ("category:egao", "恶搞"),
+    ("category:nuexin", "虐心"),
+    ("category:dongzuo", "动作"),
+    ("category:jingxian", "惊险"),
+    ("category:weimei", "唯美"),
+    ("category:zhenhan", "震撼"),
+    ("category:fuchou", "复仇"),
+    ("category:zhentan", "侦探"),
+    ("category:naodong", "脑洞"),
+    ("category:qihuan", "奇幻"),
+    ("category:gongdou", "宫斗"),
+    ("category:baoxiao", "爆笑"),
+    ("category:yundong", "运动"),
+    ("category:qingchun", "青春"),
+    ("category:lingyi", "灵异"),
+    ("category:gufeng", "古风"),
+    ("category:quanmou", "权谋"),
+    ("category:jiecao", "节操"),
+    ("category:mingxing", "明星"),
+    ("category:anhei", "暗黑"),
+    ("category:shehui", "社会"),
+    ("category:langman", "浪漫"),
+    ("category:xianxia", "仙侠"),
+    ("category:weiniang", "伪娘"),
+];
+
 fn list(r: &[u8], search: bool) -> Result<usize, OperationError> {
     let p = page(r)?;
     let mut out = [0; 8192];
     let mut n = 0;
-    let category = if !search && supports_browse_filters(r) { json_object_member(args(r), b"filters").and_then(|f|string(f,b"category")).filter(|v| matches!(*v, b"lianzai" | b"wanjie" | b"zaixian_rhmh" | b"zaixian_dlmh" | b"zaixian_gtmh" | b"zaixian_ommh" | b"zaixian_qita" | b"shaonianqu" | b"shaonvqu" | b"qingnian" | b"shaoer" | b"rexue" | b"gedou" | b"kehuan" | b"jingji" | b"gaoxiao" | b"tuili" | b"kongbu" | b"danmei" | b"lianai" | b"shenghuo" | b"zhanzheng" | b"gushi" | b"maoxian" | b"mohuan" | b"xuanhuan" | b"xiaoyuan" | b"xuanyi" | b"mengxi" | b"chuanyue" | b"hougong" | b"dushi" | b"wuxia" | b"lishi" | b"tongren" | b"lizhi" | b"baihe" | b"zhiyu" | b"jijia" | b"chunai" | b"meishi" | b"xuexing" | b"jiangshi" | b"egao" | b"nuexin" | b"dongzuo" | b"jingxian" | b"weimei" | b"zhenhan" | b"fuchou" | b"zhentan" | b"naodong" | b"qihuan" | b"gongdou" | b"baoxiao" | b"yundong" | b"qingchun" | b"lingyi" | b"gufeng" | b"quanmou" | b"jiecao" | b"mingxing" | b"anhei" | b"shehui" | b"langman" | b"xianxia" | b"weiniang")) } else { None };
+    let listing = string(args(r), b"listingId").unwrap_or(b"popular");
+    let category = if search {
+        None
+    } else {
+        match listing {
+            // The reference's unselected category falls back to the hot ranking.
+            b"popular" | b"latest" | b"category:all" => None,
+            id if LISTINGS.iter().any(|(key, _)| key.as_bytes() == id) => {
+                id.strip_prefix(b"category:")
+            }
+            _ => return Err("unknown listing".into()),
+        }
+    };
     if search {
         let raw = string(args(r), b"query").ok_or("missing query")?;
         let mut decoded = [0; 4096];
@@ -659,8 +741,6 @@ fn list(r: &[u8], search: bool) -> Result<usize, OperationError> {
             return Err("payload overflow".into());
         }
     } else {
-        let listing = string(args(r), b"listingId").unwrap_or(b"popular");
-        if listing != b"popular" && listing != b"latest" { return Err("unknown listing".into()); }
         if let Some(slug) = category {
             bytes(&mut out, &mut n, b"/kanmanhua/")?;
             bytes(&mut out, &mut n, slug)?;
@@ -1118,18 +1198,39 @@ fn run_get_chapters(r: &[u8]) -> u32 {
 fn run_get_pages(r: &[u8]) -> u32 {
     execute("get_pages", pages(r))
 }
+fn listing_payload() -> Result<usize, &'static str> {
+    let out = payload_buf();
+    let mut n = 0;
+    bytes(out, &mut n, br#"{"listings":["#)?;
+    for (index, (id, name)) in LISTINGS.iter().enumerate() {
+        if index > 0 {
+            bytes(out, &mut n, b",")?;
+        }
+        bytes(out, &mut n, br#"{"id":"#)?;
+        q(out, &mut n, id.as_bytes())?;
+        bytes(out, &mut n, br#","name":"#)?;
+        q(out, &mut n, name.as_bytes())?;
+        bytes(
+            out,
+            &mut n,
+            br#","supportsPaging":false,"supportsFilters":false}"#,
+        )?;
+    }
+    bytes(out, &mut n, b"]}")?;
+    Ok(n)
+}
+
 fn run_get_listings(_: &[u8]) -> u32 {
-    let data="{\"listings\":[{\"id\":\"popular\",\"name\":\"最高人气\",\"supportsPaging\":false},{\"id\":\"latest\",\"name\":\"最近更新\",\"supportsPaging\":false}]}".as_bytes();
-    payload_buf()[..data.len()].copy_from_slice(data);
-    write_success_payload("get_listings", data.len())
+    execute("get_listings", listing_payload())
 }
 fn run_get_home(_: &[u8]) -> u32 {
     write_error("get_home", "not_implemented", "not supported")
 }
-fn run_get_filters(r: &[u8]) -> u32 {
-    let schema = if supports_browse_filters(r) { r###"{"filters":[{"id":"category","type":"select","scope":"browse","name":"分类","options":[{"value":"all","label":"全部分类"},{"value":"lianzai","label":"连载中"},{"value":"wanjie","label":"完结"},{"value":"zaixian_rhmh","label":"日韩"},{"value":"zaixian_dlmh","label":"内地"},{"value":"zaixian_gtmh","label":"港台"},{"value":"zaixian_ommh","label":"欧美"},{"value":"zaixian_qita","label":"其他"},{"value":"shaonianqu","label":"少年"},{"value":"shaonvqu","label":"少女"},{"value":"qingnian","label":"青年"},{"value":"shaoer","label":"少儿"},{"value":"rexue","label":"热血"},{"value":"gedou","label":"格斗"},{"value":"kehuan","label":"科幻"},{"value":"jingji","label":"竞技"},{"value":"gaoxiao","label":"搞笑"},{"value":"tuili","label":"推理"},{"value":"kongbu","label":"恐怖"},{"value":"danmei","label":"耽美"},{"value":"lianai","label":"恋爱"},{"value":"shenghuo","label":"生活"},{"value":"zhanzheng","label":"战争"},{"value":"gushi","label":"故事"},{"value":"maoxian","label":"冒险"},{"value":"mohuan","label":"魔幻"},{"value":"xuanhuan","label":"玄幻"},{"value":"xiaoyuan","label":"校园"},{"value":"xuanyi","label":"悬疑"},{"value":"mengxi","label":"萌系"},{"value":"chuanyue","label":"穿越"},{"value":"hougong","label":"后宫"},{"value":"dushi","label":"都市"},{"value":"wuxia","label":"武侠"},{"value":"lishi","label":"历史"},{"value":"tongren","label":"同人"},{"value":"lizhi","label":"励志"},{"value":"baihe","label":"百合"},{"value":"zhiyu","label":"治愈"},{"value":"jijia","label":"机甲"},{"value":"chunai","label":"纯爱"},{"value":"meishi","label":"美食"},{"value":"xuexing","label":"血腥"},{"value":"jiangshi","label":"僵尸"},{"value":"egao","label":"恶搞"},{"value":"nuexin","label":"虐心"},{"value":"dongzuo","label":"动作"},{"value":"jingxian","label":"惊险"},{"value":"weimei","label":"唯美"},{"value":"zhenhan","label":"震撼"},{"value":"fuchou","label":"复仇"},{"value":"zhentan","label":"侦探"},{"value":"naodong","label":"脑洞"},{"value":"qihuan","label":"奇幻"},{"value":"gongdou","label":"宫斗"},{"value":"baoxiao","label":"爆笑"},{"value":"yundong","label":"运动"},{"value":"qingchun","label":"青春"},{"value":"lingyi","label":"灵异"},{"value":"gufeng","label":"古风"},{"value":"quanmou","label":"权谋"},{"value":"jiecao","label":"节操"},{"value":"mingxing","label":"明星"},{"value":"anhei","label":"暗黑"},{"value":"shehui","label":"社会"},{"value":"langman","label":"浪漫"},{"value":"xianxia","label":"仙侠"},{"value":"weiniang","label":"伪娘"}]}]}"###.as_bytes() } else { b"{\"filters\":[]}" };
-    payload_buf()[..schema.len()].copy_from_slice(schema);
-    write_success_payload("get_filters", schema.len())
+fn run_get_filters(_: &[u8]) -> u32 {
+    // The single provider category is selected through listingId.
+    let data = br#"{"filters":[],"useSearchForFilters":false}"#;
+    payload_buf()[..data.len()].copy_from_slice(data);
+    write_success_payload("get_filters", data.len())
 }
 fn run_get_settings(_: &[u8]) -> u32 {
     write_error("get_settings", "not_implemented", "not supported")

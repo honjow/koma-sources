@@ -2,10 +2,8 @@
 extern crate alloc;
 
 use alloc::{
-    collections::BTreeSet,
     format,
     string::{String, ToString},
-    vec,
     vec::Vec,
 };
 use koma_source_sdk::{
@@ -46,7 +44,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh-Hans",
     author: "Koma",
-    description: "香香腐宅的中文漫画主要面向 BL 读者，书目分清水和成人向，也有日漫、韩漫和台湾作品。VIP 章节需有站点会员权限。",
+    description: "香香腐宅专做中文 BL 漫画，韩式彩色条漫占有一席之地。既能读清水校园恋爱，也有面向成年读者的恋爱长篇，想看哪种感情戏都找得到。",
     content_rating: "nsfw",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {
@@ -180,9 +178,15 @@ fn card(row: &Value, chosen: usize, req: &[u8], in_catalogue: bool) -> Result<Va
             }
             return Ok(card);
         }
-        let chapter = row["last_chapter_title"].as_str().map(str::trim).filter(|value| !value.is_empty());
-        let update = date.as_deref().or_else(|| row["mopen_time"].as_str())
-            .map(str::trim).filter(|value| !value.is_empty());
+        let chapter = row["last_chapter_title"]
+            .as_str()
+            .map(str::trim)
+            .filter(|value| !value.is_empty());
+        let update = date
+            .as_deref()
+            .or_else(|| row["mopen_time"].as_str())
+            .map(str::trim)
+            .filter(|value| !value.is_empty());
         let subtitle = match (chapter, update) {
             (Some(chapter), Some(update)) => format!("▤ {chapter} · ◷ {update}"),
             (Some(chapter), None) => format!("▤ {chapter}"),
@@ -435,67 +439,6 @@ fn chapter_pages(input: &Value) -> Result<Value> {
     )
 }
 
-fn filters(input: &Value, request: &[u8]) -> Result<Value> {
-    let scoped = source_protocol::feature(request, b"source_filter_scope_header_v1");
-    let fetching = source_protocol::feature(request, b"source_filter_fetching_v1");
-    let select = |id, name, choices: &[(&str, &str)]| {
-        let mut filter = port::select(id, name, "browse", choices);
-        filter["default"] = json!(choices[0].0);
-        if !scoped {
-            filter.as_object_mut().unwrap().remove("scope");
-        }
-        filter
-    };
-    let mut values = vec![
-        select("status", "状态", STATES),
-        select("type", "类型", TYPES),
-        select("region", "地区", REGIONS),
-    ];
-    if fetching {
-        let mut genre = json!({"id":"genre","name":"标签","type":"select","default":"0"});
-        if scoped {
-            genre["scope"] = json!("browse");
-        }
-        if input["args"]["fetchFilterData"] == true {
-            let html = document(&format!("{}/home/book/cate.html", MIRRORS[mirror(input)]))?;
-            let root = Node::parse(&html)?;
-            let buttons = root.all("div[data-str=tag] > a.button")?;
-            let mut options = vec![json!({"value":"0","label":"全部"})];
-            let mut seen = BTreeSet::from(["0".to_string()]);
-            if buttons.is_empty() {
-                // Both mirrors now use a list, while older category pages can use a div.
-                for node in root.all("ul[data-str=tag] a.cate-option, div[data-str=tag] a.cate-option")? {
-                    let value = node.attr("data-value")?;
-                    if !value.is_empty() && seen.insert(value.clone()) {
-                        options.push(json!({"value":value,"label":value}));
-                    }
-                }
-            } else {
-                for node in buttons.into_iter().skip(1) {
-                    let value = node.text()?;
-                    if !value.is_empty() && seen.insert(value.clone()) {
-                        options.push(json!({"value":value,"label":value}));
-                    }
-                }
-            }
-            if options.len() == 1 {
-                return Err("parse_error");
-            }
-            genre["options"] = json!(options);
-        }
-        values.push(genre);
-    }
-    if scoped {
-        values.insert(
-            0,
-            json!({"name":"分类筛选（搜索文本时无效）","type":"header","scope":"browse"}),
-        );
-        values.push(json!({"name":"VIP 漫画需要在原站登录，且原站账户需达到 Lv3","type":"header","scope":"browse"}));
-    }
-    values.push(select("vip", "漫画权限", VIP));
-    Ok(json!({"filters":values,"supportsFilterFetching":fetching}))
-}
-
 fn image_request(input: &Value, request: &[u8]) -> Result<Value> {
     let raw = input["args"]["url"].as_str().ok_or("invalid_request")?;
     let mut url = port::absolute(READER_CDN, raw)?;
@@ -534,10 +477,12 @@ fn dispatch(operation: &str, request: &[u8]) -> Result<Value> {
     let input = port::input(request)?;
     match operation {
         "get_listings" => Ok(json!({"listings":[
-            {"id":"popular","name":"热门","supportsPaging":true},
+            {"id":"popular","name":"热门","supportsPaging":true,"supportsFilters":false},
             {"id":"latest","name":"最近更新","supportsPaging":true,"supportsFilters":false}
         ]})),
-        "get_filters" => filters(&input, request),
+        // The provider's searchk route accepts only a keyword; category
+        // selections are consumed by the separate cate route.
+        "get_filters" => Ok(json!({"filters":[],"useSearchForFilters":false})),
         "get_settings" => Ok(
             json!({"settings":[{"id":"preferredMirror","kind":"select","name":"备用域名",
             "default":MIRRORS[0],"options":MIRRORS.map(|value| json!({"value":value,"label":value}))}]}),

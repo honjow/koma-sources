@@ -4,11 +4,13 @@
 
 將「最近更新」、「熱門排行」（側欄觀看排行 40 本）與官網六個主要分區（`cat:30`、`cat:24`、`cat:32`、`cat:36`、`cat:37`、`cat:35`）調整為頂層 `get_listings` 條目：默認優先展示可分頁的「最近更新」，所有頂層欄目均設 `supportsFilters: false` 並由宿主自動記住最後瀏覽位置；同時將 `useSearchForFilters` 設為 `false`，`category` 篩選僅保留 `scope: "search"`，在平常瀏覽各分類時隱藏右上角重複的篩選入口，僅於輸入關鍵詞搜尋時提供分類限定。
 
-## 0.1.1 簡介與多語言顯示
+## 簡介與多語言顯示
 
-177漫畫收錄中文與日文成人漫畫、全彩 CG 圖集，包含純圖無字畫集；每篇圖集整冊閱讀。
+177 漫畫除了中日文成人漫畫，也收錄以全彩插畫為主的 CG 畫集。有些畫集全程無字，想單純看畫面時可以整冊翻完。
 
-零參 `source_info` 固定使用以上基準簡介；`metadata.localization` 僅新增 `source.description` 的繁中、簡中與英文文案，供支援的宿主顯示。
+简介资料见[原站](https://www.177pica.com/)。
+
+零參 `source_info` 固定使用以上基準簡介；`metadata.localization` 僅新增 `source.description` 的繁中、簡中、英文、日文與韓文文案，供支援的宿主顯示。
 
 独立源 `com.yiqiqimanhua.koma`，原站 177pica.com。对应 Mihon 来源 ID `4420888243278089080`，作品与唯一章节沿用 WordPress 数字文章 ID。上游内容分级 NSFW。参考 [YiqiqiManhua、Dto、Filters](https://github.com/keiyoushi/extensions-source/tree/8947c372cd87f546a0b80cb0e4b0a5a8add5ef88/src/zh/yiqiqimanhua)，代码许可 Apache-2.0。
 

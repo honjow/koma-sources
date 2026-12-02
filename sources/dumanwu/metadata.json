@@ -1,4 +1,26 @@
 {
+  "version": "0.1.3",
+  "supportsFilters": false,
+  "localizedDescriptions": {
+    "zh-Hans": "读漫屋主打人气网文改编的长篇国漫，修炼升级、搞笑吐槽与热血打斗都能一口气追下去。",
+    "zh-Hant": "讀漫屋主打人氣網路小說改編的長篇中國漫畫，修練升級、搞笑吐槽和熱血打鬥，一話接一話看得過癮。",
+    "en": "Dumanwu focuses on long-running Chinese comics adapted from popular web novels. Settle in for cultivation, wisecracks, and action-packed fights.",
+    "ja": "読漫屋では、人気ウェブ小説を原作とする中国の長編漫画が中心。修行で強くなる展開や笑えるツッコミ、熱いバトルを一気に追えます。",
+    "ko": "두만우는 인기 웹소설을 각색한 중국 장편 만화가 중심입니다. 수련하며 강해지는 이야기와 재치 있는 농담, 열띤 전투를 한꺼번에 즐길 수 있습니다."
+  },
+  "presentation": {
+    "version": 1,
+    "defaultLocale": "zh-Hant",
+    "texts": {
+      "description": {
+        "zh-Hans": "读漫屋主打人气网文改编的长篇国漫，修炼升级、搞笑吐槽与热血打斗都能一口气追下去。",
+        "zh-Hant": "讀漫屋主打人氣網路小說改編的長篇中國漫畫，修練升級、搞笑吐槽和熱血打鬥，一話接一話看得過癮。",
+        "en": "Dumanwu focuses on long-running Chinese comics adapted from popular web novels. Settle in for cultivation, wisecracks, and action-packed fights.",
+        "ja": "読漫屋では、人気ウェブ小説を原作とする中国の長編漫画が中心。修行で強くなる展開や笑えるツッコミ、熱いバトルを一気に追えます。",
+        "ko": "두만우는 인기 웹소설을 각색한 중국 장편 만화가 중심입니다. 수련하며 강해지는 이야기와 재치 있는 농담, 열띤 전투를 한꺼번에 즐길 수 있습니다."
+      }
+    }
+  },
   "homepage": "http://www.dumanwu1.com",
   "localizedNames": {"zh-Hans":"读漫屋","zh-Hant":"讀漫屋","en":"Dumanwu"},
   "localization": {
@@ -6,9 +28,11 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hant": "讀漫屋收錄都市、玄幻、冒險、戀愛及古風等題材漫畫，書庫包含連載與完結作品。",
-        "zh-Hans": "读漫屋收录都市、玄幻、冒险、恋爱及古风等题材漫画，书库包含连载与完结作品。",
-        "en": "Dumanwu’s comic library includes urban stories, fantasy, adventure, romance and historical settings, with ongoing and completed series."
+        "zh-Hans": "读漫屋主打人气网文改编的长篇国漫，修炼升级、搞笑吐槽与热血打斗都能一口气追下去。",
+        "zh-Hant": "讀漫屋主打人氣網路小說改編的長篇中國漫畫，修練升級、搞笑吐槽和熱血打鬥，一話接一話看得過癮。",
+        "en": "Dumanwu focuses on long-running Chinese comics adapted from popular web novels. Settle in for cultivation, wisecracks, and action-packed fights.",
+        "ja": "読漫屋では、人気ウェブ小説を原作とする中国の長編漫画が中心。修行で強くなる展開や笑えるツッコミ、熱いバトルを一気に追えます。",
+        "ko": "두만우는 인기 웹소설을 각색한 중국 장편 만화가 중심입니다. 수련하며 강해지는 이야기와 재치 있는 농담, 열띤 전투를 한꺼번에 즐길 수 있습니다."
       }
     }
   }

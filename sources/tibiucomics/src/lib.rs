@@ -37,7 +37,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "TIBIU 專注 BL 漫畫，站上既有韓國條漫《PASSION／受難曲》，也能找到中國作者的《19天》。",
+    description: "TIBIU 以 BL 為主。想讀彩色韓漫裡的嚮導哨兵、演藝圈故事，或換一本中國原創耽美漫畫，這裡兩種都找得到。",
     content_rating: "nsfw",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {
@@ -221,11 +221,15 @@ fn card(row: &Value) -> Result<Value> {
 
 fn list(args: &Value, page: usize, search: bool) -> Result<Value> {
     let mut url = port::absolute(WEB, "/api/data/comic")?;
+    let listing = args["listingId"].as_str().unwrap_or("popular");
+    let state_listing = listing.strip_prefix("state:").filter(|_| !search);
     let sort = match port::filter(args, "sort", SORTS)? {
         "" if search => "hits",
-        "" => match args["listingId"].as_str() {
-            Some("popular") => "hits",
-            Some("latest") => "addtime",
+        "" => match listing {
+            "popular" => "hits",
+            "latest" => "addtime",
+            "rating" => "score",
+            _ if state_listing.is_some() => "hits",
             _ => return Err("invalid_request"),
         },
         sort => sort,
@@ -240,7 +244,15 @@ fn list(args: &Value, page: usize, search: bool) -> Result<Value> {
             query.append_pair("key", keyword);
         }
         query.append_pair("order", sort);
-        let state = port::filter(args, "state", STATES)?;
+        let state = if let Some(value) = state_listing {
+            STATES[1..]
+                .iter()
+                .find(|(id, _)| *id == value)
+                .map(|entry| entry.0)
+                .ok_or("invalid_request")?
+        } else {
+            port::filter(args, "state", STATES)?
+        };
         if !state.is_empty() {
             query.append_pair("serialize", state);
         }
@@ -368,22 +380,32 @@ fn pages(args: &Value) -> Result<Value> {
     Ok(json!({"chapterId":path,"pages":pages}))
 }
 
-fn filters() -> Value {
-    let mut sort = port::select("sort", "排序", "", SORTS);
-    let mut state = port::select("state", "状态", "", STATES);
-    for filter in [&mut sort, &mut state] {
-        if let Some(fields) = filter.as_object_mut() {
-            fields.remove("scope");
+fn listings() -> Value {
+    let mut output = port::listing_list(true, true, false);
+    if let Some(listings) = output["listings"].as_array_mut() {
+        listings.push(
+            json!({"id":"rating","name":"评分","supportsPaging":true,"supportsFilters":false}),
+        );
+        for (kind, choices) in [("state", &STATES[1..])] {
+            for (id, name) in choices {
+                listings.push(json!({"id":format!("{kind}:{id}"),"name":name,
+                    "supportsPaging":true,"supportsFilters":false}));
+            }
         }
     }
-    json!({"filters":[state,sort]})
+    output
+}
+
+fn filters() -> Value {
+    json!({"filters":[port::select("state","状态","search",STATES),
+        port::select("sort","排序","search",SORTS)],"useSearchForFilters":false})
 }
 
 fn run(op: &str, request: &[u8]) -> u32 {
     let result = port::input(request).and_then(|input| {
         let args = &input["args"];
         match op {
-            "get_listings" => Ok(port::listing_list(true, true, true)),
+            "get_listings" => Ok(listings()),
             "get_manga_list" | "search" => list(args, request_page_number(request), op == "search"),
             "get_manga" => details(manga_id(args)?),
             "get_pages" => pages(args),

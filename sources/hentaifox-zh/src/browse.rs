@@ -440,24 +440,39 @@ pub(super) fn filter_schema(req: &[u8]) -> R<usize> {
     let out = payload_buf();
     let mut n = 0;
     if !supports_search_filters(req) {
-        bytes(out, &mut n, br#"{"filters":[]}"#)?;
+        bytes(
+            out,
+            &mut n,
+            br#"{"filters":[],"useSearchForFilters":false}"#,
+        )?;
         return Ok(n);
     }
-    bytes(out, &mut n, r#"{"supportsFilterFetching":true,"useSearchForFilters":true,"filters":[{"type":"header","name":"用双引号进行精确搜索","scope":"search"},{"id":"sort","name":"排序","type":"select","scope":"search","default":"popular","options":["#.as_bytes())?;
-    for (i, (value, name)) in ORDER.iter().enumerate() {
-        if i != 0 { bytes(out, &mut n, b",")?; }
+    bytes(out, &mut n, r#"{"supportsFilterFetching":true,"useSearchForFilters":false,"filters":[{"type":"header","name":"用双引号进行精确搜索","scope":"search"},{"id":"sort","name":"排序","type":"select","scope":"search","default":"popular","options":["#.as_bytes())?;
+    // Sidebar ranks, favorites and random results do not use the keyword.
+    for (i, (value, name)) in ORDER
+        .iter()
+        .filter(|(value, _)| !value.starts_with(b"top_"))
+        .enumerate()
+    {
+        if i != 0 {
+            bytes(out, &mut n, b",")?;
+        }
         bytes(out, &mut n, br#"{"value":"#)?;
         q(out, &mut n, value)?;
         bytes(out, &mut n, br#","label":"#)?;
         q(out, &mut n, name)?;
         bytes(out, &mut n, b"}")?;
     }
-    bytes(out, &mut n, r#"]},{"id":"tags","name":"题材","type":"multiselect","scope":"search""#.as_bytes())?;
+    bytes(
+        out,
+        &mut n,
+        r#"]},{"id":"tags","name":"题材","type":"multiselect","scope":"search""#.as_bytes(),
+    )?;
     if member(args(req)?, b"fetchFilterData")? == Some(b"true") {
         bytes(out, &mut n, br#","options":["#)?;
         emit_tag_options(out, &mut n)?;
         bytes(out, &mut n, b"]")?;
     }
-    bytes(out, &mut n, r#"},{"id":"favorites","name":"仅显示站内收藏","type":"boolean","scope":"search","default":false},{"id":"random","name":"随机作品","type":"boolean","scope":"search","default":false}]}"#.as_bytes())?;
+    bytes(out, &mut n, b"}]}")?;
     Ok(n)
 }

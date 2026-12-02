@@ -1,3 +1,37 @@
 {
+  "presentation": {
+    "version": 1,
+    "defaultLocale": "zh-Hans",
+    "texts": {
+      "description": {
+        "zh-Hans": "一姬的零食妙招、二阶堂在牌桌上的疑神疑鬼，还有魂天神社的小动物。雀魂官方 150 话四格，把麻将桌内外的小事都画成了笑话。",
+        "zh-Hant": "一姬的零食妙招、二階堂在牌桌上的疑神疑鬼，還有魂天神社的小動物。雀魂官方 150 話四格，把麻將桌內外的小事都畫成了笑話。",
+        "en": "Ichihime sneaks snacks, Nikaidou gets suspicious at the mahjong table, and little animals turn up at the shrine. Mahjong Soul’s official four-panel series finds the funny side of life on and off the table across 150 strips.",
+        "ja": "一姫のおやつ術、対局中に妙な視線を感じる二階堂、魂天神社の小動物たち。『雀魂』公式4コマ全150話で、卓の内外の小さな騒動を楽しめます。",
+        "ko": "이치히메의 간식 챙기는 요령, 마작패를 내다 누군가의 시선을 느끼는 니카이도, 신사의 작은 동물들. 《작혼》 공식 네 컷 만화 150화에서 마작 안팎의 소동을 만나 보세요."
+      }
+    }
+  },
+  "localization": {
+    "version": 1,
+    "defaultLocale": "zh-Hans",
+    "messages": {
+      "source.description": {
+        "zh-Hans": "一姬的零食妙招、二阶堂在牌桌上的疑神疑鬼，还有魂天神社的小动物。雀魂官方 150 话四格，把麻将桌内外的小事都画成了笑话。",
+        "zh-Hant": "一姬的零食妙招、二階堂在牌桌上的疑神疑鬼，還有魂天神社的小動物。雀魂官方 150 話四格，把麻將桌內外的小事都畫成了笑話。",
+        "en": "Ichihime sneaks snacks, Nikaidou gets suspicious at the mahjong table, and little animals turn up at the shrine. Mahjong Soul’s official four-panel series finds the funny side of life on and off the table across 150 strips.",
+        "ja": "一姫のおやつ術、対局中に妙な視線を感じる二階堂、魂天神社の小動物たち。『雀魂』公式4コマ全150話で、卓の内外の小さな騒動を楽しめます。",
+        "ko": "이치히메의 간식 챙기는 요령, 마작패를 내다 누군가의 시선을 느끼는 니카이도, 신사의 작은 동물들. 《작혼》 공식 네 컷 만화 150화에서 마작 안팎의 소동을 만나 보세요."
+      }
+    }
+  },
+  "localizedDescriptions": {
+    "zh-Hans": "一姬的零食妙招、二阶堂在牌桌上的疑神疑鬼，还有魂天神社的小动物。雀魂官方 150 话四格，把麻将桌内外的小事都画成了笑话。",
+    "zh-Hant": "一姬的零食妙招、二階堂在牌桌上的疑神疑鬼，還有魂天神社的小動物。雀魂官方 150 話四格，把麻將桌內外的小事都畫成了笑話。",
+    "en": "Ichihime sneaks snacks, Nikaidou gets suspicious at the mahjong table, and little animals turn up at the shrine. Mahjong Soul’s official four-panel series finds the funny side of life on and off the table across 150 strips.",
+    "ja": "一姫のおやつ術、対局中に妙な視線を感じる二階堂、魂天神社の小動物たち。『雀魂』公式4コマ全150話で、卓の内外の小さな騒動を楽しめます。",
+    "ko": "이치히메의 간식 챙기는 요령, 마작패를 내다 누군가의 시선을 느끼는 니카이도, 신사의 작은 동물들. 《작혼》 공식 네 컷 만화 150화에서 마작 안팎의 소동을 만나 보세요."
+  },
+  "version": "0.1.4",
   "homepage": "https://www.maj-soul.com/#/gallery"
 }

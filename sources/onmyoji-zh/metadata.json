@@ -1,4 +1,38 @@
 {
+  "presentation": {
+    "version": 1,
+    "defaultLocale": "zh-Hans",
+    "texts": {
+      "description": {
+        "zh-Hans": "在网易阴阳师漫画屋，跟缘结神走进《风铃彩》的夜色，再翻到同人作者笔下的平安京，看式神开咖啡屋，把热闹日常画成连载。",
+        "zh-Hant": "在網易陰陽師漫畫屋，跟緣結神走進《風鈴彩》的夜色，再翻到同人作者筆下的平安京。式神可以開咖啡屋，也能過上一整部連載的熱鬧日常。",
+        "en": "Follow Enmusubi to a shrine at night in the official Onmyoji comic 风铃彩, then see what fan creators do with Heian-kyō. Their shikigami run cafés and get up to enough mischief to fill entire series.",
+        "ja": "『陰陽師』の公式漫画『風鈴彩』で縁結神と夜の神社へ。ページをめくれば、同人作家たちが描くもう一つの平安京。式神が喫茶店を開いたり、にぎやかな日常を連載で繰り広げたりします。",
+        "ko": "넷이즈 《음양사》의 공식 만화 《풍령채》에서 연결신을 따라 밤의 신사로 향하고, 팬 작가들이 그린 헤이안쿄에도 들러 보세요. 식신들이 카페를 열고 연재 한 편을 채울 만큼 시끌벅적한 일상을 보냅니다."
+      }
+    }
+  },
+  "localization": {
+    "version": 1,
+    "defaultLocale": "zh-Hans",
+    "messages": {
+      "source.description": {
+        "zh-Hans": "在网易阴阳师漫画屋，跟缘结神走进《风铃彩》的夜色，再翻到同人作者笔下的平安京，看式神开咖啡屋，把热闹日常画成连载。",
+        "zh-Hant": "在網易陰陽師漫畫屋，跟緣結神走進《風鈴彩》的夜色，再翻到同人作者筆下的平安京。式神可以開咖啡屋，也能過上一整部連載的熱鬧日常。",
+        "en": "Follow Enmusubi to a shrine at night in the official Onmyoji comic 风铃彩, then see what fan creators do with Heian-kyō. Their shikigami run cafés and get up to enough mischief to fill entire series.",
+        "ja": "『陰陽師』の公式漫画『風鈴彩』で縁結神と夜の神社へ。ページをめくれば、同人作家たちが描くもう一つの平安京。式神が喫茶店を開いたり、にぎやかな日常を連載で繰り広げたりします。",
+        "ko": "넷이즈 《음양사》의 공식 만화 《풍령채》에서 연결신을 따라 밤의 신사로 향하고, 팬 작가들이 그린 헤이안쿄에도 들러 보세요. 식신들이 카페를 열고 연재 한 편을 채울 만큼 시끌벅적한 일상을 보냅니다."
+      }
+    }
+  },
+  "localizedDescriptions": {
+    "zh-Hans": "在网易阴阳师漫画屋，跟缘结神走进《风铃彩》的夜色，再翻到同人作者笔下的平安京，看式神开咖啡屋，把热闹日常画成连载。",
+    "zh-Hant": "在網易陰陽師漫畫屋，跟緣結神走進《風鈴彩》的夜色，再翻到同人作者筆下的平安京。式神可以開咖啡屋，也能過上一整部連載的熱鬧日常。",
+    "en": "Follow Enmusubi to a shrine at night in the official Onmyoji comic 风铃彩, then see what fan creators do with Heian-kyō. Their shikigami run cafés and get up to enough mischief to fill entire series.",
+    "ja": "『陰陽師』の公式漫画『風鈴彩』で縁結神と夜の神社へ。ページをめくれば、同人作家たちが描くもう一つの平安京。式神が喫茶店を開いたり、にぎやかな日常を連載で繰り広げたりします。",
+    "ko": "넷이즈 《음양사》의 공식 만화 《풍령채》에서 연결신을 따라 밤의 신사로 향하고, 팬 작가들이 그린 헤이안쿄에도 들러 보세요. 식신들이 카페를 열고 연재 한 편을 채울 만큼 시끌벅적한 일상을 보냅니다."
+  },
+  "version": "0.1.4",
   "comments": {"version": 1, "scopes": ["manga", "chapter"]},
   "homepage": "https://comic.163.com/"
 }

@@ -61,3 +61,7 @@ JSON必须有效UTF8/完整结构；重复对象key或任何转义对象key失�
 临时章节排序已重置为原话数降序，最终普通Browse喵趣完整锚点、62项登记完整保持、10000ms/AWAKE读回，本次两个scratch文件已清并核不存在，租约已释放，哈希关闭。原件沿Koma既有237 category-membership：`pgr012-native237-ch677-reader-001/{screen.png,run-metadata.json}`、`pgr012-native237-ch677-return-001/{screen.png,reader.json}`与`pgr012-native237-final-restored-001`。本轮没有改源/App/图标/版本、安装或新增下载。
 
 0.1.5 按官网 `chapterList sort=asc` 的已完整验证目录生成续读位置，保留番外的原位置。Koma `get_chapters` 继续使用相同的原站 ID、标题、日期及分页核对，正文的官网访问合同保持。
+
+## v0.1.6 站点依据与浏览入口
+
+[战双帕弥什官网漫画](https://pns.kurogames.com/comics/comicsOfficial/) 的漫画列表按官网方式请求后返回五部，涵盖灰鸦日常、赛利卡、间章旧闻和多米尼克。宿主直接取官方漫画栏目，源返回空筛选。

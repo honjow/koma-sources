@@ -74,23 +74,6 @@ fn listings(r: &[u8]) -> Result<Value> {
     Ok(json!({ "listings": out }))
 }
 
-fn filters(r: &[u8]) -> Result<Value> {
-    let mut opts: Vec<(&str, String)> = Vec::with_capacity(CATEGORY.len());
-    for &(value, key) in &CATEGORY {
-        opts.push((value, label(r, key)?));
-    }
-    let refs: Vec<(&str, &str)> = opts.iter().map(|(v, l)| (*v, l.as_str())).collect();
-    Ok(search_filters(
-        r,
-        alloc::vec![port_support::select(
-            "category",
-            &label(r, "filter.category")?,
-            "search",
-            &refs
-        )],
-    ))
-}
-
 fn archive(page: usize, query: &str, category: &str) -> Result<(Vec<Value>, bool)> {
     let path = if !category.is_empty() {
         format!("/category/{category}")

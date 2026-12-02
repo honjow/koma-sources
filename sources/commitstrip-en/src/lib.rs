@@ -36,7 +36,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "en",
     description:
-        "English edition of CommitStrip’s webcomic about programmers and life in a web agency.",
+        "Web developers and an illustrator turn shifting client requests, broken code and tech headlines into quick English-language comic strips any coder can relate to.",
     author: "Koma source contributors",
     content_rating: "sfw",
 };
@@ -151,7 +151,12 @@ fn manga(key: &str, title: &str, cover: Option<&Url>) -> Result<Value> {
 }
 
 fn browse(args: &Value, search: bool) -> Result<Value> {
-    if !search && !matches!(args["listingId"].as_str(), Some("latest") | None) {
+    if !search
+        && !matches!(args["listingId"].as_str(), Some("latest") | None)
+        && !args["listingId"]
+            .as_str()
+            .is_some_and(|id| id.starts_with("year:"))
+    {
         return Err("invalid_request");
     }
     let query = match &args["query"] {
@@ -159,9 +164,13 @@ fn browse(args: &Value, search: bool) -> Result<Value> {
         Value::String(q) if search && q.len() <= 512 => q.trim(),
         _ => return Err("invalid_request"),
     };
-    let year = match &args["filters"]["year"] {
-        Value::Null => "",
-        Value::String(year) => year.trim(),
+    let year = match (args["listingId"].as_str(), &args["filters"]["year"]) {
+        (Some(listing), _) if !search && listing.starts_with("year:") => listing
+            .strip_prefix("year:")
+            .filter(|year| year_number(year).is_some())
+            .ok_or("invalid_request")?,
+        (_, Value::Null) => "",
+        (_, Value::String(year)) => year.trim(),
         _ => return Err("invalid_request"),
     };
     if !year.is_empty() && (!query.is_empty() || year_number(year).is_none()) {
@@ -346,18 +355,20 @@ fn run_get_pages(req: &[u8]) -> u32 {
 fn run_get_listings(req: &[u8]) -> u32 {
     respond(req, "get_listings", |_| {
         let name = Labels::new(METADATA, req)?.text("listing.latest", "Latest strips")?;
-        Ok(
-            json!({"listings":[{"id":"latest","name":name,"supportsPaging":true,"supportsFilters":true}]}),
-        )
+        let mut listings = alloc::vec![
+            json!({"id":"latest","name":name,"supportsPaging":true,"supportsFilters":false}),
+        ];
+        // Publish the English year archives confirmed on the original site.
+        for year in [2024, 2022, 2021, 2020, 2019, 2018, 2017, 2016] {
+            listings.push(json!({"id":format!("year:{year}"),"name":year.to_string(),
+                "supportsPaging":true,"supportsFilters":false}));
+        }
+        Ok(json!({"listings":listings}))
     })
 }
 fn run_get_filters(req: &[u8]) -> u32 {
     respond(req, "get_filters", |_| {
-        let label = Labels::new(METADATA, req)?;
-        Ok(json!({"filters":[{"type":"text","id":"year","default":"",
-            "name":label.text("filter.year","Archive year")?,
-            "description":label.text("filter.year_hint","Enter a year from 2012 and clear the keyword.")?
-        }]}))
+        Ok(json!({"filters":[],"useSearchForFilters":false}))
     })
 }
 fn run_get_settings(req: &[u8]) -> u32 {

@@ -55,11 +55,11 @@ koma_source_sdk::koma_source_helpers!();
 const SOURCE_INFO: SourceInfo = SourceInfo {
     id: "com.manhuadui.koma",
     name: "优酷漫画",
-    version: "0.1.8",
+    version: env!("CARGO_PKG_VERSION"),
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "优酷漫画的中文连载漫画，保留同一作品的不同版本。本源提供原站公开免费章节。",
+    description: "兼收中文日漫、轻小说改编、百合同人短篇与韩漫，同一作品还能挑选不同版本来读。",
     content_rating: "nsfw",
 };
 
@@ -937,7 +937,11 @@ fn run_get_pages(req: &[u8]) -> u32 {
 }
 
 fn run_get_listings(_req: &[u8]) -> u32 {
-    response_buffer().write_success("get_listings", r#"{"listings":[{"id":"popular","name":"热门","kind":"popular"}]}"#.as_bytes())
+    response_buffer().write_success(
+        "get_listings",
+        r#"{"listings":[{"id":"popular","name":"热门","kind":"popular","supportsFilters":false}]}"#
+            .as_bytes(),
+    )
 }
 
 fn run_get_home(_req: &[u8]) -> u32 {
@@ -945,7 +949,10 @@ fn run_get_home(_req: &[u8]) -> u32 {
 }
 
 fn run_get_filters(_req: &[u8]) -> u32 {
-    response_buffer().write_success("get_filters", br#"{"filters":[]}"#)
+    response_buffer().write_success(
+        "get_filters",
+        br#"{"filters":[],"useSearchForFilters":false}"#,
+    )
 }
 
 fn run_get_settings(_req: &[u8]) -> u32 {

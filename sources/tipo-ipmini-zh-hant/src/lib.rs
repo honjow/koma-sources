@@ -5,12 +5,12 @@ use koma_source_sdk::{build_get_request, build_post_request, decode_json_body_in
 const SOURCE_INFO: SourceInfo = SourceInfo {
     id: "com.tipo.ipmini.zh-hant.koma",
     name: "IP手札mini! 官方直達專欄",
-    version: "0.1.5",
+    version: "0.1.6",
     api_version: "0.2",
     language: "zh-Hant",
     author: "Koma",
     description:
-        "台灣智慧財產局的《IP手札mini!》，以短漫畫解釋日常會遇到的商標、專利和營業秘密問題。",
+        "臺灣智慧財產局把商標、專利這些容易聽糊塗的概念畫成小故事。替店鋪取名或想保護一個新點子時，可以先從這些短篇讀起。",
     content_rating: "unknown",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

@@ -8,7 +8,39 @@ mod book_site;
 #[path = "../../port_support.rs"]
 mod port_support;
 
-const SITE: book_site::Site = book_site::Site {
+struct SourceSite(book_site::Site);
+
+impl core::ops::Deref for SourceSite {
+    type Target = book_site::Site;
+
+    fn deref(&self) -> &Self::Target {
+        &self.0
+    }
+}
+
+impl SourceSite {
+    fn dispatch(&self, operation: &str, request: &[u8]) -> port_support::Result<serde_json::Value> {
+        // The shared adapter only applies these filters on category feeds.
+        // Keep its requests intact and omit those controls for this source.
+        let mut result = self.0.dispatch(operation, request)?;
+        match operation {
+            "get_listings" => {
+                if let Some(listings) = result["listings"].as_array_mut() {
+                    for listing in listings {
+                        listing["supportsFilters"] = serde_json::Value::Bool(false);
+                    }
+                }
+            }
+            "get_filters" => {
+                result = serde_json::json!({"useSearchForFilters": false, "filters": []})
+            }
+            _ => {}
+        }
+        Ok(result)
+    }
+}
+
+const SITE: SourceSite = SourceSite(book_site::Site {
     mirrors: &[
         "https://hxy4.com",
         "https://qimeitj.com",
@@ -16,7 +48,7 @@ const SITE: book_site::Site = book_site::Site {
     ],
     work_prefix: "/manhua/",
     kind: book_site::Kind::Buding,
-};
+});
 const SOURCE_INFO: SourceInfo = SourceInfo {
     id: "com.budingmanhua.koma",
     name: "布丁漫画",
@@ -24,7 +56,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "布丁漫畫收錄國漫、日漫與韓漫，題材包含戀愛、校園、玄幻、熱血與日常生活。",
+    description: "布丁漫畫裡，日式異世界冒險和韓式穿書戀愛常能在同一頁遇到。剛讀完刀光劍影的武士故事，下一本就能換成靠寫小說闖出名堂的穿越故事。",
     content_rating: "nsfw",
 };
 const SOURCE_CAPS: SourceCapabilities = book_site::CAPABILITIES;

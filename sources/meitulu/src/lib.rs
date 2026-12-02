@@ -22,9 +22,10 @@ const LANGUAGE: &str = "zh-Hans";
 const METADATA: &[u8] = include_bytes!("../metadata.json");
 const SOURCE_INFO: koma_source_sdk::source::SourceInfo = info(
     "com.meitulu.koma", "美图录",
-    "按模特、写真机构与主题整理的高清真人写真图库，收录内地、港台及日韩套图。图集按原站分页完整合并，含成人内容。",
+    "汇集台湾 Beautyleg 外景、内地摄影机构编号套图与日韩写真，许多相册标注了尺寸和张数，含成人内容。",
 );
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {
+    filters: false,
     image_request: true,
     ..CAPS
 };
@@ -271,18 +272,8 @@ fn browse(a: &Value, search: bool, _: &[u8]) -> Result<Value> {
     });
     Ok(port::items(items, next.then_some(page + 1)))
 }
-fn filters(_: &Value, _: &[u8], l: &Labels<'_>) -> Result<Value> {
-    let opts = CATEGORIES
-        .iter()
-        .map(|(k, t)| Ok(option(k, &l.text(&format!("option.category.{k}"), t)?)))
-        .collect::<Result<Vec<_>>>()?;
-    let mut out = vec![
-        json!({"id":"category","type":"select","scope":"search","name":l.text("filter.category","Category")?,"default":"","options":opts}),
-    ];
-    for id in ["tag", "model", "group"] {
-        out.push(json!({"id":id,"type":"text","scope":"search","name":l.text(&format!("filter.{id}"),id)?,"description":l.text("filter.hint","Use one site code and leave the keyword empty.")?,"default":""}));
-    }
-    Ok(json!({"useSearchForFilters":false,"filters":out}))
+fn filters(_: &Value, _: &[u8], _: &Labels<'_>) -> Result<Value> {
+    Ok(json!({"filters":[],"useSearchForFilters":false}))
 }
 fn part_url(root: &Url, n: usize) -> Result<Url> {
     if n == 1 {

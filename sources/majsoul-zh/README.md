@@ -57,3 +57,7 @@ get_chapters使用typed SDK并显式传入既有GALLERY url；此通用元数据
 章序、邻章函数及反向显示投影，get_pages代表回归独立记录。原件同响应回放
 与最终包代表性真实HTTP均保留于Koma审计static-expanded/及static-final-packages.json。
 这些结果不冒充设备安装、图片解码或普通App UI验收。
+
+## v0.1.4 站点依据与浏览入口
+
+[雀魂官网漫画](https://www.maj-soul.com/#/gallery) 的 [图库数据](https://www.maj-soul.com/homepage/scripts/GalleryList.json) 返回 150 条漫画记录，含一姬、二阶堂和魂天神社的小动物。宿主直接取原漫画合集，源返回空筛选。

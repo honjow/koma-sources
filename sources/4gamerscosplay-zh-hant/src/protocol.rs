@@ -28,20 +28,6 @@ fn listings(r: &[u8]) -> Result<Value> {
     }))
 }
 
-fn filters(r: &[u8]) -> Result<Value> {
-    let all = label(r, "filter.any")?;
-    let contest = label(r, "filter.contest")?;
-    Ok(search_filters(
-        r,
-        alloc::vec![port_support::select(
-            "collection",
-            &label(r, "filter.collection")?,
-            "search",
-            &[("", &all), ("contest", &contest)]
-        )],
-    ))
-}
-
 fn payload(s: &str) -> Result<Value> {
     let mut json: Value = serde_json::from_str(s).map_err(|_| "parse_error")?;
     json.as_object_mut()

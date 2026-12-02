@@ -1,4 +1,5 @@
 {
+  "version": "0.1.1",
   "localizedNames": {
     "zh-Hans": "WEBTOON（法语）",
     "zh-Hant": "WEBTOON（法語）",
@@ -19,11 +20,11 @@
     "defaultLocale": "en",
     "messages": {
       "source.description": {
-        "zh-Hans": "WEBTOON 法语分区，收录《Operation : True Love》等官方连载及 CANVAS 创作者漫画。阅读限原站匿名公开章节。",
-        "zh-Hant": "WEBTOON 法語分區，收錄《Operation : True Love》等官方連載及 CANVAS 創作者漫畫。閱讀限原站免登入公開章節。",
-        "en": "WEBTOON’s French catalogue brings together Originals such as Operation : True Love and creator-published CANVAS comics. Reading is limited to chapters available without signing in.",
-        "ja": "『Operation : True Love』などの公式連載と、作家が投稿する CANVAS 作品を掲載する WEBTOON のフランス語版。ログイン不要の公開話を読めます。",
-        "ko": "《Operation : True Love》 등 공식 연재작과 창작자의 CANVAS 만화를 제공하는 WEBTOON 프랑스어판입니다. 로그인 없이 공개된 회차만 읽을 수 있습니다."
+        "zh-Hans": "在法语 WEBTOON，韩国恋爱奇幻有法文译本，法语圈作者也在 CANVAS 上连载自己的故事。想看看法语漫画作者怎样画竖屏长条，这里正合适。",
+        "zh-Hant": "在法語 WEBTOON，韓國戀愛奇幻有法文譯本，法語圈作者也在 CANVAS 上連載自己的故事。想看看法語漫畫作者怎麼畫直式條漫，這裡正合適。",
+        "en": "WEBTOON’s French edition pairs translated Korean romantic fantasy with independent work on CANVAS. See what French-speaking comics creators do with the vertical-scroll format.",
+        "ja": "韓国のロマンスファンタジーをフランス語で読めるWEBTOON。CANVASではフランス語圏の作家が縦読み形式で描くオリジナル作品も楽しめます。",
+        "ko": "한국 로맨스 판타지를 프랑스어로 읽는 WEBTOON입니다. CANVAS에서는 프랑스어권 작가들이 세로 스크롤로 그린 창작 만화도 만날 수 있습니다."
       },
       "error.locked": {
         "zh-Hans": "该章节当前未公开。",

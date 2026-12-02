@@ -1,4 +1,26 @@
 {
+  "version": "0.1.11",
+  "supportsFilters": false,
+  "localizedDescriptions": {
+    "zh-Hans": "在 NamiComi 读繁体中文漫画，可以发现作者自己发表的原创故事。有些作者会为同一部作品发多种语言版本，习惯读繁体的读者也能跟上。",
+    "zh-Hant": "在 NamiComi 讀繁體中文漫畫，可以發現作者自己發表的原創故事。有些作者會為同一部作品發表多種語言版本，習慣讀繁體的讀者也能跟上。",
+    "en": "Find original comics published by their creators on NamiComi and read them in Traditional Chinese. Some artists release the same series in several languages, giving Traditional Chinese readers a way to follow along.",
+    "ja": "NamiComiでは作家自身が発表するオリジナル漫画を繁体字中国語で読めます。複数の言語で連載する作家もいるので、繁体字で作品を追いかけられます。",
+    "ko": "NamiComi에서 작가가 직접 공개한 오리지널 만화를 번체 중국어로 읽을 수 있습니다. 같은 작품을 여러 언어로 연재하는 작가도 있어 번체판으로 이야기를 따라갈 수 있습니다."
+  },
+  "presentation": {
+    "version": 1,
+    "defaultLocale": "zh-Hant",
+    "texts": {
+      "description": {
+        "zh-Hans": "在 NamiComi 读繁体中文漫画，可以发现作者自己发表的原创故事。有些作者会为同一部作品发多种语言版本，习惯读繁体的读者也能跟上。",
+        "zh-Hant": "在 NamiComi 讀繁體中文漫畫，可以發現作者自己發表的原創故事。有些作者會為同一部作品發表多種語言版本，習慣讀繁體的讀者也能跟上。",
+        "en": "Find original comics published by their creators on NamiComi and read them in Traditional Chinese. Some artists release the same series in several languages, giving Traditional Chinese readers a way to follow along.",
+        "ja": "NamiComiでは作家自身が発表するオリジナル漫画を繁体字中国語で読めます。複数の言語で連載する作家もいるので、繁体字で作品を追いかけられます。",
+        "ko": "NamiComi에서 작가가 직접 공개한 오리지널 만화를 번체 중국어로 읽을 수 있습니다. 같은 작품을 여러 언어로 연재하는 작가도 있어 번체판으로 이야기를 따라갈 수 있습니다."
+      }
+    }
+  },
   "identity": {
     "mihon": {
       "sourceIds": [
@@ -27,9 +49,11 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hant": "NamiComi 是漫畫創作者發表作品的平台，此入口收錄繁體中文章節。正文限匿名開放內容，顯示鎖定章節不代表已取得付費權限。",
-        "zh-Hans": "NamiComi 是漫画创作者发表作品的平台，此入口收录繁体中文章节。正文限匿名开放内容，显示锁定章节不代表已取得付费权限。",
-        "en": "NamiComi creators’ Traditional Chinese comics. Public chapters only; visible locked entries do not grant paid access."
+        "zh-Hans": "在 NamiComi 读繁体中文漫画，可以发现作者自己发表的原创故事。有些作者会为同一部作品发多种语言版本，习惯读繁体的读者也能跟上。",
+        "zh-Hant": "在 NamiComi 讀繁體中文漫畫，可以發現作者自己發表的原創故事。有些作者會為同一部作品發表多種語言版本，習慣讀繁體的讀者也能跟上。",
+        "en": "Find original comics published by their creators on NamiComi and read them in Traditional Chinese. Some artists release the same series in several languages, giving Traditional Chinese readers a way to follow along.",
+        "ja": "NamiComiでは作家自身が発表するオリジナル漫画を繁体字中国語で読めます。複数の言語で連載する作家もいるので、繁体字で作品を追いかけられます。",
+        "ko": "NamiComi에서 작가가 직접 공개한 오리지널 만화를 번체 중국어로 읽을 수 있습니다. 같은 작품을 여러 언어로 연재하는 작가도 있어 번체판으로 이야기를 따라갈 수 있습니다."
       }
     }
   }

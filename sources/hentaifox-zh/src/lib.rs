@@ -14,11 +14,11 @@ const WEB: &[u8] = b"https://hentaifox.com";
 const SOURCE_INFO: SourceInfo = SourceInfo {
     id: "com.hentaifox.zh.koma",
     name: "HentaiFox",
-    version: "0.1.9",
+    version: env!("CARGO_PKG_VERSION"),
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "中文成人漫画与同人志。榜单和随机结果可含其他语言，收藏需原站登录。",
+    description: "HentaiFox 的中文成人同人志和短篇适合整本看完。长标题常把原作、社团和译本信息一并写出来，熟悉的角色或画风一眼就能认出来。",
     content_rating: "nsfw",
 };
 #[allow(dead_code)]
@@ -1109,7 +1109,7 @@ fn run_get_image_request(r: &[u8]) -> u32 {
     execute("get_image_request", image_request(r))
 }
 fn run_get_listings(_: &[u8]) -> u32 {
-    let s = r#"{"listings":[{"id":"listing:popular","name":"中文人气","kind":"popular","supportsPaging":true},{"id":"listing:latest","name":"最近更新","kind":"latest","supportsPaging":true}]}"#.as_bytes();
+    let s = r#"{"listings":[{"id":"listing:popular","name":"中文人气","kind":"popular","supportsPaging":true,"supportsFilters":false},{"id":"listing:latest","name":"最近更新","kind":"latest","supportsPaging":true,"supportsFilters":false}]}"#.as_bytes();
     payload_buf()[..s.len()].copy_from_slice(s);
     write_success_payload("get_listings", s.len())
 }

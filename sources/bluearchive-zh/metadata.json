@@ -1,4 +1,25 @@
 {
+  "version": "0.1.4",
+  "localizedDescriptions": {
+    "zh-Hans": "《蔚蓝档案》中国官网的中文四格漫画。任务之外，基沃托斯的学生们也有校园日常和小插曲，几格就能读完一话。",
+    "zh-Hant": "《蔚藍檔案》中國官網的中文四格漫畫。任務之外，奇普托斯的學生們也有校園日常和小插曲，幾格就能讀完一話。",
+    "en": "Official Chinese Blue Archive four-panel comics. Spend a few panels with the students of Kivotos between missions, as they get up to small school-day misadventures.",
+    "ja": "『ブルーアーカイブ』中国公式サイトの中国語4コマ。任務の合間に、キヴォトスの生徒たちの学園生活やちょっとした騒動を数コマで楽しめます。",
+    "ko": "《블루 아카이브》 중국 공식 사이트의 중국어 4컷 만화입니다. 임무 사이사이 키보토스 학생들의 학교생활과 작은 소동을 몇 컷으로 즐길 수 있습니다."
+  },
+  "presentation": {
+    "version": 1,
+    "defaultLocale": "zh-Hans",
+    "texts": {
+      "description": {
+        "zh-Hans": "《蔚蓝档案》中国官网的中文四格漫画。任务之外，基沃托斯的学生们也有校园日常和小插曲，几格就能读完一话。",
+        "zh-Hant": "《蔚藍檔案》中國官網的中文四格漫畫。任務之外，奇普托斯的學生們也有校園日常和小插曲，幾格就能讀完一話。",
+        "en": "Official Chinese Blue Archive four-panel comics. Spend a few panels with the students of Kivotos between missions, as they get up to small school-day misadventures.",
+        "ja": "『ブルーアーカイブ』中国公式サイトの中国語4コマ。任務の合間に、キヴォトスの生徒たちの学園生活やちょっとした騒動を数コマで楽しめます。",
+        "ko": "《블루 아카이브》 중국 공식 사이트의 중국어 4컷 만화입니다. 임무 사이사이 키보토스 학생들의 학교생활과 작은 소동을 몇 컷으로 즐길 수 있습니다."
+      }
+    }
+  },
   "homepage": "https://www.bluearchive-cn.com/official",
   "chapterOrder": "newest_first",
   "localization": {
@@ -6,9 +27,11 @@
     "defaultLocale": "zh-Hans",
     "messages": {
       "source.description": {
-        "zh-Hans": "蔚蓝档案官网发布的中文四格漫画合集，当前收录 15 话，公开浏览无需登录。",
-        "zh-Hant": "蔚藍檔案官網發布的中文四格漫畫合集，當前收錄 15 話，公開瀏覽無需登入。",
-        "en": "Official Chinese four-panel comics from the Blue Archive CN website; currently 15 strips, public browsing."
+        "zh-Hans": "《蔚蓝档案》中国官网的中文四格漫画。任务之外，基沃托斯的学生们也有校园日常和小插曲，几格就能读完一话。",
+        "zh-Hant": "《蔚藍檔案》中國官網的中文四格漫畫。任務之外，奇普托斯的學生們也有校園日常和小插曲，幾格就能讀完一話。",
+        "en": "Official Chinese Blue Archive four-panel comics. Spend a few panels with the students of Kivotos between missions, as they get up to small school-day misadventures.",
+        "ja": "『ブルーアーカイブ』中国公式サイトの中国語4コマ。任務の合間に、キヴォトスの生徒たちの学園生活やちょっとした騒動を数コマで楽しめます。",
+        "ko": "《블루 아카이브》 중국 공식 사이트의 중국어 4컷 만화입니다. 임무 사이사이 키보토스 학생들의 학교생활과 작은 소동을 몇 컷으로 즐길 수 있습니다."
       }
     }
   }

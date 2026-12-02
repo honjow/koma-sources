@@ -14,7 +14,6 @@ use koma_source_sdk::{
     chapters::{Chapter, ChapterOrder, ChapterResponse, ChapterResult},
     json_utils::request_page_number,
     source::{SourceCapabilities, SourceInfo},
-    source_protocol,
 };
 use serde_json::{json, Value};
 use url::Url;
@@ -39,7 +38,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "漫畫manga（mh03.com）的中文漫畫書庫，收錄《一人之下》等分話連載，並按題材整理連載及完結作品。",
+    description: "漫畫manga 偏重中文長篇網漫與網文改編，從民俗異能到古風探案，都能從頭一路追下去。",
     content_rating: "unknown",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {
@@ -294,45 +293,6 @@ fn details(path: &str) -> Result<Value> {
     Ok(value)
 }
 
-fn filters(args: &Value, request: &[u8]) -> Result<Value> {
-    if !source_protocol::feature(request, b"source_filter_scope_header_v1")
-        || !source_protocol::feature(request, b"source_filter_search_without_query_v1")
-    {
-        return Ok(json!({"filters":[]}));
-    }
-    let mut sort = port::select("sort", "排序", "search", SORT);
-    sort["default"] = json!("hits");
-    let mut schema = vec![
-        json!({"type":"header","scope":"search","name":"分类"}),
-        port::select("status", "状态", "search", STATUS),
-        sort,
-    ];
-    let dynamic = source_protocol::feature(request, b"source_filter_fetching_v1");
-    if dynamic {
-        let mut genre =
-            json!({"type":"select","scope":"search","id":"genre","name":"漫画类型","default":""});
-        if args["fetchFilterData"] == true {
-            let doc = document(&port::absolute(BASE, "/category/")?)?;
-            doc.require(".filter-options")?;
-            let mut values = vec![json!({"value":"","label":"全部"})];
-            for link in doc.all(".filter-options a[href*='/tags/']")? {
-                let url = port::absolute(BASE, &link.attr("href")?)?;
-                if site(&url) {
-                    let value = url.path().rsplit('/').next().ok_or("parse_error")?;
-                    values.push(json!({"value":tag_segment(value)?,"label":link.text()?}));
-                }
-            }
-            if values.len() > 1 {
-                genre["options"] = json!(values);
-            } else {
-                return Err("parse_error");
-            }
-        }
-        schema.push(genre);
-    }
-    Ok(json!({"filters":schema,"supportsFilterFetching":dynamic,"useSearchForFilters":true}))
-}
-
 fn run_get_chapters(request: &[u8]) -> ChapterResult<'static, &'static str> {
     let input = port::input(request)?;
     let args = &input["args"];
@@ -417,7 +377,8 @@ fn dispatch(operation: &str, request: &[u8]) -> Result<Value> {
         "get_listings" => Ok(port::listing_list(true, true, false)),
         "get_manga_list" => browse(args, request, false),
         "search" => browse(args, request, true),
-        "get_filters" => filters(args, request),
+        // MCCMS keyword search ignores the directory's category, status and sort.
+        "get_filters" => Ok(json!({"filters":[],"useSearchForFilters":false})),
         "get_manga" if args["mangaId"] == VERIFY_ID => Ok(json!({"manga":verification()})),
         "get_manga" => {
             Ok(json!({"manga":details(&identity(args, "mangaId", "manga:", "/comic_")?)?}))

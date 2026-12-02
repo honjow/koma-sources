@@ -21,7 +21,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "瓜子漫画的热门榜以国漫长篇为主，能找到《从姑获鸟开始》《原来，她们才是主角》等作品。书库还按男频、女频分区。",
+    description: "瓜子漫画专注国产长篇网漫，从民俗奇幻到重生逆袭与修炼升级，适合挑一部慢慢追。",
     content_rating: "safe",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {
@@ -850,7 +850,7 @@ fn run_get_image_request(req: &[u8]) -> u32 {
     write_success_payload("get_image_request", n)
 }
 fn run_get_listings(_r: &[u8]) -> u32 {
-    let b="{\"listings\":[{\"id\":\"popular\",\"name\":\"热门漫画\"},{\"id\":\"latest\",\"name\":\"最新更新\"}]}".as_bytes();
+    let b="{\"listings\":[{\"id\":\"popular\",\"name\":\"热门漫画\",\"supportsFilters\":false},{\"id\":\"latest\",\"name\":\"最新更新\",\"supportsFilters\":false}]}".as_bytes();
     payload_buf()[..b.len()].copy_from_slice(b);
     write_success_payload("get_listings", b.len())
 }
@@ -859,7 +859,7 @@ fn run_get_home(_r: &[u8]) -> u32 {
 }
 fn run_get_filters(_r: &[u8]) -> u32 {
     // Sort has distinct existing popular/latest defaults, so no common default is injected.
-    let d = r#"{"filters":[{"id":"cid","name":"分类","type":"select","options":[{"value":"0","label":"全部"},{"value":"41","label":"耽美"},{"value":"9","label":"恋爱"},{"value":"29","label":"校园"},{"value":"5","label":"霸总"},{"value":"42","label":"都市"},{"value":"8","label":"穿越"},{"value":"23","label":"古风"},{"value":"25","label":"玄幻"},{"value":"31","label":"奇幻"},{"value":"22","label":"科幻"},{"value":"21","label":"灵异"},{"value":"54","label":"动作"},{"value":"11","label":"悬疑"},{"value":"30","label":"冒险"},{"value":"15","label":"搞笑"},{"value":"13","label":"热血"},{"value":"14","label":"恐怖"},{"value":"148","label":"系统"},{"value":"97","label":"逆袭"},{"value":"55","label":"脑洞"},{"value":"61","label":"复仇"},{"value":"17","label":"真人"},{"value":"27","label":"其它"}],"default":"0"},{"id":"city","name":"地区","type":"select","options":[{"value":"0","label":"全部"},{"value":"42","label":"大陆"},{"value":"43","label":"欧美"},{"value":"77","label":"港台"},{"value":"78","label":"日韩"},{"value":"338","label":"国漫"}],"default":"0"},{"id":"audience","name":"受众","type":"select","options":[{"value":"0","label":"全部"},{"value":"1","label":"男频"},{"value":"2","label":"女频"}],"default":"0"},{"id":"is_end","name":"进度","type":"select","options":[{"value":"0","label":"全部"},{"value":"2","label":"连载中"},{"value":"1","label":"已完结"}],"default":"0"},{"id":"sort","name":"排序","type":"select","options":[{"value":"daily","label":"今日热门"},{"value":"hits","label":"人气"},{"value":"update","label":"更新"},{"value":"score","label":"评分"}]}]}"#.as_bytes();
+    let d = r#"{"useSearchForFilters":false,"filters":[{"id":"cid","scope":"search","name":"分类","type":"select","options":[{"value":"0","label":"全部"},{"value":"41","label":"耽美"},{"value":"9","label":"恋爱"},{"value":"29","label":"校园"},{"value":"5","label":"霸总"},{"value":"42","label":"都市"},{"value":"8","label":"穿越"},{"value":"23","label":"古风"},{"value":"25","label":"玄幻"},{"value":"31","label":"奇幻"},{"value":"22","label":"科幻"},{"value":"21","label":"灵异"},{"value":"54","label":"动作"},{"value":"11","label":"悬疑"},{"value":"30","label":"冒险"},{"value":"15","label":"搞笑"},{"value":"13","label":"热血"},{"value":"14","label":"恐怖"},{"value":"148","label":"系统"},{"value":"97","label":"逆袭"},{"value":"55","label":"脑洞"},{"value":"61","label":"复仇"},{"value":"17","label":"真人"},{"value":"27","label":"其它"}],"default":"0"},{"id":"city","scope":"search","name":"地区","type":"select","options":[{"value":"0","label":"全部"},{"value":"42","label":"大陆"},{"value":"43","label":"欧美"},{"value":"77","label":"港台"},{"value":"78","label":"日韩"},{"value":"338","label":"国漫"}],"default":"0"},{"id":"audience","scope":"search","name":"受众","type":"select","options":[{"value":"0","label":"全部"},{"value":"1","label":"男频"},{"value":"2","label":"女频"}],"default":"0"},{"id":"is_end","scope":"search","name":"进度","type":"select","options":[{"value":"0","label":"全部"},{"value":"2","label":"连载中"},{"value":"1","label":"已完结"}],"default":"0"},{"id":"sort","scope":"search","name":"排序","type":"select","options":[{"value":"daily","label":"今日热门"},{"value":"hits","label":"人气"},{"value":"update","label":"更新"},{"value":"score","label":"评分"}]}]}"#.as_bytes();
     payload_buf()[..d.len()].copy_from_slice(d);
     write_success_payload("get_filters", d.len())
 }

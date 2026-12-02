@@ -27,7 +27,7 @@ const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {
     listings: true,
     manga_list: true,
     home: false,
-    filters: HAS_FILTERS,
+    filters: false,
     settings: false,
     credentials: false,
     image_request: true,
@@ -124,7 +124,7 @@ struct C {
     count: Option<usize>,
 }
 fn run_get_listings(r: &[u8]) -> u32 {
-    out(r, "get_listings", input(r).and_then(|_| listings(r)))
+    out(r, "get_listings", input(r).map(|_| listings()))
 }
 fn run_get_manga_list(r: &[u8]) -> u32 {
     out(
@@ -137,7 +137,11 @@ fn run_search(r: &[u8]) -> u32 {
     out(r, "search", input(r).and_then(|v| browse(&v, true)))
 }
 fn run_get_filters(r: &[u8]) -> u32 {
-    out(r, "get_filters", input(r).and_then(|_| filters(r)))
+    out(
+        r,
+        "get_filters",
+        input(r).map(|_| json!({"filters":[],"useSearchForFilters":false})),
+    )
 }
 fn run_get_settings(r: &[u8]) -> u32 {
     out(r, "get_settings", input(r).map(|_| json!({"settings":[]})))
@@ -231,14 +235,4 @@ fn is_picture(u: &Url) -> bool {
         .unwrap_or("")
         .to_ascii_lowercase();
     matches!(ext.as_str(), "jpg" | "jpeg" | "png" | "webp" | "gif")
-}
-fn search_filters(r: &[u8], filters: Vec<Value>) -> Value {
-    json!({
-        "filters": filters,
-        "useSearchForFilters": koma_source_sdk::source_protocol::feature(r, b"source_filter_search_without_query_v1")
-    })
-}
-
-fn listing(r: &[u8], id: &str, key: &str) -> Result<Value> {
-    Ok(json!({"id":id,"name":label(r,key)?,"supportsPaging":true,"supportsFilters":false}))
 }

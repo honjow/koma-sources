@@ -31,7 +31,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     language: "zh-Hant",
     author: "Koma",
     description:
-        "漫畫與譯本平台XCOMIC。本源收錄公開的繁體中文章節，保留同作品的不同發布版本。",
+        "XCOMIC.ME 把日本漫畫和韓國條漫放在同一個書架上。看慣了分頁漫畫，想換一部直式長篇時，可以來這裡找。",
     content_rating: "nsfw",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {
@@ -1867,7 +1867,7 @@ fn run_get_image_request(r: &[u8]) -> u32 {
     execute("get_image_request", image_request(r))
 }
 fn run_get_listings(_: &[u8]) -> u32 {
-    let s="{\"listings\":[{\"id\":\"popular\",\"name\":\"熱門漫畫\",\"supportsPaging\":true},{\"id\":\"latest\",\"name\":\"最新漫畫\",\"supportsPaging\":true}]}".as_bytes();
+    let s="{\"listings\":[{\"id\":\"popular\",\"name\":\"熱門漫畫\",\"supportsPaging\":true,\"supportsFilters\":false},{\"id\":\"latest\",\"name\":\"最新漫畫\",\"supportsPaging\":true,\"supportsFilters\":false}]}".as_bytes();
     payload_buf()[..s.len()].copy_from_slice(s);
     write_success_payload("get_listings", s.len())
 }
@@ -1875,10 +1875,10 @@ fn run_get_home(_: &[u8]) -> u32 {
     write_error("get_home", "not_implemented", "not supported")
 }
 fn run_get_filters(r: &[u8]) -> u32 {
-    // Omitted scope exposes the same values in ordinary browse and search.
+    // Only keyword search exposes these refinements.
     let schema = if filter_host(r) {
-        r###"{"filters":[
-            {"id":"sort","name":"排序","type":"select","options":[
+        r###"{"useSearchForFilters":false,"filters":[
+            {"id":"sort","scope":"search","name":"排序","type":"select","options":[
                 {"value":"field_score","label":"評分"},
                 {"value":"field_update","label":"最近更新"},
                 {"value":"field_create","label":"最近添加"},
@@ -1889,10 +1889,10 @@ fn run_get_filters(r: &[u8]) -> u32 {
                 {"value":"field_comment","label":"評論最多"},
                 {"value":"field_chapter","label":"章節最多"}
             ]},
-            {"id":"year","name":"年份或年份範圍","type":"text"},
-            {"id":"chapMin","name":"最少章節數","type":"text"},
-            {"id":"chapMax","name":"最多章節數","type":"text"},
-            {"id":"originalStatus","name":"原作狀態","type":"multiselect","options":[
+            {"id":"year","scope":"search","name":"年份或年份範圍","type":"text"},
+            {"id":"chapMin","scope":"search","name":"最少章節數","type":"text"},
+            {"id":"chapMax","scope":"search","name":"最多章節數","type":"text"},
+            {"id":"originalStatus","scope":"search","name":"原作狀態","type":"multiselect","options":[
                 {"value":"releasing","label":"連載中"},
                 {"value":"completed","label":"已完結"},
                 {"value":"hiatus","label":"暫停更新"},
@@ -1900,7 +1900,7 @@ fn run_get_filters(r: &[u8]) -> u32 {
                 {"value":"upcoming","label":"即將推出"},
                 {"value":"unknown","label":"未知"}
             ]},
-            {"id":"originalLanguage","name":"原作語言","type":"multiselect","options":[
+            {"id":"originalLanguage","scope":"search","name":"原作語言","type":"multiselect","options":[
                 {"label":"英語","value":"en"},
                 {"label":"法語","value":"fr"},
                 {"label":"葡萄牙語","value":"pt"},
@@ -1980,7 +1980,7 @@ fn run_get_filters(r: &[u8]) -> u32 {
             ]}
         ]}"###.as_bytes()
     } else {
-        br#"{"filters":[]}"#.as_slice()
+        br#"{"useSearchForFilters":false,"filters":[]}"#.as_slice()
     };
     payload_buf()[..schema.len()].copy_from_slice(schema);
     write_success_payload("get_filters", schema.len())

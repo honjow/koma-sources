@@ -1,4 +1,18 @@
 {
+  "presentation": {
+    "version": 1,
+    "defaultLocale": "zh-Hans",
+    "texts": {
+      "description": {
+        "zh-Hans": "汇集台湾 Beautyleg 外景、内地摄影机构编号套图与日韩写真，许多相册标注了尺寸和张数，含成人内容。",
+        "zh-Hant": "匯集台灣 Beautyleg 外景、中國大陸攝影機構的編號套圖與日韓寫真，不少相簿標有尺寸及張數。含成人內容。",
+        "en": "Taiwan’s Beautyleg outdoor shoots, numbered sets from mainland studios, and Japanese and Korean photo sets. Many show sizes and counts. Includes adult content.",
+        "ja": "台湾Beautylegの野外撮影、中国本土の番号付き写真集、日韓の写真集。サイズ・枚数表示多数。成人向けあり。",
+        "ko": "대만 Beautyleg 야외 촬영, 중국 본토 스튜디오의 번호가 붙은 세트, 일·한 화보. 다수는 크기와 장수를 표시합니다. 성인용 포함."
+      }
+    }
+  },
+  "version": "0.1.2",
   "icon": "icon.png",
   "homepage": "https://www.meitulu.me/",
   "minAppVersion": "1.5.5",
@@ -11,11 +25,11 @@
     "ko": "메이투루"
   },
   "localizedDescriptions": {
-    "zh-Hans": "按模特、写真机构与主题整理的高清真人写真图库，收录内地、港台及日韩套图。图集按原站分页完整合并，含成人内容。",
-    "zh-Hant": "依模特兒、寫真機構與主題整理的高畫質真人寫真圖庫，收錄中國大陸、港台及日韓圖集。圖集依原站分頁完整合併，含成人內容。",
-    "en": "High-resolution photo sets from mainland China, Hong Kong, Taiwan, Japan and Korea, organized by model, studio and theme. Includes adult content; each gallery combines all its original pages.",
-    "ja": "中国本土、香港・台湾、日本・韓国の高画質写真集をモデル、撮影スタジオ、テーマ別に掲載。成人向けを含み、同じ写真集の全ページをまとめて表示します。",
-    "ko": "중국 본토와 홍콩·대만, 일본·한국의 고화질 화보를 모델, 스튜디오, 주제별로 제공합니다. 성인 콘텐츠가 포함되며, 같은 화보의 모든 페이지를 하나로 모아 보여 줍니다."
+    "zh-Hans": "汇集台湾 Beautyleg 外景、内地摄影机构编号套图与日韩写真，许多相册标注了尺寸和张数，含成人内容。",
+    "zh-Hant": "匯集台灣 Beautyleg 外景、中國大陸攝影機構的編號套圖與日韓寫真，不少相簿標有尺寸及張數。含成人內容。",
+    "en": "Taiwan’s Beautyleg outdoor shoots, numbered sets from mainland studios, and Japanese and Korean photo sets. Many show sizes and counts. Includes adult content.",
+    "ja": "台湾Beautylegの野外撮影、中国本土の番号付き写真集、日韓の写真集。サイズ・枚数表示多数。成人向けあり。",
+    "ko": "대만 Beautyleg 야외 촬영, 중국 본토 스튜디오의 번호가 붙은 세트, 일·한 화보. 다수는 크기와 장수를 표시합니다. 성인용 포함."
   },
   "localization": {
     "version": 1,
@@ -134,11 +148,11 @@
         "ko": "메이투루"
       },
       "source.description": {
-        "zh-Hans": "按模特、写真机构与主题整理的高清真人写真图库，收录内地、港台及日韩套图。图集按原站分页完整合并，含成人内容。",
-        "zh-Hant": "依模特兒、寫真機構與主題整理的高畫質真人寫真圖庫，收錄中國大陸、港台及日韓圖集。圖集依原站分頁完整合併，含成人內容。",
-        "en": "High-resolution photo sets from mainland China, Hong Kong, Taiwan, Japan and Korea, organized by model, studio and theme. Includes adult content; each gallery combines all its original pages.",
-        "ja": "中国本土、香港・台湾、日本・韓国の高画質写真集をモデル、撮影スタジオ、テーマ別に掲載。成人向けを含み、同じ写真集の全ページをまとめて表示します。",
-        "ko": "중국 본토와 홍콩·대만, 일본·한국의 고화질 화보를 모델, 스튜디오, 주제별로 제공합니다. 성인 콘텐츠가 포함되며, 같은 화보의 모든 페이지를 하나로 모아 보여 줍니다."
+        "zh-Hans": "汇集台湾 Beautyleg 外景、内地摄影机构编号套图与日韩写真，许多相册标注了尺寸和张数，含成人内容。",
+        "zh-Hant": "匯集台灣 Beautyleg 外景、中國大陸攝影機構的編號套圖與日韓寫真，不少相簿標有尺寸及張數。含成人內容。",
+        "en": "Taiwan’s Beautyleg outdoor shoots, numbered sets from mainland studios, and Japanese and Korean photo sets. Many show sizes and counts. Includes adult content.",
+        "ja": "台湾Beautylegの野外撮影、中国本土の番号付き写真集、日韓の写真集。サイズ・枚数表示多数。成人向けあり。",
+        "ko": "대만 Beautyleg 야외 촬영, 중국 본토 스튜디오의 번호가 붙은 세트, 일·한 화보. 다수는 크기와 장수를 표시합니다. 성인용 포함."
       },
       "filter.tag": {
         "zh-Hans": "主题标签",

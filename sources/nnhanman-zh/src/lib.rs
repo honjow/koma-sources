@@ -11,7 +11,7 @@ type E = &'static str;
 type R<T> = Result<T, E>;
 const MAX: usize = 1048576;
 const WEB: &[u8] = b"https://nnhanman.xyz";
-const SOURCE_INFO:SourceInfo=SourceInfo{id:"com.nnhanman.zh.koma",name:"NNHanman",version:env!("CARGO_PKG_VERSION"),api_version:"0.2",language:"zh",author:"Koma",description:"鸟鸟韩漫的中文成人韩漫，按分话连载收录，设有原站排行榜。",content_rating:"nsfw"};
+const SOURCE_INFO:SourceInfo=SourceInfo{id:"com.nnhanman.zh.koma",name:"NNHanman",version:env!("CARGO_PKG_VERSION"),api_version:"0.2",language:"zh",author:"Koma",description:"鸟鸟韩漫主打中文成人韩漫长篇，新开的校园和职场故事，与已经连载数季的作品都能读到。许多话有自己的标题，隔一阵回来续看也容易接上剧情。",content_rating:"nsfw"};
 #[allow(dead_code)]
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {
     search: true,
@@ -1132,9 +1132,9 @@ fn run_get_image_request(r: &[u8]) -> u32 {
 fn run_get_listings(r: &[u8]) -> u32 {
     let p = payload_buf();
     let v = if listing_scope_supported(r) {
-        r#"{"listings":[{"id":"listing:popular","name":"热门","supportsPaging":false},{"id":"listing:latest","name":"最近更新","supportsPaging":false,"supportsFilters":false}]}"#
+        r#"{"listings":[{"id":"listing:popular","name":"热门","supportsPaging":false,"supportsFilters":false},{"id":"listing:latest","name":"最近更新","supportsPaging":false,"supportsFilters":false}]}"#
     } else {
-        r#"{"listings":[{"id":"listing:popular","name":"热门","supportsPaging":false}]}"#
+        r#"{"listings":[{"id":"listing:popular","name":"热门","supportsPaging":false,"supportsFilters":false}]}"#
     }.as_bytes();
     p[..v.len()].copy_from_slice(v);
     write_success_payload("get_listings", v.len())
@@ -1145,10 +1145,11 @@ fn run_get_home(_: &[u8]) -> u32 {
 fn run_get_settings(_: &[u8]) -> u32 {
     write_error("get_settings", "not_implemented", "not supported")
 }
-fn run_get_filters(r: &[u8]) -> u32 {
-    let supported=member(r,b"hostFeatures").ok().flatten().map(|v| { let v=trim_ascii(v); v.starts_with(b"[") && v.ends_with(b"]") && v[1..v.len()-1].split(|c|*c==b',').any(|x|trim_ascii(x)==b"\"source_filter_scope_header_v1\"") }).unwrap_or(false);
-    let v=if supported {r#"{"filters":[{"id":"note","type":"header","name":"分类浏览（搜索时无效）","scope":"browse"},{"id":"genre","name":"分类","type":"select","scope":"browse","options":[{"value":"all","label":"全部"},{"value":"正妹","label":"正妹"},{"value":"恋爱","label":"恋爱"},{"value":"出版漫画","label":"出版漫画"},{"value":"肉慾","label":"肉慾"},{"value":"浪漫","label":"浪漫"},{"value":"大尺度","label":"大尺度"},{"value":"巨乳","label":"巨乳"},{"value":"有夫之婦","label":"有夫之婦"},{"value":"女大生","label":"女大生"},{"value":"狗血劇","label":"狗血劇"},{"value":"同居","label":"同居"},{"value":"好友","label":"好友"},{"value":"調教","label":"調教"},{"value":"动作","label":"动作"},{"value":"後宮","label":"後宮"},{"value":"不倫","label":"不倫"},{"value":"3D","label":"3D"},{"value":"校園","label":"校園"},{"value":"耽美","label":"耽美"},{"value":"日漫","label":"日漫"}]},{"id":"order","name":"排序","type":"select","scope":"browse","options":[{"value":"time","label":"按时间"},{"value":"hits","label":"按热度"}]},{"id":"status","name":"状态","type":"select","scope":"browse","options":[{"value":"all","label":"全部"},{"value":"completed","label":"已完结"},{"value":"serialized","label":"连载中"}]}]}"#.as_bytes()} else {b"{\"filters\":[]}".as_slice()};
-    write_success_payload("get_filters", {let out=payload_buf();out[..v.len()].copy_from_slice(v);v.len()})
+fn run_get_filters(_: &[u8]) -> u32 {
+    // The keyword route and the category route have separate contracts.
+    let data = br#"{"filters":[],"useSearchForFilters":false}"#;
+    payload_buf()[..data.len()].copy_from_slice(data);
+    write_success_payload("get_filters", data.len())
 }
 fn checked_request(ptr: u32, len: u32) -> Option<&'static [u8]> {
     let cap = core::arch::wasm32::memory_size::<0>().checked_mul(65536)?;

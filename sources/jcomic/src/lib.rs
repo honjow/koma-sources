@@ -70,7 +70,8 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "JComic 的成人图集按全彩、单行本、短篇和同人志分栏，也设有《碧蓝幻想》《Fate》等作品的同人专区。",
+    description:
+        "JComic 的成人漫画兼顾适合随手翻的全彩短篇与整本单行本，同人二创与画师原创本都能找到。",
     content_rating: "nsfw",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {
@@ -379,33 +380,18 @@ fn image_request(input: &Value, request: &[u8]) -> Result<Value> {
     Ok(image)
 }
 
-fn filters(request: &[u8]) -> Value {
-    let modes = port::select("mode", "搜索类型", "search", SEARCH_MODES);
-    let categories = CATEGORIES
-        .iter()
-        .map(|category| (*category, *category))
-        .collect::<Vec<_>>();
-    let mut category = port::select(
-        "category",
-        "分类（搜索关键字时无效）",
-        "search",
-        &categories,
-    );
-    category["default"] = json!(CATEGORIES[0]);
-    let mut modes = modes;
+fn filters() -> Value {
+    // Categories use the empty-query route; only the mode applies to keyword search.
+    let mut modes = port::select("mode", "搜索类型", "search", SEARCH_MODES);
     modes["default"] = json!("search");
-    if source_protocol::feature(request, b"source_filter_search_without_query_v1") {
-        json!({"filters":[modes,category],"useSearchForFilters":true})
-    } else {
-        json!({"filters":[modes]})
-    }
+    json!({"filters":[modes],"useSearchForFilters":false})
 }
 
 fn dispatch(operation: &str, request: &[u8]) -> Result<Value> {
     let input = port::input(request)?;
     match operation {
         "get_listings" => Ok(port::listing_list(true, true, false)),
-        "get_filters" => Ok(filters(request)),
+        "get_filters" => Ok(filters()),
         "search" => list(&input, request, true),
         "get_manga_list" => list(&input, request, false),
         "get_manga" => details(&input),

@@ -17,9 +17,11 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hant": "177漫畫收錄中文與日文成人漫畫、全彩 CG 圖集，包含純圖無字畫集；每篇圖集整冊閱讀。",
-        "zh-Hans": "177漫画收录中文与日文成人漫画、全彩 CG 图集，包含纯图无字画集；每篇图集整册阅读。",
-        "en": "Chinese and Japanese adult comic galleries and full-color CG albums on 177, including text-free collections."
+        "zh-Hans": "177 漫画除了中日文成人漫画，也收录以全彩插画为主的 CG 画集。有些画集全程无字，想单纯看画面时可以整册翻完。",
+        "zh-Hant": "177 漫畫除了中日文成人漫畫，也收錄以全彩插畫為主的 CG 畫集。有些畫集全程無字，想單純看畫面時可以整冊翻完。",
+        "en": "177 Manga pairs Chinese- and Japanese-language adult comics with full-color CG art books. Some collections have no text at all, so you can turn through an entire book just for the illustrations.",
+        "ja": "177漫畫では、中国語・日本語の成人向け漫画に加え、フルカラーイラストを集めたCG画集も読めます。文字がまったくない画集もあり、絵だけを眺めたいときに一冊まるごと楽しめます。",
+        "ko": "177만화는 중국어·일본어 성인 만화와 풀컬러 일러스트 중심의 CG 화집을 함께 선보입니다. 글이 전혀 없는 화집도 있어 그림만 보고 싶을 때 한 권을 쭉 넘겨 볼 수 있습니다."
       },
       "listing.popular": {
         "zh-Hant": "熱門排行",
@@ -90,6 +92,27 @@
         "en": "Category",
         "ja": "カテゴリ",
         "ko": "카테고리"
+      }
+    }
+  },
+  "version": "0.1.4",
+  "localizedDescriptions": {
+    "zh-Hans": "177 漫画除了中日文成人漫画，也收录以全彩插画为主的 CG 画集。有些画集全程无字，想单纯看画面时可以整册翻完。",
+    "zh-Hant": "177 漫畫除了中日文成人漫畫，也收錄以全彩插畫為主的 CG 畫集。有些畫集全程無字，想單純看畫面時可以整冊翻完。",
+    "en": "177 Manga pairs Chinese- and Japanese-language adult comics with full-color CG art books. Some collections have no text at all, so you can turn through an entire book just for the illustrations.",
+    "ja": "177漫畫では、中国語・日本語の成人向け漫画に加え、フルカラーイラストを集めたCG画集も読めます。文字がまったくない画集もあり、絵だけを眺めたいときに一冊まるごと楽しめます。",
+    "ko": "177만화는 중국어·일본어 성인 만화와 풀컬러 일러스트 중심의 CG 화집을 함께 선보입니다. 글이 전혀 없는 화집도 있어 그림만 보고 싶을 때 한 권을 쭉 넘겨 볼 수 있습니다."
+  },
+  "presentation": {
+    "version": 1,
+    "defaultLocale": "zh-Hant",
+    "texts": {
+      "description": {
+        "zh-Hans": "177 漫画除了中日文成人漫画，也收录以全彩插画为主的 CG 画集。有些画集全程无字，想单纯看画面时可以整册翻完。",
+        "zh-Hant": "177 漫畫除了中日文成人漫畫，也收錄以全彩插畫為主的 CG 畫集。有些畫集全程無字，想單純看畫面時可以整冊翻完。",
+        "en": "177 Manga pairs Chinese- and Japanese-language adult comics with full-color CG art books. Some collections have no text at all, so you can turn through an entire book just for the illustrations.",
+        "ja": "177漫畫では、中国語・日本語の成人向け漫画に加え、フルカラーイラストを集めたCG画集も読めます。文字がまったくない画集もあり、絵だけを眺めたいときに一冊まるごと楽しめます。",
+        "ko": "177만화는 중국어·일본어 성인 만화와 풀컬러 일러스트 중심의 CG 화집을 함께 선보입니다. 글이 전혀 없는 화집도 있어 그림만 보고 싶을 때 한 권을 쭉 넘겨 볼 수 있습니다."
       }
     }
   }

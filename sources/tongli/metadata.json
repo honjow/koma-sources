@@ -1,4 +1,25 @@
 {
+  "version": "0.1.17",
+  "localizedDescriptions": {
+    "zh-Hans": "东立出版社的繁体中文电子漫画书城，可以跟着《新少年快报》追连载，也能找东立出版的单行本，重温喜欢的作品。",
+    "zh-Hant": "東立出版社的繁體中文電子漫畫書城，可以跟著《新少年快報》追連載，也能找東立出版的單行本，重溫喜歡的作品。",
+    "en": "Tong Li’s Traditional Chinese digital comic bookstore brings together series from its New Shonen Express lineup and collected volumes from the publisher, handy for keeping up or revisiting a favorite.",
+    "ja": "東立出版社の繁体字中国語の電子コミック書店。『新少年快報』の連載を追ったり、東立の単行本で好きな作品を読み返したりできます。",
+    "ko": "둥리출판사의 번체 중국어 전자 만화 서점입니다. 《신소년쾌보》 연재작을 따라가거나 둥리에서 펴낸 단행본으로 좋아하는 작품을 다시 읽을 수 있습니다."
+  },
+  "presentation": {
+    "version": 1,
+    "defaultLocale": "zh-Hans",
+    "texts": {
+      "description": {
+        "zh-Hans": "东立出版社的繁体中文电子漫画书城，可以跟着《新少年快报》追连载，也能找东立出版的单行本，重温喜欢的作品。",
+        "zh-Hant": "東立出版社的繁體中文電子漫畫書城，可以跟著《新少年快報》追連載，也能找東立出版的單行本，重溫喜歡的作品。",
+        "en": "Tong Li’s Traditional Chinese digital comic bookstore brings together series from its New Shonen Express lineup and collected volumes from the publisher, handy for keeping up or revisiting a favorite.",
+        "ja": "東立出版社の繁体字中国語の電子コミック書店。『新少年快報』の連載を追ったり、東立の単行本で好きな作品を読み返したりできます。",
+        "ko": "둥리출판사의 번체 중국어 전자 만화 서점입니다. 《신소년쾌보》 연재작을 따라가거나 둥리에서 펴낸 단행본으로 좋아하는 작품을 다시 읽을 수 있습니다."
+      }
+    }
+  },
   "identity": {
     "mihon": {
       "sourceIds": [
@@ -26,9 +47,11 @@
     "defaultLocale": "zh-Hans",
     "messages": {
       "source.description": {
-        "zh-Hans": "東立电子书的漫画书库，按卷册与连载话数收录；部分内容需付费或受地区限制。",
-        "zh-Hant": "東立電子書的漫畫書庫，按卷冊與連載話數收錄；部分內容需付費或受地區限制。",
-        "en": "Tong Li’s e-book manga catalogue, organised by volumes and serial chapters. Some content is paid or region-restricted."
+        "zh-Hans": "东立出版社的繁体中文电子漫画书城，可以跟着《新少年快报》追连载，也能找东立出版的单行本，重温喜欢的作品。",
+        "zh-Hant": "東立出版社的繁體中文電子漫畫書城，可以跟著《新少年快報》追連載，也能找東立出版的單行本，重溫喜歡的作品。",
+        "en": "Tong Li’s Traditional Chinese digital comic bookstore brings together series from its New Shonen Express lineup and collected volumes from the publisher, handy for keeping up or revisiting a favorite.",
+        "ja": "東立出版社の繁体字中国語の電子コミック書店。『新少年快報』の連載を追ったり、東立の単行本で好きな作品を読み返したりできます。",
+        "ko": "둥리출판사의 번체 중국어 전자 만화 서점입니다. 《신소년쾌보》 연재작을 따라가거나 둥리에서 펴낸 단행본으로 좋아하는 작품을 다시 읽을 수 있습니다."
       }
     }
   }

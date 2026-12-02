@@ -1,4 +1,5 @@
 {
+  "version": "0.1.6",
   "homepage": "https://m.hipmh.com",
   "localizedNames": {"zh-Hans":"嬉皮漫画","zh-Hant":"嬉皮漫畫","en":"Xipi Manhua"},
   "requestLimits": [{"group":"xipi-api","hosts":["hipapi1.s3file.top"],"permits":4,"periodMs":1000}],
@@ -7,9 +8,11 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "嬉皮的书库混合国漫和韩漫，热门里既有《一人之下》，也有《剑尊归来》《某天成为魔神》这类韩国武侠条漫。",
-        "zh-Hant": "嬉皮的書庫混合中國漫畫和韓漫，熱門裡既有《一人之下》，也有《劍尊歸來》《某天成為魔神》這類韓國武俠條漫。",
-        "en": "Xipi mixes Chinese and Korean webcomics. Its popular shelf includes The Outcast and Korean martial-arts series such as Return of the Mount Hua Sect and Nano Machine."
+        "zh-Hans": "嬉皮漫画把国产玄幻和韩式武林条漫放在同一个书库。想追重生逆袭、门派恩怨和闯关升级的长篇，两边都有得选。",
+        "zh-Hant": "嬉皮漫畫把中國玄幻與韓式武林條漫放在同一個書庫。想追重生逆襲、門派恩怨與闖關升級的長篇，兩邊都有得選。",
+        "en": "Xipi brings Chinese fantasy and Korean murim webtoons together. Pick up a long-running tale of second chances, rival martial sects or heroes fighting their way up the ranks.",
+        "ja": "中国の玄幻漫画と韓国の武林ウェブトゥーンが並ぶ嬉皮漫画。転生からの逆転劇、武術の流派同士の因縁、強くなっていく主人公を描く長編がそろいます。",
+        "ko": "중국 현환 만화와 한국 무림 웹툰을 한곳에 모았습니다. 회귀 후의 역전극, 문파의 은원, 주인공이 강해지는 장편을 두루 만날 수 있습니다."
       }
     }
   }

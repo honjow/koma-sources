@@ -6,3 +6,7 @@
 - 打包后的 WASM 已对照四组域名请求及旧标识。237 实际导入后确认四个选项、保存 .cc 及网页入口跳到 `favcomic.cc/lander`。.com 和 .cc 的真实目录均未加载，另外两个域名在本机同样返回域名停放页。正式候选最低要求 Koma 1.5.5。
 
 [上游固定模块](https://github.com/keiyoushi/extensions-source/tree/f1d882a93ef34a33dc4f4467753ad5f99eab43f4/src/zh/favcomic)
+
+## v0.1.1 站点依据与浏览入口
+
+主站和 `/boy`、`/search` 本次均未建立 TLS，`.xyz` 返回停放页脚本，`.net`、`.cc` 证书与域名不符。文案按[固定上游源码](https://github.com/keiyoushi/extensions-source/tree/f1d882a93ef34a33dc4f4467753ad5f99eab43f4/src/zh/favcomic)和已索引的喜漫页面描述撰写。上游 `/search` 能同时接收关键词与地区、完结状态等条件，故保留关键词搜索筛选。浏览由排行、最近更新栏目直接发起请求，空词不再启用筛选搜索。

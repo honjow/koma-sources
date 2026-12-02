@@ -6,9 +6,32 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "《我是马克》为《今周刊》创作的「图文并靠」专栏。马克用短漫画画办公室的人情世故和上班族的日常。",
-        "zh-Hant": "《我是馬克》為《今周刊》創作的「圖文並靠」專欄。馬克用短漫畫畫辦公室的人情世故和上班族的日常。",
-        "en": "Mark Lee's Business Today comic column turns office politics and everyday working life into short cartoons."
+        "zh-Hans": "老板改口、同事甩锅，还有打工人心里的小算盘。马克在《今周刊》的「图文并靠」里把这些办公室默契画成带点自嘲的职场讽刺。",
+        "zh-Hant": "老闆改口、同事甩鍋，還有上班族心裡的小算盤。馬克在《今周刊》的「圖文並靠」裡，把這些辦公室默契畫成帶點自嘲的職場諷刺。",
+        "en": "Bosses change their minds, coworkers pass the buck, and employees quietly do the math. Mark’s illustrated Business Today column turns those unwritten office rules into self-deprecating workplace satire.",
+        "ja": "上司の朝令暮改、同僚の責任の押し付け合い、社員の胸の内。マークが台湾の『今周刊』で連載する「圖文並靠」は、職場の暗黙のルールを自虐まじりに風刺します。",
+        "ko": "말을 바꾸는 상사, 책임을 떠넘기는 동료, 속으로 계산기를 두드리는 직장인. 마크는 대만 《今周刊》의 ‘圖文並靠’ 연재에서 사무실의 암묵적인 규칙을 자조 섞인 유머로 그립니다."
+      }
+    }
+  },
+  "version": "0.1.6",
+  "localizedDescriptions": {
+    "zh-Hans": "老板改口、同事甩锅，还有打工人心里的小算盘。马克在《今周刊》的「图文并靠」里把这些办公室默契画成带点自嘲的职场讽刺。",
+    "zh-Hant": "老闆改口、同事甩鍋，還有上班族心裡的小算盤。馬克在《今周刊》的「圖文並靠」裡，把這些辦公室默契畫成帶點自嘲的職場諷刺。",
+    "en": "Bosses change their minds, coworkers pass the buck, and employees quietly do the math. Mark’s illustrated Business Today column turns those unwritten office rules into self-deprecating workplace satire.",
+    "ja": "上司の朝令暮改、同僚の責任の押し付け合い、社員の胸の内。マークが台湾の『今周刊』で連載する「圖文並靠」は、職場の暗黙のルールを自虐まじりに風刺します。",
+    "ko": "말을 바꾸는 상사, 책임을 떠넘기는 동료, 속으로 계산기를 두드리는 직장인. 마크는 대만 《今周刊》의 ‘圖文並靠’ 연재에서 사무실의 암묵적인 규칙을 자조 섞인 유머로 그립니다."
+  },
+  "presentation": {
+    "version": 1,
+    "defaultLocale": "zh-Hant",
+    "texts": {
+      "description": {
+        "zh-Hans": "老板改口、同事甩锅，还有打工人心里的小算盘。马克在《今周刊》的「图文并靠」里把这些办公室默契画成带点自嘲的职场讽刺。",
+        "zh-Hant": "老闆改口、同事甩鍋，還有上班族心裡的小算盤。馬克在《今周刊》的「圖文並靠」裡，把這些辦公室默契畫成帶點自嘲的職場諷刺。",
+        "en": "Bosses change their minds, coworkers pass the buck, and employees quietly do the math. Mark’s illustrated Business Today column turns those unwritten office rules into self-deprecating workplace satire.",
+        "ja": "上司の朝令暮改、同僚の責任の押し付け合い、社員の胸の内。マークが台湾の『今周刊』で連載する「圖文並靠」は、職場の暗黙のルールを自虐まじりに風刺します。",
+        "ko": "말을 바꾸는 상사, 책임을 떠넘기는 동료, 속으로 계산기를 두드리는 직장인. 마크는 대만 《今周刊》의 ‘圖文並靠’ 연재에서 사무실의 암묵적인 규칙을 자조 섞인 유머로 그립니다."
       }
     }
   }

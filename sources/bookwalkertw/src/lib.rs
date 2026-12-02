@@ -34,7 +34,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh-Hant",
     author: "Koma",
-    description: "台灣漫讀的繁體中文電子書店。漫畫區有出版社發行的日漫台版和台灣原創漫畫，以電子書卷冊上架，許多書可試閱。",
+    description: "BOOK☆WALKER 台版把日漫的繁中單行本、台灣原創漫畫和獨家的「店長創作祭」作品集放進同一家電子書店。許多卷冊可以先試閱幾頁，看看台版翻譯和排版合不合口味。",
     content_rating: "unknown",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {
@@ -207,26 +207,17 @@ fn toggle(args: &Value, field: &str) -> Result<bool> {
     }
 }
 
-fn filters(request: &[u8]) -> Value {
-    let search_route = source_protocol::feature(request, b"source_filter_search_without_query_v1")
-        && source_protocol::feature(request, b"source_filter_scope_header_v1");
+fn filters() -> Value {
     let mut sort = port::select("order", "排序", "search", SORTS);
     sort["default"] = json!("rank");
     let category = port::select("category", "分類", "search", CATEGORIES);
-    let mut filters = [
+    let filters = [
         sort,
         category,
-        json!({"type":"boolean","id":"serial","name":"連載","default":false}),
-        json!({"type":"boolean","id":"all_ages","name":"全年齡","default":false}),
+        json!({"type":"boolean","scope":"search","id":"serial","name":"連載","default":false}),
+        json!({"type":"boolean","scope":"search","id":"all_ages","name":"全年齡","default":false}),
     ];
-    for filter in &mut filters {
-        if search_route {
-            filter["scope"] = json!("search");
-        } else if let Some(object) = filter.as_object_mut() {
-            object.remove("scope");
-        }
-    }
-    json!({"filters":filters,"useSearchForFilters":search_route})
+    json!({"filters":filters,"useSearchForFilters":false})
 }
 
 fn text(node: &Node, selector: &str) -> Result<Option<String>> {
@@ -846,7 +837,7 @@ fn run(op: &str, request: &[u8]) -> u32 {
                 list(args, request_page_number(request), Some(listing), cause)
             }
             "get_listings" => Ok(port::listing_list(true, true, false)),
-            "get_filters" => Ok(filters(request)),
+            "get_filters" => Ok(filters()),
             "get_manga" => Ok(json!({"manga":catalog(&manga_arg(args)?, false, args["mangaUrl"].as_str())?.0})),
             "get_pages" => pages(request, args),
             "get_image_request" => publus::image(request, args),

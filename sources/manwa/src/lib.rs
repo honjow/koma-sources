@@ -75,13 +75,13 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "manwa.me 的公开目录和章节。",
+    description: "喜欢用中文追韩漫的话，可以在这里找耽美和女性向恋爱，也能换口味翻翻百合或日漫短篇。这里既能找篇幅不长的完结故事，也能接着追分季连载。",
     content_rating: "unknown",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {
     listings: true,
     manga_list: true,
-    filters: true,
+    filters: false,
     settings: true,
     image_request: true,
     ..SourceCapabilities::CORE
@@ -338,15 +338,29 @@ fn latest(site: &Site<'_>, page: usize) -> Result<Value> {
     Ok(port::items(items, next))
 }
 
-fn search(site: &Site<'_>, page: usize) -> Result<Value> {
+fn search(site: &Site<'_>, page: usize, listing_genre: Option<&str>) -> Result<Value> {
     let args = &site.input["args"];
-    let query = args["query"].as_str().ok_or("invalid_request")?;
+    let query = if listing_genre.is_some() {
+        ""
+    } else {
+        args["query"].as_str().ok_or("invalid_request")?
+    };
     // The reference routes hyphenated queries to the same unkeyed taxonomy form as blank queries.
     let booklist = query.is_empty() || query.contains('-');
     let mut url = site.url(if booklist { "/booklist" } else { "/search" })?;
     {
         let mut params = url.query_pairs_mut();
-        if booklist {
+        if let Some(genre) = listing_genre {
+            // The site exposes genre tabs through its unkeyed category form.
+            // A top-level tab always uses that genre with the site's other defaults.
+            params.extend_pairs([
+                ("end", ""),
+                ("gender", genre),
+                ("area", ""),
+                ("sort", "-1"),
+                ("tag", ""),
+            ]);
+        } else if booklist {
             for (key, _, options) in FILTERS {
                 let value = args["filters"].get(key);
                 let value = if value.is_some() {
@@ -550,49 +564,6 @@ fn image_request(input: &Value, request: &[u8]) -> Result<Value> {
     Ok(image)
 }
 
-fn filters(site: &Site<'_>, request: &[u8]) -> Result<Value> {
-    let mut fields = FILTERS
-        .iter()
-        .map(|(key, name, options)| {
-            let mut filter = port::select(key, name, "search", options);
-            filter["default"] = json!(options[0].0);
-            filter
-        })
-        .collect::<Vec<_>>();
-    let fetch = source_protocol::feature(request, b"source_filter_fetching_v1");
-    if fetch {
-        let mut field =
-            json!({"type":"multiselect","id":"tags","name":"标签","scope":"search","default":[]});
-        if site.input["args"]["fetchFilterData"] == true {
-            let doc = site.document(&site.url("/booklist")?)?;
-            let mut tags = Vec::new();
-            let mut seen = BTreeSet::new();
-            for option in doc.all("div.manga-filter-row.tags > a")? {
-                let label = option.text()?;
-                let value = option.attr("data-val").unwrap_or_default();
-                if label.is_empty() {
-                    continue;
-                }
-                let value = if tags.is_empty() || value.is_empty() {
-                    ALL_TAGS.to_string()
-                } else {
-                    value
-                };
-                if seen.insert(value.clone()) {
-                    tags.push(json!({"value":value,"label":label}));
-                }
-            }
-            if tags.is_empty() {
-                tags.push(json!({"value":ALL_TAGS,"label":"全部"}));
-            }
-            field["options"] = json!(tags);
-        }
-        fields.push(field);
-    }
-    Ok(json!({"filters":fields,"supportsFilterFetching":fetch,
-        "useSearchForFilters":source_protocol::feature(request, b"source_filter_search_without_query_v1")}))
-}
-
 fn settings() -> Value {
     let mirrors = MIRRORS
         .iter()
@@ -613,7 +584,20 @@ fn settings() -> Value {
 fn dispatch(operation: &str, request: &[u8]) -> Result<Value> {
     let input = port::input(request)?;
     match operation {
-        "get_listings" => return Ok(port::listing_list(true, false, false)),
+        "get_listings" => {
+            let mut output = port::listing_list(true, false, false);
+            let listings = output["listings"].as_array_mut().ok_or("internal_error")?;
+            for (genre, name) in &GENDERS[1..] {
+                listings.push(json!({
+                    "id": format!("genre:{genre}"),
+                    "name": name,
+                    "supportsPaging": true,
+                    "supportsFilters": false
+                }));
+            }
+            return Ok(output);
+        }
+        "get_filters" => return Ok(json!({"filters":[],"useSearchForFilters":false})),
         "get_settings" => return Ok(settings()),
         "get_image_request" => return image_request(&input, request),
         _ => {}
@@ -621,12 +605,18 @@ fn dispatch(operation: &str, request: &[u8]) -> Result<Value> {
     let site = Site::new(&input)?;
     let page = request_page_number(request);
     match operation {
-        "get_filters" => filters(&site, request),
-        "search" => search(&site, page),
+        "search" => search(&site, page, None),
         "get_manga_list" => match input["args"]["listingId"].as_str() {
             Some("popular") => popular(&site),
             Some("latest") => latest(&site, page),
-            _ => Err("invalid_request"),
+            Some(id) => {
+                let genre = id.strip_prefix("genre:").ok_or("invalid_request")?;
+                if !GENDERS[1..].iter().any(|(value, _)| *value == genre) {
+                    return Err("invalid_request");
+                }
+                search(&site, page, Some(genre))
+            }
+            None => Err("invalid_request"),
         },
         "get_manga" => details(&site),
         "get_pages" => pages(&site),

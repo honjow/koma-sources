@@ -56,7 +56,8 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "喜漫漫画。",
+    description:
+        "汇集日漫、韩漫与华语长短篇，无论追更连载还是找完结好作都很顺手，也收录成人漫画和写真。",
     content_rating: "mixed",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {
@@ -426,7 +427,7 @@ fn filters() -> Value {
     {
         entry["default"] = json!(default);
     }
-    json!({"filters":fields,"useSearchForFilters":true})
+    json!({"filters":fields,"useSearchForFilters":false})
 }
 fn settings() -> Value {
     let options = |values: &[(&str, &str)]| {

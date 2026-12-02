@@ -1,4 +1,5 @@
 {
+  "version": "0.1.1",
   "icon": "icon.png",
   "homepage": "https://aralosbd.fr/",
   "minAppVersion": "1.5.5",
@@ -10,11 +11,11 @@
     "ko": "AralosBD"
   },
   "localizedDescriptions": {
-    "zh-Hans": "法语漫画站，收录原创及翻译作品，包括《GhostBlade》和《Ramia-Yana》。",
-    "zh-Hant": "法語漫畫站，收錄原創及翻譯作品，包括《GhostBlade》和《Ramia-Yana》。",
-    "en": "French-language comics with original works and translations, including GhostBlade and Ramia-Yana.",
-    "ja": "『GhostBlade』『Ramia-Yana』など、フランス語のオリジナル漫画と翻訳作品を掲載。",
-    "ko": "GhostBlade와 Ramia-Yana 등 프랑스어 창작 및 번역 만화를 모았습니다."
+    "zh-Hans": "法国独立作者的漫画和海外作品的法语译本在这里相遇。喜欢全彩奇幻、赛博朋克或竖屏条漫，都能找到免费、无广告的作品。",
+    "zh-Hant": "法國獨立作者的漫畫和海外作品的法語譯本在這裡相遇。喜歡全彩奇幻、賽博龐克或直式條漫，都能找到免費、無廣告的作品。",
+    "en": "Independent French comics meet French translations of international work. Explore full-color fantasy and cyberpunk alongside vertical-scroll comics, with no charge or ads.",
+    "ja": "フランスのインディー作家の漫画と海外作品のフランス語訳が集まるサイト。フルカラーのファンタジーやサイバーパンク、縦読み漫画を広告なしで無料で楽しめます。",
+    "ko": "프랑스 독립 작가의 만화와 프랑스어로 번역된 해외 작품을 만나는 곳입니다. 풀컬러 판타지와 사이버펑크, 세로 스크롤 만화를 광고 없이 무료로 읽을 수 있습니다."
   },
   "requestLimits": [
     {
@@ -80,11 +81,11 @@
         "ko": "AralosBD"
       },
       "source.description": {
-        "zh-Hans": "法语漫画站，收录原创及翻译作品，包括《GhostBlade》和《Ramia-Yana》。",
-        "zh-Hant": "法語漫畫站，收錄原創及翻譯作品，包括《GhostBlade》和《Ramia-Yana》。",
-        "en": "French-language comics with original works and translations, including GhostBlade and Ramia-Yana.",
-        "ja": "『GhostBlade』『Ramia-Yana』など、フランス語のオリジナル漫画と翻訳作品を掲載。",
-        "ko": "GhostBlade와 Ramia-Yana 등 프랑스어 창작 및 번역 만화를 모았습니다."
+        "zh-Hans": "法国独立作者的漫画和海外作品的法语译本在这里相遇。喜欢全彩奇幻、赛博朋克或竖屏条漫，都能找到免费、无广告的作品。",
+        "zh-Hant": "法國獨立作者的漫畫和海外作品的法語譯本在這裡相遇。喜歡全彩奇幻、賽博龐克或直式條漫，都能找到免費、無廣告的作品。",
+        "en": "Independent French comics meet French translations of international work. Explore full-color fantasy and cyberpunk alongside vertical-scroll comics, with no charge or ads.",
+        "ja": "フランスのインディー作家の漫画と海外作品のフランス語訳が集まるサイト。フルカラーのファンタジーやサイバーパンク、縦読み漫画を広告なしで無料で楽しめます。",
+        "ko": "프랑스 독립 작가의 만화와 프랑스어로 번역된 해외 작품을 만나는 곳입니다. 풀컬러 판타지와 사이버펑크, 세로 스크롤 만화를 광고 없이 무료로 읽을 수 있습니다."
       },
       "listing.popular": {
         "zh-Hans": "热门",

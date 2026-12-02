@@ -1,4 +1,26 @@
 {
+  "version": "0.1.20",
+  "supportsFilters": false,
+  "localizedDescriptions": {
+    "zh-Hans": "在 MangaDex 找简体中文汉化。从日漫到独立短篇，可以用熟悉的译名找作品；遇到同一话有多个译本，也能按汉化组选择。",
+    "zh-Hant": "在 MangaDex 找簡體中文漢化。從日漫到獨立短篇，可以用熟悉的譯名找作品。遇到同一話有多個譯本，也能按漢化組選擇。",
+    "en": "Find Simplified Chinese fan translations on MangaDex, from Japanese manga to independent shorts. Search by a familiar translated title and choose a group when a chapter has multiple versions.",
+    "ja": "MangaDexの簡体字中国語版。日本の漫画から自主制作の短編まで、見慣れた翻訳タイトルで探せます。同じ話に複数の版があれば翻訳グループを選べます。",
+    "ko": "MangaDex에서 일본 만화부터 독립 단편까지 간체 중국어 번역판을 찾아보세요. 익숙한 번역 제목으로 검색하고, 같은 회차의 판본이 여럿이면 번역 팀을 고를 수 있습니다."
+  },
+  "presentation": {
+    "version": 1,
+    "defaultLocale": "zh-Hans",
+    "texts": {
+      "description": {
+        "zh-Hans": "在 MangaDex 找简体中文汉化。从日漫到独立短篇，可以用熟悉的译名找作品；遇到同一话有多个译本，也能按汉化组选择。",
+        "zh-Hant": "在 MangaDex 找簡體中文漢化。從日漫到獨立短篇，可以用熟悉的譯名找作品。遇到同一話有多個譯本，也能按漢化組選擇。",
+        "en": "Find Simplified Chinese fan translations on MangaDex, from Japanese manga to independent shorts. Search by a familiar translated title and choose a group when a chapter has multiple versions.",
+        "ja": "MangaDexの簡体字中国語版。日本の漫画から自主制作の短編まで、見慣れた翻訳タイトルで探せます。同じ話に複数の版があれば翻訳グループを選べます。",
+        "ko": "MangaDex에서 일본 만화부터 독립 단편까지 간체 중국어 번역판을 찾아보세요. 익숙한 번역 제목으로 검색하고, 같은 회차의 판본이 여럿이면 번역 팀을 고를 수 있습니다."
+      }
+    }
+  },
   "identity": {
     "mihon": {
       "sourceIds": [
@@ -27,9 +49,11 @@
     "defaultLocale": "zh-Hans",
     "messages": {
       "source.description": {
-        "zh-Hans": "MangaDex站内标记为简体中文的漫画章节版本。只收录站内托管章节，不包含外站阅读链接。",
-        "zh-Hant": "MangaDex站內標記為簡體中文的漫畫章節版本。只收錄站內託管章節，不包含外站閱讀連結。",
-        "en": "MangaDex chapters tagged as Simplified Chinese. Only on-site chapters are included, not external reading links."
+        "zh-Hans": "在 MangaDex 找简体中文汉化。从日漫到独立短篇，可以用熟悉的译名找作品；遇到同一话有多个译本，也能按汉化组选择。",
+        "zh-Hant": "在 MangaDex 找簡體中文漢化。從日漫到獨立短篇，可以用熟悉的譯名找作品。遇到同一話有多個譯本，也能按漢化組選擇。",
+        "en": "Find Simplified Chinese fan translations on MangaDex, from Japanese manga to independent shorts. Search by a familiar translated title and choose a group when a chapter has multiple versions.",
+        "ja": "MangaDexの簡体字中国語版。日本の漫画から自主制作の短編まで、見慣れた翻訳タイトルで探せます。同じ話に複数の版があれば翻訳グループを選べます。",
+        "ko": "MangaDex에서 일본 만화부터 독립 단편까지 간체 중국어 번역판을 찾아보세요. 익숙한 번역 제목으로 검색하고, 같은 회차의 판본이 여럿이면 번역 팀을 고를 수 있습니다."
       }
     }
   }

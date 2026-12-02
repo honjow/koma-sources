@@ -76,7 +76,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "漫蛙漫畫（manwacn.cc）的榜單以韓漫為主，可以找到 BL、GL 和 TL 連載。同一部作品有時會分開列出台版和其他譯本。",
+    description: "漫蛙有大量中文譯本的韓漫，BL、GL 和 TL 都有各自的長篇連載。有些作品同時收錄不同譯本，也能找到台版用詞和譯名。",
     content_rating: "nsfw",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {
@@ -282,15 +282,22 @@ fn list(input: &Value, request_bytes: &[u8], search: bool) -> Result<Value> {
                 .collect::<Result<Vec<_>>>()?;
             path.push_str(&tags.join("-"));
         }
-        let fallback = if args["listingId"] == "latest" {
-            "0"
-        } else {
-            "3"
+        let listing = args["listingId"].as_str().unwrap_or("popular");
+        let fallback = match listing {
+            "latest" => "0",
+            "recent" => "1",
+            _ => "3",
         };
-        let field = |key, options, default| {
-            selected(args, key, options, default)?
-                .parse::<i32>()
-                .map_err(|_| "invalid_request")
+        let field = |key, options: &[(&str, &str)], default| {
+            let value = match listing.split_once(':') {
+                Some((kind, value)) if kind == key => options
+                    .iter()
+                    .find(|(id, _)| *id == value)
+                    .map(|entry| entry.0)
+                    .ok_or("invalid_request")?,
+                _ => selected(args, key, options, default)?,
+            };
+            value.parse::<i32>().map_err(|_| "invalid_request")
         };
         let body = json!({"page":{"page":page,"pageSize":count},"sort":field("sort",SORTS,fallback)?,
             "comic":{"status":field("status",STATES,"-1")?,"day":field("day",DAYS,"0")?,
@@ -451,50 +458,35 @@ fn image(input: &Value) -> Result<Value> {
     }
     Ok(result)
 }
-fn has(input: &Value, feature: &str) -> bool {
-    input["hostFeatures"]
-        .as_array()
-        .is_some_and(|features| features.iter().any(|f| f == feature))
-}
-fn filters(input: &Value) -> Result<Value> {
-    let mut fields = vec![
-        port::select("field", "搜索范围", "search", FIELDS),
-        port::select("sort", "排序", "browse", SORTS),
-        port::select("status", "状态", "browse", STATES),
-        port::select("area", "地区", "browse", AREAS),
-        port::select("level", "等级", "browse", LEVELS),
-        port::select("day", "更新日", "browse", DAYS),
-    ];
-    for (field, value) in fields.iter_mut().zip(["keyword", "3", "-1", "0", "0", "0"]) {
-        field["default"] = json!(value);
-    }
-    let fetch = has(input, "source_filter_fetching_v1");
-    if fetch {
-        let mut option =
-            json!({"type":"multiselect","id":"tags","name":"标签","scope":"browse","default":[]});
-        if input["args"]["fetchFilterData"] == true {
-            let doc = Node::parse(&port::get(&format!("{WEB}/cate/"))?)?;
-            let tags = doc
-                .all(".ctag a[href^='/cate/'][data-value]")?
-                .iter()
-                .filter_map(|a| {
-                    let href = a.attr("href").ok()?;
-                    let tag = href.trim_end_matches('/').rsplit('/').next()?;
-                    let title = a.text().ok()?;
-                    (!tag.is_empty() && !title.is_empty())
-                        .then(|| json!({"value":tag,"label":title}))
-                })
-                .collect::<Vec<_>>();
-            option["options"] = json!(tags);
+fn listings() -> Value {
+    let mut output = port::listing_list(true, true, false);
+    if let Some(listings) = output["listings"].as_array_mut() {
+        listings.push(
+            json!({"id":"recent","name":"最新上架","supportsPaging":true,"supportsFilters":false}),
+        );
+        for (kind, choices) in [
+            ("status", &STATES[1..]),
+            ("area", &AREAS[1..5]),
+            ("day", &DAYS[1..]),
+        ] {
+            for (id, name) in choices {
+                listings.push(json!({"id":format!("{kind}:{id}"),"name":name,
+                    "supportsPaging":true,"supportsFilters":false}));
+            }
         }
-        fields.push(option);
     }
-    Ok(json!({"filters":fields,"supportsFilterFetching":fetch}))
+    output
+}
+
+fn filters() -> Value {
+    let mut field = port::select("field", "搜索范围", "search", FIELDS);
+    field["default"] = json!("keyword");
+    json!({"filters":[field],"useSearchForFilters":false})
 }
 fn run(op: &str, request: &[u8]) -> u32 {
     let result = port::input(request).and_then(|input| match op {
-        "get_listings" => Ok(port::listing_list(true,true,true)),
-        "get_filters" => filters(&input),
+        "get_listings" => Ok(listings()),
+        "get_filters" => Ok(filters()),
         "get_settings" => Ok(json!({"settings":[{"id":"channel","name":"内容类型","kind":"select","default":"0",
             "options":CHANNELS.iter().map(|(value,label)| json!({"value":value,"label":label})).collect::<Vec<_>>()},
             {"id":"dedupe_taiwan","name":"隐藏重复的台版章节","kind":"toggle","default":"false"}]})),
