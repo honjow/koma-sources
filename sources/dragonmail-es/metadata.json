@@ -1,0 +1,45 @@
+{
+  "id": "org.fadri.dragonmail.es.koma",
+  "sourceId": "org.fadri.dragonmail.es.koma",
+  "name": "Dragon Mail",
+  "version": "0.1.0",
+  "language": "es",
+  "homepage": "https://fadri.org/dragonmail/",
+  "nsfw": false,
+  "contentRating": "safe",
+  "minAppVersion": "1.5.5",
+  "icon": "icon.png",
+  "description": "Dragon Mail is a Spanish-language fantasy webcomic that Fadri began in 2005. It combines adventure and comedy, and the author's archive divides the main story into seven numbered installments and two interludes.",
+  "useSearchForFilters": false,
+  "chapterOrder": "oldest_first",
+  "assetProvenance": {
+    "icon": {
+      "sourceUrl": "https://fadri.org/fad/ban/Fad_01.png",
+      "originalFile": "assets/official.png",
+      "originalDimensions": [
+        83,
+        31
+      ],
+      "originalSha256": "ca4f0086f14b4ad63964413dbbaa09f963914a3a00f208c3d9c1069fc51350c0",
+      "processing": "保留官方原件像素，居中置于透明正方形；保留原件自带填色及字形。",
+      "outputDimensions": [
+        83,
+        83
+      ],
+      "outputSha256": "1177ee41e0d73a2e5f56ecea04d98a3f9aff8d848b3b466c49e08d17dd23ed4e"
+    }
+  },
+  "localization": {
+    "version": 1,
+    "defaultLocale": "en",
+    "messages": {
+      "source.description": {
+        "zh-Hans": "《Dragon Mail》是 Fadri 于 2005 年开始创作的西班牙语奇幻网络漫画。故事结合冒险和幽默，作者官网将正篇分为七个编号篇章和两个幕间。",
+        "zh-Hant": "《Dragon Mail》是 Fadri 自 2005 年開始創作的西班牙語奇幻網路漫畫。故事結合冒險與幽默，作者官網將正篇分為七個編號篇章與兩個幕間。",
+        "en": "Dragon Mail is a Spanish-language fantasy webcomic that Fadri began in 2005. It combines adventure and comedy, and the author's archive divides the main story into seven numbered installments and two interludes.",
+        "ja": "『Dragon Mail』は、Fadriが2005年に描き始めたスペイン語のファンタジーウェブ漫画。冒険とユーモアを織り交ぜた作品で、作者のサイトでは本編が七つの番号付きの章と二つの幕間に分かれている。",
+        "ko": "《Dragon Mail》은 Fadri가 2005년에 창작을 시작한 스페인어 판타지 웹 만화다. 모험과 유머를 결합한 작품으로, 작가의 웹사이트는 본편을 번호가 붙은 일곱 편과 두 막간으로 나눈다."
+      }
+    }
+  }
+}

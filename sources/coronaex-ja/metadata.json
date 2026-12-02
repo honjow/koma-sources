@@ -1,0 +1,86 @@
+{
+  "id": "com.coronaex.ja.koma",
+  "sourceId": "com.coronaex.ja.koma",
+  "name": "コロナEX",
+  "version": "0.1.0",
+  "language": "ja",
+  "homepage": "https://to-corona-ex.com/",
+  "nsfw": false,
+  "contentRating": "safe",
+  "minAppVersion": "1.5.5",
+  "icon": "icon.png",
+  "description": "Corona EX is a Japanese web manga platform operated by TO Books. Its serials include Kusunoki Senpai no Fushigi na Engeibu and manga adaptations of novels published by TO Books.",
+  "useSearchForFilters": true,
+  "chapterOrder": "newest_first",
+  "assetProvenance": {
+    "icon": {
+      "sourceUrl": "https://to-corona-ex.com/icon-192.png",
+      "originalFile": "assets/official.png",
+      "originalDimensions": [
+        192,
+        192
+      ],
+      "originalSha256": "e51ea4e667b2c1df5d5a620ebf50ddd407049acd0f492d45570edafc66dcb112",
+      "processing": "官方 192×192 原件等比重采样为 384×384，保留透明通道、图案和留白。",
+      "outputDimensions": [
+        384,
+        384
+      ],
+      "outputSha256": "9eb91b1ad8975f6ab5efd8352cd318460af629853354c22339b1e9a4269bf5fa"
+    }
+  },
+  "requiredImageDecodes": [
+    "wasm_image_v1"
+  ],
+  "wasmBuild": {
+    "imageProcessorCrate": "coronaex_tiles"
+  },
+  "localization": {
+    "version": 1,
+    "defaultLocale": "en",
+    "messages": {
+      "listing.title": {
+        "zh-Hans": "按标题",
+        "zh-Hant": "依標題",
+        "en": "By title",
+        "ja": "タイトル順",
+        "ko": "제목순"
+      },
+      "listing.latest": {
+        "zh-Hans": "最近更新",
+        "zh-Hant": "最近更新",
+        "en": "Latest updates",
+        "ja": "最近の更新",
+        "ko": "최근 업데이트"
+      },
+      "filter.genre": {
+        "zh-Hans": "类型",
+        "zh-Hant": "類型",
+        "en": "Genre",
+        "ja": "ジャンル",
+        "ko": "장르"
+      },
+      "filter.all": {
+        "zh-Hans": "全部",
+        "zh-Hant": "全部",
+        "en": "All",
+        "ja": "すべて",
+        "ko": "전체"
+      },
+      "error.no_free_chapters": {
+        "zh-Hans": "原站目前没有匿名可读的公开话。",
+        "zh-Hant": "原站目前沒有可匿名閱讀的公開話。",
+        "en": "The site currently offers no publicly readable episodes.",
+        "ja": "現在、一般公開されているエピソードはありません。",
+        "ko": "현재 로그인 없이 볼 수 있는 공개 회차가 없습니다."
+      },
+      "source.description": {
+        "zh-Hans": "コロナEX 是日本出版社 TO Books 运营的网络漫画平台，刊载《楠先輩の不思議な園芸部》等日语连载，并收录该出版社小说的漫画改编。",
+        "zh-Hant": "コロナEX 是日本出版社 TO Books 營運的網路漫畫平台，刊載《楠先輩の不思議な園芸部》等日語連載，並收錄該出版社小說的漫畫改編。",
+        "en": "Corona EX is a Japanese web manga platform operated by TO Books. Its serials include Kusunoki Senpai no Fushigi na Engeibu and manga adaptations of novels published by TO Books.",
+        "ja": "コロナEXは、TOブックスが運営するウェブ漫画サイト。『楠先輩の不思議な園芸部＠COMIC』などの連載や、同社の小説を原作とする漫画を掲載している。",
+        "ko": "코로나 EX는 일본 출판사 TO북스가 운영하는 웹 만화 플랫폼이다. 《楠先輩の不思議な園芸部》 등 일본어 연재작과 TO북스가 출간한 소설을 원작으로 한 만화를 게재한다."
+      }
+    }
+  }
+}

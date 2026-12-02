@@ -1,0 +1,8 @@
+Koma Corona EX source and its bundled image processor
+
+Adapted from the CoronaEx, Dto, Filters, and ImageInterceptor implementations in
+Keiyoushi extensions-source, commit 3d10cf18f29fa561364c51a82e153362402faee8
+(Apache License 2.0). The port adapts the public HTTP and 4×4 image processing
+behavior to Koma's source and image ABIs.
+
+Corona EX, the comics, and the official icon belong to their respective owners.

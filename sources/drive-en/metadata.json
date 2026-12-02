@@ -1,0 +1,45 @@
+{
+  "id": "com.drivecomic.en.koma",
+  "sourceId": "com.drivecomic.en.koma",
+  "name": "Drive",
+  "version": "0.1.0",
+  "language": "en",
+  "homepage": "https://www.drivecomic.com/",
+  "nsfw": false,
+  "contentRating": "safe",
+  "minAppVersion": "1.5.5",
+  "icon": "icon.png",
+  "description": "Drive is an English-language science fiction webcomic by Dave Kellett. It follows the crew of the scout ship Machito on a mission amid conflict between the Second Spanish Empire and an alien civilization.",
+  "useSearchForFilters": false,
+  "chapterOrder": "oldest_first",
+  "assetProvenance": {
+    "icon": {
+      "sourceUrl": "https://www.drivecomic.com/wp-content/themes/drive/dist/img/logo.png",
+      "originalFile": "assets/official.png",
+      "originalDimensions": [
+        102,
+        90
+      ],
+      "originalSha256": "18ff0df4808c1f2cf8f5e06910df6fcb4fbb16bcd51da326c2957c926103b6c2",
+      "processing": "保留官方原件像素，居中置于透明正方形；保留原件自带填色及字形。",
+      "outputDimensions": [
+        102,
+        102
+      ],
+      "outputSha256": "63e83fd0313074cbb0e4a01355b62058fe695279d5755e123a3aadd8c38b1386"
+    }
+  },
+  "localization": {
+    "version": 1,
+    "defaultLocale": "en",
+    "messages": {
+      "source.description": {
+        "zh-Hans": "《Drive》是 Dave Kellett 创作的英语科幻网络漫画。故事讲述侦察舰 Machito 的船员在第二西班牙帝国与外星文明的冲突中执行任务。",
+        "zh-Hant": "《Drive》是 Dave Kellett 創作的英語科幻網路漫畫。故事描寫偵察艦 Machito 的船員在第二西班牙帝國與外星文明的衝突中執行任務。",
+        "en": "Drive is an English-language science fiction webcomic by Dave Kellett. It follows the crew of the scout ship Machito on a mission amid conflict between the Second Spanish Empire and an alien civilization.",
+        "ja": "『Drive』は、Dave Kellettによる英語のSFウェブ漫画。第二スペイン帝国と異星文明が対立するなか、偵察艦マチートの乗組員が任務に就く姿を描く。",
+        "ko": "《Drive》는 데이브 켈렛이 창작한 영어 SF 웹 만화다. 제2 스페인 제국과 외계 문명이 대립하는 가운데 정찰함 마치토의 승무원들이 임무를 수행하는 이야기를 그린다."
+      }
+    }
+  }
+}

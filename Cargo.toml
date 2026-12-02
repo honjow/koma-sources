@@ -404,4 +404,8 @@ members = [
   "sources/nichtlustig-de",
   "sources/girlgenius-en",
   "sources/maliki-fr",
+  "sources/coronaex-ja",
+  "sources/dragonmail-es",
+  "sources/drive-en",
+  "image-processors/coronaex-tiles",
 ]
