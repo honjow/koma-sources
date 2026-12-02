@@ -1131,9 +1131,10 @@ fn restore_reader_order(images: &mut [i32], body: &[u8]) -> R<()> {
 
     // The website leaves the first five images alone and shuffles the rest by
     // chapter ID. Invert those swaps before assigning the page IDs and indices.
-    // Keiyoushi BiliManga PageOrder.kt (78dc5df) documents the same permutation.
+    // Use the seed from the site's chapterlog.js (ab-4f0c72ac850f7efe436249ae).
+    // The older Keiyoushi parameters place the same pictures at different indices.
     let mut swaps = [0u16; 8192];
-    let mut state = chapter_id * 533 + 373;
+    let mut state = chapter_id * 689 + 149;
     for i in (1..tail.len()).rev() {
         state = (state * 9302 + 49397) % 233280;
         swaps[i] = (state * (i as u64 + 1) / 233280) as u16;
