@@ -218,13 +218,6 @@ fn image_headers() -> Value {
     json!({"Referer":format!("{BASE}/"),"Accept":"image/jpeg,image/png,image/webp,image/gif","User-Agent":CLIENT})
 }
 
-fn search_filters(r: &[u8], filters: Vec<Value>) -> Value {
-    json!({
-        "filters": filters,
-        "useSearchForFilters": koma_source_sdk::source_protocol::feature(r, b"source_filter_search_without_query_v1")
-    })
-}
-
 fn listing(r: &[u8], id: &str, key: &str) -> Result<Value> {
     Ok(json!({"id":id,"name":label(r,key)?,"supportsPaging":true,"supportsFilters":false}))
 }

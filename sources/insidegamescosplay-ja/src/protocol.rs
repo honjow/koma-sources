@@ -48,22 +48,23 @@ fn photo_count(title: &str) -> Option<usize> {
 }
 
 fn listings(r: &[u8]) -> Result<Value> {
-    Ok(json!({"listings":[listing(r, "latest", "listing.archive")?]}))
+    Ok(json!({"listings":[
+        listing(r, "latest", "listing.archive")?,
+        listing(r, "event", "filter.event")?,
+        listing(r, "tokushu", "filter.feature")?
+    ]}))
 }
 
 fn filters(r: &[u8]) -> Result<Value> {
     let all = label(r, CATEGORIES[0].1)?;
     let event = label(r, CATEGORIES[1].1)?;
     let feature = label(r, CATEGORIES[2].1)?;
-    Ok(search_filters(
-        r,
-        alloc::vec![port_support::select(
-            "category",
-            &label(r, "filter.category")?,
-            "search",
-            &[("", &all), ("event", &event), ("tokushu", &feature)]
-        )],
-    ))
+    Ok(search_filters(alloc::vec![port_support::select(
+        "category",
+        &label(r, "filter.category")?,
+        "search",
+        &[("", &all), ("event", &event), ("tokushu", &feature)]
+    )]))
 }
 
 fn archive(page: usize, category: &str) -> Result<(Vec<Value>, bool)> {
@@ -115,7 +116,11 @@ fn browse(v: &Value, search: bool) -> Result<Value> {
     let category = if search {
         port_support::filter(args, "category", &CATEGORIES)?
     } else {
-        ""
+        match args["listingId"].as_str() {
+            None | Some("latest") => "",
+            Some(category @ ("event" | "tokushu")) => category,
+            _ => return Err("invalid_request"),
+        }
     };
     let query = if search {
         args["query"].as_str().unwrap_or("").trim().to_lowercase()

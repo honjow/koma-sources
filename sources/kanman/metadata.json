@@ -14,9 +14,11 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "看漫画的国漫书库有《斗罗大陆》《斗破苍穹》《穿越西元3000后》等长篇。部分章节需要付费。",
-        "zh-Hant": "看漫畫的中國漫畫書庫有《斗羅大陸》《鬥破蒼穹》《穿越西元3000後》等長篇。部分章節須付費。",
-        "en": "Kanman's catalogue includes long-running Chinese series such as Soul Land, Battle Through the Heavens and Chuan Yue Xi Yuan 3000 Hou. Some chapters are paid."
+        "zh-Hans": "看漫画适合找可以一口气追很久的国漫，尤其是网文改编的玄幻修炼长篇，也有不少古风与都市恋爱。部分章节需要付费。",
+        "zh-Hant": "看漫畫適合找能一口氣追很久的中國漫畫，尤其是網文改編的玄幻修煉長篇，也有不少古風與都會戀愛。部分章節須付費。",
+        "en": "Kanman is a good place for a long Chinese series, especially cultivation fantasy adapted from web novels. It also has plenty of period and modern romance, and some chapters require payment.",
+        "ja": "看漫画は、じっくり追える中国漫画の長編が充実。ウェブ小説原作の修仙ファンタジーが目立ち、中華時代ものや現代恋愛も揃っています。一部の話は有料です。",
+        "ko": "칸만은 오래 정주행할 중국 장편을 찾기 좋은 곳입니다. 웹소설 원작의 수련 판타지가 두드러지고 시대극과 현대 로맨스도 풍부합니다. 일부 회차는 유료입니다."
       }
     }
   }

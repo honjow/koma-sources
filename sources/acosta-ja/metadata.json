@@ -1,11 +1,11 @@
 {
-  "version": "0.1.0",
+  "version": "0.1.1",
   "author": "Koma source contributors",
   "nsfw": false,
   "contentRating": "safe",
   "minAppVersion": "1.5.5",
   "icon": "icon.png",
-  "useSearchForFilters": true,
+  "useSearchForFilters": false,
   "localization": {
     "version": 1,
     "defaultLocale": "en",
@@ -200,11 +200,11 @@
         "ko": "최신순"
       },
       "source.description": {
-        "zh-Hans": "日本 Cosplay 活动 acosta! 的官方摄影库，收录池袋 Sunshine City、横滨 World Porters 等场次，按现场摄影师分组。",
-        "zh-Hant": "日本 Cosplay 活動 acosta! 的官方攝影庫，收錄池袋 Sunshine City、橫濱 World Porters 等場次，按現場攝影師分組。",
-        "en": "Official acosta! event photography from venues including Ikebukuro Sunshine City and Yokohama World Porters, grouped by photographer.",
-        "ja": "池袋サンシャインシティや横浜ワールドポーターズなどで開催される acosta! の公式ギャラリー。写真は撮影者ごとに掲載。",
-        "ko": "이케부쿠로 선샤인시티와 요코하마 월드 포터스 등에서 열린 acosta!의 공식 사진을 촬영자별로 볼 수 있습니다."
+        "zh-Hans": "acosta! 是日本规模最大的 Cosplay 活动之一，这里是主办方发布的现场相册。从池袋 Sunshine City 到横滨的屋顶露台，活动摄影师把角色造型和城市里的取景一同拍进照片。",
+        "zh-Hant": "acosta! 是日本規模最大的 Cosplay 活動之一，這裡是主辦方發布的現場相簿。從池袋 Sunshine City 到橫濱的屋頂露臺，活動攝影師把角色造型與城市取景一同拍進照片。",
+        "en": "The official galleries of acosta!, one of Japan’s largest cosplay events. From Ikebukuro Sunshine City to a rooftop deck in Yokohama, event photographers capture costumes against the backdrop of the city.",
+        "ja": "日本最大級のコスプレイベント「acosta!」の公式ギャラリー。池袋サンシャインシティから横浜の屋上デッキまで、街を背景にしたコスプレ姿をイベントカメラマンの写真で楽しめます。",
+        "ko": "일본 최대 규모 코스프레 행사 중 하나인 acosta!의 공식 현장 갤러리입니다. 이케부쿠로 선샤인시티부터 요코하마의 옥상 데크까지, 행사 사진가가 도시를 배경으로 코스프레를 담았습니다."
       },
       "status.ongoing": {
         "zh-Hans": "连载中",
@@ -338,6 +338,41 @@
         "en": "Taiwan",
         "ja": "台湾",
         "ko": "대만"
+      },
+      "area.hokkaido": {
+        "zh-Hans": "北海道",
+        "zh-Hant": "北海道",
+        "en": "Hokkaido",
+        "ja": "北海道",
+        "ko": "홋카이도"
+      },
+      "area.tohoku": {
+        "zh-Hans": "东北",
+        "zh-Hant": "東北",
+        "en": "Tohoku",
+        "ja": "東北",
+        "ko": "도호쿠"
+      },
+      "area.chugoku": {
+        "zh-Hans": "中国地方",
+        "zh-Hant": "中國地方",
+        "en": "Chugoku",
+        "ja": "中国",
+        "ko": "주고쿠"
+      },
+      "area.overseas": {
+        "zh-Hans": "海外",
+        "zh-Hant": "海外",
+        "en": "Overseas",
+        "ja": "海外",
+        "ko": "해외"
+      },
+      "area.limited": {
+        "zh-Hans": "限额场次",
+        "zh-Hant": "限額場次",
+        "en": "Capacity-limited events",
+        "ja": "人数限定",
+        "ko": "인원 제한 행사"
       }
     }
   },
@@ -374,11 +409,11 @@
         "ko": "acosta! 행사 사진"
       },
       "description": {
-        "zh-Hans": "日本 Cosplay 活动 acosta! 的官方摄影库，收录池袋 Sunshine City、横滨 World Porters 等场次，按现场摄影师分组。",
-        "zh-Hant": "日本 Cosplay 活動 acosta! 的官方攝影庫，收錄池袋 Sunshine City、橫濱 World Porters 等場次，按現場攝影師分組。",
-        "en": "Official acosta! event photography from venues including Ikebukuro Sunshine City and Yokohama World Porters, grouped by photographer.",
-        "ja": "池袋サンシャインシティや横浜ワールドポーターズなどで開催される acosta! の公式ギャラリー。写真は撮影者ごとに掲載。",
-        "ko": "이케부쿠로 선샤인시티와 요코하마 월드 포터스 등에서 열린 acosta!의 공식 사진을 촬영자별로 볼 수 있습니다."
+        "zh-Hans": "acosta! 是日本规模最大的 Cosplay 活动之一，这里是主办方发布的现场相册。从池袋 Sunshine City 到横滨的屋顶露台，活动摄影师把角色造型和城市里的取景一同拍进照片。",
+        "zh-Hant": "acosta! 是日本規模最大的 Cosplay 活動之一，這裡是主辦方發布的現場相簿。從池袋 Sunshine City 到橫濱的屋頂露臺，活動攝影師把角色造型與城市取景一同拍進照片。",
+        "en": "The official galleries of acosta!, one of Japan’s largest cosplay events. From Ikebukuro Sunshine City to a rooftop deck in Yokohama, event photographers capture costumes against the backdrop of the city.",
+        "ja": "日本最大級のコスプレイベント「acosta!」の公式ギャラリー。池袋サンシャインシティから横浜の屋上デッキまで、街を背景にしたコスプレ姿をイベントカメラマンの写真で楽しめます。",
+        "ko": "일본 최대 규모 코스프레 행사 중 하나인 acosta!의 공식 현장 갤러리입니다. 이케부쿠로 선샤인시티부터 요코하마의 옥상 데크까지, 행사 사진가가 도시를 배경으로 코스프레를 담았습니다."
       }
     }
   }

@@ -43,7 +43,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     version: env!("CARGO_PKG_VERSION"),
     api_version: "0.2",
     description:
-        "集英社の公式マンガサービス。『SPY×FAMILY』などの連載や読切を掲載し、公開中の話を読めます。",
+        "『SPY×FAMILY』『ダンダダン』『怪獣８号』が生まれた集英社のウェブ漫画誌。連載の更新を追う合間には、作風の異なる読み切りも楽しめます。",
     author: "Koma source contributors",
     content_rating: "mixed",
 };
@@ -222,7 +222,7 @@ fn run_get_listings(request: &[u8]) -> u32 {
             .iter()
             .map(|(id, name, _)| {
                 Ok(json!({"id":id,
-            "name":labels.text(&format!("listing.{id}"),name)?,"supportsPaging":paged_collection(id)}))
+            "name":labels.text(&format!("listing.{id}"),name)?,"supportsPaging":paged_collection(id),"supportsFilters":false}))
             })
             .collect::<Result<Vec<_>>>()?;
         Ok(json!({"listings":listings}))
@@ -230,13 +230,7 @@ fn run_get_listings(request: &[u8]) -> u32 {
     port::write_result("get_listings", result)
 }
 fn run_get_filters(request: &[u8]) -> u32 {
-    let result = Labels::new(METADATA,request).and_then(|labels| {
-        let options = COLLECTIONS.iter().filter(|(id,_,_)| *id != "latest")
-            .map(|(id,name,_)| Ok(json!({"value":id,"label":labels.text(&format!("listing.{id}"),name)?})))
-            .collect::<Result<Vec<_>>>()?;
-        Ok(json!({"useSearchForFilters":true,"filters":[{"id":"collection","type":"select","scope":"search","default":"serial",
-            "name":labels.text("filter.collection","作品一覧")?,"options":options}]}))
-    });
+    let result = port::input(request).map(|_| json!({"filters":[],"useSearchForFilters":false}));
     port::write_result("get_filters", result)
 }
 fn run_get_settings(request: &[u8]) -> u32 {

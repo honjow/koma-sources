@@ -1,29 +1,78 @@
 const WORK: &str = "comocosplay:work:";
 const CHAPTER: &str = "comocosplay:gallery:";
 const SITENO: &str = "1042250";
-const TAGS: &[(&str, &str)] = &[
-    ("", "filter.all"),
-    ("7468711", "tag.sao"),
-    ("3352331", "tag.gfl"),
-    ("3351851", "tag.fgo"),
-    ("3420351", "tag.little_armory"),
+// Native archive tags with published photos. Keep the site's IDs and titles so
+// a listing, a keyword filter, and the original category URL select the same works.
+const TAGS: &[(&str, &str, Option<&str>)] = &[
+    ("7468711", "SAO", Some("tag.sao")),
+    ("3352331", "ドールズフロントライン", Some("tag.gfl")),
+    ("3351851", "FGO", Some("tag.fgo")),
+    ("3420351", "リトルアーモリー", Some("tag.little_armory")),
+    ("3352796", "ストリートファイターシリーズ", None),
+    ("3351878", "BLACK LAGOON", None),
+    ("3399643", "セーラームーンシリーズ", None),
+    ("3362704", "ヴァンパイア シリーズ", None),
+    ("3401623", "プリズマ⭐︎イリヤ", None),
+    ("3422009", "艦これ", None),
+    ("7468924", "そのほか", None),
+    ("3795654", "天元突破グレンラガン", None),
+    ("7468638", "フェアリーテイル", None),
+    ("3355729", "魔法少女まどか⭐︎マギカ", None),
+    ("3729909", "エルフ村", None),
+    ("3423416", "クイーンズブレイドシリーズ", None),
+    ("3417972", "ギルディギア", None),
+    ("3354451", "ディズニー", None),
+    ("7493412", "隣の席の子の秘密", None),
+    ("7469047", "幽々白書", None),
+    ("7469006", "僕の心のヤバい奴", None),
+    ("7468908", "プロジェクト東京ドールズ", None),
+    ("7468790", "ふしぎ遊戯", None),
+    ("7468789", "ヒロアカ", None),
+    ("7468644", "けいおん！", None),
+    ("7468447", "サムスピ", None),
+    ("3795641", "ニトロスーパーソニック", None),
+    ("3710498", "魔法騎士レイアース", None),
+    ("3429966", "とっても！ラッキーマン", None),
+    ("3429861", "赤ずきんチャチャ", None),
+    ("3420352", "パンティ&ストッキングwithガーターベルト", None),
+    ("3416877", "可憐戦隊ラ・バニーズ", None),
+    ("3407122", "一騎当千", None),
+    ("3399614", "kof", None),
+    ("3360324", "青の祓魔師", None),
+    ("3360323", "スレイヤーズ", None),
+    ("3355889", "ローゼンメイデン", None),
+    ("3355698", "FEH", None),
+    ("3354425", "仮面ライダーシリーズ", None),
+    ("3352658", "創作", None),
+    ("3352091", "サバゲっぱなし", None),
 ];
 
+fn tag_name(r: &[u8], name: &str, key: Option<&str>) -> Result<String> {
+    match key {
+        Some(key) => label(r, key),
+        None => Ok(name.to_string()),
+    }
+}
+
 fn listings(r: &[u8]) -> Result<Value> {
-    Ok(json!({"listings":[listing(r,"archive","listing.gallery")?]}))
+    let mut rows = vec![listing(r, "archive", "listing.gallery")?];
+    for &(id, name, key) in TAGS {
+        rows.push(json!({
+            "id": id, "name": tag_name(r, name, key)?,
+            "supportsPaging": true, "supportsFilters": false
+        }));
+    }
+    Ok(json!({"listings": rows}))
 }
 
 fn filters(r: &[u8]) -> Result<Value> {
-    let options = TAGS
-        .iter()
-        .map(|(value, key)| Ok(json!({"value":value,"label":label(r,key)?})))
-        .collect::<Result<Vec<_>>>()?;
-    Ok(search_filters(
-        r,
-        vec![
-            json!({"type":"select","id":"category","name":label(r,"filter.category")?,"scope":"search","default":"","options":options}),
-        ],
-    ))
+    let mut options = vec![json!({"value": "", "label": label(r, "filter.all")?})];
+    for &(value, name, key) in TAGS {
+        options.push(json!({"value": value, "label": tag_name(r, name, key)?}));
+    }
+    Ok(search_filters(vec![
+        json!({"type":"select","id":"category","name":label(r,"filter.category")?,"scope":"search","default":"","options":options}),
+    ]))
 }
 
 fn state(url: &str) -> Result<Value> {
@@ -102,14 +151,20 @@ fn item_from(row: &Value) -> Option<Value> {
 fn browse(v: &Value, search: bool) -> Result<Value> {
     let page = pg(v)?;
     let args = &v["args"];
-    if !search && !matches!(args["listingId"].as_str(), Some("archive") | None) {
+    let category = if search {
+        match args["filters"].get("category") {
+            Some(value) => value.as_str().ok_or("invalid_request")?,
+            None => "",
+        }
+    } else {
+        match args["listingId"].as_str() {
+            None | Some("archive") => "",
+            Some(id) => id,
+        }
+    };
+    if !category.is_empty() && !TAGS.iter().any(|&(id, _, _)| id == category) {
         return Err("invalid_request");
     }
-    let category = if search {
-        port_support::filter(args, "category", TAGS)?
-    } else {
-        ""
-    };
     let query = if search {
         args["query"].as_str().unwrap_or("").trim()
     } else {

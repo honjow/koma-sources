@@ -4,10 +4,12 @@ const NAME: &str = "17173 Cosplay";
 const LANG: &str = "zh-Hans";
 const LANG_BYTES: &[u8] = b"zh-Hans";
 const BASE: &str = "https://news.17173.com";
-const CLIENT: &str = "Koma-Source-17173cosplay-zh-hans/0.1.0";
+const CLIENT: &str = concat!(
+    "Koma-Source-17173cosplay-zh-hans/",
+    env!("CARGO_PKG_VERSION")
+);
 const HAS_FILTERS: bool = true;
-const DESCRIPTION: &str =
-    "17173 游戏资讯的公开 Cosplay 专栏，收录《原神》与《五等分的花嫁》等游戏和动漫的角色摄影。";
+const DESCRIPTION: &str = "老牌游戏门户 17173 的 COS 专栏常把角色名和出镜者一起放在标题里。从国产网游到动画，喜欢的角色有了真人演绎，也能顺着名字发现更多同好作品。";
 const RATING: &str = "suggestive";
 const METADATA: &[u8] = include_bytes!("../metadata.json");
 const SOURCE_INFO: SourceInfo = SourceInfo {

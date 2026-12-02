@@ -4,12 +4,12 @@
   "homepage": "https://www.gamersky.com/ent/73/",
   "language": "zh-Hans",
   "author": "Koma source contributors",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "nsfw": false,
   "contentRating": "suggestive",
   "minAppVersion": "1.5.5",
   "icon": "icon.png",
-  "useSearchForFilters": true,
+  "useSearchForFilters": false,
   "requestLimits": [
     {
       "group": "gamerskycosplay-zh-hans-public",
@@ -205,11 +205,11 @@
         "ko": "游民星空 Cosplay"
       },
       "source.description": {
-        "zh-Hans": "游民星空公开的游戏与动漫 Cosplay 图集，包括角色扮演棚拍和漫展现场照片。",
-        "zh-Hant": "遊民星空公開的遊戲與動漫 Cosplay 圖集，包括棚拍及漫展現場照片。",
-        "en": "Public game and anime cosplay galleries from GamerSky, including studio portraits and convention photos.",
-        "ja": "GamerSky が公開するゲーム・アニメのコスプレ写真。スタジオ撮影とイベント写真を収録。",
-        "ko": "GamerSky의 공개 게임·애니메이션 코스프레 사진. 스튜디오와 행사 사진을 수록합니다."
+        "zh-Hans": "游民星空娱乐版追踪各地 Cosplayer 发布的新图，把游戏角色的还原、反串和风格改编放在一起看。每组照片还常带着原作者和造型来历。",
+        "zh-Hant": "遊民星空娛樂版追蹤各地 Cosplayer 發布的新照，把遊戲角色的還原、反串和風格改編放在一起看。不少照片還附有原作者和造型來歷。",
+        "en": "Gamersky’s entertainment desk picks up new shoots from cosplayers around the world, from faithful game-character recreations to gender swaps and stylized reinterpretations. Articles often name the original creator and explain the look.",
+        "ja": "中国のゲームメディア「游民星空」のエンタメ欄が、各国のレイヤーの新作を紹介。ゲームキャラの忠実な再現や性別を変えたアレンジなどを、投稿者や衣装の背景とともに楽しめます。",
+        "ko": "중국 게임 매체 게이머스카이의 엔터테인먼트 코너가 세계 각지 코스어의 새 화보를 소개합니다. 게임 캐릭터를 충실하게 재현한 모습부터 성별이나 분위기를 바꾼 해석까지, 원작자와 콘셉트도 함께 살펴볼 수 있습니다."
       },
       "source.author": {
         "zh-Hans": "Koma source contributors",

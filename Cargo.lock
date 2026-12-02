@@ -1219,7 +1219,7 @@ dependencies = [
 
 [[package]]
 name = "koma_17173cosplay_zh_hans_source"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "dlmalloc",
  "koma_source_sdk",
@@ -1270,7 +1270,7 @@ dependencies = [
 
 [[package]]
 name = "koma_acosta_ja_source"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "dlmalloc",
  "koma_source_sdk",
@@ -1375,7 +1375,7 @@ dependencies = [
 
 [[package]]
 name = "koma_bikamanhua_source"
-version = "0.1.2"
+version = "0.1.3"
 dependencies = [
  "dlmalloc",
  "koma_source_sdk",
@@ -1522,7 +1522,7 @@ dependencies = [
 
 [[package]]
 name = "koma_chinacos_ja_source"
-version = "0.1.1"
+version = "0.1.2"
 dependencies = [
  "dlmalloc",
  "koma_source_sdk",
@@ -1845,7 +1845,7 @@ dependencies = [
 
 [[package]]
 name = "koma_comocosplay_ja_source"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "dlmalloc",
  "koma_source_sdk",
@@ -2079,7 +2079,7 @@ dependencies = [
 
 [[package]]
 name = "koma_eighteenmanhua_source"
-version = "0.1.3"
+version = "0.1.4"
 dependencies = [
  "dlmalloc",
  "koma_source_sdk",
@@ -2271,16 +2271,6 @@ dependencies = [
 
 [[package]]
 name = "koma_gamerskycosplay_zh_hans_source"
-version = "0.1.0"
-dependencies = [
- "dlmalloc",
- "koma_source_sdk",
- "serde_json",
- "url",
-]
-
-[[package]]
-name = "koma_ganganonline_ja_source"
 version = "0.1.1"
 dependencies = [
  "dlmalloc",
@@ -2290,8 +2280,18 @@ dependencies = [
 ]
 
 [[package]]
+name = "koma_ganganonline_ja_source"
+version = "0.1.2"
+dependencies = [
+ "dlmalloc",
+ "koma_source_sdk",
+ "serde_json",
+ "url",
+]
+
+[[package]]
 name = "koma_ganma_ja_source"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "dlmalloc",
  "koma_source_sdk",
@@ -2696,7 +2696,7 @@ dependencies = [
 
 [[package]]
 name = "koma_ipteencomic_zh_hans_source"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "dlmalloc",
  "koma_source_sdk",
@@ -2845,7 +2845,7 @@ version = "0.1.0"
 
 [[package]]
 name = "koma_kanman_source"
-version = "0.1.3"
+version = "0.1.4"
 dependencies = [
  "dlmalloc",
  "koma_source_sdk",
@@ -2963,7 +2963,7 @@ dependencies = [
 
 [[package]]
 name = "koma_magazinepocket_ja_source"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "dlmalloc",
  "koma_source_sdk",
@@ -3135,7 +3135,7 @@ dependencies = [
 
 [[package]]
 name = "koma_manhuacube_zh_hans_source"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "dlmalloc",
  "koma_source_sdk",
@@ -3238,7 +3238,7 @@ dependencies = [
 
 [[package]]
 name = "koma_metamanga_zh_hant_source"
-version = "0.1.1"
+version = "0.1.2"
 dependencies = [
  "dlmalloc",
  "koma_source_sdk",
@@ -3552,7 +3552,7 @@ dependencies = [
 
 [[package]]
 name = "koma_nlpistorybook_zh_hant_source"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "dlmalloc",
  "koma_source_sdk",
@@ -3821,7 +3821,7 @@ dependencies = [
 
 [[package]]
 name = "koma_rumanhuaunoriginal_source"
-version = "0.1.1"
+version = "0.1.2"
 dependencies = [
  "aes",
  "base64 0.22.1",
@@ -3909,7 +3909,7 @@ dependencies = [
 
 [[package]]
 name = "koma_shonenjumpplus_ja_source"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "dlmalloc",
  "koma_source_sdk",
@@ -4078,7 +4078,7 @@ dependencies = [
 
 [[package]]
 name = "koma_tatamicomic_zh_source"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "dlmalloc",
  "koma_source_sdk",
@@ -4251,7 +4251,7 @@ dependencies = [
 
 [[package]]
 name = "koma_vomic_source"
-version = "0.1.1"
+version = "0.1.2"
 dependencies = [
  "base64 0.22.1",
  "dlmalloc",
@@ -6628,7 +6628,7 @@ dependencies = [
 
 [[package]]
 name = "koma_mangano_ja_source"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "dlmalloc",
  "koma_source_sdk",
@@ -6648,7 +6648,7 @@ dependencies = [
 
 [[package]]
 name = "koma_insidegamescosplay_ja_source"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "dlmalloc",
  "koma_source_sdk",
@@ -6668,7 +6668,7 @@ dependencies = [
 
 [[package]]
 name = "koma_animeanimecosplay_ja_source"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "dlmalloc",
  "koma_source_sdk",

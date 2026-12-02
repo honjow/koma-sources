@@ -11,9 +11,11 @@
     "defaultLocale": "zh-Hans",
     "messages": {
       "source.description": {
-        "zh-Hans": "rumanhua.org 的同名书站。它的榜单既有《神印王座》《绍宋》等国漫，也能找到《海贼王》和《神之塔》。",
-        "zh-Hant": "rumanhua.org 的同名漫畫站。榜單既有《神印王座》《紹宋》等中國漫畫，也能找到《航海王》和《神之塔》。",
-        "en": "The catalogue at rumanhua.org ranges from Chinese series such as Throne of Seal and Shao Song to One Piece and Tower of God."
+        "zh-Hans": "想在一个中文书库里追国漫玄幻、日漫少年长篇和韩漫网漫，可以逛如漫画同名站。日榜、周榜和月榜也适合用来找新坑或翻回人气老作。",
+        "zh-Hant": "想在同一個中文書庫追中國玄幻漫畫、日本少年長篇和韓國網漫，可以逛如漫畫同名站。日榜、週榜和月榜也適合挖掘新作或回頭找人氣舊作。",
+        "en": "The rumanhua.org namesake site is a place to follow Chinese fantasy, long-running Japanese shōnen manga, and Korean webtoons in Chinese. Its daily, weekly, and monthly charts make it easy to discover something new or revisit an old favorite.",
+        "ja": "同名サイト「如漫画」では、中国の玄幻漫画、日本の少年漫画の長期連載、韓国のウェブトゥーンを中国語で楽しめます。日間・週間・月間ランキングは、新しい作品や根強い人気作を探すのに便利です。",
+        "ko": "동명의 루만화 사이트에서는 중국 현환 만화, 일본 소년 만화 장편, 한국 웹툰을 중국어로 읽을 수 있습니다. 일간·주간·월간 순위를 둘러보며 새 작품이나 꾸준히 인기 있는 옛 작품을 찾을 수 있습니다."
       }
     }
   }

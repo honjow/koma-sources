@@ -4,10 +4,9 @@ const NAME: &str = "中華コスプレ大会";
 const LANG: &str = "ja";
 const LANG_BYTES: &[u8] = b"ja";
 const BASE: &str = "https://china-cos.net";
-const CLIENT: &str = "Koma-Source-chinacos-ja/0.1.0";
+const CLIENT: &str = concat!("Koma-Source-chinacos-ja/", env!("CARGO_PKG_VERSION"));
 const HAS_FILTERS: bool = true;
-const DESCRIPTION: &str =
-    "鳥取の中国庭園「燕趙園」で開かれる中華コスプレ大会の公式写真。参加者の衣装やステージを収録。";
+const DESCRIPTION: &str = "鳥取の中国庭園「燕趙園」を舞台にした中華系コスプレ大会の公式写真集。園内の楼閣を背景にした一枚から、歴代のコンテストのステージまで楽しめます。";
 const RATING: &str = "safe";
 const METADATA: &[u8] = include_bytes!("../metadata.json");
 const SOURCE_INFO: SourceInfo = SourceInfo {

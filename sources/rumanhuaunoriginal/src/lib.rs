@@ -35,6 +35,8 @@ const LISTS: &[(&str, &str)] = &[
     ("custom/update", "最新更新"),
     ("custom/serialize", "连载"),
     ("custom/end", "完结"),
+    ("custom/boutique", "精品推荐"),
+    ("custom/recom", "编辑推荐"),
 ];
 const SOURCE_INFO: SourceInfo = SourceInfo {
     id: "org.rumanhua.koma",
@@ -43,7 +45,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "rumanhua.org 的同名书站。它的榜单既有《神印王座》《绍宋》等国漫，也能找到《海贼王》和《神之塔》。",
+    description: "想在一个中文书库里追国漫玄幻、日漫少年长篇和韩漫网漫，可以逛如漫画同名站。日榜、周榜和月榜也适合用来找新坑或翻回人气老作。",
     content_rating: "safe",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {
@@ -225,16 +227,15 @@ fn routes(input: &Value, request: &[u8], search: bool) -> Result<Value> {
     } else {
         let listing = args["listingId"].as_str().unwrap_or("popular");
         let filter = port::filter(args, "list", LISTS)?;
-        let path = if listing == "latest" {
-            "custom/update"
-        } else if listing == "popular" {
-            if filter.is_empty() {
-                "custom/top"
-            } else {
-                filter
-            }
-        } else {
-            return Err("invalid_request");
+        let path = match listing {
+            "latest" => "custom/update",
+            "popular" if filter.is_empty() => "custom/top",
+            "popular" => filter,
+            id => LISTS
+                .iter()
+                .find(|(path, _)| *path == id)
+                .map(|(path, _)| *path)
+                .ok_or("invalid_request")?,
         };
         if page > 1 && path != "category" {
             return Ok(port::items(Vec::new(), None));
@@ -374,15 +375,15 @@ fn dispatch(operation: &str, request: &[u8]) -> Result<Value> {
     let input = port::input(request)?;
     let args = &input["args"];
     match operation {
-        "get_listings" => Ok(json!({"listings":[
-            {"id":"popular","name":"排行榜","supportsPaging":true,"supportsFilters":true},
-            {"id":"latest","name":"最新更新","supportsPaging":false,"supportsFilters":false}
-        ]})),
-        "get_filters" => {
-            let mut filter = port::select("list", "列表", "listing", LISTS);
-            filter["default"] = json!(LISTS[0].0);
-            Ok(json!({"filters":[filter]}))
-        }
+        "get_listings" => Ok(json!({"listings":LISTS.iter().map(|&(path, name)| {
+            let id = match path {
+                "custom/top" => "popular",
+                "custom/update" => "latest",
+                _ => path,
+            };
+            json!({"id":id,"name":name,"supportsPaging":path == "category","supportsFilters":false})
+        }).collect::<Vec<_>>()})),
+        "get_filters" => Ok(json!({"filters":[],"useSearchForFilters":false})),
         "get_manga_list" => routes(&input, request, false),
         "search" => routes(&input, request, true),
         "get_manga" => Ok(json!({"manga":details(read_id(args,"mangaId",valid_work)?)?})),

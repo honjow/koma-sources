@@ -4,23 +4,24 @@ const ALBUM: &str = "%E4%B8%AD%E8%8F%AF%E3%82%B3%E3%82%B9%E3%83%97%E3%83%AC";
 const GALLERY_ROOT: &str = "/photo/nggallery/";
 
 fn listings(r: &[u8]) -> Result<Value> {
-    Ok(json!({"listings":[listing(r,"archive","listing.archive")?]}))
+    Ok(json!({"listings":[
+        listing(r, "archive", "listing.archive")?,
+        listing(r, "asia", "filter.asia")?,
+        listing(r, "japan", "filter.japan")?
+    ]}))
 }
 
 fn filters(r: &[u8]) -> Result<Value> {
-    Ok(search_filters(
+    Ok(search_filters(vec![localized_filter(
         r,
-        vec![localized_filter(
-            r,
-            "edition",
-            "filter.edition",
-            &[
-                ("", "filter.all"),
-                ("asia", "filter.asia"),
-                ("japan", "filter.japan"),
-            ],
-        )?],
-    ))
+        "edition",
+        "filter.edition",
+        &[
+            ("", "filter.all"),
+            ("asia", "filter.asia"),
+            ("japan", "filter.japan"),
+        ],
+    )?]))
 }
 
 fn allowed_image_host(host: &str) -> bool {
@@ -148,13 +149,14 @@ fn cards() -> Result<Vec<Card>> {
 }
 
 fn browse(v: &Value, search: bool) -> Result<Value> {
-    if !search && !matches!(v["args"]["listingId"].as_str(), None | Some("archive")) {
-        return Err("invalid_request");
-    }
     let edition = if search {
         filter_value(v, "edition", &["asia", "japan"])?
     } else {
-        ""
+        match v["args"]["listingId"].as_str() {
+            None | Some("archive") => "",
+            Some(edition @ ("asia" | "japan")) => edition,
+            _ => return Err("invalid_request"),
+        }
     };
     let q = if search {
         search_term(v)

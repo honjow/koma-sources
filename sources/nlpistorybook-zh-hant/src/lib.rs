@@ -4,10 +4,12 @@ const NAME: &str = "圓夢繪本";
 const LANG: &str = "zh-Hant";
 const LANG_BYTES: &[u8] = b"zh-Hant";
 const BASE: &str = "https://storybook.nlpi.edu.tw";
-const CLIENT: &str = "Koma-Source-nlpistorybook-zh-hant/0.1.0";
+const CLIENT: &str = concat!(
+    "Koma-Source-nlpistorybook-zh-hant/",
+    env!("CARGO_PKG_VERSION")
+);
 const HAS_FILTERS: bool = true;
-const DESCRIPTION: &str =
-    "國立公共資訊圖書館的中文原創繪本選集，收錄文字和插圖同頁呈現的公開版本。";
+const DESCRIPTION: &str = "臺灣國立公共資訊圖書館的圓夢繪本，既有臺灣學生自己寫畫的故事，也有斗六繪本館收藏的獲獎作品。圖文並茂的中文繪本，很適合親子共讀。";
 const RATING: &str = "safe";
 const METADATA: &[u8] = include_bytes!("../metadata.json");
 const SOURCE_INFO: SourceInfo = SourceInfo {

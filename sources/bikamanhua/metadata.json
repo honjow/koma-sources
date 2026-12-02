@@ -15,9 +15,11 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hant": "bikamanhua.com 的漫畫書庫，按題材、人氣與更新整理作品。這是同名網頁站，與 Picacomic 帳號服務不同。",
-        "zh-Hans": "bikamanhua.com 的漫画书库，按题材、人气与更新整理作品。这是同名网页站，与 Picacomic 账号服务不同。",
-        "en": "Comics at bikamanhua.com, grouped by genre and updates. A namesake website, separate from the Picacomic account service."
+        "zh-Hans": "这家哔咔同名网站把国漫的修真、战斗和小说改编，与日韩的恋爱、纯爱和西式奇幻放在同一个中文书库里。想从热血长篇换到轻松日常，有不少选择。",
+        "zh-Hant": "這家嗶咔同名網站把中國漫畫的修真、戰鬥和小說改編，與日韓的戀愛、純愛和西式奇幻放在同一個中文書庫。想從熱血長篇換到輕鬆日常，有不少選擇。",
+        "en": "This Bika namesake site brings Chinese cultivation sagas and novel adaptations together with Japanese and Korean romance and Western-style fantasy in a Chinese-language catalogue. There’s plenty of room to switch from long action series to quieter slice-of-life stories.",
+        "ja": "同名のウェブサイト「哔咔漫画」では、修仙ものや小説原作の中国漫画と、日韓の恋愛や西洋風ファンタジーを中国語で読めます。熱いバトルの長編から気軽な日常ものまで揃っています。",
+        "ko": "동명의 비카 만화 웹사이트입니다. 중국의 수련 판타지와 소설 원작 만화부터 일본·한국의 로맨스와 서양풍 판타지까지 중국어로 만날 수 있습니다. 액션 장편에서 가벼운 일상물로 넘어가기에도 좋습니다."
       }
     }
   }

@@ -4,10 +4,9 @@ const NAME: &str = "MANHUACUBE";
 const LANG: &str = "zh-Hans";
 const LANG_BYTES: &[u8] = b"zh-Hans";
 const BASE: &str = "https://lehuo.art";
-const CLIENT: &str = "Koma-Source-manhuacube-zh-hans/0.1.0";
+const CLIENT: &str = concat!("Koma-Source-manhuacube-zh-hans/", env!("CARGO_PKG_VERSION"));
 const HAS_FILTERS: bool = true;
-const DESCRIPTION: &str =
-    "随安乐活的原创漫画合集，收录《异种族相亲档》《瓶中女巫》以及《盘古》等短篇。";
+const DESCRIPTION: &str = "随安乐活的原创漫画小站。可以追《异种族相亲档》里不同种族的相亲趣事，也可以翻翻纸书《框里框外》收录的奇想短篇。";
 const RATING: &str = "suggestive";
 const METADATA: &[u8] = include_bytes!("../metadata.json");
 const SOURCE_INFO: SourceInfo = SourceInfo {

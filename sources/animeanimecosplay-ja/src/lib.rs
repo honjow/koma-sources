@@ -4,10 +4,10 @@ const NAME: &str = "アニメ！アニメ！ コスプレ";
 const LANG: &str = "ja";
 const LANG_BYTES: &[u8] = b"ja";
 const BASE: &str = "https://animeanime.jp";
-const CLIENT: &str = "Koma-Source-animeanimecosplay-ja/0.1.0";
+const CLIENT: &str = "Koma-Source-animeanimecosplay-ja/0.1.1";
 const HAS_FILTERS: bool = true;
 const DESCRIPTION: &str =
-    "Public Japanese and Asian cosplay features and photo galleries from Anime! Anime!.";
+    "Japanese anime outlet Anime! Anime! covers cosplay on the ground at Comiket, Ikebukuro Halloween, and Tokyo Game Show. Its photo features range from close-ups of individual cosplayers to roundups of characters and costumes from the same event.";
 const RATING: &str = "suggestive";
 const METADATA: &[u8] = include_bytes!("../metadata.json");
 const SOURCE_INFO: SourceInfo = SourceInfo {

@@ -134,10 +134,18 @@ fn browse(v: &Value, search: bool) -> Result<Value> {
                 ("SUNDAY", ""),
             ],
         )?
-    } else if a["listingId"].as_str() == Some("latest") {
-        "today"
     } else {
-        "ranking"
+        match &a["listingId"] {
+            Value::Null => "ranking",
+            Value::String(id) => match id.as_str() {
+                "latest" => "today",
+                "popular" => "ranking",
+                "finished" => "finished",
+                day if DAYS.contains(&day) => day,
+                _ => return Err("invalid_request"),
+            },
+            _ => return Err("invalid_request"),
+        }
     };
     if cat == "ranking" {
         let p = pg(v)?;
@@ -372,7 +380,7 @@ fn filters(r: &[u8]) -> Result<Value> {
         .map(|(value, label)| json!({"value":value,"label":label}))
         .collect::<Vec<_>>();
     Ok(
-        json!({"useSearchForFilters":koma_source_sdk::source_protocol::feature(r,b"source_filter_search_without_query_v1"),"filters":[{"id":"catalog","type":"select","name":label(r,"filter.catalog")?,"scope":"search","default":"","options":options}]}),
+        json!({"useSearchForFilters":false,"filters":[{"id":"catalog","type":"select","name":label(r,"filter.catalog")?,"scope":"search","default":"","options":options}]}),
     )
 }
 fn settings(r: &[u8]) -> Result<Value> {

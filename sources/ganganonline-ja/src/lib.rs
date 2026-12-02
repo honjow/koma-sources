@@ -39,7 +39,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     language: LANGUAGE,
     version: env!("CARGO_PKG_VERSION"),
     api_version: "0.2",
-    description: "スクウェア・エニックスの公式ウェブマンガ誌。連載、読み切り、ガンガンpixiv・ガンガンGAの公開話を読めます。",
+    description: "『月刊少女野崎くん』が連載を始めたスクウェア・エニックスのウェブ漫画誌。学園コメディならガンガンpixiv、ライトノベルのコミカライズならガンガンGAの連載を追うのもおすすめです。",
     author: "Koma source contributors",
     content_rating: "safe",
 };
@@ -239,6 +239,13 @@ fn browse(args: &Value, search: bool) -> Result<Value> {
         match &args["listingId"] {
             Value::String(id) if id == "latest" => return catalog("/", None),
             Value::String(id) if id == "popular" => {}
+            Value::String(id) => {
+                let (_, path) = CATEGORIES
+                    .iter()
+                    .find(|(key, _)| *key == id.as_str())
+                    .ok_or("invalid_request")?;
+                return catalog(path, None);
+            }
             Value::Null => {}
             _ => return Err("invalid_request"),
         }
@@ -428,29 +435,25 @@ fn run_get_pages(req: &[u8]) -> u32 {
 fn run_get_listings(req: &[u8]) -> u32 {
     call(req, "get_listings", |_| {
         let labels = Labels::new(METADATA, req)?;
-        Ok(json!({"listings":[
-            {"id":"popular","name":labels.text("listing.popular","Series catalog")?,
-             "supportsPaging":false,"supportsFilters":true},
-            {"id":"latest","name":labels.text("listing.latest","Updated today")?,
-             "supportsPaging":false,"supportsFilters":false}
-        ]}))
+        let mut listings = alloc::vec![
+            json!({"id":"popular","name":labels.text("listing.popular","Series catalog")?,
+                "supportsPaging":false,"supportsFilters":false}),
+            json!({"id":"latest","name":labels.text("listing.latest","Updated today")?,
+                "supportsPaging":false,"supportsFilters":false}),
+        ];
+        for &(id, _) in &CATEGORIES[1..] {
+            listings.push(
+                json!({"id":id,"name":labels.text(&format!("category.{id}"),id)?,
+                "supportsPaging":false,"supportsFilters":false}),
+            );
+        }
+        Ok(json!({"listings":listings}))
     })
 }
 
 fn run_get_filters(req: &[u8]) -> u32 {
     call(req, "get_filters", |_| {
-        let labels = Labels::new(METADATA, req)?;
-        let options = CATEGORIES
-            .iter()
-            .map(|(id, _)| {
-                Ok(json!({"value":id,"label":labels.text(&format!("category.{id}"),id)?}))
-            })
-            .collect::<Result<Vec<_>>>()?;
-        Ok(json!({"filters":[{
-            "type":"select","id":"category","name":labels.text("filter.category","Catalog")?,
-            "description":labels.text("filter.category_hint","Applies when the search is blank.")?,
-            "default":"ongoing","options":options
-        }]}))
+        Ok(json!({"filters":[],"useSearchForFilters":false}))
     })
 }
 

@@ -11,20 +11,17 @@ fn listings(r: &[u8]) -> Result<Value> {
 }
 
 fn filters(r: &[u8]) -> Result<Value> {
-    Ok(search_filters(
+    Ok(search_filters(vec![localized_filter(
         r,
-        vec![localized_filter(
-            r,
-            "section",
-            "filter.section",
-            &[
-                ("", "filter.all"),
-                ("serials", "listing.serials"),
-                ("shorts", "listing.shorts"),
-                ("archive", "listing.archive"),
-            ],
-        )?],
-    ))
+        "section",
+        "filter.section",
+        &[
+            ("", "filter.all"),
+            ("serials", "listing.serials"),
+            ("shorts", "listing.shorts"),
+            ("archive", "listing.archive"),
+        ],
+    )?]))
 }
 
 fn catalog() -> Result<Value> {

@@ -49,19 +49,16 @@ fn listings(r: &[u8]) -> Result<Value> {
 }
 
 fn filters(r: &[u8]) -> Result<Value> {
-    Ok(search_filters(
+    Ok(search_filters(alloc::vec![localized_filter(
         r,
-        alloc::vec![localized_filter(
-            r,
-            "game",
-            "filter.game",
-            &[
-                ("", "filter.any"),
-                ("tagged", "filter.tagged"),
-                ("untagged", "filter.untagged")
-            ]
-        )?],
-    ))
+        "game",
+        "filter.game",
+        &[
+            ("", "filter.any"),
+            ("tagged", "filter.tagged"),
+            ("untagged", "filter.untagged")
+        ]
+    )?]))
 }
 
 fn game_matches(value: &str, tagged: bool) -> bool {

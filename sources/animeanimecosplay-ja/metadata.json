@@ -4,12 +4,12 @@
   "homepage": "https://animeanime.jp/category/news/cosplay/latest/",
   "language": "ja",
   "author": "Koma source contributors",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "minAppVersion": "1.5.5",
   "icon": "icon.png",
   "nsfw": false,
   "contentRating": "suggestive",
-  "useSearchForFilters": true,
+  "useSearchForFilters": false,
   "requestLimits": [
     {
       "group": "animeanimecosplay-ja-public",
@@ -24,6 +24,20 @@
     "version": 1,
     "defaultLocale": "en",
     "messages": {
+      "listing.reports": {
+        "zh-Hans": "漫展现场报道",
+        "zh-Hant": "漫展現場報導",
+        "en": "Event reports",
+        "ja": "イベント・レポート",
+        "ko": "행사 현장 리포트"
+      },
+      "filter.section": {
+        "zh-Hans": "栏目",
+        "zh-Hant": "欄目",
+        "en": "Section",
+        "ja": "掲載欄",
+        "ko": "분류"
+      },
       "error.invalid_request": {
         "zh-Hans": "请求参数无效。",
         "zh-Hant": "請求參數無效。",
@@ -200,11 +214,11 @@
         "ko": "アニメ！アニメ！ コスプレ"
       },
       "source.description": {
-        "zh-Hans": "アニメ！アニメ！的日本与亚洲 Cosplay 报道与公开摄影图集。",
-        "zh-Hant": "アニメ！アニメ！的日本與亞洲 Cosplay 報導與公開攝影圖集。",
-        "en": "Public Japanese and Asian cosplay features and photo galleries from Anime! Anime!.",
-        "ja": "アニメ！アニメ！による日本とアジアのコスプレ取材・公開フォトギャラリー。",
-        "ko": "아니메! 아니메!의 일본과 아시아 코스프레 취재 기사와 공개 사진 갤러리입니다."
+        "zh-Hans": "日本动漫媒体 Anime! Anime! 的 Cosplay 现场报道，从 Comic Market、池袋万圣节到东京电玩展。既有聚焦一位 Coser 的近照，也有把同场角色和服装放在一起看的多图合辑。",
+        "zh-Hant": "日本動漫媒體 Anime! Anime! 的 Cosplay 現場報導，從 Comic Market、池袋萬聖節到東京電玩展。既有聚焦一位 Coser 的近照，也有把同場角色和服裝放在一起看的多圖合輯。",
+        "en": "Japanese anime outlet Anime! Anime! covers cosplay on the ground at Comiket, Ikebukuro Halloween, and Tokyo Game Show. Its photo features range from close-ups of individual cosplayers to roundups of characters and costumes from the same event.",
+        "ja": "コミケや池ハロ、東京ゲームショウのコスプレをアニメ！アニメ！が現地取材。ひとりのレイヤーに密着した写真から、同じ会場のキャラクターや衣装を見比べられる特集まで楽しめます。",
+        "ko": "일본 애니메이션 매체 아니메! 아니메!가 코미케, 이케부쿠로 핼러윈, 도쿄 게임쇼의 코스프레 현장을 취재합니다. 코스어 한 명의 클로즈업부터 같은 행사에 등장한 여러 캐릭터와 의상을 모은 사진 특집까지 볼 수 있습니다."
       }
     }
   }

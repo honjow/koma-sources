@@ -1,7 +1,10 @@
-const TAGS: [(&str, &str); 3] = [
-    ("", "filter.all"),
-    ("日常", "filter.daily"),
-    ("ファンタジー", "filter.fantasy"),
+// The public tag pages expose the same Apollo work list for these tags.
+const TAGS: &[(&str, &str, &str)] = &[
+    ("daily", "日常", "filter.daily"),
+    ("fantasy", "ファンタジー", "filter.fantasy"),
+    ("comedy", "コメディ・ギャグ", "listing.comedy"),
+    ("romance", "恋愛", "listing.romance"),
+    ("essay", "エッセイ", "listing.essay"),
 ];
 const PAGE_SIZE: usize = 10;
 
@@ -98,24 +101,25 @@ fn card(state: &Value, work: &Value) -> Option<Value> {
 }
 
 fn listings(r: &[u8]) -> Result<Value> {
-    Ok(
-        json!({"listings":[listing(r, "popular", "listing.popular")?, listing(r, "latest", "listing.latest")?]}),
-    )
+    let mut listings = alloc::vec![
+        listing(r, "popular", "listing.popular")?,
+        listing(r, "latest", "listing.latest")?,
+    ];
+    for &(id, _, key) in TAGS {
+        listings.push(listing(r, id, key)?);
+    }
+    Ok(json!({"listings":listings}))
 }
 
 fn filters(r: &[u8]) -> Result<Value> {
-    let all = label(r, TAGS[0].1)?;
-    let daily = label(r, TAGS[1].1)?;
-    let fantasy = label(r, TAGS[2].1)?;
-    Ok(search_filters(
-        r,
-        alloc::vec![port_support::select(
-            "category",
-            &label(r, "filter.category")?,
-            "search",
-            &[("", &all), ("日常", &daily), ("ファンタジー", &fantasy)]
-        )],
-    ))
+    let mut options = alloc::vec![json!({"value":"","label":label(r, "filter.all")?})];
+    for &(_, value, key) in TAGS {
+        options.push(json!({"value":value,"label":label(r,key)?}));
+    }
+    Ok(
+        json!({"filters":[{"type":"select","id":"category","scope":"search","default":"",
+        "name":label(r,"filter.category")?,"options":options}],"useSearchForFilters":false}),
+    )
 }
 
 fn homepage_rows(state: &Value, latest: bool) -> Vec<&Value> {
@@ -146,9 +150,27 @@ fn browse(v: &Value, search: bool) -> Result<Value> {
     let page = pg(v)?;
     let args = &v["args"];
     let tag = if search {
-        port_support::filter(args, "category", &TAGS)?
+        match &args["filters"]["category"] {
+            Value::Null => "",
+            Value::String(tag) if tag.is_empty() => "",
+            Value::String(tag) => TAGS
+                .iter()
+                .find(|(_, value, _)| *value == tag.as_str())
+                .map(|(_, value, _)| *value)
+                .ok_or("invalid_request")?,
+            _ => return Err("invalid_request"),
+        }
     } else {
-        ""
+        match &args["listingId"] {
+            Value::Null => "",
+            Value::String(id) if matches!(id.as_str(), "popular" | "latest") => "",
+            Value::String(id) => TAGS
+                .iter()
+                .find(|(key, _, _)| *key == id.as_str())
+                .map(|(_, value, _)| *value)
+                .ok_or("invalid_request")?,
+            _ => return Err("invalid_request"),
+        }
     };
     let q = if search {
         args["query"].as_str().unwrap_or("").trim().to_lowercase()

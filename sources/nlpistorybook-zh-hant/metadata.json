@@ -4,12 +4,12 @@
   "homepage": "https://storybook.nlpi.edu.tw/",
   "language": "zh-Hant",
   "author": "Koma source contributors",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "nsfw": false,
   "contentRating": "safe",
   "minAppVersion": "1.5.5",
   "icon": "icon.png",
-  "useSearchForFilters": true,
+  "useSearchForFilters": false,
   "requestLimits": [
     {
       "group": "nlpistorybook-zh-hant-public",
@@ -212,11 +212,11 @@
         "ko": "위안멍 그림책"
       },
       "source.description": {
-        "zh-Hans": "国立公共资讯图书馆的中文原创绘本选集，收录文字和插图同页呈现的公开版本。",
-        "zh-Hant": "國立公共資訊圖書館的中文原創繪本選集，收錄文字和插圖同頁呈現的公開版本。",
-        "en": "A collection of original Chinese picture books from Taiwan’s National Library of Public Information, with text and illustrations on the published page images.",
-        "ja": "台湾の国立公共資訊図書館の中国語創作絵本選集。本文とイラストが同じページ画像に収録された公開版を掲載。",
-        "ko": "대만 국립공공정보도서관의 중국어 창작 그림책 선집. 글과 삽화가 같은 페이지 이미지에 담긴 공개판입니다."
+        "zh-Hans": "台湾国立公共资讯图书馆的圆梦绘本，既有台湾学生自己写画的故事，也有斗六绘本馆收藏的获奖作品。图文并茂的中文绘本，很适合亲子共读。",
+        "zh-Hant": "臺灣國立公共資訊圖書館的圓夢繪本，既有臺灣學生自己寫畫的故事，也有斗六繪本館收藏的獲獎作品。圖文並茂的中文繪本，很適合親子共讀。",
+        "en": "Taiwan’s National Library of Public Information brings together picture books made by Taiwanese students and award winners from the Douliu Picture Book Library. These illustrated Chinese-language stories are great for reading aloud together.",
+        "ja": "台湾の国立公共資訊図書館「圓夢繪本」には、生徒が文と絵を手がけた作品や、斗六絵本館が所蔵する受賞作があります。絵とお話が楽しめる中国語の絵本で、親子の読み聞かせにもぴったりです。",
+        "ko": "대만 국립공공정보도서관의 그림책 모음에는 학생들이 직접 글을 쓰고 그림을 그린 작품과 더우류 그림책 도서관의 수상작이 함께 담겨 있습니다. 이야기와 그림이 어우러진 중국어 그림책이라 아이와 함께 읽기 좋습니다."
       },
       "source.author": {
         "zh-Hans": "Koma source contributors",

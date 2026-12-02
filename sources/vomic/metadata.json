@@ -27,9 +27,11 @@
     "defaultLocale": "zh-Hans",
     "messages": {
       "source.description": {
-        "zh-Hans": "vomic 漫的推荐区常见中文短篇、日常漫画和同人创作，也能找到以 FGO 等游戏为题材的安科与 AA 连载。",
-        "zh-Hant": "vomic 漫的推薦區常見中文短篇、日常漫畫和同人創作，也能找到以 FGO 等遊戲為題材的安科與 AA 連載。",
-        "en": "Vomic features Chinese shorts, slice-of-life comics and fan works, including AA and dice-driven serials inspired by games such as Fate/Grand Order."
+        "zh-Hans": "vomic 漫适合挖中文同人和短篇：从动漫、游戏角色的日常脑洞，到原创四格和安科连载，常能看到作者对熟悉角色的不同演绎。",
+        "zh-Hant": "vomic 漫適合挖掘中文同人和短篇。從動漫、遊戲角色的日常想像，到原創四格和安科連載，常能看到作者對熟悉角色的不同演繹。",
+        "en": "Vomic is a place to dig for Chinese-language fan comics and shorts. Alongside original four-panel comics and dice-driven serials, you’ll find artists putting their own spin on familiar anime and game characters.",
+        "ja": "vomic 漫は中国語の二次創作や短編を掘り出すのにぴったり。アニメやゲームのキャラクターの日常を描いた漫画のほか、オリジナルの4コマやダイスで展開が決まる連載も見つかります。",
+        "ko": "vomic은 중국어 팬 만화와 단편을 발굴하기 좋은 곳입니다. 애니메이션과 게임 캐릭터의 일상을 새롭게 그린 작품부터 창작 네 컷 만화와 주사위로 전개를 정하는 연재물까지 만날 수 있습니다."
       }
     }
   }

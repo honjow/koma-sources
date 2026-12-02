@@ -10,11 +10,11 @@
     "ko": "매거진 포켓"
   },
   "localizedDescriptions": {
-    "zh-Hans": "讲谈社官方漫画平台，收录《蓝色监狱》等 Magazine 连载和平台原创。可阅读官网公开话。",
-    "zh-Hant": "講談社官方漫畫平台，收錄《BLUE LOCK 藍色監獄》等 Magazine 連載和平台原創。可閱讀官網公開話。",
-    "en": "Kodansha’s official home for Magazine series such as BLUE LOCK and Magazine Pocket originals. Public episodes are available to read.",
-    "ja": "講談社の公式漫画サービス。『ブルーロック』などのマガジン作品とマガポケオリジナルを、公開話の範囲で読めます。",
-    "ko": "고단샤 공식 만화 서비스입니다. 《블루 록》 등 매거진 연재작과 매거진 포켓 오리지널의 공개 회차를 읽을 수 있습니다."
+    "zh-Hans": "讲谈社的日语漫画平台，《防风少年》在这里首发。除了擅长用打斗写友情的自家原创，也能同步追《蓝色监狱》这类 Magazine 杂志热门连载。",
+    "zh-Hant": "講談社的日語漫畫平台，《WIND BREAKER—防風少年—》在這裡首發。除了透過打鬥描寫友情的平台原創，也能同步追《BLUE LOCK 藍色監獄》等 Magazine 雜誌熱門連載。",
+    "en": "Kodansha’s Magazine Pocket is where WIND BREAKER debuted. Its in-house originals sit alongside hit Magazine serials such as BLUE LOCK, making it a good stop for both street-fighting drama and competitive sports manga.",
+    "ja": "講談社のマガポケは『WIND BREAKER』が連載を始めた場所。仲間との絆を描くアクションなどのマガポケオリジナルに加え、『ブルーロック』のようなマガジンの人気連載も追いかけられます。",
+    "ko": "《윈드 브레이커》가 첫 연재를 시작한 고단샤의 일본어 만화 플랫폼입니다. 우정과 싸움을 그린 오리지널 만화부터 《블루 록》 같은 매거진의 인기 연재작도 함께 볼 수 있습니다."
   },
   "requiredImageDecodes": [
     "wasm_image_v1"
@@ -72,11 +72,11 @@
         "ko": "매거진 포켓"
       },
       "source.description": {
-        "zh-Hans": "讲谈社官方漫画平台，收录《蓝色监狱》等 Magazine 连载和平台原创。可阅读官网公开话。",
-        "zh-Hant": "講談社官方漫畫平台，收錄《BLUE LOCK 藍色監獄》等 Magazine 連載和平台原創。可閱讀官網公開話。",
-        "en": "Kodansha’s official home for Magazine series such as BLUE LOCK and Magazine Pocket originals. Public episodes are available to read.",
-        "ja": "講談社の公式漫画サービス。『ブルーロック』などのマガジン作品とマガポケオリジナルを、公開話の範囲で読めます。",
-        "ko": "고단샤 공식 만화 서비스입니다. 《블루 록》 등 매거진 연재작과 매거진 포켓 오리지널의 공개 회차를 읽을 수 있습니다."
+        "zh-Hans": "讲谈社的日语漫画平台，《防风少年》在这里首发。除了擅长用打斗写友情的自家原创，也能同步追《蓝色监狱》这类 Magazine 杂志热门连载。",
+        "zh-Hant": "講談社的日語漫畫平台，《WIND BREAKER—防風少年—》在這裡首發。除了透過打鬥描寫友情的平台原創，也能同步追《BLUE LOCK 藍色監獄》等 Magazine 雜誌熱門連載。",
+        "en": "Kodansha’s Magazine Pocket is where WIND BREAKER debuted. Its in-house originals sit alongside hit Magazine serials such as BLUE LOCK, making it a good stop for both street-fighting drama and competitive sports manga.",
+        "ja": "講談社のマガポケは『WIND BREAKER』が連載を始めた場所。仲間との絆を描くアクションなどのマガポケオリジナルに加え、『ブルーロック』のようなマガジンの人気連載も追いかけられます。",
+        "ko": "《윈드 브레이커》가 첫 연재를 시작한 고단샤의 일본어 만화 플랫폼입니다. 우정과 싸움을 그린 오리지널 만화부터 《블루 록》 같은 매거진의 인기 연재작도 함께 볼 수 있습니다."
       },
       "listing.popular": {
         "zh-Hans": "热门排行",
@@ -98,13 +98,6 @@
         "en": "Category",
         "ja": "カテゴリー",
         "ko": "카테고리"
-      },
-      "filter.category_hint": {
-        "zh-Hans": "关键词为空时按分类浏览。",
-        "zh-Hant": "關鍵字為空時依分類瀏覽。",
-        "en": "Clear the keyword to browse by category.",
-        "ja": "キーワードが空欄のとき、カテゴリー別に表示します。",
-        "ko": "검색어를 비우면 카테고리별로 볼 수 있습니다."
       },
       "setting.hide_locked": {
         "zh-Hans": "隐藏锁定章节",
@@ -700,6 +693,18 @@
         "en": "New Manga Artist Grand Prize No. 114",
         "ja": "第114回新人漫画大賞",
         "ko": "제114회 신인 만화 대상"
+      }
+    }
+  },
+  "presentation": {
+    "version": 1,
+    "texts": {
+      "description": {
+        "zh-Hans": "讲谈社的日语漫画平台，《防风少年》在这里首发。除了擅长用打斗写友情的自家原创，也能同步追《蓝色监狱》这类 Magazine 杂志热门连载。",
+        "zh-Hant": "講談社的日語漫畫平台，《WIND BREAKER—防風少年—》在這裡首發。除了透過打鬥描寫友情的平台原創，也能同步追《BLUE LOCK 藍色監獄》等 Magazine 雜誌熱門連載。",
+        "en": "Kodansha’s Magazine Pocket is where WIND BREAKER debuted. Its in-house originals sit alongside hit Magazine serials such as BLUE LOCK, making it a good stop for both street-fighting drama and competitive sports manga.",
+        "ja": "講談社のマガポケは『WIND BREAKER』が連載を始めた場所。仲間との絆を描くアクションなどのマガポケオリジナルに加え、『ブルーロック』のようなマガジンの人気連載も追いかけられます。",
+        "ko": "《윈드 브레이커》가 첫 연재를 시작한 고단샤의 일본어 만화 플랫폼입니다. 우정과 싸움을 그린 오리지널 만화부터 《블루 록》 같은 매거진의 인기 연재작도 함께 볼 수 있습니다."
       }
     }
   }

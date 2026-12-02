@@ -40,25 +40,22 @@ fn detail_url(id: &str) -> Result<String> {
 
 fn listings(r: &[u8]) -> Result<Value> {
     Ok(
-        json!({"listings":[listing(r, "popular", "filter.sel")?, listing(r, "latest", "filter.new")?, listing(r, "archive", "listing.archive")?]}),
+        json!({"listings":[listing(r, "popular", "filter.sel")?, listing(r, "latest", "filter.new")?, listing(r, "archive", "listing.archive")?, listing(r, "stars", "filter.stars")?]}),
     )
 }
 
 fn filters(r: &[u8]) -> Result<Value> {
-    Ok(search_filters(
+    Ok(search_filters(vec![localized_filter(
         r,
-        vec![localized_filter(
-            r,
-            "shelf",
-            "filter.shelf",
-            &[
-                ("", "filter.all"),
-                ("sel", "filter.sel"),
-                ("stars", "filter.stars"),
-                ("new", "filter.new"),
-            ],
-        )?],
-    ))
+        "shelf",
+        "filter.shelf",
+        &[
+            ("", "filter.all"),
+            ("sel", "filter.sel"),
+            ("stars", "filter.stars"),
+            ("new", "filter.new"),
+        ],
+    )?]))
 }
 
 fn browse(v: &Value, search: bool) -> Result<Value> {
@@ -69,6 +66,7 @@ fn browse(v: &Value, search: bool) -> Result<Value> {
             None | Some("popular") => "sel",
             Some("latest") => "new",
             Some("archive") => "",
+            Some("stars") => "stars",
             _ => return Err("invalid_request"),
         }
     };

@@ -4,10 +4,10 @@
   "homepage": "https://manga-no.com/",
   "language": "ja",
   "author": "Koma source contributors",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "minAppVersion": "1.5.5",
   "icon": "icon.png",
-  "useSearchForFilters": true,
+  "useSearchForFilters": false,
   "nsfw": false,
   "contentRating": "suggestive",
   "requestLimits": [
@@ -21,10 +21,38 @@
       "periodMs": 750
     }
   ],
+  "localizedDescriptions": {
+    "zh-Hans": "Hatena 和集英社一起创办的日语漫画投稿站。想看创作者自己发表的日常随笔、独立奇幻或漫画奖投稿，很适合在这里慢慢逛，也容易顺着作者发现更多新作。",
+    "zh-Hant": "Hatena 和集英社一起創辦的日語漫畫投稿網站。想看創作者自行發表的日常隨筆、獨立奇幻或漫畫獎投稿，很適合在這裡慢慢逛，也容易順著作者發現更多新作。",
+    "en": "Built by Hatena and Shueisha, Manga-no is a Japanese site where creators publish their own comics. Take your time browsing personal essays, indie fantasy and manga contest entries, then see what else your favorite artists are creating.",
+    "ja": "はてなと集英社が作った漫画投稿サイトです。作家自身が投稿した日常エッセイや創作ファンタジー、漫画賞の応募作をのんびり眺めながら、気になった作家の新作に出会えます。",
+    "ko": "하테나와 슈에이샤가 함께 만든 일본어 만화 투고 사이트입니다. 작가가 직접 올린 일상 에세이, 독립 판타지, 만화 공모전 출품작을 천천히 둘러보고 마음에 드는 작가의 신작도 발견할 수 있습니다."
+  },
   "localization": {
     "version": 1,
     "defaultLocale": "en",
     "messages": {
+      "listing.comedy": {
+        "zh-Hans": "搞笑",
+        "zh-Hant": "搞笑",
+        "en": "Comedy",
+        "ja": "コメディ・ギャグ",
+        "ko": "코미디"
+      },
+      "listing.romance": {
+        "zh-Hans": "恋爱",
+        "zh-Hant": "戀愛",
+        "en": "Romance",
+        "ja": "恋愛",
+        "ko": "로맨스"
+      },
+      "listing.essay": {
+        "zh-Hans": "随笔漫画",
+        "zh-Hant": "隨筆漫畫",
+        "en": "Comics essays",
+        "ja": "エッセイ",
+        "ko": "에세이"
+      },
       "error.invalid_request": {
         "zh-Hans": "请求参数无效。",
         "zh-Hant": "請求參數無效。",
@@ -215,11 +243,11 @@
         "ko": "マンガノ"
       },
       "source.description": {
-        "zh-Hans": "マンガノ日语原创漫画，收录《神殺しの心臓》等作品的公开免费章节。",
-        "zh-Hant": "マンガノ日語原創漫畫，收錄《神殺しの心臓》等作品的公開免費章節。",
-        "en": "Japanese creator-published comics on Manga-no, with public free episodes such as 神殺しの心臓.",
-        "ja": "『神殺しの心臓』など、マンガノの創作漫画から無料公開話を収録。",
-        "ko": "《神殺しの心臓》 등 망가노의 일본어 창작 만화 무료 공개 회차를 제공합니다."
+        "zh-Hans": "Hatena 和集英社一起创办的日语漫画投稿站。想看创作者自己发表的日常随笔、独立奇幻或漫画奖投稿，很适合在这里慢慢逛，也容易顺着作者发现更多新作。",
+        "zh-Hant": "Hatena 和集英社一起創辦的日語漫畫投稿網站。想看創作者自行發表的日常隨筆、獨立奇幻或漫畫獎投稿，很適合在這裡慢慢逛，也容易順著作者發現更多新作。",
+        "en": "Built by Hatena and Shueisha, Manga-no is a Japanese site where creators publish their own comics. Take your time browsing personal essays, indie fantasy and manga contest entries, then see what else your favorite artists are creating.",
+        "ja": "はてなと集英社が作った漫画投稿サイトです。作家自身が投稿した日常エッセイや創作ファンタジー、漫画賞の応募作をのんびり眺めながら、気になった作家の新作に出会えます。",
+        "ko": "하테나와 슈에이샤가 함께 만든 일본어 만화 투고 사이트입니다. 작가가 직접 올린 일상 에세이, 독립 판타지, 만화 공모전 출품작을 천천히 둘러보고 마음에 드는 작가의 신작도 발견할 수 있습니다."
       }
     }
   },
@@ -237,6 +265,18 @@
         "idPrefix": "mangano-ep:"
       },
       "samePageOrder": true
+    }
+  },
+  "presentation": {
+    "version": 1,
+    "texts": {
+      "description": {
+        "zh-Hans": "Hatena 和集英社一起创办的日语漫画投稿站。想看创作者自己发表的日常随笔、独立奇幻或漫画奖投稿，很适合在这里慢慢逛，也容易顺着作者发现更多新作。",
+        "zh-Hant": "Hatena 和集英社一起創辦的日語漫畫投稿網站。想看創作者自行發表的日常隨筆、獨立奇幻或漫畫獎投稿，很適合在這裡慢慢逛，也容易順著作者發現更多新作。",
+        "en": "Built by Hatena and Shueisha, Manga-no is a Japanese site where creators publish their own comics. Take your time browsing personal essays, indie fantasy and manga contest entries, then see what else your favorite artists are creating.",
+        "ja": "はてなと集英社が作った漫画投稿サイトです。作家自身が投稿した日常エッセイや創作ファンタジー、漫画賞の応募作をのんびり眺めながら、気になった作家の新作に出会えます。",
+        "ko": "하테나와 슈에이샤가 함께 만든 일본어 만화 투고 사이트입니다. 작가가 직접 올린 일상 에세이, 독립 판타지, 만화 공모전 출품작을 천천히 둘러보고 마음에 드는 작가의 신작도 발견할 수 있습니다."
+      }
     }
   }
 }

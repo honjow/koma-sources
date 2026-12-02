@@ -21,7 +21,11 @@ fn picture(s: &str) -> Result<Url> {
 }
 
 fn listings(r: &[u8]) -> Result<Value> {
-    Ok(json!({"listings":[listing(r,"archive","listing.archive")?]}))
+    Ok(json!({"listings":[
+        listing(r, "archive", "listing.archive")?,
+        listing(r, "long", "filter.long")?,
+        listing(r, "short", "filter.short")?
+    ]}))
 }
 
 fn choice(r: &[u8], id: &str, options: &[(&str, &str)]) -> Result<Value> {
@@ -39,13 +43,10 @@ fn choice(r: &[u8], id: &str, options: &[(&str, &str)]) -> Result<Value> {
 }
 
 fn filters(r: &[u8]) -> Result<Value> {
-    Ok(search_filters(
-        r,
-        alloc::vec![
-            choice(r, "collection", COLLECTION)?,
-            choice(r, "order", ORDER)?
-        ],
-    ))
+    Ok(search_filters(alloc::vec![
+        choice(r, "collection", COLLECTION)?,
+        choice(r, "order", ORDER)?
+    ]))
 }
 
 fn work(id: &str) -> Result<(&str, &str)> {
@@ -79,7 +80,11 @@ fn browse(v: &Value, search: bool) -> Result<Value> {
     let tab = if search {
         port_support::filter(args, "collection", COLLECTION)?
     } else {
-        ""
+        match args["listingId"].as_str() {
+            None | Some("archive") => "",
+            Some(collection @ ("long" | "short")) => collection,
+            _ => return Err("invalid_request"),
+        }
     };
     let order = if search {
         port_support::filter(args, "order", ORDER)?

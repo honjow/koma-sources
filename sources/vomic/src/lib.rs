@@ -37,7 +37,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh-Hans",
     author: "Koma",
-    description: "vomic 漫的推荐区常见中文短篇、日常漫画和同人创作，也能找到以 FGO 等游戏为题材的安科与 AA 连载。",
+    description: "vomic 漫适合挖中文同人和短篇：从动漫、游戏角色的日常脑洞，到原创四格和安科连载，常能看到作者对熟悉角色的不同演绎。",
     content_rating: "safe",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {
@@ -99,6 +99,32 @@ const FILTERS: &[(&str, &str, &[(&str, &str)])] = &[
         ],
     ),
 ];
+
+// The provider ignores these catalog selectors when a keyword is present.
+const COLLECTIONS: &[(&str, &str, &str, &str)] = &[
+    ("original", "原创", "creativity", "原创"),
+    ("finished", "已完结", "process", "已完结"),
+    ("strip", "条漫", "dis_type", "条漫"),
+    ("comedy", "搞笑", "cat_id", "5"),
+    ("romance", "爱情", "cat_id", "8"),
+    ("school", "校园", "cat_id", "12"),
+    ("yuri", "百合", "cat_id", "13"),
+    ("bl", "耽美", "cat_id", "14"),
+    ("healing", "治愈", "cat_id", "18"),
+    ("fantasy", "奇幻", "cat_id", "23"),
+    ("daily", "生活", "cat_id", "24"),
+];
+
+fn listings() -> Value {
+    let mut listings = alloc::vec![
+        json!({"id":"popular","name":"热门","supportsPaging":true,"supportsFilters":false}),
+        json!({"id":"latest","name":"最近更新","supportsPaging":true,"supportsFilters":false}),
+    ];
+    listings.extend(COLLECTIONS.iter().map(|(id, name, _, _)| {
+        json!({"id":id,"name":name,"supportsPaging":true,"supportsFilters":false})
+    }));
+    json!({"listings":listings})
+}
 
 fn check_feature(request: &[u8], feature: &[u8]) -> Result<()> {
     if source_protocol::feature(request, feature) {
@@ -301,7 +327,7 @@ fn list(args: &Value, page: usize, listing: Option<&str>) -> Result<Value> {
     }
     let limit = match listing {
         Some("latest") => 15,
-        Some("popular") => 20,
+        Some(_) => 20,
         _ if query.is_empty() => 20,
         _ => 10,
     };
@@ -317,6 +343,12 @@ fn list(args: &Value, page: usize, listing: Option<&str>) -> Result<Value> {
             .append_pair("limit", &limit.to_string());
         if listing == Some("popular") {
             pairs.append_pair("sort", "hot_value");
+        } else if let Some(id) = listing.filter(|id| *id != "latest") {
+            let (_, _, key, value) = COLLECTIONS
+                .iter()
+                .find(|(key, _, _, _)| *key == id)
+                .ok_or("invalid_request")?;
+            pairs.append_pair(key, value);
         } else if listing.is_none() {
             if !query.is_empty() {
                 pairs.append_pair("keyword", query);
@@ -343,49 +375,6 @@ fn list(args: &Value, page: usize, listing: Option<&str>) -> Result<Value> {
             None
         },
     ))
-}
-
-fn filters(request: &[u8], args: &Value) -> Result<Value> {
-    let search_route = source_protocol::feature(request, b"source_filter_search_without_query_v1")
-        && source_protocol::feature(request, b"source_filter_scope_header_v1");
-    let dynamic = source_protocol::feature(request, b"source_filter_fetching_v1");
-    let mut items: Vec<_> = FILTERS
-        .iter()
-        .map(|&(id, label, options)| {
-            let mut item = port::select(id, label, "search", options);
-            if !search_route {
-                item.as_object_mut().unwrap().remove("scope");
-            }
-            item
-        })
-        .collect();
-    if dynamic {
-        let mut category = json!({"type":"select","id":"cat_id","name":"分类","default":"0"});
-        if search_route {
-            category["scope"] = json!("search");
-        }
-        if args["fetchFilterData"] == true {
-            let data = api_data(&endpoint("c/getCatList")?, None)?;
-            let categories = data.as_array().ok_or("parse_error")?;
-            if !categories.is_empty() {
-                let mut options = vec![json!({"value":"0","label":"全部"})];
-                let mut used = BTreeSet::new();
-                for item in categories {
-                    let id = item["id"]
-                        .as_u64()
-                        .filter(|id| *id > 0)
-                        .ok_or("parse_error")?;
-                    let label = item["name"].as_str().ok_or("parse_error")?;
-                    if used.insert(id) {
-                        options.push(json!({"value":id.to_string(),"label":label}));
-                    }
-                }
-                category["options"] = json!(options);
-            }
-        }
-        items.push(category);
-    }
-    Ok(json!({"filters":items,"supportsFilterFetching":dynamic,"useSearchForFilters":search_route}))
 }
 
 fn details(request: &[u8], args: &Value) -> Result<Value> {
@@ -538,24 +527,19 @@ fn run(op: &str, request: &[u8]) -> u32 {
         op,
         port::input(request).and_then(|input| {
             let args = &input["args"];
-            if matches!(op, "search" | "get_manga_list" | "get_manga" | "get_pages")
-                || (op == "get_filters" && args["fetchFilterData"] == true)
-            {
+            if matches!(op, "search" | "get_manga_list" | "get_manga" | "get_pages") {
                 check_feature(request, b"source_private_session_v1")?;
             }
             match op {
                 "search" => list(args, request_page_number(request), None),
                 "get_manga_list" => {
-                    let listing = match args["listingId"].as_str() {
-                        Some(value @ ("popular" | "latest")) => value,
-                        _ => return Err("invalid_request"),
-                    };
+                    let listing = args["listingId"].as_str().ok_or("invalid_request")?;
                     list(args, request_page_number(request), Some(listing))
                 }
-                "get_listings" => Ok(port::listing_list(true, true, false)),
+                "get_listings" => Ok(listings()),
                 "get_manga" => details(request, args),
                 "get_pages" => pages(request, args),
-                "get_filters" => filters(request, args),
+                "get_filters" => Ok(json!({"filters":[],"useSearchForFilters":false})),
                 "get_image_request" => {
                     let url = port::absolute(WEB, args["url"].as_str().ok_or("invalid_request")?)?;
                     Ok(json!({"url":url.as_str(),"headers":client_headers()}))

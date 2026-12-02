@@ -1,4 +1,5 @@
-const ARCHIVE: &str = "/category/news/cosplay/latest/";
+const NEWS: &str = "/category/news/cosplay/latest/";
+const REPORTS: &str = "/category/report/cosplay/latest/";
 const COVERAGE: [(&str, &str); 2] = [("", "filter.all"), ("gallery", "filter.collection")];
 
 fn allowed_image_host(host: &str) -> bool {
@@ -48,25 +49,27 @@ fn announced_gallery(title: &str) -> bool {
 }
 
 fn listings(r: &[u8]) -> Result<Value> {
-    Ok(json!({"listings":[listing(r, "latest", "listing.latest")?]}))
+    Ok(json!({"listings":[
+        listing(r, "latest", "listing.latest")?,
+        listing(r, "reports", "listing.reports")?,
+    ]}))
 }
 
 fn filters(r: &[u8]) -> Result<Value> {
     let all = label(r, COVERAGE[0].1)?;
     let gallery = label(r, COVERAGE[1].1)?;
-    Ok(search_filters(
-        r,
-        alloc::vec![port_support::select(
-            "coverage",
-            &label(r, "filter.coverage")?,
-            "search",
-            &[("", &all), ("gallery", &gallery)]
-        )],
-    ))
+    let news = label(r, "listing.latest")?;
+    let reports = label(r, "listing.reports")?;
+    Ok(json!({"filters":[
+        port_support::select("section", &label(r, "filter.section")?, "search",
+            &[("", &news), ("reports", &reports)]),
+        port_support::select("coverage", &label(r, "filter.coverage")?, "search",
+            &[("", &all), ("gallery", &gallery)]),
+    ],"useSearchForFilters":false}))
 }
 
-fn archive(page: usize) -> Result<(Vec<Value>, bool)> {
-    let doc = Node::parse(&http(&format!("{BASE}{ARCHIVE}?page={page}"))?)?;
+fn archive(path: &str, page: usize) -> Result<(Vec<Value>, bool)> {
+    let doc = Node::parse(&http(&format!("{BASE}{path}?page={page}"))?)?;
     let mut items = Vec::new();
     let mut seen = BTreeSet::new();
     for card in doc.all(".news-list > .item > a.link[href^='/article/']")? {
@@ -100,6 +103,23 @@ fn archive(page: usize) -> Result<(Vec<Value>, bool)> {
 fn browse(v: &Value, search: bool) -> Result<Value> {
     let page = pg(v)?;
     let args = &v["args"];
+    // News and reports are separate publisher archives. Default search still
+    // uses news, and selecting reports keeps the same bounded search depth.
+    let path = if search {
+        match &args["filters"]["section"] {
+            Value::Null => NEWS,
+            Value::String(section) if section.is_empty() => NEWS,
+            Value::String(section) if section == "reports" => REPORTS,
+            _ => return Err("invalid_request"),
+        }
+    } else {
+        match &args["listingId"] {
+            Value::Null => NEWS,
+            Value::String(id) if id == "latest" => NEWS,
+            Value::String(id) if id == "reports" => REPORTS,
+            _ => return Err("invalid_request"),
+        }
+    };
     let coverage = if search {
         port_support::filter(args, "coverage", &COVERAGE)?
     } else {
@@ -114,7 +134,7 @@ fn browse(v: &Value, search: bool) -> Result<Value> {
         return Err("invalid_request");
     }
     if query.is_empty() && coverage.is_empty() {
-        let (rows, next) = archive(page)?;
+        let (rows, next) = archive(path, page)?;
         return Ok(list_out(rows, next.then_some(page + 1)));
     }
     // Scope title search to the publisher's cosplay archive. The site's
@@ -122,7 +142,7 @@ fn browse(v: &Value, search: bool) -> Result<Value> {
     let mut items = Vec::new();
     let mut seen = BTreeSet::new();
     for n in 1..=5 {
-        let (rows, next) = archive(n)?;
+        let (rows, next) = archive(path, n)?;
         items.extend(rows.into_iter().filter(|row| {
             row["title"].as_str().is_some_and(|s| {
                 s.to_lowercase().contains(&query) && (coverage.is_empty() || announced_gallery(s))
@@ -146,9 +166,9 @@ fn article(prefix: &str, id: &str) -> Result<(String, Node, String)> {
     let url = article_url(prefix, id)?;
     let doc = Node::parse(&http(&url)?)?;
     let title = doc.require("h1.head")?.text()?;
-    if doc
-        .one("a[href='/category/news/cosplay/latest/']")
-        .is_none()
+    if [NEWS, REPORTS]
+        .iter()
+        .all(|path| doc.one(&format!("a[href='{path}']")).is_none())
     {
         return Err("not_found");
     }

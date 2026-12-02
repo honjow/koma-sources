@@ -227,13 +227,6 @@ fn is_picture(u: &Url) -> bool {
         .to_ascii_lowercase();
     matches!(ext.as_str(), "jpg" | "jpeg" | "png" | "webp" | "gif")
 }
-fn search_filters(r: &[u8], filters: Vec<Value>) -> Value {
-    json!({
-        "filters": filters,
-        "useSearchForFilters": koma_source_sdk::source_protocol::feature(r, b"source_filter_search_without_query_v1")
-    })
-}
-
 fn listing(r: &[u8], id: &str, key: &str) -> Result<Value> {
     Ok(json!({"id":id,"name":label(r,key)?,"supportsPaging":true,"supportsFilters":false}))
 }

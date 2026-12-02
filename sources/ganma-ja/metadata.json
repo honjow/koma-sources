@@ -3,7 +3,7 @@
   "nsfw": false,
   "contentRating": "safe",
   "minAppVersion": "1.5.5",
-  "useSearchForFilters": true,
+  "useSearchForFilters": false,
   "homepage": "https://ganma.jp/web",
   "localizedNames": {
     "zh-Hans": "GANMA!（日语）",
@@ -339,11 +339,11 @@
         "ko": "일요일"
       },
       "source.description": {
-        "zh-Hans": "GANMA! 的日语原创漫画，既有连载新作，也有岛袋全优的抗病生活喜剧《腸よ鼻よ》等完结作品。本源只收录原站匿名公开的 Web 章节。",
-        "zh-Hant": "GANMA! 的日語原創漫畫，既有連載新作，也有島袋全優的抗病生活喜劇《腸よ鼻よ》等完結作品。本源僅收錄原站匿名公開的 Web 章節。",
-        "en": "GANMA! publishes Japanese original serials such as Zenyou Shimabukuro’s medical-memoir comedy 腸よ鼻よ, alongside a catalog of completed series. This edition reads the publisher’s publicly available web episodes.",
-        "ja": "島袋全優の闘病ギャグエッセイ『腸よ鼻よ』などのオリジナル連載と完結作品を掲載するGANMA!。原サイトでログインせず読めるWebエピソードが対象です。",
-        "ko": "일본 오리지널 연재작과 시마부쿠로 젠유의 투병 코미디 腸よ鼻よ 같은 완결작을 함께 만날 수 있는 GANMA!입니다. 원본 사이트에서 비로그인 상태로 공개된 웹 회차만 읽을 수 있습니다."
+        "zh-Hans": "GANMA! 的日语原创从《和山田进行 LV.999 的恋爱》这样从网游聊起的爱情喜剧，到《多数欠》这样的生存悬疑。可以按星期追更，也可以到完结区挑一部慢慢读。",
+        "zh-Hant": "GANMA! 的日語原創從《和山田談場 Lv999 的戀愛》這類由線上遊戲展開的戀愛喜劇，到《多數欠》這樣的生存懸疑。可以按星期追更，也可以到完結區挑一部慢慢讀。",
+        "en": "GANMA!’s Japanese originals range from the online-gaming rom-com My Love Story with Yamada-kun at Lv999 to the survival thriller Tasuketsu. Follow the weekly schedule or pick something from the completed-series shelf.",
+        "ja": "ネトゲから始まるラブコメ『山田くんとLv999の恋をする』から、サバイバルサスペンス『多数欠』まで、GANMA!ならではのオリジナル漫画が揃います。曜日ごとに連載を追ったり、完結作を選んでじっくり読んだりできます。",
+        "ko": "온라인 게임에서 시작되는 로맨틱 코미디 《야마다 군과 Lv999의 사랑을 하다》부터 생존 스릴러 《다수결》까지 GANMA!의 일본어 오리지널을 만날 수 있습니다. 요일별로 연재를 따라가거나 완결작을 골라 읽기 좋습니다."
       },
       "setting.hide_locked": {
         "zh-Hans": "隐藏锁定章节",
@@ -372,11 +372,11 @@
         "ko": "GANMA! (일본어)"
       },
       "description": {
-        "zh-Hans": "GANMA! 的日语原创漫画，既有连载新作，也有岛袋全优的抗病生活喜剧《腸よ鼻よ》等完结作品。本源只收录原站匿名公开的 Web 章节。",
-        "zh-Hant": "GANMA! 的日語原創漫畫，既有連載新作，也有島袋全優的抗病生活喜劇《腸よ鼻よ》等完結作品。本源僅收錄原站匿名公開的 Web 章節。",
-        "en": "GANMA! publishes Japanese original serials such as Zenyou Shimabukuro’s medical-memoir comedy 腸よ鼻よ, alongside a catalog of completed series. This edition reads the publisher’s publicly available web episodes.",
-        "ja": "島袋全優の闘病ギャグエッセイ『腸よ鼻よ』などのオリジナル連載と完結作品を掲載するGANMA!。原サイトでログインせず読めるWebエピソードが対象です。",
-        "ko": "일본 오리지널 연재작과 시마부쿠로 젠유의 투병 코미디 腸よ鼻よ 같은 완결작을 함께 만날 수 있는 GANMA!입니다. 원본 사이트에서 비로그인 상태로 공개된 웹 회차만 읽을 수 있습니다."
+        "zh-Hans": "GANMA! 的日语原创从《和山田进行 LV.999 的恋爱》这样从网游聊起的爱情喜剧，到《多数欠》这样的生存悬疑。可以按星期追更，也可以到完结区挑一部慢慢读。",
+        "zh-Hant": "GANMA! 的日語原創從《和山田談場 Lv999 的戀愛》這類由線上遊戲展開的戀愛喜劇，到《多數欠》這樣的生存懸疑。可以按星期追更，也可以到完結區挑一部慢慢讀。",
+        "en": "GANMA!’s Japanese originals range from the online-gaming rom-com My Love Story with Yamada-kun at Lv999 to the survival thriller Tasuketsu. Follow the weekly schedule or pick something from the completed-series shelf.",
+        "ja": "ネトゲから始まるラブコメ『山田くんとLv999の恋をする』から、サバイバルサスペンス『多数欠』まで、GANMA!ならではのオリジナル漫画が揃います。曜日ごとに連載を追ったり、完結作を選んでじっくり読んだりできます。",
+        "ko": "온라인 게임에서 시작되는 로맨틱 코미디 《야마다 군과 Lv999의 사랑을 하다》부터 생존 스릴러 《다수결》까지 GANMA!의 일본어 오리지널을 만날 수 있습니다. 요일별로 연재를 따라가거나 완결작을 골라 읽기 좋습니다."
       }
     }
   },

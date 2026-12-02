@@ -10,11 +10,11 @@
     "ko": "간간 ONLINE"
   },
   "localizedDescriptions": {
-    "zh-Hans": "Square Enix 官方日文漫画杂志，收录连载、短篇，以及 Gangan pixiv 和 Gangan GA 的公开话。",
-    "zh-Hant": "Square Enix 官方日文漫畫雜誌，收錄連載、短篇，以及 Gangan pixiv 和 Gangan GA 的公開話。",
-    "en": "Square Enix’s official Japanese web manga magazine with serials, one-shots and public chapters from Gangan pixiv and Gangan GA.",
-    "ja": "スクウェア・エニックスの公式ウェブマンガ誌。連載、読み切り、ガンガンpixiv・ガンガンGAの公開話を読めます。",
-    "ko": "스퀘어 에닉스 공식 일본어 웹 만화 잡지로, 연재작과 단편 및 간간 pixiv와 간간 GA의 공개 회차를 볼 수 있습니다."
+    "zh-Hans": "Square Enix 的日语网刊，《月刊少女野崎君》从这里开始连载。想读校园喜剧，可以逛 Gangan pixiv；偏爱轻小说改编，则可以逛 Gangan GA 追更。",
+    "zh-Hant": "Square Enix 的日語網路漫畫誌，《月刊少女野崎同學》從這裡開始連載。想讀校園喜劇，可以逛 Gangan pixiv；偏愛輕小說改編，則可以逛 Gangan GA 追更。",
+    "en": "Square Enix’s Japanese web magazine is where Monthly Girls’ Nozaki-kun began. Browse Gangan pixiv for school comedies or follow light-novel adaptations on Gangan GA.",
+    "ja": "『月刊少女野崎くん』が連載を始めたスクウェア・エニックスのウェブ漫画誌。学園コメディならガンガンpixiv、ライトノベルのコミカライズならガンガンGAの連載を追うのもおすすめです。",
+    "ko": "《월간순정 노자키 군》의 연재가 시작된 스퀘어 에닉스의 일본어 웹 만화 잡지입니다. 학원 코미디를 보고 싶다면 간간 pixiv를, 라이트 노벨 원작 만화를 좋아한다면 간간 GA의 연재작을 둘러보세요."
   },
   "localization": {
     "version": 1,
@@ -28,11 +28,11 @@
         "ko": "간간 ONLINE"
       },
       "source.description": {
-        "zh-Hans": "Square Enix 官方日文漫画杂志，收录连载、短篇，以及 Gangan pixiv 和 Gangan GA 的公开话。",
-        "zh-Hant": "Square Enix 官方日文漫畫雜誌，收錄連載、短篇，以及 Gangan pixiv 和 Gangan GA 的公開話。",
-        "en": "Square Enix’s official Japanese web manga magazine with serials, one-shots and public chapters from Gangan pixiv and Gangan GA.",
-        "ja": "スクウェア・エニックスの公式ウェブマンガ誌。連載、読み切り、ガンガンpixiv・ガンガンGAの公開話を読めます。",
-        "ko": "스퀘어 에닉스 공식 일본어 웹 만화 잡지로, 연재작과 단편 및 간간 pixiv와 간간 GA의 공개 회차를 볼 수 있습니다."
+        "zh-Hans": "Square Enix 的日语网刊，《月刊少女野崎君》从这里开始连载。想读校园喜剧，可以逛 Gangan pixiv；偏爱轻小说改编，则可以逛 Gangan GA 追更。",
+        "zh-Hant": "Square Enix 的日語網路漫畫誌，《月刊少女野崎同學》從這裡開始連載。想讀校園喜劇，可以逛 Gangan pixiv；偏愛輕小說改編，則可以逛 Gangan GA 追更。",
+        "en": "Square Enix’s Japanese web magazine is where Monthly Girls’ Nozaki-kun began. Browse Gangan pixiv for school comedies or follow light-novel adaptations on Gangan GA.",
+        "ja": "『月刊少女野崎くん』が連載を始めたスクウェア・エニックスのウェブ漫画誌。学園コメディならガンガンpixiv、ライトノベルのコミカライズならガンガンGAの連載を追うのもおすすめです。",
+        "ko": "《월간순정 노자키 군》의 연재가 시작된 스퀘어 에닉스의 일본어 웹 만화 잡지입니다. 학원 코미디를 보고 싶다면 간간 pixiv를, 라이트 노벨 원작 만화를 좋아한다면 간간 GA의 연재작을 둘러보세요."
       },
       "error.unavailable": {
         "zh-Hans": "原站未提供此内容或图片。",
@@ -83,13 +83,6 @@
         "ja": "カテゴリー",
         "ko": "카테고리"
       },
-      "filter.category_hint": {
-        "zh-Hans": "清空关键词后按官网分类浏览。",
-        "zh-Hant": "清空關鍵字後依官網分類瀏覽。",
-        "en": "Clear the keyword to browse a website category.",
-        "ja": "キーワードを消すとカテゴリーから探せます。",
-        "ko": "검색어를 지우면 사이트 카테고리별로 볼 수 있습니다."
-      },
       "category.ongoing": {
         "zh-Hans": "连载作品",
         "zh-Hant": "連載作品",
@@ -124,6 +117,18 @@
         "en": "This chapter is not publicly available. Check the publisher’s website.",
         "ja": "この話は現在公開されていません。配信元をご確認ください。",
         "ko": "이 회차는 현재 공개되지 않았습니다. 공식 사이트를 확인해 주세요."
+      }
+    }
+  },
+  "presentation": {
+    "version": 1,
+    "texts": {
+      "description": {
+        "zh-Hans": "Square Enix 的日语网刊，《月刊少女野崎君》从这里开始连载。想读校园喜剧，可以逛 Gangan pixiv；偏爱轻小说改编，则可以逛 Gangan GA 追更。",
+        "zh-Hant": "Square Enix 的日語網路漫畫誌，《月刊少女野崎同學》從這裡開始連載。想讀校園喜劇，可以逛 Gangan pixiv；偏愛輕小說改編，則可以逛 Gangan GA 追更。",
+        "en": "Square Enix’s Japanese web magazine is where Monthly Girls’ Nozaki-kun began. Browse Gangan pixiv for school comedies or follow light-novel adaptations on Gangan GA.",
+        "ja": "『月刊少女野崎くん』が連載を始めたスクウェア・エニックスのウェブ漫画誌。学園コメディならガンガンpixiv、ライトノベルのコミカライズならガンガンGAの連載を追うのもおすすめです。",
+        "ko": "《월간순정 노자키 군》의 연재가 시작된 스퀘어 에닉스의 일본어 웹 만화 잡지입니다. 학원 코미디를 보고 싶다면 간간 pixiv를, 라이트 노벨 원작 만화를 좋아한다면 간간 GA의 연재작을 둘러보세요."
       }
     }
   }

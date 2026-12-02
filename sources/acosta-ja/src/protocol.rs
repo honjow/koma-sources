@@ -4,15 +4,25 @@ const CHAPTER: &str = "acosta:gallery:";
 const UPLOADS: &str = "/wp/wp-content/uploads/";
 const AREAS: &[(&str, &str)] = &[
     ("", "filter.all"),
+    ("2", "area.hokkaido"),
+    ("4", "area.tohoku"),
     ("6", "area.kanto"),
     ("11", "area.chubu"),
     ("16", "area.kinki"),
+    ("20", "area.chugoku"),
     ("22", "area.kyushu"),
+    ("25", "area.overseas"),
+    ("302", "area.limited"),
     ("26", "area.taiwan"),
 ];
 
 fn listings(r: &[u8]) -> Result<Value> {
-    Ok(json!({"listings":[listing(r,"archive","listing.archive")?]}))
+    let mut rows = vec![listing(r, "archive", "listing.archive")?];
+    // The gallery promotes these region filters; Taiwan remains a direct entry.
+    for &(id, key) in &AREAS[1..] {
+        rows.push(listing(r, id, key)?);
+    }
+    Ok(json!({"listings": rows}))
 }
 
 fn filters(r: &[u8]) -> Result<Value> {
@@ -20,12 +30,9 @@ fn filters(r: &[u8]) -> Result<Value> {
         .iter()
         .map(|(id, key)| Ok(json!({"value":id,"label":label(r,key)?})))
         .collect::<Result<Vec<_>>>()?;
-    Ok(search_filters(
-        r,
-        vec![
-            json!({"type":"select","id":"area","name":label(r,"filter.area")?,"scope":"search","default":"","options":options}),
-        ],
-    ))
+    Ok(search_filters(vec![
+        json!({"type":"select","id":"area","name":label(r,"filter.area")?,"scope":"search","default":"","options":options}),
+    ]))
 }
 
 fn wp(url: &str) -> Result<Value> {
@@ -73,9 +80,6 @@ fn gallery_item(row: &Value) -> Option<Value> {
 fn browse(v: &Value, search: bool) -> Result<Value> {
     let page = pg(v)?;
     let args = &v["args"];
-    if !search && !matches!(args["listingId"].as_str(), None | Some("archive")) {
-        return Err("invalid_request");
-    }
     let q = if search {
         args["query"].as_str().unwrap_or("").trim()
     } else {
@@ -84,7 +88,11 @@ fn browse(v: &Value, search: bool) -> Result<Value> {
     let area = if search {
         port_support::filter(args, "area", AREAS)?
     } else {
-        ""
+        match args["listingId"].as_str() {
+            None | Some("archive") => "",
+            Some(id) if AREAS[1..].iter().any(|&(area, _)| area == id) => id,
+            _ => return Err("invalid_request"),
+        }
     };
     let mut url = Url::parse(API).map_err(|_| "internal_error")?;
     // Look ahead by one without depending on optional WP response headers.

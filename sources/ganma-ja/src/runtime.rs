@@ -122,9 +122,19 @@ fn run_get_listings(r: &[u8]) -> u32 {
         "get_listings",
         (move || {
             input(r)?;
-            Ok(
-                json!({"listings":[{"id":"popular","kind":"popular","name":label(r,"listing.popular")?,"supportsPaging":true,"supportsFilters":false},{"id":"latest","kind":"latest","name":label(r,"listing.latest")?,"supportsPaging":true,"supportsFilters":false}]}),
-            )
+            let mut listings = vec![
+                json!({"id":"popular","kind":"popular","name":label(r,"listing.popular")?,
+                    "supportsPaging":true,"supportsFilters":false}),
+                json!({"id":"latest","kind":"latest","name":label(r,"listing.latest")?,
+                    "supportsPaging":true,"supportsFilters":false}),
+                json!({"id":"finished","name":label(r,"filter.finished")?,
+                    "supportsPaging":true,"supportsFilters":false}),
+            ];
+            for day in DAYS[1..].iter().chain(&DAYS[..1]) {
+                listings.push(json!({"id":day,"name":label(r,&format!("filter.{day}"))?,
+                    "supportsPaging":true,"supportsFilters":false}));
+            }
+            Ok(json!({"listings":listings}))
         })(),
     )
 }
@@ -212,14 +222,3 @@ fn select(r: &[u8], id: &str, key: &str, vals: &[(&str, &str)], default: &str) -
     )
 }
 exports!();
-
-fn search_filters(r: &[u8], mut filters: Vec<Value>) -> Result<Value> {
-    for f in &mut filters {
-        f["scope"] = json!("search");
-    }
-    let mut out = json!({"filters":filters});
-    if koma_source_sdk::source_protocol::feature(r, b"source_filter_search_without_query_v1") {
-        out["useSearchForFilters"] = json!(true);
-    }
-    Ok(out)
-}

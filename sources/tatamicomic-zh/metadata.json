@@ -3,12 +3,12 @@
   "name": "四畳半漫画馆",
   "language": "zh-Hans",
   "homepage": "https://tatamicomic.org/",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "author": "Koma source contributors",
   "contentRating": "suggestive",
   "nsfw": false,
   "minAppVersion": "1.5.5",
-  "useSearchForFilters": true,
+  "useSearchForFilters": false,
   "icon": "icon.png",
   "localization": {
     "version": 1,
@@ -190,11 +190,11 @@
         "ko": "다다미 만화관"
       },
       "source.description": {
-        "zh-Hans": "四畳半汉化组的简中漫画档案，收录《在梦见小镇相见吧》连载、中田春彌的《Levius》和多部短篇。",
-        "zh-Hant": "四畳半漢化組的簡中漫畫檔案，收錄《在夢見小鎮相見吧》連載、中田春彌的《Levius》和多部短篇。",
-        "en": "Simplified Chinese fan translations from Tatami Comic Group, including In the Town of Dreams, Haruhisa Nakata’s Levius and one-shots.",
-        "ja": "四畳半翻訳グループの簡体字中国語版漫画。『夢見町であいましょう』や中田春彌の『Levius』、短編を収録。",
-        "ko": "《꿈꾸는 마을에서 만나요》와 나카타 하루히사의 《Levius》, 단편을 담은 다다미 번역팀의 중국어 간체 만화 아카이브입니다."
+        "zh-Hans": "四畳半汉化组的自家漫画馆，偏爱有奇想的作品。除了日本漫画的简中译作，也能看到华语作者登上日本漫画月刊的连载。",
+        "zh-Hant": "四畳半漢化組自家的漫畫館，偏愛有奇想的作品。除了日本漫畫的簡中譯作，也能看到華語作者登上日本漫畫月刊的連載。",
+        "en": "The Tatami Comic Group runs its own archive with a taste for offbeat stories. It features Japanese manga in Simplified Chinese and work by Chinese creators serialized in Japanese manga magazines.",
+        "ja": "ひと癖ある作品を好む四畳半漢化組の漫画館。日本の漫画を簡体字中国語に訳した作品に加え、日本の漫画誌に連載された中国の作家の作品も読めます。",
+        "ko": "독특한 상상력이 돋보이는 작품을 모은 다다미 만화 번역팀의 자료실입니다. 일본 만화의 중국어 간체 번역뿐 아니라 일본 만화 잡지에 연재된 중국 작가의 작품도 만날 수 있습니다."
       },
       "source.author": {
         "zh-Hans": "Koma source contributors",

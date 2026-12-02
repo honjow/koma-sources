@@ -1,11 +1,11 @@
 {
-  "version": "0.1.1",
+  "version": "0.1.2",
   "author": "Koma source contributors",
   "nsfw": false,
   "contentRating": "suggestive",
   "minAppVersion": "1.5.5",
   "icon": "icon.png",
-  "useSearchForFilters": true,
+  "useSearchForFilters": false,
   "localization": {
     "version": 1,
     "defaultLocale": "en",
@@ -200,11 +200,11 @@
         "ko": "최신순"
       },
       "source.description": {
-        "zh-Hans": "台湾原创漫画平台，收录《玄笔录》等连载与创作比赛的独立短篇。本源收录标记为青少年或青年向的公开作品。",
-        "zh-Hant": "台灣原創漫畫平台，收錄《玄筆錄》等連載與創作競賽的獨立短篇。本源收錄標記為青少年或青年向的公開作品。",
-        "en": "Taiwanese original comics, including the serial 玄筆錄 and stand-alone entries from the platform’s drawing contests. Covers public works labeled for teens or young adults.",
-        "ja": "『玄筆錄』などの連載や漫画コンテストの短編を掲載する台湾の漫画サイト。青少年・ヤングアダルト向けの公開作品を収録。",
-        "ko": "연재작 《玄筆錄》과 창작 만화 공모전 단편을 볼 수 있는 대만 만화 플랫폼입니다. 청소년 또는 청년 대상의 공개 작품을 담았습니다."
+        "zh-Hans": "台湾的漫界既有原创连载，也有 AI 辅助创作比赛里围绕同一题目写出的不同短篇。涵盖少年与青年向多种风格，能看到不少台漫创作者的新鲜脑洞。",
+        "zh-Hant": "臺灣的漫界既有原創連載，也有 AI 輔助創作競賽中圍繞同一題目寫出的不同短篇。涵蓋少年與青年向的多種風格，也能看到不少台漫創作者的新鮮點子。",
+        "en": "Taiwan’s MetaManga publishes original serials alongside shorts that show how different creators tackle the same prompt in AI-assisted comics contests. You’ll find a range of styles for teen and young-adult readers, with plenty of fresh ideas from Taiwanese comics creators.",
+        "ja": "台湾の漫画投稿サイト「漫界」では、オリジナル連載に加え、AIを活用した漫画コンテストで同じお題から生まれた短編を読み比べられます。少年向けから青年向けまで作風はさまざまで、台湾の漫画家たちの新鮮な発想に出会えます。",
+        "ko": "대만의 만화 창작 플랫폼 메타망가에서는 오리지널 연재작과 함께 AI 만화 공모전에서 여러 작가가 같은 주제를 다르게 풀어낸 단편을 만날 수 있습니다. 소년·청년 독자를 위한 작품의 스타일도 다양해 대만 만화 창작자들의 참신한 발상을 만날 수 있습니다."
       },
       "status.ongoing": {
         "zh-Hans": "连载中",
@@ -341,11 +341,11 @@
         "ko": "MetaManga"
       },
       "description": {
-        "zh-Hans": "台湾原创漫画平台，收录《玄笔录》等连载与创作比赛的独立短篇。本源收录标记为青少年或青年向的公开作品。",
-        "zh-Hant": "台灣原創漫畫平台，收錄《玄筆錄》等連載與創作競賽的獨立短篇。本源收錄標記為青少年或青年向的公開作品。",
-        "en": "Taiwanese original comics, including the serial 玄筆錄 and stand-alone entries from the platform’s drawing contests. Covers public works labeled for teens or young adults.",
-        "ja": "『玄筆錄』などの連載や漫画コンテストの短編を掲載する台湾の漫画サイト。青少年・ヤングアダルト向けの公開作品を収録。",
-        "ko": "연재작 《玄筆錄》과 창작 만화 공모전 단편을 볼 수 있는 대만 만화 플랫폼입니다. 청소년 또는 청년 대상의 공개 작품을 담았습니다."
+        "zh-Hans": "台湾的漫界既有原创连载，也有 AI 辅助创作比赛里围绕同一题目写出的不同短篇。涵盖少年与青年向多种风格，能看到不少台漫创作者的新鲜脑洞。",
+        "zh-Hant": "臺灣的漫界既有原創連載，也有 AI 輔助創作競賽中圍繞同一題目寫出的不同短篇。涵蓋少年與青年向的多種風格，也能看到不少台漫創作者的新鮮點子。",
+        "en": "Taiwan’s MetaManga publishes original serials alongside shorts that show how different creators tackle the same prompt in AI-assisted comics contests. You’ll find a range of styles for teen and young-adult readers, with plenty of fresh ideas from Taiwanese comics creators.",
+        "ja": "台湾の漫画投稿サイト「漫界」では、オリジナル連載に加え、AIを活用した漫画コンテストで同じお題から生まれた短編を読み比べられます。少年向けから青年向けまで作風はさまざまで、台湾の漫画家たちの新鮮な発想に出会えます。",
+        "ko": "대만의 만화 창작 플랫폼 메타망가에서는 오리지널 연재작과 함께 AI 만화 공모전에서 여러 작가가 같은 주제를 다르게 풀어낸 단편을 만날 수 있습니다. 소년·청년 독자를 위한 작품의 스타일도 다양해 대만 만화 창작자들의 참신한 발상을 만날 수 있습니다."
       }
     }
   }

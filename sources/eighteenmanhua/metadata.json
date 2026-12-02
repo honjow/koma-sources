@@ -17,9 +17,11 @@
     "defaultLocale": "zh-Hans",
     "messages": {
       "source.description": {
-        "zh-Hans": "18漫画是繁体中文成人韩漫站，能找到《秘密教学》《美丽新世界》等分季连载。正篇之外，也会列出外传和作者后记。",
-        "zh-Hant": "18漫畫是繁體中文成人韓漫站，能找到《秘密教學》《美麗新世界》等分季連載。正篇之外，也會列出外傳與作者後記。",
-        "en": "18mh.org focuses on mature Korean webcomics in Traditional Chinese, including Secret Class and A Wonderful New World. The catalogue also lists side stories and creator afterwords."
+        "zh-Hans": "18漫画主打繁体中文版成人韩漫，尤其多见都市情感题材和分季长篇。部分作品还收录番外和作者后记。",
+        "zh-Hant": "18漫畫主打繁體中文版成人韓漫，尤其多見都市情感題材和分季長篇。部分作品還收錄外傳和作者後記。",
+        "en": "18Manhua specializes in adult Korean webcomics in Traditional Chinese, with a focus on urban relationship dramas and long, multi-season series. Some titles also include side stories and creator afterwords.",
+        "ja": "18漫畫は成人向け韓国ウェブ漫画の繁体字中国語版が中心です。都会の人間関係を描く作品やシーズン制の長編が多く、番外編や作者あとがきまで読める作品もあります。",
+        "ko": "18만화는 번체 중국어로 읽는 성인용 한국 웹툰이 중심입니다. 도시를 배경으로 한 관계극과 시즌제 장편이 많으며, 일부 작품에는 외전과 작가 후기도 실려 있습니다."
       }
     }
   }

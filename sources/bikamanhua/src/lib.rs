@@ -21,6 +21,20 @@ const PAGE_SIZE: usize = 30;
 // The upstream MCCMS client uses its desktop reader header for chapter documents and images.
 const READER_UA: &str =
     "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:150.0) Gecko/20100101 Firefox/150.0";
+// IDs from the mobile site's category menu, consumed by the MCCMS catalog API.
+const TAG_LISTINGS: &[(&str, &str)] = &[
+    ("221", "修真"),
+    ("223", "战斗"),
+    ("224", "漫改"),
+    ("215", "爆笑"),
+    ("219", "日常"),
+    ("229", "治愈"),
+    ("217", "灵异"),
+    ("511", "惊悚"),
+    ("513", "西幻"),
+    ("473", "恋爱"),
+    ("514", "纯爱"),
+];
 const SORTS: &[(&str, &str)] = &[("hits", "热门"), ("addtime", "最近更新"), ("score", "评分")];
 const SOURCE_INFO: SourceInfo = SourceInfo {
     id: "com.bikamanhua.koma",
@@ -29,7 +43,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "bikamanhua.com 的漫畫書庫，按題材、人氣與更新整理作品。這是同名網頁站，與 Picacomic 帳號服務不同。",
+    description: "這家嗶咔同名網站把中國漫畫的修真、戰鬥和小說改編，與日韓的戀愛、純愛和西式奇幻放在同一個中文書庫。想從熱血長篇換到輕鬆日常，有不少選擇。",
     content_rating: "safe",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {
@@ -262,8 +276,13 @@ fn list(args: &Value, request: &[u8], search: bool) -> Result<Value> {
     }
     let listing = args["listingId"].as_str().unwrap_or("popular");
     let sort = port::filter(args, "sort", SORTS)?;
+    let listing_tag = listing
+        .strip_prefix("tag:")
+        .filter(|tag| TAG_LISTINGS.iter().any(|(id, _)| id == tag));
     let order = match listing {
         "latest" => "addtime",
+        "score" => "score",
+        _ if listing_tag.is_some() => "hits",
         "popular" if sort.is_empty() => "hits",
         "popular" => sort,
         _ => return Err("invalid_request"),
@@ -273,7 +292,9 @@ fn list(args: &Value, request: &[u8], search: bool) -> Result<Value> {
         .append_pair("page", &page.to_string())
         .append_pair("size", &PAGE_SIZE.to_string())
         .append_pair("order", order);
-    if listing == "popular" {
+    if let Some(tag) = listing_tag {
+        url.query_pairs_mut().append_pair("type[tags]", tag);
+    } else if listing == "popular" {
         if let Some(tag) = args["filters"]["tag"].as_str().filter(|s| !s.is_empty()) {
             if !number(tag) {
                 return Err("invalid_request");
@@ -370,32 +391,24 @@ fn pages(args: &Value) -> Result<Value> {
     Ok(json!({"pages":images}))
 }
 
-fn filters() -> Result<Value> {
-    let doc = plain(&format!("{BASE}/category/"))?;
-    let mut options = alloc::vec![json!({"label":"全部","value":""})];
-    for node in doc.all(".cate-box a[href*='/tags/']")? {
-        let href = node.attr("href")?;
-        let tag = href.trim_end_matches('/').rsplit('/').next().unwrap_or("");
-        if number(tag) {
-            options.push(json!({"label":node.text()?,"value":tag}));
-        }
-    }
-    let mut sort = port::select("sort", "排序", "listing", SORTS);
-    sort["default"] = json!("hits");
-    Ok(
-        json!({"filters":[sort,{"type":"select","name":"题材","id":"tag","scope":"listing","default":"","options":options}]}),
-    )
+fn listings() -> Value {
+    let mut listings = alloc::vec![
+        json!({"id":"popular","name":"热门","supportsPaging":true,"supportsFilters":false}),
+        json!({"id":"latest","name":"最近更新","supportsPaging":true,"supportsFilters":false}),
+        json!({"id":"score","name":"评分","supportsPaging":true,"supportsFilters":false}),
+    ];
+    listings.extend(TAG_LISTINGS.iter().map(|(id, name)| {
+        json!({"id":format!("tag:{id}"),"name":name,"supportsPaging":true,"supportsFilters":false})
+    }));
+    json!({"listings":listings})
 }
 
 fn dispatch(operation: &str, request: &[u8]) -> Result<Value> {
     let input = port::input(request)?;
     let args = &input["args"];
     match operation {
-        "get_listings" => Ok(json!({"listings":[
-            {"id":"popular","name":"热门","supportsPaging":true,"supportsFilters":true},
-            {"id":"latest","name":"最近更新","supportsPaging":true,"supportsFilters":false}
-        ]})),
-        "get_filters" => filters(),
+        "get_listings" => Ok(listings()),
+        "get_filters" => Ok(json!({"filters":[],"useSearchForFilters":false})),
         "get_manga_list" => list(args, request, false),
         "search" => list(args, request, true),
         "get_manga" => Ok(json!({"manga":details(work(args)?)?})),

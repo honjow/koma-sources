@@ -4,12 +4,12 @@
   "homepage": "https://lehuo.art/",
   "language": "zh-Hans",
   "author": "Koma source contributors",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "nsfw": false,
   "contentRating": "suggestive",
   "minAppVersion": "1.5.5",
   "icon": "icon.png",
-  "useSearchForFilters": true,
+  "useSearchForFilters": false,
   "requestLimits": [
     {
       "group": "public-manhuacube",
@@ -172,11 +172,11 @@
         "ko": "MANHUACUBE"
       },
       "source.description": {
-        "zh-Hans": "随安乐活的原创漫画合集，收录《异种族相亲档》《瓶中女巫》以及《盘古》等短篇。",
-        "zh-Hant": "隨安樂活的原創漫畫合集，收錄《異種族相親檔》《瓶中女巫》以及《盤古》等短篇。",
-        "en": "Sui’an Lehuo’s original Chinese comics, including Interracial Matchmaking, Witch in a Bottle and the short comic Pangu.",
-        "ja": "随安楽活のオリジナル中国語漫画集。異種族のお見合いや瓶の中の魔女、短編『盤古』などを収録。",
-        "ko": "쑤이안러훠의 중국어 창작 만화 모음으로 이종족 맞선, 병 속의 마녀, 단편 반고 등을 수록합니다."
+        "zh-Hans": "随安乐活的原创漫画小站。可以追《异种族相亲档》里不同种族的相亲趣事，也可以翻翻纸书《框里框外》收录的奇想短篇。",
+        "zh-Hant": "隨安樂活的原創漫畫小站。可以追《異種族相親檔》裡不同種族的相親趣事，也可以翻翻紙本《框裡框外》收錄的奇想短篇。",
+        "en": "Independent cartoonist Sui’an Lehuo’s own comics site. Follow the interspecies matchmaking mishaps in 異種族相親檔 or dip into the offbeat shorts collected in the print anthology 框里框外.",
+        "ja": "漫画家・随安楽活の個人サイト。異種族同士のお見合い騒動を描く連載『異種族相親檔』や、紙の短編集『框里框外』に収録された奇想あふれる短編が読めます。",
+        "ko": "만화가 쑤이안러훠의 오리지널 만화 사이트입니다. 서로 다른 종족의 맞선 소동을 그린 연재작 《異種族相親檔》과 종이책 《框里框外》에 실린 기발한 단편을 읽을 수 있습니다."
       },
       "source.author": {
         "zh-Hans": "Koma source contributors",

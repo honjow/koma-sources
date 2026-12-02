@@ -3,12 +3,12 @@
   "name": "中華コスプレ大会",
   "language": "ja",
   "homepage": "https://china-cos.net/photo",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "author": "Koma source contributors",
   "contentRating": "safe",
   "nsfw": false,
   "minAppVersion": "1.5.5",
-  "useSearchForFilters": true,
+  "useSearchForFilters": false,
   "icon": "icon.png",
   "localization": {
     "version": 1,
@@ -190,11 +190,11 @@
         "ko": "엔초엔 중화 코스프레 대회"
       },
       "source.description": {
-        "zh-Hans": "日本鸟取县中国庭园燕赵园的中華 Cosplay 大会官方摄影档案，收录参赛造型与舞台表演。",
-        "zh-Hant": "日本鳥取縣中國庭園燕趙園的中華 Cosplay 大會官方攝影檔案，收錄參賽造型與舞台表演。",
-        "en": "Official contest photography from the Chinese-style Enchoen garden in Tottori, Japan, including costume portraits and stage performances.",
-        "ja": "鳥取の中国庭園「燕趙園」で開かれる中華コスプレ大会の公式写真。参加者の衣装やステージを収録。",
-        "ko": "일본 돗토리의 중국식 정원 엔초엔에서 열리는 중화 코스프레 대회의 의상과 무대 공식 사진입니다."
+        "zh-Hans": "在日本鸟取的中国庭园燕赵园，参赛者穿着中式角色服装走进亭台楼阁。主办方的历届照片留住了园林取景和比赛舞台上的造型。",
+        "zh-Hant": "在日本鳥取的中國庭園燕趙園，參賽者穿著中式角色服裝走進亭臺樓閣。主辦方的歷屆照片留下了園林取景與比賽舞臺上的造型。",
+        "en": "At Tottori’s Encho-en Chinese Garden, contestants bring Chinese-themed cosplay into a setting of pavilions and courtyards. The organizers’ photo archive captures both garden portraits and contest performances.",
+        "ja": "鳥取の中国庭園「燕趙園」を舞台にした中華系コスプレ大会の公式写真集。園内の楼閣を背景にした一枚から、歴代のコンテストのステージまで楽しめます。",
+        "ko": "일본 돗토리의 중국식 정원 엔초엔에서 열리는 중국풍 코스프레 대회의 공식 사진 모음입니다. 정자와 누각을 배경으로 한 인물 사진부터 역대 대회 무대까지 볼 수 있습니다."
       },
       "source.author": {
         "zh-Hans": "Koma source contributors",

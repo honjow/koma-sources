@@ -8,8 +8,31 @@ const FORMATS: &[(&str, &str)] = &[
     ("one_shot", "format.single"),
 ];
 
+// The public comic-categories catalogue supplies stable IDs and site labels.
+// Keep listings usable without a separate taxonomy request during browse startup.
+const GENRES: &[(&str, &str)] = &[
+    ("1", "冒險"),
+    ("2", "奇幻"),
+    ("3", "校園"),
+    ("4", "搞笑"),
+    ("5", "戀愛"),
+    ("6", "懸疑"),
+    ("7", "科幻"),
+    ("8", "日常"),
+];
+
 fn listings(r: &[u8]) -> Result<Value> {
-    Ok(json!({"listings":[listing(r,"catalog","listing.catalog")?]}))
+    let mut rows = vec![listing(r, "catalog", "listing.catalog")?];
+    for &(id, key) in &FORMATS[1..] {
+        rows.push(listing(r, id, key)?);
+    }
+    for &(id, name) in GENRES {
+        rows.push(json!({
+            "id": format!("genre:{id}"), "name": name,
+            "supportsPaging": true, "supportsFilters": false
+        }));
+    }
+    Ok(json!({"listings": rows}))
 }
 
 fn data(url: &str) -> Result<Value> {
@@ -34,13 +57,10 @@ fn filters(r: &[u8]) -> Result<Value> {
         .iter()
         .map(|(id, key)| Ok(json!({"value":id,"label":label(r,key)?})))
         .collect::<Result<Vec<_>>>()?;
-    Ok(search_filters(
-        r,
-        vec![
-            json!({"type":"select","id":"genre","name":label(r,"filter.category")?,"scope":"search","default":"","options":opts}),
-            json!({"type":"select","id":"format","name":label(r,"filter.format")?,"scope":"search","default":"","options":publication}),
-        ],
-    ))
+    Ok(search_filters(vec![
+        json!({"type":"select","id":"genre","name":label(r,"filter.category")?,"scope":"search","default":"","options":opts}),
+        json!({"type":"select","id":"format","name":label(r,"filter.format")?,"scope":"search","default":"","options":publication}),
+    ]))
 }
 
 fn age_allowed(row: &Value) -> bool {
@@ -108,23 +128,24 @@ fn work_item(row: &Value) -> Option<Value> {
 fn browse(v: &Value, search: bool) -> Result<Value> {
     let page = pg(v)?;
     let args = &v["args"];
-    if !search && !matches!(args["listingId"].as_str(), None | Some("catalog")) {
-        return Err("invalid_request");
-    }
-    let query = if search {
-        args["query"].as_str().unwrap_or("").trim()
+    let (query, publication, genre) = if search {
+        (
+            args["query"].as_str().unwrap_or("").trim(),
+            port_support::filter(args, "format", FORMATS)?,
+            args["filters"]["genre"].as_str().unwrap_or(""),
+        )
     } else {
-        ""
-    };
-    let publication = if search {
-        port_support::filter(args, "format", FORMATS)?
-    } else {
-        ""
-    };
-    let genre = if search {
-        args["filters"]["genre"].as_str().unwrap_or("")
-    } else {
-        ""
+        match args["listingId"].as_str() {
+            None | Some("catalog") => ("", "", ""),
+            Some(format @ ("serialized" | "one_shot")) => ("", format, ""),
+            Some(id) => {
+                let genre = id.strip_prefix("genre:").ok_or("invalid_request")?;
+                if !GENRES.iter().any(|&(id, _)| id == genre) {
+                    return Err("invalid_request");
+                }
+                ("", "", genre)
+            }
+        }
     };
     let category = if genre.is_empty() {
         None

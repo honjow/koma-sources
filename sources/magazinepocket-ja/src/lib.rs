@@ -44,7 +44,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     version: env!("CARGO_PKG_VERSION"),
     api_version: "0.2",
     language: "ja",
-    description: "講談社の公式漫画サービス。『ブルーロック』などのマガジン作品とマガポケオリジナルを、公開話の範囲で読めます。",
+    description: "講談社のマガポケは『WIND BREAKER』が連載を始めた場所。仲間との絆を描くアクションなどのマガポケオリジナルに加え、『ブルーロック』のようなマガジンの人気連載も追いかけられます。",
     author: "Koma source contributors",
     content_rating: "sfw",
 };
@@ -61,6 +61,8 @@ const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {
     credentials: false,
     image_request: true,
 };
+// Main genre categories without a dedicated ranking tab.
+const BROWSE_GENRES: &[u32] = &[10, 49, 50, 52, 53, 62];
 const RANKINGS: &[u32] = &[30, 20, 1, 31, 32, 21, 22, 23, 24, 25, 26, 27, 28, 29];
 
 koma_source_sdk::koma_source_buffers! {
@@ -369,38 +371,73 @@ fn browse(args: &Value, search: bool) -> Result<Value> {
         let end = (start + LIST_LIMIT).min(list.len());
         return items(&list[start..end], offset, end < list.len());
     }
-    if !search && !matches!(args["listingId"].as_str(), Some("popular") | None) {
-        return Err("invalid_request");
+    if !search {
+        match &args["listingId"] {
+            Value::Null => {}
+            Value::String(id) if id == "popular" => {}
+            Value::String(id) => {
+                let (kind, value) = id.split_once(':').ok_or("invalid_request")?;
+                let value = id_number(value).ok_or("invalid_request")?;
+                match kind {
+                    "rank" if RANKINGS.contains(&value) => return ranking(value, offset),
+                    "genre" if BROWSE_GENRES.contains(&value) => {
+                        return genre_catalog(value, offset)
+                    }
+                    _ => return Err("invalid_request"),
+                }
+            }
+            _ => return Err("invalid_request"),
+        }
     }
     let category = match &args["filters"]["category"] {
         Value::Null => "",
         Value::String(category) => category.as_str(),
         _ => return Err("invalid_request"),
     };
-    let (path, key, value, result_key) = if !query.is_empty() {
-        (
+    if !query.is_empty() {
+        return search_catalog(
             "/web/search/title",
             "keyword",
             query.into(),
             "search_title_list",
-        )
-    } else if let Some(genre) = category.strip_prefix("genre:") {
+            offset,
+        );
+    }
+    if let Some(genre) = category.strip_prefix("genre:") {
         let genre = id_number(genre)
             .filter(|id| (1..=66).contains(id))
             .ok_or("invalid_request")?;
-        ("/search/title", "genre_id", genre.to_string(), "title_list")
+        return genre_catalog(genre, offset);
+    }
+    let id = if category.is_empty() {
+        30
     } else {
-        let id = if category.is_empty() {
-            30
-        } else {
-            category
-                .strip_prefix("rank:")
-                .and_then(id_number)
-                .filter(|id| RANKINGS.contains(id))
-                .ok_or("invalid_request")?
-        };
-        return ranking(id, offset);
+        category
+            .strip_prefix("rank:")
+            .and_then(id_number)
+            .filter(|id| RANKINGS.contains(id))
+            .ok_or("invalid_request")?
     };
+    ranking(id, offset)
+}
+
+fn genre_catalog(genre: u32, offset: usize) -> Result<Value> {
+    search_catalog(
+        "/search/title",
+        "genre_id",
+        genre.to_string(),
+        "title_list",
+        offset,
+    )
+}
+
+fn search_catalog(
+    path: &str,
+    key: &str,
+    value: String,
+    result_key: &str,
+    offset: usize,
+) -> Result<Value> {
     // Both search endpoints honor offset. An extra result is used only to
     // signal the next page, keeping each response small even for broad terms.
     let response = api(
@@ -701,35 +738,27 @@ fn run_get_home(req: &[u8]) -> u32 {
 fn run_get_listings(req: &[u8]) -> u32 {
     respond(req, "get_listings", |_| {
         let labels = Labels::new(METADATA, req)?;
-        Ok(json!({"listings":[
-            {"id":"popular","name":labels.text("listing.popular","Popular")?,"supportsPaging":true,"supportsFilters":true},
-            {"id":"latest","name":labels.text("listing.latest","Recent releases")?,"supportsPaging":true,"supportsFilters":false}
-        ]}))
+        let mut listings = alloc::vec![
+            json!({"id":"popular","name":labels.text("listing.popular","Popular")?,
+                "supportsPaging":true,"supportsFilters":false}),
+            json!({"id":"latest","name":labels.text("listing.latest","Recent releases")?,
+                "supportsPaging":true,"supportsFilters":false}),
+        ];
+        for &id in &RANKINGS[1..] {
+            listings.push(json!({"id":format!("rank:{id}"),"name":labels.text(&format!("rank.{id}"),"Ranking")?,
+                "supportsPaging":true,"supportsFilters":false}));
+        }
+        for &id in BROWSE_GENRES {
+            listings.push(json!({"id":format!("genre:{id}"),"name":labels.text(&format!("genre.{id}"),"Genre")?,
+                "supportsPaging":true,"supportsFilters":false}));
+        }
+        Ok(json!({"listings":listings}))
     })
 }
 
 fn run_get_filters(req: &[u8]) -> u32 {
     respond(req, "get_filters", |_| {
-        let labels = Labels::new(METADATA, req)?;
-        let mut options = Vec::new();
-        for &id in RANKINGS {
-            let value = if id == 30 {
-                String::new()
-            } else {
-                format!("rank:{id}")
-            };
-            options
-                .push(json!({"value":value,"label":labels.text(&format!("rank.{id}"),"Ranking")?}));
-        }
-        for id in 1..=66 {
-            options.push(json!({"value":format!("genre:{id}"),"label":labels.text(&format!("genre.{id}"),"Genre")?}));
-        }
-        Ok(
-            json!({"filters":[{"type":"select","id":"category","default":"","options":options,
-                "name":labels.text("filter.category","Category")?,
-                "description":labels.text("filter.category_hint","Category applies when the keyword is empty.")?
-            }]}),
-        )
+        Ok(json!({"filters":[],"useSearchForFilters":false}))
     })
 }
 

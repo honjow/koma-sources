@@ -1,11 +1,11 @@
 {
-  "version": "0.1.0",
+  "version": "0.1.1",
   "author": "Koma source contributors",
   "nsfw": false,
   "contentRating": "safe",
   "minAppVersion": "1.5.5",
   "icon": "icon.png",
-  "useSearchForFilters": true,
+  "useSearchForFilters": false,
   "localization": {
     "version": 1,
     "defaultLocale": "en",
@@ -200,11 +200,11 @@
         "ko": "최신순"
       },
       "source.description": {
-        "zh-Hans": "日本 Cosplayer こも 的作品档案。作者自己制作道具和服装、参与拍摄，收录《刀剑神域》《少女前线》等角色的造型照片。",
-        "zh-Hant": "日本 Cosplayer こも 的作品檔案。作者自己製作道具和服裝、參與拍攝，收錄《刀劍神域》《少女前線》等角色的造型照片。",
-        "en": "Japanese cosplayer Como archives their costume and prop work and photography, including character shoots from Sword Art Online and Girls’ Frontline.",
-        "ja": "コスプレイヤーこもが衣装・小道具の制作と撮影を記録する個人アーカイブ。『ソードアート・オンライン』や『ドールズフロントライン』などのコスプレ写真を収録。",
-        "ko": "일본 코스플레이어 코모의 의상·소품 제작과 촬영 기록입니다. 《소드 아트 온라인》과 《소녀전선》 등의 캐릭터 사진을 담았습니다."
+        "zh-Hans": "日本 Cosplayer こも 的个人摄影档案。こも 自制衣装和道具，从在家试装到棚拍演绎，也常在照片旁记下场地和摄影者。",
+        "zh-Hant": "日本 Cosplayer こも 的個人攝影檔案。こも 自製服裝和道具，從在家試裝到棚拍演繹，也常在照片旁記下場地和攝影者。",
+        "en": "Japanese cosplayer Como makes costumes and props and documents them in a personal photo archive. The sets range from at-home costume tests to studio shoots, often with notes on the location and photographer.",
+        "ja": "コスプレイヤー・こもが、衣装や小道具を自作して残してきた個人写真アーカイブ。自宅での試着からスタジオ撮影まで、撮影場所やカメラマンのメモとともに楽しめます。",
+        "ko": "일본 코스어 코모가 직접 만든 의상과 소품을 사진으로 남긴 개인 아카이브입니다. 집에서 의상을 시험 삼아 입어 본 사진부터 스튜디오 촬영까지, 촬영 장소와 사진가에 대한 기록도 함께 볼 수 있습니다."
       },
       "status.ongoing": {
         "zh-Hans": "连载中",
@@ -319,11 +319,11 @@
         "ko": "ComoCosplay"
       },
       "description": {
-        "zh-Hans": "日本 Cosplayer こも 的作品档案。作者自己制作道具和服装、参与拍摄，收录《刀剑神域》《少女前线》等角色的造型照片。",
-        "zh-Hant": "日本 Cosplayer こも 的作品檔案。作者自己製作道具和服裝、參與拍攝，收錄《刀劍神域》《少女前線》等角色的造型照片。",
-        "en": "Japanese cosplayer Como archives their costume and prop work and photography, including character shoots from Sword Art Online and Girls’ Frontline.",
-        "ja": "コスプレイヤーこもが衣装・小道具の制作と撮影を記録する個人アーカイブ。『ソードアート・オンライン』や『ドールズフロントライン』などのコスプレ写真を収録。",
-        "ko": "일본 코스플레이어 코모의 의상·소품 제작과 촬영 기록입니다. 《소드 아트 온라인》과 《소녀전선》 등의 캐릭터 사진을 담았습니다."
+        "zh-Hans": "日本 Cosplayer こも 的个人摄影档案。こも 自制衣装和道具，从在家试装到棚拍演绎，也常在照片旁记下场地和摄影者。",
+        "zh-Hant": "日本 Cosplayer こも 的個人攝影檔案。こも 自製服裝和道具，從在家試裝到棚拍演繹，也常在照片旁記下場地和攝影者。",
+        "en": "Japanese cosplayer Como makes costumes and props and documents them in a personal photo archive. The sets range from at-home costume tests to studio shoots, often with notes on the location and photographer.",
+        "ja": "コスプレイヤー・こもが、衣装や小道具を自作して残してきた個人写真アーカイブ。自宅での試着からスタジオ撮影まで、撮影場所やカメラマンのメモとともに楽しめます。",
+        "ko": "일본 코스어 코모가 직접 만든 의상과 소품을 사진으로 남긴 개인 아카이브입니다. 집에서 의상을 시험 삼아 입어 본 사진부터 스튜디오 촬영까지, 촬영 장소와 사진가에 대한 기록도 함께 볼 수 있습니다."
       }
     }
   }

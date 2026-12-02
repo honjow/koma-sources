@@ -55,19 +55,16 @@ fn listings(r: &[u8]) -> Result<Value> {
 }
 
 fn filters(r: &[u8]) -> Result<Value> {
-    Ok(search_filters(
+    Ok(search_filters(vec![localized_filter(
         r,
-        vec![localized_filter(
-            r,
-            "tag",
-            "filter.gallery",
-            &[
-                ("", "filter.any"),
-                ("cosplay", "listing.cosplay"),
-                ("cos", "listing.cos"),
-            ],
-        )?],
-    ))
+        "tag",
+        "filter.gallery",
+        &[
+            ("", "filter.any"),
+            ("cosplay", "listing.cosplay"),
+            ("cos", "listing.cos"),
+        ],
+    )?]))
 }
 
 fn cosplay_text(t: &str) -> bool {

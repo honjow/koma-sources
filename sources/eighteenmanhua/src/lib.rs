@@ -23,7 +23,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "18漫画是繁体中文成人韩漫站，能找到《秘密教学》《美丽新世界》等分季连载。正篇之外，也会列出外传和作者后记。",
+    description: "18漫画主打繁体中文版成人韩漫，尤其多见都市情感题材和分季长篇。部分作品还收录番外和作者后记。",
     content_rating: "unknown",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {
@@ -103,31 +103,20 @@ fn cover(raw: &str) -> Result<Value> {
     };
     Ok(json!({"kind":"url","url":url.as_str()}))
 }
-fn filters(input: &Value) -> Result<Value> {
-    let deferred = input["hostFeatures"]
-        .as_array()
-        .is_some_and(|features| features.iter().any(|f| f == "source_filter_fetching_v1"));
-    let mut category =
-        json!({"id":"genre","name":"分类","type":"select","scope":"listing","default":""});
-    if deferred && input["args"]["fetchFilterData"] != true {
-        // The catalogue owns initial verification. Optional genre metadata loads
-        // when requested so an unguarded schema GET cannot consume that flow.
-        return Ok(json!({"filters":[category],"supportsFilterFetching":true}));
-    }
+// Canonical paths from the site's main navigation and genre links. Keep
+// discovery local: the first catalog request owns the verification flow.
+const LISTINGS: &[(&str, &str, &str)] = &[
+    ("popular", "人氣推薦", "/hots"),
+    ("latest", "最新上架", "/newss"),
+    ("updated", "熱門更新", "/dayup"),
+    ("all", "全部漫畫", "/manga"),
+    ("korean", "韓漫", "/manga-genre/hanman"),
+    ("japanese", "日漫", "/manga-genre/riman"),
+    ("photo", "真人寫真", "/manga-genre/zhenrenxiezhen"),
+    ("ai-photo", "AI寫真", "/manga-genre/aixiezhen"),
+    ("cosplay", "COSPLAY", "/manga-tag/cosplay"),
+];
 
-    let doc = page_doc(&format!("{BASE}/hots/page/1"))?;
-    let mut options = alloc::vec![json!({"label":"全部","value":""})];
-    for node in doc.all("main a[href^='/manga-genre/']")? {
-        let href = node.attr("href")?;
-        let genre = href.strip_prefix("/manga-genre/").unwrap_or("");
-        if segment(genre) && !options.iter().any(|item| item["value"] == href) {
-            let label = node.text()?;
-            options.push(json!({"label":label.trim_start_matches('#'),"value":href}));
-        }
-    }
-    category["options"] = json!(options);
-    Ok(json!({"filters":[category],"supportsFilterFetching":deferred}))
-}
 fn list(args: &Value, request: &[u8], search: bool) -> Result<Value> {
     let page = request_page_number(request);
     let term = args["query"].as_str().unwrap_or("").trim();
@@ -139,18 +128,29 @@ fn list(args: &Value, request: &[u8], search: bool) -> Result<Value> {
             .push(term);
         url.query_pairs_mut().append_pair("page", &page.to_string());
         url
-    } else if listing == "latest" {
-        port::absolute(BASE, &format!("/newss/page/{page}"))?
-    } else if listing == "popular" {
-        let genre = args["filters"]["genre"].as_str().filter(|v| !v.is_empty());
-        let path = match genre {
-            Some(path) if path.strip_prefix("/manga-genre/").is_some_and(segment) => path,
-            Some(_) => return Err("invalid_request"),
-            None => "/hots",
-        };
-        port::absolute(BASE, &format!("{path}/page/{page}"))?
     } else {
-        return Err("invalid_request");
+        let (_, _, path) = LISTINGS
+            .iter()
+            .find(|(id, _, _)| *id == listing)
+            .ok_or("invalid_request")?;
+        let genre = args["filters"]["genre"].as_str().filter(|v| !v.is_empty());
+        let path = if listing == "popular" {
+            match genre {
+                Some(path) if path.strip_prefix("/manga-genre/").is_some_and(segment) => path,
+                Some(_) => return Err("invalid_request"),
+                None => path,
+            }
+        } else {
+            path
+        };
+        if path == "/dayup" && page > 1 {
+            return Ok(port::items(Vec::new(), None));
+        }
+        if page == 1 && path != "/hots" && path != "/newss" {
+            port::absolute(BASE, path)?
+        } else {
+            port::absolute(BASE, &format!("{path}/page/{page}"))?
+        }
     };
     let doc = page_doc(url.as_str())?;
     let mut items = Vec::new();
@@ -291,11 +291,10 @@ fn dispatch(operation: &str, request: &[u8]) -> Result<Value> {
     let input = port::input(request)?;
     let args = &input["args"];
     match operation {
-        "get_listings" => Ok(json!({"listings":[
-            {"id":"popular","name":"热门","supportsPaging":true,"supportsFilters":true},
-            {"id":"latest","name":"最近更新","supportsPaging":true,"supportsFilters":false}
-        ]})),
-        "get_filters" => filters(&input),
+        "get_listings" => Ok(json!({"listings":LISTINGS.iter().map(|(id, name, _)| {
+            json!({"id":id,"name":name,"supportsPaging":*id != "updated","supportsFilters":false})
+        }).collect::<Vec<_>>()})),
+        "get_filters" => Ok(json!({"filters":[],"useSearchForFilters":false})),
         "get_manga_list" => list(args, request, false),
         "search" => list(args, request, true),
         "get_manga" => {

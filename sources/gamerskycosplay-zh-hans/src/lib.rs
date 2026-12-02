@@ -4,9 +4,12 @@ const NAME: &str = "游民星空 Cosplay";
 const LANG: &str = "zh-Hans";
 const LANG_BYTES: &[u8] = b"zh-Hans";
 const BASE: &str = "https://www.gamersky.com";
-const CLIENT: &str = "Koma-Source-gamerskycosplay-zh-hans/0.1.0";
+const CLIENT: &str = concat!(
+    "Koma-Source-gamerskycosplay-zh-hans/",
+    env!("CARGO_PKG_VERSION")
+);
 const HAS_FILTERS: bool = true;
-const DESCRIPTION: &str = "游民星空公开的游戏与动漫 Cosplay 图集，包括角色扮演棚拍和漫展现场照片。";
+const DESCRIPTION: &str = "游民星空娱乐版追踪各地 Cosplayer 发布的新图，把游戏角色的还原、反串和风格改编放在一起看。每组照片还常带着原作者和造型来历。";
 const RATING: &str = "suggestive";
 const METADATA: &[u8] = include_bytes!("../metadata.json");
 const SOURCE_INFO: SourceInfo = SourceInfo {

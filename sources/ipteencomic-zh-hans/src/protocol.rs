@@ -6,32 +6,34 @@ const WORK: &str = "ipteen:comic:";
 const CHAPTER: &str = "ipteen:strip:";
 
 fn listings(r: &[u8]) -> Result<Value> {
-    Ok(json!({"listings":[listing(r,"archive","listing.archive")?]}))
+    Ok(json!({"listings":[
+        listing(r, "archive", "listing.archive")?,
+        listing(r, "1", "filter.ip1")?,
+        listing(r, "2", "filter.ip2")?,
+        listing(r, "3", "filter.sun")?
+    ]}))
 }
 
 fn filters(r: &[u8]) -> Result<Value> {
-    Ok(search_filters(
-        r,
-        vec![
-            localized_filter(
-                r,
-                "order",
-                "filter.order",
-                &[("", "filter.newest"), ("oldest", "filter.oldest")],
-            )?,
-            localized_filter(
-                r,
-                "category",
-                "filter.category",
-                &[
-                    ("", "filter.all"),
-                    ("1", "filter.ip1"),
-                    ("2", "filter.ip2"),
-                    ("3", "filter.sun"),
-                ],
-            )?,
-        ],
-    ))
+    Ok(search_filters(vec![
+        localized_filter(
+            r,
+            "order",
+            "filter.order",
+            &[("", "filter.newest"), ("oldest", "filter.oldest")],
+        )?,
+        localized_filter(
+            r,
+            "category",
+            "filter.category",
+            &[
+                ("", "filter.all"),
+                ("1", "filter.ip1"),
+                ("2", "filter.ip2"),
+                ("3", "filter.sun"),
+            ],
+        )?,
+    ]))
 }
 
 fn allowed_image_host(host: &str) -> bool {
@@ -155,14 +157,24 @@ fn catalog() -> Result<Vec<Strip>> {
 
 fn browse(v: &Value, search: bool) -> Result<Value> {
     let mut rows = catalog()?;
+    let category = if search {
+        filter_value(v, "category", &["1", "2", "3"])?
+    } else {
+        match v["args"]["listingId"].as_str() {
+            None | Some("archive") => "",
+            Some(id @ ("1" | "2" | "3")) => id,
+            _ => return Err("invalid_request"),
+        }
+    }
+    .parse::<u64>()
+    .ok();
+    if let Some(category) = category {
+        rows.retain(|row| row.category == category);
+    }
     if search {
         let q = search_term(v);
-        let category = filter_value(v, "category", &["1", "2", "3"])?
-            .parse::<u64>()
-            .ok();
-        rows.retain(|r| {
-            category.is_none_or(|n| n == r.category)
-                && (r.name.to_lowercase().contains(&q) || r.series.to_lowercase().contains(&q))
+        rows.retain(|row| {
+            row.name.to_lowercase().contains(&q) || row.series.to_lowercase().contains(&q)
         });
         if filter_value(v, "order", &["oldest"])? == "oldest" {
             rows.reverse();

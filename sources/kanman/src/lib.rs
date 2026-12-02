@@ -64,7 +64,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "看漫畫的中國漫畫書庫有《斗羅大陸》《鬥破蒼穹》《穿越西元3000後》等長篇。部分章節須付費。",
+    description: "看漫畫適合找能一口氣追很久的中國漫畫，尤其是網文改編的玄幻修煉長篇，也有不少古風與都會戀愛。部分章節須付費。",
     content_rating: "safe",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {
@@ -452,29 +452,52 @@ fn image(args: &Value) -> Result<Value> {
     Ok(json!({"url":url.as_str(),"headers":{}}))
 }
 
+fn listings() -> Value {
+    let mut listings = alloc::vec![
+        json!({"id":"popular","name":"热门","supportsPaging":true,"supportsFilters":false}),
+        json!({"id":"latest","name":"最近更新","supportsPaging":true,"supportsFilters":false}),
+        json!({"id":"collected","name":"收藏排行","supportsPaging":true,"supportsFilters":false}),
+    ];
+    listings.extend(CATEGORIES[1..].iter().map(
+        |(id, name)| json!({"id":id,"name":name,"supportsPaging":true,"supportsFilters":false}),
+    ));
+    json!({"listings":listings})
+}
+
 fn filters() -> Value {
-    let mut sort = port::select("sort", "排序", "", SORTS);
-    let mut category = port::select("category", "分类（仅无关键词时生效）", "", CATEGORIES);
-    for filter in [&mut sort, &mut category] {
-        if let Some(fields) = filter.as_object_mut() {
-            fields.remove("scope");
-        }
-    }
-    json!({"filters":[sort,category]})
+    json!({"filters":[port::select("sort", "排序", "search", SORTS)],"useSearchForFilters":false})
 }
 
 fn run(op: &str, request: &[u8]) -> u32 {
     let result = port::input(request).and_then(|input| {
         let args = &input["args"];
         match op {
-            "get_listings" => Ok(port::listing_list(true, true, true)),
+            "get_listings" => Ok(listings()),
             "get_manga_list" => {
-                let sort = match args["listingId"].as_str() {
-                    Some("popular") => "click",
-                    Some("latest") => "date",
+                let page = request_page_number(request);
+                let id = args["listingId"].as_str().ok_or("invalid_request")?;
+                let sort = match id {
+                    "popular" => "click",
+                    "latest" => "date",
+                    "collected" => "shoucang",
+                    category if CATEGORIES[1..].iter().any(|(key, _)| *key == category) => {
+                        let rows = list_page("click", category, "", page)?;
+                        // The endpoint reports a page-local count and can return
+                        // fewer than 48 rows before another nonempty page.
+                        let next = match page.checked_add(1) {
+                            Some(next)
+                                if !rows.is_empty()
+                                    && !list_page("click", category, "", next)?.is_empty() =>
+                            {
+                                Some(next)
+                            }
+                            _ => None,
+                        };
+                        return Ok(port::items(rows, next));
+                    }
                     _ => return Err("invalid_request"),
                 };
-                search(args, request_page_number(request), sort)
+                search(args, page, sort)
             }
             "search" => search(args, request_page_number(request), "click"),
             "get_manga" => details(manga_id(args)?),

@@ -3,12 +3,12 @@
   "name": "知识产权Teen地・漫画系列",
   "language": "zh-Hans",
   "homepage": "https://www.ip-kids.gov.hk/sc/comics/index.html",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "author": "Koma source contributors",
   "contentRating": "safe",
   "nsfw": false,
   "minAppVersion": "1.5.5",
-  "useSearchForFilters": true,
+  "useSearchForFilters": false,
   "icon": "icon.png",
   "localization": {
     "version": 1,
@@ -162,11 +162,11 @@
         "ko": "IP 틴 시티 만화"
       },
       "source.description": {
-        "zh-Hans": "香港知识产权署的简体中文教育漫画，收录漫「话」知识产权及孙子兵法系列。",
-        "zh-Hant": "香港知識產權署的簡體中文教育漫畫，收錄漫「話」知識產權與孫子兵法系列。",
-        "en": "Simplified Chinese educational comics from Hong Kong’s Intellectual Property Department.",
-        "ja": "香港知識産権署が公開する簡体字中国語の学習漫画。",
-        "ko": "홍콩 지식재산서가 공개하는 중국어 간체 교육 만화입니다."
+        "zh-Hans": "香港知识产权署为青少年推出的简体中文漫画。从课堂复印、网上下载谈到商标和专利，还有一组把《孙子兵法》用来讲知识产权保护的漫画。",
+        "zh-Hant": "香港知識產權署為青少年製作的簡體中文漫畫。從課堂影印、網上下載談到商標和專利，還有一組借《孫子兵法》來講知識產權保護的漫畫。",
+        "en": "Short comics in Simplified Chinese from Hong Kong’s Intellectual Property Department. They explain copyright, trademarks and patents through classroom and online situations, with a series that finds parallels in Sun Tzu’s Art of War.",
+        "ja": "香港知識産権署が青少年向けに作った簡体字中国語の漫画。授業でのコピーやネットでのダウンロードを題材に著作権・商標・特許を学べるほか、『孫子の兵法』から知的財産の保護を考えるシリーズもあります。",
+        "ko": "홍콩 지식재산권서가 청소년을 위해 만든 중국어 간체 만화입니다. 교실에서의 복사나 인터넷 다운로드를 통해 저작권·상표·특허를 설명하고, 《손자병법》을 빌려 지식재산 보호를 풀어내기도 합니다."
       },
       "source.author": {
         "zh-Hans": "Koma source contributors",
