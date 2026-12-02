@@ -4,10 +4,10 @@
   "homepage": "https://baobua.net/",
   "language": "all",
   "author": "Koma source contributors",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "minAppVersion": "1.5.5",
   "icon": "icon.png",
-  "useSearchForFilters": true,
+  "useSearchForFilters": false,
   "nsfw": true,
   "contentRating": "explicit",
   "requestLimits": [
@@ -172,6 +172,55 @@
         "en": "Popular",
         "ja": "人気",
         "ko": "인기"
+      },
+      "listing.latest": {
+        "zh-Hans": "最新",
+        "zh-Hant": "最新",
+        "en": "Latest",
+        "ja": "新着",
+        "ko": "최신"
+      },
+      "listing.xiuren": {
+        "zh-Hans": "秀人网",
+        "zh-Hant": "秀人網",
+        "en": "Xiuren",
+        "ja": "Xiuren",
+        "ko": "Xiuren"
+      },
+      "listing.hot_girl": {
+        "zh-Hans": "热门美女",
+        "zh-Hant": "熱門美女",
+        "en": "Hot Girl",
+        "ja": "Hot Girl",
+        "ko": "Hot Girl"
+      },
+      "listing.chinese": {
+        "zh-Hans": "中文写真",
+        "zh-Hant": "中文寫真",
+        "en": "Chinese",
+        "ja": "中国",
+        "ko": "중국"
+      },
+      "listing.asia": {
+        "zh-Hans": "亚洲",
+        "zh-Hant": "亞洲",
+        "en": "Asia",
+        "ja": "アジア",
+        "ko": "아시아"
+      },
+      "listing.cosplay": {
+        "zh-Hans": "Cosplay",
+        "zh-Hant": "Cosplay",
+        "en": "Cosplay",
+        "ja": "Cosplay",
+        "ko": "Cosplay"
+      },
+      "listing.couple": {
+        "zh-Hans": "情侣",
+        "zh-Hant": "情侶",
+        "en": "Couple",
+        "ja": "カップル",
+        "ko": "커플"
       },
       "filter.category": {
         "zh-Hans": "分类",

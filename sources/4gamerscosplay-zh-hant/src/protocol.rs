@@ -20,7 +20,12 @@ fn picture(s: &str) -> Result<Url> {
 }
 
 fn listings(r: &[u8]) -> Result<Value> {
-    Ok(json!({"listings":[listing(r,"latest","listing.latest")?]}))
+    Ok(json!({
+        "listings": [
+            listing(r, "latest", "listing.latest")?,
+            listing(r, "contest", "filter.contest")?
+        ]
+    }))
 }
 
 fn filters(r: &[u8]) -> Result<Value> {
@@ -84,7 +89,11 @@ fn browse(v: &Value, search: bool) -> Result<Value> {
     let selection = if search {
         port_support::filter(args, "collection", COLLECTION)?
     } else {
-        ""
+        match args["listingId"].as_str() {
+            None | Some("" | "latest") => "",
+            Some("contest") => "contest",
+            Some(_) => return Err("invalid_request"),
+        }
     };
     let tag = if selection == "contest" {
         "Cosplay大賽"

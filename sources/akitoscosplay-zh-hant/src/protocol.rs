@@ -81,7 +81,14 @@ fn public_album(raw: &str, id: Option<&str>) -> Result<()> {
 }
 
 fn listings(r: &[u8]) -> Result<Value> {
-    Ok(json!({"listings":[listing(r, "archive", "listing.archive")?]}))
+    Ok(json!({
+        "listings": [
+            listing(r, "archive", "listing.archive")?,
+            listing(r, "ff", "filter.ff")?,
+            listing(r, "pf", "filter.pf")?,
+            listing(r, "cwt", "filter.cwt")?
+        ]
+    }))
 }
 
 fn filters(r: &[u8]) -> Result<Value> {
@@ -126,7 +133,13 @@ fn browse(v: &Value, search: bool) -> Result<Value> {
     let event = if search {
         port_support::filter(args, "event", EVENTS)?
     } else {
-        ""
+        match args["listingId"].as_str() {
+            None | Some("" | "archive") => "",
+            Some("ff") => "ff",
+            Some("pf") => "pf",
+            Some("cwt") => "cwt",
+            Some(_) => return Err("invalid_request"),
+        }
     };
     for page in start..=ARCHIVE_PAGE_LIMIT {
         let raw = http(&url_for_page(ARCHIVE, page))?;

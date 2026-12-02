@@ -4,12 +4,12 @@
   "homepage": "https://aruepc.github.io/aruepc_officesite/",
   "language": "zh-Hant",
   "author": "Koma source contributors",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "nsfw": true,
   "contentRating": "explicit",
   "minAppVersion": "1.5.5",
   "icon": "icon.png",
-  "useSearchForFilters": true,
+  "useSearchForFilters": false,
   "requestLimits": [
     {
       "group": "aruepc-zh-hant-public",
@@ -170,6 +170,20 @@
         "en": "Official previews",
         "ja": "公式試し読み",
         "ko": "공식 미리보기"
+      },
+      "listing.bl": {
+        "zh-Hans": "BL",
+        "zh-Hant": "BL",
+        "en": "BL",
+        "ja": "BL",
+        "ko": "BL"
+      },
+      "listing.gl": {
+        "zh-Hans": "GL / 百合",
+        "zh-Hant": "GL / 百合",
+        "en": "GL / Yuri",
+        "ja": "GL / 百合",
+        "ko": "GL / 백합"
       },
       "filter.genre": {
         "zh-Hans": "分类",

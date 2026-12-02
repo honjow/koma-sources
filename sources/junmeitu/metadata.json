@@ -2,6 +2,7 @@
   "icon": "icon.png",
   "homepage": "https://www.junmeitu.com/",
   "minAppVersion": "1.5.5",
+  "useSearchForFilters": false,
   "localizedNames": {
     "zh-Hans": "俊美图",
     "zh-Hant": "俊美圖",
@@ -33,6 +34,20 @@
         "en": "Latest updates",
         "ja": "最近の更新",
         "ko": "최근 업데이트"
+      },
+      "listing.handsome": {
+        "zh-Hans": "男性写真",
+        "zh-Hant": "男性寫真",
+        "en": "Men’s photo sets",
+        "ja": "男性の写真集",
+        "ko": "남성 화보"
+      },
+      "listing.street": {
+        "zh-Hans": "街拍",
+        "zh-Hant": "街拍",
+        "en": "Street photography",
+        "ja": "ストリートスナップ",
+        "ko": "거리 사진"
       },
       "error.filter": {
         "zh-Hans": "请求参数无效，请检查搜索或筛选条件。",

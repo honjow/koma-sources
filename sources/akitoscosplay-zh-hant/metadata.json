@@ -4,12 +4,12 @@
   "homepage": "https://akitosbus.pixnet.net/albums",
   "language": "zh-Hant",
   "author": "Koma source contributors",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "nsfw": false,
   "contentRating": "suggestive",
   "minAppVersion": "1.5.5",
   "icon": "icon.png",
-  "useSearchForFilters": true,
+  "useSearchForFilters": false,
   "requestLimits": [
     {
       "group": "public-akitoscosplay-zh-hant",

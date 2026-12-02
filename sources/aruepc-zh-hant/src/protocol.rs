@@ -90,7 +90,13 @@ fn project(p: &Preview) -> Value {
 }
 
 fn listings(r: &[u8]) -> Result<Value> {
-    Ok(json!({"listings":[listing(r,"archive","listing.archive")?]}))
+    Ok(json!({
+        "listings": [
+            listing(r, "archive", "listing.archive")?,
+            listing(r, "bl", "listing.bl")?,
+            listing(r, "gl", "listing.gl")?
+        ]
+    }))
 }
 
 fn filters(r: &[u8]) -> Result<Value> {
@@ -122,8 +128,16 @@ fn browse(v: &Value, search: bool) -> Result<Value> {
             p.genre.contains(genre)
                 && (p.title.to_lowercase().contains(&query) || "阿盧epc aruepc".contains(&query))
         });
-    } else if !matches!(args["listingId"].as_str(), None | Some("archive")) {
-        return Err("invalid_request");
+    } else {
+        let genre = match args["listingId"].as_str() {
+            None | Some("" | "archive") => "",
+            Some("bl") => "BL",
+            Some("gl") => "GL",
+            _ => return Err("invalid_request"),
+        };
+        if !genre.is_empty() {
+            items.retain(|p| p.genre.contains(genre));
+        }
     }
     let start = (page - 1) * PAGE_SIZE;
     Ok(list_out(

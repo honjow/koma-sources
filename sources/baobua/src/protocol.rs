@@ -1,7 +1,21 @@
-const CATEGORY: [(&str, &str); 3] = [
+const CATEGORY: [(&str, &str); 7] = [
     ("", "filter.all"),
-    ("Asia", "filter.asia"),
-    ("Cosplay", "filter.cosplay"),
+    ("Xiuren", "listing.xiuren"),
+    ("hot%20girl", "listing.hot_girl"),
+    ("Chinese", "listing.chinese"),
+    ("Asia", "listing.asia"),
+    ("Cosplay", "listing.cosplay"),
+    ("Couple", "listing.couple"),
+];
+
+const LISTINGS: [(&str, &str); 7] = [
+    ("latest", "listing.latest"),
+    ("xiuren", "listing.xiuren"),
+    ("hot_girl", "listing.hot_girl"),
+    ("chinese", "listing.chinese"),
+    ("asia", "listing.asia"),
+    ("cosplay", "listing.cosplay"),
+    ("couple", "listing.couple"),
 ];
 const GALLERY_SELECTOR: &str = "div.contentme a[href^='/img.html'] img[src]";
 
@@ -53,20 +67,26 @@ fn gallery_url(id: &str, prefix: &str) -> Result<Url> {
 }
 
 fn listings(r: &[u8]) -> Result<Value> {
-    Ok(json!({"listings":[listing(r, "popular", "listing.popular")?]}))
+    let mut out = Vec::with_capacity(LISTINGS.len());
+    for (id, key) in LISTINGS {
+        out.push(listing(r, id, key)?);
+    }
+    Ok(json!({ "listings": out }))
 }
 
 fn filters(r: &[u8]) -> Result<Value> {
-    let all = label(r, CATEGORY[0].1)?;
-    let asia = label(r, CATEGORY[1].1)?;
-    let cosplay = label(r, CATEGORY[2].1)?;
+    let mut opts: Vec<(&str, String)> = Vec::with_capacity(CATEGORY.len());
+    for &(value, key) in &CATEGORY {
+        opts.push((value, label(r, key)?));
+    }
+    let refs: Vec<(&str, &str)> = opts.iter().map(|(v, l)| (*v, l.as_str())).collect();
     Ok(search_filters(
         r,
         alloc::vec![port_support::select(
             "category",
             &label(r, "filter.category")?,
             "search",
-            &[("", &all), ("Asia", &asia), ("Cosplay", &cosplay)]
+            &refs
         )],
     ))
 }
@@ -116,13 +136,26 @@ fn archive(page: usize, query: &str, category: &str) -> Result<(Vec<Value>, bool
     Ok((rows, doc.one("a.page-numbers.next").is_some()))
 }
 
+fn listing_category(id: Option<&str>) -> Result<&'static str> {
+    match id {
+        None | Some("" | "latest" | "popular") => Ok(""),
+        Some("xiuren") => Ok("Xiuren"),
+        Some("hot_girl") => Ok("hot%20girl"),
+        Some("chinese") => Ok("Chinese"),
+        Some("asia") => Ok("Asia"),
+        Some("cosplay") => Ok("Cosplay"),
+        Some("couple") => Ok("Couple"),
+        Some(_) => Err("invalid_request"),
+    }
+}
+
 fn browse(v: &Value, search: bool) -> Result<Value> {
     let page = pg(v)?;
     let args = &v["args"];
     let category = if search {
         port_support::filter(args, "category", &CATEGORY)?
     } else {
-        ""
+        listing_category(args["listingId"].as_str())?
     };
     let query = if search {
         args["query"].as_str().unwrap_or("").trim()

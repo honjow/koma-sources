@@ -4,12 +4,12 @@
   "homepage": "https://www.4gamers.com.tw/news/tag/Cosplay",
   "language": "zh-Hant",
   "author": "Koma source contributors",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "nsfw": true,
   "contentRating": "explicit",
   "minAppVersion": "1.5.5",
   "icon": "icon.png",
-  "useSearchForFilters": true,
+  "useSearchForFilters": false,
   "requestLimits": [
     {
       "group": "public-4gamerscosplay",

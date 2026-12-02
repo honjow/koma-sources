@@ -28,7 +28,13 @@ const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {
     image_request: true,
     ..CAPS
 };
-const LISTINGS: &[(&str, bool, bool)] = &[("popular", true, true), ("latest", true, true)];
+const LISTINGS: &[(&str, bool, bool)] = &[
+    ("latest", false, false),
+    ("popular", false, false),
+    ("guochan", true, false),
+    ("gangtai", true, false),
+    ("rihan", true, false),
+];
 const CATEGORIES: &[(&str, &str)] = &[
     ("", "All"),
     ("xihuan", "Featured"),
@@ -127,13 +133,22 @@ fn detail(raw: &str) -> Result<Gallery> {
 fn browse(a: &Value, search: bool, _: &[u8]) -> Result<Value> {
     let page = page_number(a)?;
     let listing = a["listingId"].as_str().unwrap_or("latest");
-    if !search && !matches!(listing, "popular" | "latest") {
-        return Err("invalid_request");
-    }
-    let category = selection(a, "category")?;
-    if !CATEGORIES.iter().any(|(k, _)| *k == category) {
-        return Err("invalid_request");
-    }
+    let category = if search {
+        let cat = selection(a, "category")?;
+        if !CATEGORIES.iter().any(|(k, _)| *k == cat) {
+            return Err("invalid_request");
+        }
+        cat
+    } else {
+        match listing {
+            "" | "latest" => "",
+            "popular" | "xihuan" => "xihuan",
+            "guochan" => "guochan",
+            "gangtai" => "gangtai",
+            "rihan" => "rihan",
+            _ => return Err("invalid_request"),
+        }
+    };
     let query = if search {
         a["query"].as_str().unwrap_or("").trim()
     } else {
@@ -262,12 +277,12 @@ fn filters(_: &Value, _: &[u8], l: &Labels<'_>) -> Result<Value> {
         .map(|(k, t)| Ok(option(k, &l.text(&format!("option.category.{k}"), t)?)))
         .collect::<Result<Vec<_>>>()?;
     let mut out = vec![
-        json!({"id":"category","type":"select","name":l.text("filter.category","Category")?,"default":"","options":opts}),
+        json!({"id":"category","type":"select","scope":"search","name":l.text("filter.category","Category")?,"default":"","options":opts}),
     ];
     for id in ["tag", "model", "group"] {
-        out.push(json!({"id":id,"type":"text","name":l.text(&format!("filter.{id}"),id)?,"description":l.text("filter.hint","Use one site code and leave the keyword empty.")?,"default":""}));
+        out.push(json!({"id":id,"type":"text","scope":"search","name":l.text(&format!("filter.{id}"),id)?,"description":l.text("filter.hint","Use one site code and leave the keyword empty.")?,"default":""}));
     }
-    Ok(json!({"filters":out}))
+    Ok(json!({"useSearchForFilters":false,"filters":out}))
 }
 fn part_url(root: &Url, n: usize) -> Result<Url> {
     if n == 1 {

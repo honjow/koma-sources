@@ -27,7 +27,12 @@ const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {
     image_request: true,
     ..CAPS
 };
-const LISTINGS: &[(&str, bool, bool)] = &[("popular", true, true), ("latest", true, true)];
+const LISTINGS: &[(&str, bool, bool)] = &[
+    ("latest", true, false),
+    ("popular", true, false),
+    ("handsome", true, false),
+    ("street", true, false),
+];
 const CATEGORIES: &[(&str, &str)] = &[
     ("beauty", "Women’s photo sets"),
     ("handsome", "Men’s photo sets"),
@@ -116,24 +121,26 @@ fn browse(a: &Value, search: bool, _: &[u8]) -> Result<Value> {
     let page = page_number(a)?;
     let listing = a["listingId"].as_str().unwrap_or("latest");
     let listing = listing.strip_prefix("listing:").unwrap_or(listing);
-    if !search && !matches!(listing, "popular" | "latest") {
-        return Err("invalid_request");
-    }
-    let category = match selection(a, "category")? {
-        "" => "beauty",
-        s if CATEGORIES.iter().any(|(v, _)| *v == s) => s,
-        _ => return Err("invalid_request"),
-    };
-    let sort = if search {
-        match selection(a, "sort")? {
+    let (category, sort) = if search {
+        let cat = match selection(a, "category")? {
+            "" => "beauty",
+            s if CATEGORIES.iter().any(|(v, _)| *v == s) => s,
+            _ => return Err("invalid_request"),
+        };
+        let sort = match selection(a, "sort")? {
             "" | "index" => "index",
             "hot" => "hot",
             _ => return Err("invalid_request"),
-        }
-    } else if listing == "popular" {
-        "hot"
+        };
+        (cat, sort)
     } else {
-        "index"
+        match listing {
+            "" | "latest" | "beauty" => ("beauty", "index"),
+            "popular" => ("beauty", "hot"),
+            "handsome" => ("handsome", "index"),
+            "street" => ("street", "index"),
+            _ => return Err("invalid_request"),
+        }
     };
     let query = if search {
         a["query"].as_str().unwrap_or("").trim()
@@ -240,12 +247,12 @@ fn filters(a: &Value, _: &[u8], l: &Labels<'_>) -> Result<Value> {
             .iter()
             .map(|(v, t)| Ok(option(v, &l.text(&format!("option.{id}.{v}"), t)?)))
             .collect::<Result<Vec<_>>>()?;
-        filters.push(json!({"id":id,"type":"select","name":l.text(&format!("filter.{id}"),id)?,"default":if id=="category"{"beauty"}else{"index"},"options":options}));
+        filters.push(json!({"id":id,"type":"select","scope":"search","name":l.text(&format!("filter.{id}"),id)?,"default":if id=="category"{"beauty"}else{"index"},"options":options}));
     }
     for id in ["tag", "model", "group"] {
-        filters.push(json!({"id":id,"type":"text","name":l.text(&format!("filter.{id}"),id)?,"description":l.text("filter.hint","Use one site code; leave the keyword empty.")?,"default":""}));
+        filters.push(json!({"id":id,"type":"text","scope":"search","name":l.text(&format!("filter.{id}"),id)?,"description":l.text("filter.hint","Use one site code; leave the keyword empty.")?,"default":""}));
     }
-    Ok(json!({"filters":filters}))
+    Ok(json!({"useSearchForFilters":false,"filters":filters}))
 }
 fn total(d: &Node, root: &Url) -> Result<usize> {
     let mut max = 1;
@@ -328,7 +335,8 @@ fn get_pages(raw: &str) -> Result<Value> {
         let mut url = part_url(&root, part)?;
         // These hints bind lazy pages to the directory just read. The image
         // resolver strips them before requesting the original HTML route.
-        url.query_pairs_mut().append_pair("koma_pages", &count_hint)
+        url.query_pairs_mut()
+            .append_pair("koma_pages", &count_hint)
             .append_pair("koma_title", &title);
         urls.push(url);
     }
@@ -346,9 +354,14 @@ fn resolve_paged_image(raw: &str, page_id: &str) -> Result<Url> {
         let (count_key, count) = query.next().ok_or("invalid_request")?;
         let (title_key, title) = query.next().ok_or("invalid_request")?;
         let count = count.parse::<usize>().map_err(|_| "invalid_request")?;
-        if count_key != "koma_pages" || title_key != "koma_title" || query.next().is_some()
-            || title.len() != 64 || !title.bytes().all(|b| b.is_ascii_hexdigit())
-            || part < 2 || part > count || count > MAX_GALLERY_PARTS
+        if count_key != "koma_pages"
+            || title_key != "koma_title"
+            || query.next().is_some()
+            || title.len() != 64
+            || !title.bytes().all(|b| b.is_ascii_hexdigit())
+            || part < 2
+            || part > count
+            || count > MAX_GALLERY_PARTS
         {
             return Err("invalid_request");
         }

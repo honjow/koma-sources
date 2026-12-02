@@ -2,6 +2,7 @@
   "icon": "icon.png",
   "homepage": "https://www.meitulu.me/",
   "minAppVersion": "1.5.5",
+  "useSearchForFilters": false,
   "localizedNames": {
     "zh-Hans": "美图录",
     "zh-Hant": "美圖錄",
@@ -33,6 +34,27 @@
         "en": "Latest releases",
         "ja": "新着写真集",
         "ko": "최신 화보"
+      },
+      "listing.guochan": {
+        "zh-Hans": "内地写真",
+        "zh-Hant": "中國大陸寫真",
+        "en": "Mainland China",
+        "ja": "中国本土",
+        "ko": "중국 본토"
+      },
+      "listing.gangtai": {
+        "zh-Hans": "港台写真",
+        "zh-Hant": "港台寫真",
+        "en": "Hong Kong & Taiwan",
+        "ja": "香港・台湾",
+        "ko": "홍콩·대만"
+      },
+      "listing.rihan": {
+        "zh-Hans": "日韩写真",
+        "zh-Hant": "日韓寫真",
+        "en": "Japan & Korea",
+        "ja": "日本・韓国",
+        "ko": "일본·한국"
       },
       "error.filter": {
         "zh-Hans": "请求参数无效，请检查搜索或筛选条件。",
