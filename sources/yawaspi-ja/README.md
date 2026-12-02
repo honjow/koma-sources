@@ -1,6 +1,8 @@
 # やわらかスピリッツ / Yawaraka Spirits
 
-小学館（Shogakukan）官方网络漫画，收录原站公开的连载、过往作品及短篇目录。代表作《異世界失格》，作者为野田宏、若松卓宏。排除明确成人题材标记；收费单行本外链不当作免费章节。
+小学馆把斯皮里茨的个性带到这本网漫杂志，《异世界失格》让一位毫无英雄志向的作家走进异世界冒险。 [原站资料](https://yawaspi.com/isekaishikkaku/)
+
+Koma 直接打开各栏目。`get_filters` 中的筛选项使用 `scope: "search"`，随关键词提交。
 
 ## 移植前的源码对照
 
@@ -27,6 +29,6 @@
 
 `koma_source_exports!` → 本源 `runtime.rs` → `protocol.rs`；SDK 接管本地化 `info`、分组章节、HTTP 与 HTML。`port_support.rs` 是仓内已验证公共协议工具的本源副本，未更改既有共享模块或已上线书源。所有网络判断仅使用 HTTP 状态与正文，不读取响应头。生产最低版本为 1.5.5。
 
-热门/目录与最新栏目均禁用浏览筛选；搜索负责关键词与筛选的交集。`get_filters` 根据 `source_filter_search_without_query_v1` 协商无关键词提交，筛选项作用域为 `search`，元数据同时声明 `useSearchForFilters`。五语名称、简介、栏目、筛选、章节与错误使用同一元数据目录，零参数 `SOURCE_INFO` 为英文基准。
+热门/目录与最新栏目均禁用浏览筛选；搜索负责关键词与筛选的交集。`get_filters` 返回 `search` 作用域的筛选项，随关键词提交。五语名称、简介、栏目、筛选、章节与错误使用同一元数据目录，零参数 `SOURCE_INFO` 为英文基准。
 
 官方图标保持原生尺寸和官方配色，不从低清 favicon 放大，不删除品牌中的白色。见 [ASSET_SOURCES.md](ASSET_SOURCES.md)。真实最终包 WASM 联调、图片及素材复审记录位于 `dist/wave-35/verification.json` 和仓库根 `wave35_sol_report.md`；设备验收另行进行。

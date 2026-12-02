@@ -1,6 +1,8 @@
 # GlobalComix（土耳其语 / Türkçe）
 
-GlobalComix 土耳其语漫画分区，收录《Boşluk》等创作者发行作品。仅提供原站无需登录即可阅读的免费章节。
+土耳其语独立作者把异能写进打工和家庭日常，也让少年从梦中获得力量，让海盗在群岛间卷入魔法与火药的纷争。
+
+文案核对依据为对应语种的 [GlobalComix 目录](https://globalcomix.com/browse/tr/comics) 和实际目录接口返回的作品页，取样 [样本 1](https://globalcomix.com/c/anka-k-z), [样本 2](https://globalcomix.com/c/the-fallen-star-s-vow)。
 
 ID `com.globalcomix.tr.koma`，语言`tr`（Türkçe），版本0.1.0，API0.2，nsfw=true、contentRating=nsfw，最低Koma1.5.5。五语资料完整；零参source_info固定英文简介，与metadata/presentation同一基准文案投影。直接复用既有globalcomix_common.rs、globalcomix_comments.rs、globalcomix_ui.rs；本波不改共享模块任何字节，解析、权限、设置和输出逻辑不变；既有es/it/pt源文件不修改。
 

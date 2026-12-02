@@ -4,9 +4,32 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "Tapas 有平台出品和独立作者发布的英文条漫，能读到《The Beginning After the End》等小说改编漫画。部分集数需购买或等待解锁。",
-        "zh-Hant": "Tapas 有平台出品與獨立作者發表的英文條漫，能讀到《The Beginning After the End》等小說改編漫畫。部分集數須購買或等候解鎖。",
-        "en": "Tapas publishes English-language comics from its studio and independent creators, including novel adaptations such as The Beginning After the End. Some episodes are paid or unlock after a wait."
+        "zh-Hans": "独立作者的英文彩色条漫与平台出品同台。小说改编是招牌，比如转世成魔法少年的故事就在这里从文字长篇变成条漫。",
+        "zh-Hant": "獨立作者的英文彩色條漫與平台出品同台。小說改編是招牌，例如轉世成魔法少年的故事就在這裡從文字長篇變成條漫。",
+        "en": "Independent English-language color webcomics share a home with Tapas Originals. Novel adaptations are a signature, including the story of a king reborn as a boy in a world of magic.",
+        "ja": "独立作家の英語カラー縦読み漫画とTapasのオリジナル作品が並びます。魔法の世界に少年として転生した王の物語など、小説の漫画化が見どころです。",
+        "ko": "독립 작가의 영어 컬러 웹툰과 타파스 오리지널을 함께 읽을 수 있습니다. 마법 세계의 소년으로 다시 태어난 왕의 이야기처럼 소설을 각색한 웹툰이 대표적입니다."
+      }
+    }
+  },
+  "version": "0.1.6",
+  "localizedDescriptions": {
+    "zh-Hans": "独立作者的英文彩色条漫与平台出品同台。小说改编是招牌，比如转世成魔法少年的故事就在这里从文字长篇变成条漫。",
+    "zh-Hant": "獨立作者的英文彩色條漫與平台出品同台。小說改編是招牌，例如轉世成魔法少年的故事就在這裡從文字長篇變成條漫。",
+    "en": "Independent English-language color webcomics share a home with Tapas Originals. Novel adaptations are a signature, including the story of a king reborn as a boy in a world of magic.",
+    "ja": "独立作家の英語カラー縦読み漫画とTapasのオリジナル作品が並びます。魔法の世界に少年として転生した王の物語など、小説の漫画化が見どころです。",
+    "ko": "독립 작가의 영어 컬러 웹툰과 타파스 오리지널을 함께 읽을 수 있습니다. 마법 세계의 소년으로 다시 태어난 왕의 이야기처럼 소설을 각색한 웹툰이 대표적입니다."
+  },
+  "presentation": {
+    "version": 1,
+    "defaultLocale": "zh-Hant",
+    "texts": {
+      "description": {
+        "zh-Hans": "独立作者的英文彩色条漫与平台出品同台。小说改编是招牌，比如转世成魔法少年的故事就在这里从文字长篇变成条漫。",
+        "zh-Hant": "獨立作者的英文彩色條漫與平台出品同台。小說改編是招牌，例如轉世成魔法少年的故事就在這裡從文字長篇變成條漫。",
+        "en": "Independent English-language color webcomics share a home with Tapas Originals. Novel adaptations are a signature, including the story of a king reborn as a boy in a world of magic.",
+        "ja": "独立作家の英語カラー縦読み漫画とTapasのオリジナル作品が並びます。魔法の世界に少年として転生した王の物語など、小説の漫画化が見どころです。",
+        "ko": "독립 작가의 영어 컬러 웹툰과 타파스 오리지널을 함께 읽을 수 있습니다. 마법 세계의 소년으로 다시 태어난 왕의 이야기처럼 소설을 각색한 웹툰이 대표적입니다."
       }
     }
   }

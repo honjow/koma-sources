@@ -13,7 +13,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "en",
     author: "Koma",
-    description: "Shueisha's open submission platform features English-language one-shots and series from independent creators. Its Monthly Awards can lead to publication on MANGA Plus.",
+    description: "Read English one-shots and original series submitted by independent creators to Shueisha’s platform. Monthly Awards winners can go on to appear on MANGA Plus.",
     content_rating: "safe",
 };
 koma_source_sdk::koma_source_buffers! {payload:1048000,http_out:MAX,body:MAX,http_req:32768,scratch:8192,}
@@ -1201,23 +1201,18 @@ fn run_get_image_request(r: &[u8]) -> u32 {
     execute("get_image_request", image_request(r))
 }
 fn run_get_listings(_: &[u8]) -> u32 {
-    let s=b"{\"listings\":[{\"id\":\"listing:popular\",\"name\":\"Popular (English)\",\"kind\":\"popular\",\"supportsPaging\":false}]}";
+    let s=b"{\"listings\":[{\"id\":\"listing:popular\",\"name\":\"Popular (English)\",\"kind\":\"popular\",\"supportsPaging\":false,\"supportsFilters\":false}]}";
     payload_buf()[..s.len()].copy_from_slice(s);
     write_success_payload("get_listings", s.len())
 }
 fn run_get_home(_: &[u8]) -> u32 {
     write_error("get_home", "not_supported", "not supported")
 }
-fn run_get_filters(r: &[u8]) -> u32 {
-    let supported = json_object_member(r, b"hostFeatures").map(|v| {
-        let v = trim_ascii(v);
-        v.starts_with(b"[") && v.ends_with(b"]") && v[1..v.len()-1].split(|c| *c == b',')
-            .any(|item| trim_ascii(item) == b"\"source_filter_scope_header_v1\"")
-    }).unwrap_or(false);
-    // Old hosts get no controls; the scope and static note require the new contract.
-    let schema = if supported { br#"{"filters":[{"id":"note","type":"header","name":"NOTE: Ignored if using text search!","scope":"browse"},{"id":"sort","name":"Sort","type":"select","scope":"browse","options":[{"value":"popular","label":"Popularity"},{"value":"latest_desc","label":"Date"},{"value":"like_desc","label":"Likes"}]},{"id":"genre","name":"Genres","type":"select","scope":"browse","options":[{"value":"fantasy","label":"Fantasy"},{"value":"action","label":"Action"},{"value":"romance","label":"Romance"},{"value":"horror","label":"Horror"},{"value":"slice_of_life","label":"Slice of Life"},{"value":"comedy","label":"Comedy"},{"value":"sports","label":"Sports"},{"value":"sf","label":"Sci-Fi"},{"value":"mystery","label":"Mystery"},{"value":"others","label":"Others"}]}]}"#.as_slice() } else { br#"{"filters":[]}"#.as_slice() };
-    payload_buf()[..schema.len()].copy_from_slice(schema);
-    write_success_payload("get_filters", schema.len())
+fn run_get_filters(_r: &[u8]) -> u32 {
+    response_buffer().write_success(
+        "get_filters",
+        br#"{"useSearchForFilters":false,"filters":[]}"#,
+    )
 }
 fn run_get_settings(_: &[u8]) -> u32 {
     write_error("get_settings", "not_supported", "not supported")
@@ -1242,7 +1237,16 @@ pub extern "C" fn koma_source_init(ptr: u32, len: u32) -> i32 {
 }
 #[no_mangle]
 pub extern "C" fn koma_source_info() -> u32 {
-    response_buffer().write_success_parts("source_info", &[concat!("{\"sourceInfo\":{\"id\":\"com.mangapluscreators.en.koma\",\"name\":\"MANGA Plus Creators by SHUEISHA\",\"version\":\"", env!("CARGO_PKG_VERSION"), "\",\"apiVersion\":\"0.2\",\"language\":\"en\",\"author\":\"Koma\",\"description\":\"Shueisha's open submission platform features English-language one-shots and series from independent creators. Its Monthly Awards can lead to publication on MANGA Plus.\",\"contentRating\":\"safe\",\"localizedNames\":").as_bytes(), "{\"zh-Hans\":\"MANGA Plus Creators\",\"zh-Hant\":\"MANGA Plus Creators\",\"en\":\"MANGA Plus Creators by SHUEISHA\"}".as_bytes(), b"},\"capabilities\":{\"search\":true,\"mangaDetail\":true,\"chapters\":true,\"pages\":true,\"listings\":true,\"mangaList\":true,\"imageRequest\":true,\"home\":false,\"filters\":true,\"settings\":false,\"future\":{\"login\":false,\"auth\":false,\"process_page_image\":false,\"page_description\":false,\"base_url\":false,\"deeplink\":false,\"migration\":false}}}"])
+    let mut description = [0; 1024];
+    let mut len = 0;
+    if let Err(code) = q(&mut description, &mut len, SOURCE_INFO.description.as_bytes()) {
+        return write_error("source_info", code, "description overflow");
+    }
+    response_buffer().write_success_parts("source_info", &[
+        concat!(r#"{"sourceInfo":{"id":"com.mangapluscreators.en.koma","name":"MANGA Plus Creators by SHUEISHA","version":""#, env!("CARGO_PKG_VERSION"), r#"","apiVersion":"0.2","language":"en","author":"Koma","description":"#).as_bytes(),
+        &description[..len],
+        r#","contentRating":"safe","localizedNames":{"zh-Hans":"MANGA Plus Creators","zh-Hant":"MANGA Plus Creators","en":"MANGA Plus Creators by SHUEISHA"}},"capabilities":{"search":true,"mangaDetail":true,"chapters":true,"pages":true,"listings":true,"mangaList":true,"imageRequest":true,"home":false,"filters":false,"settings":false,"future":{"login":false,"auth":false,"process_page_image":false,"page_description":false,"base_url":false,"deeplink":false,"migration":false}}}"#.as_bytes(),
+    ])
 }
 macro_rules! export_op {
     ($f:ident,$op:literal,$run:ident) => {

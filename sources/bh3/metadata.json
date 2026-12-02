@@ -21,9 +21,32 @@
     "defaultLocale": "zh-Hans",
     "messages": {
       "source.description": {
-        "zh-Hans": "《崩坏3》IP站的官方漫画，按独立故事篇章收录。",
-        "zh-Hant": "《崩壞3》IP站的官方漫畫，按獨立故事篇章收錄。",
-        "en": "Official comics from the Honkai Impact 3rd IP site, organised into standalone story arcs."
+        "zh-Hans": "《崩坏3》官方漫画从《第二次崩坏》讲到女武神的餐桌，既补上游戏里的往事，也画出她们并肩作战之外的日常。",
+        "zh-Hant": "《崩壞3》官方漫畫從《第二次崩壞》講到女武神的餐桌，既補上遊戲裡的往事，也畫出她們並肩作戰之外的日常。",
+        "en": "The official Honkai Impact 3rd comics fill in the game’s history in Second Eruption and spend time with the Valkyries off duty in Cooking with Valkyries.",
+        "ja": "『崩壊3rd』公式漫画。『第二次崩壊』ではゲームの過去を、『戦乙女の食卓』では戦いを離れた彼女たちの日常を描きます。",
+        "ko": "《붕괴3rd》 공식 만화입니다. 《제2차 붕괴》로 게임 속 과거를 돌아보고, 《발키리의 식탁》에서는 전투 밖 일상을 만납니다."
+      }
+    }
+  },
+  "version": "0.1.7",
+  "localizedDescriptions": {
+    "zh-Hans": "《崩坏3》官方漫画从《第二次崩坏》讲到女武神的餐桌，既补上游戏里的往事，也画出她们并肩作战之外的日常。",
+    "zh-Hant": "《崩壞3》官方漫畫從《第二次崩壞》講到女武神的餐桌，既補上遊戲裡的往事，也畫出她們並肩作戰之外的日常。",
+    "en": "The official Honkai Impact 3rd comics fill in the game’s history in Second Eruption and spend time with the Valkyries off duty in Cooking with Valkyries.",
+    "ja": "『崩壊3rd』公式漫画。『第二次崩壊』ではゲームの過去を、『戦乙女の食卓』では戦いを離れた彼女たちの日常を描きます。",
+    "ko": "《붕괴3rd》 공식 만화입니다. 《제2차 붕괴》로 게임 속 과거를 돌아보고, 《발키리의 식탁》에서는 전투 밖 일상을 만납니다."
+  },
+  "presentation": {
+    "version": 1,
+    "defaultLocale": "zh-Hans",
+    "texts": {
+      "description": {
+        "zh-Hans": "《崩坏3》官方漫画从《第二次崩坏》讲到女武神的餐桌，既补上游戏里的往事，也画出她们并肩作战之外的日常。",
+        "zh-Hant": "《崩壞3》官方漫畫從《第二次崩壞》講到女武神的餐桌，既補上遊戲裡的往事，也畫出她們並肩作戰之外的日常。",
+        "en": "The official Honkai Impact 3rd comics fill in the game’s history in Second Eruption and spend time with the Valkyries off duty in Cooking with Valkyries.",
+        "ja": "『崩壊3rd』公式漫画。『第二次崩壊』ではゲームの過去を、『戦乙女の食卓』では戦いを離れた彼女たちの日常を描きます。",
+        "ko": "《붕괴3rd》 공식 만화입니다. 《제2차 붕괴》로 게임 속 과거를 돌아보고, 《발키리의 식탁》에서는 전투 밖 일상을 만납니다."
       }
     }
   }

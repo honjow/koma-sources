@@ -25,9 +25,32 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "漫画社的热门书目以国漫长篇为主，能找到《风起苍岚》《绝世武神》《精卫》。",
-        "zh-Hant": "漫畫社的熱門書目以中國長篇漫畫為主，能找到《風起蒼嵐》《絕世武神》《精衛》。",
-        "en": "Manhuashe's popular shelf features long-running Chinese comics such as Feng Qi Cang Lan, Peerless Martial God and Jingwei."
+        "zh-Hans": "漫画社的热榜常见网文改编的国漫长篇，从宗门修炼斗到末世求生。想一口气看完整个故事，也有专门的完结书架。",
+        "zh-Hant": "漫畫社的熱門榜常見網文改編的中國長篇漫畫，從宗門修煉鬥到末世求生。想一口氣看完整個故事，也有專門的完結書架。",
+        "en": "Manhuashe’s charts feature long Chinese adaptations of web novels, from martial sect cultivation to post-apocalyptic survival. Its completed shelf is handy if you want the whole story in one run.",
+        "ja": "漫画社の人気作には、門派での修行から終末世界のサバイバルまで、ウェブ小説原作の中国長編漫画が目立ちます。一気に読みたいときは完結作の棚へ。",
+        "ko": "만화사 인기 순위에는 문파 수련부터 종말 생존까지 웹소설을 원작으로 한 중국 장편이 많습니다. 결말까지 한 번에 읽고 싶다면 완결작 서가를 둘러볼 수 있습니다."
+      }
+    }
+  },
+  "version": "0.1.19",
+  "localizedDescriptions": {
+    "zh-Hans": "漫画社的热榜常见网文改编的国漫长篇，从宗门修炼斗到末世求生。想一口气看完整个故事，也有专门的完结书架。",
+    "zh-Hant": "漫畫社的熱門榜常見網文改編的中國長篇漫畫，從宗門修煉鬥到末世求生。想一口氣看完整個故事，也有專門的完結書架。",
+    "en": "Manhuashe’s charts feature long Chinese adaptations of web novels, from martial sect cultivation to post-apocalyptic survival. Its completed shelf is handy if you want the whole story in one run.",
+    "ja": "漫画社の人気作には、門派での修行から終末世界のサバイバルまで、ウェブ小説原作の中国長編漫画が目立ちます。一気に読みたいときは完結作の棚へ。",
+    "ko": "만화사 인기 순위에는 문파 수련부터 종말 생존까지 웹소설을 원작으로 한 중국 장편이 많습니다. 결말까지 한 번에 읽고 싶다면 완결작 서가를 둘러볼 수 있습니다."
+  },
+  "presentation": {
+    "version": 1,
+    "defaultLocale": "zh-Hant",
+    "texts": {
+      "description": {
+        "zh-Hans": "漫画社的热榜常见网文改编的国漫长篇，从宗门修炼斗到末世求生。想一口气看完整个故事，也有专门的完结书架。",
+        "zh-Hant": "漫畫社的熱門榜常見網文改編的中國長篇漫畫，從宗門修煉鬥到末世求生。想一口氣看完整個故事，也有專門的完結書架。",
+        "en": "Manhuashe’s charts feature long Chinese adaptations of web novels, from martial sect cultivation to post-apocalyptic survival. Its completed shelf is handy if you want the whole story in one run.",
+        "ja": "漫画社の人気作には、門派での修行から終末世界のサバイバルまで、ウェブ小説原作の中国長編漫画が目立ちます。一気に読みたいときは完結作の棚へ。",
+        "ko": "만화사 인기 순위에는 문파 수련부터 종말 생존까지 웹소설을 원작으로 한 중국 장편이 많습니다. 결말까지 한 번에 읽고 싶다면 완결작 서가를 둘러볼 수 있습니다."
       }
     }
   }

@@ -38,32 +38,29 @@ const SORTS: &[(&str, &str)] = &[
     ("rating", "sort.rating"),
 ];
 fn filters(r: &[u8]) -> Result<Value> {
-    search_filters(
-        r,
-        vec![
-            select(
-                r,
-                "status",
-                "filter.status",
-                &[
-                    ("", "filter.all"),
-                    ("ongoing", "status.ongoing"),
-                    ("completed", "status.completed"),
-                    ("hiatus", "status.hiatus"),
-                    ("cancelled", "status.cancelled"),
-                ],
-                "",
-            )?,
-            select(r, "sort", "filter.sort", SORTS, "views")?,
-            select(
-                r,
-                "direction",
-                "filter.direction",
-                &[("desc", "sort.desc"), ("asc", "sort.asc")],
-                "desc",
-            )?,
-        ],
-    )
+    search_filters(vec![
+        select(
+            r,
+            "status",
+            "filter.status",
+            &[
+                ("", "filter.all"),
+                ("ongoing", "status.ongoing"),
+                ("completed", "status.completed"),
+                ("hiatus", "status.hiatus"),
+                ("cancelled", "status.cancelled"),
+            ],
+            "",
+        )?,
+        select(r, "sort", "filter.sort", SORTS, "views")?,
+        select(
+            r,
+            "direction",
+            "filter.direction",
+            &[("desc", "sort.desc"), ("asc", "sort.asc")],
+            "desc",
+        )?,
+    ])
 }
 fn settings(r: &[u8]) -> Result<Value> {
     let mut f = select(

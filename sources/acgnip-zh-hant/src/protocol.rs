@@ -6,19 +6,16 @@ fn listings(r: &[u8]) -> Result<Value> {
 }
 
 fn filters(r: &[u8]) -> Result<Value> {
-    Ok(search_filters(
+    Ok(search_filters(vec![localized_filter(
         r,
-        vec![localized_filter(
-            r,
-            "status",
-            "filter.status",
-            &[
-                ("", "filter.all"),
-                ("ongoing", "filter.ongoing"),
-                ("completed", "filter.completed"),
-            ],
-        )?],
-    ))
+        "status",
+        "filter.status",
+        &[
+            ("", "filter.all"),
+            ("ongoing", "filter.ongoing"),
+            ("completed", "filter.completed"),
+        ],
+    )?]))
 }
 
 fn allowed_image_host(host: &str) -> bool {

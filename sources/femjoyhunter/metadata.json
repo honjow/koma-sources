@@ -198,11 +198,11 @@
         "ko": "응답이 너무 커서 전체를 불러올 수 없습니다."
       },
       "source.description": {
-        "zh-Hans": "Femjoy Hunter 按模特与摄影品牌整理成人写真，收录 Corinna F – Makeup 等套图。每套保留原站照片顺序，排除视频条目。",
-        "zh-Hant": "Femjoy Hunter 按模特兒與攝影品牌整理成人寫真，收錄 Corinna F – Makeup 等套圖。每套保留原站照片順序，排除影片項目。",
-        "en": "Femjoy Hunter organizes adult photography by model and studio, including Corinna F – Makeup. Galleries preserve the site’s photo order and exclude video entries.",
-        "ja": "Femjoy Hunter の Corinna F – Makeup など、モデルや撮影ブランド別に整理された成人向け写真集を収録。写真の掲載順を保ち、動画は除外します。",
-        "ko": "Femjoy Hunter에서 모델과 촬영 스튜디오별로 정리한 Corinna F – Makeup 등의 성인 화보를 제공합니다. 원본 사진 순서를 유지하고 동영상 항목은 제외합니다."
+        "zh-Hans": "按模特翻看 Femjoy 成人艺术人像，柔和的自然光映着窗边陈设与户外景色，照片像一组安静的日常片段。",
+        "zh-Hant": "按模特翻看 Femjoy 成人藝術人像，柔和的自然光映著窗邊陳設與戶外景色，照片像一組安靜的日常片段。",
+        "en": "Femjoy Hunter collects adult art portraits by model. Soft natural light, window-side settings and outdoor scenes give the sets a quiet, candid feel.",
+        "ja": "モデル別に楽しむFemjoyの成人向けアート写真。窓辺や屋外の柔らかな自然光が、日常のひとこまのような雰囲気を生みます。",
+        "ko": "모델별로 만나는 Femjoy의 성인 예술 사진. 창가와 야외의 부드러운 자연광이 일상의 한 장면처럼 차분한 분위기를 냅니다."
       }
     }
   },
@@ -233,12 +233,13 @@
         "ko": "Femjoy Hunter"
       },
       "description": {
-        "zh-Hans": "Femjoy Hunter 按模特与摄影品牌整理成人写真，收录 Corinna F – Makeup 等套图。每套保留原站照片顺序，排除视频条目。",
-        "zh-Hant": "Femjoy Hunter 按模特兒與攝影品牌整理成人寫真，收錄 Corinna F – Makeup 等套圖。每套保留原站照片順序，排除影片項目。",
-        "en": "Femjoy Hunter organizes adult photography by model and studio, including Corinna F – Makeup. Galleries preserve the site’s photo order and exclude video entries.",
-        "ja": "Femjoy Hunter の Corinna F – Makeup など、モデルや撮影ブランド別に整理された成人向け写真集を収録。写真の掲載順を保ち、動画は除外します。",
-        "ko": "Femjoy Hunter에서 모델과 촬영 스튜디오별로 정리한 Corinna F – Makeup 등의 성인 화보를 제공합니다. 원본 사진 순서를 유지하고 동영상 항목은 제외합니다."
+        "zh-Hans": "按模特翻看 Femjoy 成人艺术人像，柔和的自然光映着窗边陈设与户外景色，照片像一组安静的日常片段。",
+        "zh-Hant": "按模特翻看 Femjoy 成人藝術人像，柔和的自然光映著窗邊陳設與戶外景色，照片像一組安靜的日常片段。",
+        "en": "Femjoy Hunter collects adult art portraits by model. Soft natural light, window-side settings and outdoor scenes give the sets a quiet, candid feel.",
+        "ja": "モデル別に楽しむFemjoyの成人向けアート写真。窓辺や屋外の柔らかな自然光が、日常のひとこまのような雰囲気を生みます。",
+        "ko": "모델별로 만나는 Femjoy의 성인 예술 사진. 창가와 야외의 부드러운 자연광이 일상의 한 장면처럼 차분한 분위기를 냅니다."
       }
     }
-  }
+  },
+  "version": "0.1.1"
 }

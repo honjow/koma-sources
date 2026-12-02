@@ -1,10 +1,11 @@
 {
+  "version": "0.1.1",
   "icon": "icon.png",
   "homepage": "https://yawaspi.com",
   "nsfw": false,
   "contentRating": "safe",
   "minAppVersion": "1.5.5",
-  "useSearchForFilters": true,
+  "useSearchForFilters": false,
   "localizedNames": {
     "zh-Hans": "やわらかスピリッツ",
     "zh-Hant": "やわらかスピリッツ",
@@ -332,11 +333,11 @@
         "ko": "{name}: 전체 이용가 정지 이미지 {count}장."
       },
       "source.description": {
-        "zh-Hans": "小学馆日语网络漫画杂志「やわらかスピリッツ」，收录《異世界失格》等原创连载。本源只提供原站公开链接的章节，排除明确标注成人或情色的作品卡片。",
-        "zh-Hant": "小學館日語網路漫畫雜誌「やわらかスピリッツ」，收錄《異世界失格》等原創連載。本源只提供原站公開連結的章節，排除明確標註成人或情色的作品卡片。",
-        "en": "Shogakukan’s Japanese web manga magazine Yawaraka Spirits includes 異世界失格 (No Longer Allowed in Another World). Only publicly linked chapters are offered; explicitly adult-labelled cards are excluded.",
-        "ja": "小学館の無料WEB漫画サイト「やわらかスピリッツ」。『異世界失格』などのオリジナル連載を掲載。公開リンクのある話だけを扱い、成人向け・性的内容が明示された作品は除外します。",
-        "ko": "異世界失格 등 오리지널 연재작을 제공하는 쇼가쿠칸의 일본어 웹 만화 잡지 Yawaraka Spirits입니다. 원본 사이트에 공개된 회차만 제공하며, 성인·선정적 콘텐츠로 명시된 작품은 제외합니다。"
+        "zh-Hans": "小学馆把斯皮里茨的个性带到这本网漫杂志，《异世界失格》让一位毫无英雄志向的作家走进异世界冒险。",
+        "zh-Hant": "小學館把 Spirits 的個性帶到這本網路漫畫雜誌，《異世界失格》讓一位毫無英雄志向的作家走進異世界冒險。",
+        "en": "Shogakukan’s web manga magazine brings the offbeat spirit of Spirits online. In No Longer Allowed in Another World, a writer with no heroic ambitions lands in a fantasy adventure.",
+        "ja": "小学館のウェブマンガ誌「やわらかスピリッツ」。『異世界失格』では、勇者になる気などさらさらない文豪が異世界に迷い込みます。",
+        "ko": "쇼가쿠칸의 개성 강한 웹만화 잡지입니다. 《이세계 실격》에서는 영웅이 될 생각이라곤 없는 문호가 이세계 모험에 휘말립니다."
       },
       "error.client_error": {
         "zh-Hans": "原站返回了无法读取的响应。",
@@ -358,11 +359,11 @@
         "ko": "やわらかスピリッツ"
       },
       "description": {
-        "zh-Hans": "小学馆日语网络漫画杂志「やわらかスピリッツ」，收录《異世界失格》等原创连载。本源只提供原站公开链接的章节，排除明确标注成人或情色的作品卡片。",
-        "zh-Hant": "小學館日語網路漫畫雜誌「やわらかスピリッツ」，收錄《異世界失格》等原創連載。本源只提供原站公開連結的章節，排除明確標註成人或情色的作品卡片。",
-        "en": "Shogakukan’s Japanese web manga magazine Yawaraka Spirits includes 異世界失格 (No Longer Allowed in Another World). Only publicly linked chapters are offered; explicitly adult-labelled cards are excluded.",
-        "ja": "小学館の無料WEB漫画サイト「やわらかスピリッツ」。『異世界失格』などのオリジナル連載を掲載。公開リンクのある話だけを扱い、成人向け・性的内容が明示された作品は除外します。",
-        "ko": "異世界失格 등 오리지널 연재작을 제공하는 쇼가쿠칸의 일본어 웹 만화 잡지 Yawaraka Spirits입니다. 원본 사이트에 공개된 회차만 제공하며, 성인·선정적 콘텐츠로 명시된 작품은 제외합니다。"
+        "zh-Hans": "小学馆把斯皮里茨的个性带到这本网漫杂志，《异世界失格》让一位毫无英雄志向的作家走进异世界冒险。",
+        "zh-Hant": "小學館把 Spirits 的個性帶到這本網路漫畫雜誌，《異世界失格》讓一位毫無英雄志向的作家走進異世界冒險。",
+        "en": "Shogakukan’s web manga magazine brings the offbeat spirit of Spirits online. In No Longer Allowed in Another World, a writer with no heroic ambitions lands in a fantasy adventure.",
+        "ja": "小学館のウェブマンガ誌「やわらかスピリッツ」。『異世界失格』では、勇者になる気などさらさらない文豪が異世界に迷い込みます。",
+        "ko": "쇼가쿠칸의 개성 강한 웹만화 잡지입니다. 《이세계 실격》에서는 영웅이 될 생각이라곤 없는 문호가 이세계 모험에 휘말립니다."
       }
     }
   },

@@ -2,7 +2,7 @@
   "id": "com.comicnettai.ja.koma",
   "sourceId": "com.comicnettai.ja.koma",
   "name": "COMIC熱帯",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "language": "ja",
   "homepage": "https://www.comicnettai.com",
   "nsfw": false,
@@ -203,11 +203,11 @@
         "ko": "COMIC熱帯"
       },
       "source.description": {
-        "zh-Hans": "光文社的官方漫画平台，连载《そばギャルとおじさん》《こいしとこさめの旅チャンネル》等原创作品，兼有饮食、旅行与日常题材。收录出版社当前公开的免费章节。",
-        "zh-Hant": "光文社的官方漫畫平台，連載《そばギャルとおじさん》《こいしとこさめの旅チャンネル》等原創作品，兼有飲食、旅行與日常題材。收錄出版社目前公開的免費章節。",
-        "en": "Kobunsha’s COMIC Nettai publishes original manga such as そばギャルとおじさん and こいしとこさめの旅チャンネル. Read the publisher’s currently public episodes, including travel and everyday-life serials.",
-        "ja": "光文社の公式漫画サイト。『そばギャルとおじさん』『こいしとこさめの旅チャンネル』など、食や旅、日常を描くオリジナル作品を連載。現在無料公開中のエピソードを収録します。",
-        "ko": "고분샤(光文社)의 공식 만화 사이트로, 『そばギャルとおじさん』과 『こいしとこさめの旅チャンネル』 등 음식·여행·일상을 다룬 오리지널 만화를 연재합니다. 현재 무료로 공개된 회차를 제공합니다."
+        "zh-Hans": "光文社的漫画网刊擅长把日常兴趣画成连载，有辣妹与大叔结伴探寻立食荞麦面，也有一对姐妹走访日本各地的冷门景点。",
+        "zh-Hant": "光文社的漫畫網刊擅長把日常興趣畫成連載，有辣妹與大叔結伴探尋立食蕎麥麵，也有一對姊妹走訪日本各地的冷門景點。",
+        "en": "Kobunsha’s COMIC Nettai turns everyday interests into series. A gal and an older salaryman tour stand-up soba shops, while two sisters visit overlooked corners of Japan.",
+        "ja": "光文社のウェブ漫画誌。ギャルとおじさんが立ち食いそば屋を巡ったり、姉妹が日本各地の珍しいスポットを訪ねたり、日常の楽しみが連載になります。",
+        "ko": "고분샤의 웹 만화 잡지는 일상의 취미를 연재로 풀어냅니다. 갸루와 아저씨의 서서 먹는 소바집 투어, 자매가 일본 곳곳의 숨은 명소를 찾는 여행을 만날 수 있습니다."
       },
       "listing.popular": {
         "zh-Hans": "作品目录",
@@ -418,15 +418,15 @@
         "ko": "COMIC熱帯"
       },
       "description": {
-        "zh-Hans": "光文社的官方漫画平台，连载《そばギャルとおじさん》《こいしとこさめの旅チャンネル》等原创作品，兼有饮食、旅行与日常题材。收录出版社当前公开的免费章节。",
-        "zh-Hant": "光文社的官方漫畫平台，連載《そばギャルとおじさん》《こいしとこさめの旅チャンネル》等原創作品，兼有飲食、旅行與日常題材。收錄出版社目前公開的免費章節。",
-        "en": "Kobunsha’s COMIC Nettai publishes original manga such as そばギャルとおじさん and こいしとこさめの旅チャンネル. Read the publisher’s currently public episodes, including travel and everyday-life serials.",
-        "ja": "光文社の公式漫画サイト。『そばギャルとおじさん』『こいしとこさめの旅チャンネル』など、食や旅、日常を描くオリジナル作品を連載。現在無料公開中のエピソードを収録します。",
-        "ko": "고분샤(光文社)의 공식 만화 사이트로, 『そばギャルとおじさん』과 『こいしとこさめの旅チャンネル』 등 음식·여행·일상을 다룬 오리지널 만화를 연재합니다. 현재 무료로 공개된 회차를 제공합니다."
+        "zh-Hans": "光文社的漫画网刊擅长把日常兴趣画成连载，有辣妹与大叔结伴探寻立食荞麦面，也有一对姐妹走访日本各地的冷门景点。",
+        "zh-Hant": "光文社的漫畫網刊擅長把日常興趣畫成連載，有辣妹與大叔結伴探尋立食蕎麥麵，也有一對姊妹走訪日本各地的冷門景點。",
+        "en": "Kobunsha’s COMIC Nettai turns everyday interests into series. A gal and an older salaryman tour stand-up soba shops, while two sisters visit overlooked corners of Japan.",
+        "ja": "光文社のウェブ漫画誌。ギャルとおじさんが立ち食いそば屋を巡ったり、姉妹が日本各地の珍しいスポットを訪ねたり、日常の楽しみが連載になります。",
+        "ko": "고분샤의 웹 만화 잡지는 일상의 취미를 연재로 풀어냅니다. 갸루와 아저씨의 서서 먹는 소바집 투어, 자매가 일본 곳곳의 숨은 명소를 찾는 여행을 만날 수 있습니다."
       }
     }
   },
-  "useSearchForFilters": true,
+  "useSearchForFilters": false,
   "assetProvenance": {
     "icon": {
       "sourceUrl": "https://www.comicnettai.com/templates/comicnettai/img/logo_webclip.png",
@@ -471,5 +471,12 @@
   ],
   "wasmBuild": {
     "imageProcessorCrate": "koma_bookwalker_publus_processor"
+  },
+  "localizedDescriptions": {
+    "zh-Hans": "光文社的漫画网刊擅长把日常兴趣画成连载，有辣妹与大叔结伴探寻立食荞麦面，也有一对姐妹走访日本各地的冷门景点。",
+    "zh-Hant": "光文社的漫畫網刊擅長把日常興趣畫成連載，有辣妹與大叔結伴探尋立食蕎麥麵，也有一對姊妹走訪日本各地的冷門景點。",
+    "en": "Kobunsha’s COMIC Nettai turns everyday interests into series. A gal and an older salaryman tour stand-up soba shops, while two sisters visit overlooked corners of Japan.",
+    "ja": "光文社のウェブ漫画誌。ギャルとおじさんが立ち食いそば屋を巡ったり、姉妹が日本各地の珍しいスポットを訪ねたり、日常の楽しみが連載になります。",
+    "ko": "고분샤의 웹 만화 잡지는 일상의 취미를 연재로 풀어냅니다. 갸루와 아저씨의 서서 먹는 소바집 투어, 자매가 일본 곳곳의 숨은 명소를 찾는 여행을 만날 수 있습니다."
   }
 }

@@ -1,8 +1,10 @@
 # Olympus Scanlation
 
-Olympus Scanlation 的西班牙语漫画，收录《El Blinker genio de la academia mágica》等奇幻连载，可按原站题材与连载状态选读；不含文字小说。
+西语漫画译组擅长魔法学院、奇幻重生与动作条漫，更新节奏稳定，适合追着连载看主角一路闯关变强。 [原站](https://olympusxyz.com/)
 
-ID com.olympusscanlation.koma；版本0.1.0，API0.2，language=es，safe/nsfw=false，minAppVersion1.5.5。Mihon计算核准为1596411039134168890，固定Keiyoushi提交8d597e1bdbb0d9d961d941128703eaeb4bc8d1e3；确切路径规则未完成双端验证者不虚填导入映射。
+Koma 直接打开各栏目。`get_filters` 中的筛选项使用 `scope: "search"`，随关键词提交。
+
+ID com.olympusscanlation.koma；版本0.1.1，API0.2，language=es，safe/nsfw=false，minAppVersion1.5.5。Mihon计算核准为1596411039134168890，固定Keiyoushi提交8d597e1bdbb0d9d961d941128703eaeb4bc8d1e3；确切路径规则未完成双端验证者不虚填导入映射。
 
 ## 移植前的源码对照
 
@@ -32,4 +34,4 @@ ID com.olympusscanlation.koma；版本0.1.0，API0.2，language=es，safe/nsfw=f
 
 ## 筛选状态机兼容修正（197 / 237复验）
 
-两个榜单的supportsFilters=false，榜单只负责热门/最新。get_filters中所有项为scope=search；仅协商到source_filter_search_without_query_v1时声明useSearchForFilters=true，让宿主空词提交与带词搜索共用searchFilterValues。未协商时不声明该能力，仍可在关键词搜索使用这些搜索筛选。NovelCool的search仅按filters.order决定搜索排序，get_manga_list仅按listingId决定榜单端点，不允许默认popular筛选覆盖latest。依据为用户核实的SourceBrowsePage/BrowseViewModel状态机和jcomic/mycomic的SDK范本。验证证据dist/wave-34/filter-scope-fix；未改宿主、Comics Kingdom或其他既有源。
+两个榜单各自按原站顺序打开。题材和状态筛选随关键词提交。NovelCool的search仅按filters.order决定搜索排序，get_manga_list仅按listingId决定榜单端点，不允许默认popular筛选覆盖latest。依据为用户核实的SourceBrowsePage/BrowseViewModel状态机和jcomic/mycomic的SDK范本。验证证据dist/wave-34/filter-scope-fix；未改宿主、Comics Kingdom或其他既有源。

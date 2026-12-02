@@ -1,6 +1,10 @@
 # アニメイトタイムズ コスプレ
 
-[Animate Times 的 Cosplay 栏目](https://www.animatetimes.com/cosplay/)收录 Ultra acosta! 活动现场和ゲマコス摄影专访。公开文章含泳装等摄影服装，分级为 suggestive。
+动画资讯站的角色扮演摄影栏目，从大型漫展的群像拍到游戏角色的棚拍专访，看看服装和妆容怎样还原角色。 [原站资料](https://www.animatetimes.com/cosplay/)
+
+部分专题含泳装等造型，整体分级为 suggestive。
+
+Koma 直接打开各栏目。`get_filters` 中的筛选项使用 `scope: "search"`，随关键词提交。
 
 ## 移植前的源码对照
 

@@ -2,7 +2,7 @@
   "id": "com.birdandmoon.en.koma",
   "sourceId": "com.birdandmoon.en.koma",
   "name": "Bird and Moon",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "language": "en",
   "homepage": "https://rosemarymosco.com",
   "author": "Koma source contributors",
@@ -17,7 +17,7 @@
     "ja": "Bird and Moon",
     "ko": "Bird and Moon"
   },
-  "useSearchForFilters": true,
+  "useSearchForFilters": false,
   "assetProvenance": {
     "icon": {
       "sourceUrl": "https://rosemarymosco.com/apple-touch-icon.png",
@@ -45,11 +45,11 @@
         "ko": "Bird and Moon"
       },
       "description": {
-        "zh-Hans": "自然科普漫画家 Rosemary Mosco 的公开短篇，从鸭子的求偶表演到鸽乳，用幽默和观察解说鸟类与其他动物。",
-        "zh-Hant": "自然科普漫畫家 Rosemary Mosco 的公開短篇，從鴨子的求偶表演到鴿乳，用幽默和觀察解說鳥類與其他動物。",
-        "en": "Rosemary Mosco’s nature comics explain birds and other wildlife through humor and observation, from duck courtship displays to pigeon milk.",
-        "ja": "ローズマリー・モスコの自然科学漫画。カモの求愛行動からハトのピジョンミルクまで、鳥や野生動物のくらしをユーモアと観察で描きます。",
-        "ko": "로즈메리 모스코의 자연 과학 만화. 오리의 구애 행동에서 비둘기의 소낭유까지, 새와 야생동물의 생태를 관찰과 유머로 풀어냅니다."
+        "zh-Hans": "博物学家罗斯玛丽·莫斯科把鸭子的求偶舞、鸽子怎样用嗉囊乳喂雏鸟等怪知识，画成笑过以后还记得住的自然漫画。",
+        "zh-Hant": "博物學家蘿絲瑪莉・莫斯科把鴨子的求偶舞、鴿子如何用嗉囊乳餵雛鳥等奇妙知識，畫成笑過以後還記得住的自然漫畫。",
+        "en": "Naturalist Rosemary Mosco makes the oddities of wildlife stick, turning duck courtship and the way pigeons feed their chicks into funny, observant comics.",
+        "ja": "ナチュラリストのローズマリー・モスコが、カモの求愛ダンスやハトが雛に与えるピジョンミルクを、笑って覚えられる自然科学マンガに。",
+        "ko": "자연학자 로즈메리 모스코가 오리의 구애 춤과 비둘기가 새끼에게 먹이는 모이주머니 젖을 웃고 나서도 기억에 남는 자연 만화로 그립니다."
       }
     }
   },
@@ -303,11 +303,11 @@
         "ko": "Bird and Moon"
       },
       "source.description": {
-        "zh-Hans": "自然科普漫画家 Rosemary Mosco 的公开短篇，从鸭子的求偶表演到鸽乳，用幽默和观察解说鸟类与其他动物。",
-        "zh-Hant": "自然科普漫畫家 Rosemary Mosco 的公開短篇，從鴨子的求偶表演到鴿乳，用幽默和觀察解說鳥類與其他動物。",
-        "en": "Rosemary Mosco’s nature comics explain birds and other wildlife through humor and observation, from duck courtship displays to pigeon milk.",
-        "ja": "ローズマリー・モスコの自然科学漫画。カモの求愛行動からハトのピジョンミルクまで、鳥や野生動物のくらしをユーモアと観察で描きます。",
-        "ko": "로즈메리 모스코의 자연 과학 만화. 오리의 구애 행동에서 비둘기의 소낭유까지, 새와 야생동물의 생태를 관찰과 유머로 풀어냅니다."
+        "zh-Hans": "博物学家罗斯玛丽·莫斯科把鸭子的求偶舞、鸽子怎样用嗉囊乳喂雏鸟等怪知识，画成笑过以后还记得住的自然漫画。",
+        "zh-Hant": "博物學家蘿絲瑪莉・莫斯科把鴨子的求偶舞、鴿子如何用嗉囊乳餵雛鳥等奇妙知識，畫成笑過以後還記得住的自然漫畫。",
+        "en": "Naturalist Rosemary Mosco makes the oddities of wildlife stick, turning duck courtship and the way pigeons feed their chicks into funny, observant comics.",
+        "ja": "ナチュラリストのローズマリー・モスコが、カモの求愛ダンスやハトが雛に与えるピジョンミルクを、笑って覚えられる自然科学マンガに。",
+        "ko": "자연학자 로즈메리 모스코가 오리의 구애 춤과 비둘기가 새끼에게 먹이는 모이주머니 젖을 웃고 나서도 기억에 남는 자연 만화로 그립니다."
       }
     }
   },

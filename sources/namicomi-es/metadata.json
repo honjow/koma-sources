@@ -34,11 +34,11 @@
     "defaultLocale": "en",
     "messages": {
       "source.description": {
-        "zh-Hans": "NamiComi 的西班牙语章节分区，收录创作者发表的原创漫画，如《RE: united》的西语版。书名可能沿用原名，阅读限无需登录的公开章节。",
-        "zh-Hant": "NamiComi 的西班牙語章節分區，收錄創作者發表的原創漫畫，如《RE: united》的西語版。書名可能沿用原名，閱讀限免登入的公開章節。",
-        "en": "Creator-published comics with Spanish chapters on NamiComi, including the Spanish edition of RE: united. Titles may keep their original names; reading is limited to chapters available without signing in.",
-        "ja": "NamiComi で公開されているスペイン語版のオリジナル漫画。『RE: united』などを収録し、作品名は原題の場合があります。ログイン不要の話を読めます。",
-        "ko": "《RE: united》 스페인어판 등 창작자가 NamiComi에 공개한 오리지널 만화의 스페인어 회차를 제공합니다. 작품명은 원제일 수 있으며 로그인 없이 공개된 회차만 읽을 수 있습니다."
+        "zh-Hans": "用欧洲西班牙语读独立奇幻，从分隔天地的兄妹冒险，到原本以西语创作的神话改编漫画，能碰到不同画风的连载。",
+        "zh-Hant": "用歐洲西班牙語讀獨立奇幻，從分隔天地的兄妹冒險，到原本以西語創作的神話改編漫畫，能碰到不同畫風的連載。",
+        "en": "Discover indie fantasy in European Spanish, from siblings separated between sky and earth to Spanish-language originals reimagining mythical creatures, with a range of art styles.",
+        "ja": "欧州スペイン語で読むインディーズファンタジー。空と大地に引き裂かれたきょうだいの冒険や、神話の生き物を描くスペイン語オリジナルなど、さまざまな絵柄に出会えます。",
+        "ko": "유럽 스페인어로 읽는 인디 판타지입니다. 하늘과 땅으로 갈라진 남매의 모험, 신화 속 존재를 새롭게 그린 스페인어 창작 만화 등 여러 그림체의 연재를 만날 수 있습니다."
       },
       "listing.popular": {
         "zh-Hans": "热门漫画",
@@ -497,11 +497,11 @@
         "ko": "NamiComi"
       },
       "description": {
-        "zh-Hans": "NamiComi 的西班牙语章节分区，收录创作者发表的原创漫画，如《RE: united》的西语版。书名可能沿用原名，阅读限无需登录的公开章节。",
-        "zh-Hant": "NamiComi 的西班牙語章節分區，收錄創作者發表的原創漫畫，如《RE: united》的西語版。書名可能沿用原名，閱讀限免登入的公開章節。",
-        "en": "Creator-published comics with Spanish chapters on NamiComi, including the Spanish edition of RE: united. Titles may keep their original names; reading is limited to chapters available without signing in.",
-        "ja": "NamiComi で公開されているスペイン語版のオリジナル漫画。『RE: united』などを収録し、作品名は原題の場合があります。ログイン不要の話を読めます。",
-        "ko": "《RE: united》 스페인어판 등 창작자가 NamiComi에 공개한 오리지널 만화의 스페인어 회차를 제공합니다. 작품명은 원제일 수 있으며 로그인 없이 공개된 회차만 읽을 수 있습니다."
+        "zh-Hans": "用欧洲西班牙语读独立奇幻，从分隔天地的兄妹冒险，到原本以西语创作的神话改编漫画，能碰到不同画风的连载。",
+        "zh-Hant": "用歐洲西班牙語讀獨立奇幻，從分隔天地的兄妹冒險，到原本以西語創作的神話改編漫畫，能碰到不同畫風的連載。",
+        "en": "Discover indie fantasy in European Spanish, from siblings separated between sky and earth to Spanish-language originals reimagining mythical creatures, with a range of art styles.",
+        "ja": "欧州スペイン語で読むインディーズファンタジー。空と大地に引き裂かれたきょうだいの冒険や、神話の生き物を描くスペイン語オリジナルなど、さまざまな絵柄に出会えます。",
+        "ko": "유럽 스페인어로 읽는 인디 판타지입니다. 하늘과 땅으로 갈라진 남매의 모험, 신화 속 존재를 새롭게 그린 스페인어 창작 만화 등 여러 그림체의 연재를 만날 수 있습니다."
       },
       "author": {
         "zh-Hans": "Koma 书源贡献者",
@@ -511,5 +511,6 @@
         "ko": "Koma 소스 기여자"
       }
     }
-  }
+  },
+  "version": "0.1.1"
 }

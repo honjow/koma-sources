@@ -4,13 +4,20 @@
   "nsfw": false,
   "contentRating": "safe",
   "minAppVersion": "1.5.5",
-  "useSearchForFilters": true,
+  "useSearchForFilters": false,
   "localizedNames": {
     "zh-Hans": "Flame Comics",
     "zh-Hant": "Flame Comics",
     "en": "Flame Comics",
     "ja": "Flame Comics",
     "ko": "Flame Comics"
+  },
+  "localizedDescriptions": {
+    "zh-Hans": "紧跟热门韩漫的英文更新，末日求生、塔防闯关和主角回归后步步逆袭的长篇是这里的主力，适合一路追更。",
+    "zh-Hant": "緊跟熱門韓漫的英文更新，末日求生、塔防闖關，以及主角回歸後步步逆襲的長篇是這裡的主力，適合一路追更。",
+    "en": "Keep up with frequent English updates of popular Korean webcomics. Long series about surviving the apocalypse, clearing tower-defense stages, or going back in time to turn the tables are the main draw.",
+    "ja": "人気韓国ウェブ漫画の英訳をこまめに更新。終末のサバイバル、タワーディフェンスのステージ攻略、過去に戻った主人公が形勢を逆転する長編を追えます。",
+    "ko": "인기 한국 웹툰의 영어판이 자주 올라옵니다. 종말에서 살아남거나 타워 디펜스 스테이지를 공략하고, 과거로 돌아간 주인공이 역전을 펼치는 장편이 주를 이룹니다."
   },
   "localization": {
     "version": 1,
@@ -332,11 +339,11 @@
         "ko": "{name}: 전체 이용가 정지 이미지 {count}장."
       },
       "source.description": {
-        "zh-Hans": "Flame Comics 的英文图像漫画，收录《Omniscient Reader’s Viewpoint》等韩漫；按原站人气顺序、更新与作品题材查找，排除小说与成人标签。",
-        "zh-Hant": "Flame Comics 的英文圖像漫畫，收錄《Omniscient Reader’s Viewpoint》等韓漫；按原站人氣順序、更新與作品題材查找，排除小說與成人標籤。",
-        "en": "Flame Comics publishes English image comics including Omniscient Reader’s Viewpoint, with its own popularity order and update catalog. Prose novels and adult-tagged works are excluded.",
-        "ja": "Flame Comicsの英語漫画。『Omniscient Reader’s Viewpoint』などの韓国漫画を掲載し、サイト独自の人気順や更新一覧から探せます。小説と成人向けタグの作品は含めません。",
-        "ko": "Omniscient Reader’s Viewpoint 등의 영어 번역 만화를 제공하는 Flame Comics입니다. 원본 사이트의 인기 순서와 업데이트 목록을 이용하며, 소설과 성인 태그 작품은 제외합니다."
+        "zh-Hans": "紧跟热门韩漫的英文更新，末日求生、塔防闯关和主角回归后步步逆袭的长篇是这里的主力，适合一路追更。",
+        "zh-Hant": "緊跟熱門韓漫的英文更新，末日求生、塔防闖關，以及主角回歸後步步逆襲的長篇是這裡的主力，適合一路追更。",
+        "en": "Keep up with frequent English updates of popular Korean webcomics. Long series about surviving the apocalypse, clearing tower-defense stages, or going back in time to turn the tables are the main draw.",
+        "ja": "人気韓国ウェブ漫画の英訳をこまめに更新。終末のサバイバル、タワーディフェンスのステージ攻略、過去に戻った主人公が形勢を逆転する長編を追えます。",
+        "ko": "인기 한국 웹툰의 영어판이 자주 올라옵니다. 종말에서 살아남거나 타워 디펜스 스테이지를 공략하고, 과거로 돌아간 주인공이 역전을 펼치는 장편이 주를 이룹니다."
       },
       "error.client_error": {
         "zh-Hans": "原站返回了无法读取的响应。",
@@ -358,11 +365,11 @@
         "ko": "Flame Comics"
       },
       "description": {
-        "zh-Hans": "Flame Comics 的英文图像漫画，收录《Omniscient Reader’s Viewpoint》等韩漫；按原站人气顺序、更新与作品题材查找，排除小说与成人标签。",
-        "zh-Hant": "Flame Comics 的英文圖像漫畫，收錄《Omniscient Reader’s Viewpoint》等韓漫；按原站人氣順序、更新與作品題材查找，排除小說與成人標籤。",
-        "en": "Flame Comics publishes English image comics including Omniscient Reader’s Viewpoint, with its own popularity order and update catalog. Prose novels and adult-tagged works are excluded.",
-        "ja": "Flame Comicsの英語漫画。『Omniscient Reader’s Viewpoint』などの韓国漫画を掲載し、サイト独自の人気順や更新一覧から探せます。小説と成人向けタグの作品は含めません。",
-        "ko": "Omniscient Reader’s Viewpoint 등의 영어 번역 만화를 제공하는 Flame Comics입니다. 원본 사이트의 인기 순서와 업데이트 목록을 이용하며, 소설과 성인 태그 작품은 제외합니다."
+        "zh-Hans": "紧跟热门韩漫的英文更新，末日求生、塔防闯关和主角回归后步步逆袭的长篇是这里的主力，适合一路追更。",
+        "zh-Hant": "緊跟熱門韓漫的英文更新，末日求生、塔防闖關，以及主角回歸後步步逆襲的長篇是這裡的主力，適合一路追更。",
+        "en": "Keep up with frequent English updates of popular Korean webcomics. Long series about surviving the apocalypse, clearing tower-defense stages, or going back in time to turn the tables are the main draw.",
+        "ja": "人気韓国ウェブ漫画の英訳をこまめに更新。終末のサバイバル、タワーディフェンスのステージ攻略、過去に戻った主人公が形勢を逆転する長編を追えます。",
+        "ko": "인기 한국 웹툰의 영어판이 자주 올라옵니다. 종말에서 살아남거나 타워 디펜스 스테이지를 공략하고, 과거로 돌아간 주인공이 역전을 펼치는 장편이 주를 이룹니다."
       }
     }
   },
@@ -402,5 +409,6 @@
       },
       "samePageOrder": true
     }
-  }
+  },
+  "version": "0.1.1"
 }

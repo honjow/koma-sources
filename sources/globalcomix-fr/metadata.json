@@ -18,11 +18,11 @@
     "defaultLocale": "en",
     "messages": {
       "source.description": {
-        "zh-Hans": "GlobalComix 的法语漫画分区，汇集独立创作者作品，包括法语奇幻连载《Entwined》。仅提供原站匿名开放的免费内容。",
-        "zh-Hant": "GlobalComix 的法語漫畫分區，匯集獨立創作者作品，包括法語奇幻連載《Entwined》。僅提供原站免登入開放的免費內容。",
-        "en": "GlobalComix’s French catalogue includes independent creator comics such as the fantasy series Entwined. Reading is limited to content available free without signing in.",
-        "ja": "GlobalComix のフランス語作品を掲載。ファンタジー連載『Entwined』など、独立作家の漫画を読めます。ログイン不要の無料公開分に限ります。",
-        "ko": "판타지 연재작 《Entwined》 등 독립 창작자의 작품을 만날 수 있는 GlobalComix 프랑스어 분류입니다. 로그인 없이 무료로 공개된 콘텐츠만 읽을 수 있습니다."
+        "zh-Hans": "法语目录把独立漫画和各地创作者的法语版放在一起，可以在暗色奇幻、带寓言味的动物短篇和校园百合间换着读。",
+        "zh-Hant": "法語目錄把獨立漫畫和各地創作者的法語版放在一起，可以在黑暗奇幻、帶寓言味的動物短篇和校園百合間換著讀。",
+        "en": "French-language GlobalComix brings together indie comics and French editions from around the world, from dark fantasy and fable-like animal stories to schoolgirl romances.",
+        "ja": "フランス語版にはインディーズ漫画と各地の作家によるフランス語版が並びます。ダークファンタジーや動物寓話風の短編、学園百合を気分に合わせて選べます。",
+        "ko": "프랑스어 목록에는 인디 만화와 여러 나라 작가들의 프랑스어판이 함께 있습니다. 다크 판타지, 우화 같은 동물 단편, 학원 백합물 중에서 골라 읽을 수 있습니다."
       },
       "listing.popular": {
         "zh-Hans": "热门漫画",
@@ -189,11 +189,11 @@
         "ko": "GlobalComix"
       },
       "description": {
-        "zh-Hans": "GlobalComix 的法语漫画分区，汇集独立创作者作品，包括法语奇幻连载《Entwined》。仅提供原站匿名开放的免费内容。",
-        "zh-Hant": "GlobalComix 的法語漫畫分區，匯集獨立創作者作品，包括法語奇幻連載《Entwined》。僅提供原站免登入開放的免費內容。",
-        "en": "GlobalComix’s French catalogue includes independent creator comics such as the fantasy series Entwined. Reading is limited to content available free without signing in.",
-        "ja": "GlobalComix のフランス語作品を掲載。ファンタジー連載『Entwined』など、独立作家の漫画を読めます。ログイン不要の無料公開分に限ります。",
-        "ko": "판타지 연재작 《Entwined》 등 독립 창작자의 작품을 만날 수 있는 GlobalComix 프랑스어 분류입니다. 로그인 없이 무료로 공개된 콘텐츠만 읽을 수 있습니다."
+        "zh-Hans": "法语目录把独立漫画和各地创作者的法语版放在一起，可以在暗色奇幻、带寓言味的动物短篇和校园百合间换着读。",
+        "zh-Hant": "法語目錄把獨立漫畫和各地創作者的法語版放在一起，可以在黑暗奇幻、帶寓言味的動物短篇和校園百合間換著讀。",
+        "en": "French-language GlobalComix brings together indie comics and French editions from around the world, from dark fantasy and fable-like animal stories to schoolgirl romances.",
+        "ja": "フランス語版にはインディーズ漫画と各地の作家によるフランス語版が並びます。ダークファンタジーや動物寓話風の短編、学園百合を気分に合わせて選べます。",
+        "ko": "프랑스어 목록에는 인디 만화와 여러 나라 작가들의 프랑스어판이 함께 있습니다. 다크 판타지, 우화 같은 동물 단편, 학원 백합물 중에서 골라 읽을 수 있습니다."
       },
       "author": {
         "zh-Hans": "Koma 书源贡献者",
@@ -203,5 +203,6 @@
         "ko": "Koma 소스 기여자"
       }
     }
-  }
+  },
+  "version": "0.1.1"
 }

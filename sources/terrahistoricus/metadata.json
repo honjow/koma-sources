@@ -21,10 +21,33 @@
     "defaultLocale": "zh-Hans",
     "messages": {
       "source.description": {
-        "zh-Hans": "鹰角网络的《明日方舟》官方漫画站。既有《罗德岛源石记事》补充世界观，也有《罗德岛相簿》和《123罗德岛！？》这样的干员日常。",
-        "zh-Hant": "鷹角網路的《明日方舟》官方漫畫站。既有《羅德島源石記事》補充世界觀，也有《羅德島相簿》和《123羅德島！？》這類幹員日常。",
-        "en": "Hypergryph's official Arknights comics site. Records of Originium expands the game's world, while Rhodes Island's photo album and short comics follow the operators off duty."
+        "zh-Hans": "鹰角网络的《明日方舟》官方漫画站。既能从莱茵生命的故事深入泰拉，也能在《123罗德岛！？》里看到干员们的另一面。",
+        "zh-Hant": "鷹角網路的《明日方舟》官方漫畫站。既能從萊茵生命的故事深入泰拉，也能在《123羅德島！？》裡看到幹員們的另一面。",
+        "en": "Hypergryph’s official Arknights comics explore Terra through stories like Rhine Lab, while the short sketches of 123 Rhodes Island!? show the operators off duty.",
+        "ja": "Hypergryphの『アークナイツ』公式漫画サイト。ライン生命の物語でテラの世界を掘り下げ、『123ロドス！？』ではオペレーターたちの素顔に出会えます。",
+        "ko": "하이퍼그리프의 《명일방주》 공식 만화 사이트입니다. 라인 랩의 이야기로 테라를 깊이 들여다보고, 《123 로도스 아일랜드!?》에서 오퍼레이터의 일상도 만나 보세요."
       }
     }
-  }
+  },
+  "localizedDescriptions": {
+    "zh-Hans": "鹰角网络的《明日方舟》官方漫画站。既能从莱茵生命的故事深入泰拉，也能在《123罗德岛！？》里看到干员们的另一面。",
+    "zh-Hant": "鷹角網路的《明日方舟》官方漫畫站。既能從萊茵生命的故事深入泰拉，也能在《123羅德島！？》裡看到幹員們的另一面。",
+    "en": "Hypergryph’s official Arknights comics explore Terra through stories like Rhine Lab, while the short sketches of 123 Rhodes Island!? show the operators off duty.",
+    "ja": "Hypergryphの『アークナイツ』公式漫画サイト。ライン生命の物語でテラの世界を掘り下げ、『123ロドス！？』ではオペレーターたちの素顔に出会えます。",
+    "ko": "하이퍼그리프의 《명일방주》 공식 만화 사이트입니다. 라인 랩의 이야기로 테라를 깊이 들여다보고, 《123 로도스 아일랜드!?》에서 오퍼레이터의 일상도 만나 보세요."
+  },
+  "presentation": {
+    "version": 1,
+    "defaultLocale": "zh-Hans",
+    "texts": {
+      "description": {
+        "zh-Hans": "鹰角网络的《明日方舟》官方漫画站。既能从莱茵生命的故事深入泰拉，也能在《123罗德岛！？》里看到干员们的另一面。",
+        "zh-Hant": "鷹角網路的《明日方舟》官方漫畫站。既能從萊茵生命的故事深入泰拉，也能在《123羅德島！？》裡看到幹員們的另一面。",
+        "en": "Hypergryph’s official Arknights comics explore Terra through stories like Rhine Lab, while the short sketches of 123 Rhodes Island!? show the operators off duty.",
+        "ja": "Hypergryphの『アークナイツ』公式漫画サイト。ライン生命の物語でテラの世界を掘り下げ、『123ロドス！？』ではオペレーターたちの素顔に出会えます。",
+        "ko": "하이퍼그리프의 《명일방주》 공식 만화 사이트입니다. 라인 랩의 이야기로 테라를 깊이 들여다보고, 《123 로도스 아일랜드!?》에서 오퍼레이터의 일상도 만나 보세요."
+      }
+    }
+  },
+  "version": "0.1.12"
 }

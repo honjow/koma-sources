@@ -1,6 +1,10 @@
 # Black Owl Studio
 
-Black Owl Studio 官網公開的 Cosplay 服裝作品集。角色攝影與製作記錄保持官方順序。含奇幻、武裝和戲服造型，標記 suggestive。
+法国创作搭档玛丽和马埃尔把魔兽世界的铠甲与塞尔达里的骷髅小子做成戏服，照片和制作记录都看得见手艺。 [原站资料](https://www.blackowlstudio.com/en/portfolio-cosplays/)
+
+奇幻與戲服造型內容標記為 suggestive。
+
+Koma 直接打开各栏目。`get_filters` 中的筛选项使用 `scope: "search"`，随关键词提交。
 
 ## 移植前的源码对照
 

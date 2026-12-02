@@ -5,11 +5,11 @@ use koma_source_sdk::{build_get_request, decode_json_body_into, host};
 const SOURCE_INFO: SourceInfo = SourceInfo {
     id: "com.bilibili.fgo.zh.koma",
     name: "从漫画了解！Fate/Grand Order",
-    version: "0.1.5",
+    version: env!("CARGO_PKG_VERSION"),
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "《Fate/Grand Order》官网发布的第一系列中文四格。画家リヨ用夸张的搞笑短篇画御主、从者和召唤等游戏趣事。",
+    description: "莉优的官方四格中文版，从御主和从者的日常讲到召唤，把游戏玩法画成荒诞吐槽，连新手教程也成了笑料。",
     content_rating: "unknown",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {
@@ -606,7 +606,7 @@ fn run_get_image_request(req: &[u8]) -> u32 {
     result("get_image_request", inner(req))
 }
 fn run_get_listings(_req: &[u8]) -> u32 {
-    let b = "{\"listings\":[{\"id\":\"listing:official\",\"name\":\"官方漫画\"}]}".as_bytes();
+    let b = "{\"listings\":[{\"id\":\"listing:official\",\"name\":\"官方漫画\",\"supportsFilters\":false}]}".as_bytes();
     payload_buf()[..b.len()].copy_from_slice(b);
     write_success_payload("get_listings", b.len())
 }
@@ -614,7 +614,10 @@ fn run_get_home(_req: &[u8]) -> u32 {
     write_error("get_home", "not_implemented", "")
 }
 fn run_get_filters(_req: &[u8]) -> u32 {
-    write_error("get_filters", "not_implemented", "")
+    response_buffer().write_success(
+        "get_filters",
+        br#"{"useSearchForFilters":false,"filters":[]}"#,
+    )
 }
 fn run_get_settings(_req: &[u8]) -> u32 {
     write_error("get_settings", "not_implemented", "")

@@ -198,49 +198,46 @@ fn browse(v: &Value, search: bool) -> Result<Value> {
     Ok(list_out(out, (count == 12).then_some(p + 1)))
 }
 fn filters(r: &[u8]) -> Result<Value> {
-    search_filters(
-        r,
-        alloc::vec![
-            select(
-                r,
-                "order",
-                "filter.order",
-                &[
-                    ("views", "filter.popular"),
-                    ("latest", "filter.latest"),
-                    ("alphabet", "filter.az")
-                ],
-                "views"
-            )?,
-            select(
-                r,
-                "status",
-                "filter.status",
-                &[
-                    ("", "filter.any"),
-                    ("on-going", "filter.ongoing"),
-                    ("end", "filter.completed")
-                ],
-                ""
-            )?,
-            select(
-                r,
-                "genre",
-                "filter.genre",
-                &[
-                    ("", "filter.any"),
-                    ("action", "filter.action"),
-                    ("adventure", "filter.adventure"),
-                    ("fantasy", "filter.fantasy"),
-                    ("comedy", "filter.comedy"),
-                    ("romance", "filter.romance"),
-                    ("sci-fi", "filter.scifi"),
-                    ("shounen", "filter.shounen")
-                ],
-                ""
-            )?
-        ],
-    )
+    search_filters(alloc::vec![
+        select(
+            r,
+            "order",
+            "filter.order",
+            &[
+                ("views", "filter.popular"),
+                ("latest", "filter.latest"),
+                ("alphabet", "filter.az")
+            ],
+            "views"
+        )?,
+        select(
+            r,
+            "status",
+            "filter.status",
+            &[
+                ("", "filter.any"),
+                ("on-going", "filter.ongoing"),
+                ("end", "filter.completed")
+            ],
+            ""
+        )?,
+        select(
+            r,
+            "genre",
+            "filter.genre",
+            &[
+                ("", "filter.any"),
+                ("action", "filter.action"),
+                ("adventure", "filter.adventure"),
+                ("fantasy", "filter.fantasy"),
+                ("comedy", "filter.comedy"),
+                ("romance", "filter.romance"),
+                ("sci-fi", "filter.scifi"),
+                ("shounen", "filter.shounen")
+            ],
+            ""
+        )?
+    ])
 }
 fn work(mid: &str) -> Result<Node> {
     work_id(mid)?;

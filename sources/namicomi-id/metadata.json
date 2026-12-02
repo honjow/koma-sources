@@ -1,4 +1,5 @@
 {
+  "version": "0.1.1",
   "identity": {
     "mihon": {
       "sourceIds": [
@@ -29,16 +30,23 @@
     ]
   },
   "homepage": "https://namicomi.com/id",
+  "localizedDescriptions": {
+    "zh-Hans": "印尼语区能读到本地创作者的青春条漫，从校园日常和伙伴相处读起，也能跟着奇幻长篇慢慢走进更大的世界。",
+    "zh-Hant": "印尼語區能讀到在地創作者的青春條漫，從校園日常和朋友相處讀起，也能跟著奇幻長篇慢慢走進更大的世界。",
+    "en": "On NamiComi in Indonesian, start with local creators’ coming-of-age webtoons about school and friendships, or settle into a long fantasy series and watch its world open up.",
+    "ja": "NamiComiのインドネシア語圏では、現地の作家による学校生活や友情を描く青春ウェブトゥーンと、じっくり世界を広げていく長編ファンタジーが読めます。",
+    "ko": "NamiComi 인도네시아어권에서 현지 창작자가 그린 학교생활과 우정 이야기부터, 회차를 거듭하며 세계가 넓어지는 장편 판타지까지 만나 보세요."
+  },
   "localization": {
     "version": 1,
     "defaultLocale": "en",
     "messages": {
       "source.description": {
-        "zh-Hans": "NamiComi 印尼语分区，收录《Traceless Knight》等创作者与发行方发布的印尼语章节。仅提供原站匿名可读内容。",
-        "zh-Hant": "NamiComi 印尼語分區，收錄《Traceless Knight》等創作者與發行方發布的印尼語章節。僅提供原站免登入可讀內容。",
-        "en": "NamiComi’s Indonesian catalogue includes creator and publisher releases such as Traceless Knight. Reading is limited to chapters available without signing in.",
-        "ja": "『Traceless Knight』など、作家や出版社の作品を掲載する NamiComi のインドネシア語版。ログイン不要の公開話を読めます。",
-        "ko": "《Traceless Knight》 등 창작자와 출판사가 공개한 인도네시아어 회차를 제공하는 NamiComi 카탈로그입니다. 로그인 없이 읽을 수 있는 회차만 제공합니다."
+        "zh-Hans": "印尼语区能读到本地创作者的青春条漫，从校园日常和伙伴相处读起，也能跟着奇幻长篇慢慢走进更大的世界。",
+        "zh-Hant": "印尼語區能讀到在地創作者的青春條漫，從校園日常和朋友相處讀起，也能跟著奇幻長篇慢慢走進更大的世界。",
+        "en": "On NamiComi in Indonesian, start with local creators’ coming-of-age webtoons about school and friendships, or settle into a long fantasy series and watch its world open up.",
+        "ja": "NamiComiのインドネシア語圏では、現地の作家による学校生活や友情を描く青春ウェブトゥーンと、じっくり世界を広げていく長編ファンタジーが読めます。",
+        "ko": "NamiComi 인도네시아어권에서 현지 창작자가 그린 학교생활과 우정 이야기부터, 회차를 거듭하며 세계가 넓어지는 장편 판타지까지 만나 보세요."
       },
       "listing.popular": {
         "zh-Hans": "热门漫画",
@@ -497,11 +505,11 @@
         "ko": "NamiComi"
       },
       "description": {
-        "zh-Hans": "NamiComi 印尼语分区，收录《Traceless Knight》等创作者与发行方发布的印尼语章节。仅提供原站匿名可读内容。",
-        "zh-Hant": "NamiComi 印尼語分區，收錄《Traceless Knight》等創作者與發行方發布的印尼語章節。僅提供原站免登入可讀內容。",
-        "en": "NamiComi’s Indonesian catalogue includes creator and publisher releases such as Traceless Knight. Reading is limited to chapters available without signing in.",
-        "ja": "『Traceless Knight』など、作家や出版社の作品を掲載する NamiComi のインドネシア語版。ログイン不要の公開話を読めます。",
-        "ko": "《Traceless Knight》 등 창작자와 출판사가 공개한 인도네시아어 회차를 제공하는 NamiComi 카탈로그입니다. 로그인 없이 읽을 수 있는 회차만 제공합니다."
+        "zh-Hans": "印尼语区能读到本地创作者的青春条漫，从校园日常和伙伴相处读起，也能跟着奇幻长篇慢慢走进更大的世界。",
+        "zh-Hant": "印尼語區能讀到在地創作者的青春條漫，從校園日常和朋友相處讀起，也能跟著奇幻長篇慢慢走進更大的世界。",
+        "en": "On NamiComi in Indonesian, start with local creators’ coming-of-age webtoons about school and friendships, or settle into a long fantasy series and watch its world open up.",
+        "ja": "NamiComiのインドネシア語圏では、現地の作家による学校生活や友情を描く青春ウェブトゥーンと、じっくり世界を広げていく長編ファンタジーが読めます。",
+        "ko": "NamiComi 인도네시아어권에서 현지 창작자가 그린 학교생활과 우정 이야기부터, 회차를 거듭하며 세계가 넓어지는 장편 판타지까지 만나 보세요."
       },
       "author": {
         "zh-Hans": "Koma 书源贡献者",

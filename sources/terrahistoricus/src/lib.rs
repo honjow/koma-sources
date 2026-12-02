@@ -30,7 +30,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "鹰角网络的《明日方舟》官方漫画站。既有《罗德岛源石记事》补充世界观，也有《罗德岛相簿》和《123罗德岛！？》这样的干员日常。",
+    description: "鹰角网络的《明日方舟》官方漫画站。既能从莱茵生命的故事深入泰拉，也能在《123罗德岛！？》里看到干员们的另一面。",
     content_rating: "safe",
 };
 
@@ -888,7 +888,7 @@ fn run_get_image_request(req: &[u8]) -> u32 {
 }
 
 fn run_get_listings(_req: &[u8]) -> u32 {
-    let data = r#"{"listings":[{"id":"popular","name":"全部漫画","supportsPaging":true},{"id":"latest","name":"最新更新","supportsPaging":true}]}"#.as_bytes();
+    let data = r#"{"listings":[{"id":"popular","name":"全部漫画","supportsPaging":true,"supportsFilters":false},{"id":"latest","name":"最新更新","supportsPaging":true,"supportsFilters":false}]}"#.as_bytes();
     payload_buf()[..data.len()].copy_from_slice(data);
     write_success_payload("get_listings", data.len())
 }
@@ -957,7 +957,7 @@ fn run_get_home(_req: &[u8]) -> u32 {
 }
 
 fn run_get_filters(_req: &[u8]) -> u32 {
-    const FILTERS: &[u8] = br#"{"filters":[]}"#;
+    const FILTERS: &[u8] = br#"{"useSearchForFilters":false,"filters":[]}"#;
     let payload = payload_buf();
     payload[..FILTERS.len()].copy_from_slice(FILTERS);
     write_success_payload("get_filters", FILTERS.len())

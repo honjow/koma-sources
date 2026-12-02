@@ -1,6 +1,6 @@
 {
   "id": "com.acgnip.zh.hant.koma",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "author": "Koma source contributors",
   "name": "ACGNIP",
   "language": "zh-Hant",
@@ -9,7 +9,7 @@
   "nsfw": false,
   "minAppVersion": "1.5.5",
   "icon": "icon.png",
-  "useSearchForFilters": true,
+  "useSearchForFilters": false,
   "localization": {
     "version": 1,
     "defaultLocale": "zh-Hant",
@@ -197,11 +197,11 @@
         "ko": "ACGNIP 홍콩 만화"
       },
       "source.description": {
-        "zh-Hans": "香港漫画平台的公开连载目录，包括郑健和的《封神纪》和华小二绘制的《拳皇14》。",
-        "zh-Hant": "香港漫畫平台的公開連載目錄，包括鄭健和的《封神紀》和華小二繪製的《拳皇14》。",
-        "en": "Public Hong Kong comics including Zheng Jianhe’s Feng Shen Ji and the licensed King of Fighters XIV comic drawn by Wa Siu Yi.",
-        "ja": "鄭健和の『封神紀』や華小二が描く『ザ・キング・オブ・ファイターズ XIV』など、香港の公開連載漫画。",
-        "ko": "정젠허의 《봉신기》와 화샤오얼이 그린 《더 킹 오브 파이터즈 XIV》 등 홍콩의 공개 연재 만화입니다."
+        "zh-Hans": "香港漫画平台，从郑健和在《封神纪》里重写古代神话，到华小二用港漫的拳脚与线条画出《拳皇十四》的格斗世界。",
+        "zh-Hant": "香港漫畫平台，從鄭健和在《封神紀》裡重寫古代神話，到華小二用港漫的拳腳與線條畫出《拳皇14》的格鬥世界。",
+        "en": "Read Hong Kong comics on ACGNIP, from Cheng Kin-wo’s retelling of ancient mythology in Feng Shen Ji to Wa Siu-yee’s take on The King of Fighters XIV.",
+        "ja": "鄭健和が古代神話を描き直した『封神紀』から、華小二が香港マンガの筆致で描く『ザ・キング・オブ・ファイターズ XIV』までそろう香港のマンガサイト。",
+        "ko": "정젠허가 고대 신화를 새로 그린 《봉신기》부터 화샤오얼이 홍콩 만화의 필치로 그린 《더 킹 오브 파이터즈 XIV》까지 만나는 홍콩 만화 사이트입니다."
       },
       "source.author": {
         "zh-Hans": "Koma source contributors",

@@ -2,7 +2,7 @@
   "id": "com.saizensen.ja.koma",
   "sourceId": "com.saizensen.ja.koma",
   "name": "最前線コミックス",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "language": "ja",
   "homepage": "https://sai-zen-sen.jp",
   "nsfw": false,
@@ -27,11 +27,11 @@
         "ko": "최전선 코믹스"
       },
       "description": {
-        "zh-Hans": "星海社「最前线」漫画区提供《空之境界》《月之珊瑚》等作品的官方公开篇章；本源限定六部漫画，不收录小说、ツイ4 或站外书店内容。",
-        "zh-Hant": "星海社「最前線」漫畫區提供《空之境界》《月之珊瑚》等作品的官方公開篇章；本源限定六部漫畫，不收錄小說、ツイ4 或站外書店內容。",
-        "en": "Seikaisha’s Sai-Zen-Sen offers official manga adaptations including The Garden of Sinners and Tsuki no Sango. This edition covers six manga series and their publicly linked episodes, excluding prose fiction, Twi4 and external stores.",
-        "ja": "星海社「最前線」の『空の境界』『月の珊瑚』など、6作品の漫画と公式に公開中の話を収録。小説、ツイ4、外部書店は対象に含みません。",
-        "ko": "세이카이샤 「최전선」의 『공의 경계』, 『달의 산호』 등 만화 여섯 작품에서 공식 공개 회차를 제공합니다. 소설, 트위4와 외부 서점은 포함하지 않습니다."
+        "zh-Hans": "星海社最前线的漫画区把奈须蘑菇的《空之境界》《月之珊瑚》化成画面，也收录围绕青春与推理展开的不同篇幅故事。",
+        "zh-Hant": "星海社最前線的漫畫區把奈須蘑菇的《空之境界》《月之珊瑚》化成畫面，也收錄圍繞青春與推理展開的不同篇幅故事。",
+        "en": "Seikaisha’s Sai-Zen-Sen comics bring Kinoko Nasu’s The Garden of Sinners and Tsuki no Sango to the page, alongside coming-of-age stories and mysteries.",
+        "ja": "星海社「最前線」のコミック欄。奈須きのこ原作の『空の境界』『月の珊瑚』のコミカライズから、青春ものやミステリーまで楽しめます。",
+        "ko": "세이카이샤 ‘최전선’의 만화 코너입니다. 나스 키노코의 《공의 경계》와 《달의 산호》를 만화로 만나고 청춘물과 추리물도 읽을 수 있습니다."
       }
     }
   },
@@ -250,11 +250,11 @@
         "ko": "최전선 코믹스"
       },
       "source.description": {
-        "zh-Hans": "星海社「最前线」漫画区提供《空之境界》《月之珊瑚》等作品的官方公开篇章；本源限定六部漫画，不收录小说、ツイ4 或站外书店内容。",
-        "zh-Hant": "星海社「最前線」漫畫區提供《空之境界》《月之珊瑚》等作品的官方公開篇章；本源限定六部漫畫，不收錄小說、ツイ4 或站外書店內容。",
-        "en": "Seikaisha’s Sai-Zen-Sen offers official manga adaptations including The Garden of Sinners and Tsuki no Sango. This edition covers six manga series and their publicly linked episodes, excluding prose fiction, Twi4 and external stores.",
-        "ja": "星海社「最前線」の『空の境界』『月の珊瑚』など、6作品の漫画と公式に公開中の話を収録。小説、ツイ4、外部書店は対象に含みません。",
-        "ko": "세이카이샤 「최전선」의 『공의 경계』, 『달의 산호』 등 만화 여섯 작품에서 공식 공개 회차를 제공합니다. 소설, 트위4와 외부 서점은 포함하지 않습니다."
+        "zh-Hans": "星海社最前线的漫画区把奈须蘑菇的《空之境界》《月之珊瑚》化成画面，也收录围绕青春与推理展开的不同篇幅故事。",
+        "zh-Hant": "星海社最前線的漫畫區把奈須蘑菇的《空之境界》《月之珊瑚》化成畫面，也收錄圍繞青春與推理展開的不同篇幅故事。",
+        "en": "Seikaisha’s Sai-Zen-Sen comics bring Kinoko Nasu’s The Garden of Sinners and Tsuki no Sango to the page, alongside coming-of-age stories and mysteries.",
+        "ja": "星海社「最前線」のコミック欄。奈須きのこ原作の『空の境界』『月の珊瑚』のコミカライズから、青春ものやミステリーまで楽しめます。",
+        "ko": "세이카이샤 ‘최전선’의 만화 코너입니다. 나스 키노코의 《공의 경계》와 《달의 산호》를 만화로 만나고 청춘물과 추리물도 읽을 수 있습니다."
       },
       "sort.site": {
         "zh-Hans": "官网顺序",
@@ -275,7 +275,7 @@
       "periodMs": 500
     }
   ],
-  "useSearchForFilters": true,
+  "useSearchForFilters": false,
   "assetProvenance": {
     "icon": {
       "sourceUrl": "https://sai-zen-sen.jp/webclip.png",

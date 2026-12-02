@@ -132,11 +132,11 @@
         "ko": "이치진 플러스"
       },
       "source.description": {
-        "zh-Hans": "一迅社官方漫画站，汇集 Comic REX、comic HOWL、comic POOL、Comic 百合姬等编辑部作品，按厂牌和题材分类。阅读范围以原站公开话为准。",
-        "zh-Hant": "一迅社官方漫畫站，匯集 Comic REX、comic HOWL、comic POOL、Comic 百合姬等編輯部作品，依品牌與題材分類。閱讀範圍以原站公開話為準。",
-        "en": "Ichijinsha’s official manga site brings together Comic REX, comic HOWL, comic POOL, Comic Yuri Hime and other imprints, with collections by imprint and genre. Reading is limited to publicly available chapters.",
-        "ja": "一迅社の公式Webマンガサイト。Comic REX、comic HOWL、comic POOL、コミック百合姫などの作品を編集部・ジャンル別に掲載しています。原サイトで無料公開中の話を読めます。",
-        "ko": "Comic REX, comic HOWL, comic POOL, 코믹 유리히메 등 여러 편집부의 작품을 모은 이치진샤 공식 만화 사이트입니다. 편집부와 장르별로 작품을 찾고 사이트에서 무료로 공개한 회차를 읽을 수 있습니다."
+        "zh-Hans": "一迅社旗下多家漫画编辑部齐聚一站，有百合姬的女孩恋爱、REX 的冒险连载、HOWL 的怪谈和 POOL 的日常恋爱喜剧。",
+        "zh-Hant": "一迅社旗下多家漫畫編輯部齊聚一站，有百合姬的女孩戀愛、REX 的冒險連載、HOWL 的怪談和 POOL 的日常戀愛喜劇。",
+        "en": "Ichijinsha brings its imprints together on Ichijin Plus, from Comic Yuri Hime’s girls’ love and Comic REX’s adventures to comic HOWL’s horror and comic POOL’s everyday rom-coms.",
+        "ja": "一迅社のレーベルを一か所で。コミック百合姫の恋、Comic REXの冒険、comic HOWLの怪談、comic POOLの日常ラブコメが楽しめます。",
+        "ko": "이치진샤의 여러 레이블을 한곳에서 만납니다. 코믹 유리히메의 백합물부터 코믹 REX의 모험, 코믹 HOWL의 괴담, 코믹 POOL의 일상 로맨틱 코미디까지 읽을 수 있습니다."
       },
       "collection.all": {
         "zh-Hans": "全部作品",
@@ -394,5 +394,6 @@
     "en": "Ichijin Plus",
     "ja": "一迅プラス",
     "ko": "이치진 플러스"
-  }
+  },
+  "version": "0.1.1"
 }

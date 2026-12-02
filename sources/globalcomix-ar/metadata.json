@@ -18,11 +18,11 @@
     "defaultLocale": "en",
     "messages": {
       "source.description": {
-        "zh-Hans": "GlobalComix 阿拉伯语漫画分区，收录《⁨خطوة واحدة نحوي⁩》等创作者作品的阿语版本。仅提供原站无需登录即可阅读的免费章节。",
-        "zh-Hant": "GlobalComix 阿拉伯語漫畫分區，收錄《⁨خطوة واحدة نحوي⁩》等創作者作品的阿語版本。僅提供原站免登入即可閱讀的免費章節。",
-        "en": "GlobalComix’s Arabic catalogue includes creator releases such as ⁨خطوة واحدة نحوي⁩. Reading is limited to chapters available free without signing in.",
-        "ja": "『⁨خطوة واحدة نحوي⁩』などのアラビア語版を掲載する GlobalComix のカタログ。ログイン不要の無料公開話を読めます。",
-        "ko": "《⁨خطوة واحدة نحوي⁩》 등 창작자 작품의 아랍어판을 제공하는 GlobalComix 카탈로그입니다. 로그인 없이 무료로 공개된 회차만 읽을 수 있습니다."
+        "zh-Hans": "在阿拉伯语独立漫画里读重逢悬疑、叙利亚山村的诅咒传说，也能看见海外奇幻故事换上阿语对白后的模样。",
+        "zh-Hant": "在阿拉伯語獨立漫畫裡讀重逢懸疑、敘利亞山村的詛咒傳說，也能看見海外奇幻故事換上阿語對白後的模樣。",
+        "en": "GlobalComix in Arabic brings together indie mysteries about long-awaited reunions, tales of cursed Syrian mountain villages and Arabic editions of fantasy comics from abroad.",
+        "ja": "アラビア語のインディーズ漫画には、再会をめぐるサスペンスやシリアの山村に伝わる呪いの物語が並びます。海外ファンタジーのアラビア語版も読めます。",
+        "ko": "아랍어 인디 만화에서 오래 기다려 온 재회의 미스터리와 시리아 산골의 저주 전설을 만나 보세요. 해외 판타지의 아랍어판도 함께 볼 수 있습니다."
       },
       "listing.popular": {
         "zh-Hans": "热门漫画",
@@ -190,11 +190,11 @@
         "ko": "GlobalComix"
       },
       "description": {
-        "zh-Hans": "GlobalComix 阿拉伯语漫画分区，收录《⁨خطوة واحدة نحوي⁩》等创作者作品的阿语版本。仅提供原站无需登录即可阅读的免费章节。",
-        "zh-Hant": "GlobalComix 阿拉伯語漫畫分區，收錄《⁨خطوة واحدة نحوي⁩》等創作者作品的阿語版本。僅提供原站免登入即可閱讀的免費章節。",
-        "en": "GlobalComix’s Arabic catalogue includes creator releases such as ⁨خطوة واحدة نحوي⁩. Reading is limited to chapters available free without signing in.",
-        "ja": "『⁨خطوة واحدة نحوي⁩』などのアラビア語版を掲載する GlobalComix のカタログ。ログイン不要の無料公開話を読めます。",
-        "ko": "《⁨خطوة واحدة نحوي⁩》 등 창작자 작품의 아랍어판을 제공하는 GlobalComix 카탈로그입니다. 로그인 없이 무료로 공개된 회차만 읽을 수 있습니다."
+        "zh-Hans": "在阿拉伯语独立漫画里读重逢悬疑、叙利亚山村的诅咒传说，也能看见海外奇幻故事换上阿语对白后的模样。",
+        "zh-Hant": "在阿拉伯語獨立漫畫裡讀重逢懸疑、敘利亞山村的詛咒傳說，也能看見海外奇幻故事換上阿語對白後的模樣。",
+        "en": "GlobalComix in Arabic brings together indie mysteries about long-awaited reunions, tales of cursed Syrian mountain villages and Arabic editions of fantasy comics from abroad.",
+        "ja": "アラビア語のインディーズ漫画には、再会をめぐるサスペンスやシリアの山村に伝わる呪いの物語が並びます。海外ファンタジーのアラビア語版も読めます。",
+        "ko": "아랍어 인디 만화에서 오래 기다려 온 재회의 미스터리와 시리아 산골의 저주 전설을 만나 보세요. 해외 판타지의 아랍어판도 함께 볼 수 있습니다."
       },
       "author": {
         "zh-Hans": "Koma 书源贡献者",
@@ -207,5 +207,6 @@
   },
   "id": "com.globalcomix.ar.koma",
   "nsfw": true,
-  "contentRating": "nsfw"
+  "contentRating": "nsfw",
+  "version": "0.1.1"
 }

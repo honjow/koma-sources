@@ -1,6 +1,8 @@
 # Flame Comics
 
-英语图像漫画目录，代表作《Omniscient Reader’s Viewpoint》。排除纯小说和成人题材标记，不把站内公告当作漫画章节。
+紧跟热门韩漫的英文更新，末日求生、塔防闯关和主角回归后步步逆袭的长篇是这里的主力，适合一路追更。
+
+文案核对依据为站点的公开页面，取样 [原站](https://flamecomics.xyz/)。
 
 ## 移植前的源码对照
 
@@ -27,6 +29,6 @@
 
 `koma_source_exports!` → 本源 `runtime.rs` → `protocol.rs`；SDK 接管本地化 `info`、分组章节、HTTP 与 HTML。`port_support.rs` 是仓内已验证公共协议工具的本源副本，未更改既有共享模块或已上线书源。所有网络判断仅使用 HTTP 状态与正文，不读取响应头。生产最低版本为 1.5.5。
 
-热门/目录与最新栏目均禁用浏览筛选；搜索负责关键词与筛选的交集。`get_filters` 根据 `source_filter_search_without_query_v1` 协商无关键词提交，筛选项作用域为 `search`，元数据同时声明 `useSearchForFilters`。五语名称、简介、栏目、筛选、章节与错误使用同一元数据目录，零参数 `SOURCE_INFO` 为英文基准。
+热门/目录与最新栏目均禁用浏览筛选；搜索负责关键词与筛选的交集。`get_filters` 返回 `useSearchForFilters: false`，筛选项作用域为 `search`。五语名称、简介、栏目、筛选、章节与错误使用同一元数据目录，零参数 `SOURCE_INFO` 为英文基准。
 
 官方图标保持原生尺寸和官方配色，不从低清 favicon 放大，不删除品牌中的白色。见 [ASSET_SOURCES.md](ASSET_SOURCES.md)。真实最终包 WASM 联调、图片及素材复审记录位于 `dist/wave-35/verification.json` 和仓库根 `wave35_sol_report.md`；设备验收另行进行。

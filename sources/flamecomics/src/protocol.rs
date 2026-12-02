@@ -135,38 +135,35 @@ fn browse(v: &Value, search: bool) -> Result<Value> {
     ))
 }
 fn filters(r: &[u8]) -> Result<Value> {
-    search_filters(
-        r,
-        alloc::vec![
-            select(
-                r,
-                "status",
-                "filter.status",
-                &[
-                    ("", "filter.any"),
-                    ("ongoing", "filter.ongoing"),
-                    ("completed", "filter.completed"),
-                    ("hiatus", "filter.hiatus"),
-                    ("dropped", "filter.cancelled")
-                ],
-                ""
-            )?,
-            select(
-                r,
-                "genre",
-                "filter.genre",
-                &[
-                    ("", "filter.any"),
-                    ("Action", "filter.action"),
-                    ("Fantasy", "filter.fantasy"),
-                    ("Adventure", "filter.adventure"),
-                    ("Comedy", "filter.comedy"),
-                    ("Romance", "filter.romance")
-                ],
-                ""
-            )?
-        ],
-    )
+    search_filters(alloc::vec![
+        select(
+            r,
+            "status",
+            "filter.status",
+            &[
+                ("", "filter.any"),
+                ("ongoing", "filter.ongoing"),
+                ("completed", "filter.completed"),
+                ("hiatus", "filter.hiatus"),
+                ("dropped", "filter.cancelled")
+            ],
+            ""
+        )?,
+        select(
+            r,
+            "genre",
+            "filter.genre",
+            &[
+                ("", "filter.any"),
+                ("Action", "filter.action"),
+                ("Fantasy", "filter.fantasy"),
+                ("Adventure", "filter.adventure"),
+                ("Comedy", "filter.comedy"),
+                ("Romance", "filter.romance")
+            ],
+            ""
+        )?
+    ])
 }
 fn work(mid: &str) -> Result<Value> {
     number(mid)?;

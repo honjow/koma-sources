@@ -11,11 +11,11 @@ const BASE: &[u8] = b"https://comic.bh3.com";
 const SOURCE_INFO: SourceInfo = SourceInfo {
     id: "com.bh3.koma",
     name: "崩坏3 IP站",
-    version: "0.1.6",
+    version: env!("CARGO_PKG_VERSION"),
     api_version: "0.2",
     language: "zh",
     author: "Koma source contributors",
-    description: "《崩坏3》IP站的官方漫画，按独立故事篇章收录。",
+    description: "《崩坏3》官方漫画从《第二次崩坏》讲到女武神的餐桌，既补上游戏里的往事，也画出她们并肩作战之外的日常。",
     content_rating: "safe",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {
@@ -925,7 +925,7 @@ fn run_get_image_request(r: &[u8]) -> u32 {
 }
 fn run_get_listings(_: &[u8]) -> u32 {
     let data =
-        "{\"listings\":[{\"id\":\"popular\",\"name\":\"漫画目录\",\"supportsPaging\":false}]}"
+        "{\"listings\":[{\"id\":\"popular\",\"name\":\"漫画目录\",\"supportsPaging\":false,\"supportsFilters\":false}]}"
             .as_bytes();
     payload_buf()[..data.len()].copy_from_slice(data);
     write_success_payload("get_listings", data.len())
@@ -937,7 +937,10 @@ fn run_get_home(_: &[u8]) -> u32 {
     write_error("get_home", "unsupported", "home unsupported")
 }
 fn run_get_filters(_: &[u8]) -> u32 {
-    write_error("get_filters", "unsupported", "filters unsupported")
+    response_buffer().write_success(
+        "get_filters",
+        br#"{"useSearchForFilters":false,"filters":[]}"#,
+    )
 }
 fn run_get_settings(_: &[u8]) -> u32 {
     write_error("get_settings", "unsupported", "settings unsupported")

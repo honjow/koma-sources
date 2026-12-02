@@ -27,9 +27,32 @@
     "defaultLocale": "zh-Hans",
     "messages": {
       "source.description": {
-        "zh-Hans": "無限動漫（8comic）的连载漫画栏目。本源只收录漫画，动画内容不在范围内。",
-        "zh-Hant": "無限動漫（8comic）的連載漫畫欄目。本源只收錄漫畫，動畫內容不在範圍內。",
-        "en": "Serial comics from ComicABC (8comic). This source covers the manga catalogue, not the site’s animation content."
+        "zh-Hans": "无限动漫的繁中漫画里，香港武侠和格斗连环画与日本连载并排。想重温旧作，可以从另设的经典怀旧书目翻起。",
+        "zh-Hant": "無限動漫的繁中漫畫裡，香港武俠和格鬥連環畫與日本連載並排。想重溫舊作，可以從另設的經典懷舊書目翻起。",
+        "en": "Hong Kong martial-arts and fighting comics sit alongside Japanese serials in 8comic’s Traditional Chinese library. A dedicated classics collection makes older favorites easier to revisit.",
+        "ja": "繁体字中国語の無限動漫では、香港の武侠・格闘漫画と日本の連載漫画が並びます。懐かしい作品を読み返すなら、名作を集めたコーナーから。",
+        "ko": "번체 중국어로 된 홍콩 무협·격투 만화와 일본 연재작을 함께 만날 수 있습니다. 추억의 명작 코너에서 오래된 작품을 다시 찾아보기 좋습니다."
+      }
+    }
+  },
+  "version": "0.1.19",
+  "localizedDescriptions": {
+    "zh-Hans": "无限动漫的繁中漫画里，香港武侠和格斗连环画与日本连载并排。想重温旧作，可以从另设的经典怀旧书目翻起。",
+    "zh-Hant": "無限動漫的繁中漫畫裡，香港武俠和格鬥連環畫與日本連載並排。想重溫舊作，可以從另設的經典懷舊書目翻起。",
+    "en": "Hong Kong martial-arts and fighting comics sit alongside Japanese serials in 8comic’s Traditional Chinese library. A dedicated classics collection makes older favorites easier to revisit.",
+    "ja": "繁体字中国語の無限動漫では、香港の武侠・格闘漫画と日本の連載漫画が並びます。懐かしい作品を読み返すなら、名作を集めたコーナーから。",
+    "ko": "번체 중국어로 된 홍콩 무협·격투 만화와 일본 연재작을 함께 만날 수 있습니다. 추억의 명작 코너에서 오래된 작품을 다시 찾아보기 좋습니다."
+  },
+  "presentation": {
+    "version": 1,
+    "defaultLocale": "zh-Hans",
+    "texts": {
+      "description": {
+        "zh-Hans": "无限动漫的繁中漫画里，香港武侠和格斗连环画与日本连载并排。想重温旧作，可以从另设的经典怀旧书目翻起。",
+        "zh-Hant": "無限動漫的繁中漫畫裡，香港武俠和格鬥連環畫與日本連載並排。想重溫舊作，可以從另設的經典懷舊書目翻起。",
+        "en": "Hong Kong martial-arts and fighting comics sit alongside Japanese serials in 8comic’s Traditional Chinese library. A dedicated classics collection makes older favorites easier to revisit.",
+        "ja": "繁体字中国語の無限動漫では、香港の武侠・格闘漫画と日本の連載漫画が並びます。懐かしい作品を読み返すなら、名作を集めたコーナーから。",
+        "ko": "번체 중국어로 된 홍콩 무협·격투 만화와 일본 연재작을 함께 만날 수 있습니다. 추억의 명작 코너에서 오래된 작품을 다시 찾아보기 좋습니다."
       }
     }
   }

@@ -135,9 +135,32 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "包子漫画的繁中书库里能找到《大奉打更人》《一人之下》《开局一座山》等国漫长篇，也收录日韩漫画。",
-        "zh-Hant": "包子漫畫的繁中書庫裡能找到《大奉打更人》《一人之下》《開局一座山》等中國長篇漫畫，也收錄日韓漫畫。",
-        "en": "Baozi's Traditional Chinese library includes long-running Chinese series such as Dafeng Nightwatcher and The Outcast, alongside Japanese manga and Korean webcomics."
+        "zh-Hans": "包子漫画的繁中书库以数百话的国漫长篇见长，也能追按季连载的韩漫条漫，或换一本日漫单行本慢慢看。",
+        "zh-Hant": "包子漫畫的繁中書庫以數百話的中國長篇漫畫見長，也能追按季連載的韓漫條漫，或換一本日漫單行本慢慢看。",
+        "en": "Baozi’s Traditional Chinese library pairs Chinese series that run for hundreds of chapters with seasonal Korean webtoons and collected Japanese manga volumes.",
+        "ja": "繁体字中国語の包子漫画。数百話にわたる中国漫画を中心に、シーズン制の韓国ウェブトゥーンや日本漫画の単行本も楽しめます。",
+        "ko": "번체 중국어로 수백 화에 이르는 중국 장편 만화를 읽을 수 있습니다. 시즌제로 연재되는 한국 웹툰과 일본 만화 단행본도 함께 만날 수 있습니다."
+      }
+    }
+  },
+  "version": "0.1.38",
+  "localizedDescriptions": {
+    "zh-Hans": "包子漫画的繁中书库以数百话的国漫长篇见长，也能追按季连载的韩漫条漫，或换一本日漫单行本慢慢看。",
+    "zh-Hant": "包子漫畫的繁中書庫以數百話的中國長篇漫畫見長，也能追按季連載的韓漫條漫，或換一本日漫單行本慢慢看。",
+    "en": "Baozi’s Traditional Chinese library pairs Chinese series that run for hundreds of chapters with seasonal Korean webtoons and collected Japanese manga volumes.",
+    "ja": "繁体字中国語の包子漫画。数百話にわたる中国漫画を中心に、シーズン制の韓国ウェブトゥーンや日本漫画の単行本も楽しめます。",
+    "ko": "번체 중국어로 수백 화에 이르는 중국 장편 만화를 읽을 수 있습니다. 시즌제로 연재되는 한국 웹툰과 일본 만화 단행본도 함께 만날 수 있습니다."
+  },
+  "presentation": {
+    "version": 1,
+    "defaultLocale": "zh-Hant",
+    "texts": {
+      "description": {
+        "zh-Hans": "包子漫画的繁中书库以数百话的国漫长篇见长，也能追按季连载的韩漫条漫，或换一本日漫单行本慢慢看。",
+        "zh-Hant": "包子漫畫的繁中書庫以數百話的中國長篇漫畫見長，也能追按季連載的韓漫條漫，或換一本日漫單行本慢慢看。",
+        "en": "Baozi’s Traditional Chinese library pairs Chinese series that run for hundreds of chapters with seasonal Korean webtoons and collected Japanese manga volumes.",
+        "ja": "繁体字中国語の包子漫画。数百話にわたる中国漫画を中心に、シーズン制の韓国ウェブトゥーンや日本漫画の単行本も楽しめます。",
+        "ko": "번체 중국어로 수백 화에 이르는 중국 장편 만화를 읽을 수 있습니다. 시즌제로 연재되는 한국 웹툰과 일본 만화 단행본도 함께 만날 수 있습니다."
       }
     }
   }

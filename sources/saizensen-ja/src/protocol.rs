@@ -20,11 +20,9 @@ fn listings(r: &[u8]) -> Result<Value> {
     )
 }
 fn filters(r: &[u8]) -> Result<Value> {
-    let mut v = json!({"filters":[{"id":"sort","type":"select","name":label(r,"filter.sort")?,"scope":"search","default":"site","options":[{"value":"site","label":label(r,"sort.site")?},{"value":"title","label":label(r,"sort.title")?},{"value":"author","label":label(r,"sort.author")?}]}]});
-    if koma_source_sdk::source_protocol::feature(r, b"source_filter_search_without_query_v1") {
-        v["useSearchForFilters"] = json!(true)
-    };
-    Ok(v)
+    Ok(
+        json!({"useSearchForFilters":false,"filters":[{"id":"sort","type":"select","name":label(r,"filter.sort")?,"scope":"search","default":"site","options":[{"value":"site","label":label(r,"sort.site")?},{"value":"title","label":label(r,"sort.title")?},{"value":"author","label":label(r,"sort.author")?}]}]}),
+    )
 }
 fn catalogue() -> Result<Vec<Value>> {
     let d = document(&format!("{BASE}/comics/"))?;

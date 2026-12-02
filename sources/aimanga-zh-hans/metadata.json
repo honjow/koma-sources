@@ -4,12 +4,12 @@
   "homepage": "https://a-i-manga.com/zh/comics",
   "language": "zh-Hans",
   "author": "Koma source contributors",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "nsfw": false,
   "contentRating": "suggestive",
   "minAppVersion": "1.5.5",
   "icon": "icon.png",
-  "useSearchForFilters": true,
+  "useSearchForFilters": false,
   "requestLimits": [
     {
       "group": "aimanga-zh-hans-public",
@@ -166,11 +166,11 @@
         "ko": "공개 접근이 허용되지 않은 콘텐츠입니다."
       },
       "source.description": {
-        "zh-Hans": "AI MANGA 的简体中文公开目录，收录《百年之局》等原创投稿和有简中译图的漫画。",
-        "zh-Hant": "AI MANGA 的簡體中文公開目錄，收錄《百年之局》等原創投稿和有簡中譯圖的漫畫。",
-        "en": "AI MANGA’s public Simplified Chinese catalogue includes original submissions such as 百年之局 and comics with Chinese page translations.",
-        "ja": "AI MANGA の簡体字中国語公開カタログ。「百年之局」などの投稿作品や中国語訳の漫画を掲載。",
-        "ko": "AI MANGA의 중국어 간체 공개 목록입니다. 「百年之局」 등 창작 작품과 중국어 번역 만화를 제공합니다."
+        "zh-Hans": "AI MANGA 汇集创作者用生成式人工智能参与制作的原创漫画，既能读到连载故事，也能看到海外作者的简体中文译作。",
+        "zh-Hant": "AI MANGA 匯集創作者以生成式人工智慧參與製作的原創漫畫，既能讀到連載故事，也能看到海外作者的簡體中文譯作。",
+        "en": "AI MANGA showcases original comics made with the help of generative AI, including ongoing series and Simplified Chinese translations of work by overseas creators.",
+        "ja": "生成AIを制作に取り入れたオリジナル漫画の投稿サイト。連載作品に加え、海外作家の作品も簡体字中国語訳で楽しめます。",
+        "ko": "생성형 AI를 제작에 활용한 창작 만화가 모이는 곳입니다. 연재작과 함께 해외 작가의 작품을 중국어 간체 번역으로 읽을 수 있습니다."
       },
       "source.name": {
         "zh-Hans": "AI MANGA",
@@ -222,5 +222,25 @@
     "en": "AI MANGA",
     "ja": "AI MANGA",
     "ko": "AI MANGA"
+  },
+  "localizedDescriptions": {
+    "zh-Hans": "AI MANGA 汇集创作者用生成式人工智能参与制作的原创漫画，既能读到连载故事，也能看到海外作者的简体中文译作。",
+    "zh-Hant": "AI MANGA 匯集創作者以生成式人工智慧參與製作的原創漫畫，既能讀到連載故事，也能看到海外作者的簡體中文譯作。",
+    "en": "AI MANGA showcases original comics made with the help of generative AI, including ongoing series and Simplified Chinese translations of work by overseas creators.",
+    "ja": "生成AIを制作に取り入れたオリジナル漫画の投稿サイト。連載作品に加え、海外作家の作品も簡体字中国語訳で楽しめます。",
+    "ko": "생성형 AI를 제작에 활용한 창작 만화가 모이는 곳입니다. 연재작과 함께 해외 작가의 작품을 중국어 간체 번역으로 읽을 수 있습니다."
+  },
+  "presentation": {
+    "version": 1,
+    "defaultLocale": "en",
+    "texts": {
+      "description": {
+        "zh-Hans": "AI MANGA 汇集创作者用生成式人工智能参与制作的原创漫画，既能读到连载故事，也能看到海外作者的简体中文译作。",
+        "zh-Hant": "AI MANGA 匯集創作者以生成式人工智慧參與製作的原創漫畫，既能讀到連載故事，也能看到海外作者的簡體中文譯作。",
+        "en": "AI MANGA showcases original comics made with the help of generative AI, including ongoing series and Simplified Chinese translations of work by overseas creators.",
+        "ja": "生成AIを制作に取り入れたオリジナル漫画の投稿サイト。連載作品に加え、海外作家の作品も簡体字中国語訳で楽しめます。",
+        "ko": "생성형 AI를 제작에 활용한 창작 만화가 모이는 곳입니다. 연재작과 함께 해외 작가의 작품을 중국어 간체 번역으로 읽을 수 있습니다."
+      }
+    }
   }
 }

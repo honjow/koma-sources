@@ -32,7 +32,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "拷贝漫画的繁体中文漫画书库，保留各作品原站分组的分话目录，可切换简体显示书目文字。",
+    description: "拷貝漫畫的繁中書庫裡，日系輕小說改編和中國長篇漫畫都不少。作品若有連載、單行本和番外，可以順著各自的篇目讀。",
     content_rating: "unknown",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {
@@ -43,7 +43,7 @@ const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {
     listings: true,
     manga_list: true,
     home: false,
-    filters: true,
+    filters: false,
     settings: true,
     image_request: true,
     credentials: false,

@@ -5,9 +5,32 @@
     "defaultLocale": "zh-Hans",
     "messages": {
       "source.description": {
-        "zh-Hans": "魔法纪录 bilibili 服官网发布的中文漫画第一季，共 46 话，公开浏览无需登录。",
-        "zh-Hant": "魔法紀錄 bilibili 服官網發布的中文漫畫第一季，共 46 話，公開瀏覽無需登入。",
-        "en": "Season 1 Chinese comics of Magia Record from the official bilibili game site; 46 strips, public browsing."
+        "zh-Hans": "《魔法纪录》官漫《魔法报告》第一季中文版，由漫画家帕帕用圆滚滚的魔法少女和夸张表情，把召唤和战斗变成日常笑话。",
+        "zh-Hant": "《魔法紀錄》官漫《魔法報告》第一季中文版，由漫畫家帕帕用圓滾滾的魔法少女和誇張表情，把召喚和戰鬥變成日常笑話。",
+        "en": "The first season of Magia Record’s official gag comic Magia Report in Chinese. PAPA’s round little magical girls and exaggerated faces turn summoning and battles into everyday comedy.",
+        "ja": "『マギアレコード』公式漫画『マギア☆レポート』第1部の中国語版。PAPAが丸っこい魔法少女と大げさな表情で、召喚やバトルを日常ギャグにします。",
+        "ko": "《마기아 레코드》 공식 만화 《마기아 리포트》 시즌 1 중국어판입니다. PAPA가 그린 동글동글한 마법소녀와 과장된 표정이 소환과 전투를 일상의 개그로 바꿉니다."
+      }
+    }
+  },
+  "version": "0.1.4",
+  "localizedDescriptions": {
+    "zh-Hans": "《魔法纪录》官漫《魔法报告》第一季中文版，由漫画家帕帕用圆滚滚的魔法少女和夸张表情，把召唤和战斗变成日常笑话。",
+    "zh-Hant": "《魔法紀錄》官漫《魔法報告》第一季中文版，由漫畫家帕帕用圓滾滾的魔法少女和誇張表情，把召喚和戰鬥變成日常笑話。",
+    "en": "The first season of Magia Record’s official gag comic Magia Report in Chinese. PAPA’s round little magical girls and exaggerated faces turn summoning and battles into everyday comedy.",
+    "ja": "『マギアレコード』公式漫画『マギア☆レポート』第1部の中国語版。PAPAが丸っこい魔法少女と大げさな表情で、召喚やバトルを日常ギャグにします。",
+    "ko": "《마기아 레코드》 공식 만화 《마기아 리포트》 시즌 1 중국어판입니다. PAPA가 그린 동글동글한 마법소녀와 과장된 표정이 소환과 전투를 일상의 개그로 바꿉니다."
+  },
+  "presentation": {
+    "version": 1,
+    "defaultLocale": "zh-Hans",
+    "texts": {
+      "description": {
+        "zh-Hans": "《魔法纪录》官漫《魔法报告》第一季中文版，由漫画家帕帕用圆滚滚的魔法少女和夸张表情，把召唤和战斗变成日常笑话。",
+        "zh-Hant": "《魔法紀錄》官漫《魔法報告》第一季中文版，由漫畫家帕帕用圓滾滾的魔法少女和誇張表情，把召喚和戰鬥變成日常笑話。",
+        "en": "The first season of Magia Record’s official gag comic Magia Report in Chinese. PAPA’s round little magical girls and exaggerated faces turn summoning and battles into everyday comedy.",
+        "ja": "『マギアレコード』公式漫画『マギア☆レポート』第1部の中国語版。PAPAが丸っこい魔法少女と大げさな表情で、召喚やバトルを日常ギャグにします。",
+        "ko": "《마기아 레코드》 공식 만화 《마기아 리포트》 시즌 1 중국어판입니다. PAPA가 그린 동글동글한 마법소녀와 과장된 표정이 소환과 전투를 일상의 개그로 바꿉니다."
       }
     }
   }

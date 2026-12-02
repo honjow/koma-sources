@@ -16,7 +16,16 @@ const BASE: &[u8] = b"https://ac.qq.com";
 const MOBILE: &[u8] = b"https://m.ac.qq.com";
 const UA:&[u8]=b"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36";
 const MOBILE_UA:&[u8]=b"Mozilla/5.0 (Linux; Android 14; Pixel 8) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Mobile Safari/537.36";
-const SOURCE_INFO:SourceInfo=SourceInfo{id:"com.tencentcomics.koma",name:"腾讯动漫",version:env!("CARGO_PKG_VERSION"),api_version:"0.2",language:"zh",author:"Koma",description:"腾讯动漫的在线漫画，包含国漫连载。本源仅提供原站明确标为免费的章节。",content_rating:"safe"};
+const SOURCE_INFO: SourceInfo = SourceInfo {
+    id: "com.tencentcomics.koma",
+    name: "腾讯动漫",
+    version: env!("CARGO_PKG_VERSION"),
+    api_version: "0.2",
+    language: "zh",
+    author: "Koma",
+    description: "腾讯动漫以原创国漫连载见长，从《一人之下》的民间异人江湖到《狐妖小红娘》的前世情缘，也能找到引进的日本漫画。",
+    content_rating: "safe",
+};
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {
     search: true,
     manga_detail: true,
@@ -812,7 +821,7 @@ fn run_get_image_request(r: &[u8]) -> u32 {
     write_success_payload("get_image_request", n)
 }
 fn run_get_listings(_: &[u8]) -> u32 {
-    let b = r#"{"listings":[{"id":"popular","name":"热门","kind":"popular"},{"id":"latest","name":"最新","kind":"latest"}]}"#
+    let b = r#"{"listings":[{"id":"popular","name":"热门","kind":"popular","supportsFilters":false},{"id":"latest","name":"最新","kind":"latest","supportsFilters":false}]}"#
         .as_bytes();
     payload_buf()[..b.len()].copy_from_slice(b);
     write_success_payload("get_listings", b.len())
@@ -820,8 +829,8 @@ fn run_get_listings(_: &[u8]) -> u32 {
 fn run_get_home(_: &[u8]) -> u32 {
     source_error("get_home", "not_implemented", "")
 }
-fn run_get_filters(r: &[u8]) -> u32 {
-    let data = if browse_filters_supported(r) { r###"{"filters":[{"id":"notice","type":"header","scope":"browse","name":"注意：不影響按標題搜索"},{"id":"sort","name":"热门人气/更新时间","type":"select","scope":"browse","options":[{"value":"hot","label":"热门人气"},{"value":"time","label":"更新时间"}]},{"id":"vip","name":"属性","type":"select","scope":"browse","options":[{"value":"all","label":"全部"},{"value":"2","label":"付费"},{"value":"1","label":"免费"}]},{"id":"status","name":"进度","type":"select","scope":"browse","options":[{"value":"all","label":"全部"},{"value":"1","label":"连载中"},{"value":"2","label":"已完结"}]},{"id":"genre","name":"标签","type":"select","scope":"browse","options":[{"value":"all","label":"全部"},{"value":"105","label":"恋爱"},{"value":"101","label":"玄幻"},{"value":"103","label":"异能"},{"value":"110","label":"恐怖"},{"value":"106","label":"剧情"},{"value":"108","label":"科幻"},{"value":"112","label":"悬疑"},{"value":"102","label":"奇幻"},{"value":"104","label":"冒险"},{"value":"111","label":"犯罪"},{"value":"109","label":"动作"},{"value":"113","label":"日常"},{"value":"114","label":"竞技"},{"value":"115","label":"武侠"},{"value":"116","label":"历史"},{"value":"117","label":"战争"}]}]}"###.as_bytes() } else { b"{\"filters\":[]}" };
+fn run_get_filters(_: &[u8]) -> u32 {
+    let data = br#"{"useSearchForFilters":false,"filters":[]}"#;
     payload_buf()[..data.len()].copy_from_slice(data);
     write_success_payload("get_filters",data.len())
 }

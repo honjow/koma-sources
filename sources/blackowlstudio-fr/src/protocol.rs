@@ -38,19 +38,16 @@ fn listings(r: &[u8]) -> Result<Value> {
 }
 
 fn filters(r: &[u8]) -> Result<Value> {
-    Ok(search_filters(
+    Ok(search_filters(vec![localized_filter(
         r,
-        vec![localized_filter(
-            r,
-            "order",
-            "filter.order",
-            &[
-                ("", "filter.default"),
-                ("reverse", "filter.alt"),
-                ("latest", "filter.date"),
-            ],
-        )?],
-    ))
+        "order",
+        "filter.order",
+        &[
+            ("", "filter.default"),
+            ("reverse", "filter.alt"),
+            ("latest", "filter.date"),
+        ],
+    )?]))
 }
 
 fn browse(v: &Value, search: bool) -> Result<Value> {

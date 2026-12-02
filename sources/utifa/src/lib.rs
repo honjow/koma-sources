@@ -30,11 +30,11 @@ const UA: &str = "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:121.0) Gecko/2010
 const SOURCE_INFO: SourceInfo = SourceInfo {
     id: "com.utifa.koma",
     name: "Utifa",
-    version: "0.1.2",
+    version: "0.1.3",
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "Utifa 的中文漫畫書庫，包含《七龍珠完全版》《魔導少年》等卷本作品；此入口不含同站小說與影音內容。",
+    description: "中文漫畫按完全版和單行本整卷編排，適合一口氣補完長篇連載，也能挑選全彩重製版，換個畫面重溫舊作。",
     content_rating: "unknown",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {
@@ -303,7 +303,7 @@ fn filters(request: &[u8], args: &Value) -> Result<Value> {
             } else {
                 string(&options[0], "value")?
             };
-            items.push(json!({"id":key,"name":string(group,"label")?,"type":"select","default":selected,"options":options}));
+            items.push(json!({"id":key,"name":string(group,"label")?,"type":"select","scope":"search","default":selected,"options":options}));
         }
     } else if enabled {
         for (id, name, default) in [
@@ -312,18 +312,20 @@ fn filters(request: &[u8], args: &Value) -> Result<Value> {
             ("updateStatus", "进度", "all"),
             ("orderBy", "排序", "views"),
         ] {
-            items.push(json!({"id":id,"name":name,"type":"select","default":default}));
+            items.push(
+                json!({"id":id,"name":name,"type":"select","scope":"search","default":default}),
+            );
         }
     }
     if enabled {
         // Koma uses two existing selects to express the reference's field/direction pair.
         items.push(
-            json!({"id":"order","name":"顺序","type":"select","default":"desc","options":[
+            json!({"id":"order","name":"顺序","type":"select","scope":"search","default":"desc","options":[
                 {"value":"desc","label":"降序"},{"value":"asc","label":"升序"}
             ]}),
         );
     }
-    Ok(json!({"filters":items,"supportsFilterFetching":enabled}))
+    Ok(json!({"filters":items,"supportsFilterFetching":enabled,"useSearchForFilters":false}))
 }
 
 fn page_url(value: &str) -> Result<(Url, u64)> {
@@ -549,8 +551,8 @@ fn run(op: &str, request: &[u8]) -> u32 {
         let parsed: Value = serde_json::from_slice(raw_args).map_err(|_| "invalid_request")?;
         match op {
             "get_listings" => Ok(
-                json!({"listings":[{"id":"popular","name":"热门","supportsPaging":true},
-                {"id":"latest","name":"最新","supportsPaging":true}]}),
+                json!({"listings":[{"id":"popular","name":"热门","supportsPaging":true,"supportsFilters":false},
+                {"id":"latest","name":"最新","supportsPaging":true,"supportsFilters":false}]}),
             ),
             "get_filters" => filters(request, &parsed),
             "get_manga_list" => list(request, &parsed, false),

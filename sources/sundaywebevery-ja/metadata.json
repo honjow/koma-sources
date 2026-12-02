@@ -1,4 +1,5 @@
 {
+  "version": "0.1.1",
   "icon": "icon.png",
   "homepage": "https://www.sunday-webry.com",
   "minAppVersion": "1.5.5",
@@ -90,11 +91,11 @@
         "ko": "콘텐츠를 불러오지 못했습니다."
       },
       "source.description": {
-        "zh-Hans": "小学馆官方漫画站，收录《名侦探柯南》等连载、短篇及「夜 Sunday」栏目公开章节。",
-        "zh-Hant": "小學館官方漫畫網站，收錄《名偵探柯南》等連載、短篇及「夜 Sunday」欄目公開話。",
-        "en": "Shogakukan’s official manga site publishes public chapters of series such as Detective Conan, one-shots, and the Night Sunday collection.",
-        "ja": "小学館の公式マンガサイト。『名探偵コナン』などの連載や読切、夜サンデーの公開話を掲載しています。",
-        "ko": "쇼가쿠칸 공식 만화 사이트로, 《명탐정 코난》 등의 연재작과 단편, 밤의 선데이 공개 회차를 제공합니다."
+        "zh-Hans": "小学馆《周刊少年 Sunday》的官方网漫站，既能重温《名侦探柯南》等少年漫画经典，也能追读从这里起步的原创作品。",
+        "zh-Hant": "小學館《週刊少年 Sunday》的官方網漫站，既能重溫《名偵探柯南》等少年漫畫經典，也能追讀從這裡起步的原創作品。",
+        "en": "Shogakukan’s official web manga site brings Detective Conan and other Shonen Sunday favorites together with new series born on Sunday Webry.",
+        "ja": "小学館の公式マンガサイト。『名探偵コナン』などの少年サンデー作品と、サンデーうぇぶりから生まれた新連載が並びます。",
+        "ko": "쇼가쿠칸 공식 웹만화 사이트입니다. 《명탐정 코난》을 비롯한 소년 선데이 작품과 선데이 웹리에서 시작한 신작을 함께 만날 수 있습니다."
       },
       "listing.oneshot": {
         "zh-Hans": "短篇作品",

@@ -1,6 +1,8 @@
 # GlobalComix（俄语 / Русский）
 
-GlobalComix 俄语漫画分区，收录《трансорбитальный》等创作者发布的俄语版本。仅提供原站无需登录即可阅读的免费章节。
+俄语独立漫画里有网络异象、神秘小镇和太空机器人的无字旅程，适合爱读科幻，也喜欢一点怪诞气息的读者。
+
+文案核对依据为对应语种的 [GlobalComix 目录](https://globalcomix.com/browse/ru/comics) 和实际目录接口返回的作品页，取样 [样本 1](https://globalcomix.com/c/artefact-exe), [样本 2](https://globalcomix.com/c/vitok), [样本 3](https://globalcomix.com/c/rust-to-rust)。
 
 ID `com.globalcomix.ru.koma`，语言`ru`（Русский），版本0.1.0，API0.2，nsfw=true、contentRating=nsfw，最低Koma1.5.5。五语资料完整；零参source_info固定英文简介，与metadata/presentation同一基准文案投影。直接复用既有globalcomix_common.rs、globalcomix_comments.rs、globalcomix_ui.rs；本波仅更新共享模块的一行适用范围注释，解析、权限、设置和输出逻辑不变；既有es/it/pt源文件不修改。
 

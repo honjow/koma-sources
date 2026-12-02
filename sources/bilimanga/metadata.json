@@ -55,9 +55,32 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "bilimanga.net 的中文译漫站，能找到《王者天下》《学生会也有洞！》等日漫，还有单独的周荐榜、周鲜花榜和新书榜。",
-        "zh-Hant": "bilimanga.net 的中文譯漫站，能找到《王者天下》《學生會也有洞！》等日漫，另有每週推薦榜、鮮花榜和新書榜。",
-        "en": "A Chinese-language manga site with series such as Kingdom and There's a Hole in the Student Council Too!, plus separate weekly recommendation, flower-vote and new-title charts."
+        "zh-Hans": "嗶哩漫画的中文日漫既有轻小说改编，也有动画化作品。周推荐、鲜花和新书各有榜单，能看到读者在追哪些新作。",
+        "zh-Hant": "嗶哩漫畫的中文日漫既有輕小說改編，也有動畫化作品。週推薦、鮮花和新書各有榜單，能看到讀者在追哪些新作。",
+        "en": "BiliManga features Chinese translations of Japanese manga, including light-novel adaptations and manga adapted into anime. Weekly recommendations, flower votes and new-title charts surface different reader favorites.",
+        "ja": "日本漫画の中国語版が中心で、ライトノベル原作やアニメ化作品も充実。週間おすすめ、花の投票、新刊のランキングから、読者が追う新作が見つかります。",
+        "ko": "일본 만화의 중국어판을 중심으로 라이트노벨 원작과 애니메이션화된 작품도 만날 수 있습니다. 주간 추천, 꽃 투표, 신작 순위가 따로 있어 독자들이 요즘 읽는 작품을 찾기 좋습니다."
+      }
+    }
+  },
+  "version": "0.1.17",
+  "localizedDescriptions": {
+    "zh-Hans": "嗶哩漫画的中文日漫既有轻小说改编，也有动画化作品。周推荐、鲜花和新书各有榜单，能看到读者在追哪些新作。",
+    "zh-Hant": "嗶哩漫畫的中文日漫既有輕小說改編，也有動畫化作品。週推薦、鮮花和新書各有榜單，能看到讀者在追哪些新作。",
+    "en": "BiliManga features Chinese translations of Japanese manga, including light-novel adaptations and manga adapted into anime. Weekly recommendations, flower votes and new-title charts surface different reader favorites.",
+    "ja": "日本漫画の中国語版が中心で、ライトノベル原作やアニメ化作品も充実。週間おすすめ、花の投票、新刊のランキングから、読者が追う新作が見つかります。",
+    "ko": "일본 만화의 중국어판을 중심으로 라이트노벨 원작과 애니메이션화된 작품도 만날 수 있습니다. 주간 추천, 꽃 투표, 신작 순위가 따로 있어 독자들이 요즘 읽는 작품을 찾기 좋습니다."
+  },
+  "presentation": {
+    "version": 1,
+    "defaultLocale": "zh-Hant",
+    "texts": {
+      "description": {
+        "zh-Hans": "嗶哩漫画的中文日漫既有轻小说改编，也有动画化作品。周推荐、鲜花和新书各有榜单，能看到读者在追哪些新作。",
+        "zh-Hant": "嗶哩漫畫的中文日漫既有輕小說改編，也有動畫化作品。週推薦、鮮花和新書各有榜單，能看到讀者在追哪些新作。",
+        "en": "BiliManga features Chinese translations of Japanese manga, including light-novel adaptations and manga adapted into anime. Weekly recommendations, flower votes and new-title charts surface different reader favorites.",
+        "ja": "日本漫画の中国語版が中心で、ライトノベル原作やアニメ化作品も充実。週間おすすめ、花の投票、新刊のランキングから、読者が追う新作が見つかります。",
+        "ko": "일본 만화의 중국어판을 중심으로 라이트노벨 원작과 애니메이션화된 작품도 만날 수 있습니다. 주간 추천, 꽃 투표, 신작 순위가 따로 있어 독자들이 요즘 읽는 작품을 찾기 좋습니다."
       }
     }
   }

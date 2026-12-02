@@ -21,9 +21,32 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hant": "Utifa 的中文漫畫書庫，包含《七龍珠完全版》《魔導少年》等卷本作品；此入口不含同站小說與影音內容。",
-        "zh-Hans": "Utifa 的中文漫画书库，包含《龙珠完全版》《魔导少年》等卷本作品；此入口不含同站小说与影音内容。",
-        "en": "Utifa’s Chinese comic volumes include Dragon Ball Kanzenban and Fairy Tail. The site’s novels and videos are outside this source."
+        "zh-Hans": "中文漫画按完全版和单行本整卷编排，适合一口气补完长篇连载，也能挑选全彩重制版本，换个画面重温旧作。",
+        "zh-Hant": "中文漫畫按完全版和單行本整卷編排，適合一口氣補完長篇連載，也能挑選全彩重製版，換個畫面重溫舊作。",
+        "en": "Browse Chinese-language manga by volume, with complete editions and standard collected volumes. Catch up on long series or revisit old favorites in remastered full color.",
+        "ja": "中国語の漫画を、完全版や単行本の巻ごとに読める書庫です。長期連載をまとめ読みしたり、フルカラーでリマスターされた版で旧作を読み返したりできます。",
+        "ko": "중국어 만화를 완전판과 일반 단행본으로 나누어 권별로 읽을 수 있습니다. 장편 연재를 몰아보거나 풀컬러 리마스터판으로 옛 작품을 다시 즐겨 보세요."
+      }
+    }
+  },
+  "version": "0.1.3",
+  "localizedDescriptions": {
+    "zh-Hans": "中文漫画按完全版和单行本整卷编排，适合一口气补完长篇连载，也能挑选全彩重制版本，换个画面重温旧作。",
+    "zh-Hant": "中文漫畫按完全版和單行本整卷編排，適合一口氣補完長篇連載，也能挑選全彩重製版，換個畫面重溫舊作。",
+    "en": "Browse Chinese-language manga by volume, with complete editions and standard collected volumes. Catch up on long series or revisit old favorites in remastered full color.",
+    "ja": "中国語の漫画を、完全版や単行本の巻ごとに読める書庫です。長期連載をまとめ読みしたり、フルカラーでリマスターされた版で旧作を読み返したりできます。",
+    "ko": "중국어 만화를 완전판과 일반 단행본으로 나누어 권별로 읽을 수 있습니다. 장편 연재를 몰아보거나 풀컬러 리마스터판으로 옛 작품을 다시 즐겨 보세요."
+  },
+  "presentation": {
+    "version": 1,
+    "defaultLocale": "zh-Hant",
+    "texts": {
+      "description": {
+        "zh-Hans": "中文漫画按完全版和单行本整卷编排，适合一口气补完长篇连载，也能挑选全彩重制版本，换个画面重温旧作。",
+        "zh-Hant": "中文漫畫按完全版和單行本整卷編排，適合一口氣補完長篇連載，也能挑選全彩重製版，換個畫面重溫舊作。",
+        "en": "Browse Chinese-language manga by volume, with complete editions and standard collected volumes. Catch up on long series or revisit old favorites in remastered full color.",
+        "ja": "中国語の漫画を、完全版や単行本の巻ごとに読める書庫です。長期連載をまとめ読みしたり、フルカラーでリマスターされた版で旧作を読み返したりできます。",
+        "ko": "중국어 만화를 완전판과 일반 단행본으로 나누어 권별로 읽을 수 있습니다. 장편 연재를 몰아보거나 풀컬러 리마스터판으로 옛 작품을 다시 즐겨 보세요."
       }
     }
   }

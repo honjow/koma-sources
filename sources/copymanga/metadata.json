@@ -62,9 +62,11 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hant": "拷貝漫畫的繁體中文漫畫書庫，保留各作品原站分組的分話目錄，可切換簡體顯示書目文字。",
-        "zh-Hans": "拷贝漫画的繁体中文漫画书库，保留各作品原站分组的分话目录，可切换简体显示书目文字。",
-        "en": "CopyManga’s Traditional Chinese comic library, with original chapter groups and optional Simplified Chinese catalogue text."
+        "zh-Hans": "拷贝漫画的繁中书库里，日系轻小说改编和国漫长篇都不少。作品若有连载、单行本和番外，可以顺着各自的篇目读。",
+        "zh-Hant": "拷貝漫畫的繁中書庫裡，日系輕小說改編和中國長篇漫畫都不少。作品若有連載、單行本和番外，可以順著各自的篇目讀。",
+        "en": "CopyManga’s Traditional Chinese library has Japanese light-novel adaptations and long-running Chinese comics. Where available, serialized chapters, collected volumes and extras each have their own sequence.",
+        "ja": "繁体字中国語の拷貝漫画では、日本のライトノベル原作や中国の長編漫画が充実。連載版、単行本、番外編がある作品は、それぞれの順番で読めます。",
+        "ko": "번체 중국어로 일본 라이트노벨 원작 만화와 중국 장편 만화를 읽을 수 있습니다. 연재분, 단행본, 외전이 있는 작품은 각각의 순서대로 볼 수 있습니다."
       }
     }
   },
@@ -74,5 +76,26 @@
       "manga",
       "chapter"
     ]
+  },
+  "version": "0.1.12",
+  "localizedDescriptions": {
+    "zh-Hans": "拷贝漫画的繁中书库里，日系轻小说改编和国漫长篇都不少。作品若有连载、单行本和番外，可以顺着各自的篇目读。",
+    "zh-Hant": "拷貝漫畫的繁中書庫裡，日系輕小說改編和中國長篇漫畫都不少。作品若有連載、單行本和番外，可以順著各自的篇目讀。",
+    "en": "CopyManga’s Traditional Chinese library has Japanese light-novel adaptations and long-running Chinese comics. Where available, serialized chapters, collected volumes and extras each have their own sequence.",
+    "ja": "繁体字中国語の拷貝漫画では、日本のライトノベル原作や中国の長編漫画が充実。連載版、単行本、番外編がある作品は、それぞれの順番で読めます。",
+    "ko": "번체 중국어로 일본 라이트노벨 원작 만화와 중국 장편 만화를 읽을 수 있습니다. 연재분, 단행본, 외전이 있는 작품은 각각의 순서대로 볼 수 있습니다."
+  },
+  "presentation": {
+    "version": 1,
+    "defaultLocale": "zh-Hant",
+    "texts": {
+      "description": {
+        "zh-Hans": "拷贝漫画的繁中书库里，日系轻小说改编和国漫长篇都不少。作品若有连载、单行本和番外，可以顺着各自的篇目读。",
+        "zh-Hant": "拷貝漫畫的繁中書庫裡，日系輕小說改編和中國長篇漫畫都不少。作品若有連載、單行本和番外，可以順著各自的篇目讀。",
+        "en": "CopyManga’s Traditional Chinese library has Japanese light-novel adaptations and long-running Chinese comics. Where available, serialized chapters, collected volumes and extras each have their own sequence.",
+        "ja": "繁体字中国語の拷貝漫画では、日本のライトノベル原作や中国の長編漫画が充実。連載版、単行本、番外編がある作品は、それぞれの順番で読めます。",
+        "ko": "번체 중국어로 일본 라이트노벨 원작 만화와 중국 장편 만화를 읽을 수 있습니다. 연재분, 단행본, 외전이 있는 작품은 각각의 순서대로 볼 수 있습니다."
+      }
+    }
   }
 }

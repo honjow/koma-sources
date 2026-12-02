@@ -132,11 +132,11 @@
         "ko": "FEEL web"
       },
       "source.description": {
-        "zh-Hans": "祥传社旗下 FEEL YOUNG、Manga Jam、onBLUE 与 SHODENSHA COMICS 的官方免费漫画站，收录《女の園の星》等作品，每周五更新。阅读范围以原站当前公开章节为准。",
-        "zh-Hant": "祥傳社旗下 FEEL YOUNG、Manga Jam、onBLUE 與 SHODENSHA COMICS 的官方免費漫畫站，收錄《女の園の星》等作品，每週五更新。閱讀範圍以原站目前公開章節為準。",
-        "en": "Shodensha’s free manga site brings together FEEL YOUNG, Manga Jam, onBLUE and SHODENSHA COMICS, including Onna no Sono no Hoshi. It updates on Fridays; available chapters follow the site’s current release window.",
-        "ja": "『女の園の星』など、FEEL YOUNG・マンガJam・onBLUE・SHODENSHA COMICSの作品が揃う祥伝社の無料マンガサイト。毎週金曜日更新で、原サイトの公開期間中の話を読めます。",
-        "ko": "《女の園の星》 등 FEEL YOUNG, 만화 Jam, onBLUE, SHODENSHA COMICS의 작품을 모은 쇼덴샤 공식 무료 만화 사이트입니다. 매주 금요일에 업데이트되며 현재 공개 중인 회차를 읽을 수 있습니다."
+        "zh-Hans": "祥传社把《女校之星》的冷幽默、女性主角的生活与情感故事，以及 onBLUE 的男性恋爱漫画汇成一份各有性格的读物。",
+        "zh-Hant": "祥傳社把《女校之星》的冷幽默、女性主角的生活與情感故事，以及 onBLUE 的男性戀愛漫畫匯成一份各有性格的讀物。",
+        "en": "Shodensha brings together the deadpan school comedy of The Star of Girls’ Garden, stories about women’s lives and relationships, and boys’ love manga from onBLUE.",
+        "ja": "祥伝社の漫画サイト。『女の園の星』のとぼけた笑い、女性たちの暮らしや人間関係を描く作品、onBLUEのBLなど、作風の違いを楽しめます。",
+        "ko": "쇼덴샤의 만화 사이트입니다. 《여학교의 별》의 무심한 유머, 여성들의 삶과 관계를 그린 이야기, onBLUE의 BL 만화가 저마다 다른 매력을 보여 줍니다."
       },
       "collection.all": {
         "zh-Hans": "全部作品",
@@ -204,11 +204,11 @@
         "ko": "FEEL web"
       },
       "description": {
-        "zh-Hans": "祥传社旗下 FEEL YOUNG、Manga Jam、onBLUE 与 SHODENSHA COMICS 的官方免费漫画站，收录《女の園の星》等作品，每周五更新。阅读范围以原站当前公开章节为准。",
-        "zh-Hant": "祥傳社旗下 FEEL YOUNG、Manga Jam、onBLUE 與 SHODENSHA COMICS 的官方免費漫畫站，收錄《女の園の星》等作品，每週五更新。閱讀範圍以原站目前公開章節為準。",
-        "en": "Shodensha’s free manga site brings together FEEL YOUNG, Manga Jam, onBLUE and SHODENSHA COMICS, including Onna no Sono no Hoshi. It updates on Fridays; available chapters follow the site’s current release window.",
-        "ja": "『女の園の星』など、FEEL YOUNG・マンガJam・onBLUE・SHODENSHA COMICSの作品が揃う祥伝社の無料マンガサイト。毎週金曜日更新で、原サイトの公開期間中の話を読めます。",
-        "ko": "《女の園の星》 등 FEEL YOUNG, 만화 Jam, onBLUE, SHODENSHA COMICS의 작품을 모은 쇼덴샤 공식 무료 만화 사이트입니다. 매주 금요일에 업데이트되며 현재 공개 중인 회차를 읽을 수 있습니다."
+        "zh-Hans": "祥传社把《女校之星》的冷幽默、女性主角的生活与情感故事，以及 onBLUE 的男性恋爱漫画汇成一份各有性格的读物。",
+        "zh-Hant": "祥傳社把《女校之星》的冷幽默、女性主角的生活與情感故事，以及 onBLUE 的男性戀愛漫畫匯成一份各有性格的讀物。",
+        "en": "Shodensha brings together the deadpan school comedy of The Star of Girls’ Garden, stories about women’s lives and relationships, and boys’ love manga from onBLUE.",
+        "ja": "祥伝社の漫画サイト。『女の園の星』のとぼけた笑い、女性たちの暮らしや人間関係を描く作品、onBLUEのBLなど、作風の違いを楽しめます。",
+        "ko": "쇼덴샤의 만화 사이트입니다. 《여학교의 별》의 무심한 유머, 여성들의 삶과 관계를 그린 이야기, onBLUE의 BL 만화가 저마다 다른 매력을 보여 줍니다."
       },
       "author": {
         "zh-Hans": "Koma 书源贡献者",
@@ -234,5 +234,13 @@
         "targetIdSegment": 3
       }
     }
-  }
+  },
+  "localizedDescriptions": {
+    "zh-Hans": "祥传社把《女校之星》的冷幽默、女性主角的生活与情感故事，以及 onBLUE 的男性恋爱漫画汇成一份各有性格的读物。",
+    "zh-Hant": "祥傳社把《女校之星》的冷幽默、女性主角的生活與情感故事，以及 onBLUE 的男性戀愛漫畫匯成一份各有性格的讀物。",
+    "en": "Shodensha brings together the deadpan school comedy of The Star of Girls’ Garden, stories about women’s lives and relationships, and boys’ love manga from onBLUE.",
+    "ja": "祥伝社の漫画サイト。『女の園の星』のとぼけた笑い、女性たちの暮らしや人間関係を描く作品、onBLUEのBLなど、作風の違いを楽しめます。",
+    "ko": "쇼덴샤의 만화 사이트입니다. 《여학교의 별》의 무심한 유머, 여성들의 삶과 관계를 그린 이야기, onBLUE의 BL 만화가 저마다 다른 매력을 보여 줍니다."
+  },
+  "version": "0.1.1"
 }

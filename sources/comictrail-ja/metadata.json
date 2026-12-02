@@ -181,11 +181,11 @@
         "ko": "코믹 트레일"
       },
       "source.description": {
-        "zh-Hans": "芳文社官方漫画站，收录《妻子变成小学生。》等作品，按连载中、完结和短篇整理。匿名可读范围遵循原站。",
-        "zh-Hant": "芳文社官方漫畫站，收錄《妻子變成小學生。》等作品，依連載中、完結和短篇整理。匿名可讀範圍依原站為準。",
-        "en": "Houbunsha’s official manga site, featuring Tsuma, Shougakusei ni Naru. and other ongoing series, completed works and one-shots. Anonymous reading follows the website’s public availability.",
-        "ja": "芳文社の公式マンガサイト。『妻、小学生になる。』などの作品を、連載中・連載終了・読切に分けて掲載。匿名で読める範囲は公式サイトの公開状況に従います。",
-        "ko": "호분샤 공식 만화 사이트로, 《아내, 초등학생이 되다》 등을 연재 중·완결·단편으로 나누어 제공합니다. 로그인 없이 읽을 수 있는 범위는 공식 사이트의 공개 상태에 따릅니다."
+        "zh-Hans": "芳文社的漫画网刊擅长从日常里挖出不寻常的家庭故事，比如离世的妻子以小学生模样归来，一家人只好重新学着相处。",
+        "zh-Hant": "芳文社的漫畫網刊擅長從日常裡挖出不尋常的家庭故事，比如離世的妻子以小學生模樣歸來，一家人只好重新學著相處。",
+        "en": "Houbunsha’s Comic Trail finds unusual family stories in ordinary life. In one, a wife who died comes back as a grade-schooler and her family has to learn how to be together again.",
+        "ja": "芳文社のウェブ漫画誌。亡くなった妻が小学生の姿で帰り、家族がもう一度関係を築いていく物語など、ありふれた日常にひと味違う家族ドラマが潜みます。",
+        "ko": "호분샤의 웹 만화 잡지입니다. 세상을 떠난 아내가 초등학생 모습으로 돌아오고 가족이 다시 관계를 맺어 가는 이야기처럼 일상 속 뜻밖의 가족사를 그립니다."
       }
     }
   },
@@ -198,5 +198,26 @@
         "comic-trail.com"
       ]
     }
-  ]
+  ],
+  "localizedDescriptions": {
+    "zh-Hans": "芳文社的漫画网刊擅长从日常里挖出不寻常的家庭故事，比如离世的妻子以小学生模样归来，一家人只好重新学着相处。",
+    "zh-Hant": "芳文社的漫畫網刊擅長從日常裡挖出不尋常的家庭故事，比如離世的妻子以小學生模樣歸來，一家人只好重新學著相處。",
+    "en": "Houbunsha’s Comic Trail finds unusual family stories in ordinary life. In one, a wife who died comes back as a grade-schooler and her family has to learn how to be together again.",
+    "ja": "芳文社のウェブ漫画誌。亡くなった妻が小学生の姿で帰り、家族がもう一度関係を築いていく物語など、ありふれた日常にひと味違う家族ドラマが潜みます。",
+    "ko": "호분샤의 웹 만화 잡지입니다. 세상을 떠난 아내가 초등학생 모습으로 돌아오고 가족이 다시 관계를 맺어 가는 이야기처럼 일상 속 뜻밖의 가족사를 그립니다."
+  },
+  "presentation": {
+    "version": 1,
+    "defaultLocale": "ja",
+    "texts": {
+      "description": {
+        "zh-Hans": "芳文社的漫画网刊擅长从日常里挖出不寻常的家庭故事，比如离世的妻子以小学生模样归来，一家人只好重新学着相处。",
+        "zh-Hant": "芳文社的漫畫網刊擅長從日常裡挖出不尋常的家庭故事，比如離世的妻子以小學生模樣歸來，一家人只好重新學著相處。",
+        "en": "Houbunsha’s Comic Trail finds unusual family stories in ordinary life. In one, a wife who died comes back as a grade-schooler and her family has to learn how to be together again.",
+        "ja": "芳文社のウェブ漫画誌。亡くなった妻が小学生の姿で帰り、家族がもう一度関係を築いていく物語など、ありふれた日常にひと味違う家族ドラマが潜みます。",
+        "ko": "호분샤의 웹 만화 잡지입니다. 세상을 떠난 아내가 초등학생 모습으로 돌아오고 가족이 다시 관계를 맺어 가는 이야기처럼 일상 속 뜻밖의 가족사를 그립니다."
+      }
+    }
+  },
+  "version": "0.1.1"
 }

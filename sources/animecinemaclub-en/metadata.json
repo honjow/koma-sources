@@ -4,12 +4,12 @@
   "homepage": "https://www.animecinemaclub.com/photographer",
   "language": "en",
   "author": "Koma source contributors",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "nsfw": false,
   "contentRating": "suggestive",
   "minAppVersion": "1.5.5",
   "icon": "icon.png",
-  "useSearchForFilters": true,
+  "useSearchForFilters": false,
   "requestLimits": [
     {
       "group": "animecinemaclub-en-public",
@@ -200,11 +200,11 @@
         "ko": "Anime Cinema Club"
       },
       "source.description": {
-        "zh-Hans": "Christopher Pang 为 Anime Cinema Club 拍摄的活动图集，包括《Perfect Blue》放映夜及精选 Cosplay 照片。",
-        "zh-Hant": "Christopher Pang 為 Anime Cinema Club 拍攝的活動圖集，包括《Perfect Blue》放映夜及精選 Cosplay 照片。",
-        "en": "Christopher Pang’s photos for Anime Cinema Club, including its Perfect Blue screening night and selected cosplay portraits.",
-        "ja": "Christopher Pang が撮影した Anime Cinema Club の写真集。『PERFECT BLUE』上映会とコスプレ作品を収録。",
-        "ko": "Christopher Pang이 촬영한 Anime Cinema Club 사진집. 퍼펙트 블루 상영회와 코스프레 사진을 수록합니다."
+        "zh-Hans": "摄影师克里斯托弗·庞为动漫电影社拍下《未麻的部屋》放映夜，也把北加州樱花节的角色扮装游行收入镜头。",
+        "zh-Hant": "攝影師克里斯多福・龐為動漫電影社拍下《藍色恐懼》放映夜，也把北加州櫻花節的角色扮裝遊行收入鏡頭。",
+        "en": "Christopher Pang’s photographs for Anime Cinema Club capture a Perfect Blue screening night and the cosplay parade at Northern California’s Cherry Blossom Festival.",
+        "ja": "クリストファー・パンがAnime Cinema Clubのために撮影した『PERFECT BLUE』上映会や、北カリフォルニア桜祭りのコスプレパレードの写真。",
+        "ko": "크리스토퍼 팡이 애니메 시네마 클럽을 위해 촬영한 《퍼펙트 블루》 상영회와 북부 캘리포니아 벚꽃 축제 코스프레 퍼레이드 사진입니다."
       },
       "source.author": {
         "zh-Hans": "Koma source contributors",

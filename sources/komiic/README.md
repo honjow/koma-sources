@@ -24,7 +24,7 @@ Komiic 的繁中書庫有《堀桑與宮村君》等日漫，作品同時有單�
 
 ## 浏览及筛选
 
-浏览参考固定 keiyoushi/extensions-source `4591fbc9bb571ad03aaea0f7428f403350e90e` 的 `src/zh/komiic/.../{Komiic,Queries,Payload,Filters}.kt`。`get_listings` 对应参考热门与最近更新入口，`get_manga_list` 读取宿主 `args.page.cursor`；热门与最近更新分别沿参考的 MONTH_VIEWS / DATE_UPDATED，站端每页30项；宿主分页游标绑定站端页号，不把宿主20项提示当站端偏移。类型采用官网 allCategory 动态读取，多类型为同时包含；排序、状态及色气程度沿参考。非空关键词搜索不消费浏览筛选；旧宿主缺少筛选作用域及动态加载能力时不暴露筛选。原作品、章节、镜像及搜索合同不变。
+浏览参考固定 keiyoushi/extensions-source `4591fbc9bb571ad03aaea0f7428f403350e90e` 的 `src/zh/komiic/.../{Komiic,Queries,Payload,Filters}.kt`。`get_listings` 对应参考热门与最近更新入口，`get_manga_list` 读取宿主 `args.page.cursor`；热门与最近更新分别沿参考的 MONTH_VIEWS / DATE_UPDATED，站端每页30项；宿主分页游标绑定站端页号，不把宿主20项提示当站端偏移。原目录条件走 `comicByCategories`，非空关键词走独立 GraphQL 查询，无法结合类型、排序、状态或分级。Koma 的 `get_listings` 因此关闭所有栏目筛选，`get_filters` 返回空列表。旧目录请求仍由 `build_list` 处理。
 
 列表与搜索中，官网明确的 public.komiic.com/comics/<作品封面身份>/cover.jpg 或 cover.webp 可附既有图片解析器同样的 Accept 和所选镜像 Referer，方便新宿主首次公开封面加载；URL原样保留。票据图片、其他域和未知格式继续走原解析器，不发送凭据。
 

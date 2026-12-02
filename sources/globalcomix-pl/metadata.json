@@ -18,11 +18,11 @@
     "defaultLocale": "en",
     "messages": {
       "source.description": {
-        "zh-Hans": "GlobalComix 波兰语漫画分区，收录《Transorbital》等创作者作品的波兰语版本。仅提供原站无需登录即可阅读的免费章节。",
-        "zh-Hant": "GlobalComix 波蘭語漫畫分區，收錄《Transorbital》等創作者作品的波蘭語版本。僅提供原站免登入即可閱讀的免費章節。",
-        "en": "GlobalComix’s Polish catalogue includes creator releases such as Transorbital. Reading is limited to chapters available free without signing in.",
-        "ja": "『Transorbital』などのポーランド語版を掲載する GlobalComix のカタログ。ログイン不要の無料公開話を読めます。",
-        "ko": "《Transorbital》 등 창작자 작품의 폴란드어판을 제공하는 GlobalComix 카탈로그입니다. 로그인 없이 무료로 공개된 회차만 읽을 수 있습니다."
+        "zh-Hans": "波兰语独立漫画里，超现实黑色喜剧写日常的荒诞，骑士故事重写英雄誓言，也有公路偶遇这样安静的短篇。",
+        "zh-Hant": "波蘭語獨立漫畫裡，超現實黑色喜劇寫日常的荒誕，騎士故事重寫英雄誓言，也有公路偶遇這樣安靜的短篇。",
+        "en": "Polish-language indie comics on GlobalComix find dark, surreal humor in everyday life, put a new spin on a knight’s oath and tell quieter stories about chance encounters on the road.",
+        "ja": "ポーランド語のインディーズ漫画には、日常の不条理を描くシュールなブラックコメディ、英雄の誓いを描き直す騎士譚、道行きの偶然の出会いを描く静かな短編があります。",
+        "ko": "폴란드어 인디 만화에는 일상의 부조리를 그린 초현실 블랙코미디, 영웅의 맹세를 새롭게 풀어낸 기사 이야기, 길 위의 우연한 만남을 다룬 잔잔한 단편이 있습니다."
       },
       "listing.popular": {
         "zh-Hans": "热门漫画",
@@ -190,11 +190,11 @@
         "ko": "GlobalComix"
       },
       "description": {
-        "zh-Hans": "GlobalComix 波兰语漫画分区，收录《Transorbital》等创作者作品的波兰语版本。仅提供原站无需登录即可阅读的免费章节。",
-        "zh-Hant": "GlobalComix 波蘭語漫畫分區，收錄《Transorbital》等創作者作品的波蘭語版本。僅提供原站免登入即可閱讀的免費章節。",
-        "en": "GlobalComix’s Polish catalogue includes creator releases such as Transorbital. Reading is limited to chapters available free without signing in.",
-        "ja": "『Transorbital』などのポーランド語版を掲載する GlobalComix のカタログ。ログイン不要の無料公開話を読めます。",
-        "ko": "《Transorbital》 등 창작자 작품의 폴란드어판을 제공하는 GlobalComix 카탈로그입니다. 로그인 없이 무료로 공개된 회차만 읽을 수 있습니다."
+        "zh-Hans": "波兰语独立漫画里，超现实黑色喜剧写日常的荒诞，骑士故事重写英雄誓言，也有公路偶遇这样安静的短篇。",
+        "zh-Hant": "波蘭語獨立漫畫裡，超現實黑色喜劇寫日常的荒誕，騎士故事重寫英雄誓言，也有公路偶遇這樣安靜的短篇。",
+        "en": "Polish-language indie comics on GlobalComix find dark, surreal humor in everyday life, put a new spin on a knight’s oath and tell quieter stories about chance encounters on the road.",
+        "ja": "ポーランド語のインディーズ漫画には、日常の不条理を描くシュールなブラックコメディ、英雄の誓いを描き直す騎士譚、道行きの偶然の出会いを描く静かな短編があります。",
+        "ko": "폴란드어 인디 만화에는 일상의 부조리를 그린 초현실 블랙코미디, 영웅의 맹세를 새롭게 풀어낸 기사 이야기, 길 위의 우연한 만남을 다룬 잔잔한 단편이 있습니다."
       },
       "author": {
         "zh-Hans": "Koma 书源贡献者",
@@ -207,5 +207,6 @@
   },
   "id": "com.globalcomix.pl.koma",
   "nsfw": true,
-  "contentRating": "nsfw"
+  "contentRating": "nsfw",
+  "version": "0.1.1"
 }

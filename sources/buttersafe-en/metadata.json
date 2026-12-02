@@ -2,7 +2,7 @@
   "id": "com.buttersafe.en.koma",
   "sourceId": "com.buttersafe.en.koma",
   "name": "Buttersafe",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "language": "en",
   "homepage": "https://www.buttersafe.com",
   "nsfw": false,
@@ -27,11 +27,11 @@
         "ko": "Buttersafe"
       },
       "description": {
-        "zh-Hans": "Alex Culang 与 Raynato Castro 的《Buttersafe》以荒诞想象和出人意料的收尾见长，收录《Turkey and Friends》《Sleeping Alone》等作者官网漫画及原文附记，排除新闻栏目。",
-        "zh-Hant": "Alex Culang 與 Raynato Castro 的《Buttersafe》以荒誕想像和出人意料的收尾見長，收錄《Turkey and Friends》《Sleeping Alone》等作者官網漫畫及原文附記，排除新聞欄目。",
-        "en": "Alex Culang and Raynato Castro’s Buttersafe pairs absurd situations with unexpected endings. This edition includes creator-site comics such as Turkey and Friends and Sleeping Alone, together with their original notes, excluding news posts.",
-        "ja": "Alex CulangとRaynato Castroの『Buttersafe』は、奇想天外な状況と意外な結末を楽しめる短編漫画。『Turkey and Friends』『Sleeping Alone』など作者公式サイトの漫画と原文のあとがきを収録し、ニュースは除外します。",
-        "ko": "Alex Culang과 Raynato Castro의 『Buttersafe』는 엉뚱한 상황과 예상 밖 결말을 담은 짧은 만화입니다. 『Turkey and Friends』, 『Sleeping Alone』 등 작가 공식 사이트의 만화와 원문 후기를 제공하며 뉴스는 제외합니다."
+        "zh-Hans": "库兰与卡斯特罗的英语短篇漫画，画面简单，点子却常常越走越荒唐，连独自睡觉这样的小事也能突然拐向意想不到的结局。",
+        "zh-Hant": "庫蘭與卡斯特羅的英語短篇漫畫，畫面簡單，點子卻常常越走越荒唐，連獨自睡覺這樣的小事也能突然拐向意想不到的結局。",
+        "en": "Alex Culang and Raynato Castro draw simple-looking English shorts that get increasingly absurd. Even something as ordinary as sleeping alone can lead to a wonderfully unexpected punch line.",
+        "ja": "アレックス・クーランとレイナト・カストロの英語短編。飾らない絵で奇想を膨らませ、ひとりで眠るだけの話も思いがけないオチへ転がっていきます。",
+        "ko": "앨릭스 쿨랭과 레이나토 카스트로의 영어 단편 만화입니다. 단순한 그림에 황당한 상상이 더해져 혼자 잠드는 일조차 예상 밖의 결말로 이어집니다。"
       }
     }
   },
@@ -264,11 +264,11 @@
         "ko": "Buttersafe"
       },
       "source.description": {
-        "zh-Hans": "Alex Culang 与 Raynato Castro 的《Buttersafe》以荒诞想象和出人意料的收尾见长，收录《Turkey and Friends》《Sleeping Alone》等作者官网漫画及原文附记，排除新闻栏目。",
-        "zh-Hant": "Alex Culang 與 Raynato Castro 的《Buttersafe》以荒誕想像和出人意料的收尾見長，收錄《Turkey and Friends》《Sleeping Alone》等作者官網漫畫及原文附記，排除新聞欄目。",
-        "en": "Alex Culang and Raynato Castro’s Buttersafe pairs absurd situations with unexpected endings. This edition includes creator-site comics such as Turkey and Friends and Sleeping Alone, together with their original notes, excluding news posts.",
-        "ja": "Alex CulangとRaynato Castroの『Buttersafe』は、奇想天外な状況と意外な結末を楽しめる短編漫画。『Turkey and Friends』『Sleeping Alone』など作者公式サイトの漫画と原文のあとがきを収録し、ニュースは除外します。",
-        "ko": "Alex Culang과 Raynato Castro의 『Buttersafe』는 엉뚱한 상황과 예상 밖 결말을 담은 짧은 만화입니다. 『Turkey and Friends』, 『Sleeping Alone』 등 작가 공식 사이트의 만화와 원문 후기를 제공하며 뉴스는 제외합니다."
+        "zh-Hans": "库兰与卡斯特罗的英语短篇漫画，画面简单，点子却常常越走越荒唐，连独自睡觉这样的小事也能突然拐向意想不到的结局。",
+        "zh-Hant": "庫蘭與卡斯特羅的英語短篇漫畫，畫面簡單，點子卻常常越走越荒唐，連獨自睡覺這樣的小事也能突然拐向意想不到的結局。",
+        "en": "Alex Culang and Raynato Castro draw simple-looking English shorts that get increasingly absurd. Even something as ordinary as sleeping alone can lead to a wonderfully unexpected punch line.",
+        "ja": "アレックス・クーランとレイナト・カストロの英語短編。飾らない絵で奇想を膨らませ、ひとりで眠るだけの話も思いがけないオチへ転がっていきます。",
+        "ko": "앨릭스 쿨랭과 레이나토 카스트로의 영어 단편 만화입니다. 단순한 그림에 황당한 상상이 더해져 혼자 잠드는 일조차 예상 밖의 결말로 이어집니다。"
       }
     }
   },
@@ -283,7 +283,7 @@
       "periodMs": 500
     }
   ],
-  "useSearchForFilters": true,
+  "useSearchForFilters": false,
   "assetProvenance": {
     "icon": {
       "sourceUrl": "https://buttersafe.wpenginepowered.com/images/ButtersafeLogo.png",
@@ -300,5 +300,12 @@
       "outputSha256": "34a023afe1cf05440f2309cbeaecf2ff40b4e86f031e34a646fb7903927f6064",
       "processing": "原生像素仅转存RGBA；不放大、不裁切、不重绘，不添加阴影、圆角或底板。官网完整横版标识原比例居中置于224×224透明画布，上下留白源于原件比例，不拉伸文字及黄油徽记。"
     }
+  },
+  "localizedDescriptions": {
+    "zh-Hans": "库兰与卡斯特罗的英语短篇漫画，画面简单，点子却常常越走越荒唐，连独自睡觉这样的小事也能突然拐向意想不到的结局。",
+    "zh-Hant": "庫蘭與卡斯特羅的英語短篇漫畫，畫面簡單，點子卻常常越走越荒唐，連獨自睡覺這樣的小事也能突然拐向意想不到的結局。",
+    "en": "Alex Culang and Raynato Castro draw simple-looking English shorts that get increasingly absurd. Even something as ordinary as sleeping alone can lead to a wonderfully unexpected punch line.",
+    "ja": "アレックス・クーランとレイナト・カストロの英語短編。飾らない絵で奇想を膨らませ、ひとりで眠るだけの話も思いがけないオチへ転がっていきます。",
+    "ko": "앨릭스 쿨랭과 레이나토 카스트로의 영어 단편 만화입니다. 단순한 그림에 황당한 상상이 더해져 혼자 잠드는 일조차 예상 밖의 결말로 이어집니다。"
   }
 }

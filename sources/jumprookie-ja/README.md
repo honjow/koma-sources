@@ -1,6 +1,8 @@
 # ジャンプルーキー！
 
-集英社的公开投稿漫画平台，样本包括《18歳の友人に追いつく話》和《縁起》。
+集英社的读者投稿擂台，能先读到漫画新人的原创短篇和连载。投稿还可角逐《少年 Jump＋》独立连载资格。
+
+文案核对依据为站点的公开页面，取样 [原站](https://rookie.shonenjump.com/)、[厂牌或栏目说明](https://www.shonenjump.com/p/sp/indies/)。
 
 ## 移植前的源码对照
 
@@ -20,7 +22,7 @@
 
 ## Koma 调用链与边界
 
-宿主将 `args.page.cursor`、`args.filters` 和 `settings` 放进版本 1 请求。`runtime.rs` 校验请求并导出 API，`protocol.rs` 消费各项参数，`port_support.rs` 仅处理状态码、`bodyText` 与 HTML 描述符；不读取响应头，不导入 `get_setting`。`get_listings` 的 `supportsFilters` 为 false。筛选项 `scope: search`，协商 `source_filter_search_without_query_v1` 后返回 `useSearchForFilters: true`。关键词与筛选取交集，榜单忽略搜索筛选默认值。
+宿主将 `args.page.cursor`、`args.filters` 和 `settings` 放进版本 1 请求。`runtime.rs` 校验请求并导出 API，`protocol.rs` 消费各项参数，`port_support.rs` 仅处理状态码、`bodyText` 与 HTML 描述符；不读取响应头，不导入 `get_setting`。`get_listings` 的 `supportsFilters` 为 false。筛选项为 `scope: search`，`get_filters` 返回 `useSearchForFilters: false`。有关键词时按原规则与筛选取交集，榜单沿用原排序。
 
 `get_pages` 从单次原站阅读文档/图片 API 取得完整有序页表，不在阅读器入场前逐页扫描。`get_image_request` 仅解析当前图片描述并校验 HTTPS 域，返回本站 Referer。设置只读请求 JSON。无登录、付费、DRM 绕过；公开图像不需要随包还原处理器。
 

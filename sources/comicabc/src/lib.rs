@@ -16,7 +16,7 @@ const BASE: &[u8] = b"https://www.8comic.com";
 const READER: &[u8] = b"https://articles.onemoreplace.tw";
 const UA:&[u8]=b"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36";
 const MOBILE_UA: &[u8] = UA;
-const SOURCE_INFO:SourceInfo=SourceInfo{id:"com.comicabc.koma",name:"無限動漫",version:env!("CARGO_PKG_VERSION"),api_version:"0.2",language:"zh",author:"Koma",description:"無限動漫（8comic）的连载漫画栏目。本源只收录漫画，动画内容不在范围内。",content_rating:"safe"};
+const SOURCE_INFO:SourceInfo=SourceInfo{id:"com.comicabc.koma",name:"無限動漫",version:env!("CARGO_PKG_VERSION"),api_version:"0.2",language:"zh",author:"Koma",description:"无限动漫的繁中漫画里，香港武侠和格斗连环画与日本连载并排。想重温旧作，可以从另设的经典怀旧书目翻起。",content_rating:"safe"};
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {
     search: true,
     manga_detail: true,
@@ -969,7 +969,7 @@ fn run_get_image_request(r: &[u8]) -> u32 {
     write_success_payload(op, n)
 }
 fn run_get_listings(_: &[u8]) -> u32 {
-    let b=r#"{"listings":[{"id":"popular","name":"熱門","kind":"popular"},{"id":"latest","name":"最新","kind":"latest"}]}"#.as_bytes();
+    let b=r#"{"listings":[{"id":"popular","name":"熱門","kind":"popular","supportsFilters":false},{"id":"latest","name":"最新","kind":"latest","supportsFilters":false}]}"#.as_bytes();
     payload_buf()[..b.len()].copy_from_slice(b);
     write_success_payload("get_listings", b.len())
 }
@@ -977,7 +977,10 @@ fn run_get_home(_: &[u8]) -> u32 {
     source_error("get_home", "not_implemented", "")
 }
 fn run_get_filters(_: &[u8]) -> u32 {
-    source_error("get_filters", "not_implemented", "")
+    response_buffer().write_success(
+        "get_filters",
+        br#"{"useSearchForFilters":false,"filters":[]}"#,
+    )
 }
 fn run_get_settings(_: &[u8]) -> u32 {
     source_error("get_settings", "not_implemented", "")

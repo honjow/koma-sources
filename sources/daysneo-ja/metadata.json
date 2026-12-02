@@ -2,7 +2,7 @@
   "id": "com.daysneo.ja.koma",
   "sourceId": "com.daysneo.ja.koma",
   "name": "DAYS NEO",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "language": "ja",
   "homepage": "https://daysneo.com",
   "nsfw": false,
@@ -623,11 +623,11 @@
         "ko": "4컷 만화"
       },
       "source.description": {
-        "zh-Hans": "连接漫画创作者与杂志编辑的日本投稿平台。收录《（わたく）しごとではございますが…》《ウェザーリポート》等公开作品，可按榜单和编辑志向标签发现新人。",
-        "zh-Hant": "連結漫畫創作者與雜誌編輯的日本投稿平台。收錄《（わたく）しごとではございますが…》《ウェザーリポート》等公開作品，可依榜單與編輯志向標籤發掘新人。",
-        "en": "DAYS NEO connects manga creators with magazine editors. Its public submissions include （わたく）しごとではございますが… and ウェザーリポート, with rankings and editorial-interest tags.",
-        "ja": "漫画家と雑誌編集者をつなぐ投稿サイト。『（わたく）しごとではございますが…』『ウェザーリポート』などの公開作品をランキングや志望媒体のタグから探せます。",
-        "ko": "만화 창작자와 잡지 편집자를 연결하는 일본 투고 플랫폼입니다. 《（わたく）しごとではございますが…》, 《ウェザーリポート》 같은 공개 작품을 순위와 지망 매체 태그로 찾을 수 있습니다."
+        "zh-Hans": "日本漫画作者和杂志编辑在这里因投稿结缘。读者能提前发现还没出道的作者，也能看到编辑读完作品后真正被什么打动。",
+        "zh-Hant": "日本漫畫作者和雜誌編輯在這裡因投稿結緣。讀者能提前發現還沒出道的作者，也能看到編輯讀完作品後真正被什麼打動。",
+        "en": "DAYS NEO pairs Japanese manga creators with magazine editors through submissions. Readers can discover artists before their debut and see what caught an editor’s eye.",
+        "ja": "漫画の投稿をきっかけに、作家と雑誌編集者が出会う場。デビュー前の才能を見つけたり、編集者が作品のどこに惹かれたのかを知ったりできます。",
+        "ko": "만화 투고를 통해 일본 만화가와 잡지 편집자를 이어 주는 곳입니다. 데뷔 전 작가를 먼저 발견하고 편집자가 작품의 어떤 점에 마음이 움직였는지 읽어 볼 수 있습니다."
       },
       "source.name": {
         "zh-Hans": "DAYS NEO",
@@ -663,11 +663,11 @@
         "ko": "DAYS NEO"
       },
       "description": {
-        "zh-Hans": "连接漫画创作者与杂志编辑的日本投稿平台。收录《（わたく）しごとではございますが…》《ウェザーリポート》等公开作品，可按榜单和编辑志向标签发现新人。",
-        "zh-Hant": "連結漫畫創作者與雜誌編輯的日本投稿平台。收錄《（わたく）しごとではございますが…》《ウェザーリポート》等公開作品，可依榜單與編輯志向標籤發掘新人。",
-        "en": "DAYS NEO connects manga creators with magazine editors. Its public submissions include （わたく）しごとではございますが… and ウェザーリポート, with rankings and editorial-interest tags.",
-        "ja": "漫画家と雑誌編集者をつなぐ投稿サイト。『（わたく）しごとではございますが…』『ウェザーリポート』などの公開作品をランキングや志望媒体のタグから探せます。",
-        "ko": "만화 창작자와 잡지 편집자를 연결하는 일본 투고 플랫폼입니다. 《（わたく）しごとではございますが…》, 《ウェザーリポート》 같은 공개 작품을 순위와 지망 매체 태그로 찾을 수 있습니다."
+        "zh-Hans": "日本漫画作者和杂志编辑在这里因投稿结缘。读者能提前发现还没出道的作者，也能看到编辑读完作品后真正被什么打动。",
+        "zh-Hant": "日本漫畫作者和雜誌編輯在這裡因投稿結緣。讀者能提前發現還沒出道的作者，也能看到編輯讀完作品後真正被什麼打動。",
+        "en": "DAYS NEO pairs Japanese manga creators with magazine editors through submissions. Readers can discover artists before their debut and see what caught an editor’s eye.",
+        "ja": "漫画の投稿をきっかけに、作家と雑誌編集者が出会う場。デビュー前の才能を見つけたり、編集者が作品のどこに惹かれたのかを知ったりできます。",
+        "ko": "만화 투고를 통해 일본 만화가와 잡지 편집자를 이어 주는 곳입니다. 데뷔 전 작가를 먼저 발견하고 편집자가 작품의 어떤 점에 마음이 움직였는지 읽어 볼 수 있습니다."
       },
       "author": {
         "zh-Hans": "Koma 书源贡献者",
@@ -678,7 +678,7 @@
       }
     }
   },
-  "useSearchForFilters": true,
+  "useSearchForFilters": false,
   "identity": {
     "mihon": {
       "sourceIds": [
@@ -722,5 +722,12 @@
         102
       ]
     }
+  },
+  "localizedDescriptions": {
+    "zh-Hans": "日本漫画作者和杂志编辑在这里因投稿结缘。读者能提前发现还没出道的作者，也能看到编辑读完作品后真正被什么打动。",
+    "zh-Hant": "日本漫畫作者和雜誌編輯在這裡因投稿結緣。讀者能提前發現還沒出道的作者，也能看到編輯讀完作品後真正被什麼打動。",
+    "en": "DAYS NEO pairs Japanese manga creators with magazine editors through submissions. Readers can discover artists before their debut and see what caught an editor’s eye.",
+    "ja": "漫画の投稿をきっかけに、作家と雑誌編集者が出会う場。デビュー前の才能を見つけたり、編集者が作品のどこに惹かれたのかを知ったりできます。",
+    "ko": "만화 투고를 통해 일본 만화가와 잡지 편집자를 이어 주는 곳입니다. 데뷔 전 작가를 먼저 발견하고 편집자가 작품의 어떤 점에 마음이 움직였는지 읽어 볼 수 있습니다."
   }
 }

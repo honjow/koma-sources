@@ -8,7 +8,7 @@ const CLIENT: &str = "Koma-Source-buttersafe/0.1.0";
 const HAS_SETTINGS: bool = false;
 const HAS_FILTERS: bool = true;
 const ORDER_KEY: &str = "chapterOrder_buttersafe";
-const DESCRIPTION: &str = "Alex Culang and Raynato Castro’s Buttersafe pairs absurd situations with unexpected endings. This edition includes creator-site comics such as Turkey and Friends and Sleeping Alone, together with their original notes, excluding news posts.";
+const DESCRIPTION: &str = "Alex Culang and Raynato Castro draw simple-looking English shorts that get increasingly absurd. Even something as ordinary as sleeping alone can lead to a wonderfully unexpected punch line.";
 const METADATA: &[u8] = include_bytes!("../metadata.json");
 const SOURCE_INFO: SourceInfo = SourceInfo {
     id: ID,

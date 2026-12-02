@@ -132,11 +132,11 @@
         "ko": "COMIC Y-OURS"
       },
       "source.description": {
-        "zh-Hans": "少年画報社官方漫画站，汇集《HELLSING》《それでも町は廻っている》等代表作，以及新连载与短篇。可按原站公开范围阅读免费章节。",
-        "zh-Hant": "少年畫報社官方漫畫站，匯集《HELLSING》《それでも町は廻っている》等代表作，以及新連載與短篇。可依原站公開範圍閱讀免費章節。",
-        "en": "Shonengahosha’s official manga site brings together HELLSING, それでも町は廻っている, new serials and one-shots. Free chapter availability follows the original site.",
-        "ja": "少年画報社の公式マンガサイト。『HELLSING』『それでも町は廻っている』などの代表作から新連載、読切まで掲載。原サイトで無料公開中の話を読めます。",
-        "ko": "소년화보사의 공식 만화 사이트로, 《HELLSING》과 《それでも町は廻っている》 같은 대표작부터 신작 연재와 단편까지 만날 수 있습니다. 원래 사이트에서 무료로 공개한 회차를 읽을 수 있습니다."
+        "zh-Hans": "少年画报社的新旧漫画在这里碰面，一边是《皇家国教骑士团》的吸血鬼激战，一边是《女仆咖啡厅》的商店街怪趣日常。",
+        "zh-Hant": "少年畫報社的新舊漫畫在這裡碰面，一邊是《皇家國教騎士團》的吸血鬼激戰，一邊是《女僕咖啡廳》的商店街怪趣日常。",
+        "en": "Shonengahosha’s new serials sit beside classics such as the furious vampire battles of Hellsing and the quirky shopping-street comedy of And Yet the Town Moves.",
+        "ja": "少年画報社の新連載と名作が同居するウェブ漫画誌。『HELLSING』の吸血鬼バトルも、『それでも町は廻っている』の商店街の奇妙な日常も楽しめます。",
+        "ko": "쇼넨가호샤의 신작과 명작이 한자리에 모입니다. 《헬싱》의 격렬한 흡혈귀 전투와 《그래도 마을은 돌아간다》의 엉뚱한 상점가 일상을 함께 만날 수 있습니다."
       },
       "collection.all": {
         "zh-Hans": "全部作品",
@@ -183,11 +183,11 @@
         "ko": "COMIC Y-OURS"
       },
       "description": {
-        "zh-Hans": "少年画報社官方漫画站，汇集《HELLSING》《それでも町は廻っている》等代表作，以及新连载与短篇。可按原站公开范围阅读免费章节。",
-        "zh-Hant": "少年畫報社官方漫畫站，匯集《HELLSING》《それでも町は廻っている》等代表作，以及新連載與短篇。可依原站公開範圍閱讀免費章節。",
-        "en": "Shonengahosha’s official manga site brings together HELLSING, それでも町は廻っている, new serials and one-shots. Free chapter availability follows the original site.",
-        "ja": "少年画報社の公式マンガサイト。『HELLSING』『それでも町は廻っている』などの代表作から新連載、読切まで掲載。原サイトで無料公開中の話を読めます。",
-        "ko": "소년화보사의 공식 만화 사이트로, 《HELLSING》과 《それでも町は廻っている》 같은 대표작부터 신작 연재와 단편까지 만날 수 있습니다. 원래 사이트에서 무료로 공개한 회차를 읽을 수 있습니다."
+        "zh-Hans": "少年画报社的新旧漫画在这里碰面，一边是《皇家国教骑士团》的吸血鬼激战，一边是《女仆咖啡厅》的商店街怪趣日常。",
+        "zh-Hant": "少年畫報社的新舊漫畫在這裡碰面，一邊是《皇家國教騎士團》的吸血鬼激戰，一邊是《女僕咖啡廳》的商店街怪趣日常。",
+        "en": "Shonengahosha’s new serials sit beside classics such as the furious vampire battles of Hellsing and the quirky shopping-street comedy of And Yet the Town Moves.",
+        "ja": "少年画報社の新連載と名作が同居するウェブ漫画誌。『HELLSING』の吸血鬼バトルも、『それでも町は廻っている』の商店街の奇妙な日常も楽しめます。",
+        "ko": "쇼넨가호샤의 신작과 명작이 한자리에 모입니다. 《헬싱》의 격렬한 흡혈귀 전투와 《그래도 마을은 돌아간다》의 엉뚱한 상점가 일상을 함께 만날 수 있습니다."
       },
       "author": {
         "zh-Hans": "Koma 书源贡献者",
@@ -213,5 +213,13 @@
         "targetIdSegment": 3
       }
     }
-  }
+  },
+  "localizedDescriptions": {
+    "zh-Hans": "少年画报社的新旧漫画在这里碰面，一边是《皇家国教骑士团》的吸血鬼激战，一边是《女仆咖啡厅》的商店街怪趣日常。",
+    "zh-Hant": "少年畫報社的新舊漫畫在這裡碰面，一邊是《皇家國教騎士團》的吸血鬼激戰，一邊是《女僕咖啡廳》的商店街怪趣日常。",
+    "en": "Shonengahosha’s new serials sit beside classics such as the furious vampire battles of Hellsing and the quirky shopping-street comedy of And Yet the Town Moves.",
+    "ja": "少年画報社の新連載と名作が同居するウェブ漫画誌。『HELLSING』の吸血鬼バトルも、『それでも町は廻っている』の商店街の奇妙な日常も楽しめます。",
+    "ko": "쇼넨가호샤의 신작과 명작이 한자리에 모입니다. 《헬싱》의 격렬한 흡혈귀 전투와 《그래도 마을은 돌아간다》의 엉뚱한 상점가 일상을 함께 만날 수 있습니다."
+  },
+  "version": "0.1.1"
 }

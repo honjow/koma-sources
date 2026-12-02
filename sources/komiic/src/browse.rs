@@ -1,11 +1,10 @@
-//! Reference browse filters; kept independent from existing keyword search.
-use super::{gql_body_buf, json_object_member, post_graphql, strict_json};
-use koma_source_sdk::json_utils::{append_json_escaped, append_json_unescaped_then_escaped, extract_json_string, write_bytes, write_usize, JsonArrayIter};
+//! Directory requests, including parameters from older clients.
+use super::{gql_body_buf, json_object_member, strict_json};
+use koma_source_sdk::json_utils::{append_json_escaped, write_bytes, write_usize};
 
 const POPULAR: &[u8] = super::QUERY_POPULAR;
 const LATEST: &[u8] = b"query recentUpdate($pagination: Pagination!) { comics: recentUpdate(pagination: $pagination) { id title description status imageUrl authors { id name } categories { id name } } }";
 const FILTERED: &[u8] = b"query comicByCategories($categoryId: [ID!]!, $pagination: Pagination!) { comics: comicByCategories(categoryId: $categoryId, pagination: $pagination) { id title description status imageUrl authors { id name } categories { id name } } }";
-const CATEGORIES: &[u8] = b"query { allCategory { id name } }";
 
 pub fn feature(req: &[u8], name: &[u8]) -> bool {
     let Some(raw) = json_object_member(req, b"hostFeatures") else { return false };
@@ -59,34 +58,4 @@ pub fn build_list(req:&[u8],page:usize)->Result<usize,()> {
       && write_bytes(dst,&mut n,br#"},"categoryId":"#) && write_bytes(dst,&mut n,categories)
       && write_bytes(dst,&mut n,b"}}")) { return Err(()); }
     Ok(n)
-}
-fn schema(req:&[u8],response:Option<&[u8]>)->Result<usize,()> {
-    let enabled=feature(req,b"source_filter_scope_header_v1") && feature(req,b"source_filter_fetching_v1");
-    if !enabled {let out=super::payload_buf();out[..14].copy_from_slice(b"{\"filters\":[]}");return Ok(14)}
-    let out=super::payload_buf();let mut n=0;
-    if !write_bytes(out,&mut n,"{\"supportsFilterFetching\":true,\"filters\":[{\"id\":\"header\",\"type\":\"header\",\"name\":\"篩選條件（搜索關鍵字時無效）\",\"scope\":\"browse\"},{\"id\":\"categories\",\"name\":\"類型（同時包含全部所選類型）\",\"type\":\"multiselect\",\"scope\":\"browse\"".as_bytes()){return Err(())}
-    if let Some(response)=response {
-        let data=json_object_member(response,b"data").ok_or(())?;let raw=json_object_member(data,b"allCategory").ok_or(())?;let expected=strict_json::object_count(raw).ok_or(())?;
-        if expected>512{return Err(())}let mut iter=JsonArrayIter::from_raw_array(raw).ok_or(())?;let mut count=0usize;
-        if !write_bytes(out,&mut n,b",\"options\":["){return Err(())}
-        while let Some(obj)=iter.next_object(){let id=extract_json_string(obj,b"id").ok_or(())?;let name=extract_json_string(obj,b"name").ok_or(())?;
-            if id.is_empty()||id.len()>16||!id.iter().all(u8::is_ascii_digit)||name.is_empty(){return Err(())}
-            if count>0&&!write_bytes(out,&mut n,b","){return Err(())}
-            if !(write_bytes(out,&mut n,b"{\"value\":\"")&&write_bytes(out,&mut n,id)&&write_bytes(out,&mut n,b"\",\"label\":\"")&&append_json_unescaped_then_escaped(out,&mut n,name)&&write_bytes(out,&mut n,b"\"}")){return Err(())}count+=1;
-        }
-        if count!=expected||!write_bytes(out,&mut n,b"]"){return Err(())}
-    }
-    let rest="},{\"id\":\"sort\",\"name\":\"排序\",\"type\":\"select\",\"scope\":\"browse\",\"options\":[{\"value\":\"DATE_UPDATED\",\"label\":\"更新\"},{\"value\":\"MONTH_VIEWS\",\"label\":\"本月觀看數（不能篩選類型）\"},{\"value\":\"VIEWS\",\"label\":\"觀看數\"},{\"value\":\"FAVORITE_COUNT\",\"label\":\"喜愛數\"}]},{\"id\":\"status\",\"name\":\"狀態\",\"type\":\"select\",\"scope\":\"browse\",\"options\":[{\"value\":\"\",\"label\":\"全部\"},{\"value\":\"ONGOING\",\"label\":\"連載\"},{\"value\":\"END\",\"label\":\"完結\"}]},{\"id\":\"rating\",\"name\":\"色氣程度\",\"type\":\"select\",\"scope\":\"browse\",\"options\":[{\"value\":\"\",\"label\":\"全部\"},{\"value\":\"0\",\"label\":\"無\"},{\"value\":\"1\",\"label\":\"1\"},{\"value\":\"2\",\"label\":\"2\"},{\"value\":\"3\",\"label\":\"3\"},{\"value\":\"4\",\"label\":\"≥4\"},{\"value\":\"5\",\"label\":\"5\"}]}]}";
-    if !write_bytes(out,&mut n,rest.as_bytes()){return Err(())}Ok(n)
-}
-pub fn run_filters(req:&[u8])->u32 {
-    let enabled=feature(req,b"source_filter_scope_header_v1") && feature(req,b"source_filter_fetching_v1");
-    let args=json_object_member(req,b"args").unwrap_or(req);
-    let fetch=enabled && json_object_member(args,b"fetchFilterData")==Some(b"true".as_slice());
-    let response=if fetch {
-        let b=gql_body_buf();let mut n=0;
-        if !(write_bytes(b,&mut n,br#"{"query":""#)&&append_json_escaped(b,&mut n,CATEGORIES)&&write_bytes(b,&mut n,br#"","variables":{}}"#)) {return super::write_error("get_filters","internal_error","filter request overflow")}
-        match post_graphql(req,&b[..n]) {Ok(v)=>Some(v),Err(e)=>{let(c,m)=super::fetch_error_code(e);return super::write_error("get_filters",c,m)}}
-    }else{None};
-    match schema(req,response){Ok(n)=>super::write_ui_payload("get_filters",req,n),Err(())=>super::write_error("get_filters","source_error","filter data unavailable")}
 }

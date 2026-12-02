@@ -35,11 +35,11 @@ static mut SELECT_BUFFER: [u8; 4096] = [0; 4096];
 const SOURCE_INFO: SourceInfo = SourceInfo {
     id: "com.webtoons.koma",
     name: "WEBTOON (English)",
-    version: "0.1.12",
+    version: "0.1.13",
     api_version: "0.2",
     language: "en",
     author: "Koma source contributors",
-    description: "WEBTOON's English catalogue spans vertical-scroll series like the Original Lore Olympus and independent comics published by creators on CANVAS.",
+    description: "English-language comics made for vertical scrolling, from WEBTOON Originals like Omniscient Reader to stories indie creators publish themselves on CANVAS.",
     content_rating: "unknown",
 };
 
@@ -1483,8 +1483,10 @@ fn local_weekday() -> Result<&'static [u8], &'static str> {
 }
 fn run_get_listings(req: &[u8]) -> u32 {
     let value = if clock_supported(req) {
-        br#"{"listings":[{"id":"popular","name":"Popular","supportsPaging":true},{"id":"latest","name":"Latest","supportsPaging":false}]}"#.as_slice()
-    } else { br#"{"listings":[{"id":"popular","name":"Popular","supportsPaging":true}]}"#.as_slice() };
+        br#"{"listings":[{"id":"popular","name":"Popular","supportsPaging":true,"supportsFilters":false},{"id":"latest","name":"Latest","supportsPaging":false,"supportsFilters":false}]}"#.as_slice()
+    } else {
+        br#"{"listings":[{"id":"popular","name":"Popular","supportsPaging":true,"supportsFilters":false}]}"#.as_slice()
+    };
     payload_buf()[..value.len()].copy_from_slice(value);
     write_success_payload("get_listings",value.len())
 }
@@ -1536,8 +1538,13 @@ fn run_get_home(_req: &[u8]) -> u32 {
     write_error("get_home", "not_implemented", "home feed is not supported")
 }
 fn run_get_filters(req: &[u8]) -> u32 {
-    let data=if category_filters_supported(req) { br#"{"useSearchForFilters":true,"filters":[{"id":"searchType","name":"Search Type","type":"select","scope":"search","default":"all","options":[{"value":"all","label":"ALL"},{"value":"originals","label":"Originals"},{"value":"canvas","label":"Canvas"}]}]}"#.as_slice() } else { br#"{"filters":[]}"#.as_slice() };
-    payload_buf()[..data.len()].copy_from_slice(data);write_success_payload("get_filters",data.len())
+    let data = if category_filters_supported(req) {
+        br#"{"useSearchForFilters":false,"filters":[{"id":"searchType","name":"Search Type","type":"select","scope":"search","default":"all","options":[{"value":"all","label":"ALL"},{"value":"originals","label":"Originals"},{"value":"canvas","label":"Canvas"}]}]}"#.as_slice()
+    } else {
+        br#"{"useSearchForFilters":false,"filters":[]}"#.as_slice()
+    };
+    payload_buf()[..data.len()].copy_from_slice(data);
+    write_success_payload("get_filters", data.len())
 }
 fn run_get_settings(req: &[u8]) -> u32 {
     let out=payload_buf();let mut n=0;

@@ -57,7 +57,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "Komiic 的繁中書庫有《堀桑與宮村君》等日漫，作品同時有單話與單行本時會分開列出。站方對圖片瀏覽設有額度。",
+    description: "繁中日漫同一部作品若有單話和單行本，會分開列出。除了追新話、補整卷，也能沿著讀者推薦發現平時沒留意的作品。",
     content_rating: "nsfw",
 };
 
@@ -69,7 +69,7 @@ const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {
     listings: true,
     manga_list: true,
     home: false,
-    filters: true,
+    filters: false,
     settings: true,
     image_request: true,
     credentials: true,
@@ -585,7 +585,7 @@ fn run_get_manga_list(req: &[u8]) -> u32 {
 fn run_get_listings(req: &[u8]) -> u32 {
     let payload = payload_buf();
     let mut c = 0usize;
-    if !write_bytes(payload, &mut c, r#"{"listings":[{"id":"popular","name":"熱門","kind":"popular","supportsPaging":true},{"id":"latest","name":"最近更新","kind":"latest","supportsPaging":true},{"id":"reader-recommended-week","name":"讀者推薦 · 本週","supportsFilters":false},{"id":"reader-recommended-month","name":"讀者推薦 · 本月","supportsFilters":false},{"id":"reader-recommended-year","name":"讀者推薦 · 年度","supportsFilters":false},{"id":"ai-recommended","name":"AI 推薦","supportsFilters":false}]}"#.as_bytes()) {
+    if !write_bytes(payload, &mut c, r#"{"listings":[{"id":"popular","name":"熱門","kind":"popular","supportsPaging":true,"supportsFilters":false},{"id":"latest","name":"最近更新","kind":"latest","supportsPaging":true,"supportsFilters":false},{"id":"reader-recommended-week","name":"讀者推薦 · 本週","supportsFilters":false},{"id":"reader-recommended-month","name":"讀者推薦 · 本月","supportsFilters":false},{"id":"reader-recommended-year","name":"讀者推薦 · 年度","supportsFilters":false},{"id":"ai-recommended","name":"AI 推薦","supportsFilters":false}]}"#.as_bytes()) {
         return write_error("get_listings", "internal_error", "overflow");
     }
     write_ui_payload("get_listings", req, c)
@@ -1000,11 +1000,15 @@ pub extern "C" fn koma_source_get_manga_list(req_ptr: u32, req_len: u32) -> u32 
 
 #[no_mangle]
 pub extern "C" fn koma_source_get_filters(req_ptr: u32, req_len: u32) -> u32 {
-    let req = match read_request(req_ptr, req_len) {
+    let _req = match read_request(req_ptr, req_len) {
         Some(v) => v,
         None => return write_error("get_filters", "invalid_request", "empty"),
     };
-    browse::run_filters(req)
+    // Keyword search uses a separate GraphQL query that ignores directory filters.
+    response_buffer().write_success(
+        "get_filters",
+        br#"{"useSearchForFilters":false,"filters":[]}"#,
+    )
 }
 
 #[no_mangle]

@@ -1,6 +1,8 @@
 # The Duck Webcomics（全年龄漫画）
 
-The Duck 的原创网络漫画，本源只收录原站标为 Everyone 的作品，代表作是 Jorgear 的《Adam the Martian》。不开放 Mature/Adult 分级，也不把未评级内容默认为全年龄。
+从早期网漫社区一路延续至今的英文原创漫画站，全年龄书架上有独立作者的长篇科幻、冒险连载和趣味短篇。 [原站](https://www.theduckwebcomics.com/)
+
+Koma 直接打开各栏目。`get_filters` 中的筛选项使用 `scope: "search"`，随关键词提交。
 
 ## 移植前的源码对照
 
@@ -26,7 +28,7 @@ The Duck 的原创网络漫画，本源只收录原站标为 Everyone 的作品�
 
 `get_pages` 用固定次数的目录验证与一个指定章节 HTML，直接从完整 page_dropdown 生成阅读页定位符。**不在入口请求每页 HTML 或图片，第一张也留到按需解析。** `get_image_request` 只验证作品归属并请求当前一页的 HTML，读取 `.page-image` 原图；不会请求其他页或下一章。兼容旧章含多页与最新单页条目。
 
-`get_listings` 的 supportsFilters=false；搜索处理全部筛选条件和关键词。`get_filters` 协商 `source_filter_search_without_query_v1`，scope=search，metadata useSearchForFilters=true。只用 HTTP 状态和正文，不读响应 headers。五语名称/简介/栏目/筛选/错误齐全；设置为空，因为原上游无本源实现的额外设置。
+`get_listings` 的 supportsFilters=false；搜索处理全部筛选条件和关键词。`get_filters` 返回仅随关键词提交的筛选。只用 HTTP 状态和正文，不读响应 headers。五语名称/简介/栏目/筛选/错误齐全；设置为空，因为原上游无本源实现的额外设置。
 
 ## 素材与验证
 

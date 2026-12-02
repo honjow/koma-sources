@@ -1,6 +1,8 @@
 # GlobalComix（印尼语 / Bahasa Indonesia）
 
-GlobalComix 印尼语漫画分区，收录《in/habitants》等创作者作品的印尼语版本。仅提供原站无需登录即可阅读的免费章节。
+印尼语目录有本地作者画的马塔兰王国历史与三宝垄博物馆冒险，也能读到海外独立漫画的赛博朋克故事。
+
+文案核对依据为对应语种的 [GlobalComix 目录](https://globalcomix.com/browse/id/comics) 和实际目录接口返回的作品页，取样 [样本 1](https://globalcomix.com/c/sejarah-kerajaan-mataram-islam-di-kerta-dan-pleret), [样本 2](https://globalcomix.com/c/memories-of-heores)。
 
 ID `com.globalcomix.id.koma`，语言`id`（Bahasa Indonesia），版本0.1.0，API0.2，nsfw=true、contentRating=nsfw，最低Koma1.5.5。五语资料完整；零参source_info固定英文简介，与metadata/presentation同一基准文案投影。直接复用既有globalcomix_common.rs、globalcomix_comments.rs、globalcomix_ui.rs；本波仅更新共享模块的一行适用范围注释，解析、权限、设置和输出逻辑不变；既有es/it/pt源文件不修改。
 

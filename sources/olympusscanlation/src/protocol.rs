@@ -139,12 +139,7 @@ fn filters(r: &[u8]) -> Result<Value> {
         }
         xs.push(json!({"id":id,"scope":"search","name":label(r,if id=="status"{"filter.status"}else{"filter.genre"})?,"type":"select","default":"","options":options}))
     }
-    let mut out = json!({"filters":xs});
-    // Keep browse/search filter state unified only after host capability negotiation.
-    if koma_source_sdk::source_protocol::feature(r, b"source_filter_search_without_query_v1") {
-        out["useSearchForFilters"] = json!(true);
-    }
-    Ok(out)
+    Ok(json!({"useSearchForFilters":false,"filters":xs}))
 }
 fn details(v: &Value) -> Result<Value> {
     let id = args_id(v, "mangaId")?;

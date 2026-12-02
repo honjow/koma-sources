@@ -34,11 +34,11 @@
     "defaultLocale": "en",
     "messages": {
       "source.description": {
-        "zh-Hans": "NamiComi 阿拉伯语分区，收录《\u2068نترو\u2069》等创作者与发行方发布的阿拉伯语章节。仅提供原站匿名可读内容。",
-        "zh-Hant": "NamiComi 阿拉伯語分區，收錄《\u2068نترو\u2069》等創作者與發行方發布的阿拉伯語章節。僅提供原站免登入可讀內容。",
-        "en": "NamiComi’s Arabic catalogue includes creator and publisher releases such as \u2068نترو\u2069. Reading is limited to chapters available without signing in.",
-        "ja": "『\u2068نترو\u2069』など、作家や出版社の作品を掲載する NamiComi のアラビア語版。ログイン不要の公開話を読めます。",
-        "ko": "《\u2068نترو\u2069》 등 창작자와 출판사가 공개한 아랍어 회차를 제공하는 NamiComi 카탈로그입니다. 로그인 없이 읽을 수 있는 회차만 제공합니다."
+        "zh-Hans": "阿拉伯语作者在这里连载双胞胎的日常笑话和城市奇幻，也能读到以古埃及神话为灵感的独立条漫阿语版。",
+        "zh-Hant": "阿拉伯語作者在這裡連載雙胞胎的日常笑話和城市奇幻，也能讀到以古埃及神話為靈感的獨立條漫阿語版。",
+        "en": "Arabic-speaking creators on NamiComi tell everyday comedies about twins and urban fantasy, alongside Arabic editions of indie webcomics inspired by ancient Egyptian myths.",
+        "ja": "アラビア語の作家が双子の日常コメディや都市ファンタジーを連載しています。古代エジプト神話に着想を得たインディーズの縦読み漫画のアラビア語版も読めます。",
+        "ko": "아랍어 창작자들이 쌍둥이의 일상 코미디와 도시 판타지를 연재합니다. 고대 이집트 신화에서 영감을 받은 인디 웹툰의 아랍어판도 볼 수 있습니다."
       },
       "listing.popular": {
         "zh-Hans": "热门漫画",
@@ -497,11 +497,11 @@
         "ko": "NamiComi"
       },
       "description": {
-        "zh-Hans": "NamiComi 阿拉伯语分区，收录《\u2068نترو\u2069》等创作者与发行方发布的阿拉伯语章节。仅提供原站匿名可读内容。",
-        "zh-Hant": "NamiComi 阿拉伯語分區，收錄《\u2068نترو\u2069》等創作者與發行方發布的阿拉伯語章節。僅提供原站免登入可讀內容。",
-        "en": "NamiComi’s Arabic catalogue includes creator and publisher releases such as \u2068نترو\u2069. Reading is limited to chapters available without signing in.",
-        "ja": "『\u2068نترو\u2069』など、作家や出版社の作品を掲載する NamiComi のアラビア語版。ログイン不要の公開話を読めます。",
-        "ko": "《\u2068نترو\u2069》 등 창작자와 출판사가 공개한 아랍어 회차를 제공하는 NamiComi 카탈로그입니다. 로그인 없이 읽을 수 있는 회차만 제공합니다."
+        "zh-Hans": "阿拉伯语作者在这里连载双胞胎的日常笑话和城市奇幻，也能读到以古埃及神话为灵感的独立条漫阿语版。",
+        "zh-Hant": "阿拉伯語作者在這裡連載雙胞胎的日常笑話和城市奇幻，也能讀到以古埃及神話為靈感的獨立條漫阿語版。",
+        "en": "Arabic-speaking creators on NamiComi tell everyday comedies about twins and urban fantasy, alongside Arabic editions of indie webcomics inspired by ancient Egyptian myths.",
+        "ja": "アラビア語の作家が双子の日常コメディや都市ファンタジーを連載しています。古代エジプト神話に着想を得たインディーズの縦読み漫画のアラビア語版も読めます。",
+        "ko": "아랍어 창작자들이 쌍둥이의 일상 코미디와 도시 판타지를 연재합니다. 고대 이집트 신화에서 영감을 받은 인디 웹툰의 아랍어판도 볼 수 있습니다."
       },
       "author": {
         "zh-Hans": "Koma 书源贡献者",
@@ -511,5 +511,6 @@
         "ko": "Koma 소스 기여자"
       }
     }
-  }
+  },
+  "version": "0.1.1"
 }

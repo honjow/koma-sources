@@ -1,6 +1,6 @@
 # Buttersafe
 
-Alex Culang 与 Raynato Castro 的《Buttersafe》以荒诞想象和出人意料的收尾见长，收录《Turkey and Friends》《Sleeping Alone》等作者官网漫画及原文附记，排除新闻栏目。
+库兰与卡斯特罗的英语短篇漫画，画面简单，点子却常常越走越荒唐，连独自睡觉这样的小事也能突然拐向意想不到的结局。
 
 0.1.0 / en / nsfw=false / contentRating=safe / minAppVersion=1.5.5。
 

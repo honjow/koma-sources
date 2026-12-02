@@ -37,7 +37,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     language: "ja",
     version: env!("CARGO_PKG_VERSION"),
     api_version: "0.2",
-    description: "文藝春秋の恋愛マンガサイト。『悪役令嬢のお嫁さま』『ぼくは青くて透明で』などを掲載し、原作小説の試し読みも配信。毎週金曜更新で、原サイトの無料公開中の話を読めます。",
+    description: "文藝春秋の恋愛漫画サイト。悪役令嬢と少女のファンタジーロマンスから、『ぼくは青くて透明で』の瑞々しい初恋まで、さまざまなときめきに出会えます。",
     author: "Koma source contributors",
     content_rating: "safe",
 };
@@ -131,10 +131,16 @@ fn listing(args: &Value) -> Result<Vec<Value>> {
     collection(args, sort)
 }
 fn source_listings(labels: &Labels<'_>) -> Result<Value> {
-    browse::listings(labels, LISTINGS)
+    let mut data = browse::listings(labels, LISTINGS)?;
+    if let Some(listings) = data["listings"].as_array_mut() {
+        for listing in listings {
+            listing["supportsFilters"] = json!(false);
+        }
+    }
+    Ok(data)
 }
-fn source_filters(labels: &Labels<'_>) -> Result<Value> {
-    browse::filters(labels, COLLECTIONS)
+fn source_filters(_: &Labels<'_>) -> Result<Value> {
+    Ok(json!({"useSearchForFilters":false,"filters":[]}))
 }
 
 use koma_source_sdk::chapters::ChapterResult;

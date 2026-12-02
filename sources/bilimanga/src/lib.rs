@@ -29,7 +29,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "bilimanga.net 的中文译漫站，能找到《王者天下》《学生会也有洞！》等日漫，还有单独的周荐榜、周鲜花榜和新书榜。",
+    description: "嗶哩漫畫的中文日漫既有輕小說改編，也有動畫化作品。週推薦、鮮花和新書各有榜單，能看到讀者在追哪些新作。",
     content_rating: "suggestive",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {
@@ -40,7 +40,7 @@ const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {
     listings: true,
     manga_list: true,
     home: false,
-    filters: true,
+    filters: false,
     settings: true,
     image_request: true,
     credentials: false,
@@ -466,7 +466,8 @@ fn list(r: &[u8], search_challenge: Option<&mut SearchChallenge>) -> R<usize> {
     let mut p = [0; 2048];
     let mut pn = 0;
     let filters = json_object_member(a, b"filters").unwrap_or(b"{}");
-    if search || extract_json_string(a, b"listingId") == Some(b"filter") {
+    let listing = extract_json_string(a, b"listingId");
+    if search || matches!(listing, Some(b"filter" | b"lightNovel")) {
         w(&mut p, &mut pn, b"/filter/")?;
         for (i, key) in [
             b"sort".as_slice(),
@@ -484,7 +485,12 @@ fn list(r: &[u8], search_challenge: Option<&mut SearchChallenge>) -> R<usize> {
             if i > 0 {
                 w(&mut p, &mut pn, b"_")?
             };
-            w(&mut p, &mut pn, schema::filter_value(filters, key)?)?
+            let value = if !search && listing == Some(b"lightNovel") && *key == b"novel" {
+                b"1".as_slice()
+            } else {
+                schema::filter_value(filters, key)?
+            };
+            w(&mut p, &mut pn, value)?
         }
         w(&mut p, &mut pn, b"_")?;
         num(&mut p, &mut pn, page)?;
@@ -1229,19 +1235,20 @@ fn fixed(op: &str, s: &[u8]) -> u32 {
     write_success_payload(op, s.len())
 }
 fn run_get_listings(_: &[u8]) -> u32 {
-    fixed("get_listings",r#"{"listings":[{"id":"popular","name":"热门漫画"},{"id":"latest","name":"最新更新"},{"id":"filter","name":"分类浏览"}]}"#.as_bytes())
+    fixed("get_listings",r#"{"listings":[{"id":"popular","name":"热门漫画","supportsFilters":false},{"id":"latest","name":"最新更新","supportsFilters":false},{"id":"filter","name":"分类浏览","supportsFilters":false},{"id":"lightNovel","name":"轻小说改编","supportsFilters":false}]}"#.as_bytes())
 }
 fn run_get_home(_: &[u8]) -> u32 {
     write_error("get_home", "not_implemented", "not supported")
 }
 fn run_get_filters(r: &[u8]) -> u32 {
-    if let Err(c) = protocol::request(r) {
-        return write_error("get_filters", c, "invalid request");
+    if let Err(code) = protocol::request(r) {
+        return write_error("get_filters", code, "invalid request");
     }
-    if !protocol::feature(r, b"source_filter_scope_header_v1") {
-        return fixed("get_filters", b"{\"filters\":[]}");
-    };
-    fixed("get_filters", schema::FILTERS.as_bytes())
+    // Keyword search uses a separate endpoint from the browsable /filter catalog.
+    response_buffer().write_success(
+        "get_filters",
+        br#"{"useSearchForFilters":false,"filters":[]}"#,
+    )
 }
 fn run_get_settings(r: &[u8]) -> u32 {
     if !protocol::feature(r, b"source_http_bytes_v1") || !protocol::feature(r, b"source_http_cookie_session_v1") {

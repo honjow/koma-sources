@@ -2,7 +2,7 @@
   "id": "com.comicpolaris.ja.koma",
   "sourceId": "com.comicpolaris.ja.koma",
   "name": "COMICポラリス",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "language": "ja",
   "homepage": "https://kirapo.jp/polaris",
   "nsfw": false,
@@ -203,11 +203,11 @@
         "ko": "COMICポラリス"
       },
       "source.description": {
-        "zh-Hans": "フレックスコミックス旗下 COMIC ポラリス，连载《同居人はひざ、時々、頭のうえ。》《おじさんはカワイイものがお好き。》等细腻日常漫画。本源仅收录「きらポ」门户中的ポラリス品牌及其公开章节，不含其他品牌。",
-        "zh-Hant": "フレックスコミックス旗下 COMIC ポラリス，連載《同居人はひざ、時々、頭のうえ。》《おじさんはカワイイものがお好き。》等細膩日常漫畫。本源僅收錄「きらポ」入口中的ポラリス品牌與公開章節，不含其他品牌。",
-        "en": "Flex Comix’s COMIC Polaris publishes character-driven manga including 同居人はひざ、時々、頭のうえ。 and おじさんはカワイイものがお好き。. This edition covers the Polaris label on Kiraboshi Portal and its public episodes, excluding the portal’s other labels.",
-        "ja": "フレックスコミックスの COMICポラリス。『同居人はひざ、時々、頭のうえ。』『おじさんはカワイイものがお好き。』などの作品を連載。本ソースは「きらポ」のポラリス作品と公開中のエピソードのみを収録し、他レーベルは含みません。",
-        "ko": "플렉스 코믹스의 COMIC Polaris에서 『同居人はひざ、時々、頭のうえ。』와 『おじさんはカワイイものがお好き。』 같은 섬세한 일상 만화를 만날 수 있습니다. 키라포 포털의 Polaris 작품과 공개 회차만 제공하며 다른 레이블은 포함하지 않습니다."
+        "zh-Hans": "北极星漫画擅长写柔软的日常，不善交际的作家与猫轮流讲述同居生活，喜欢可爱小物的大叔也有自己的温暖小故事。",
+        "zh-Hant": "北極星漫畫擅長寫柔軟的日常，不善交際的作家與貓輪流講述同居生活，喜歡可愛小物的大叔也有自己的溫暖小故事。",
+        "en": "COMIC Polaris finds warmth in everyday life. A lonely novelist and his cat take turns telling the story of living together, and a man with a soft spot for cute things gets a story of his own.",
+        "ja": "COMICポラリスのやさしい日常漫画。人付き合いが苦手な小説家と猫がそれぞれの目線で同居を語り、可愛いもの好きのおじさんにも心温まる物語があります。",
+        "ko": "코믹 폴라리스는 다정한 일상을 그립니다. 사람을 어려워하는 소설가와 고양이가 각자의 눈으로 동거를 이야기하고, 귀여운 물건을 좋아하는 아저씨도 주인공이 됩니다."
       },
       "listing.popular": {
         "zh-Hans": "作品目录",
@@ -418,15 +418,15 @@
         "ko": "COMICポラリス"
       },
       "description": {
-        "zh-Hans": "フレックスコミックス旗下 COMIC ポラリス，连载《同居人はひざ、時々、頭のうえ。》《おじさんはカワイイものがお好き。》等细腻日常漫画。本源仅收录「きらポ」门户中的ポラリス品牌及其公开章节，不含其他品牌。",
-        "zh-Hant": "フレックスコミックス旗下 COMIC ポラリス，連載《同居人はひざ、時々、頭のうえ。》《おじさんはカワイイものがお好き。》等細膩日常漫畫。本源僅收錄「きらポ」入口中的ポラリス品牌與公開章節，不含其他品牌。",
-        "en": "Flex Comix’s COMIC Polaris publishes character-driven manga including 同居人はひざ、時々、頭のうえ。 and おじさんはカワイイものがお好き。. This edition covers the Polaris label on Kiraboshi Portal and its public episodes, excluding the portal’s other labels.",
-        "ja": "フレックスコミックスの COMICポラリス。『同居人はひざ、時々、頭のうえ。』『おじさんはカワイイものがお好き。』などの作品を連載。本ソースは「きらポ」のポラリス作品と公開中のエピソードのみを収録し、他レーベルは含みません。",
-        "ko": "플렉스 코믹스의 COMIC Polaris에서 『同居人はひざ、時々、頭のうえ。』와 『おじさんはカワイイものがお好き。』 같은 섬세한 일상 만화를 만날 수 있습니다. 키라포 포털의 Polaris 작품과 공개 회차만 제공하며 다른 레이블은 포함하지 않습니다."
+        "zh-Hans": "北极星漫画擅长写柔软的日常，不善交际的作家与猫轮流讲述同居生活，喜欢可爱小物的大叔也有自己的温暖小故事。",
+        "zh-Hant": "北極星漫畫擅長寫柔軟的日常，不善交際的作家與貓輪流講述同居生活，喜歡可愛小物的大叔也有自己的溫暖小故事。",
+        "en": "COMIC Polaris finds warmth in everyday life. A lonely novelist and his cat take turns telling the story of living together, and a man with a soft spot for cute things gets a story of his own.",
+        "ja": "COMICポラリスのやさしい日常漫画。人付き合いが苦手な小説家と猫がそれぞれの目線で同居を語り、可愛いもの好きのおじさんにも心温まる物語があります。",
+        "ko": "코믹 폴라리스는 다정한 일상을 그립니다. 사람을 어려워하는 소설가와 고양이가 각자의 눈으로 동거를 이야기하고, 귀여운 물건을 좋아하는 아저씨도 주인공이 됩니다."
       }
     }
   },
-  "useSearchForFilters": true,
+  "useSearchForFilters": false,
   "assetProvenance": {
     "icon": {
       "sourceUrl": "https://kirapo.jp/img/apple-touch-icon.png",
@@ -470,5 +470,12 @@
   ],
   "wasmBuild": {
     "imageProcessorCrate": "koma_polaris_ptimg_processor"
+  },
+  "localizedDescriptions": {
+    "zh-Hans": "北极星漫画擅长写柔软的日常，不善交际的作家与猫轮流讲述同居生活，喜欢可爱小物的大叔也有自己的温暖小故事。",
+    "zh-Hant": "北極星漫畫擅長寫柔軟的日常，不善交際的作家與貓輪流講述同居生活，喜歡可愛小物的大叔也有自己的溫暖小故事。",
+    "en": "COMIC Polaris finds warmth in everyday life. A lonely novelist and his cat take turns telling the story of living together, and a man with a soft spot for cute things gets a story of his own.",
+    "ja": "COMICポラリスのやさしい日常漫画。人付き合いが苦手な小説家と猫がそれぞれの目線で同居を語り、可愛いもの好きのおじさんにも心温まる物語があります。",
+    "ko": "코믹 폴라리스는 다정한 일상을 그립니다. 사람을 어려워하는 소설가와 고양이가 각자의 눈으로 동거를 이야기하고, 귀여운 물건을 좋아하는 아저씨도 주인공이 됩니다."
   }
 }

@@ -1,6 +1,8 @@
 # GlobalComix（阿拉伯语 / العربية）
 
-GlobalComix 阿拉伯语漫画分区，收录《⁨خطوة واحدة نحوي⁩》等创作者作品的阿语版本。仅提供原站无需登录即可阅读的免费章节。
+在阿拉伯语独立漫画里读重逢悬疑、叙利亚山村的诅咒传说，也能看见海外奇幻故事换上阿语对白后的模样。
+
+文案核对依据为对应语种的 [GlobalComix 目录](https://globalcomix.com/browse/ar/comics) 和实际目录接口返回的作品页，取样 [样本 1](https://globalcomix.com/c/the-legend-of-de-lith), [样本 2](https://globalcomix.com/c/comic-df1abe831652)。
 
 ID `com.globalcomix.ar.koma`，语言`ar`（العربية），版本0.1.0，API0.2，nsfw=true、contentRating=nsfw，最低Koma1.5.5。五语资料完整；零参source_info固定英文简介，与metadata/presentation同一基准文案投影。直接复用既有globalcomix_common.rs、globalcomix_comments.rs、globalcomix_ui.rs；本波仅更新共享模块的一行适用范围注释，解析、权限、设置和输出逻辑不变；既有es/it/pt源文件不修改。
 

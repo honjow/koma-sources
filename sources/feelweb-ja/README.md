@@ -1,6 +1,6 @@
 # FEEL web
 
-祥传社旗下 FEEL YOUNG、Manga Jam、onBLUE 与 SHODENSHA COMICS 的官方免费漫画站，收录《女の園の星》等作品，每周五更新。阅读范围以原站当前公开章节为准。
+祥传社把《女校之星》的冷幽默、女性主角的生活与情感故事，以及 onBLUE 的男性恋爱漫画汇成一份各有性格的读物。
 
 源ID `com.feelweb.ja.koma`，日语 `ja`，safe，版本0.1.0，最低Koma 1.5.5。源码与素材仅新增在本目录；既有书源、tools、image-processors及eighteenmanhua本地改动保持不变。
 

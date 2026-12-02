@@ -27,9 +27,32 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "快看是《怦然心动》《甜美的咬痕》《谷围南亭》等国创条漫的连载平台。作品既有校园恋爱，也有悬疑与奇幻，部分章节需购买。",
-        "zh-Hant": "快看是《怦然心動》《甜美的咬痕》《谷圍南亭》等中國原創條漫的連載平台。作品既有校園愛情，也有懸疑與奇幻，部分章節須購買。",
-        "en": "Kuaikan publishes original Chinese webcomics such as Ranran Xindong, Sweet Bite Marks and Guwei Nanting. Its series range from school romance to supernatural suspense, and some episodes are paid."
+        "zh-Hans": "快看的国创彩色条漫，从《谷围南亭》的岭南民俗悬疑，到独家签约的青春恋爱长篇，都用竖屏画幅带读者入戏。",
+        "zh-Hant": "快看的中國原創彩色條漫，從《谷圍南亭》的嶺南民俗懸疑，到獨家簽約的青春戀愛長篇，都用直式畫幅帶讀者入戲。",
+        "en": "Kuaikan’s original Chinese color webcomics range from the Lingnan folklore mystery Guwei Nanting to exclusive coming-of-age romances, all told in a vertical scroll.",
+        "ja": "快看の中国オリジナル縦読みカラー漫画。嶺南の民俗を題材にしたサスペンス『谷囲南亭』から、独占契約の長編青春恋愛までそろいます。",
+        "ko": "콰이칸의 중국 오리지널 컬러 웹툰입니다. 링난 민속을 담은 미스터리 《곡위남정》부터 독점 계약 청춘 로맨스 장편까지 세로 스크롤로 읽을 수 있습니다."
+      }
+    }
+  },
+  "version": "0.1.15",
+  "localizedDescriptions": {
+    "zh-Hans": "快看的国创彩色条漫，从《谷围南亭》的岭南民俗悬疑，到独家签约的青春恋爱长篇，都用竖屏画幅带读者入戏。",
+    "zh-Hant": "快看的中國原創彩色條漫，從《谷圍南亭》的嶺南民俗懸疑，到獨家簽約的青春戀愛長篇，都用直式畫幅帶讀者入戲。",
+    "en": "Kuaikan’s original Chinese color webcomics range from the Lingnan folklore mystery Guwei Nanting to exclusive coming-of-age romances, all told in a vertical scroll.",
+    "ja": "快看の中国オリジナル縦読みカラー漫画。嶺南の民俗を題材にしたサスペンス『谷囲南亭』から、独占契約の長編青春恋愛までそろいます。",
+    "ko": "콰이칸의 중국 오리지널 컬러 웹툰입니다. 링난 민속을 담은 미스터리 《곡위남정》부터 독점 계약 청춘 로맨스 장편까지 세로 스크롤로 읽을 수 있습니다."
+  },
+  "presentation": {
+    "version": 1,
+    "defaultLocale": "zh-Hant",
+    "texts": {
+      "description": {
+        "zh-Hans": "快看的国创彩色条漫，从《谷围南亭》的岭南民俗悬疑，到独家签约的青春恋爱长篇，都用竖屏画幅带读者入戏。",
+        "zh-Hant": "快看的中國原創彩色條漫，從《谷圍南亭》的嶺南民俗懸疑，到獨家簽約的青春戀愛長篇，都用直式畫幅帶讀者入戲。",
+        "en": "Kuaikan’s original Chinese color webcomics range from the Lingnan folklore mystery Guwei Nanting to exclusive coming-of-age romances, all told in a vertical scroll.",
+        "ja": "快看の中国オリジナル縦読みカラー漫画。嶺南の民俗を題材にしたサスペンス『谷囲南亭』から、独占契約の長編青春恋愛までそろいます。",
+        "ko": "콰이칸의 중국 오리지널 컬러 웹툰입니다. 링난 민속을 담은 미스터리 《곡위남정》부터 독점 계약 청춘 로맨스 장편까지 세로 스크롤로 읽을 수 있습니다."
       }
     }
   }

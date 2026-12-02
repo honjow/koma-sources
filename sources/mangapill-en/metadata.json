@@ -11,11 +11,11 @@
     "ko": "Mangapill"
   },
   "localizedDescriptions": {
-    "zh-Hans": "英语漫画书库，收录《ONE PIECE》《Berserk》《Gachiakuta》等作品，也有短篇、同人志及英语原创漫画。原站已停止收录韩漫。",
-    "zh-Hant": "英語漫畫書庫，收錄《ONE PIECE》《Berserk》《Gachiakuta》等作品，也有短篇、同人誌及英語原創漫畫。原站已停止收錄韓漫。",
-    "en": "An English manga library featuring One Piece, Berserk and Gachiakuta, with one-shots, doujinshi and original English comics. The site no longer carries manhwa.",
-    "ja": "『ONE PIECE』『ベルセルク』『ガチアクタ』などを英語で掲載。読切、同人誌、英語のオリジナル漫画も扱っています。韓国漫画の掲載は終了しています。",
-    "ko": "One Piece, Berserk, Gachiakuta 등을 영어로 제공하며, 단편과 동인지, 영어 오리지널 만화도 수록합니다. 한국 만화 제공은 종료되었습니다."
+    "zh-Hans": "版面清爽，方便追读日漫英译。连载新章与经典旧作都能翻到，还能发掘不少一话读完的短篇和同人漫画。",
+    "zh-Hant": "版面清爽，方便追讀日漫英譯。連載新章與經典舊作都能翻到，還能發掘不少一話讀完的短篇和同人漫畫。",
+    "en": "A clean reading layout for Japanese manga in English. Catch up on new chapters, revisit older classics, or dig into one-shots and fan comics.",
+    "ja": "すっきりした画面で日本の漫画の英訳を読めます。連載の新着話や往年の名作を楽しめるほか、読み切りや同人漫画も見つかります。",
+    "ko": "깔끔한 화면에서 일본 만화의 영어판을 읽을 수 있습니다. 연재 최신화와 고전 명작을 찾아보고, 한 화로 끝나는 단편이나 동인 만화도 발굴해 보세요."
   },
   "localization": {
     "version": 1,
@@ -540,11 +540,11 @@
         "ko": "Mangapill"
       },
       "source.description": {
-        "zh-Hans": "英语漫画书库，收录《ONE PIECE》《Berserk》《Gachiakuta》等作品，也有短篇、同人志及英语原创漫画。原站已停止收录韩漫。",
-        "zh-Hant": "英語漫畫書庫，收錄《ONE PIECE》《Berserk》《Gachiakuta》等作品，也有短篇、同人誌及英語原創漫畫。原站已停止收錄韓漫。",
-        "en": "An English manga library featuring One Piece, Berserk and Gachiakuta, with one-shots, doujinshi and original English comics. The site no longer carries manhwa.",
-        "ja": "『ONE PIECE』『ベルセルク』『ガチアクタ』などを英語で掲載。読切、同人誌、英語のオリジナル漫画も扱っています。韓国漫画の掲載は終了しています。",
-        "ko": "One Piece, Berserk, Gachiakuta 등을 영어로 제공하며, 단편과 동인지, 영어 오리지널 만화도 수록합니다. 한국 만화 제공은 종료되었습니다."
+        "zh-Hans": "版面清爽，方便追读日漫英译。连载新章与经典旧作都能翻到，还能发掘不少一话读完的短篇和同人漫画。",
+        "zh-Hant": "版面清爽，方便追讀日漫英譯。連載新章與經典舊作都能翻到，還能發掘不少一話讀完的短篇和同人漫畫。",
+        "en": "A clean reading layout for Japanese manga in English. Catch up on new chapters, revisit older classics, or dig into one-shots and fan comics.",
+        "ja": "すっきりした画面で日本の漫画の英訳を読めます。連載の新着話や往年の名作を楽しめるほか、読み切りや同人漫画も見つかります。",
+        "ko": "깔끔한 화면에서 일본 만화의 영어판을 읽을 수 있습니다. 연재 최신화와 고전 명작을 찾아보고, 한 화로 끝나는 단편이나 동인 만화도 발굴해 보세요."
       }
     }
   },
@@ -557,5 +557,17 @@
         "mangapill.com"
       ]
     }
-  ]
+  ],
+  "presentation": {
+    "texts": {
+      "description": {
+        "zh-Hans": "版面清爽，方便追读日漫英译。连载新章与经典旧作都能翻到，还能发掘不少一话读完的短篇和同人漫画。",
+        "zh-Hant": "版面清爽，方便追讀日漫英譯。連載新章與經典舊作都能翻到，還能發掘不少一話讀完的短篇和同人漫畫。",
+        "en": "A clean reading layout for Japanese manga in English. Catch up on new chapters, revisit older classics, or dig into one-shots and fan comics.",
+        "ja": "すっきりした画面で日本の漫画の英訳を読めます。連載の新着話や往年の名作を楽しめるほか、読み切りや同人漫画も見つかります。",
+        "ko": "깔끔한 화면에서 일본 만화의 영어판을 읽을 수 있습니다. 연재 최신화와 고전 명작을 찾아보고, 한 화로 끝나는 단편이나 동인 만화도 발굴해 보세요."
+      }
+    }
+  },
+  "version": "0.1.1"
 }

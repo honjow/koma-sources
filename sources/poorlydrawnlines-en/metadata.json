@@ -2,7 +2,7 @@
   "id": "com.poorlydrawnlines.en.koma",
   "sourceId": "com.poorlydrawnlines.en.koma",
   "name": "Poorly Drawn Lines",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "language": "en",
   "homepage": "https://poorlydrawnlines.com",
   "nsfw": false,
@@ -27,11 +27,11 @@
         "ko": "Poorly Drawn Lines"
       },
       "description": {
-        "zh-Hans": "Reza Farazmand 的《Poorly Drawn Lines》用简洁画风描绘动物与人类的荒诞日常，收录《On the Road》《Through it All》等官网漫画短篇；博客、图书宣传、新闻及动画宣传帖不在收录范围内。",
-        "zh-Hant": "Reza Farazmand 的《Poorly Drawn Lines》用簡潔畫風描繪動物與人類的荒誕日常，收錄《On the Road》《Through it All》等官網漫畫短篇；部落格、圖書宣傳、新聞及動畫宣傳貼文不在收錄範圍內。",
-        "en": "Reza Farazmand’s Poorly Drawn Lines turns everyday life into absurd encounters between people and animals, including strips such as On the Road and Through it All. This edition covers the creator’s comic category, excluding blog posts, book promotions, news and animation announcements.",
-        "ja": "Reza Farazmandの『Poorly Drawn Lines』は、人間や動物の不条理な日常をシンプルな絵で描く短編漫画。『On the Road』『Through it All』など公式サイトの漫画欄を収録し、ブログ、書籍の宣伝、ニュース、アニメの告知は除外します。",
-        "ko": "Reza Farazmand의 『Poorly Drawn Lines』는 간결한 그림으로 인간과 동물의 황당한 일상을 담은 짧은 만화입니다. 『On the Road』와 『Through it All』 등 공식 만화란을 제공하며, 블로그·도서 홍보·뉴스·애니메이션 홍보 글은 제외합니다."
+        "zh-Hans": "雷扎·法拉兹曼德用寥寥几笔画出一本正经的动物，让平常的一句闲聊在最后一格拐进冷面又荒唐的笑话里。",
+        "zh-Hant": "雷札・法拉茲曼德用寥寥幾筆畫出一本正經的動物，讓平常的一句閒聊在最後一格拐進冷面又荒唐的笑話裡。",
+        "en": "Reza Farazmand gives his animals a few lines and a straight face, then lets an ordinary conversation take a wonderfully absurd turn in the last panel.",
+        "ja": "レザ・ファラズマンドが少ない線で描く、真顔の動物たち。何げない会話が最後のコマで不条理な笑いに転がります。",
+        "ko": "레자 파라즈만드는 몇 줄의 선으로 진지한 표정의 동물을 그립니다. 평범한 잡담은 마지막 칸에서 엉뚱하고 무심한 농담으로 뒤집힙니다."
       }
     }
   },
@@ -264,11 +264,11 @@
         "ko": "Poorly Drawn Lines"
       },
       "source.description": {
-        "zh-Hans": "Reza Farazmand 的《Poorly Drawn Lines》用简洁画风描绘动物与人类的荒诞日常，收录《On the Road》《Through it All》等官网漫画短篇；博客、图书宣传、新闻及动画宣传帖不在收录范围内。",
-        "zh-Hant": "Reza Farazmand 的《Poorly Drawn Lines》用簡潔畫風描繪動物與人類的荒誕日常，收錄《On the Road》《Through it All》等官網漫畫短篇；部落格、圖書宣傳、新聞及動畫宣傳貼文不在收錄範圍內。",
-        "en": "Reza Farazmand’s Poorly Drawn Lines turns everyday life into absurd encounters between people and animals, including strips such as On the Road and Through it All. This edition covers the creator’s comic category, excluding blog posts, book promotions, news and animation announcements.",
-        "ja": "Reza Farazmandの『Poorly Drawn Lines』は、人間や動物の不条理な日常をシンプルな絵で描く短編漫画。『On the Road』『Through it All』など公式サイトの漫画欄を収録し、ブログ、書籍の宣伝、ニュース、アニメの告知は除外します。",
-        "ko": "Reza Farazmand의 『Poorly Drawn Lines』는 간결한 그림으로 인간과 동물의 황당한 일상을 담은 짧은 만화입니다. 『On the Road』와 『Through it All』 등 공식 만화란을 제공하며, 블로그·도서 홍보·뉴스·애니메이션 홍보 글은 제외합니다."
+        "zh-Hans": "雷扎·法拉兹曼德用寥寥几笔画出一本正经的动物，让平常的一句闲聊在最后一格拐进冷面又荒唐的笑话里。",
+        "zh-Hant": "雷札・法拉茲曼德用寥寥幾筆畫出一本正經的動物，讓平常的一句閒聊在最後一格拐進冷面又荒唐的笑話裡。",
+        "en": "Reza Farazmand gives his animals a few lines and a straight face, then lets an ordinary conversation take a wonderfully absurd turn in the last panel.",
+        "ja": "レザ・ファラズマンドが少ない線で描く、真顔の動物たち。何げない会話が最後のコマで不条理な笑いに転がります。",
+        "ko": "레자 파라즈만드는 몇 줄의 선으로 진지한 표정의 동물을 그립니다. 평범한 잡담은 마지막 칸에서 엉뚱하고 무심한 농담으로 뒤집힙니다."
       }
     }
   },
@@ -282,7 +282,7 @@
       "periodMs": 500
     }
   ],
-  "useSearchForFilters": true,
+  "useSearchForFilters": false,
   "assetProvenance": {
     "icon": {
       "sourceUrl": "https://poorlydrawnlines.com/wp-content/uploads/2024/04/cropped-mouse-favicon-transparent-192x192.png",

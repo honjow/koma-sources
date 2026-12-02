@@ -146,11 +146,11 @@
         "ko": "코믹 어스 스타"
       },
       "source.description": {
-        "zh-Hans": "Earth Star Entertainment 官方漫画站，收录《向山进发》《战国小町苦劳谭》等作品，以及轻小说改编漫画、原创连载和读切。阅读范围以原站公开话为准。",
-        "zh-Hant": "Earth Star Entertainment 官方漫畫站，收錄《前進吧！登山少女》《戰國小町苦勞譚》等作品，以及輕小說改編漫畫、原創連載與短篇。閱讀範圍以原站公開話為準。",
-        "en": "Earth Star Entertainment’s official manga site, home to Encouragement of Climb and Sengoku Komachi Kuroutan alongside light novel adaptations, original series and one-shots. Reading is limited to publicly available chapters.",
-        "ja": "アース・スター エンターテイメントの公式マンガサイト。『ヤマノススメ』『戦国小町苦労譚』をはじめ、ライトノベルのコミカライズ、オリジナル連載、読切を掲載。原サイトで無料公開中の話を読めます。",
-        "ko": "《야마노스스메》와 《전국 코마치 고생담》을 비롯해 라이트 노벨 원작 만화, 오리지널 연재작과 단편을 제공하는 어스 스타 엔터테인먼트 공식 만화 사이트입니다. 사이트에서 무료로 공개한 회차를 읽을 수 있습니다."
+        "zh-Hans": "从《向山进发》的少女登山到《战国小町苦劳谭》的穿越种田，地球之星把户外兴趣和轻小说式的异世界冒险都画成了连载。",
+        "zh-Hant": "從《向山進發》的少女登山到《戰國小町苦勞譚》的穿越種田，地球之星把戶外興趣和輕小說式的異世界冒險都畫成了連載。",
+        "en": "Earth Star’s serials range from the girls’ hiking adventures of Encouragement of Climb to the time-travel farming of Sengoku Komachi Kuroutan, with plenty of light-novel fantasy in between.",
+        "ja": "少女たちが山に登る『ヤマノススメ』から、戦国時代へ飛んで農業に挑む『戦国小町苦労譚』まで。アウトドアもライトノベル原作の異世界冒険も楽しめます。",
+        "ko": "소녀들의 등산을 그린 《야마노스스메》부터 전국시대로 건너가 농사를 짓는 《전국 코마치 고생담》까지, 야외 활동과 라이트 노벨 원작의 이세계 모험을 함께 만날 수 있습니다."
       },
       "collection.all": {
         "zh-Hans": "全部作品",
@@ -310,5 +310,26 @@
     "en": "Comic Earth Star",
     "ja": "コミック アース・スター",
     "ko": "코믹 어스 스타"
-  }
+  },
+  "localizedDescriptions": {
+    "zh-Hans": "从《向山进发》的少女登山到《战国小町苦劳谭》的穿越种田，地球之星把户外兴趣和轻小说式的异世界冒险都画成了连载。",
+    "zh-Hant": "從《向山進發》的少女登山到《戰國小町苦勞譚》的穿越種田，地球之星把戶外興趣和輕小說式的異世界冒險都畫成了連載。",
+    "en": "Earth Star’s serials range from the girls’ hiking adventures of Encouragement of Climb to the time-travel farming of Sengoku Komachi Kuroutan, with plenty of light-novel fantasy in between.",
+    "ja": "少女たちが山に登る『ヤマノススメ』から、戦国時代へ飛んで農業に挑む『戦国小町苦労譚』まで。アウトドアもライトノベル原作の異世界冒険も楽しめます。",
+    "ko": "소녀들의 등산을 그린 《야마노스스메》부터 전국시대로 건너가 농사를 짓는 《전국 코마치 고생담》까지, 야외 활동과 라이트 노벨 원작의 이세계 모험을 함께 만날 수 있습니다."
+  },
+  "presentation": {
+    "version": 1,
+    "defaultLocale": "ja",
+    "texts": {
+      "description": {
+        "zh-Hans": "从《向山进发》的少女登山到《战国小町苦劳谭》的穿越种田，地球之星把户外兴趣和轻小说式的异世界冒险都画成了连载。",
+        "zh-Hant": "從《向山進發》的少女登山到《戰國小町苦勞譚》的穿越種田，地球之星把戶外興趣和輕小說式的異世界冒險都畫成了連載。",
+        "en": "Earth Star’s serials range from the girls’ hiking adventures of Encouragement of Climb to the time-travel farming of Sengoku Komachi Kuroutan, with plenty of light-novel fantasy in between.",
+        "ja": "少女たちが山に登る『ヤマノススメ』から、戦国時代へ飛んで農業に挑む『戦国小町苦労譚』まで。アウトドアもライトノベル原作の異世界冒険も楽しめます。",
+        "ko": "소녀들의 등산을 그린 《야마노스스메》부터 전국시대로 건너가 농사를 짓는 《전국 코마치 고생담》까지, 야외 활동과 라이트 노벨 원작의 이세계 모험을 함께 만날 수 있습니다."
+      }
+    }
+  },
+  "version": "0.1.1"
 }

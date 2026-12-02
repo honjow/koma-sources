@@ -4,7 +4,7 @@
   "nsfw": false,
   "contentRating": "safe",
   "minAppVersion": "1.5.5",
-  "useSearchForFilters": true,
+  "useSearchForFilters": false,
   "localizedNames": {
     "zh-Hans": "Hive Toon",
     "zh-Hant": "Hive Toon",
@@ -339,11 +339,11 @@
         "ko": "현재 호스트에서 필요한 이미지 복원을 지원하지 않습니다."
       },
       "source.description": {
-        "zh-Hans": "Hive Toon 的英语韩漫目录，收录《Bizarre Restaurant》《Lookism》等作品，侧重动作、奇幻与武侠连载。",
-        "zh-Hant": "Hive Toon 的英語韓漫目錄，收錄《Bizarre Restaurant》《Lookism》等作品，側重動作、奇幻與武俠連載。",
-        "en": "Hive Toon carries English translations of Korean webcomics such as Bizarre Restaurant and Lookism, with a strong focus on action, fantasy and martial arts serials.",
-        "ja": "Hive Toonの英語版韓国漫画。『Bizarre Restaurant』『Lookism』など、アクション、ファンタジー、武侠の連載を中心に掲載しています。",
-        "ko": "Bizarre Restaurant, Lookism 등 한국 웹툰의 영어 번역을 제공하는 Hive Toon입니다. 액션, 판타지, 무협 연재작을 중심으로 구성되어 있습니다."
+        "zh-Hans": "街头群架、校园身份反转，还有拳拳到肉的江湖武斗。这里的英文韩漫连载适合喜欢硬派动作和灰色人物的读者。",
+        "zh-Hant": "街頭群架、校园身分反转，還有拳拳到肉的江湖武鬥。這裡的英文韩漫連載適合喜歡硬派动作和灰色人物的讀者。",
+        "en": "Hive Toon’s English manhwa lineup goes from street brawls and high-school identity switches to brutal martial-arts feuds, with plenty of morally gray characters.",
+        "ja": "街の乱闘、学園での立場の逆転、武林の激しい抗争。ハードなアクションや一筋縄ではいかない人物が好きな読者向けの英語ウェブ漫画がそろいます。",
+        "ko": "길거리 난투, 학교에서 뒤집히는 정체, 거친 무림의 싸움까지. 강렬한 액션과 선악이 뚜렷하지 않은 인물을 좋아하는 독자에게 어울리는 영어 웹툰 연재입니다."
       },
       "filter.provider": {
         "zh-Hans": "原站顺序",
@@ -365,11 +365,11 @@
         "ko": "Hive Toon"
       },
       "description": {
-        "zh-Hans": "Hive Toon 的英语韩漫目录，收录《Bizarre Restaurant》《Lookism》等作品，侧重动作、奇幻与武侠连载。",
-        "zh-Hant": "Hive Toon 的英語韓漫目錄，收錄《Bizarre Restaurant》《Lookism》等作品，側重動作、奇幻與武俠連載。",
-        "en": "Hive Toon carries English translations of Korean webcomics such as Bizarre Restaurant and Lookism, with a strong focus on action, fantasy and martial arts serials.",
-        "ja": "Hive Toonの英語版韓国漫画。『Bizarre Restaurant』『Lookism』など、アクション、ファンタジー、武侠の連載を中心に掲載しています。",
-        "ko": "Bizarre Restaurant, Lookism 등 한국 웹툰의 영어 번역을 제공하는 Hive Toon입니다. 액션, 판타지, 무협 연재작을 중심으로 구성되어 있습니다."
+        "zh-Hans": "街头群架、校园身份反转，还有拳拳到肉的江湖武斗。这里的英文韩漫连载适合喜欢硬派动作和灰色人物的读者。",
+        "zh-Hant": "街頭群架、校园身分反转，還有拳拳到肉的江湖武鬥。這裡的英文韩漫連載適合喜歡硬派动作和灰色人物的讀者。",
+        "en": "Hive Toon’s English manhwa lineup goes from street brawls and high-school identity switches to brutal martial-arts feuds, with plenty of morally gray characters.",
+        "ja": "街の乱闘、学園での立場の逆転、武林の激しい抗争。ハードなアクションや一筋縄ではいかない人物が好きな読者向けの英語ウェブ漫画がそろいます。",
+        "ko": "길거리 난투, 학교에서 뒤집히는 정체, 거친 무림의 싸움까지. 강렬한 액션과 선악이 뚜렷하지 않은 인물을 좋아하는 독자에게 어울리는 영어 웹툰 연재입니다."
       }
     }
   },
@@ -410,5 +410,6 @@
       "originalSha256": "977c13055b4b180038ddd524fd8cfbb64264815b3596410632f9e8c370e49394",
       "processing": "Use the official native 512x527 header mark, not the blurred 180px/PWA derivatives. Flood-fill only background connected to the outer image border, stopping at the complete original red ring; remove outside matte/shadow, retain inner black/red artwork. Crop transparent exterior and center at native resolution, no upscaling or redraw."
     }
-  }
+  },
+  "version": "0.1.1"
 }

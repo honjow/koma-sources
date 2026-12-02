@@ -18,11 +18,11 @@
     "defaultLocale": "en",
     "messages": {
       "source.description": {
-        "zh-Hans": "GlobalComix 泰语漫画分区，收录《Dr. Quench》等创作者作品的泰语版本。仅提供原站无需登录即可阅读的免费章节。",
-        "zh-Hant": "GlobalComix 泰語漫畫分區，收錄《Dr. Quench》等創作者作品的泰語版本。僅提供原站免登入即可閱讀的免費章節。",
-        "en": "GlobalComix’s Thai catalogue includes creator releases such as Dr. Quench. Reading is limited to chapters available free without signing in.",
-        "ja": "『Dr. Quench』などのタイ語版を掲載する GlobalComix のカタログ。ログイン不要の無料公開話を読めます。",
-        "ko": "《Dr. Quench》 등 창작자 작품의 태국어판을 제공하는 GlobalComix 카탈로그입니다. 로그인 없이 무료로 공개된 회차만 읽을 수 있습니다."
+        "zh-Hans": "泰语目录把本土史诗《拉玛坚》画成漫画，也收录由泰语恐怖小说改编的密室惊悚故事，以及海外漫画的泰语版。",
+        "zh-Hant": "泰語目錄把本土史詩《拉瑪堅》畫成漫畫，也收錄由泰語恐怖小說改編的密室驚悚故事，以及海外漫畫的泰語版。",
+        "en": "GlobalComix in Thai features comics based on the Thai epic Ramakien and a locked-room thriller adapted from a Thai horror novel, alongside Thai editions of international titles.",
+        "ja": "タイ語版には、タイの叙事詩『ラーマキエン』の漫画化やタイ語のホラー小説を原作とした密室スリラー、海外漫画のタイ語訳が並びます。",
+        "ko": "태국어 목록에는 태국 서사시 《라마끼엔》을 옮긴 만화, 태국어 공포 소설을 바탕으로 한 밀실 스릴러, 해외 만화의 태국어판이 있습니다."
       },
       "listing.popular": {
         "zh-Hans": "热门漫画",
@@ -190,11 +190,11 @@
         "ko": "GlobalComix"
       },
       "description": {
-        "zh-Hans": "GlobalComix 泰语漫画分区，收录《Dr. Quench》等创作者作品的泰语版本。仅提供原站无需登录即可阅读的免费章节。",
-        "zh-Hant": "GlobalComix 泰語漫畫分區，收錄《Dr. Quench》等創作者作品的泰語版本。僅提供原站免登入即可閱讀的免費章節。",
-        "en": "GlobalComix’s Thai catalogue includes creator releases such as Dr. Quench. Reading is limited to chapters available free without signing in.",
-        "ja": "『Dr. Quench』などのタイ語版を掲載する GlobalComix のカタログ。ログイン不要の無料公開話を読めます。",
-        "ko": "《Dr. Quench》 등 창작자 작품의 태국어판을 제공하는 GlobalComix 카탈로그입니다. 로그인 없이 무료로 공개된 회차만 읽을 수 있습니다."
+        "zh-Hans": "泰语目录把本土史诗《拉玛坚》画成漫画，也收录由泰语恐怖小说改编的密室惊悚故事，以及海外漫画的泰语版。",
+        "zh-Hant": "泰語目錄把本土史詩《拉瑪堅》畫成漫畫，也收錄由泰語恐怖小說改編的密室驚悚故事，以及海外漫畫的泰語版。",
+        "en": "GlobalComix in Thai features comics based on the Thai epic Ramakien and a locked-room thriller adapted from a Thai horror novel, alongside Thai editions of international titles.",
+        "ja": "タイ語版には、タイの叙事詩『ラーマキエン』の漫画化やタイ語のホラー小説を原作とした密室スリラー、海外漫画のタイ語訳が並びます。",
+        "ko": "태국어 목록에는 태국 서사시 《라마끼엔》을 옮긴 만화, 태국어 공포 소설을 바탕으로 한 밀실 스릴러, 해외 만화의 태국어판이 있습니다."
       },
       "author": {
         "zh-Hans": "Koma 书源贡献者",
@@ -207,5 +207,6 @@
   },
   "id": "com.globalcomix.th.koma",
   "nsfw": true,
-  "contentRating": "nsfw"
+  "contentRating": "nsfw",
+  "version": "0.1.1"
 }

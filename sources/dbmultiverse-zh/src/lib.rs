@@ -16,7 +16,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "以《龙珠Z》为基础的网络漫画，本源连接官网中文入口；部分章节保留外文对白。",
+    description: "《龙珠多元宇宙》的创作者中文版。平行世界的战士齐聚比武大会，特别篇回到各个宇宙，讲同一段历史如何走向不同结局。",
     content_rating: "safe",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {
@@ -599,7 +599,7 @@ fn run_get_pages(req: &[u8]) -> u32 {
 fn run_get_listings(_req: &[u8]) -> u32 {
     response_buffer().write_success(
         "get_listings",
-        r#"{"listings":[{"id":"popular","name":"热门","supportsPaging":false}]}"#.as_bytes(),
+        r#"{"listings":[{"id":"popular","name":"热门","supportsPaging":false,"supportsFilters":false}]}"#.as_bytes(),
     )
 }
 fn run_get_image_request(req: &[u8]) -> u32 {
@@ -623,7 +623,10 @@ fn run_get_home(_req: &[u8]) -> u32 {
     write_error("get_home", "unsupported", "not supported")
 }
 fn run_get_filters(_req: &[u8]) -> u32 {
-    write_error("get_filters", "unsupported", "not supported")
+    response_buffer().write_success(
+        "get_filters",
+        br#"{"useSearchForFilters":false,"filters":[]}"#,
+    )
 }
 fn run_get_settings(_req: &[u8]) -> u32 {
     write_error("get_settings", "unsupported", "not supported")

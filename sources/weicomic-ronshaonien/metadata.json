@@ -14,10 +14,33 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "创漫（Weicomic）公开的 ULTIMATE 原创繁中漫画《隆少年》，单一作品 30 页完整阅读，公开浏览。",
-        "zh-Hant": "創漫（Weicomic）公開的 ULTIMATE 原創繁中漫畫《隆少年》，單一作品 30 頁完整閱讀，公開瀏覽。",
-        "en": "ULTIMATE's original Traditional Chinese comic \"Ronshaonien\" on Weicomic; one title, 30 pages."
+        "zh-Hans": "《隆少年》是台湾漫画作者 ULTIMATE 在创意漫画大乱斗发表的原创短篇，把少年的中二劲和非打不可的热血画成一场对决。",
+        "zh-Hant": "《隆少年》是臺灣漫畫作者 ULTIMATE 在創意漫畫大亂鬥發表的原創短篇，把少年的中二勁和非打不可的熱血畫成一場對決。",
+        "en": "Taiwanese cartoonist ULTIMATE’s one-shot Ron Shaonien turns teenage bravado and the itch for a fight into a spirited showdown on Weicomic.",
+        "ja": "台湾の漫画家ULTIMATEが創意漫画大乱鬥で発表したオリジナル読切『隆少年』。中二病全開の少年たちが、どうしても譲れないバトルに挑みます。",
+        "ko": "대만 만화가 ULTIMATE가 웨이코믹에 발표한 창작 단편 《륭소년》입니다. 중2병 기질을 마음껏 드러내는 소년들이 물러설 수 없는 한판 승부를 벌입니다."
       }
     }
-  }
+  },
+  "localizedDescriptions": {
+    "zh-Hans": "《隆少年》是台湾漫画作者 ULTIMATE 在创意漫画大乱斗发表的原创短篇，把少年的中二劲和非打不可的热血画成一场对决。",
+    "zh-Hant": "《隆少年》是臺灣漫畫作者 ULTIMATE 在創意漫畫大亂鬥發表的原創短篇，把少年的中二勁和非打不可的熱血畫成一場對決。",
+    "en": "Taiwanese cartoonist ULTIMATE’s one-shot Ron Shaonien turns teenage bravado and the itch for a fight into a spirited showdown on Weicomic.",
+    "ja": "台湾の漫画家ULTIMATEが創意漫画大乱鬥で発表したオリジナル読切『隆少年』。中二病全開の少年たちが、どうしても譲れないバトルに挑みます。",
+    "ko": "대만 만화가 ULTIMATE가 웨이코믹에 발표한 창작 단편 《륭소년》입니다. 중2병 기질을 마음껏 드러내는 소년들이 물러설 수 없는 한판 승부를 벌입니다."
+  },
+  "presentation": {
+    "version": 1,
+    "defaultLocale": "zh-Hant",
+    "texts": {
+      "description": {
+        "zh-Hans": "《隆少年》是台湾漫画作者 ULTIMATE 在创意漫画大乱斗发表的原创短篇，把少年的中二劲和非打不可的热血画成一场对决。",
+        "zh-Hant": "《隆少年》是臺灣漫畫作者 ULTIMATE 在創意漫畫大亂鬥發表的原創短篇，把少年的中二勁和非打不可的熱血畫成一場對決。",
+        "en": "Taiwanese cartoonist ULTIMATE’s one-shot Ron Shaonien turns teenage bravado and the itch for a fight into a spirited showdown on Weicomic.",
+        "ja": "台湾の漫画家ULTIMATEが創意漫画大乱鬥で発表したオリジナル読切『隆少年』。中二病全開の少年たちが、どうしても譲れないバトルに挑みます。",
+        "ko": "대만 만화가 ULTIMATE가 웨이코믹에 발표한 창작 단편 《륭소년》입니다. 중2병 기질을 마음껏 드러내는 소년들이 물러설 수 없는 한판 승부를 벌입니다."
+      }
+    }
+  },
+  "version": "0.1.6"
 }

@@ -132,11 +132,11 @@
         "ko": "Seasons"
       },
       "source.description": {
-        "zh-Hans": "文藝春秋旗下的恋爱漫画站，刊载《悪役令嬢のお嫁さま》《ぼくは青くて透明で》等作品，也提供原著小说试读。每周五更新，阅读范围以原站免费公开章节为准。",
-        "zh-Hant": "文藝春秋旗下的戀愛漫畫站，刊載《悪役令嬢のお嫁さま》《ぼくは青くて透明で》等作品，也提供原著小說試讀。每週五更新，閱讀範圍以原站免費公開章節為準。",
-        "en": "Bungeishunju’s romance manga site features titles such as 悪役令嬢のお嫁さま and ぼくは青くて透明で, alongside previews of original novels. It updates on Fridays; reading follows the site’s free chapter availability.",
-        "ja": "文藝春秋の恋愛マンガサイト。『悪役令嬢のお嫁さま』『ぼくは青くて透明で』などを掲載し、原作小説の試し読みも配信。毎週金曜更新で、原サイトの無料公開中の話を読めます。",
-        "ko": "문예춘추의 로맨스 만화 사이트로, 《悪役令嬢のお嫁さま》와 《ぼくは青くて透明で》 등을 연재하며 원작 소설 미리보기도 제공합니다. 매주 금요일에 업데이트되며 무료 공개 중인 회차를 읽을 수 있습니다."
+        "zh-Hans": "文艺春秋把恋爱漫画办成一座四季花园，从反派千金与少女的奇幻情缘，到《我青涩而透明》的少年初恋，各有各的心动。",
+        "zh-Hant": "文藝春秋把戀愛漫畫辦成一座四季花園，從反派千金與少女的奇幻情緣，到《我青澀而透明》的少年初戀，各有各的心動。",
+        "en": "Bungeishunju’s Seasons brings together romances for every season, from a villainess and a girl falling for each other in a fantasy world to the tender first love of Boku wa Aokute Toumei de.",
+        "ja": "文藝春秋の恋愛漫画サイト。悪役令嬢と少女のファンタジーロマンスから、『ぼくは青くて透明で』の瑞々しい初恋まで、さまざまなときめきに出会えます。",
+        "ko": "분게이슌주의 로맨스 만화 사이트입니다. 악역 영애와 소녀의 판타지 로맨스부터 《나는 푸르고 투명해서》의 풋풋한 첫사랑까지 만날 수 있습니다."
       },
       "collection.all": {
         "zh-Hans": "全部作品",
@@ -435,11 +435,11 @@
         "ko": "Seasons"
       },
       "description": {
-        "zh-Hans": "文藝春秋旗下的恋爱漫画站，刊载《悪役令嬢のお嫁さま》《ぼくは青くて透明で》等作品，也提供原著小说试读。每周五更新，阅读范围以原站免费公开章节为准。",
-        "zh-Hant": "文藝春秋旗下的戀愛漫畫站，刊載《悪役令嬢のお嫁さま》《ぼくは青くて透明で》等作品，也提供原著小說試讀。每週五更新，閱讀範圍以原站免費公開章節為準。",
-        "en": "Bungeishunju’s romance manga site features titles such as 悪役令嬢のお嫁さま and ぼくは青くて透明で, alongside previews of original novels. It updates on Fridays; reading follows the site’s free chapter availability.",
-        "ja": "文藝春秋の恋愛マンガサイト。『悪役令嬢のお嫁さま』『ぼくは青くて透明で』などを掲載し、原作小説の試し読みも配信。毎週金曜更新で、原サイトの無料公開中の話を読めます。",
-        "ko": "문예춘추의 로맨스 만화 사이트로, 《悪役令嬢のお嫁さま》와 《ぼくは青くて透明で》 등을 연재하며 원작 소설 미리보기도 제공합니다. 매주 금요일에 업데이트되며 무료 공개 중인 회차를 읽을 수 있습니다."
+        "zh-Hans": "文艺春秋把恋爱漫画办成一座四季花园，从反派千金与少女的奇幻情缘，到《我青涩而透明》的少年初恋，各有各的心动。",
+        "zh-Hant": "文藝春秋把戀愛漫畫辦成一座四季花園，從反派千金與少女的奇幻情緣，到《我青澀而透明》的少年初戀，各有各的心動。",
+        "en": "Bungeishunju’s Seasons brings together romances for every season, from a villainess and a girl falling for each other in a fantasy world to the tender first love of Boku wa Aokute Toumei de.",
+        "ja": "文藝春秋の恋愛漫画サイト。悪役令嬢と少女のファンタジーロマンスから、『ぼくは青くて透明で』の瑞々しい初恋まで、さまざまなときめきに出会えます。",
+        "ko": "분게이슌주의 로맨스 만화 사이트입니다. 악역 영애와 소녀의 판타지 로맨스부터 《나는 푸르고 투명해서》의 풋풋한 첫사랑까지 만날 수 있습니다."
       },
       "author": {
         "zh-Hans": "Koma 书源贡献者",
@@ -465,5 +465,13 @@
         "targetIdSegment": 3
       }
     }
-  }
+  },
+  "localizedDescriptions": {
+    "zh-Hans": "文艺春秋把恋爱漫画办成一座四季花园，从反派千金与少女的奇幻情缘，到《我青涩而透明》的少年初恋，各有各的心动。",
+    "zh-Hant": "文藝春秋把戀愛漫畫辦成一座四季花園，從反派千金與少女的奇幻情緣，到《我青澀而透明》的少年初戀，各有各的心動。",
+    "en": "Bungeishunju’s Seasons brings together romances for every season, from a villainess and a girl falling for each other in a fantasy world to the tender first love of Boku wa Aokute Toumei de.",
+    "ja": "文藝春秋の恋愛漫画サイト。悪役令嬢と少女のファンタジーロマンスから、『ぼくは青くて透明で』の瑞々しい初恋まで、さまざまなときめきに出会えます。",
+    "ko": "분게이슌주의 로맨스 만화 사이트입니다. 악역 영애와 소녀의 판타지 로맨스부터 《나는 푸르고 투명해서》의 풋풋한 첫사랑까지 만날 수 있습니다."
+  },
+  "version": "0.1.1"
 }

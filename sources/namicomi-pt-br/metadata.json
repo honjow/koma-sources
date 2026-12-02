@@ -1,4 +1,5 @@
 {
+  "version": "0.1.1",
   "identity": {
     "mihon": {
       "sourceIds": [
@@ -29,16 +30,23 @@
     ]
   },
   "homepage": "https://namicomi.com/pt-br",
+  "localizedDescriptions": {
+    "zh-Hans": "巴西葡语区的独立创作社群活跃，校园生活遇上魔法的奇幻连载值得追，也能沿着作者的作品页发现新故事。",
+    "zh-Hant": "巴西葡語區的獨立創作社群活躍，校園生活遇上魔法的奇幻連載值得追，也能沿著作者的作品頁發現新故事。",
+    "en": "NamiComi’s Brazilian Portuguese catalog has an active indie creator community. Follow fantasy serials where magic meets school life, then browse creator pages to find new stories.",
+    "ja": "NamiComiのブラジルポルトガル語圏では、インディー作家の活動が盛んです。学校生活に魔法が入り込むファンタジー連載を追ったり、作家のページから新しい作品を見つけたりできます。",
+    "ko": "NamiComi 브라질 포르투갈어권에서는 독립 창작자들이 활발하게 활동합니다. 학교생활에 마법이 섞인 판타지 연재를 따라가거나 작가 페이지에서 새로운 이야기를 찾아보세요."
+  },
   "localization": {
     "version": 1,
     "defaultLocale": "en",
     "messages": {
       "source.description": {
-        "zh-Hans": "NamiComi 巴西葡萄牙语分区，收录《Me apaixonando pelo avô de meu ex-noivo》等创作者与发行方发布的巴葡语章节。仅提供原站匿名可读内容。",
-        "zh-Hant": "NamiComi 巴西葡萄牙語分區，收錄《Me apaixonando pelo avô de meu ex-noivo》等創作者與發行方發布的巴葡語章節。僅提供原站免登入可讀內容。",
-        "en": "NamiComi’s Brazilian Portuguese catalogue includes creator and publisher releases such as Me apaixonando pelo avô de meu ex-noivo. Reading is limited to chapters available without signing in.",
-        "ja": "『Me apaixonando pelo avô de meu ex-noivo』など、作家や出版社の作品を掲載する NamiComi のブラジルポルトガル語版。ログイン不要の公開話を読めます。",
-        "ko": "《Me apaixonando pelo avô de meu ex-noivo》 등 창작자와 출판사가 공개한 브라질 포르투갈어 회차를 제공하는 NamiComi 분류입니다. 로그인 없이 읽을 수 있는 회차만 제공합니다."
+        "zh-Hans": "巴西葡语区的独立创作社群活跃，校园生活遇上魔法的奇幻连载值得追，也能沿着作者的作品页发现新故事。",
+        "zh-Hant": "巴西葡語區的獨立創作社群活躍，校園生活遇上魔法的奇幻連載值得追，也能沿著作者的作品頁發現新故事。",
+        "en": "NamiComi’s Brazilian Portuguese catalog has an active indie creator community. Follow fantasy serials where magic meets school life, then browse creator pages to find new stories.",
+        "ja": "NamiComiのブラジルポルトガル語圏では、インディー作家の活動が盛んです。学校生活に魔法が入り込むファンタジー連載を追ったり、作家のページから新しい作品を見つけたりできます。",
+        "ko": "NamiComi 브라질 포르투갈어권에서는 독립 창작자들이 활발하게 활동합니다. 학교생활에 마법이 섞인 판타지 연재를 따라가거나 작가 페이지에서 새로운 이야기를 찾아보세요."
       },
       "listing.popular": {
         "zh-Hans": "热门漫画",
@@ -497,11 +505,11 @@
         "ko": "NamiComi"
       },
       "description": {
-        "zh-Hans": "NamiComi 巴西葡萄牙语分区，收录《Me apaixonando pelo avô de meu ex-noivo》等创作者与发行方发布的巴葡语章节。仅提供原站匿名可读内容。",
-        "zh-Hant": "NamiComi 巴西葡萄牙語分區，收錄《Me apaixonando pelo avô de meu ex-noivo》等創作者與發行方發布的巴葡語章節。僅提供原站免登入可讀內容。",
-        "en": "NamiComi’s Brazilian Portuguese catalogue includes creator and publisher releases such as Me apaixonando pelo avô de meu ex-noivo. Reading is limited to chapters available without signing in.",
-        "ja": "『Me apaixonando pelo avô de meu ex-noivo』など、作家や出版社の作品を掲載する NamiComi のブラジルポルトガル語版。ログイン不要の公開話を読めます。",
-        "ko": "《Me apaixonando pelo avô de meu ex-noivo》 등 창작자와 출판사가 공개한 브라질 포르투갈어 회차를 제공하는 NamiComi 분류입니다. 로그인 없이 읽을 수 있는 회차만 제공합니다."
+        "zh-Hans": "巴西葡语区的独立创作社群活跃，校园生活遇上魔法的奇幻连载值得追，也能沿着作者的作品页发现新故事。",
+        "zh-Hant": "巴西葡語區的獨立創作社群活躍，校園生活遇上魔法的奇幻連載值得追，也能沿著作者的作品頁發現新故事。",
+        "en": "NamiComi’s Brazilian Portuguese catalog has an active indie creator community. Follow fantasy serials where magic meets school life, then browse creator pages to find new stories.",
+        "ja": "NamiComiのブラジルポルトガル語圏では、インディー作家の活動が盛んです。学校生活に魔法が入り込むファンタジー連載を追ったり、作家のページから新しい作品を見つけたりできます。",
+        "ko": "NamiComi 브라질 포르투갈어권에서는 독립 창작자들이 활발하게 활동합니다. 학교생활에 마법이 섞인 판타지 연재를 따라가거나 작가 페이지에서 새로운 이야기를 찾아보세요."
       },
       "author": {
         "zh-Hans": "Koma 书源贡献者",

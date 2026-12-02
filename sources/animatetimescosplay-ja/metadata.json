@@ -4,12 +4,12 @@
   "homepage": "https://www.animatetimes.com/cosplay/",
   "language": "ja",
   "author": "Koma source contributors",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "nsfw": false,
   "contentRating": "suggestive",
   "minAppVersion": "1.5.5",
   "icon": "icon.png",
-  "useSearchForFilters": true,
+  "useSearchForFilters": false,
   "requestLimits": [
     {
       "group": "animatetimescosplay-ja-public",
@@ -196,11 +196,11 @@
         "ko": "코스프레 사진"
       },
       "source.description": {
-        "zh-Hans": "Animate Times 的日语 Cosplay 摄影专区，收录 Ultra acosta! 等活动现场及ゲマコス专访图集。",
-        "zh-Hant": "Animate Times 的日語 Cosplay 攝影專區，收錄 Ultra acosta! 等活動現場及ゲマコス專訪圖集。",
-        "en": "Animate Times’ Japanese cosplay photography section, including Ultra acosta! event reports and ゲマコス photo interviews.",
-        "ja": "アニメイトタイムズのコスプレ写真。Ultra acosta! のイベントレポートやゲマコスの撮り下ろしを掲載。",
-        "ko": "애니메이트 타임즈의 코스프레 사진 섹션입니다. Ultra acosta! 행사와 게마코스 촬영 인터뷰를 제공합니다."
+        "zh-Hans": "动画资讯站的角色扮演摄影栏目，从大型漫展的群像拍到游戏角色的棚拍专访，看看服装和妆容怎样还原角色。",
+        "zh-Hant": "動畫資訊站的角色扮演攝影欄目，從大型漫展的群像拍到遊戲角色的寫真專訪，看看服裝和妝容怎樣還原角色。",
+        "en": "Animate Times pairs cosplay photo reports from events such as Ultra acosta! with game-cosplay portrait interviews about how the looks came together.",
+        "ja": "Ultra acosta!などの会場フォトレポートと、「ゲマコス」の撮り下ろしインタビューで、レイヤーが衣装や撮影に込めた工夫を見られます。",
+        "ko": "애니메이트 타임즈의 코스프레 코너입니다. 울트라 아코스타 현장 사진과 게임 코스프레 촬영 인터뷰에서 의상과 연출에 담긴 아이디어를 만나보세요."
       },
       "source.name": {
         "zh-Hans": "アニメイトタイムズ コスプレ",

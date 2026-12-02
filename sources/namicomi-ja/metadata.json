@@ -1,4 +1,5 @@
 {
+  "version": "0.1.1",
   "identity": {
     "mihon": {
       "sourceIds": [
@@ -29,16 +30,23 @@
     ]
   },
   "homepage": "https://namicomi.com/ja",
+  "localizedDescriptions": {
+    "zh-Hans": "日语区有独立作者面向海外读者发表的连载，部分作品备有日文和英文版，方便对照着读，也能分享给朋友。",
+    "zh-Hant": "日語區有獨立作者面向海外讀者發表的連載，部分作品備有日文和英文版，方便對照著讀，也能分享給朋友。",
+    "en": "Independent creators on NamiComi publish Japanese-language serials for readers around the world. Some have both Japanese and English editions, making them easy to read side by side or share with friends.",
+    "ja": "NamiComiの日本語圏には、海外の読者にも向けて個人作家が発表する連載があります。日英両方で読める作品もあり、読み比べたり友人に薦めたりできます。",
+    "ko": "NamiComi 일본어권에는 독립 작가가 해외 독자에게도 선보이는 연재물이 있습니다. 일부는 일본어판과 영어판을 함께 볼 수 있어 비교해 읽거나 친구에게 소개하기 좋습니다."
+  },
   "localization": {
     "version": 1,
     "defaultLocale": "en",
     "messages": {
       "source.description": {
-        "zh-Hans": "NamiComi 日语分区，收录《異世界令嬢が恋に落ちたのは元婚約者のおじい様でした》等创作者与发行方发布的日语章节。仅提供原站匿名可读内容。",
-        "zh-Hant": "NamiComi 日語分區，收錄《異世界令嬢が恋に落ちたのは元婚約者のおじい様でした》等創作者與發行方發布的日語章節。僅提供原站免登入可讀內容。",
-        "en": "NamiComi’s Japanese catalogue includes creator and publisher releases such as 異世界令嬢が恋に落ちたのは元婚約者のおじい様でした. Reading is limited to chapters available without signing in.",
-        "ja": "『異世界令嬢が恋に落ちたのは元婚約者のおじい様でした』など、作家や出版社の作品を掲載する NamiComi の日本語版。ログイン不要の公開話を読めます。",
-        "ko": "《異世界令嬢が恋に落ちたのは元婚約者のおじい様でした》 등 창작자와 출판사가 공개한 일본어 회차를 제공하는 NamiComi 분류입니다. 로그인 없이 읽을 수 있는 회차만 제공합니다."
+        "zh-Hans": "日语区有独立作者面向海外读者发表的连载，部分作品备有日文和英文版，方便对照着读，也能分享给朋友。",
+        "zh-Hant": "日語區有獨立作者面向海外讀者發表的連載，部分作品備有日文和英文版，方便對照著讀，也能分享給朋友。",
+        "en": "Independent creators on NamiComi publish Japanese-language serials for readers around the world. Some have both Japanese and English editions, making them easy to read side by side or share with friends.",
+        "ja": "NamiComiの日本語圏には、海外の読者にも向けて個人作家が発表する連載があります。日英両方で読める作品もあり、読み比べたり友人に薦めたりできます。",
+        "ko": "NamiComi 일본어권에는 독립 작가가 해외 독자에게도 선보이는 연재물이 있습니다. 일부는 일본어판과 영어판을 함께 볼 수 있어 비교해 읽거나 친구에게 소개하기 좋습니다."
       },
       "listing.popular": {
         "zh-Hans": "热门漫画",
@@ -497,11 +505,11 @@
         "ko": "NamiComi"
       },
       "description": {
-        "zh-Hans": "NamiComi 日语分区，收录《異世界令嬢が恋に落ちたのは元婚約者のおじい様でした》等创作者与发行方发布的日语章节。仅提供原站匿名可读内容。",
-        "zh-Hant": "NamiComi 日語分區，收錄《異世界令嬢が恋に落ちたのは元婚約者のおじい様でした》等創作者與發行方發布的日語章節。僅提供原站免登入可讀內容。",
-        "en": "NamiComi’s Japanese catalogue includes creator and publisher releases such as 異世界令嬢が恋に落ちたのは元婚約者のおじい様でした. Reading is limited to chapters available without signing in.",
-        "ja": "『異世界令嬢が恋に落ちたのは元婚約者のおじい様でした』など、作家や出版社の作品を掲載する NamiComi の日本語版。ログイン不要の公開話を読めます。",
-        "ko": "《異世界令嬢が恋に落ちたのは元婚約者のおじい様でした》 등 창작자와 출판사가 공개한 일본어 회차를 제공하는 NamiComi 분류입니다. 로그인 없이 읽을 수 있는 회차만 제공합니다."
+        "zh-Hans": "日语区有独立作者面向海外读者发表的连载，部分作品备有日文和英文版，方便对照着读，也能分享给朋友。",
+        "zh-Hant": "日語區有獨立作者面向海外讀者發表的連載，部分作品備有日文和英文版，方便對照著讀，也能分享給朋友。",
+        "en": "Independent creators on NamiComi publish Japanese-language serials for readers around the world. Some have both Japanese and English editions, making them easy to read side by side or share with friends.",
+        "ja": "NamiComiの日本語圏には、海外の読者にも向けて個人作家が発表する連載があります。日英両方で読める作品もあり、読み比べたり友人に薦めたりできます。",
+        "ko": "NamiComi 일본어권에는 독립 작가가 해외 독자에게도 선보이는 연재물이 있습니다. 일부는 일본어판과 영어판을 함께 볼 수 있어 비교해 읽거나 친구에게 소개하기 좋습니다."
       },
       "author": {
         "zh-Hans": "Koma 书源贡献者",

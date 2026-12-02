@@ -35,11 +35,11 @@ mod filter_candidate;
 const SOURCE_INFO: SourceInfo = SourceInfo {
     id: "com.noyacg.koma",
     name: "NoyAcg",
-    version: "0.1.15",
+    version: env!("CARGO_PKG_VERSION"),
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "NoyAcg 是漫画与同人志社区，书目分全年龄、成人及综合范围。受保护内容需要在原站登录，是否可读依网站与账号状态而定。",
+    description: "繁中漫畫與同人誌社群，既有獨立創作者的本子，也有圍繞動漫遊戲角色衍生的作品。記得作者名字就能接著找同一位的其他本。",
     content_rating: "nsfw",
 };
 
@@ -1042,7 +1042,7 @@ fn run_get_pages(req:&[u8])->u32 {
 }
 
 fn run_get_listings(_req: &[u8]) -> u32 {
-    const LISTINGS: &str = r#"{"listings":[{"id":"popular","name":"热门","kind":"popular"},{"id":"latest","name":"最新","kind":"latest"}]}"#;
+    const LISTINGS: &str = r#"{"listings":[{"id":"popular","name":"热门","kind":"popular","supportsFilters":false},{"id":"latest","name":"最新","kind":"latest","supportsFilters":false}]}"#;
     payload_buf()[..LISTINGS.len()].copy_from_slice(LISTINGS.as_bytes());
     write_success_payload("get_listings", LISTINGS.len())
 }
@@ -1080,15 +1080,10 @@ fn run_get_filters(_req: &[u8]) -> u32 {
     #[cfg(feature = "noyacg_filter_candidate")]
     { return filter_candidate::write_schema(); }
     #[cfg(not(feature = "noyacg_filter_candidate"))]
-    {
-    const FILTERS: &str = "{\"filters\":[{\"id\":\"mode\",\"name\":\"搜索模式\",\"kind\":\"select\",\"options\":[{\"value\":\"default\",\"label\":\"默认\"},{\"value\":\"tag\",\"label\":\"标签\"},{\"value\":\"author\",\"label\":\"作者\"}],\"default\":\"default\"}]}";
-    let bytes = FILTERS.as_bytes();
-    if bytes.len() > payload_buf().len() {
-        return write_error("get_filters", "internal_error", "payload overflow");
-    }
-    payload_buf()[..bytes.len()].copy_from_slice(bytes);
-    write_success_payload("get_filters", bytes.len())
-    }
+    response_buffer().write_success(
+        "get_filters",
+        br#"{"useSearchForFilters":false,"filters":[]}"#,
+    )
 }
 
 fn run_get_image_request(req: &[u8]) -> u32 {

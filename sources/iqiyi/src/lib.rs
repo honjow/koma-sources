@@ -6,7 +6,7 @@ use koma_source_sdk::{
 };
 type E = &'static str;
 const MAX: usize = 1048576;
-const SOURCE_INFO:SourceInfo=SourceInfo{id:"com.iqiyi.koma",name:"Iqiyi",version:"0.1.7",api_version:"0.2",language:"zh-Hans",author:"Koma",description: "愛奇藝叭嗒的漫畫頻道，包含戀愛、奇幻、懸疑與冒險等題材。付費章節仍需原站授權。",content_rating:"safe"};
+const SOURCE_INFO:SourceInfo=SourceInfo{id:"com.iqiyi.koma",name:"Iqiyi",version:env!("CARGO_PKG_VERSION"),api_version:"0.2",language:"zh-Hans",author:"Koma",description: "愛奇藝叭嗒漫畫把網文裡的修仙冒險和都市戀愛畫成彩色連載，也收錄奇幻與懸疑作品，適合接著追熟悉的故事。",content_rating:"safe"};
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {
     search: true,
     manga_detail: true,
@@ -720,7 +720,7 @@ fn run_get_image_request(r: &[u8]) -> u32 {
     execute("get_image_request", image_request(r))
 }
 fn run_get_listings(_: &[u8]) -> u32 {
-    let s="{\"listings\":[{\"id\":\"listing:popular\",\"name\":\"人气榜\",\"kind\":\"popular\",\"supportsPaging\":false}]}".as_bytes();
+    let s="{\"listings\":[{\"id\":\"listing:popular\",\"name\":\"人气榜\",\"kind\":\"popular\",\"supportsPaging\":false,\"supportsFilters\":false}]}".as_bytes();
     payload_buf()[..s.len()].copy_from_slice(s);
     write_success_payload("get_listings", s.len())
 }
@@ -728,7 +728,10 @@ fn run_get_home(_: &[u8]) -> u32 {
     write_error("get_home", "not_supported", "not supported")
 }
 fn run_get_filters(_: &[u8]) -> u32 {
-    write_error("get_filters", "not_supported", "not supported")
+    response_buffer().write_success(
+        "get_filters",
+        br#"{"useSearchForFilters":false,"filters":[]}"#,
+    )
 }
 fn run_get_settings(_: &[u8]) -> u32 {
     write_error("get_settings", "not_supported", "not supported")

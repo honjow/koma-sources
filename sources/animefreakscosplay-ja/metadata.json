@@ -4,7 +4,7 @@
   "homepage": "https://times.abema.tv/anime/cosplay",
   "language": "ja",
   "author": "Koma source contributors",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "minAppVersion": "1.5.5",
   "icon": "icon.png",
   "nsfw": false,
@@ -173,11 +173,11 @@
         "ko": "AnimeFreaks 코스프레"
       },
       "source.description": {
-        "zh-Hans": "ABEMA 动漫媒体公开的日本漫展和 Cosplay 摄影图集。",
-        "zh-Hant": "ABEMA 動漫媒體公開的日本漫展與 Cosplay 攝影圖集。",
-        "en": "Public cosplay and Japanese convention photography from ABEMA’s AnimeFreaks.",
-        "ja": "ABEMA アニメフリークスのコスプレ・イベント写真。",
-        "ko": "ABEMA AnimeFreaks의 공개 코스프레 및 일본 행사 사진."
+        "zh-Hans": "从池袋万圣节到日本动画展，跟着动漫媒体的镜头看现场角色扮装，也能读到扮演者对假发、妆容和道具的讲究。",
+        "zh-Hant": "從池袋萬聖節到日本動畫展，跟著動漫媒體的鏡頭看現場角色扮裝，也能讀到扮演者對假髮、妝容和道具的講究。",
+        "en": "ABEMA’s AnimeFreaks goes from Ikebukuro Halloween to AnimeJapan with cosplay photo reports and interviews about the wigs, makeup, and props behind each look.",
+        "ja": "アニメフリークスのコスプレ取材。池ハロからAnimeJapanまで、会場写真とインタビューでウィッグやメイク、小道具の工夫を追います。",
+        "ko": "이케부쿠로 핼러윈부터 애니메재팬까지, ABEMA 애니메 프릭스가 코스프레 현장 사진과 인터뷰로 가발, 메이크업, 소품에 담긴 노하우를 전합니다."
       },
       "listing.latest": {
         "zh-Hans": "最近更新",

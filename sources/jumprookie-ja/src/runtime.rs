@@ -203,13 +203,10 @@ fn select(r: &[u8], id: &str, key: &str, vals: &[(&str, &str)], default: &str) -
 }
 exports!();
 
-fn search_filters(r: &[u8], mut filters: Vec<Value>) -> Result<Value> {
+fn search_filters(mut filters: Vec<Value>) -> Result<Value> {
     for f in &mut filters {
         f["scope"] = json!("search");
     }
-    let mut out = json!({"filters":filters});
-    if koma_source_sdk::source_protocol::feature(r, b"source_filter_search_without_query_v1") {
-        out["useSearchForFilters"] = json!(true);
-    }
-    Ok(out)
+    // The host uses these filters only alongside a keyword.
+    Ok(json!({"filters":filters,"useSearchForFilters":false}))
 }

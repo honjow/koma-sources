@@ -7,7 +7,7 @@ const BASE: &str = "https://times.abema.tv";
 const CLIENT: &str = "Koma-Source-animefreakscosplay-ja/0.1.0";
 const HAS_FILTERS: bool = false;
 const DESCRIPTION: &str =
-    "Public cosplay and Japanese convention photography from ABEMA’s AnimeFreaks.";
+    "ABEMA’s AnimeFreaks goes from Ikebukuro Halloween to AnimeJapan with cosplay photo reports and interviews about the wigs, makeup, and props behind each look.";
 const RATING: &str = "suggestive";
 const METADATA: &[u8] = include_bytes!("../metadata.json");
 const SOURCE_INFO: SourceInfo = SourceInfo {

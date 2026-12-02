@@ -1,6 +1,10 @@
 # アニメフリークス コスプレ
 
-ABEMA AnimeFreaks 的日本漫展与 Cosplay 公开报道，分级为 `suggestive`。
+从池袋万圣节到日本动画展，跟着动漫媒体的镜头看现场角色扮装，也能读到扮演者对假发、妆容和道具的讲究。 [原站资料](https://times.abema.tv/anime/cosplay)
+
+漫展造型整体分级为 suggestive。
+
+Koma 的栏目直接打开图集，`get_filters` 返回空筛选。
 
 ## 移植前的源码对照
 

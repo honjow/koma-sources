@@ -8,7 +8,7 @@ const CLIENT: &str = "Koma-Source-birdandmoon-en/0.1.0";
 const HAS_SETTINGS: bool = false;
 const HAS_FILTERS: bool = true;
 const ORDER_KEY: &str = "chapterOrder_bm";
-const DESCRIPTION: &str = "Rosemary Mosco’s nature comics explain birds and other wildlife through humor and observation, from duck courtship displays to pigeon milk.";
+const DESCRIPTION: &str = "Naturalist Rosemary Mosco makes the oddities of wildlife stick, turning duck courtship and the way pigeons feed their chicks into funny, observant comics.";
 const METADATA: &[u8] = include_bytes!("../metadata.json");
 const SOURCE_INFO: SourceInfo = SourceInfo {
     id: ID,

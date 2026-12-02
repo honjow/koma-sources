@@ -1,4 +1,5 @@
 {
+  "version": "0.1.1",
   "icon": "icon.png",
   "homepage": "https://tonarinoyj.jp",
   "minAppVersion": "1.5.5",
@@ -139,11 +140,11 @@
         "ko": "옆자리 영 점프"
       },
       "source.description": {
-        "zh-Hans": "集英社官方漫画站，提供《一拳超人》等连载、短篇和客串刊载作品的公开章节。",
-        "zh-Hant": "集英社官方漫畫站，提供《一拳超人》等連載、短篇和客串刊載作品的公開章節。",
-        "en": "Shueisha’s official manga site offers public chapters of series such as One-Punch Man, one-shots, and guest publications.",
-        "ja": "集英社の公式マンガサイト。『ワンパンマン』などの連載、読切、出張掲載の公開話を読めます。",
-        "ko": "슈에이샤 공식 만화 사이트로, 《원펀맨》 등 연재작과 단편, 출장 게재작의 공개 회차를 읽을 수 있습니다."
+        "zh-Hans": "集英社青年漫画站，《一拳超人》村田雄介重制版从这里开始连载，也能发现新锐作者的读切与风格各异的青年新作。",
+        "zh-Hant": "集英社青年漫畫站，《一拳超人》村田雄介重製版從這裡開始連載，也能發現新銳作者的短篇與風格各異的青年新作。",
+        "en": "Shueisha’s seinen manga site launched the One-Punch Man remake drawn by Yusuke Murata and showcases one-shots and new series by up-and-coming creators.",
+        "ja": "村田雄介作画の『ワンパンマン』が連載を始めた集英社の青年マンガサイト。新鋭作家の読切や個性豊かな新連載も見つかります。",
+        "ko": "무라타 유스케가 그린 《원펀맨》 리메이크가 연재를 시작한 슈에이샤 청년 만화 사이트입니다. 신인 작가의 단편과 개성 있는 신작도 만날 수 있습니다."
       },
       "listing.popular": {
         "zh-Hans": "热门连载",

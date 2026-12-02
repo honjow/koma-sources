@@ -198,11 +198,11 @@
         "ko": "응답이 너무 커서 전체를 불러올 수 없습니다."
       },
       "source.description": {
-        "zh-Hans": "Elite Babes 汇集 Photodromm、StasyQ 等摄影品牌的模特写真，包括 Margaret 的 Perfect Body Lines 与 Lissa Key 的 Dreamlike GF。按原站顺序保留照片，排除视频条目。",
-        "zh-Hant": "Elite Babes 匯集 Photodromm、StasyQ 等攝影品牌的模特兒寫真，包括 Margaret 的 Perfect Body Lines 與 Lissa Key 的 Dreamlike GF。按原站順序保留照片，排除影片項目。",
-        "en": "Elite Babes brings together model photo sets from studios such as Photodromm and StasyQ, including Margaret’s Perfect Body Lines and Lissa Key’s Dreamlike GF. Photos retain their original order; video entries are excluded.",
-        "ja": "Elite BabesはPhotodrommやStasyQなどのモデル写真集を集めたサイトで、MargaretのPerfect Body LinesやLissa KeyのDreamlike GFを掲載しています。写真は原サイトの掲載順で、動画は対象外です。",
-        "ko": "Elite Babes는 Photodromm과 StasyQ 등 여러 스튜디오의 모델 화보를 모은 사이트로, Margaret의 Perfect Body Lines와 Lissa Key의 Dreamlike GF 등을 제공합니다. 사진은 원래 순서를 유지하며 동영상 항목은 제외합니다."
+        "zh-Hans": "成人模特写真画廊，从影棚肖像到户外取景都有。同一位模特也常出现在多组作品里，可以对照不同摄影团队的布光与构图。",
+        "zh-Hant": "成人模特兒寫真藝廊，從攝影棚肖像到戶外取景都有。同一位模特兒也常出現在多組作品裡，可以對照不同攝影團隊的布光與構圖。",
+        "en": "An adult model photography gallery spanning studio portraits and outdoor shoots. Models appear in multiple sets, making it easy to compare different teams’ lighting and framing.",
+        "ja": "スタジオのポートレートから屋外撮影まで揃う成人向けモデル写真ギャラリー。同じモデルの複数の作品で、撮影チームごとの光や構図の違いを楽しめます。",
+        "ko": "스튜디오 인물 사진부터 야외 촬영까지 모은 성인 모델 사진 갤러리입니다. 같은 모델이 등장하는 여러 사진 시리즈에서 촬영팀마다 조명과 구도가 어떻게 다른지 살펴볼 수 있습니다."
       },
       "source.name": {
         "zh-Hans": "Elite Babes",
@@ -240,12 +240,20 @@
         "ko": "Elite Babes"
       },
       "description": {
-        "zh-Hans": "Elite Babes 汇集 Photodromm、StasyQ 等摄影品牌的模特写真，包括 Margaret 的 Perfect Body Lines 与 Lissa Key 的 Dreamlike GF。按原站顺序保留照片，排除视频条目。",
-        "zh-Hant": "Elite Babes 匯集 Photodromm、StasyQ 等攝影品牌的模特兒寫真，包括 Margaret 的 Perfect Body Lines 與 Lissa Key 的 Dreamlike GF。按原站順序保留照片，排除影片項目。",
-        "en": "Elite Babes brings together model photo sets from studios such as Photodromm and StasyQ, including Margaret’s Perfect Body Lines and Lissa Key’s Dreamlike GF. Photos retain their original order; video entries are excluded.",
-        "ja": "Elite BabesはPhotodrommやStasyQなどのモデル写真集を集めたサイトで、MargaretのPerfect Body LinesやLissa KeyのDreamlike GFを掲載しています。写真は原サイトの掲載順で、動画は対象外です。",
-        "ko": "Elite Babes는 Photodromm과 StasyQ 등 여러 스튜디오의 모델 화보를 모은 사이트로, Margaret의 Perfect Body Lines와 Lissa Key의 Dreamlike GF 등을 제공합니다. 사진은 원래 순서를 유지하며 동영상 항목은 제외합니다."
+        "zh-Hans": "成人模特写真画廊，从影棚肖像到户外取景都有。同一位模特也常出现在多组作品里，可以对照不同摄影团队的布光与构图。",
+        "zh-Hant": "成人模特兒寫真藝廊，從攝影棚肖像到戶外取景都有。同一位模特兒也常出現在多組作品裡，可以對照不同攝影團隊的布光與構圖。",
+        "en": "An adult model photography gallery spanning studio portraits and outdoor shoots. Models appear in multiple sets, making it easy to compare different teams’ lighting and framing.",
+        "ja": "スタジオのポートレートから屋外撮影まで揃う成人向けモデル写真ギャラリー。同じモデルの複数の作品で、撮影チームごとの光や構図の違いを楽しめます。",
+        "ko": "스튜디오 인물 사진부터 야외 촬영까지 모은 성인 모델 사진 갤러리입니다. 같은 모델이 등장하는 여러 사진 시리즈에서 촬영팀마다 조명과 구도가 어떻게 다른지 살펴볼 수 있습니다."
       }
     }
-  }
+  },
+  "localizedDescriptions": {
+    "zh-Hans": "成人模特写真画廊，从影棚肖像到户外取景都有。同一位模特也常出现在多组作品里，可以对照不同摄影团队的布光与构图。",
+    "zh-Hant": "成人模特兒寫真藝廊，從攝影棚肖像到戶外取景都有。同一位模特兒也常出現在多組作品裡，可以對照不同攝影團隊的布光與構圖。",
+    "en": "An adult model photography gallery spanning studio portraits and outdoor shoots. Models appear in multiple sets, making it easy to compare different teams’ lighting and framing.",
+    "ja": "スタジオのポートレートから屋外撮影まで揃う成人向けモデル写真ギャラリー。同じモデルの複数の作品で、撮影チームごとの光や構図の違いを楽しめます。",
+    "ko": "스튜디오 인물 사진부터 야외 촬영까지 모은 성인 모델 사진 갤러리입니다. 같은 모델이 등장하는 여러 사진 시리즈에서 촬영팀마다 조명과 구도가 어떻게 다른지 살펴볼 수 있습니다."
+  },
+  "version": "0.1.1"
 }

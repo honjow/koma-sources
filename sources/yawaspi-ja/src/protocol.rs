@@ -138,20 +138,17 @@ fn browse(v: &Value, search: bool) -> Result<Value> {
     ))
 }
 fn filters(r: &[u8]) -> Result<Value> {
-    search_filters(
+    search_filters(alloc::vec![select(
         r,
-        alloc::vec![select(
-            r,
-            "category",
-            "filter.category",
-            &[
-                ("series", "filter.serialized"),
-                ("completion", "filter.archive"),
-                ("shortstory", "filter.oneshot")
-            ],
-            "series"
-        )?],
-    )
+        "category",
+        "filter.category",
+        &[
+            ("series", "filter.serialized"),
+            ("completion", "filter.archive"),
+            ("shortstory", "filter.oneshot")
+        ],
+        "series"
+    )?])
 }
 fn details(v: &Value, _r: &[u8]) -> Result<Value> {
     let id = args_id(v, "mangaId")?;

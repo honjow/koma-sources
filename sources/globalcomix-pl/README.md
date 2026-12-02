@@ -1,6 +1,8 @@
 # GlobalComix（波兰语 / Polski）
 
-GlobalComix 波兰语漫画分区，收录《Transorbital》等创作者作品的波兰语版本。仅提供原站无需登录即可阅读的免费章节。
+波兰语独立漫画里，超现实黑色喜剧写日常的荒诞，骑士故事重写英雄誓言，也有公路偶遇这样安静的短篇。
+
+文案核对依据为对应语种的 [GlobalComix 目录](https://globalcomix.com/browse/pl/comics) 和实际目录接口返回的作品页，取样 [样本 1](https://globalcomix.com/c/grey-comic-1), [样本 2](https://globalcomix.com/c/black-knight-grom), [样本 3](https://globalcomix.com/c/od-kiedy-pami-tam-1)。
 
 ID `com.globalcomix.pl.koma`，语言`pl`（Polski），版本0.1.0，API0.2，nsfw=true、contentRating=nsfw，最低Koma1.5.5。五语资料完整；零参source_info固定英文简介，与metadata/presentation同一基准文案投影。直接复用既有globalcomix_common.rs、globalcomix_comments.rs、globalcomix_ui.rs；本波仅更新共享模块的一行适用范围注释，解析、权限、设置和输出逻辑不变；既有es/it/pt源文件不修改。
 

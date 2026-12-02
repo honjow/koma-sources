@@ -18,11 +18,11 @@
     "defaultLocale": "en",
     "messages": {
       "source.description": {
-        "zh-Hans": "GlobalComix 西班牙语漫画分区，收录《DBS: BLACK F》等创作者发行作品。提供原站无需登录即可阅读的免费章节，订阅或购买内容仍受原站权限限制。",
-        "zh-Hant": "GlobalComix 西班牙語漫畫分區，收錄《DBS: BLACK F》等創作者發行作品。提供原站免登入即可閱讀的免費章節，訂閱或購買內容仍受原站權限限制。",
-        "en": "GlobalComix’s Spanish catalogue includes creator releases such as DBS: BLACK F. Read chapters offered free without signing in; subscription and purchase restrictions still apply.",
-        "ja": "『DBS: BLACK F』など、クリエイターが発表するスペイン語漫画を集めた GlobalComix のカタログ。ログイン不要の無料公開話を読めます。定額制や購入が必要な話は対象外です。",
-        "ko": "《DBS: BLACK F》 등 창작자가 공개한 스페인어 만화를 모은 GlobalComix 카탈로그입니다. 로그인 없이 무료로 공개된 회차를 읽을 수 있으며 구독·구매가 필요한 회차는 원본 사이트의 이용 제한을 따릅니다."
+        "zh-Hans": "西语目录把独立作者的漫画和海外图像小说译本放在一起，从中世纪罪案读到悬空城市，也能找到原创的超级英雄故事。",
+        "zh-Hant": "西語目錄把獨立作者的漫畫和海外圖像小說譯本放在一起，從中世紀罪案讀到懸空城市，也能找到原創的超級英雄故事。",
+        "en": "The Spanish GlobalComix catalogue pairs indie comics with translated graphic novels. Browse medieval crime, fantasy set in cities in the sky and original takes on superheroes.",
+        "ja": "スペイン語版には、インディーズ漫画と海外グラフィックノベルの翻訳が並びます。中世の犯罪劇から天空都市のファンタジー、オリジナルのヒーローものまで楽しめます。",
+        "ko": "스페인어 목록에는 인디 만화와 해외 그래픽노블 번역판이 함께 있습니다. 중세 범죄극과 하늘에 떠 있는 도시의 판타지, 창작 슈퍼히어로 이야기까지 만날 수 있습니다."
       },
       "listing.popular": {
         "zh-Hans": "热门漫画",
@@ -190,11 +190,11 @@
         "ko": "GlobalComix"
       },
       "description": {
-        "zh-Hans": "GlobalComix 西班牙语漫画分区，收录《DBS: BLACK F》等创作者发行作品。提供原站无需登录即可阅读的免费章节，订阅或购买内容仍受原站权限限制。",
-        "zh-Hant": "GlobalComix 西班牙語漫畫分區，收錄《DBS: BLACK F》等創作者發行作品。提供原站免登入即可閱讀的免費章節，訂閱或購買內容仍受原站權限限制。",
-        "en": "GlobalComix’s Spanish catalogue includes creator releases such as DBS: BLACK F. Read chapters offered free without signing in; subscription and purchase restrictions still apply.",
-        "ja": "『DBS: BLACK F』など、クリエイターが発表するスペイン語漫画を集めた GlobalComix のカタログ。ログイン不要の無料公開話を読めます。定額制や購入が必要な話は対象外です。",
-        "ko": "《DBS: BLACK F》 등 창작자가 공개한 스페인어 만화를 모은 GlobalComix 카탈로그입니다. 로그인 없이 무료로 공개된 회차를 읽을 수 있으며 구독·구매가 필요한 회차는 원본 사이트의 이용 제한을 따릅니다."
+        "zh-Hans": "西语目录把独立作者的漫画和海外图像小说译本放在一起，从中世纪罪案读到悬空城市，也能找到原创的超级英雄故事。",
+        "zh-Hant": "西語目錄把獨立作者的漫畫和海外圖像小說譯本放在一起，從中世紀罪案讀到懸空城市，也能找到原創的超級英雄故事。",
+        "en": "The Spanish GlobalComix catalogue pairs indie comics with translated graphic novels. Browse medieval crime, fantasy set in cities in the sky and original takes on superheroes.",
+        "ja": "スペイン語版には、インディーズ漫画と海外グラフィックノベルの翻訳が並びます。中世の犯罪劇から天空都市のファンタジー、オリジナルのヒーローものまで楽しめます。",
+        "ko": "스페인어 목록에는 인디 만화와 해외 그래픽노블 번역판이 함께 있습니다. 중세 범죄극과 하늘에 떠 있는 도시의 판타지, 창작 슈퍼히어로 이야기까지 만날 수 있습니다."
       },
       "author": {
         "zh-Hans": "Koma 书源贡献者",
@@ -204,5 +204,6 @@
         "ko": "Koma 소스 기여자"
       }
     }
-  }
+  },
+  "version": "0.1.1"
 }

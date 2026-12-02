@@ -23,11 +23,11 @@ koma_source_sdk::koma_source_helpers!();
 const SOURCE_INFO: SourceInfo = SourceInfo {
     id: "com.happymh.koma",
     name: "嗨皮漫画",
-    version: "0.1.9",
+    version: env!("CARGO_PKG_VERSION"),
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "嗨皮漫画网站源，收录国漫、日漫、韩漫等连载与完结中文漫画；上游访问状态待核实，受限时可能需在设置中填写浏览器 Cookies。",
+    description: "嗨皮漫画的中文书库里，旧国漫杂志和网文改编长篇可以一起补，旁边还有日漫新话与韩漫条漫，适合找回搁下的旧连载。",
     content_rating: "safe",
 };
 
@@ -39,7 +39,7 @@ const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {
     listings: true,
     manga_list: true,
     home: false,
-    filters: true,
+    filters: false,
     settings: true,
     image_request: true,
     credentials: true,
@@ -678,7 +678,7 @@ fn run_search(req: &[u8]) -> u32 {
 fn run_get_listings(_req: &[u8]) -> u32 {
     let payload = payload_buf();
     let mut c = 0usize;
-    if !write_bytes(payload, &mut c, r#"{"listings":[{"id":"popular","name":"热门漫画","kind":"popular"},{"id":"latest","name":"最新更新","kind":"latest"}]}"#.as_bytes()) {
+    if !write_bytes(payload, &mut c, r#"{"listings":[{"id":"popular","name":"热门漫画","kind":"popular","supportsFilters":false},{"id":"latest","name":"最新更新","kind":"latest","supportsFilters":false}]}"#.as_bytes()) {
         return write_error("get_listings", "internal_error", "payload overflow");
     }
     write_success_payload("get_listings", c)
@@ -1092,13 +1092,11 @@ fn run_get_home(_req: &[u8]) -> u32 {
 }
 
 fn run_get_filters(_req: &[u8]) -> u32 {
-    const FILTERS: &str = "{\"filters\":[{\"id\":\"genre\",\"name\":\"分类\",\"kind\":\"select\",\"options\":[{\"value\":\"\",\"label\":\"全部\"},{\"value\":\"rexue\",\"label\":\"热血\"},{\"value\":\"gedou\",\"label\":\"格斗\"},{\"value\":\"wuxia\",\"label\":\"武侠\"},{\"value\":\"mohuan\",\"label\":\"魔幻\"},{\"value\":\"maoxian\",\"label\":\"冒险\"},{\"value\":\"aiqing\",\"label\":\"爱情\"},{\"value\":\"gaoxiao\",\"label\":\"搞笑\"},{\"value\":\"xiaoyuan\",\"label\":\"校园\"},{\"value\":\"kehuan\",\"label\":\"科幻\"},{\"value\":\"xuanyi\",\"label\":\"悬疑\"},{\"value\":\"lianai\",\"label\":\"恋爱\"},{\"value\":\"dushi\",\"label\":\"都市\"},{\"value\":\"qihuan\",\"label\":\"奇幻\"},{\"value\":\"xuanhuan\",\"label\":\"玄幻\"}],\"default\":\"\"},{\"id\":\"area\",\"name\":\"地区\",\"kind\":\"select\",\"options\":[{\"value\":\"\",\"label\":\"全部\"},{\"value\":\"china\",\"label\":\"内地\"},{\"value\":\"japan\",\"label\":\"日本\"},{\"value\":\"hongkong\",\"label\":\"港台\"},{\"value\":\"europe\",\"label\":\"欧美\"},{\"value\":\"korea\",\"label\":\"韩国\"},{\"value\":\"other\",\"label\":\"其他\"}],\"default\":\"\"},{\"id\":\"audience\",\"name\":\"受众\",\"kind\":\"select\",\"options\":[{\"value\":\"\",\"label\":\"全部\"},{\"value\":\"shaonian\",\"label\":\"少年\"},{\"value\":\"shaonv\",\"label\":\"少女\"},{\"value\":\"qingnian\",\"label\":\"青年\"},{\"value\":\"BL\",\"label\":\"BL\"},{\"value\":\"GL\",\"label\":\"GL\"}],\"default\":\"\"},{\"id\":\"series_status\",\"name\":\"状态\",\"kind\":\"select\",\"options\":[{\"value\":\"-1\",\"label\":\"全部\"},{\"value\":\"0\",\"label\":\"连载中\"},{\"value\":\"1\",\"label\":\"完结\"}],\"default\":\"-1\"}]}";
-    let bytes = FILTERS.as_bytes();
-    if bytes.len() > payload_buf().len() {
-        return write_error("get_filters", "internal_error", "payload overflow");
-    }
-    payload_buf()[..bytes.len()].copy_from_slice(bytes);
-    write_success_payload("get_filters", bytes.len())
+    // The keyword API accepts a search term independently of the catalog filters.
+    response_buffer().write_success(
+        "get_filters",
+        br#"{"useSearchForFilters":false,"filters":[]}"#,
+    )
 }
 
 fn run_get_settings(_req: &[u8]) -> u32 {

@@ -22,9 +22,32 @@
     "defaultLocale": "zh-Hans",
     "messages": {
       "source.description": {
-        "zh-Hans": "腾讯动漫的在线漫画，包含国漫连载。本源仅提供原站明确标为免费的章节。",
-        "zh-Hant": "騰訊動漫的線上漫畫，包含國漫連載。本源僅提供原站明確標為免費的章節。",
-        "en": "Comics from Tencent’s comics platform, including Chinese series. This source reads only chapters explicitly marked free."
+        "zh-Hans": "腾讯动漫以原创国漫连载见长，从《一人之下》的民间异人江湖到《狐妖小红娘》的前世情缘，也能找到引进的日本漫画。",
+        "zh-Hant": "騰訊動漫以原創國漫連載見長，從《一人之下》的民間異人江湖到《狐妖小紅娘》的前世情緣，也能找到引進的日本漫畫。",
+        "en": "Tencent Comics champions original Chinese series, from the hidden world of mystics in The Outcast to the past-life romances of Fox Spirit Matchmaker, alongside licensed Japanese manga.",
+        "ja": "中国のオリジナル連載が充実する騰訊動漫。『一人之下』の異人たちの世界や『狐妖小紅娘』の前世から続く恋に加え、日本の漫画も楽しめます。",
+        "ko": "텐센트 동만은 중국 창작 만화가 강점입니다. 《일인지하》의 이능자 세계와 《호요소홍랑》의 전생 로맨스는 물론 일본 만화도 만날 수 있습니다."
+      }
+    }
+  },
+  "version": "0.1.10",
+  "localizedDescriptions": {
+    "zh-Hans": "腾讯动漫以原创国漫连载见长，从《一人之下》的民间异人江湖到《狐妖小红娘》的前世情缘，也能找到引进的日本漫画。",
+    "zh-Hant": "騰訊動漫以原創國漫連載見長，從《一人之下》的民間異人江湖到《狐妖小紅娘》的前世情緣，也能找到引進的日本漫畫。",
+    "en": "Tencent Comics champions original Chinese series, from the hidden world of mystics in The Outcast to the past-life romances of Fox Spirit Matchmaker, alongside licensed Japanese manga.",
+    "ja": "中国のオリジナル連載が充実する騰訊動漫。『一人之下』の異人たちの世界や『狐妖小紅娘』の前世から続く恋に加え、日本の漫画も楽しめます。",
+    "ko": "텐센트 동만은 중국 창작 만화가 강점입니다. 《일인지하》의 이능자 세계와 《호요소홍랑》의 전생 로맨스는 물론 일본 만화도 만날 수 있습니다."
+  },
+  "presentation": {
+    "version": 1,
+    "defaultLocale": "zh-Hans",
+    "texts": {
+      "description": {
+        "zh-Hans": "腾讯动漫以原创国漫连载见长，从《一人之下》的民间异人江湖到《狐妖小红娘》的前世情缘，也能找到引进的日本漫画。",
+        "zh-Hant": "騰訊動漫以原創國漫連載見長，從《一人之下》的民間異人江湖到《狐妖小紅娘》的前世情緣，也能找到引進的日本漫畫。",
+        "en": "Tencent Comics champions original Chinese series, from the hidden world of mystics in The Outcast to the past-life romances of Fox Spirit Matchmaker, alongside licensed Japanese manga.",
+        "ja": "中国のオリジナル連載が充実する騰訊動漫。『一人之下』の異人たちの世界や『狐妖小紅娘』の前世から続く恋に加え、日本の漫画も楽しめます。",
+        "ko": "텐센트 동만은 중국 창작 만화가 강점입니다. 《일인지하》의 이능자 세계와 《호요소홍랑》의 전생 로맨스는 물론 일본 만화도 만날 수 있습니다."
       }
     }
   }

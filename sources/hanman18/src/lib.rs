@@ -57,11 +57,11 @@ static mut B64_BUF: [u8; B64_CAP] = [0; B64_CAP];
 const SOURCE_INFO: SourceInfo = SourceInfo {
     id: "com.hanman18.koma",
     name: "HANMAN18",
-    version: "0.1.9",
+    version: env!("CARGO_PKG_VERSION"),
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "成人漫画站HANMAN18，收录分话连载的作品，也有真人漫画。",
+    description: "成人向中文书库以彩色韩漫条漫为主，都市关系剧和现代奇幻多为分话长篇，此外也有用真人照片讲故事的漫画。",
     content_rating: "nsfw",
 };
 
@@ -737,9 +737,15 @@ pub extern "C" fn koma_source_get_manga_list(req_ptr: u32, req_len: u32) -> u32 
 
 #[no_mangle]
 pub extern "C" fn koma_source_get_listings(req_ptr: u32, req_len: u32) -> u32 {
-    let req=match read_request(req_ptr,req_len) {Some(v)=>v,None=>return write_error("get_listings","invalid_request","empty request")};
-    let body = if listing_scope_supported(req) { r#"{"listings":[{"id":"popular","name":"热门","kind":"popular","supportsPaging":true},{"id":"latest","name":"最新","kind":"latest","supportsPaging":true,"supportsFilters":false}]}"#.as_bytes() }
-        else { br#"{"listings":[]}"#.as_slice() };
+    let req = match read_request(req_ptr, req_len) {
+        Some(v) => v,
+        None => return write_error("get_listings", "invalid_request", "empty request"),
+    };
+    let body = if listing_scope_supported(req) {
+        r#"{"listings":[{"id":"popular","name":"热门","kind":"popular","supportsPaging":true,"supportsFilters":false},{"id":"latest","name":"最新","kind":"latest","supportsPaging":true,"supportsFilters":false}]}"#.as_bytes()
+    } else {
+        br#"{"listings":[]}"#.as_slice()
+    };
     response_buffer().write_success("get_listings", body)
 }
 
@@ -750,7 +756,10 @@ pub extern "C" fn koma_source_get_home(_req_ptr: u32, _req_len: u32) -> u32 {
 
 #[no_mangle]
 pub extern "C" fn koma_source_get_filters(_req_ptr: u32, _req_len: u32) -> u32 {
-    response_buffer().write_success("get_filters", br#"{"filters":[]}"#)
+    response_buffer().write_success(
+        "get_filters",
+        br#"{"useSearchForFilters":false,"filters":[]}"#,
+    )
 }
 
 #[no_mangle]

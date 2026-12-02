@@ -52,15 +52,12 @@ fn listings(r: &[u8]) -> Result<Value> {
 fn filters(r: &[u8]) -> Result<Value> {
     let original = label(r, "filter.original")?;
     let reverse = label(r, "filter.reverse")?;
-    Ok(search_filters(
-        r,
-        alloc::vec![port_support::select(
-            "order",
-            &label(r, "filter.order")?,
-            "search",
-            &[("", &original), ("reverse", &reverse)]
-        )],
-    ))
+    Ok(search_filters(alloc::vec![port_support::select(
+        "order",
+        &label(r, "filter.order")?,
+        "search",
+        &[("", &original), ("reverse", &reverse)]
+    )]))
 }
 
 fn archive(page: usize) -> Result<(Vec<Value>, bool)> {

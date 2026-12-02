@@ -15,7 +15,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh-Hans",
     author: "Koma",
-    description: "咚漫的简体中文连载漫画，按星期安排更新。本源阅读范围限原站公开章节。",
+    description: "咚漫把韩国网漫和中国原创连载带到简中条漫书架。彩色长画幅从校园恋爱滑到都市悬疑，还能按星期追更。",
     content_rating: "safe",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {
@@ -1180,7 +1180,7 @@ fn run_get_image_request(r: &[u8]) -> u32 {
     execute("get_image_request", image_request(r))
 }
 fn run_get_listings(r: &[u8]) -> u32 {
-    let p = if clock_supported(r) { r#"{"listings":[{"id":"dailySchedule","name":"每日连载"},{"id":"latest","name":"最近更新","supportsPaging":false}]}"# } else { r#"{"listings":[{"id":"dailySchedule","name":"每日连载"}]}"# }.as_bytes();
+    let p = if clock_supported(r) { r#"{"listings":[{"id":"dailySchedule","name":"每日连载","supportsFilters":false},{"id":"latest","name":"最近更新","supportsPaging":false,"supportsFilters":false}]}"# } else { r#"{"listings":[{"id":"dailySchedule","name":"每日连载","supportsFilters":false}]}"# }.as_bytes();
     payload_buf()[..p.len()].copy_from_slice(p);
     execute("get_listings", Ok(p.len()))
 }
@@ -1188,7 +1188,10 @@ fn run_get_home(_: &[u8]) -> u32 {
     write_error("get_home", "unimplemented", "not supported")
 }
 fn run_get_filters(_: &[u8]) -> u32 {
-    write_error("get_filters", "unimplemented", "not supported")
+    response_buffer().write_success(
+        "get_filters",
+        br#"{"useSearchForFilters":false,"filters":[]}"#,
+    )
 }
 fn run_get_settings(_: &[u8]) -> u32 {
     write_error("get_settings", "unimplemented", "not supported")

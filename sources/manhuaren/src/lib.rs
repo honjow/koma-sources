@@ -44,7 +44,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "漫画人的漫画连载与单行本。部分章节需付费，部分作品受原站访问限制。",
+    description: "漫画人的港台书架上有港式武侠、格斗长篇，也能翻到早年的完结作品。部分书目同时保留连载、单行本或番外。",
     content_rating: "unknown",
 };
 
@@ -56,7 +56,7 @@ const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {
     listings: true,
     manga_list: true,
     home: false,
-    filters: true,
+    filters: false,
     settings: false,
     image_request: true,
     credentials: false,
@@ -1559,7 +1559,7 @@ fn run_category_list(
 }
 
 fn run_get_listings(_req: &[u8]) -> u32 {
-    let b = r#"{"listings":[{"id":"popular","name":"熱門","kind":"popular"}]}"#.as_bytes();
+    let b = r#"{"listings":[{"id":"popular","name":"熱門","kind":"popular","supportsFilters":false},{"id":"updated","name":"更新","kind":"latest","supportsFilters":false},{"id":"new","name":"新作","supportsFilters":false},{"id":"completed","name":"完結","supportsFilters":false}]}"#.as_bytes();
     payload_buf()[..b.len()].copy_from_slice(b);
     write_success_payload("get_listings", b.len())
 }
@@ -1631,7 +1631,13 @@ fn append_home_section(payload: &mut [u8], c: &mut usize, title: &[u8], sort: &[
 fn run_get_manga_list(req: &[u8]) -> u32 {
     if !private_session::enabled(req) { return write_error("get_manga_list", "not_implemented", "host_feature_required"); }
     let page = request_page_number(req);
-    let sort = extract_json_string(req, b"sort").unwrap_or(b"0");
+    let args = json_object_member(req, b"args").unwrap_or(req);
+    let sort = match extract_json_string(args, b"listingId") {
+        Some(b"updated") => b"1",
+        Some(b"new") => b"2",
+        Some(b"completed") => b"3",
+        _ => extract_json_string(req, b"sort").unwrap_or(b"0"),
+    };
     let sub_type = extract_json_string(req, b"subCategoryType").unwrap_or(b"0");
     let sub_id = extract_json_string(req, b"subCategoryId")
         .unwrap_or_else(|| extract_json_string(req, b"category").unwrap_or(b"0"));
@@ -1655,14 +1661,11 @@ fn run_get_home(req: &[u8]) -> u32 {
 }
 
 fn run_get_filters(_req: &[u8]) -> u32 {
-    const FILTERS_JSON: &str = "{\"filters\":[{\"id\":\"sort\",\"name\":\"状态\",\"kind\":\"select\",\"options\":[{\"value\":\"0\",\"label\":\"热门\"},{\"value\":\"1\",\"label\":\"更新\"},{\"value\":\"2\",\"label\":\"新作\"},{\"value\":\"3\",\"label\":\"完结\"}],\"default\":\"0\"},{\"id\":\"subCategoryId\",\"name\":\"分类\",\"kind\":\"select\",\"options\":[{\"value\":\"0\",\"label\":\"全部\"},{\"value\":\"31\",\"label\":\"热血\"},{\"value\":\"26\",\"label\":\"恋爱\"},{\"value\":\"1\",\"label\":\"校园\"},{\"value\":\"3\",\"label\":\"百合\"},{\"value\":\"27\",\"label\":\"耽美\"},{\"value\":\"2\",\"label\":\"冒险\"},{\"value\":\"17\",\"label\":\"悬疑\"},{\"value\":\"37\",\"label\":\"搞笑\"},{\"value\":\"14\",\"label\":\"奇幻\"},{\"value\":\"29\",\"label\":\"恐怖\"},{\"value\":\"4\",\"label\":\"历史\"},{\"value\":\"34\",\"label\":\"运动\"},{\"value\":\"36\",\"label\":\"绅士\"},{\"value\":\"61\",\"label\":\"限制级\"}],\"default\":\"0\"}]}";
-    let bytes = FILTERS_JSON.as_bytes();
-    let payload = payload_buf();
-    if bytes.len() > payload.len() {
-        return write_error("get_filters", "internal_error", "overflow");
-    }
-    payload[..bytes.len()].copy_from_slice(bytes);
-    write_success_payload("get_filters", bytes.len())
+    // The keyword API accepts a title, while status belongs to the catalog.
+    response_buffer().write_success(
+        "get_filters",
+        br#"{"useSearchForFilters":false,"filters":[]}"#,
+    )
 }
 
 fn run_get_settings(_req: &[u8]) -> u32 {

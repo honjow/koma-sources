@@ -1,8 +1,10 @@
 # Comic Fury（全部语言）
 
-汇集 Comic Fury 各语言专区的创作者作品，包括《Golden Shrike》。保留原文与作者附言，不限于英文目录。
+各地独立作者在这家网漫社区经营自己的连载小站，从鹿群踏上旅途的奇幻故事，到不同语言和无对白的漫画。 [原站资料](https://comicfury.com/comicprofile.php?url=goldenshrike)
 
-ID `com.comicfury.all.koma`，宿主language=all，0.1.0，API0.2，minAppVersion1.5.5，nsfw=true、contentRating=unknown。其他语言/无文字不是一个BCP47语种，沿仓内peppercarrot/internetarchive的all声明，列表与章节不伪造具体语言。build.sh原样投影info.language到manifest.lang，source-dev不改写分组；五语名称由metadata/presentation投影。
+Koma 直接打开各栏目。`get_filters` 中的筛选项使用 `scope: "search"`，随关键词提交。
+
+ID `com.comicfury.all.koma`，宿主language=all，0.1.1，API0.2，minAppVersion1.5.5，nsfw=true、contentRating=unknown。其他语言/无文字不是一个BCP47语种，沿仓内peppercarrot/internetarchive的all声明，列表与章节不伪造具体语言。build.sh原样投影info.language到manifest.lang，source-dev不改写分组；五语名称由metadata/presentation投影。
 
 ## 移植前的源码对照
 

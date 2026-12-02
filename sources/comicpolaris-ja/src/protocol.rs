@@ -47,11 +47,7 @@ fn filters(r: &[u8]) -> Result<Value> {
     for f in &mut fs {
         f["scope"] = json!("search")
     }
-    let mut v = json!({"filters":fs});
-    if koma_source_sdk::source_protocol::feature(r, b"source_filter_search_without_query_v1") {
-        v["useSearchForFilters"] = json!(true)
-    };
-    Ok(v)
+    Ok(json!({"useSearchForFilters":false,"filters":fs}))
 }
 fn settings(r: &[u8]) -> Result<Value> {
     let mut f = select(

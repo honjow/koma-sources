@@ -22,11 +22,9 @@ fn listings(r: &[u8]) -> Result<Value> {
     )
 }
 fn filters(r: &[u8]) -> Result<Value> {
-    let mut out = json!({"filters":[{"id":"sort","type":"select","name":label(r,"filter.sort")?,"scope":"search","default":"date","options":[{"value":"date","label":label(r,"sort.date")?},{"value":"title","label":label(r,"sort.title")?},{"value":"author","label":label(r,"sort.author")?}]}]});
-    if koma_source_sdk::source_protocol::feature(r, b"source_filter_search_without_query_v1") {
-        out["useSearchForFilters"] = json!(true)
-    };
-    Ok(out)
+    Ok(
+        json!({"useSearchForFilters":false,"filters":[{"id":"sort","type":"select","name":label(r,"filter.sort")?,"scope":"search","default":"date","options":[{"value":"date","label":label(r,"sort.date")?},{"value":"title","label":label(r,"sort.title")?},{"value":"author","label":label(r,"sort.author")?}]}]}),
+    )
 }
 fn browse(v: &Value, search: bool) -> Result<Value> {
     let page = pg(v)?;

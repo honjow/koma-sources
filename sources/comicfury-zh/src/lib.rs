@@ -10,12 +10,12 @@ const BASE: &[u8] = b"https://comicfury.com";
 const SOURCE_INFO: SourceInfo = SourceInfo {
     id: "com.comicfury.zh.koma",
     name: "Comic Fury",
-    version: "0.1.12",
+    version: env!("CARGO_PKG_VERSION"),
     api_version: "0.2",
     language: "zh",
     author: "Koma",
     description:
-        "由创作者自行发布网络漫画的平台。本源选择中文作品，并可选择显示作者随页附言。",
+        "从中文短篇到长线连载，漫画家在各自的作品站更新，也常在画页下写创作手记。读完一页还能看看作者当时怎么想。",
     content_rating: "nsfw",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {
@@ -1421,7 +1421,7 @@ fn run_get_pages(r: &[u8]) -> u32 {
     execute("get_pages", pages(r))
 }
 fn run_get_listings(_: &[u8]) -> u32 {
-    let d="{\"listings\":[{\"id\":\"popular\",\"name\":\"热门\",\"kind\":\"popular\",\"supportsPaging\":true},{\"id\":\"latest\",\"name\":\"最新\",\"kind\":\"latest\",\"supportsPaging\":true}]}".as_bytes();
+    let d="{\"listings\":[{\"id\":\"popular\",\"name\":\"热门\",\"kind\":\"popular\",\"supportsPaging\":true,\"supportsFilters\":false},{\"id\":\"latest\",\"name\":\"最新\",\"kind\":\"latest\",\"supportsPaging\":true,\"supportsFilters\":false}]}".as_bytes();
     payload_buf()[..d.len()].copy_from_slice(d);
     write_success_payload("get_listings", d.len())
 }
@@ -1431,15 +1431,15 @@ fn run_get_home(_: &[u8]) -> u32 {
 fn run_get_filters(_: &[u8]) -> u32 {
     // Omit a universal sort default: search/popular/latest have distinct
     // established defaults. Keep the already-adopted content flags at zero.
-    let d = r#"{"filters":[
-      {"id":"tags","name":"Tags","type":"text"},
-      {"id":"sort","name":"Sort By","type":"select","options":[{"value":"0","label":"Relevance"},{"value":"1","label":"Popularity"},{"value":"2","label":"Last Update"}]},
-      {"id":"lastupdate","name":"Last Updated","type":"select","default":"0","options":[{"value":"0","label":"All Time"},{"value":"1","label":"This Week"},{"value":"2","label":"This Month"},{"value":"3","label":"This Year"},{"value":"4","label":"Completed Only"}]},
-      {"id":"completed","name":"Comic Completed","type":"check","default":false},
-      {"id":"fv","name":"Violence","type":"select","default":"0","options":[{"value":"0","label":"None / Minimal"},{"value":"1","label":"Violent Content"},{"value":"2","label":"Gore / Graphic"}]},
-      {"id":"fn","name":"Frontal Nudity","type":"select","default":"0","options":[{"value":"0","label":"None"},{"value":"1","label":"Occasional"},{"value":"2","label":"Frequent"}]},
-      {"id":"fl","name":"Strong Language","type":"select","default":"0","options":[{"value":"0","label":"None"},{"value":"1","label":"Occasional"},{"value":"2","label":"Frequent"}]},
-      {"id":"fs","name":"Sexual Content","type":"select","default":"0","options":[{"value":"0","label":"No Sexual Content"},{"value":"1","label":"Sexual Situations"},{"value":"2","label":"Strong Sexual Themes"}]}
+    let d = r#"{"useSearchForFilters":false,"filters":[
+      {"scope":"search","id":"tags","name":"Tags","type":"text"},
+      {"scope":"search","id":"sort","name":"Sort By","type":"select","options":[{"value":"0","label":"Relevance"},{"value":"1","label":"Popularity"},{"value":"2","label":"Last Update"}]},
+      {"scope":"search","id":"lastupdate","name":"Last Updated","type":"select","default":"0","options":[{"value":"0","label":"All Time"},{"value":"1","label":"This Week"},{"value":"2","label":"This Month"},{"value":"3","label":"This Year"},{"value":"4","label":"Completed Only"}]},
+      {"scope":"search","id":"completed","name":"Comic Completed","type":"check","default":false},
+      {"scope":"search","id":"fv","name":"Violence","type":"select","default":"0","options":[{"value":"0","label":"None / Minimal"},{"value":"1","label":"Violent Content"},{"value":"2","label":"Gore / Graphic"}]},
+      {"scope":"search","id":"fn","name":"Frontal Nudity","type":"select","default":"0","options":[{"value":"0","label":"None"},{"value":"1","label":"Occasional"},{"value":"2","label":"Frequent"}]},
+      {"scope":"search","id":"fl","name":"Strong Language","type":"select","default":"0","options":[{"value":"0","label":"None"},{"value":"1","label":"Occasional"},{"value":"2","label":"Frequent"}]},
+      {"scope":"search","id":"fs","name":"Sexual Content","type":"select","default":"0","options":[{"value":"0","label":"No Sexual Content"},{"value":"1","label":"Sexual Situations"},{"value":"2","label":"Strong Sexual Themes"}]}
     ]}"#.as_bytes();
     payload_buf()[..d.len()].copy_from_slice(d);
     write_success_payload("get_filters", d.len())

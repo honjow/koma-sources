@@ -1,4 +1,5 @@
 {
+  "version": "0.1.1",
   "identity": {
     "mihon": {
       "sourceIds": [
@@ -29,16 +30,23 @@
     ]
   },
   "homepage": "https://namicomi.com/it",
+  "localizedDescriptions": {
+    "zh-Hans": "意大利语区能发现独立作者的全彩条漫，恋爱里的小插曲与日常相处是轻松开读的题材，也适合有空时接着追。",
+    "zh-Hant": "義大利語區能發現獨立作者的全彩條漫，戀愛裡的小插曲與日常相處是輕鬆開讀的題材，也適合有空時接著追。",
+    "en": "Discover full-color indie webtoons on NamiComi in Italian. Everyday romance and small relationship mishaps make for easy reading you can dip back into whenever you like.",
+    "ja": "NamiComiのイタリア語圏では、自主制作のフルカラー縦読み漫画に出会えます。恋の小さなすれ違いや何気ない日常を描く連載を、空いた時間に気軽に楽しめます。",
+    "ko": "NamiComi 이탈리아어권에서 독립 작가들의 풀컬러 웹툰을 만나 보세요. 연애의 작은 해프닝과 소소한 일상을 그린 연재를 틈날 때마다 가볍게 이어 읽기 좋습니다."
+  },
   "localization": {
     "version": 1,
     "defaultLocale": "en",
     "messages": {
       "source.description": {
-        "zh-Hans": "NamiComi 意大利语分区，收录《Innamorata del Nonno del Mio Ex-Fidanzato》等创作者与发行方发布的意大利语章节。仅提供原站匿名可读内容。",
-        "zh-Hant": "NamiComi 義大利語分區，收錄《Innamorata del Nonno del Mio Ex-Fidanzato》等創作者與發行方發布的義大利語章節。僅提供原站免登入可讀內容。",
-        "en": "NamiComi’s Italian catalogue includes creator and publisher releases such as Innamorata del Nonno del Mio Ex-Fidanzato. Reading is limited to chapters available without signing in.",
-        "ja": "『Innamorata del Nonno del Mio Ex-Fidanzato』など、作家や出版社の作品を掲載する NamiComi のイタリア語版。ログイン不要の公開話を読めます。",
-        "ko": "《Innamorata del Nonno del Mio Ex-Fidanzato》 등 창작자와 출판사가 공개한 이탈리아어 회차를 제공하는 NamiComi 분류입니다. 로그인 없이 읽을 수 있는 회차만 제공합니다."
+        "zh-Hans": "意大利语区能发现独立作者的全彩条漫，恋爱里的小插曲与日常相处是轻松开读的题材，也适合有空时接着追。",
+        "zh-Hant": "義大利語區能發現獨立作者的全彩條漫，戀愛裡的小插曲與日常相處是輕鬆開讀的題材，也適合有空時接著追。",
+        "en": "Discover full-color indie webtoons on NamiComi in Italian. Everyday romance and small relationship mishaps make for easy reading you can dip back into whenever you like.",
+        "ja": "NamiComiのイタリア語圏では、自主制作のフルカラー縦読み漫画に出会えます。恋の小さなすれ違いや何気ない日常を描く連載を、空いた時間に気軽に楽しめます。",
+        "ko": "NamiComi 이탈리아어권에서 독립 작가들의 풀컬러 웹툰을 만나 보세요. 연애의 작은 해프닝과 소소한 일상을 그린 연재를 틈날 때마다 가볍게 이어 읽기 좋습니다."
       },
       "listing.popular": {
         "zh-Hans": "热门漫画",
@@ -497,11 +505,11 @@
         "ko": "NamiComi"
       },
       "description": {
-        "zh-Hans": "NamiComi 意大利语分区，收录《Innamorata del Nonno del Mio Ex-Fidanzato》等创作者与发行方发布的意大利语章节。仅提供原站匿名可读内容。",
-        "zh-Hant": "NamiComi 義大利語分區，收錄《Innamorata del Nonno del Mio Ex-Fidanzato》等創作者與發行方發布的義大利語章節。僅提供原站免登入可讀內容。",
-        "en": "NamiComi’s Italian catalogue includes creator and publisher releases such as Innamorata del Nonno del Mio Ex-Fidanzato. Reading is limited to chapters available without signing in.",
-        "ja": "『Innamorata del Nonno del Mio Ex-Fidanzato』など、作家や出版社の作品を掲載する NamiComi のイタリア語版。ログイン不要の公開話を読めます。",
-        "ko": "《Innamorata del Nonno del Mio Ex-Fidanzato》 등 창작자와 출판사가 공개한 이탈리아어 회차를 제공하는 NamiComi 분류입니다. 로그인 없이 읽을 수 있는 회차만 제공합니다."
+        "zh-Hans": "意大利语区能发现独立作者的全彩条漫，恋爱里的小插曲与日常相处是轻松开读的题材，也适合有空时接着追。",
+        "zh-Hant": "義大利語區能發現獨立作者的全彩條漫，戀愛裡的小插曲與日常相處是輕鬆開讀的題材，也適合有空時接著追。",
+        "en": "Discover full-color indie webtoons on NamiComi in Italian. Everyday romance and small relationship mishaps make for easy reading you can dip back into whenever you like.",
+        "ja": "NamiComiのイタリア語圏では、自主制作のフルカラー縦読み漫画に出会えます。恋の小さなすれ違いや何気ない日常を描く連載を、空いた時間に気軽に楽しめます。",
+        "ko": "NamiComi 이탈리아어권에서 독립 작가들의 풀컬러 웹툰을 만나 보세요. 연애의 작은 해프닝과 소소한 일상을 그린 연재를 틈날 때마다 가볍게 이어 읽기 좋습니다."
       },
       "author": {
         "zh-Hans": "Koma 书源贡献者",

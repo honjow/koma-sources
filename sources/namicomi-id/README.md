@@ -1,8 +1,10 @@
 # NamiComi（印尼语）
 
-NamiComi 印尼语分区，收录《Traceless Knight》等创作者与发行方发布的印尼语章节。仅提供原站匿名可读内容。
+印尼语区能读到本地创作者的青春条漫，从校园日常和伙伴相处读起，也能跟着奇幻长篇慢慢走进更大的世界。 [原站目录](https://namicomi.com/id/discover/comics)
 
-源ID `com.namicomi.id.koma`，语言 `id`，版本0.1.0，API0.2，safe，最低Koma1.5.5。homepage：https://namicomi.com/id。沿用已验收波兰语、韩语兄弟源的完整lib/ui/comments架构；不修改旧源、SDK、脚本或工具，不创建工作树、分支，不提交推送，不操作设备。
+Koma 直接打开各栏目。`get_filters` 中的筛选项使用 `scope: "search"`，随关键词提交。
+
+源ID `com.namicomi.id.koma`，语言 `id`，版本0.1.1，API0.2，safe，最低Koma1.5.5。homepage：https://namicomi.com/id。沿用已验收波兰语、韩语兄弟源的完整lib/ui/comments架构；不修改旧源、SDK、脚本或工具，不创建工作树、分支，不提交推送，不操作设备。
 
 ## 移植前的源码对照
 
@@ -28,6 +30,6 @@ NamiComi 印尼语分区，收录《Traceless Knight》等创作者与发行方�
 
 ## 本语言实网核对
 
-独立抓取首页、热门可读条件、完整样本目录、匿名gating及图片。availableTranslatedLanguages[]=id&hasAvailableChapters=true返回8部作品；样本《Traceless Knight》，作品 `eKVRDZpn`，章节 `EermaSkV`，API完整目录5章，样本6页。本样本所有原始章节匿名授权均为true；前3张图HTTP200并完整解码，实际尺寸[[800, 1135], [800, 1135], [800, 1135]]。这是真实站方标题，不沿用其他语种代表作。
+独立抓取首页、热门可读条件、完整样本目录、匿名gating及图片。availableTranslatedLanguages[]=id&hasAvailableChapters=true返回8部作品；抽样作品 `eKVRDZpn`，章节 `EermaSkV`，API完整目录5章，样本6页。本样本所有原始章节匿名授权均为true；前3张图HTTP200并完整解码，实际尺寸[[800, 1135], [800, 1135], [800, 1135]]。
 
 初探证据：dist/wave-21/evidence/id/preflight.json及preflight-receipts.json。最终验收从dist/wave-21/sources/namicomi-id/namicomi-id-0.1.0.koma提取实际source.wasm，执行info、五语、popular/latest/filter/search/detail/chapters/pages/image-request；下载前3张原图，核对MIME、像素尺寸、文件头及SHA-256，并对照匿名完整目录与页表。报告dist/wave-21/verification.json；包及.wasm保留供后续真机QA。

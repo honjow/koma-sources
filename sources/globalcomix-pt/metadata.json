@@ -18,11 +18,11 @@
     "defaultLocale": "en",
     "messages": {
       "source.description": {
-        "zh-Hans": "GlobalComix 葡萄牙语漫画分区，收录《Transorbital》等创作者发行作品，与站方的巴西葡语目录分开。阅读范围限于无需登录即可访问的免费章节。",
-        "zh-Hant": "GlobalComix 葡萄牙語漫畫分區，收錄《Transorbital》等創作者發行作品，與站方的巴西葡語目錄分開。閱讀範圍限於免登入即可存取的免費章節。",
-        "en": "GlobalComix’s Portuguese catalogue includes creator releases such as Transorbital and is separate from the site’s Brazilian Portuguese section. Reading is limited to chapters available free without signing in.",
-        "ja": "『Transorbital』などを掲載する GlobalComix のポルトガル語カタログ。サイトのブラジル・ポルトガル語版とは別の区分です。ログイン不要の無料公開話を読めます。",
-        "ko": "《Transorbital》 등의 작품을 제공하는 GlobalComix 포르투갈어 카탈로그로, 사이트의 브라질 포르투갈어 분류와 구분됩니다. 로그인 없이 무료로 공개된 회차만 읽을 수 있습니다."
+        "zh-Hans": "在葡语目录里，可以从独立作者画的校园趣事读到乡镇怪谈，再换一部赛博朋克群像漫画看未来城市里的人情。",
+        "zh-Hant": "在葡語目錄裡，可以從獨立作者畫的校園趣事讀到鄉鎮怪談，再換一部賽博龐克群像漫畫看未來城市裡的人情。",
+        "en": "Explore GlobalComix in Portuguese, from indie comics about school-day mishaps and eerie village mysteries to cyberpunk stories about life in a future city.",
+        "ja": "ポルトガル語版では、インディーズ作家が描く学校生活の笑い話や村の怪談、未来都市で暮らす人々を描いたサイバーパンクの群像劇が読めます。",
+        "ko": "포르투갈어 목록에서 인디 작가의 학교생활 코미디와 마을 괴담을 읽고, 미래 도시 사람들의 삶을 그린 사이버펑크 군상극도 만나 볼 수 있습니다."
       },
       "listing.popular": {
         "zh-Hans": "热门漫画",
@@ -190,11 +190,11 @@
         "ko": "GlobalComix"
       },
       "description": {
-        "zh-Hans": "GlobalComix 葡萄牙语漫画分区，收录《Transorbital》等创作者发行作品，与站方的巴西葡语目录分开。阅读范围限于无需登录即可访问的免费章节。",
-        "zh-Hant": "GlobalComix 葡萄牙語漫畫分區，收錄《Transorbital》等創作者發行作品，與站方的巴西葡語目錄分開。閱讀範圍限於免登入即可存取的免費章節。",
-        "en": "GlobalComix’s Portuguese catalogue includes creator releases such as Transorbital and is separate from the site’s Brazilian Portuguese section. Reading is limited to chapters available free without signing in.",
-        "ja": "『Transorbital』などを掲載する GlobalComix のポルトガル語カタログ。サイトのブラジル・ポルトガル語版とは別の区分です。ログイン不要の無料公開話を読めます。",
-        "ko": "《Transorbital》 등의 작품을 제공하는 GlobalComix 포르투갈어 카탈로그로, 사이트의 브라질 포르투갈어 분류와 구분됩니다. 로그인 없이 무료로 공개된 회차만 읽을 수 있습니다."
+        "zh-Hans": "在葡语目录里，可以从独立作者画的校园趣事读到乡镇怪谈，再换一部赛博朋克群像漫画看未来城市里的人情。",
+        "zh-Hant": "在葡語目錄裡，可以從獨立作者畫的校園趣事讀到鄉鎮怪談，再換一部賽博龐克群像漫畫看未來城市裡的人情。",
+        "en": "Explore GlobalComix in Portuguese, from indie comics about school-day mishaps and eerie village mysteries to cyberpunk stories about life in a future city.",
+        "ja": "ポルトガル語版では、インディーズ作家が描く学校生活の笑い話や村の怪談、未来都市で暮らす人々を描いたサイバーパンクの群像劇が読めます。",
+        "ko": "포르투갈어 목록에서 인디 작가의 학교생활 코미디와 마을 괴담을 읽고, 미래 도시 사람들의 삶을 그린 사이버펑크 군상극도 만나 볼 수 있습니다."
       },
       "author": {
         "zh-Hans": "Koma 书源贡献者",
@@ -204,5 +204,6 @@
         "ko": "Koma 소스 기여자"
       }
     }
-  }
+  },
+  "version": "0.1.1"
 }

@@ -23,7 +23,7 @@
 
 所有原公开偏好保留：BLOCK_GENRES、IMAGE_QUALITY（original/low/medium/high）、APP_CHANNEL（默认 2，选项 1/2）和 APP_CHANNEL_URL。旧 Android channel3 有效迁移解释为 2；不静默写宿主公开设置。在源设置中用账号管理通过私有表单登录、登出或替换账号。参考的分类/标签回退和精确屏蔽词匹配保留。
 
-热门分页、参考 Latest/随机（总是更多）、收藏优先、排行优先、空关键词/分类 API、高级搜索 JSON 体、公开漫画/阅读器 URL 导入、元数据、完整分页 eps 和完整分页页都实现。章节顺序和原 page*limit 序号保持；重复图像 URL 保留独立位置。失败的后页从不返回部分内容。可空 ISO 时间戳解析为已验证夹具保留毫秒和时区。相关/深链注册不由当前源 ABI 暴露。标准图像描述保留原站点 Referer，不向不透明 fileServer URL 泄漏 API/认证头。
+热门分页、参考 Latest/随机（总是更多）、公开漫画与阅读器 URL 导入、元数据、分页目录和页表沿用固定参考。高级搜索体只接受关键词和排序，收藏、排行和分类各自改走其他入口。Koma 的 `get_filters` 返回空列表，旧请求里的收藏、排行和分类仍由原分支处理。章节顺序和原 page*limit 序号保持；重复图像 URL 保留独立位置。失败的后页从不返回部分内容。可空 ISO 时间戳解析为已验证夹具保留毫秒和时区。相关/深链注册不由当前源 ABI 暴露。标准图像描述保留原站点 Referer，不向不透明 fileServer URL 泄漏 API/认证头。
 
 签名保留固定公开 API key/客户端头和精确内容类型。HMAC-SHA256 用 RustCrypto SHA256 带 RFC2104 填充和参考的公开 key。时钟和安全随机来自既有私有 RPC。拒绝采样从原字母数字集均匀生成 32 字符。遗留 Host bodyBase64 字段携带原始 UTF-8 文本，如同既有 SDK/CLI/App 实际实现；JSON 体不 base64 编码。
 

@@ -36,7 +36,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     language: "ja",
     version: env!("CARGO_PKG_VERSION"),
     api_version: "0.2",
-    description: "リイド社の公式マンガサイト。『皮肉屋魔神と死にたがりの少女 シン・悪魔の辞典』『カムヤライド』などを掲載し、毎週金曜更新。作品は公式トップページの掲載順で並び、無料公開中の話を読めます。",
+    description: "リイド社のウェブ漫画誌。古代日本の神話を大胆に読み替えるアクション『カムヤライド』から、クセの強いダークファンタジーまで揃います。",
     author: "Koma source contributors",
     content_rating: "safe",
 };
@@ -132,7 +132,7 @@ fn source_listings(labels: &Labels<'_>) -> Result<Value> {
     )
 }
 fn source_filters(_: &Labels<'_>) -> Result<Value> {
-    Ok(json!({"filters":[]}))
+    Ok(json!({"useSearchForFilters":false,"filters":[]}))
 }
 
 use koma_source_sdk::chapters::ChapterResult;

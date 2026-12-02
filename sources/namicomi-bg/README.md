@@ -1,6 +1,8 @@
 # NamiComi
 
-NamiComi 保加利亚语 safe 漫画目录，样本《Ретродикция》和《The Blue Rebel》均有匿名公开话。
+保加利亚语目录适合想找反乌托邦漫画的读者，从财团掌控的城市到少年组织反抗，能看到独立创作者译介的不同世界。
+
+文案核对依据为按章节语言查询的 [NamiComi 目录](https://api.namicomi.com/title/search?availableTranslatedLanguages%5B%5D=bg&hasAvailableChapters=true)，取样 `retrodiction`、`the-blue-rebel`、`the-eternal-rebellion`。
 
 ## 移植前的源码对照
 
@@ -21,7 +23,7 @@ NamiComi 保加利亚语 safe 漫画目录，样本《Ретродикция》�
 
 ## Koma 调用链与边界
 
-宿主将 `args.page.cursor`、`args.filters` 和 `settings` 放进版本 1 请求。`runtime.rs` 校验请求并导出 API，`protocol.rs` 消费各项参数，`port_support.rs` 仅处理状态码、`bodyText` 与 HTML 描述符；不读取响应头，不导入 `get_setting`。`get_listings` 的 `supportsFilters` 为 false。筛选项 `scope: search`，协商 `source_filter_search_without_query_v1` 后返回 `useSearchForFilters: true`。关键词与筛选取交集，榜单忽略搜索筛选默认值。
+宿主将 `args.page.cursor`、`args.filters` 和 `settings` 放进版本 1 请求。`runtime.rs` 校验请求并导出 API，`protocol.rs` 消费各项参数，`port_support.rs` 仅处理状态码、`bodyText` 与 HTML 描述符；不读取响应头，不导入 `get_setting`。`get_listings` 的 `supportsFilters` 为 false。筛选项为 `scope: search`，`get_filters` 返回 `useSearchForFilters: false`。有关键词时按原规则与筛选取交集，榜单沿用原排序。
 
 `get_pages` 从单次原站阅读文档/图片 API 取得完整有序页表，不在阅读器入场前逐页扫描。`get_image_request` 仅解析当前图片描述并校验 HTTPS 域，返回本站 Referer。设置只读请求 JSON。无登录、付费、DRM 绕过；公开图像不需要随包还原处理器。
 

@@ -1,16 +1,24 @@
 {
+  "version": "0.1.1",
   "icon": "icon.png",
   "homepage": "https://www.theduckwebcomics.com",
   "nsfw": false,
   "contentRating": "safe",
   "minAppVersion": "1.5.5",
-  "useSearchForFilters": true,
+  "useSearchForFilters": false,
   "localizedNames": {
     "zh-Hans": "The Duck（全年龄漫画）",
     "zh-Hant": "The Duck（全年齡漫畫）",
     "en": "The Duck Webcomics (Everyone)",
     "ja": "The Duck（全年齢漫画）",
     "ko": "The Duck (전체 이용가 만화)"
+  },
+  "localizedDescriptions": {
+    "zh-Hans": "从早期网漫社区一路延续至今的英文原创漫画站，全年龄书架上有独立作者的长篇科幻、冒险连载和趣味短篇。",
+    "zh-Hant": "從早期網漫社群一路延續至今的英文原創漫畫站，全年齡書架上有獨立作者的長篇科幻、冒險連載和趣味短篇。",
+    "en": "A long-running English-language community from the early days of webcomics. Its all-ages catalog includes independent sci-fi and adventure serials as well as playful shorts.",
+    "ja": "ウェブコミック黎明期から続く英語のオリジナル漫画サイト。全年齢向けの棚には、個人作家による長編のSFや冒険もの、気軽に読める愉快な短編が並びます。",
+    "ko": "초창기 웹코믹 커뮤니티에서 이어져 온 영어 창작 만화 사이트입니다. 전 연령이 읽을 수 있는 독립 작가들의 장편 SF와 모험 연재, 가볍고 재미있는 단편이 모여 있습니다."
   },
   "localization": {
     "version": 1,
@@ -136,11 +144,11 @@
         "ko": "이 콘텐츠를 이용할 수 없습니다."
       },
       "source.description": {
-        "zh-Hans": "The Duck 的全年龄原创网络漫画，收录 Jorgear 的《Adam the Martian》等连载；按站内目录与近期更新浏览，保留作者、作品简介和完整章节页表。",
-        "zh-Hant": "The Duck 的全年齡原創網路漫畫，收錄 Jorgear 的《Adam the Martian》等連載；按站內目錄與近期更新瀏覽，保留作者、作品簡介和完整章節頁表。",
-        "en": "Original webcomics rated Everyone on The Duck, including Jorgear’s Adam the Martian. Browse the site catalog and recent updates, with creator credits, descriptions and complete chapter page tables.",
-        "ja": "The Duckの全年齢向けオリジナル漫画。Jorgearの『Adam the Martian』などを、サイトの作品一覧や最近の更新から探せます。作者情報と紹介文、各章の完全なページ一覧を収録。",
-        "ko": "Jorgear의 Adam the Martian 등 The Duck에서 Everyone으로 분류한 오리지널 웹 만화를 제공합니다. 작품 목록과 최근 업데이트를 둘러보고 작가 정보, 소개, 전체 챕터 페이지 목록을 확인할 수 있습니다."
+        "zh-Hans": "从早期网漫社区一路延续至今的英文原创漫画站，全年龄书架上有独立作者的长篇科幻、冒险连载和趣味短篇。",
+        "zh-Hant": "從早期網漫社群一路延續至今的英文原創漫畫站，全年齡書架上有獨立作者的長篇科幻、冒險連載和趣味短篇。",
+        "en": "A long-running English-language community from the early days of webcomics. Its all-ages catalog includes independent sci-fi and adventure serials as well as playful shorts.",
+        "ja": "ウェブコミック黎明期から続く英語のオリジナル漫画サイト。全年齢向けの棚には、個人作家による長編のSFや冒険もの、気軽に読める愉快な短編が並びます。",
+        "ko": "초창기 웹코믹 커뮤니티에서 이어져 온 영어 창작 만화 사이트입니다. 전 연령이 읽을 수 있는 독립 작가들의 장편 SF와 모험 연재, 가볍고 재미있는 단편이 모여 있습니다."
       },
       "listing.popular": {
         "zh-Hans": "作品目录",
@@ -449,11 +457,11 @@
         "ko": "The Duck (전체 이용가 만화)"
       },
       "description": {
-        "zh-Hans": "The Duck 的全年龄原创网络漫画，收录 Jorgear 的《Adam the Martian》等连载；按站内目录与近期更新浏览，保留作者、作品简介和完整章节页表。",
-        "zh-Hant": "The Duck 的全年齡原創網路漫畫，收錄 Jorgear 的《Adam the Martian》等連載；按站內目錄與近期更新瀏覽，保留作者、作品簡介和完整章節頁表。",
-        "en": "Original webcomics rated Everyone on The Duck, including Jorgear’s Adam the Martian. Browse the site catalog and recent updates, with creator credits, descriptions and complete chapter page tables.",
-        "ja": "The Duckの全年齢向けオリジナル漫画。Jorgearの『Adam the Martian』などを、サイトの作品一覧や最近の更新から探せます。作者情報と紹介文、各章の完全なページ一覧を収録。",
-        "ko": "Jorgear의 Adam the Martian 등 The Duck에서 Everyone으로 분류한 오리지널 웹 만화를 제공합니다. 작품 목록과 최근 업데이트를 둘러보고 작가 정보, 소개, 전체 챕터 페이지 목록을 확인할 수 있습니다."
+        "zh-Hans": "从早期网漫社区一路延续至今的英文原创漫画站，全年龄书架上有独立作者的长篇科幻、冒险连载和趣味短篇。",
+        "zh-Hant": "從早期網漫社群一路延續至今的英文原創漫畫站，全年齡書架上有獨立作者的長篇科幻、冒險連載和趣味短篇。",
+        "en": "A long-running English-language community from the early days of webcomics. Its all-ages catalog includes independent sci-fi and adventure serials as well as playful shorts.",
+        "ja": "ウェブコミック黎明期から続く英語のオリジナル漫画サイト。全年齢向けの棚には、個人作家による長編のSFや冒険もの、気軽に読める愉快な短編が並びます。",
+        "ko": "초창기 웹코믹 커뮤니티에서 이어져 온 영어 창작 만화 사이트입니다. 전 연령이 읽을 수 있는 독립 작가들의 장편 SF와 모험 연재, 가볍고 재미있는 단편이 모여 있습니다."
       }
     }
   },

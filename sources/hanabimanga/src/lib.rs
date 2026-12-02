@@ -83,14 +83,14 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "花火首页主推中文日漫，能找到《孤独摇滚！》《败犬女主太多了！》《赛马娘：芦毛灰姑娘》，还有按日、周、月更新的人气榜。",
+    description: "花火漫画主打高清日漫画页，适合放大看线稿。中文书目里既有轻小说改编，也有音乐、运动和校园日常连载。",
     content_rating: "mixed",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {
     listings: true,
     manga_list: true,
     settings: true,
-    filters: true,
+    filters: false,
     image_request: true,
     ..SourceCapabilities::CORE
 };
@@ -456,10 +456,8 @@ fn image(input: &Value) -> Result<Value> {
 fn dispatch(input: &Value, op: &str, req: &[u8]) -> Result<Value> {
     match op {
         "get_listings" => Ok(port::listing_list(true, true, false)),
-        "get_filters" => Ok(json!({"filters":[
-            port::select("category","分类","search",CATEGORY),port::select("sort","排序","search",SORT),
-            port::select("region","分区","search",REGION),port::select("status","状态","search",STATUS)],
-            "useSearchForFilters":true})),
+        // The keyword endpoint has no category, region, status or order parameters.
+        "get_filters" => Ok(json!({"useSearchForFilters":false,"filters":[]})),
         "get_settings" => Ok(
             json!({"settings":[{"id":"rank","name":"热门排行","kind":"select","default":RANK[0].0,
             "options":RANK.iter().map(|(v,n)|json!({"value":v,"label":n})).collect::<Vec<_>>()},

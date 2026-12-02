@@ -14,9 +14,32 @@
     "defaultLocale": "zh-Hans",
     "messages": {
       "source.description": {
-        "zh-Hans": "嗨皮漫画网站源，收录国漫、日漫、韩漫等连载与完结中文漫画；上游访问状态待核实，受限时可能需在设置中填写浏览器 Cookies。",
-        "zh-Hant": "嗨皮漫畫網站源，收錄國漫、日漫、韓漫等連載與完結中文漫畫；上游訪問狀態待核實，受限時可能需在設定中填寫瀏覽器 Cookies。",
-        "en": "Happy Comic source covering Chinese, Japanese and Korean serials; upstream access is unverified and may require browser cookies in settings."
+        "zh-Hans": "嗨皮漫画的中文书库里，旧国漫杂志和网文改编长篇可以一起补，旁边还有日漫新话与韩漫条漫，适合找回搁下的旧连载。",
+        "zh-Hant": "嗨皮漫畫的中文書庫裡，舊中國漫畫雜誌和網文改編長篇可以一起補，旁邊還有日漫新話與韓漫條漫，適合找回擱下的舊連載。",
+        "en": "HappyMH brings old Chinese comics magazines and long web-fiction adaptations together with new Japanese manga chapters and Korean webtoons. It is a place to pick up a serial you left unfinished.",
+        "ja": "中国の懐かしい漫画雑誌やウェブ小説原作の長編が、日本漫画の新話や韓国ウェブトゥーンと並びます。途中で止まっていた連載を読み直すのにも向いています。",
+        "ko": "오래된 중국 만화 잡지와 웹소설 원작 장편을 일본 만화 신간 회차, 한국 웹툰과 함께 만날 수 있습니다. 한동안 놓쳤던 연재를 다시 이어 읽기 좋습니다."
+      }
+    }
+  },
+  "version": "0.1.10",
+  "localizedDescriptions": {
+    "zh-Hans": "嗨皮漫画的中文书库里，旧国漫杂志和网文改编长篇可以一起补，旁边还有日漫新话与韩漫条漫，适合找回搁下的旧连载。",
+    "zh-Hant": "嗨皮漫畫的中文書庫裡，舊中國漫畫雜誌和網文改編長篇可以一起補，旁邊還有日漫新話與韓漫條漫，適合找回擱下的舊連載。",
+    "en": "HappyMH brings old Chinese comics magazines and long web-fiction adaptations together with new Japanese manga chapters and Korean webtoons. It is a place to pick up a serial you left unfinished.",
+    "ja": "中国の懐かしい漫画雑誌やウェブ小説原作の長編が、日本漫画の新話や韓国ウェブトゥーンと並びます。途中で止まっていた連載を読み直すのにも向いています。",
+    "ko": "오래된 중국 만화 잡지와 웹소설 원작 장편을 일본 만화 신간 회차, 한국 웹툰과 함께 만날 수 있습니다. 한동안 놓쳤던 연재를 다시 이어 읽기 좋습니다."
+  },
+  "presentation": {
+    "version": 1,
+    "defaultLocale": "zh-Hans",
+    "texts": {
+      "description": {
+        "zh-Hans": "嗨皮漫画的中文书库里，旧国漫杂志和网文改编长篇可以一起补，旁边还有日漫新话与韩漫条漫，适合找回搁下的旧连载。",
+        "zh-Hant": "嗨皮漫畫的中文書庫裡，舊中國漫畫雜誌和網文改編長篇可以一起補，旁邊還有日漫新話與韓漫條漫，適合找回擱下的舊連載。",
+        "en": "HappyMH brings old Chinese comics magazines and long web-fiction adaptations together with new Japanese manga chapters and Korean webtoons. It is a place to pick up a serial you left unfinished.",
+        "ja": "中国の懐かしい漫画雑誌やウェブ小説原作の長編が、日本漫画の新話や韓国ウェブトゥーンと並びます。途中で止まっていた連載を読み直すのにも向いています。",
+        "ko": "오래된 중국 만화 잡지와 웹소설 원작 장편을 일본 만화 신간 회차, 한국 웹툰과 함께 만날 수 있습니다. 한동안 놓쳤던 연재를 다시 이어 읽기 좋습니다."
       }
     }
   }

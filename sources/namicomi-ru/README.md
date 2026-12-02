@@ -1,8 +1,10 @@
 # NamiComi（俄语）
 
-NamiComi 俄语分区，收录《Это Пати Кюр》等创作者与发行方发布的俄语章节。仅提供原站匿名可读内容。
+NamiComi 俄语区有少女误入猫帮出没之城的都市奇谭，也有落魄战士与流浪少年在怪物横行的草原结伴求生。 [原站资料](https://api.namicomi.com/title/h4X7FpxG)
 
-源ID `com.namicomi.ru.koma`，语言 `ru`，版本0.1.0，API0.2，safe，最低Koma1.5.5。homepage：https://namicomi.com/ru。沿用已验收波兰语、韩语兄弟源的完整lib/ui/comments架构；不修改旧源、SDK、脚本或工具，不创建工作树、分支，不提交推送，不操作设备。
+Koma 直接打开各栏目。`get_filters` 中的筛选项使用 `scope: "search"`，随关键词提交。
+
+源ID `com.namicomi.ru.koma`，语言 `ru`，版本0.1.1，API0.2，safe，最低Koma1.5.5。homepage：https://namicomi.com/ru。沿用已验收波兰语、韩语兄弟源的完整lib/ui/comments架构；不修改旧源、SDK、脚本或工具，不创建工作树、分支，不提交推送，不操作设备。
 
 ## 移植前的源码对照
 

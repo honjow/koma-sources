@@ -8,7 +8,7 @@ const CLIENT: &str = "Koma-Source-blindsprings-en/0.1.0";
 const HAS_SETTINGS: bool = true;
 const HAS_FILTERS: bool = true;
 const ORDER_KEY: &str = "chapterOrder_bs";
-const DESCRIPTION: &str = "Kadi Fedoruk’s color fantasy follows Princess Tamaura out of her enchanted forest and into a world changed by three centuries. Read the numbered story and its second-book prologue.";
+const DESCRIPTION: &str = "In Kadi Fedoruk’s full-color fairy tale, Princess Tamaura leaves a forest inhabited by spirits to find that three centuries have passed and magic is fading.";
 const METADATA: &[u8] = include_bytes!("../metadata.json");
 const SOURCE_INFO: SourceInfo = SourceInfo {
     id: ID,

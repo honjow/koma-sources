@@ -32,11 +32,11 @@ const UA: &str = "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:105.0) Gecko/2010
 const SOURCE_INFO: SourceInfo = SourceInfo {
     id: "com.tapas.koma",
     name: "Tapas",
-    version: "0.1.5",
+    version: env!("CARGO_PKG_VERSION"),
     api_version: "0.2",
     language: "en",
     author: "Koma",
-    description: "Tapas 有平台出品與獨立作者發表的英文條漫，能讀到《The Beginning After the End》等小說改編漫畫。部分集數須購買或等候解鎖。",
+    description: "獨立作者的英文彩色條漫與平台出品同台。小說改編是招牌，例如轉世成魔法少年的故事就在這裡從文字長篇變成條漫。",
     content_rating: "unknown",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {
@@ -647,9 +647,10 @@ fn run(op: &str, request: &[u8]) -> u32 {
         let args: Value = serde_json::from_slice(args).map_err(|_| "invalid_request")?;
         match op {
             "get_listings" => Ok(
-                json!({"listings":[{"id":"popular","name":"Popular","supportsPaging":true},{"id":"latest","name":"Latest","supportsPaging":true}]}),
+                json!({"listings":[{"id":"popular","name":"Popular","supportsPaging":true,"supportsFilters":false},{"id":"latest","name":"Latest","supportsPaging":true,"supportsFilters":false}]}),
             ),
             "get_manga_list" => manga_list(request, &args),
+            "get_filters" => Ok(json!({"useSearchForFilters":false,"filters":[]})),
             "search" => search(request, &args),
             "get_manga" => Ok(json!({"manga":manga_detail(mid(&args)?)?})),
             "get_chapters" => chapters(request, &full, &args),

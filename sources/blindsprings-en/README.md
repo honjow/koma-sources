@@ -1,6 +1,10 @@
 # Blindsprings
 
-Kadi Fedoruk 的全彩奇幻网漫，讲述 Tamaura 与精灵立下契约、重返三百年后的世界。作者将正篇标为全年龄。收录原站公开编号正篇及 Book Two 的 Prologue。 [作者介绍与分级](https://www.blindsprings.com/about) [原站归档](https://www.blindsprings.com/comic/archive)
+卡迪·费多鲁克的全彩童话奇幻，公主塔玛拉离开精灵栖居的森林，发现外面的世界已过三百年，魔法也在消退。 [原站资料](https://www.blindsprings.com/about)
+
+作者将正篇标为全年龄，作品目录覆盖第一册及第二册序章。另见 [原站归档](https://www.blindsprings.com/comic/archive)。
+
+Koma 直接打开各栏目。`get_filters` 中的筛选项使用 `scope: "search"`，随关键词提交。
 
 ## 移植前的源码对照
 

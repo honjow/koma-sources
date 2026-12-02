@@ -42,9 +42,32 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hant": "漫畫1234收錄國漫、日漫、韓漫、歐美及同人漫畫，包含熱血冒險、戀愛日常與四格等作品。",
-        "zh-Hans": "漫画1234收录国漫、日漫、韩漫、欧美及同人漫画，包含热血冒险、恋爱日常与四格等作品。",
-        "en": "Manhua 1234 carries Asian and Western comics and fan comics, including adventure, romance, slice of life and four-panel works."
+        "zh-Hans": "漫画一二三四把国漫长篇、韩漫条漫和欧美漫画摆在同一处，还留有同人漫画专区，追完主线也能接着找不同画风的故事。",
+        "zh-Hant": "漫畫一二三四把中國長篇、韓漫條漫和歐美漫畫擺在同一處，還留有同人漫畫專區，追完主線也能接著找不同畫風的故事。",
+        "en": "MH1234 brings long Chinese series, Korean webtoons and Western comics together, with a dedicated fan-comic shelf for when you want a change of style.",
+        "ja": "中国の長編、韓国ウェブトゥーン、欧米コミックが並ぶ漫画1234。同人漫画のコーナーもあり、連載の合間に違う絵柄の物語を探せます。",
+        "ko": "중국 장편, 한국 웹툰, 서구권 만화를 한곳에서 만날 수 있습니다. 동인 만화 코너도 있어 본편을 따라가다 다른 그림체의 이야기를 찾아보기 좋습니다."
+      }
+    }
+  },
+  "version": "0.1.18",
+  "localizedDescriptions": {
+    "zh-Hans": "漫画一二三四把国漫长篇、韩漫条漫和欧美漫画摆在同一处，还留有同人漫画专区，追完主线也能接着找不同画风的故事。",
+    "zh-Hant": "漫畫一二三四把中國長篇、韓漫條漫和歐美漫畫擺在同一處，還留有同人漫畫專區，追完主線也能接著找不同畫風的故事。",
+    "en": "MH1234 brings long Chinese series, Korean webtoons and Western comics together, with a dedicated fan-comic shelf for when you want a change of style.",
+    "ja": "中国の長編、韓国ウェブトゥーン、欧米コミックが並ぶ漫画1234。同人漫画のコーナーもあり、連載の合間に違う絵柄の物語を探せます。",
+    "ko": "중국 장편, 한국 웹툰, 서구권 만화를 한곳에서 만날 수 있습니다. 동인 만화 코너도 있어 본편을 따라가다 다른 그림체의 이야기를 찾아보기 좋습니다."
+  },
+  "presentation": {
+    "version": 1,
+    "defaultLocale": "zh-Hant",
+    "texts": {
+      "description": {
+        "zh-Hans": "漫画一二三四把国漫长篇、韩漫条漫和欧美漫画摆在同一处，还留有同人漫画专区，追完主线也能接着找不同画风的故事。",
+        "zh-Hant": "漫畫一二三四把中國長篇、韓漫條漫和歐美漫畫擺在同一處，還留有同人漫畫專區，追完主線也能接著找不同畫風的故事。",
+        "en": "MH1234 brings long Chinese series, Korean webtoons and Western comics together, with a dedicated fan-comic shelf for when you want a change of style.",
+        "ja": "中国の長編、韓国ウェブトゥーン、欧米コミックが並ぶ漫画1234。同人漫画のコーナーもあり、連載の合間に違う絵柄の物語を探せます。",
+        "ko": "중국 장편, 한국 웹툰, 서구권 만화를 한곳에서 만날 수 있습니다. 동인 만화 코너도 있어 본편을 따라가다 다른 그림체의 이야기를 찾아보기 좋습니다."
       }
     }
   }

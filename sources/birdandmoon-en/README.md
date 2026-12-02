@@ -1,6 +1,8 @@
 # Bird and Moon
 
-Rosemary Mosco 的自然科普漫画。收录作者官网 Bird and Moon 独立目录里的动物、鸟类和自然观察短篇。保留原站多图篇的阅读顺序。
+博物学家罗斯玛丽·莫斯科把鸭子的求偶舞、鸽子怎样用嗉囊乳喂雏鸟等怪知识，画成笑过以后还记得住的自然漫画。 [原站资料](https://rosemarymosco.com/comics/bird-and-moon/all)
+
+Koma 直接打开各栏目。`get_filters` 中的筛选项使用 `scope: "search"`，随关键词提交。
 
 ## 移植前的源码对照
 

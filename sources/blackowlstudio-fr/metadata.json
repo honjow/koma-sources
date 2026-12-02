@@ -4,12 +4,12 @@
   "homepage": "https://www.blackowlstudio.com/portfolio-cosplays/",
   "language": "fr",
   "author": "Koma source contributors",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "nsfw": false,
   "contentRating": "suggestive",
   "minAppVersion": "1.5.5",
   "icon": "icon.png",
-  "useSearchForFilters": true,
+  "useSearchForFilters": false,
   "requestLimits": [
     {
       "group": "blackowlstudio-fr-public",
@@ -212,12 +212,12 @@
         "ko": "Black Owl Studio"
       },
       "source.description": {
-        "zh-Hans": "法国 Black Owl Studio 的公开 Cosplay 服装作品集，提供角色照片和制作过程。",
-        "zh-Hant": "法國 Black Owl Studio 的公開 Cosplay 服裝作品集，提供角色照片和製作過程。",
-        "en": "The French Black Owl Studio’s public cosplay portfolio, including character photography and costume construction.",
-        "ja": "フランスの Black Owl Studio が公開するコスプレ作品集。キャラクター写真と衣装制作の記録。",
-        "ko": "프랑스 Black Owl Studio의 공개 코스프레 포트폴리오. 캐릭터 사진과 의상 제작 과정.",
-        "fr": "Portfolio cosplay public de Black Owl Studio, avec des photographies de personnages et la fabrication des costumes."
+        "zh-Hans": "法国创作搭档玛丽和马埃尔把魔兽世界的铠甲与塞尔达里的骷髅小子做成戏服，照片和制作记录都看得见手艺。",
+        "zh-Hant": "法國創作搭檔瑪麗和馬埃爾把魔獸世界的鎧甲與薩爾達裡的骷髏小子做成戲服，照片和製作紀錄都看得見手藝。",
+        "en": "French makers Marie and Maël bring Warcraft armor and Zelda’s Skull Kid to life. Their costume portraits and build records show the craft behind the characters.",
+        "ja": "フランスのマリーとマエルが『Warcraft』の鎧や『ゼルダ』のスタルキッドを衣装に。キャラクター写真と制作記録から手仕事が伝わります。",
+        "ko": "프랑스의 마리와 마엘이 《워크래프트》 갑옷과 《젤다》의 스컬 키드를 의상으로 구현합니다. 인물 사진과 제작 기록에서 손작업의 디테일을 볼 수 있습니다.",
+        "fr": "Marie et Maël donnent vie aux armures de Warcraft et à Skull Kid de Zelda. Les portraits en costume et les étapes de fabrication révèlent leur savoir-faire."
       },
       "source.author": {
         "zh-Hans": "Koma source contributors",

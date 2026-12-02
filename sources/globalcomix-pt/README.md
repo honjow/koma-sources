@@ -1,6 +1,8 @@
 # GlobalComix（葡萄牙语）
 
-GlobalComix 葡萄牙语漫画分区，收录《Transorbital》等创作者发行作品，与站方的巴西葡语目录分开。阅读范围限于无需登录即可访问的免费章节。
+在葡语目录里，可以从独立作者画的校园趣事读到乡镇怪谈，再换一部赛博朋克群像漫画看未来城市里的人情。
+
+文案核对依据为对应语种的 [GlobalComix 目录](https://globalcomix.com/browse/pt/comics) 和实际目录接口返回的作品页，取样 [样本 1](https://globalcomix.com/c/bdab-portugu-s-), [样本 2](https://globalcomix.com/c/in-habitants), [样本 3](https://globalcomix.com/c/transorbital)。
 
 ID `com.globalcomix.pt.koma`，语言`pt`，版本0.1.0，API0.2，contentRating/nsfw均为nsfw/true，最低Koma1.5.5。零参SOURCE_INFO固定为英文简介，与五语metadata/presentation同一文案投影。新三源仅共享globalcomix_common.rs、globalcomix_ui.rs和globalcomix_comments.rs；既有GlobalComix源零改动。
 

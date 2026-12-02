@@ -32,7 +32,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "嗶咔漫畫的分集漫畫書庫，以站內分類、題材標籤及人氣榜整理作品。瀏覽與閱讀均需登入 Picacomic 帳號。",
+    description: "嗶咔的中文成人漫畫既有單冊同人誌，也有多集原創連載。讀者會給作品送愛心和指名，閱讀時可以選原圖看細節。",
     content_rating: "nsfw",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {
@@ -43,7 +43,7 @@ const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {
     listings: true,
     manga_list: true,
     home: false,
-    filters: true,
+    filters: false,
     settings: true,
     image_request: true,
     credentials: true,
@@ -739,13 +739,6 @@ const CATEGORIES: [&str; 40] = [
     "歐美",
     "WEBTOON",
 ];
-fn filters() -> Value {
-    let mut cats = alloc::vec![json!({"label":"全部","value":""})];
-    for s in CATEGORIES {
-        cats.push(json!({"value":s,"label":s}))
-    }
-    json!({"filters":[{"id":"sort","name":"排序","type":"select","default":"dd","options":[{"value":"dd","label":"新到旧"},{"value":"da","label":"旧到新"},{"value":"ld","label":"最多爱心"},{"value":"vd","label":"最多绅士指名"}]},{"id":"category","name":"类型","type":"select","default":"","options":cats},{"id":"rank","name":"榜单","type":"select","default":"","options":[{"value":"","label":"无"},{"value":"H24","label":"过去24小时最热门"},{"value":"D7","label":"过去7天最热门"},{"value":"D30","label":"过去30天最热门"}]},{"id":"favourite","name":"收藏列表","type":"check","default":false}]})
-}
 fn settings() -> Value {
     json!({"settings":[
      {"id":"BLOCK_GENRES","name":"屏蔽词列表","kind":"text","default":"","description":"根据关键词过滤漫画，关键词之间用','分离。关键词分为分类和标签两种，在热门和最新中只能按分类过滤（即在filter的类型中出现的词），而在搜索中两者都可以"},
@@ -762,9 +755,10 @@ fn dispatch(op: &str, r: &[u8]) -> R<Value> {
     let v: Value = serde_json::from_slice(r).map_err(|_| E::from("invalid_request"))?;
     match op {
         "get_listings" => Ok(
-            json!({"listings":[{"id":"random","name":"最新","supportsPaging":true},{"id":"popular","name":"热门","supportsPaging":true}]}),
+            json!({"listings":[{"id":"random","name":"最新","supportsPaging":true,"supportsFilters":false},{"id":"popular","name":"热门","supportsPaging":true,"supportsFilters":false}]}),
         ),
-        "get_filters" => Ok(filters()),
+        // Category, rank and favorites replace the search. Only order combines with a keyword.
+        "get_filters" => Ok(json!({"useSearchForFilters":false,"filters":[]})),
         "get_comments" => comments::get(r, &v),
         "get_settings" => Ok(settings()),
         "get_authentication" => authentication::status(r),

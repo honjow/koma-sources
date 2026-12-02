@@ -19,7 +19,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "fr",
     author: "Koma source contributors",
-    description: "GlobalComix’s French catalogue includes independent creator comics such as the fantasy series Entwined. Reading is limited to content available free without signing in.",
+    description: "French-language GlobalComix brings together indie comics and French editions from around the world, from dark fantasy and fable-like animal stories to schoolgirl romances.",
     content_rating: "nsfw",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {
@@ -1149,10 +1149,14 @@ fn listings(request: &[u8]) -> Result<usize, &'static str> {
     bytes(
         out,
         &mut n,
-        br#","kind":"popular","supportsPaging":true},{"id":"latest","name":"#,
+        br#","kind":"popular","supportsPaging":true,"supportsFilters":false},{"id":"latest","name":"#,
     )?;
     ui.write(out, &mut n, "listing.latest", "Latest")?;
-    bytes(out, &mut n, br#","kind":"latest","supportsPaging":true}]}"#)?;
+    bytes(
+        out,
+        &mut n,
+        br#","kind":"latest","supportsPaging":true,"supportsFilters":false}]}"#,
+    )?;
     Ok(n)
 }
 
@@ -1166,7 +1170,9 @@ fn run_get_home(request: &[u8]) -> u32 {
 }
 fn run_get_filters(request: &[u8]) -> u32 {
     ui::remember(request);
-    ui::error("get_filters", "not_implemented", "not supported")
+    let data = br#"{"filters":[],"useSearchForFilters":false}"#;
+    payload_buf()[..data.len()].copy_from_slice(data);
+    execute("get_filters", Ok(data.len()))
 }
 fn settings(request: &[u8]) -> Result<usize, &'static str> {
     let ui = UiText::new(request)?;

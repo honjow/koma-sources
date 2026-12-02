@@ -15,7 +15,7 @@ fn safe(s: &str) -> bool {
         .any(|x| s.contains(x))
 }
 fn filters(r: &[u8]) -> Result<Value> {
-    search_filters(r, vec![select(r, "genre", "filter.genre", GENRES, "")?])
+    search_filters(vec![select(r, "genre", "filter.genre", GENRES, "")?])
 }
 fn settings(_: &[u8]) -> Result<Value> {
     Ok(json!({"settings":[]}))

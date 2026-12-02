@@ -1,4 +1,5 @@
 {
+  "version": "0.1.1",
   "identity": {
     "mihon": {
       "sourceIds": [
@@ -29,16 +30,23 @@
     ]
   },
   "homepage": "https://namicomi.com/ko",
+  "localizedDescriptions": {
+    "zh-Hans": "韩语区既有本土创作者的全彩条漫，也能读到海外独立漫画的韩译版，顺着熟悉的阅读节奏，发现不同地方的画风。",
+    "zh-Hant": "韓語區既有本土創作者的全彩條漫，也能讀到海外獨立漫畫的韓譯版，順著熟悉的閱讀節奏，發現不同地方的畫風。",
+    "en": "On NamiComi in Korean, browse full-color webtoons by local creators alongside Korean translations of international indie comics. Discover different art styles while reading in Korean.",
+    "ja": "NamiComiの韓国語圏では、韓国の作家によるフルカラー縦読み漫画と、海外のインディー漫画の韓国語訳を楽しめます。韓国語で読みながら、各地の絵柄に出会えます。",
+    "ko": "NamiComi 한국어권에서는 국내 창작자의 풀컬러 웹툰과 해외 독립 만화의 한국어 번역판을 함께 읽을 수 있습니다. 익숙한 언어로 여러 지역의 그림체를 만나 보세요."
+  },
   "localization": {
     "version": 1,
     "defaultLocale": "en",
     "messages": {
       "source.description": {
-        "zh-Hans": "NamiComi 韩语分区，收录《전 약혼자의 할아버지와 사랑에 빠져도 되나요?!》等创作者与发行方发布的韩语章节。仅提供原站匿名可读内容。",
-        "zh-Hant": "NamiComi 韓語分區，收錄《전 약혼자의 할아버지와 사랑에 빠져도 되나요?!》等創作者與發行方發布的韓語章節。僅提供原站免登入可讀內容。",
-        "en": "NamiComi’s Korean catalogue includes creator and publisher releases such as 전 약혼자의 할아버지와 사랑에 빠져도 되나요?!. Reading is limited to chapters available without signing in.",
-        "ja": "『전 약혼자의 할아버지와 사랑에 빠져도 되나요?!』など、作家や出版社の作品を掲載する NamiComi の韓国語版。ログイン不要の公開話を読めます。",
-        "ko": "《전 약혼자의 할아버지와 사랑에 빠져도 되나요?!》 등 창작자와 출판사가 공개한 한국어 회차를 제공하는 NamiComi 카탈로그입니다. 로그인 없이 읽을 수 있는 회차만 제공합니다."
+        "zh-Hans": "韩语区既有本土创作者的全彩条漫，也能读到海外独立漫画的韩译版，顺着熟悉的阅读节奏，发现不同地方的画风。",
+        "zh-Hant": "韓語區既有本土創作者的全彩條漫，也能讀到海外獨立漫畫的韓譯版，順著熟悉的閱讀節奏，發現不同地方的畫風。",
+        "en": "On NamiComi in Korean, browse full-color webtoons by local creators alongside Korean translations of international indie comics. Discover different art styles while reading in Korean.",
+        "ja": "NamiComiの韓国語圏では、韓国の作家によるフルカラー縦読み漫画と、海外のインディー漫画の韓国語訳を楽しめます。韓国語で読みながら、各地の絵柄に出会えます。",
+        "ko": "NamiComi 한국어권에서는 국내 창작자의 풀컬러 웹툰과 해외 독립 만화의 한국어 번역판을 함께 읽을 수 있습니다. 익숙한 언어로 여러 지역의 그림체를 만나 보세요."
       },
       "listing.popular": {
         "zh-Hans": "热门漫画",
@@ -497,11 +505,11 @@
         "ko": "NamiComi"
       },
       "description": {
-        "zh-Hans": "NamiComi 韩语分区，收录《전 약혼자의 할아버지와 사랑에 빠져도 되나요?!》等创作者与发行方发布的韩语章节。仅提供原站匿名可读内容。",
-        "zh-Hant": "NamiComi 韓語分區，收錄《전 약혼자의 할아버지와 사랑에 빠져도 되나요?!》等創作者與發行方發布的韓語章節。僅提供原站免登入可讀內容。",
-        "en": "NamiComi’s Korean catalogue includes creator and publisher releases such as 전 약혼자의 할아버지와 사랑에 빠져도 되나요?!. Reading is limited to chapters available without signing in.",
-        "ja": "『전 약혼자의 할아버지와 사랑에 빠져도 되나요?!』など、作家や出版社の作品を掲載する NamiComi の韓国語版。ログイン不要の公開話を読めます。",
-        "ko": "《전 약혼자의 할아버지와 사랑에 빠져도 되나요?!》 등 창작자와 출판사가 공개한 한국어 회차를 제공하는 NamiComi 카탈로그입니다. 로그인 없이 읽을 수 있는 회차만 제공합니다."
+        "zh-Hans": "韩语区既有本土创作者的全彩条漫，也能读到海外独立漫画的韩译版，顺着熟悉的阅读节奏，发现不同地方的画风。",
+        "zh-Hant": "韓語區既有本土創作者的全彩條漫，也能讀到海外獨立漫畫的韓譯版，順著熟悉的閱讀節奏，發現不同地方的畫風。",
+        "en": "On NamiComi in Korean, browse full-color webtoons by local creators alongside Korean translations of international indie comics. Discover different art styles while reading in Korean.",
+        "ja": "NamiComiの韓国語圏では、韓国の作家によるフルカラー縦読み漫画と、海外のインディー漫画の韓国語訳を楽しめます。韓国語で読みながら、各地の絵柄に出会えます。",
+        "ko": "NamiComi 한국어권에서는 국내 창작자의 풀컬러 웹툰과 해외 독립 만화의 한국어 번역판을 함께 읽을 수 있습니다. 익숙한 언어로 여러 지역의 그림체를 만나 보세요."
       },
       "author": {
         "zh-Hans": "Koma 书源贡献者",

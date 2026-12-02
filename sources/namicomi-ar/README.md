@@ -1,6 +1,10 @@
 # NamiComi（阿拉伯语）
 
-NamiComi 阿拉伯语分区，收录《⁨نترو⁩》等创作者与发行方发布的阿拉伯语章节。仅提供原站匿名可读内容。
+阿拉伯语作者在这里连载双胞胎的日常笑话和城市奇幻，也能读到以古埃及神话为灵感的独立条漫阿语版。
+
+文案核对依据为按章节语言查询的 [NamiComi 目录](https://api.namicomi.com/title/search?availableTranslatedLanguages%5B%5D=ar&hasAvailableChapters=true)，取样 `neterew`、`ari-squared`。
+
+栏目使用各自原有榜单排序。可读性、评级、状态、排序和动态标签的筛选入口在关键词搜索中提供。
 
 源ID `com.namicomi.ar.koma`，语言 `ar`，版本0.1.0，API0.2，safe，最低Koma1.5.5。homepage：https://namicomi.com/ar。沿用已验收波兰语、韩语兄弟源的完整lib/ui/comments架构；不修改旧源、SDK、脚本或工具，不创建工作树、分支，不提交推送，不操作设备。
 

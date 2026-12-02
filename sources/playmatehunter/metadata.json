@@ -1,4 +1,5 @@
 {
+  "version": "0.1.1",
   "icon": "icon.png",
   "homepage": "https://pmatehunter.com",
   "nsfw": true,
@@ -198,11 +199,11 @@
         "ko": "응답이 너무 커서 전체를 불러올 수 없습니다."
       },
       "source.description": {
-        "zh-Hans": "Playmate Hunter 按模特整理 Playboy 写真，包括 Hunter McCloud 的 Blissful Time 与 Katya Clover 的 White Lace。每套保留原站照片顺序，排除视频条目。",
-        "zh-Hant": "Playmate Hunter 按模特兒整理 Playboy 寫真，包括 Hunter McCloud 的 Blissful Time 與 Katya Clover 的 White Lace。每套保留原站照片順序，排除影片項目。",
-        "en": "Playmate Hunter organizes Playboy photo sets by model, including Hunter McCloud’s Blissful Time and Katya Clover’s White Lace. Photo galleries retain the site’s image order and exclude video entries.",
-        "ja": "Playmate Hunterでは、Hunter McCloudのBlissful TimeやKatya CloverのWhite Laceなど、Playboyの写真集をモデル別に探せます。写真は原サイトの掲載順で、動画は対象外です。",
-        "ko": "Playmate Hunter는 Hunter McCloud의 Blissful Time과 Katya Clover의 White Lace 등 Playboy 화보를 모델별로 모아 제공합니다. 사진은 원래 순서를 유지하며 동영상 항목은 제외합니다."
+        "zh-Hans": "以模特为线索整理花花公子成人写真，从经典杂志中页到后来拍摄的主题组照，可以沿同一位模特的作品一路翻看。",
+        "zh-Hant": "以模特兒為線索整理《花花公子》成人寫真，從經典雜誌中頁到後來拍攝的主題組照，可以沿同一位模特兒的作品一路翻看。",
+        "en": "Playmate Hunter groups adult Playboy photography by model, from classic magazine centerfolds to later themed shoots, so you can follow a model’s work across sets.",
+        "ja": "『PLAYBOY』の成人向け写真をモデル別に収録。雑誌のセンターフォールドから後年のテーマ撮影まで、一人のモデルの作品をたどれます。",
+        "ko": "《플레이보이》의 성인 사진을 모델별로 모았습니다. 잡지의 클래식 센터폴드부터 이후의 테마 화보까지 한 모델의 작업을 따라볼 수 있습니다."
       },
       "source.name": {
         "zh-Hans": "Playmate Hunter",
@@ -240,11 +241,11 @@
         "ko": "Playmate Hunter"
       },
       "description": {
-        "zh-Hans": "Playmate Hunter 按模特整理 Playboy 写真，包括 Hunter McCloud 的 Blissful Time 与 Katya Clover 的 White Lace。每套保留原站照片顺序，排除视频条目。",
-        "zh-Hant": "Playmate Hunter 按模特兒整理 Playboy 寫真，包括 Hunter McCloud 的 Blissful Time 與 Katya Clover 的 White Lace。每套保留原站照片順序，排除影片項目。",
-        "en": "Playmate Hunter organizes Playboy photo sets by model, including Hunter McCloud’s Blissful Time and Katya Clover’s White Lace. Photo galleries retain the site’s image order and exclude video entries.",
-        "ja": "Playmate Hunterでは、Hunter McCloudのBlissful TimeやKatya CloverのWhite Laceなど、Playboyの写真集をモデル別に探せます。写真は原サイトの掲載順で、動画は対象外です。",
-        "ko": "Playmate Hunter는 Hunter McCloud의 Blissful Time과 Katya Clover의 White Lace 등 Playboy 화보를 모델별로 모아 제공합니다. 사진은 원래 순서를 유지하며 동영상 항목은 제외합니다."
+        "zh-Hans": "以模特为线索整理花花公子成人写真，从经典杂志中页到后来拍摄的主题组照，可以沿同一位模特的作品一路翻看。",
+        "zh-Hant": "以模特兒為線索整理《花花公子》成人寫真，從經典雜誌中頁到後來拍攝的主題組照，可以沿同一位模特兒的作品一路翻看。",
+        "en": "Playmate Hunter groups adult Playboy photography by model, from classic magazine centerfolds to later themed shoots, so you can follow a model’s work across sets.",
+        "ja": "『PLAYBOY』の成人向け写真をモデル別に収録。雑誌のセンターフォールドから後年のテーマ撮影まで、一人のモデルの作品をたどれます。",
+        "ko": "《플레이보이》의 성인 사진을 모델별로 모았습니다. 잡지의 클래식 센터폴드부터 이후의 테마 화보까지 한 모델의 작업을 따라볼 수 있습니다."
       }
     }
   }

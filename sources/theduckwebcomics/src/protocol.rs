@@ -129,89 +129,86 @@ fn browse(v: &Value, search: bool) -> Result<Value> {
     ))
 }
 fn filters(r: &[u8]) -> Result<Value> {
-    search_filters(
-        r,
-        alloc::vec![
-            select(
-                r,
-                "type",
-                "filter.type",
-                &[
-                    ("", "filter.any"),
-                    ("0", "filter.strip"),
-                    ("1", "filter.story")
-                ],
-                ""
-            )?,
-            select(
-                r,
-                "tone",
-                "filter.tone",
-                &[
-                    ("", "filter.any"),
-                    ("0", "filter.comedy"),
-                    ("1", "filter.drama"),
-                    ("3", "filter.other")
-                ],
-                ""
-            )?,
-            select(
-                r,
-                "genre",
-                "filter.genre",
-                &[
-                    ("", "filter.any"),
-                    ("0", "filter.fantasy"),
-                    ("1", "filter.parody"),
-                    ("2", "filter.life"),
-                    ("4", "filter.scifi"),
-                    ("5", "filter.horror"),
-                    ("6", "filter.abstract"),
-                    ("8", "filter.adventure"),
-                    ("9", "filter.noir"),
-                    ("12", "filter.political"),
-                    ("13", "filter.spiritual"),
-                    ("14", "filter.romance"),
-                    ("15", "filter.superhero"),
-                    ("16", "filter.western"),
-                    ("17", "filter.mystery"),
-                    ("18", "filter.war"),
-                    ("19", "filter.tribute")
-                ],
-                ""
-            )?,
-            select(
-                r,
-                "style",
-                "filter.style",
-                &[
-                    ("", "filter.any"),
-                    ("0", "filter.cartoon"),
-                    ("1", "filter.american"),
-                    ("2", "filter.manga"),
-                    ("3", "filter.realism"),
-                    ("4", "filter.sprite"),
-                    ("5", "filter.sketch"),
-                    ("6", "filter.experimental"),
-                    ("7", "filter.photographic"),
-                    ("8", "filter.stick")
-                ],
-                ""
-            )?,
-            select(
-                r,
-                "last_update",
-                "filter.update",
-                &[
-                    ("", "filter.any"),
-                    ("today", "filter.today"),
-                    ("week", "filter.week"),
-                    ("month", "filter.month")
-                ],
-                ""
-            )?,
-        ],
-    )
+    search_filters(alloc::vec![
+        select(
+            r,
+            "type",
+            "filter.type",
+            &[
+                ("", "filter.any"),
+                ("0", "filter.strip"),
+                ("1", "filter.story")
+            ],
+            ""
+        )?,
+        select(
+            r,
+            "tone",
+            "filter.tone",
+            &[
+                ("", "filter.any"),
+                ("0", "filter.comedy"),
+                ("1", "filter.drama"),
+                ("3", "filter.other")
+            ],
+            ""
+        )?,
+        select(
+            r,
+            "genre",
+            "filter.genre",
+            &[
+                ("", "filter.any"),
+                ("0", "filter.fantasy"),
+                ("1", "filter.parody"),
+                ("2", "filter.life"),
+                ("4", "filter.scifi"),
+                ("5", "filter.horror"),
+                ("6", "filter.abstract"),
+                ("8", "filter.adventure"),
+                ("9", "filter.noir"),
+                ("12", "filter.political"),
+                ("13", "filter.spiritual"),
+                ("14", "filter.romance"),
+                ("15", "filter.superhero"),
+                ("16", "filter.western"),
+                ("17", "filter.mystery"),
+                ("18", "filter.war"),
+                ("19", "filter.tribute")
+            ],
+            ""
+        )?,
+        select(
+            r,
+            "style",
+            "filter.style",
+            &[
+                ("", "filter.any"),
+                ("0", "filter.cartoon"),
+                ("1", "filter.american"),
+                ("2", "filter.manga"),
+                ("3", "filter.realism"),
+                ("4", "filter.sprite"),
+                ("5", "filter.sketch"),
+                ("6", "filter.experimental"),
+                ("7", "filter.photographic"),
+                ("8", "filter.stick")
+            ],
+            ""
+        )?,
+        select(
+            r,
+            "last_update",
+            "filter.update",
+            &[
+                ("", "filter.any"),
+                ("today", "filter.today"),
+                ("week", "filter.week"),
+                ("month", "filter.month")
+            ],
+            ""
+        )?,
+    ])
 }
 fn details(v: &Value, _r: &[u8]) -> Result<Value> {
     book(args_id(v, "mangaId")?)

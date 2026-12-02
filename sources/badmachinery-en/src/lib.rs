@@ -8,7 +8,7 @@ const CLIENT: &str = "Koma-Source-badmachinery/0.1.0";
 const HAS_SETTINGS: bool = true;
 const HAS_FILTERS: bool = true;
 const ORDER_KEY: &str = "chapterOrder_badmachinery";
-const DESCRIPTION: &str = "John Allison’s official site publishes Circus Windows, Author Unknown, Solver and other serial stories with the original author notes. This edition follows the public story archive and excludes store purchases and Patreon previews.";
+const DESCRIPTION: &str = "British cartoonist John Allison’s own site follows Lottie and friends in Solver, where strange mysteries mingle with quick British banter and small-town relationships.";
 const METADATA: &[u8] = include_bytes!("../metadata.json");
 const SOURCE_INFO: SourceInfo = SourceInfo {
     id: ID,

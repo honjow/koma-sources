@@ -18,11 +18,11 @@
     "defaultLocale": "en",
     "messages": {
       "source.description": {
-        "zh-Hans": "GlobalComix 德语漫画分区，收录《Gottseibeiuns》等创作者发行作品。仅提供原站无需登录即可阅读的免费章节。",
-        "zh-Hant": "GlobalComix 德語漫畫分區，收錄《Gottseibeiuns》等創作者發行作品。僅提供原站免登入即可閱讀的免費章節。",
-        "en": "GlobalComix’s German catalogue includes creator releases such as Gottseibeiuns. Reading is limited to chapters available free without signing in.",
-        "ja": "『Gottseibeiuns』など、クリエイターが発表するドイツ語漫画を集めた GlobalComix のカタログ。ログイン不要の無料公開話を読めます。",
-        "ko": "《Gottseibeiuns》 등 창작자가 공개한 독일어 만화를 모은 GlobalComix 카탈로그입니다. 로그인 없이 무료로 공개된 회차만 읽을 수 있습니다."
+        "zh-Hans": "德语目录里既有从家庭旧事翻出秘密的独立漫画，也有赛博朋克城市里的小人物故事，以及用画面讲故事的无字科幻。",
+        "zh-Hant": "德語目錄裡既有從家庭往事翻出祕密的獨立漫畫，也有賽博龐克城市裡的小人物故事，以及只靠畫面說故事的無字科幻。",
+        "en": "The German GlobalComix catalogue ranges from indie family dramas with buried secrets to cyberpunk stories about everyday people and science fiction told without dialogue.",
+        "ja": "ドイツ語版には、家族の過去に潜む秘密を描くインディーズ漫画、サイバーパンクの街に暮らす人々の物語、セリフのないSFがそろいます。",
+        "ko": "독일어 목록에는 가족의 묻힌 비밀을 파헤치는 인디 만화, 사이버펑크 도시의 평범한 사람들 이야기, 대사 없이 전개되는 SF가 있습니다."
       },
       "listing.popular": {
         "zh-Hans": "热门漫画",
@@ -190,11 +190,11 @@
         "ko": "GlobalComix"
       },
       "description": {
-        "zh-Hans": "GlobalComix 德语漫画分区，收录《Gottseibeiuns》等创作者发行作品。仅提供原站无需登录即可阅读的免费章节。",
-        "zh-Hant": "GlobalComix 德語漫畫分區，收錄《Gottseibeiuns》等創作者發行作品。僅提供原站免登入即可閱讀的免費章節。",
-        "en": "GlobalComix’s German catalogue includes creator releases such as Gottseibeiuns. Reading is limited to chapters available free without signing in.",
-        "ja": "『Gottseibeiuns』など、クリエイターが発表するドイツ語漫画を集めた GlobalComix のカタログ。ログイン不要の無料公開話を読めます。",
-        "ko": "《Gottseibeiuns》 등 창작자가 공개한 독일어 만화를 모은 GlobalComix 카탈로그입니다. 로그인 없이 무료로 공개된 회차만 읽을 수 있습니다."
+        "zh-Hans": "德语目录里既有从家庭旧事翻出秘密的独立漫画，也有赛博朋克城市里的小人物故事，以及用画面讲故事的无字科幻。",
+        "zh-Hant": "德語目錄裡既有從家庭往事翻出祕密的獨立漫畫，也有賽博龐克城市裡的小人物故事，以及只靠畫面說故事的無字科幻。",
+        "en": "The German GlobalComix catalogue ranges from indie family dramas with buried secrets to cyberpunk stories about everyday people and science fiction told without dialogue.",
+        "ja": "ドイツ語版には、家族の過去に潜む秘密を描くインディーズ漫画、サイバーパンクの街に暮らす人々の物語、セリフのないSFがそろいます。",
+        "ko": "독일어 목록에는 가족의 묻힌 비밀을 파헤치는 인디 만화, 사이버펑크 도시의 평범한 사람들 이야기, 대사 없이 전개되는 SF가 있습니다."
       },
       "author": {
         "zh-Hans": "Koma 书源贡献者",
@@ -207,5 +207,6 @@
   },
   "id": "com.globalcomix.de.koma",
   "nsfw": true,
-  "contentRating": "nsfw"
+  "contentRating": "nsfw",
+  "version": "0.1.1"
 }

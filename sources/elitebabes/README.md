@@ -1,6 +1,6 @@
 # Elite Babes
 
-Elite Babes 汇集 Photodromm、StasyQ 等摄影品牌的模特写真，包括 Margaret 的 Perfect Body Lines 与 Lissa Key 的 Dreamlike GF。按原站顺序保留照片，排除视频条目。
+成人模特写真画廊，从影棚肖像到户外取景都有。同一位模特也常出现在多组作品里，可以对照不同摄影团队的布光与构图。
 
 Koma ID `com.elitebabes.koma`，language=`all`，API0.2，version0.1.0，contentRating/nsfw=`nsfw`/true，minAppVersion1.5.5。Mihon sourceId `6842598531101194683`；标准键 `elite babes/all/1`，MD5前8字节大端清除符号位，与固定上游及用户指定身份核准。Work和chapter使用站内单层图集原始路径，页序一致，samePageOrder=true。
 

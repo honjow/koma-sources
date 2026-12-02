@@ -18,11 +18,11 @@
     "defaultLocale": "en",
     "messages": {
       "source.description": {
-        "zh-Hans": "GlobalComix 俄语漫画分区，收录《трансорбитальный》等创作者发布的俄语版本。仅提供原站无需登录即可阅读的免费章节。",
-        "zh-Hant": "GlobalComix 俄語漫畫分區，收錄《трансорбитальный》等創作者發布的俄語版本。僅提供原站免登入即可閱讀的免費章節。",
-        "en": "GlobalComix’s Russian catalogue includes creator releases such as трансорбитальный. Reading is limited to chapters available free without signing in.",
-        "ja": "『трансорбитальный』など、クリエイターが発表するロシア語漫画を集めた GlobalComix のカタログ。ログイン不要の無料公開話を読めます。",
-        "ko": "《трансорбитальный》 등 창작자가 공개한 러시아어 만화를 모은 GlobalComix 카탈로그입니다. 로그인 없이 무료로 공개된 회차만 읽을 수 있습니다."
+        "zh-Hans": "俄语独立漫画里有网络异象、神秘小镇和太空机器人的无字旅程，适合爱读科幻，也喜欢一点怪诞气息的读者。",
+        "zh-Hant": "俄語獨立漫畫裡有網路異象、神祕小鎮和太空機器人的無字旅程，適合愛讀科幻，也喜歡一點怪誕氣息的讀者。",
+        "en": "GlobalComix’s Russian-language indies take you into unsettling corners of the internet, mysterious small towns and a robot’s wordless journey through space.",
+        "ja": "ロシア語のインディーズ漫画には、ネットの怪異や謎めいた町、宇宙を旅するロボットの無言劇が並びます。不思議な余韻のあるSFが好きな人におすすめです。",
+        "ko": "러시아어 인디 만화에는 인터넷의 기현상과 수수께끼의 마을, 우주 로봇의 대사 없는 여정이 있습니다. 기묘한 분위기의 SF를 좋아한다면 읽어 볼 만합니다."
       },
       "listing.popular": {
         "zh-Hans": "热门漫画",
@@ -190,11 +190,11 @@
         "ko": "GlobalComix"
       },
       "description": {
-        "zh-Hans": "GlobalComix 俄语漫画分区，收录《трансорбитальный》等创作者发布的俄语版本。仅提供原站无需登录即可阅读的免费章节。",
-        "zh-Hant": "GlobalComix 俄語漫畫分區，收錄《трансорбитальный》等創作者發布的俄語版本。僅提供原站免登入即可閱讀的免費章節。",
-        "en": "GlobalComix’s Russian catalogue includes creator releases such as трансорбитальный. Reading is limited to chapters available free without signing in.",
-        "ja": "『трансорбитальный』など、クリエイターが発表するロシア語漫画を集めた GlobalComix のカタログ。ログイン不要の無料公開話を読めます。",
-        "ko": "《трансорбитальный》 등 창작자가 공개한 러시아어 만화를 모은 GlobalComix 카탈로그입니다. 로그인 없이 무료로 공개된 회차만 읽을 수 있습니다."
+        "zh-Hans": "俄语独立漫画里有网络异象、神秘小镇和太空机器人的无字旅程，适合爱读科幻，也喜欢一点怪诞气息的读者。",
+        "zh-Hant": "俄語獨立漫畫裡有網路異象、神祕小鎮和太空機器人的無字旅程，適合愛讀科幻，也喜歡一點怪誕氣息的讀者。",
+        "en": "GlobalComix’s Russian-language indies take you into unsettling corners of the internet, mysterious small towns and a robot’s wordless journey through space.",
+        "ja": "ロシア語のインディーズ漫画には、ネットの怪異や謎めいた町、宇宙を旅するロボットの無言劇が並びます。不思議な余韻のあるSFが好きな人におすすめです。",
+        "ko": "러시아어 인디 만화에는 인터넷의 기현상과 수수께끼의 마을, 우주 로봇의 대사 없는 여정이 있습니다. 기묘한 분위기의 SF를 좋아한다면 읽어 볼 만합니다."
       },
       "author": {
         "zh-Hans": "Koma 书源贡献者",
@@ -207,5 +207,6 @@
   },
   "id": "com.globalcomix.ru.koma",
   "nsfw": true,
-  "contentRating": "nsfw"
+  "contentRating": "nsfw",
+  "version": "0.1.1"
 }

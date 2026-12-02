@@ -4,12 +4,12 @@
   "homepage": "https://justadamscott.me/dragoncon/",
   "language": "en",
   "author": "Koma source contributors",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "nsfw": false,
   "contentRating": "suggestive",
   "minAppVersion": "1.5.5",
   "icon": "icon.png",
-  "useSearchForFilters": true,
+  "useSearchForFilters": false,
   "requestLimits": [
     {
       "group": "adamscottphoto-en-public",
@@ -201,11 +201,11 @@
         "ko": "Adam Scott 행사 사진"
       },
       "source.description": {
-        "zh-Hans": "摄影师 Adam Scott 在官网发布的 DragonCon 公开胶片相册，收录不同年份的漫展 Cosplay 组照。",
-        "zh-Hant": "攝影師 Adam Scott 在官網發布的 DragonCon 公開底片相簿，收錄不同年份的漫展 Cosplay 組照。",
-        "en": "Adam Scott’s public DragonCon film photography albums, featuring convention cosplay portraits from multiple years.",
-        "ja": "写真家 Adam Scott が公開する DragonCon のフィルム写真集。開催年ごとのコスプレ写真を収録。",
-        "ko": "사진가 Adam Scott이 공개한 DragonCon 필름 사진집입니다. 연도별 행사 코스프레 사진을 볼 수 있습니다."
+        "zh-Hans": "摄影师亚当·斯科特用三十五毫米胶片记录美国亚特兰大漫展，把漫展角色装扮和参展者的神情留在带颗粒感的人像里。",
+        "zh-Hant": "攝影師亞當・史考特用三十五毫米底片記錄多屆 DragonCon，把角色扮裝與參展者的神情留在帶有顆粒感的人像裡。",
+        "en": "Adam Scott shoots DragonCon on 35mm film. His galleries span several conventions, preserving the costumes and expressions of cosplayers in grain-rich portraits.",
+        "ja": "写真家アダム・スコットが35mmフィルムで撮り続けるDragonCon。衣装も参加者の表情も、粒子感のあるポートレートに残ります。",
+        "ko": "사진가 애덤 스콧은 여러 해의 드래곤콘을 35mm 필름에 담았습니다. 코스프레 의상과 참가자들의 표정이 필름 특유의 입자감 속에 살아 있습니다."
       }
     }
   },

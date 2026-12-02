@@ -32,6 +32,7 @@ static ALLOCATOR: dlmalloc::GlobalDlmalloc = dlmalloc::GlobalDlmalloc;
 const METADATA: &[u8] = include_bytes!("../metadata.json");
 const SITE: &str = "https://comic-walker.com";
 const CDN: &str = "cdn.comic-walker.com";
+const COVER_CDN: &str = "cdn.kdkw.jp";
 const REFERER: &str = "https://comic-walker.com/";
 // The API accepts an ordinary browser user agent. CloudFront rejected curl's default.
 const USER_AGENT: &str = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36";
@@ -45,7 +46,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     language: "ja",
     version: env!("CARGO_PKG_VERSION"),
     api_version: "0.2",
-    description: "KADOKAWAの公式マンガサイト。『蜘蛛ですが、なにか？』など、複数のレーベルの連載や無料公開話を掲載しています。",
+    description: "KADOKAWAの漫画誌やレーベルを横断して新作に出会えます。ガンダムの外伝、ライトノベル原作の異世界冒険、カドコミオリジナル連載がそろいます。",
     author: "Koma source contributors",
     content_rating: "mixed",
 };
@@ -126,13 +127,25 @@ fn image_url(raw: &str) -> Result<Url> {
     Ok(url)
 }
 
+fn cover_url(raw: &str) -> Result<Url> {
+    let url = port::absolute(SITE, raw)?;
+    if url.scheme() != "https"
+        || !matches!(url.host_str(), Some(CDN | COVER_CDN))
+        || url.port().is_some()
+        || url.fragment().is_some()
+    {
+        return Err("parse_error");
+    }
+    Ok(url)
+}
+
 fn manga(row: &Value) -> Result<Value> {
     let code = field(row, "code", code)?;
     let title = field(row, "title", |s| !s.trim().is_empty())?;
     let cover = ["bookCover", "originalThumbnail", "thumbnail"]
         .iter()
         .find_map(|key| row[key].as_str().filter(|s| !s.is_empty()))
-        .map(image_url)
+        .map(cover_url)
         .transpose()?;
     let url = format!("{SITE}/detail/{code}");
     Ok(json!({
@@ -439,11 +452,11 @@ fn pages(input: &Value) -> Result<Value> {
 
 fn image_request(input: &Value, request: &[u8]) -> Result<Value> {
     let args = &input["args"];
-    let original = image_url(args["url"].as_str().ok_or("invalid_request")?)?;
+    let original = cover_url(args["url"].as_str().ok_or("invalid_request")?)?;
     let page = args["pageId"]
         .as_str()
         .and_then(|s| s.strip_prefix("kado-page:"));
-    let is_page = original.path().starts_with("/images/");
+    let is_page = original.host_str() == Some(CDN) && original.path().starts_with("/images/");
     match (page, is_page) {
         (None, false) => {
             Ok(json!({"imageRequest":{"url":original.as_str(),"headers":{"Referer":REFERER}}}))
@@ -519,18 +532,13 @@ fn run_get_listings(req: &[u8]) -> u32 {
 }
 fn run_get_filters(req: &[u8]) -> u32 {
     dispatch("get_filters", req, |_, labels| {
-        let mut sort = json!({
-            "id":"sort","type":"select","default":"popularity","name":labels.text("filter.sort","Sort by")?,
+        let sort = json!({
+            "id":"sort","scope":"search","type":"select","default":"popularity",
+            "name":labels.text("filter.sort","Sort by")?,
             "options":[{"value":"popularity","label":labels.text("sort.popularity","Popularity")?},
                        {"value":"update","label":labels.text("sort.update","Recently updated")?}]
         });
-        let scoped = source_protocol::feature(req, b"source_filter_scope_header_v1");
-        if scoped {
-            sort["scope"] = json!("search");
-        }
-        Ok(
-            json!({"filters":[sort],"useSearchForFilters":scoped && source_protocol::feature(req,b"source_filter_search_without_query_v1")}),
-        )
+        Ok(json!({"filters":[sort],"useSearchForFilters":false}))
     })
 }
 fn run_get_settings(req: &[u8]) -> u32 {

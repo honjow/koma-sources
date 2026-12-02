@@ -30,9 +30,32 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hant": "愛奇藝叭嗒的漫畫頻道，包含戀愛、奇幻、懸疑與冒險等題材。付費章節仍需原站授權。",
-        "zh-Hans": "爱奇艺叭嗒的漫画频道，包含恋爱、奇幻、悬疑与冒险等题材。付费章节仍需原站授权。",
-        "en": "iQIYI Bada comics in romance, fantasy, mystery and adventure. Paid chapters require the site’s authorization."
+        "zh-Hans": "爱奇艺叭嗒漫画把网文里的修仙冒险和都市恋爱画成彩色连载，也收录奇幻与悬疑作品，适合接着追熟悉的故事。",
+        "zh-Hant": "愛奇藝叭嗒漫畫把網文裡的修仙冒險和都市戀愛畫成彩色連載，也收錄奇幻與懸疑作品，適合接著追熟悉的故事。",
+        "en": "iQIYI’s Bada comics channel turns web-fiction cultivation adventures and urban romances into full-color serials, alongside fantasy and suspense titles.",
+        "ja": "愛奇芸の叭嗒漫画。ウェブ小説の修仙冒険や都会の恋愛をカラー連載で楽しめるほか、ファンタジーやサスペンスもそろいます。",
+        "ko": "아이치이 바다 만화에서는 웹소설의 수련 모험과 도시 로맨스를 컬러 연재작으로 만납니다. 판타지와 미스터리 작품도 함께 볼 수 있습니다."
+      }
+    }
+  },
+  "version": "0.1.8",
+  "localizedDescriptions": {
+    "zh-Hans": "爱奇艺叭嗒漫画把网文里的修仙冒险和都市恋爱画成彩色连载，也收录奇幻与悬疑作品，适合接着追熟悉的故事。",
+    "zh-Hant": "愛奇藝叭嗒漫畫把網文裡的修仙冒險和都市戀愛畫成彩色連載，也收錄奇幻與懸疑作品，適合接著追熟悉的故事。",
+    "en": "iQIYI’s Bada comics channel turns web-fiction cultivation adventures and urban romances into full-color serials, alongside fantasy and suspense titles.",
+    "ja": "愛奇芸の叭嗒漫画。ウェブ小説の修仙冒険や都会の恋愛をカラー連載で楽しめるほか、ファンタジーやサスペンスもそろいます。",
+    "ko": "아이치이 바다 만화에서는 웹소설의 수련 모험과 도시 로맨스를 컬러 연재작으로 만납니다. 판타지와 미스터리 작품도 함께 볼 수 있습니다."
+  },
+  "presentation": {
+    "version": 1,
+    "defaultLocale": "zh-Hant",
+    "texts": {
+      "description": {
+        "zh-Hans": "爱奇艺叭嗒漫画把网文里的修仙冒险和都市恋爱画成彩色连载，也收录奇幻与悬疑作品，适合接着追熟悉的故事。",
+        "zh-Hant": "愛奇藝叭嗒漫畫把網文裡的修仙冒險和都市戀愛畫成彩色連載，也收錄奇幻與懸疑作品，適合接著追熟悉的故事。",
+        "en": "iQIYI’s Bada comics channel turns web-fiction cultivation adventures and urban romances into full-color serials, alongside fantasy and suspense titles.",
+        "ja": "愛奇芸の叭嗒漫画。ウェブ小説の修仙冒険や都会の恋愛をカラー連載で楽しめるほか、ファンタジーやサスペンスもそろいます。",
+        "ko": "아이치이 바다 만화에서는 웹소설의 수련 모험과 도시 로맨스를 컬러 연재작으로 만납니다. 판타지와 미스터리 작품도 함께 볼 수 있습니다."
       }
     }
   }

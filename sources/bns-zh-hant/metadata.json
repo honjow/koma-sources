@@ -5,9 +5,32 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "NCsoft 台服剑灵官网“无尘篇”官方漫画，收录《悲运的徒弟，无尘》与《恸哭的星》上下两集，共三个阅读单元，公开浏览无需登录。",
-        "zh-Hant": "NCsoft 台服劍靈官網「無塵篇」官方漫畫，收錄《悲運的徒弟，無塵》與《慟哭的星》上下兩集，共三個閱讀單元，公開瀏覽無需登入。",
-        "en": "Official Blade & Soul (TW) comics from the NCsoft \"Musung\" library; three reading units, public browsing."
+        "zh-Hans": "台服《剑灵》官漫从无日峰的同门往事写起，讲述洪门弟子无尘如何走上歧途，以及他对师兄弟始终割舍不下的牵挂。",
+        "zh-Hant": "台服《劍靈》官漫從無日峰的同門往事寫起，講述洪門弟子無塵如何走上歧途，以及他對師兄弟始終割捨不下的牽掛。",
+        "en": "This official Blade & Soul side story from NCsoft Taiwan follows the Hongmoon disciple Mu-seong, his fall and his enduring attachment to his fellow students on Heaven’s Reach.",
+        "ja": "台湾版『ブレイドアンドソウル』の公式外伝。無日峰での思い出をたどりながら、洪門の弟子ムソンが道を踏み外すまでと、兄弟弟子への消えない思いを描きます。",
+        "ko": "대만판 《블레이드 앤 소울》 공식 외전입니다. 무일봉 시절부터 홍문파 제자 무성이 잘못된 길에 들어선 사연과 사형제들을 향한 마음을 그립니다."
+      }
+    }
+  },
+  "version": "0.1.5",
+  "localizedDescriptions": {
+    "zh-Hans": "台服《剑灵》官漫从无日峰的同门往事写起，讲述洪门弟子无尘如何走上歧途，以及他对师兄弟始终割舍不下的牵挂。",
+    "zh-Hant": "台服《劍靈》官漫從無日峰的同門往事寫起，講述洪門弟子無塵如何走上歧途，以及他對師兄弟始終割捨不下的牽掛。",
+    "en": "This official Blade & Soul side story from NCsoft Taiwan follows the Hongmoon disciple Mu-seong, his fall and his enduring attachment to his fellow students on Heaven’s Reach.",
+    "ja": "台湾版『ブレイドアンドソウル』の公式外伝。無日峰での思い出をたどりながら、洪門の弟子ムソンが道を踏み外すまでと、兄弟弟子への消えない思いを描きます。",
+    "ko": "대만판 《블레이드 앤 소울》 공식 외전입니다. 무일봉 시절부터 홍문파 제자 무성이 잘못된 길에 들어선 사연과 사형제들을 향한 마음을 그립니다."
+  },
+  "presentation": {
+    "version": 1,
+    "defaultLocale": "zh-Hant",
+    "texts": {
+      "description": {
+        "zh-Hans": "台服《剑灵》官漫从无日峰的同门往事写起，讲述洪门弟子无尘如何走上歧途，以及他对师兄弟始终割舍不下的牵挂。",
+        "zh-Hant": "台服《劍靈》官漫從無日峰的同門往事寫起，講述洪門弟子無塵如何走上歧途，以及他對師兄弟始終割捨不下的牽掛。",
+        "en": "This official Blade & Soul side story from NCsoft Taiwan follows the Hongmoon disciple Mu-seong, his fall and his enduring attachment to his fellow students on Heaven’s Reach.",
+        "ja": "台湾版『ブレイドアンドソウル』の公式外伝。無日峰での思い出をたどりながら、洪門の弟子ムソンが道を踏み外すまでと、兄弟弟子への消えない思いを描きます。",
+        "ko": "대만판 《블레이드 앤 소울》 공식 외전입니다. 무일봉 시절부터 홍문파 제자 무성이 잘못된 길에 들어선 사연과 사형제들을 향한 마음을 그립니다."
       }
     }
   }

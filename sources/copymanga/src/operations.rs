@@ -530,45 +530,6 @@ fn settings(cx: &Context) -> R<Value> {
     }
     Ok(json!({"settings":rows}))
 }
-fn filters(cx: &Context, r: &[u8], v: &Value) -> R<Value> {
-    let o = options()?;
-    let mut theme = alloc::vec![json!({"value":"","label":"全部"})];
-    if protocol::feature(r, b"source_filter_fetching_v1") && v["args"]["fetchFilterData"] == true {
-        let data = cx.api("theme/comic/count", &[("limit", "500".to_string())])?;
-        let mut seen = alloc::collections::BTreeSet::new();
-        for item in array(&data, "list")? {
-            let path = field(item, "path_word")?;
-            if seen.insert(path.to_string()) {
-                theme.push(json!({"value":path,"label":cx.display(field(item,"name")?)}))
-            }
-        }
-    }
-    let mut rows = Vec::new();
-    if protocol::feature(r, b"source_filter_scope_header_v1") {
-        rows.push(json!({"type":"header","name":"排行榜启用时，榜单频道生效，并忽略下方一般筛选"}))
-    }
-    for (id, name, options, default) in [
-        ("ranking", "排行榜", o["RANKING_PERIODS"].clone(), ""),
-        (
-            "ranking_channel",
-            "榜单频道",
-            o["RANKING_CHANNELS"].clone(),
-            "male",
-        ),
-        (
-            "sort",
-            "排序",
-            o["FILTER_SORT"].clone(),
-            "-datetime_updated",
-        ),
-        ("region", "地区", o["REGION_OPTIONS"].clone(), ""),
-        ("status", "状态", o["STATUS_OPTIONS"].clone(), ""),
-        ("theme", "题材", json!(theme), ""),
-    ] {
-        rows.push(json!({"id":id,"name":name,"type":"select","options":options,"default":default}))
-    }
-    Ok(json!({"supportsFilterFetching":true,"filters":rows}))
-}
 pub fn dispatch(op: &str, r: &[u8], v: &Value) -> R<Value> {
     if op == "get_comments" {
         return comments::get(r, v);
@@ -581,10 +542,11 @@ pub fn dispatch(op: &str, r: &[u8], v: &Value) -> R<Value> {
     )?;
     match op {
         "get_listings" => Ok(
-            json!({"listings":[{"id":"latest","name":"最新","supportsPaging":true},{"id":"popular","name":"热门","supportsPaging":true}]}),
+            json!({"listings":[{"id":"latest","name":"最新","supportsPaging":true,"supportsFilters":false},{"id":"popular","name":"热门","supportsPaging":true,"supportsFilters":false}]}),
         ),
         "get_settings" => settings(&cx),
-        "get_filters" => filters(&cx, r, v),
+        // Only the directory branch consumes the catalog parameters.
+        "get_filters" => Ok(json!({"useSearchForFilters":false,"filters":[]})),
         "search" => list(&cx, v, true),
         "get_manga_list" => list(&cx, v, false),
         "get_manga" => {

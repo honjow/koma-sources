@@ -296,13 +296,10 @@ fn image_request(s: &str) -> Result<String> {
     Ok(u.into())
 }
 fn filters(r: &[u8]) -> Result<Value> {
-    search_filters(
-        r,
-        vec![
-            select(r, "genre", "filter.genre", GENRES, "")?,
-            select(r, "order", "filter.order", SORTS, "")?,
-        ],
-    )
+    search_filters(vec![
+        select(r, "genre", "filter.genre", GENRES, "")?,
+        select(r, "order", "filter.order", SORTS, "")?,
+    ])
 }
 fn settings(_r: &[u8]) -> Result<Value> {
     Ok(json!({"settings":[]}))

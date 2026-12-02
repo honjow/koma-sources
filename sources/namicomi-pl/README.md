@@ -1,11 +1,15 @@
 # NamiComi（波兰语）
 
-源 ID `com.namicomi.pl.koma`，语言 `pl`。NamiComi 波兰语分区，收录《I'm Mortal》等创作者与发行方发布的波兰语章节。仅提供原站匿名可读内容。
+NamiComi 波兰语区有死神假扮凡人过日子的超自然喜剧，也有盗贼跟着神秘魔法师踏进奇幻王国的独立漫画。 [原站资料](https://namicomi.com/en/title/K5MVPKnn/i-m-mortal?s=wec)
+
+源 ID `com.namicomi.pl.koma`，语言 `pl`。
+
+Koma 直接打开各栏目。`get_filters` 中的筛选项使用 `scope: "search"`，随关键词提交。
 
 | 行为 | 固定上游 → 宿主 → 本源消费位置 |
 | --- | --- |
 | 语言 | 固定上游 lang=pl，extLang 不触发特殊映射而保持 pl；SOURCE_INFO 与 typed Chapter.language 均为 pl。API availableTranslatedLanguages[]=pl / translatedLanguages[]=pl。 |
-| 列表、搜索和分页 | getPopularManga/getLatestUpdates/getSearchMangaList → get_manga_list/search → list。热门浏览量降序，最新及关键词默认发布时间降序，20项一页，args.page.cursor 保留offset，核对total与每页实际数量。浏览可读性默认all，非空搜索默认available，两个作用域独立。 |
+| 列表、搜索和分页 | getPopularManga/getLatestUpdates/getSearchMangaList → get_manga_list/search → list。热门浏览量降序，最新及关键词默认发布时间降序，20项一页，args.page.cursor 保留offset，核对total与每页实际数量。浏览保持可读性默认 all，关键词搜索默认 available。 |
 | 筛选 | Filters.kt → get_filters → filter_schema/apply_filters。可读性、分级、状态、排序、包含/排除标签与and/or；fetchFilterData 加动态及三态能力协商后读 /title/tags。 |
 | 详情 | get_manga → detail → /title/{id}，标题和简介 pl → en → 首个站方值，公开链接 /pl/title/。这是本语言的显式回退；不改变旧源。 |
 | 目录、组与权限 | get_chapters → chapters，卷章双降序，每批200，核对总量、组织、作品与 translatedLanguage=pl，保留卷号、小数章、分组与稳定阅读顺序。/gating/check 只采用匿名返回的逐章授权，不绕过锁定。 |

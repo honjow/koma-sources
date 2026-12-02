@@ -1,8 +1,12 @@
 # 最前線コミックス
 
-星海社「最前线」漫画区提供《空之境界》《月之珊瑚》等作品的官方公开篇章；本源限定六部漫画，不收录小说、ツイ4 或站外书店内容。
+星海社最前线的漫画区把奈须蘑菇的《空之境界》《月之珊瑚》化成画面，也收录围绕青春与推理展开的不同篇幅故事。 [原站资料](https://sai-zen-sen.jp/sitemap.html)
 
-版本0.1.0，language=ja，nsfw=false / contentRating=safe，minAppVersion=1.5.5。
+本源对接「最前线」漫画区的六部作品。ツイ4 是独立栏目，有单独的书源。
+
+Koma 直接打开各栏目。`get_filters` 中的筛选项使用 `scope: "search"`，随关键词提交。
+
+版本0.1.2，language=ja，nsfw=false / contentRating=safe，minAppVersion=1.5.5。
 
 ## 移植前的源码对照
 
@@ -22,7 +26,7 @@
 
 SOURCE_INFO/metadata → get_listings/get_filters/get_settings → get_manga_list(args.listingId,args.page.cursor) / search(args.query,args.filters,args.page.cursor) → get_manga → get_chapters → get_pages → get_image_request。全部菜单、设置、错误及安装描述由同份metadata投影zh-Hans/zh-Hant/en/ja/ko；正文与章名保持原站语言。
 
-runtime.rs中的list_out在items为空时强制next=None。无词筛选仅在feature(source_filter_search_without_query_v1)协商后useSearchForFilters=true，scope=search，listings supportsFilters=false（有实际筛选者）。所有设置只读输入JSON；没有get_setting、响应headers、认证/JS旁路依赖。HTTP network_error至多重试一次，403/权限错误不绕过。稳定身份必需，可选封面/作者/标签缺失不令整页失败。
+runtime.rs中的list_out在items为空时强制next=None。排序随关键词提交，漫画目录仍用站方顺序。所有设置只读输入JSON；没有get_setting、响应headers、认证/JS旁路依赖。HTTP network_error至多重试一次，403/权限错误不绕过。稳定身份必需，可选封面/作者/标签缺失不令整页失败。
 
 真实普通漫画图无需wasm_image_v1，不新增拼图或图片处理器。get_image_request只给同站HTTPS公开图片附Referer与非AVIF Accept。不依赖代理/特殊UA；本地主机物理en0无代理验证不代表所有运营商或真实设备网络已验收。
 

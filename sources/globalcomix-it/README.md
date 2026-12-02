@@ -1,6 +1,8 @@
 # GlobalComix（意大利语）
 
-GlobalComix 意大利语漫画分区，收录《Whisper ITA》等创作者发行作品。提供原站无需登录即可阅读的免费章节，订阅或购买内容仍受原站权限限制。
+意大利语目录从独立作者笔下的无声王子和声音魔法，到米兰街头的超能力故事，也收录海外漫画的意语版本。
+
+文案核对依据为对应语种的 [GlobalComix 目录](https://globalcomix.com/browse/it/comics) 和实际目录接口返回的作品页，取样 [样本 1](https://globalcomix.com/c/whisper-1), [样本 2](https://globalcomix.com/c/urban-sync-per-sopravvivere-a-milano-devi-essere-un-supereroe)。
 
 ID `com.globalcomix.it.koma`，语言`it`，版本0.1.0，API0.2，contentRating/nsfw均为nsfw/true，最低Koma1.5.5。零参SOURCE_INFO固定为英文简介，与五语metadata/presentation同一文案投影。新三源仅共享globalcomix_common.rs、globalcomix_ui.rs和globalcomix_comments.rs；既有GlobalComix源零改动。
 

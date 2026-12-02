@@ -21,9 +21,32 @@
     "defaultLocale": "zh-Hans",
     "messages": {
       "source.description": {
-        "zh-Hans": "以《龙珠Z》为基础的网络漫画，本源连接官网中文入口；部分章节保留外文对白。",
-        "zh-Hant": "以《七龍珠Z》為基礎的網路漫畫，本源連接官網中文入口；部分章節保留外文對白。",
-        "en": "A Dragon Ball Z–based webcomic, using the site’s Chinese portal. Some chapters retain non-Chinese dialogue."
+        "zh-Hans": "《龙珠多元宇宙》的创作者中文版。平行世界的战士齐聚比武大会，特别篇回到各个宇宙，讲同一段历史如何走向不同结局。",
+        "zh-Hant": "《龍珠多元宇宙》的創作者中文版。平行世界的戰士齊聚比武大會，特別篇回到各個宇宙，講同一段歷史如何走向不同結局。",
+        "en": "The creators’ Chinese edition of Dragon Ball Multiverse. Fighters from parallel worlds meet in a tournament, while special chapters revisit the choices that sent their histories down different paths.",
+        "ja": "ファン漫画『Dragon Ball Multiverse』の作者サイト中国語版。並行世界の戦士が武道大会に集い、特別編では各世界の歴史が分かれた経緯を描きます。",
+        "ko": "팬 만화 《드래곤볼 멀티버스》의 창작자 사이트 중국어판입니다. 평행 세계의 전사들이 무술 대회에 모이고, 특별편에서는 각 우주의 역사가 어떻게 달라졌는지 보여 줍니다."
+      }
+    }
+  },
+  "version": "0.1.9",
+  "localizedDescriptions": {
+    "zh-Hans": "《龙珠多元宇宙》的创作者中文版。平行世界的战士齐聚比武大会，特别篇回到各个宇宙，讲同一段历史如何走向不同结局。",
+    "zh-Hant": "《龍珠多元宇宙》的創作者中文版。平行世界的戰士齊聚比武大會，特別篇回到各個宇宙，講同一段歷史如何走向不同結局。",
+    "en": "The creators’ Chinese edition of Dragon Ball Multiverse. Fighters from parallel worlds meet in a tournament, while special chapters revisit the choices that sent their histories down different paths.",
+    "ja": "ファン漫画『Dragon Ball Multiverse』の作者サイト中国語版。並行世界の戦士が武道大会に集い、特別編では各世界の歴史が分かれた経緯を描きます。",
+    "ko": "팬 만화 《드래곤볼 멀티버스》의 창작자 사이트 중국어판입니다. 평행 세계의 전사들이 무술 대회에 모이고, 특별편에서는 각 우주의 역사가 어떻게 달라졌는지 보여 줍니다."
+  },
+  "presentation": {
+    "version": 1,
+    "defaultLocale": "zh-Hans",
+    "texts": {
+      "description": {
+        "zh-Hans": "《龙珠多元宇宙》的创作者中文版。平行世界的战士齐聚比武大会，特别篇回到各个宇宙，讲同一段历史如何走向不同结局。",
+        "zh-Hant": "《龍珠多元宇宙》的創作者中文版。平行世界的戰士齊聚比武大會，特別篇回到各個宇宙，講同一段歷史如何走向不同結局。",
+        "en": "The creators’ Chinese edition of Dragon Ball Multiverse. Fighters from parallel worlds meet in a tournament, while special chapters revisit the choices that sent their histories down different paths.",
+        "ja": "ファン漫画『Dragon Ball Multiverse』の作者サイト中国語版。並行世界の戦士が武道大会に集い、特別編では各世界の歴史が分かれた経緯を描きます。",
+        "ko": "팬 만화 《드래곤볼 멀티버스》의 창작자 사이트 중국어판입니다. 평행 세계의 전사들이 무술 대회에 모이고, 특별편에서는 각 우주의 역사가 어떻게 달라졌는지 보여 줍니다."
       }
     }
   }

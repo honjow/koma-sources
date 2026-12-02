@@ -1,4 +1,5 @@
 {
+  "version": "0.1.1",
   "icon": "icon.png",
   "homepage": "https://ourfeel.jp",
   "minAppVersion": "1.5.5",
@@ -132,11 +133,11 @@
         "ko": "OUR FEEL"
       },
       "source.description": {
-        "zh-Hans": "シュークリーム旗下女性向漫画品牌，刊载《ふつうの女の子》等原创作品，并设 SNS、短篇读切与特约刊载栏目；每月第一、第三个周四更新。仅提供原站公开章节。",
-        "zh-Hant": "シュークリーム旗下女性向漫畫品牌，刊載《ふつうの女の子》等原創作品，另設 SNS、短篇與特約刊載欄目；每月第一、第三個週四更新。僅提供原站公開章節。",
-        "en": "Shu-Cream’s manga label for women publishes original titles such as Futsuu no Onnanoko, social media comics, one-shots and guest features. It updates on the first and third Thursdays; reading follows the site’s public releases.",
-        "ja": "シュークリームが贈る女性向けマンガレーベル。『ふつうの女の子』などのオリジナル作品に加え、SNS作品や読切、出張掲載も楽しめます。毎月第1・第3木曜日更新、無料公開中の話を掲載。",
-        "ko": "《ふつうの女の子》 등 오리지널 작품을 선보이는 슈크림의 여성향 만화 레이블입니다. SNS 만화와 단편, 특별 게재작도 제공하며 매월 첫째·셋째 목요일에 업데이트됩니다. 무료 공개 회차를 읽을 수 있습니다."
+        "zh-Hans": "日本漫画编辑团队创办的女性漫画品牌，从《普通女孩》里的青春心事，到描绘亲密关系与日常生活的漫画随笔。",
+        "zh-Hant": "日本漫畫編輯團隊創辦的女性漫畫品牌，從《普通女孩》裡的青春心事，到描繪親密關係與日常生活的漫畫隨筆。",
+        "en": "Chou Cream’s women’s manga label traces the small turns in everyday life, from the growing pains of Aoi Mamoru’s Futsū no Onnanoko to comics essays about relationships.",
+        "ja": "シュークリームの女性マンガレーベル。蒼井まもる『ふつうの女の子』の青春の揺れや、人との関係と日々の暮らしを描くコミックエッセイがそろいます。",
+        "ko": "슈크림의 여성 만화 레이블입니다. 아오이 마모루의 《평범한 여자아이》에 담긴 사춘기 고민부터 관계와 일상을 그린 만화 에세이까지 만날 수 있습니다."
       },
       "collection.all": {
         "zh-Hans": "全部作品",
@@ -211,11 +212,11 @@
         "ko": "OUR FEEL"
       },
       "description": {
-        "zh-Hans": "シュークリーム旗下女性向漫画品牌，刊载《ふつうの女の子》等原创作品，并设 SNS、短篇读切与特约刊载栏目；每月第一、第三个周四更新。仅提供原站公开章节。",
-        "zh-Hant": "シュークリーム旗下女性向漫畫品牌，刊載《ふつうの女の子》等原創作品，另設 SNS、短篇與特約刊載欄目；每月第一、第三個週四更新。僅提供原站公開章節。",
-        "en": "Shu-Cream’s manga label for women publishes original titles such as Futsuu no Onnanoko, social media comics, one-shots and guest features. It updates on the first and third Thursdays; reading follows the site’s public releases.",
-        "ja": "シュークリームが贈る女性向けマンガレーベル。『ふつうの女の子』などのオリジナル作品に加え、SNS作品や読切、出張掲載も楽しめます。毎月第1・第3木曜日更新、無料公開中の話を掲載。",
-        "ko": "《ふつうの女の子》 등 오리지널 작품을 선보이는 슈크림의 여성향 만화 레이블입니다. SNS 만화와 단편, 특별 게재작도 제공하며 매월 첫째·셋째 목요일에 업데이트됩니다. 무료 공개 회차를 읽을 수 있습니다."
+        "zh-Hans": "日本漫画编辑团队创办的女性漫画品牌，从《普通女孩》里的青春心事，到描绘亲密关系与日常生活的漫画随笔。",
+        "zh-Hant": "日本漫畫編輯團隊創辦的女性漫畫品牌，從《普通女孩》裡的青春心事，到描繪親密關係與日常生活的漫畫隨筆。",
+        "en": "Chou Cream’s women’s manga label traces the small turns in everyday life, from the growing pains of Aoi Mamoru’s Futsū no Onnanoko to comics essays about relationships.",
+        "ja": "シュークリームの女性マンガレーベル。蒼井まもる『ふつうの女の子』の青春の揺れや、人との関係と日々の暮らしを描くコミックエッセイがそろいます。",
+        "ko": "슈크림의 여성 만화 레이블입니다. 아오이 마모루의 《평범한 여자아이》에 담긴 사춘기 고민부터 관계와 일상을 그린 만화 에세이까지 만날 수 있습니다."
       },
       "author": {
         "zh-Hans": "Koma 书源贡献者",

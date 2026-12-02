@@ -2,7 +2,7 @@
   "id": "com.jumprookie.ja.koma",
   "sourceId": "com.jumprookie.ja.koma",
   "name": "ジャンプルーキー！",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "language": "ja",
   "homepage": "https://rookie.shonenjump.com",
   "nsfw": false,
@@ -623,11 +623,11 @@
         "ko": "4컷 만화"
       },
       "source.description": {
-        "zh-Hans": "集英社的原创漫画投稿平台，收录《18歳の友人に追いつく話》《縁起》等作品。可查看公开热门精选、最新投稿及题材推荐。",
-        "zh-Hant": "集英社的原創漫畫投稿平台，收錄《18歳の友人に追いつく話》《縁起》等作品。可瀏覽公開熱門精選、最新投稿與題材推薦。",
-        "en": "Shueisha’s Jump Rookie! publishes creator-submitted manga such as 18歳の友人に追いつく話 and 縁起. Browse the public popularity showcase, new submissions and genre recommendations.",
-        "ja": "集英社のマンガ投稿サイト。『18歳の友人に追いつく話』『縁起』などの作品を掲載。人気作品の紹介、新着投稿、ジャンル別のおすすめを読めます。",
-        "ko": "集英社의 창작 만화 투고 플랫폼으로 《18歳の友人に追いつく話》, 《縁起》 등을 제공합니다. 공개 인기작, 새 투고작과 장르별 추천을 둘러볼 수 있습니다."
+        "zh-Hans": "集英社的读者投稿擂台，能先读到漫画新人的原创短篇和连载。投稿还可角逐《少年 Jump＋》独立连载资格。",
+        "zh-Hant": "集英社的讀者投稿擂臺，能先讀到新人的原創短篇和連載。投稿還可角逐《少年 Jump＋》獨立連載資格，搶先認識下一位新星。",
+        "en": "Read original one-shots and serials from newcomers on Shueisha’s Jump Rookie! Entries can compete for an indie serialization on Shonen Jump+, so you might discover the next breakout artist early.",
+        "ja": "集英社のマンガ投稿サービスで、新人のオリジナル読切や連載をいち早く。投稿作は少年ジャンプ＋のインディーズ連載権にも挑戦できます。",
+        "ko": "슈에이샤의 투고 무대에서 신인 작가의 창작 단편과 연재를 먼저 만나 보세요. 투고작은 소년 점프+의 인디 연재권에도 도전할 수 있습니다."
       },
       "source.name": {
         "zh-Hans": "少年 Jump Rookie!（日语）",
@@ -663,11 +663,11 @@
         "ko": "점프 루키! (일본어)"
       },
       "description": {
-        "zh-Hans": "集英社的原创漫画投稿平台，收录《18歳の友人に追いつく話》《縁起》等作品。可查看公开热门精选、最新投稿及题材推荐。",
-        "zh-Hant": "集英社的原創漫畫投稿平台，收錄《18歳の友人に追いつく話》《縁起》等作品。可瀏覽公開熱門精選、最新投稿與題材推薦。",
-        "en": "Shueisha’s Jump Rookie! publishes creator-submitted manga such as 18歳の友人に追いつく話 and 縁起. Browse the public popularity showcase, new submissions and genre recommendations.",
-        "ja": "集英社のマンガ投稿サイト。『18歳の友人に追いつく話』『縁起』などの作品を掲載。人気作品の紹介、新着投稿、ジャンル別のおすすめを読めます。",
-        "ko": "集英社의 창작 만화 투고 플랫폼으로 《18歳の友人に追いつく話》, 《縁起》 등을 제공합니다. 공개 인기작, 새 투고작과 장르별 추천을 둘러볼 수 있습니다."
+        "zh-Hans": "集英社的读者投稿擂台，能先读到漫画新人的原创短篇和连载。投稿还可角逐《少年 Jump＋》独立连载资格。",
+        "zh-Hant": "集英社的讀者投稿擂臺，能先讀到新人的原創短篇和連載。投稿還可角逐《少年 Jump＋》獨立連載資格，搶先認識下一位新星。",
+        "en": "Read original one-shots and serials from newcomers on Shueisha’s Jump Rookie! Entries can compete for an indie serialization on Shonen Jump+, so you might discover the next breakout artist early.",
+        "ja": "集英社のマンガ投稿サービスで、新人のオリジナル読切や連載をいち早く。投稿作は少年ジャンプ＋のインディーズ連載権にも挑戦できます。",
+        "ko": "슈에이샤의 투고 무대에서 신인 작가의 창작 단편과 연재를 먼저 만나 보세요. 투고작은 소년 점프+의 인디 연재권에도 도전할 수 있습니다."
       },
       "author": {
         "zh-Hans": "Koma 书源贡献者",
@@ -678,7 +678,7 @@
       }
     }
   },
-  "useSearchForFilters": true,
+  "useSearchForFilters": false,
   "identity": {
     "mihon": {
       "sourceIds": [

@@ -1,6 +1,8 @@
 # NamiComi 匈牙利语
 
-NamiComi 的匈牙利语安全分级漫画分区，代表作 The Daughter of Time (HUN)、A Cickány és a Sonka。只提供站方标记 safe 的漫画以及匿名 gating/check 允许的章节；不收小说与登录/付费章节。
+NamiComi 匈牙利语区有少女日常被扭曲的时间打乱，也有一只鼩鼱和它最好的火腿朋友，两个故事都出自独立作者。 [原站资料](https://api.namicomi.com/title/whXWTg6j)
+
+Koma 直接打开各栏目。`get_filters` 中的筛选项使用 `scope: "search"`，随关键词提交。
 
 ## 移植前的源码对照
 
@@ -21,7 +23,7 @@ NamiComi 的匈牙利语安全分级漫画分区，代表作 The Daughter of Tim
 
 ## Koma 调用链与宿主边界
 
-`get_listings → get_manga_list(args.listingId,args.page.cursor)` 与 `get_filters → search(args.query,args.filters,args.page.cursor)` 分离；榜单 `supportsFilters=false`，筛选项 `scope=search`，仅协商 `source_filter_search_without_query_v1` 后返回 `useSearchForFilters=true`。请求在 `src/runtime.rs` 验证并分派至 `src/protocol.rs`。空结果统一在本源 `port_support::items` 终止游标，禁止宿主连续空页翻页。
+`get_listings → get_manga_list(args.listingId,args.page.cursor)` 与 `get_filters → search(args.query,args.filters,args.page.cursor)` 分离；榜单 `supportsFilters=false`，筛选项 `scope=search`，返回 `useSearchForFilters=false`。请求在 `src/runtime.rs` 验证并分派至 `src/protocol.rs`。空结果统一在本源 `port_support::items` 终止游标，禁止宿主连续空页翻页。
 
 设置只读取请求 `v["settings"]`。HTTP 仅消费状态码及 bodyText，不读取响应 headers，不使用任何未公开宿主导入。`get_pages` 一次读取章节接口/正文 HTML 中已经给出的整话 URL 数组，不逐页预扫；`get_image_request` 验证精确 HTTPS 图片主机与路径并添加 Referer，不扩大权限。所有图像为原站直出的 JPEG/PNG/WebP，不需要图片还原处理器。
 

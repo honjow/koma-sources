@@ -1,6 +1,10 @@
 # Anime Cinema Club
 
-Christopher Pang 为 Anime Cinema Club 拍摄的公开活动图集。收录《Perfect Blue》放映夜与精选 Cosplay 照片。展会及电影主题戏服内容标记为 suggestive。
+摄影师克里斯托弗·庞为动漫电影社拍下《未麻的部屋》放映夜，也把北加州樱花节的角色扮装游行收入镜头。 [原站资料](https://www.animecinemaclub.com/photographer)
+
+展会和电影主题戏服内容标记为 suggestive。
+
+Koma 直接打开各栏目。`get_filters` 中的筛选项使用 `scope: "search"`，随关键词提交。
 
 ## 移植前的源码对照
 

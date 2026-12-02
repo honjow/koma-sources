@@ -1,8 +1,10 @@
 # Poorly Drawn Lines
 
-Reza Farazmand 的《Poorly Drawn Lines》用简洁画风描绘动物与人类的荒诞日常，收录《On the Road》《Through it All》等官网漫画短篇；博客、图书宣传、新闻及动画宣传帖不在收录范围内。
+雷扎·法拉兹曼德用寥寥几笔画出一本正经的动物，让平常的一句闲聊在最后一格拐进冷面又荒唐的笑话里。 [原站资料](https://poorlydrawnlines.com/archive/)
 
-0.1.0 / en / nsfw=false / contentRating=safe / minAppVersion=1.5.5。
+Koma 直接打开各栏目。`get_filters` 中的筛选项使用 `scope: "search"`，随关键词提交。
+
+0.1.1 / en / nsfw=false / contentRating=safe / minAppVersion=1.5.5。
 
 ## 移植前的源码对照
 
@@ -14,7 +16,7 @@ Reza Farazmand 的《Poorly Drawn Lines》用简洁画风描绘动物与人类�
 | 目录范围 | /wp-json/wp/v2/categories确认3=Comic，其他分类为新闻/博客等 | safe_post()强制Comic并排除Blog/Books/News/Playlists（4/23/13/12）；详情与章节直入也检查分类，纯文章不进入漫画目录 |
 | 目录分页 | /wp-json/wp/v2/posts公开body JSON | browse()用per_page=21 + offset=(page-1)*20，额外1项证明next；不用x-wp-total等响应headers。单条缺图、作者、标签、日期不让整页失败；空列表强制终止 |
 | 最新/归档 | WordPress的date/order | get_listings列真实latest(desc)/archive(asc)，browse(false)忽略默认搜索筛选；没有按日期伪造人气榜 |
-| 搜索/筛选 | REST search + after/before + order + categories | 有词和空词都消费相同的年份/排序服务端交集；年份来自公开首/尾发布日期，边界包含当年1月1日。feature(source_filter_search_without_query_v1)、scope=search、supportsFilters=false |
+| 搜索/筛选 | REST search + after/before + order + categories | 有词和空词都消费相同的年份/排序服务端交集；年份来自公开首/尾发布日期，边界包含当年1月1日。Koma 只在关键词搜索时显示年份和排序 |
 | 详情 | 真实title/content/excerpt和公开作者/标签 | project()容错缺展示字段，title退回稳定post ID、缺封面kind:none；短篇没有剧情简介时保留真实原文caption或标题，不生成虚构梗概；单篇status=completed不是宣告全站完结 |
 | 章节/页表 | 一篇公开post就是一则完整短篇 | get_chapters单条，不虚构多章；get_pages只请求指定post的content实际图片，请求数不会随图数增长，无整章逐页预扫 |
 | 图片/封面 | 正文content中的实际/wp-content/uploads图片 | 以真实正文图/srcset作预览，无图则kind:none，不猜测文件名 |

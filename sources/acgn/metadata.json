@@ -23,9 +23,32 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "繁中漫画站，日漫、欧美漫画和画集都能找到。网站设有单独的高清单行本区，也有机战、竞技、美食等细分题材。",
-        "zh-Hant": "繁中漫畫站，日漫、歐美漫畫與畫集都能找到。站上另有高清單行本區，題材細分至機戰、競技與美食。",
-        "en": "A Traditional Chinese library of Japanese manga, Western comics and art books. The site has a dedicated collected-volumes section and categories for mecha, sports and food."
+        "zh-Hans": "动漫戏说为高清单行本留了专栏，也收录画集和四格。习惯繁中阅读，可以一次翻完一整卷，也能淘到机战或美食漫画。",
+        "zh-Hant": "動漫戲說為高清單行本留了專欄，也收錄畫集和四格。習慣繁中閱讀，可以一次翻完一整卷，也能挖到機戰或美食漫畫。",
+        "en": "A Traditional Chinese library with a dedicated shelf for high-resolution collected volumes, alongside art books, four-panel strips, mecha and food manga.",
+        "ja": "繁体字中国語で読める漫画サイト。高画質の単行本コーナーがあり、画集や四コマ、ロボット漫画やグルメ漫画もそろいます。",
+        "ko": "번체 중국어 만화 사이트로 고화질 단행본 코너가 따로 있습니다. 화집과 네 컷 만화, 로봇물과 요리 만화도 만날 수 있습니다."
+      }
+    }
+  },
+  "version": "0.1.6",
+  "localizedDescriptions": {
+    "zh-Hans": "动漫戏说为高清单行本留了专栏，也收录画集和四格。习惯繁中阅读，可以一次翻完一整卷，也能淘到机战或美食漫画。",
+    "zh-Hant": "動漫戲說為高清單行本留了專欄，也收錄畫集和四格。習慣繁中閱讀，可以一次翻完一整卷，也能挖到機戰或美食漫畫。",
+    "en": "A Traditional Chinese library with a dedicated shelf for high-resolution collected volumes, alongside art books, four-panel strips, mecha and food manga.",
+    "ja": "繁体字中国語で読める漫画サイト。高画質の単行本コーナーがあり、画集や四コマ、ロボット漫画やグルメ漫画もそろいます。",
+    "ko": "번체 중국어 만화 사이트로 고화질 단행본 코너가 따로 있습니다. 화집과 네 컷 만화, 로봇물과 요리 만화도 만날 수 있습니다."
+  },
+  "presentation": {
+    "version": 1,
+    "defaultLocale": "zh-Hant",
+    "texts": {
+      "description": {
+        "zh-Hans": "动漫戏说为高清单行本留了专栏，也收录画集和四格。习惯繁中阅读，可以一次翻完一整卷，也能淘到机战或美食漫画。",
+        "zh-Hant": "動漫戲說為高清單行本留了專欄，也收錄畫集和四格。習慣繁中閱讀，可以一次翻完一整卷，也能挖到機戰或美食漫畫。",
+        "en": "A Traditional Chinese library with a dedicated shelf for high-resolution collected volumes, alongside art books, four-panel strips, mecha and food manga.",
+        "ja": "繁体字中国語で読める漫画サイト。高画質の単行本コーナーがあり、画集や四コマ、ロボット漫画やグルメ漫画もそろいます。",
+        "ko": "번체 중국어 만화 사이트로 고화질 단행본 코너가 따로 있습니다. 화집과 네 컷 만화, 로봇물과 요리 만화도 만날 수 있습니다."
       }
     }
   }

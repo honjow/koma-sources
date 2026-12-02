@@ -2,7 +2,7 @@
   "id": "com.namicomi.hu.koma",
   "sourceId": "com.namicomi.hu.koma",
   "name": "NamiComi",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "language": "hu",
   "homepage": "https://namicomi.com/hu",
   "nsfw": false,
@@ -623,11 +623,11 @@
         "ko": "4컷 만화"
       },
       "source.description": {
-        "zh-Hans": "NamiComi 匈牙利语分区收录独立创作者发布的《The Daughter of Time (HUN)》《A Cickány és a Sonka》等漫画，仅提供原站安全分级且可匿名阅读的章节。",
-        "zh-Hant": "NamiComi 匈牙利語專區收錄獨立創作者發表的《The Daughter of Time (HUN)》《A Cickány és a Sonka》等漫畫，僅提供原站安全分級且可匿名閱讀的章節。",
-        "en": "NamiComi’s Hungarian catalogue includes The Daughter of Time (HUN) and A Cickány és a Sonka, published by independent creators. This edition includes only safe-rated comics and anonymously readable chapters.",
-        "ja": "NamiComiのハンガリー語作品から、個人クリエイターによる『The Daughter of Time (HUN)』『A Cickány és a Sonka』などを収録。サイトで全年齢向けに分類され、匿名で読める話のみを提供します。",
-        "ko": "NamiComi 헝가리어 카탈로그에서 독립 창작자의 《The Daughter of Time (HUN)》, 《A Cickány és a Sonka》 등을 읽을 수 있습니다. 사이트의 전체 이용가 분류 중 로그인 없이 읽을 수 있는 회차만 제공합니다."
+        "zh-Hans": "NamiComi 匈牙利语区有少女日常被扭曲的时间打乱，也有一只鼩鼱和它最好的火腿朋友，两个故事都出自独立作者。",
+        "zh-Hant": "NamiComi 匈牙利語區有少女日常被扭曲的時間打亂，也有一隻鼩鼱和牠最好的火腿朋友，兩個故事都出自獨立作者。",
+        "en": "On NamiComi in Hungarian, The Daughter of Time upends a teenager’s life with shifts in time, while A Cickány és a Sonka follows a shrew and its best friend, a ham.",
+        "ja": "ハンガリー語で楽しむNamiComi。『The Daughter of Time』では少女の日常が時のゆがみで一変し、『A Cickány és a Sonka』ではトガリネズミと親友のハムが登場します。",
+        "ko": "헝가리어로 읽는 NamiComi입니다. 《The Daughter of Time》에서는 시간이 뒤틀리며 소녀의 일상이 흔들리고, 《A Cickány és a Sonka》에서는 땃쥐와 단짝 햄을 만납니다."
       },
       "source.name": {
         "zh-Hans": "NamiComi",
@@ -796,11 +796,11 @@
         "ko": "NamiComi"
       },
       "description": {
-        "zh-Hans": "NamiComi 匈牙利语分区收录独立创作者发布的《The Daughter of Time (HUN)》《A Cickány és a Sonka》等漫画，仅提供原站安全分级且可匿名阅读的章节。",
-        "zh-Hant": "NamiComi 匈牙利語專區收錄獨立創作者發表的《The Daughter of Time (HUN)》《A Cickány és a Sonka》等漫畫，僅提供原站安全分級且可匿名閱讀的章節。",
-        "en": "NamiComi’s Hungarian catalogue includes The Daughter of Time (HUN) and A Cickány és a Sonka, published by independent creators. This edition includes only safe-rated comics and anonymously readable chapters.",
-        "ja": "NamiComiのハンガリー語作品から、個人クリエイターによる『The Daughter of Time (HUN)』『A Cickány és a Sonka』などを収録。サイトで全年齢向けに分類され、匿名で読める話のみを提供します。",
-        "ko": "NamiComi 헝가리어 카탈로그에서 독립 창작자의 《The Daughter of Time (HUN)》, 《A Cickány és a Sonka》 등을 읽을 수 있습니다. 사이트의 전체 이용가 분류 중 로그인 없이 읽을 수 있는 회차만 제공합니다."
+        "zh-Hans": "NamiComi 匈牙利语区有少女日常被扭曲的时间打乱，也有一只鼩鼱和它最好的火腿朋友，两个故事都出自独立作者。",
+        "zh-Hant": "NamiComi 匈牙利語區有少女日常被扭曲的時間打亂，也有一隻鼩鼱和牠最好的火腿朋友，兩個故事都出自獨立作者。",
+        "en": "On NamiComi in Hungarian, The Daughter of Time upends a teenager’s life with shifts in time, while A Cickány és a Sonka follows a shrew and its best friend, a ham.",
+        "ja": "ハンガリー語で楽しむNamiComi。『The Daughter of Time』では少女の日常が時のゆがみで一変し、『A Cickány és a Sonka』ではトガリネズミと親友のハムが登場します。",
+        "ko": "헝가리어로 읽는 NamiComi입니다. 《The Daughter of Time》에서는 시간이 뒤틀리며 소녀의 일상이 흔들리고, 《A Cickány és a Sonka》에서는 땃쥐와 단짝 햄을 만납니다."
       },
       "author": {
         "zh-Hans": "Koma 书源贡献者",
@@ -811,7 +811,7 @@
       }
     }
   },
-  "useSearchForFilters": true,
+  "useSearchForFilters": false,
   "assetProvenance": {
     "icon": {
       "url": "https://namicomi.com/hu",

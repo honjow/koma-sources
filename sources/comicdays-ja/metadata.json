@@ -139,11 +139,11 @@
         "ko": "코믹 데이즈"
       },
       "source.description": {
-        "zh-Hans": "讲谈社漫画平台，可从免费连载、杂志分话和排行榜查找公开章节。",
-        "zh-Hant": "講談社漫畫平台，可從免費連載、雜誌分話和排行榜尋找公開章節。",
-        "en": "Kodansha’s manga service offers public chapters through free serials, individual magazine chapters, and rankings.",
-        "ja": "講談社のマンガサービス。無料連載、雑誌のバラ読み、ランキングから公開話を探せます。",
-        "ko": "고단샤의 만화 서비스입니다. 무료 연재, 잡지 회차별 보기, 순위에서 공개 회차를 찾을 수 있습니다."
+        "zh-Hans": "讲谈社把《Morning》等漫画杂志的连载和独家原创聚在一起，从少年漫画到青年群像，一处就能读到不同编辑部的故事。",
+        "zh-Hant": "講談社把《Morning》等漫畫雜誌的連載和獨家原創聚在一起，從少年漫畫到青年群像，一處就能讀到不同編輯部的故事。",
+        "en": "Kodansha brings together exclusive originals and serials from magazines such as Morning and Afternoon, from shōnen manga to ensemble dramas for older readers.",
+        "ja": "講談社の『モーニング』『アフタヌーン』などの雑誌連載と、ここだけのオリジナルが一堂に。少年漫画から青年群像劇まで、編集部ごとの持ち味を楽しめます。",
+        "ko": "고단샤의 《모닝》과 《애프터눈》 등 여러 잡지의 연재작과 독점 오리지널을 한곳에서 만날 수 있습니다. 소년 만화부터 청년들의 군상극까지 편집부마다 다른 색깔을 느껴 보세요."
       },
       "listing.ranking": {
         "zh-Hans": "综合排行",
@@ -377,5 +377,26 @@
         "ko": "후속작·스핀오프"
       }
     }
-  }
+  },
+  "localizedDescriptions": {
+    "zh-Hans": "讲谈社把《Morning》等漫画杂志的连载和独家原创聚在一起，从少年漫画到青年群像，一处就能读到不同编辑部的故事。",
+    "zh-Hant": "講談社把《Morning》等漫畫雜誌的連載和獨家原創聚在一起，從少年漫畫到青年群像，一處就能讀到不同編輯部的故事。",
+    "en": "Kodansha brings together exclusive originals and serials from magazines such as Morning and Afternoon, from shōnen manga to ensemble dramas for older readers.",
+    "ja": "講談社の『モーニング』『アフタヌーン』などの雑誌連載と、ここだけのオリジナルが一堂に。少年漫画から青年群像劇まで、編集部ごとの持ち味を楽しめます。",
+    "ko": "고단샤의 《모닝》과 《애프터눈》 등 여러 잡지의 연재작과 독점 오리지널을 한곳에서 만날 수 있습니다. 소년 만화부터 청년들의 군상극까지 편집부마다 다른 색깔을 느껴 보세요."
+  },
+  "presentation": {
+    "version": 1,
+    "defaultLocale": "ja",
+    "texts": {
+      "description": {
+        "zh-Hans": "讲谈社把《Morning》等漫画杂志的连载和独家原创聚在一起，从少年漫画到青年群像，一处就能读到不同编辑部的故事。",
+        "zh-Hant": "講談社把《Morning》等漫畫雜誌的連載和獨家原創聚在一起，從少年漫畫到青年群像，一處就能讀到不同編輯部的故事。",
+        "en": "Kodansha brings together exclusive originals and serials from magazines such as Morning and Afternoon, from shōnen manga to ensemble dramas for older readers.",
+        "ja": "講談社の『モーニング』『アフタヌーン』などの雑誌連載と、ここだけのオリジナルが一堂に。少年漫画から青年群像劇まで、編集部ごとの持ち味を楽しめます。",
+        "ko": "고단샤의 《모닝》과 《애프터눈》 등 여러 잡지의 연재작과 독점 오리지널을 한곳에서 만날 수 있습니다. 소년 만화부터 청년들의 군상극까지 편집부마다 다른 색깔을 느껴 보세요."
+      }
+    }
+  },
+  "version": "0.1.1"
 }

@@ -56,9 +56,11 @@
         "en": "Komiic"
       },
       "source.description": {
-        "zh-Hans": "Komiic 的繁中书库有《堀桑与宫村君》等日漫，作品同时有单话和单行本时会分别列出。站方对图片浏览设有额度。",
-        "zh-Hant": "Komiic 的繁中書庫有《堀桑與宮村君》等日漫，作品同時有單話與單行本時會分開列出。站方對圖片瀏覽設有額度。",
-        "en": "Komiic is a Traditional Chinese catalogue with Japanese titles such as Hori-san to Miyamura-kun. Chapters and collected volumes are listed separately when both exist. The site limits the number of images readers can open."
+        "zh-Hans": "繁中日漫同一部作品若有单话和单行本，会分开列出。除了追新话、补整卷，也能沿着读者推荐发现平时没留意的作品。",
+        "zh-Hant": "繁中日漫同一部作品若有單話和單行本，會分開列出。除了追新話、補整卷，也能沿著讀者推薦發現平時沒留意的作品。",
+        "en": "Komiic’s Traditional Chinese manga library separates individual chapters and collected volumes when both exist. Reader picks can lead you to series you might otherwise miss.",
+        "ja": "繁体字中国語のKomiicでは、単話と単行本がそろう作品は別々に並びます。新話を追ったり一巻ずつ読んだりしながら、読者のおすすめで新しい作品にも出会えます。",
+        "ko": "번체 중국어로 일본 만화를 읽을 수 있습니다. 낱화와 단행본이 모두 있으면 따로 표시되며, 독자 추천을 통해 놓쳤던 작품도 발견할 수 있습니다."
       },
       "authentication.usernameLabel": {
         "zh-Hant": "電子郵件",
@@ -194,6 +196,27 @@
         "zh-Hant": "無",
         "zh-Hans": "无",
         "en": "None"
+      }
+    }
+  },
+  "version": "0.1.28",
+  "localizedDescriptions": {
+    "zh-Hans": "繁中日漫同一部作品若有单话和单行本，会分开列出。除了追新话、补整卷，也能沿着读者推荐发现平时没留意的作品。",
+    "zh-Hant": "繁中日漫同一部作品若有單話和單行本，會分開列出。除了追新話、補整卷，也能沿著讀者推薦發現平時沒留意的作品。",
+    "en": "Komiic’s Traditional Chinese manga library separates individual chapters and collected volumes when both exist. Reader picks can lead you to series you might otherwise miss.",
+    "ja": "繁体字中国語のKomiicでは、単話と単行本がそろう作品は別々に並びます。新話を追ったり一巻ずつ読んだりしながら、読者のおすすめで新しい作品にも出会えます。",
+    "ko": "번체 중국어로 일본 만화를 읽을 수 있습니다. 낱화와 단행본이 모두 있으면 따로 표시되며, 독자 추천을 통해 놓쳤던 작품도 발견할 수 있습니다."
+  },
+  "presentation": {
+    "version": 1,
+    "defaultLocale": "zh-Hant",
+    "texts": {
+      "description": {
+        "zh-Hans": "繁中日漫同一部作品若有单话和单行本，会分开列出。除了追新话、补整卷，也能沿着读者推荐发现平时没留意的作品。",
+        "zh-Hant": "繁中日漫同一部作品若有單話和單行本，會分開列出。除了追新話、補整卷，也能沿著讀者推薦發現平時沒留意的作品。",
+        "en": "Komiic’s Traditional Chinese manga library separates individual chapters and collected volumes when both exist. Reader picks can lead you to series you might otherwise miss.",
+        "ja": "繁体字中国語のKomiicでは、単話と単行本がそろう作品は別々に並びます。新話を追ったり一巻ずつ読んだりしながら、読者のおすすめで新しい作品にも出会えます。",
+        "ko": "번체 중국어로 일본 만화를 읽을 수 있습니다. 낱화와 단행본이 모두 있으면 따로 표시되며, 독자 추천을 통해 놓쳤던 작품도 발견할 수 있습니다."
       }
     }
   }

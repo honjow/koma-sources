@@ -59,11 +59,11 @@ static mut SELECT_BUF: [u8; SELECT_CAP] = [0; SELECT_CAP];
 const SOURCE_INFO: SourceInfo = SourceInfo {
     id: "com.zerobyw.koma",
     name: "Zerobyw",
-    version: "0.1.15",
+    version: "0.1.16",
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "Zero搬运网的漫画资源，包含中文翻译与机翻版本；部分章节需登录或VIP权限。",
+    description: "Zero搬运网以日漫中文译作为主，既有汉化组完成的译本，也有追更时可先尝鲜的机翻本，适合找想补的单行本和连载。",
     content_rating: "nsfw",
 };
 
@@ -1228,7 +1228,7 @@ fn run_get_pages(req: &[u8]) -> u32 {
 
 fn run_get_listings(_req: &[u8]) -> u32 {
     const LISTINGS: &[u8] =
-        r#"{"listings":[{"id":"popular","name":"热门","supportsPaging":true}]}"#.as_bytes();
+        r#"{"listings":[{"id":"popular","name":"热门","supportsPaging":true,"supportsFilters":false}]}"#.as_bytes();
     let payload = payload_buf();
     if LISTINGS.len() > payload.len() {
         return write_error("get_listings", "internal_error", "payload overflow");
@@ -1512,10 +1512,12 @@ pub extern "C" fn koma_source_get_manga_list(req_ptr: u32, req_len: u32) -> u32 
 }
 
 #[no_mangle]
-pub extern "C" fn koma_source_get_filters(ptr:u32,len:u32)->u32 {
-    let req=match read_request(ptr,len){Some(v)=>v,None=>return write_error("get_filters","invalid_request","empty request")};
-    let mut base_buf=[0u8;512];let base=current_base_url(req,&mut base_buf);
-    let data=if browse_filters_supported(req)&&base!=LEGACY_BASE_URL {r###"{"filters":[{"type":"header","scope":"browse","name":"如果使用文本搜索"},{"type":"header","scope":"browse","name":"过滤器将被忽略"},{"id":"category_id","name":"分类","type":"select","scope":"browse","options":[{"value":"all","label":"全部"},{"value":"1","label":"卖肉"},{"value":"15","label":"战斗"},{"value":"32","label":"日常"},{"value":"6","label":"后宫"},{"value":"13","label":"搞笑"},{"value":"28","label":"日常"},{"value":"31","label":"爱情"},{"value":"22","label":"冒险"},{"value":"23","label":"奇幻"},{"value":"26","label":"战斗"},{"value":"29","label":"体育"},{"value":"34","label":"机战"},{"value":"35","label":"职业"},{"value":"36","label":"汉化组跟上，不再更新"}]},{"id":"jindu","name":"进度","type":"select","scope":"browse","options":[{"value":"all","label":"全部"},{"value":"0","label":"连载中"},{"value":"1","label":"已完结"}]},{"id":"shuxing","name":"性质","type":"select","scope":"browse","options":[{"value":"all","label":"全部"},{"value":"一半中文一半生肉","label":"一半中文一半生肉"},{"value":"全生肉","label":"全生肉"},{"value":"全中文","label":"全中文"}]}]}"###.as_bytes()}else{b"{\"filters\":[]}"};
+pub extern "C" fn koma_source_get_filters(ptr: u32, len: u32) -> u32 {
+    let _ = match read_request(ptr, len) {
+        Some(v) => v,
+        None => return write_error("get_filters", "invalid_request", "empty request"),
+    };
+    let data = br#"{"useSearchForFilters":false,"filters":[]}"#;
     payload_buf()[..data.len()].copy_from_slice(data);write_success_payload("get_filters",data.len())
 }
 

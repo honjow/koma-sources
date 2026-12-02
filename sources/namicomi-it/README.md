@@ -1,11 +1,15 @@
 # NamiComi（意大利语）
 
-源 ID `com.namicomi.it.koma`，语言 `it`。NamiComi 意大利语分区，收录《Innamorata del Nonno del Mio Ex-Fidanzato》等创作者与发行方发布的意大利语章节。仅提供原站匿名可读内容。
+意大利语区能发现独立作者的全彩条漫，恋爱里的小插曲与日常相处是轻松开读的题材，也适合有空时接着追。 [原站目录](https://namicomi.com/it/discover/comics)
+
+源 ID `com.namicomi.it.koma`，语言 `it`。
+
+Koma 直接打开各栏目。`get_filters` 中的筛选项使用 `scope: "search"`，随关键词提交。
 
 | 行为 | 固定上游 → 宿主 → 本源消费位置 |
 | --- | --- |
 | 语言 | 固定上游 lang=it，extLang 不触发特殊映射而保持 it；SOURCE_INFO 与 typed Chapter.language 均为 it。API availableTranslatedLanguages[]=it / translatedLanguages[]=it。 |
-| 列表、搜索和分页 | getPopularManga/getLatestUpdates/getSearchMangaList → get_manga_list/search → list。热门浏览量降序，最新及关键词默认发布时间降序，20项一页，args.page.cursor 保留offset，核对total与每页实际数量。浏览可读性默认all，非空搜索默认available，两个作用域独立。 |
+| 列表、搜索和分页 | getPopularManga/getLatestUpdates/getSearchMangaList → get_manga_list/search → list。热门浏览量降序，最新及关键词默认发布时间降序，20项一页，args.page.cursor 保留offset，核对total与每页实际数量。浏览保持可读性默认 all，关键词搜索默认 available。 |
 | 筛选 | Filters.kt → get_filters → filter_schema/apply_filters。可读性、分级、状态、排序、包含/排除标签与and/or；fetchFilterData 加动态及三态能力协商后读 /title/tags。 |
 | 详情 | get_manga → detail → /title/{id}，标题和简介 it → en → 首个站方值，公开链接 /it/title/。这是本语言的显式回退；不改变旧源。 |
 | 目录、组与权限 | get_chapters → chapters，卷章双降序，每批200，核对总量、组织、作品与 translatedLanguage=it，保留卷号、小数章、分组与稳定阅读顺序。/gating/check 只采用匿名返回的逐章授权，不绕过锁定。 |

@@ -1,4 +1,5 @@
 {
+  "version": "0.1.1",
   "icon": "icon.png",
   "localizedNames": {
     "zh-Hans": "Comic Fury（全部语言）",
@@ -13,11 +14,11 @@
     "defaultLocale": "en",
     "messages": {
       "source.description": {
-        "zh-Hans": "汇集 Comic Fury 各语言专区的创作者作品，包括《Golden Shrike》。保留原文与作者附言，不限于英文目录。",
-        "zh-Hant": "匯集 Comic Fury 各語言專區的創作者作品，包括《Golden Shrike》。保留原文與作者附言，不限於英文目錄。",
-        "en": "Creator comics across Comic Fury’s language sections, including Golden Shrike. This catalogue is not limited to English and preserves original content and author notes.",
-        "ja": "Comic Fury の各言語区分を横断して『Golden Shrike』などの作品を収録。英語作品に限定せず、原文と作者のコメントをそのまま掲載します。",
-        "ko": "Comic Fury의 여러 언어 분류에서 Golden Shrike 등의 창작 만화를 모았습니다. 영어 작품에 한정하지 않으며 원문과 작가의 말을 그대로 제공합니다."
+        "zh-Hans": "各地独立作者在这家网漫社区经营自己的连载小站，从鹿群踏上旅途的奇幻故事，到不同语言和无对白的漫画。",
+        "zh-Hant": "各地獨立作者在這家網漫社群經營自己的連載小站，從鹿群踏上旅途的奇幻故事，到不同語言和無對白的漫畫。",
+        "en": "Independent creators run their own comic sites on Comic Fury. Explore the deer on a journey in Golden Shrike alongside comics in many languages and stories told without words.",
+        "ja": "個人作家がそれぞれの連載サイトを持つコミック・フューリー。鹿たちの旅を描く『Golden Shrike』から、多言語の作品やセリフのないマンガまで。",
+        "ko": "독립 창작자가 자신의 연재 사이트를 꾸리는 코믹 퓨리입니다. 사슴들의 여정을 그린 《Golden Shrike》와 여러 언어의 작품, 대사 없는 만화를 두루 만날 수 있습니다."
       },
       "listing.popular": {
         "zh-Hans": "热门",
@@ -358,11 +359,11 @@
         "ko": "Comic Fury (모든 언어)"
       },
       "description": {
-        "zh-Hans": "汇集 Comic Fury 各语言专区的创作者作品，包括《Golden Shrike》。保留原文与作者附言，不限于英文目录。",
-        "zh-Hant": "匯集 Comic Fury 各語言專區的創作者作品，包括《Golden Shrike》。保留原文與作者附言，不限於英文目錄。",
-        "en": "Creator comics across Comic Fury’s language sections, including Golden Shrike. This catalogue is not limited to English and preserves original content and author notes.",
-        "ja": "Comic Fury の各言語区分を横断して『Golden Shrike』などの作品を収録。英語作品に限定せず、原文と作者のコメントをそのまま掲載します。",
-        "ko": "Comic Fury의 여러 언어 분류에서 Golden Shrike 등의 창작 만화를 모았습니다. 영어 작품에 한정하지 않으며 원문과 작가의 말을 그대로 제공합니다."
+        "zh-Hans": "各地独立作者在这家网漫社区经营自己的连载小站，从鹿群踏上旅途的奇幻故事，到不同语言和无对白的漫画。",
+        "zh-Hant": "各地獨立作者在這家網漫社群經營自己的連載小站，從鹿群踏上旅途的奇幻故事，到不同語言和無對白的漫畫。",
+        "en": "Independent creators run their own comic sites on Comic Fury. Explore the deer on a journey in Golden Shrike alongside comics in many languages and stories told without words.",
+        "ja": "個人作家がそれぞれの連載サイトを持つコミック・フューリー。鹿たちの旅を描く『Golden Shrike』から、多言語の作品やセリフのないマンガまで。",
+        "ko": "독립 창작자가 자신의 연재 사이트를 꾸리는 코믹 퓨리입니다. 사슴들의 여정을 그린 《Golden Shrike》와 여러 언어의 작품, 대사 없는 만화를 두루 만날 수 있습니다."
       }
     }
   }

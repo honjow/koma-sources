@@ -116,10 +116,7 @@ fn listings(r: &[u8]) -> Result<Value> {
     )
 }
 fn filters(r: &[u8]) -> Result<Value> {
-    let mut v = json!({"filters":[{"id":"sort","type":"select","scope":"search","name":label(r,"filter.sort")?,"default":"site","options":[{"value":"site","label":label(r,"sort.site")?},{"value":"reverse","label":label(r,"sort.reverse")?},{"value":"title","label":label(r,"sort.title")?}]}]});
-    if koma_source_sdk::source_protocol::feature(r, b"source_filter_search_without_query_v1") {
-        v["useSearchForFilters"] = json!(true);
-    }
+    let v = json!({"useSearchForFilters":false,"filters":[{"id":"sort","type":"select","scope":"search","name":label(r,"filter.sort")?,"default":"site","options":[{"value":"site","label":label(r,"sort.site")?},{"value":"reverse","label":label(r,"sort.reverse")?},{"value":"title","label":label(r,"sort.title")?}]}]});
     Ok(v)
 }
 fn browse(v: &Value, search: bool) -> Result<Value> {

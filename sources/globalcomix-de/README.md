@@ -1,6 +1,8 @@
 # GlobalComix（德语 / Deutsch）
 
-GlobalComix 德语漫画分区，收录《Gottseibeiuns》等创作者发行作品。仅提供原站无需登录即可阅读的免费章节。
+德语目录里既有从家庭旧事翻出秘密的独立漫画，也有赛博朋克城市里的小人物故事，以及用画面讲故事的无字科幻。
+
+文案核对依据为对应语种的 [GlobalComix 目录](https://globalcomix.com/browse/de/comics) 和实际目录接口返回的作品页，取样 [样本 1](https://globalcomix.com/c/gottseibeiuns), [样本 2](https://globalcomix.com/c/rust-to-rust)。
 
 ID `com.globalcomix.de.koma`，语言`de`（Deutsch），版本0.1.0，API0.2，nsfw=true、contentRating=nsfw，最低Koma1.5.5。五语资料完整；零参source_info固定英文简介，与metadata/presentation同一基准文案投影。直接复用既有globalcomix_common.rs、globalcomix_comments.rs、globalcomix_ui.rs；本波仅更新共享模块的一行适用范围注释，解析、权限、设置和输出逻辑不变；既有es/it/pt源文件不修改。
 

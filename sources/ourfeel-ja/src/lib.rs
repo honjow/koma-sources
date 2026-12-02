@@ -5,16 +5,16 @@ use alloc::vec::Vec;
 use koma_source_sdk::source::{SourceCapabilities, SourceInfo};
 use serde_json::Value;
 
-#[path = "../../gigaviewer_browse.rs"]
-mod browse;
 #[path = "../../gigaviewer.rs"]
 mod giga;
+#[path = "../../gigaviewer_browse.rs"]
+mod giga_browse;
 #[path = "../../port_support.rs"]
 #[allow(dead_code)]
 mod port;
 #[path = "../../port_catalog.rs"]
 mod port_catalog;
-use browse::{Collection, Sort};
+use giga_browse::{Collection, Sort};
 use port::Result;
 
 #[global_allocator]
@@ -37,7 +37,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     language: "ja",
     version: env!("CARGO_PKG_VERSION"),
     api_version: "0.2",
-    description: "シュークリームが贈る女性向けマンガレーベル。『ふつうの女の子』などのオリジナル作品に加え、SNS作品や読切、出張掲載も楽しめます。毎月第1・第3木曜日更新、無料公開中の話を掲載。",
+    description: "シュークリームの女性マンガレーベル。蒼井まもる『ふつうの女の子』の青春の揺れや、人との関係と日々の暮らしを描くコミックエッセイがそろいます。",
     author: "Koma source contributors",
     content_rating: "safe",
 };
@@ -48,7 +48,7 @@ const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {
     pages: true,
     listings: true,
     manga_list: true,
-    filters: true,
+    filters: false,
     settings: true,
     home: false,
     credentials: false,
@@ -80,10 +80,31 @@ const COLLECTIONS: &[Collection] = &[
 const LISTINGS: &[&str] = &["popular", "latest"];
 fn listing(args: &Value) -> Result<Vec<Value>> {
     let (ids, sort) = match args["listingId"].as_str().unwrap_or("popular") {
-        "popular" => (browse::selected(args, COLLECTIONS)?, Sort::Likes),
-        "latest" => (browse::selected(args, COLLECTIONS)?, Sort::Published),
+        "popular" => (giga_browse::selected(args, COLLECTIONS)?, Sort::Likes),
+        "latest" => (giga_browse::selected(args, COLLECTIONS)?, Sort::Published),
         _ => return Err("invalid_request"),
     };
-    browse::collection(&VIEWER, ids, sort)
+    giga_browse::collection(&VIEWER, ids, sort)
 }
+mod browse {
+    use super::{giga_browse, port_catalog::Labels, Collection, Result, Value};
+    pub(crate) use giga_browse::{gigaviewer_exports, page, search, settings};
+
+    pub(crate) fn listings(labels: &Labels<'_>, ids: &[&str]) -> Result<Value> {
+        let mut result = giga_browse::listings(labels, ids)?;
+        if let Some(rows) = result["listings"].as_array_mut() {
+            for row in rows {
+                row["supportsFilters"] = Value::Bool(false);
+            }
+        }
+        Ok(result)
+    }
+
+    // GigaViewer collections are used by browse and empty-query search only.
+    // Keep accepting legacy requests without presenting a no-op keyword filter.
+    pub(crate) fn filters(_: &Labels<'_>, _: &[Collection]) -> Result<Value> {
+        Ok(serde_json::json!({"filters":[],"useSearchForFilters":false}))
+    }
+}
+
 browse::gigaviewer_exports!("ourfeel_ja");

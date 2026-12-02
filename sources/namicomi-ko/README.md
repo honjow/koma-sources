@@ -1,11 +1,15 @@
 # NamiComi（韩语）
 
-源 ID `com.namicomi.ko.koma`，语言 `ko`。NamiComi 韩语分区，收录《전 약혼자의 할아버지와 사랑에 빠져도 되나요?!》等创作者与发行方发布的韩语章节。仅提供原站匿名可读内容。
+韩语区既有本土创作者的全彩条漫，也能读到海外独立漫画的韩译版，顺着熟悉的阅读节奏，发现不同地方的画风。 [原站目录](https://namicomi.com/ko/discover/comics)
+
+源 ID `com.namicomi.ko.koma`，语言 `ko`。
+
+Koma 直接打开各栏目。`get_filters` 中的筛选项使用 `scope: "search"`，随关键词提交。
 
 | 行为 | 固定上游 → 宿主 → 本源消费位置 |
 | --- | --- |
 | 语言 | 固定上游 lang=ko，extLang 不触发特殊映射而保持 ko；SOURCE_INFO 与 typed Chapter.language 均为 ko。API availableTranslatedLanguages[]=ko / translatedLanguages[]=ko。 |
-| 列表、搜索和分页 | getPopularManga/getLatestUpdates/getSearchMangaList → get_manga_list/search → list。热门浏览量降序，最新及关键词默认发布时间降序，20项一页，args.page.cursor 保留offset，核对total与每页实际数量。浏览可读性默认all，非空搜索默认available，两个作用域独立。 |
+| 列表、搜索和分页 | getPopularManga/getLatestUpdates/getSearchMangaList → get_manga_list/search → list。热门浏览量降序，最新及关键词默认发布时间降序，20项一页，args.page.cursor 保留offset，核对total与每页实际数量。浏览保持可读性默认 all，关键词搜索默认 available。 |
 | 筛选 | Filters.kt → get_filters → filter_schema/apply_filters。可读性、分级、状态、排序、包含/排除标签与and/or；fetchFilterData 加动态及三态能力协商后读 /title/tags。 |
 | 详情 | get_manga → detail → /title/{id}，标题和简介 ko → en → 首个站方值，公开链接 /ko/title/。这是本语言的显式回退；不改变旧源。 |
 | 目录、组与权限 | get_chapters → chapters，卷章双降序，每批200，核对总量、组织、作品与 translatedLanguage=ko，保留卷号、小数章、分组与稳定阅读顺序。/gating/check 只采用匿名返回的逐章授权，不绕过锁定。 |
@@ -25,7 +29,7 @@
 
 ## 本语言分区实网对照
 
-2026-11-28 独立探测官网 /ko、热门/最新/关键词及免费可读条件。原站 hasAvailableChapters=true、availableTranslatedLanguages[]=ko 返回 23 部作品；代表作《전 약혼자의 할아버지와 사랑에 빠져도 되나요?!》，API 目录 3 章，样本公开话 44 页，初探前3张原图全部HTTP 200并成功解码。最终包内 source.wasm 的重新联网验证以 dist/wave-20/verification.json 为准。
+2026-11-28 独立探测官网 /ko、热门/最新/关键词及免费可读条件。原站 hasAvailableChapters=true、availableTranslatedLanguages[]=ko 返回 23 部作品；抽样作品的 API 目录 3 章，样本公开话 44 页，初探前3张原图全部HTTP 200并成功解码。最终包内 source.wasm 的重新联网验证以 dist/wave-20/verification.json 为准。
 
 本次只新增语言分身，不抽取或修改既有实现。按固定上游 build.gradle.kts 声明，lang 与 extLang 均为 ko，Mihon计算键精确为 `namicomi/ko/1`。完整继承意大利语源的显式请求校验、匿名gating、游标和章节分组；不移植账号登录、付费权限回退。
 
@@ -39,4 +43,4 @@
 
 本次重新读取 sources/namicomi-ja、namicomi-fr、namicomi-de 及宿主 tools/koma-source-dev/src/host.rs、sdk/src/source_protocol.rs、chapters.rs；只新增本语种副本，不修改既有实现。前缀 namicomi:ko: / namicomich:ko: / namicomipage:ko:，设置 thumbnailQuality_ko / dataSaver_ko / showLockedChapters_ko 均独立。API 使用 availableTranslatedLanguages[]=ko / translatedLanguages[]=ko，标题与简介 ko → en → 站方首个值，Chapter.language=Some(b"ko")。
 
-初探热门匿名样本《전 약혼자의 할아버지와 사랑에 빠져도 되나요?!》，作品 `73hLs8EN`，章节 `Z5MNxCT6`，共3章、样本44页；gating/check 对该章明确 true，前3张官方原图均HTTP200且完整解码。原始请求与响应在 dist/wave-20/evidence/preflight-receipts.json。正式验收必须使用最终 .koma 包内 source.wasm，实际执行 info、五语列表/筛选/设置/错误、热门/最新、筛选生效、关键词、详情、目录、pages 和 get_image_request，再下载解码前3页；最终结果见 dist/wave-20/verification.json。
+初探热门匿名样本，作品 `73hLs8EN`，章节 `Z5MNxCT6`，共3章、样本44页；gating/check 对该章明确 true，前3张官方原图均HTTP200且完整解码。原始请求与响应在 dist/wave-20/evidence/preflight-receipts.json。正式验收必须使用最终 .koma 包内 source.wasm，实际执行 info、五语列表/筛选/设置/错误、热门/最新、筛选生效、关键词、详情、目录、pages 和 get_image_request，再下载解码前3页；最终结果见 dist/wave-20/verification.json。

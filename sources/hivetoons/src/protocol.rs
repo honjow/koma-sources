@@ -152,46 +152,43 @@ fn browse(v: &Value, search: bool) -> Result<Value> {
     Ok(list_out(rows, next.then_some(p + 1)))
 }
 fn filters(r: &[u8]) -> Result<Value> {
-    search_filters(
-        r,
-        alloc::vec![
-            select(
-                r,
-                "order",
-                "filter.order",
-                &[
-                    ("popular", "filter.popular"),
-                    ("latest_chapters", "filter.latest")
-                ],
-                "popular"
-            )?,
-            select(
-                r,
-                "genres",
-                "filter.genre",
-                &[
-                    ("", "filter.any"),
-                    ("2", "filter.drama"),
-                    ("3", "filter.fantasy"),
-                    ("4", "filter.shounen"),
-                    ("5", "filter.action"),
-                    ("14", "filter.murim")
-                ],
-                ""
-            )?,
-            select(
-                r,
-                "seriesStatus",
-                "filter.status",
-                &[
-                    ("", "filter.any"),
-                    ("ONGOING", "filter.ongoing"),
-                    ("COMPLETED", "filter.completed")
-                ],
-                ""
-            )?
-        ],
-    )
+    search_filters(alloc::vec![
+        select(
+            r,
+            "order",
+            "filter.order",
+            &[
+                ("popular", "filter.popular"),
+                ("latest_chapters", "filter.latest")
+            ],
+            "popular"
+        )?,
+        select(
+            r,
+            "genres",
+            "filter.genre",
+            &[
+                ("", "filter.any"),
+                ("2", "filter.drama"),
+                ("3", "filter.fantasy"),
+                ("4", "filter.shounen"),
+                ("5", "filter.action"),
+                ("14", "filter.murim")
+            ],
+            ""
+        )?,
+        select(
+            r,
+            "seriesStatus",
+            "filter.status",
+            &[
+                ("", "filter.any"),
+                ("ONGOING", "filter.ongoing"),
+                ("COMPLETED", "filter.completed")
+            ],
+            ""
+        )?
+    ])
 }
 fn document(id: &str) -> Result<(String, Node, String)> {
     let s = slug(id)?;

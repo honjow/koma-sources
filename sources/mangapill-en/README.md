@@ -1,6 +1,10 @@
 # Mangapill
 
-英语漫画书库，收录《ONE PIECE》《Berserk》《Gachiakuta》等日漫、短篇、同人及其他英语作品。原站已停止韩漫支持；不自行补入已移除的类型。版本 0.1.0，最低 Koma 1.5.5；完整五语栏目、筛选与错误信息。图标见 [ASSET_SOURCES.md](ASSET_SOURCES.md)。
+版面清爽，方便追读日漫英译。连载新章与经典旧作都能翻到，还能发掘不少一话读完的短篇和同人漫画。
+
+文案核对依据为站点的公开页面，取样 [原站](https://mangapill.com/)、[厂牌或栏目说明](https://mangapill.com/search)。
+
+最低 Koma 版本为 1.5.5。关键词搜索保留题材、类型和连载状态筛选。图标见 [ASSET_SOURCES.md](ASSET_SOURCES.md)。
 
 ## 移植前对照与保留边界
 

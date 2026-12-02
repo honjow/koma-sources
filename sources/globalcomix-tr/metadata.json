@@ -18,11 +18,11 @@
     "defaultLocale": "en",
     "messages": {
       "source.description": {
-        "zh-Hans": "GlobalComix 土耳其语漫画分区，收录《Boşluk》等创作者发行作品。仅提供原站无需登录即可阅读的免费章节。",
-        "zh-Hant": "GlobalComix 土耳其語漫畫分區，收錄《Boşluk》等創作者發行作品。僅提供原站免登入即可閱讀的免費章節。",
-        "en": "GlobalComix’s Turkish catalogue includes creator releases such as Boşluk. Reading is limited to chapters available free without signing in.",
-        "ja": "『Boşluk』など、クリエイターが発表するトルコ語漫画を集めた GlobalComix のカタログ。ログイン不要の無料公開話を読めます。",
-        "ko": "《Boşluk》 등 창작자가 공개한 튀르키예어 만화를 모은 GlobalComix 카탈로그입니다. 로그인 없이 무료로 공개된 회차만 읽을 수 있습니다."
+        "zh-Hans": "土耳其语独立作者把异能写进打工和家庭日常，也让少年从梦中获得力量，让海盗在群岛间卷入魔法与火药的纷争。",
+        "zh-Hant": "土耳其語獨立作者把異能寫進工作和家庭日常，也讓少年從夢中獲得力量，讓海盜在群島間捲入魔法與火藥的紛爭。",
+        "en": "Turkish-language indie creators on GlobalComix bring superpowers into work and family life, give a teenager powers in his sleep and send pirates into a struggle over magic and gunpowder.",
+        "ja": "トルコ語のインディーズ漫画では、仕事や家庭に超能力が入り込み、少年は夢の中で力を手に入れ、海賊たちは魔法と火薬をめぐる争いに巻き込まれます。",
+        "ko": "튀르키예어 인디 작가들은 직장과 가정에 초능력을 들이고, 소년에게는 꿈속에서 힘을 주고, 해적들에게는 마법과 화약을 둘러싼 모험을 안겨 줍니다."
       },
       "listing.popular": {
         "zh-Hans": "热门漫画",
@@ -190,11 +190,11 @@
         "ko": "GlobalComix"
       },
       "description": {
-        "zh-Hans": "GlobalComix 土耳其语漫画分区，收录《Boşluk》等创作者发行作品。仅提供原站无需登录即可阅读的免费章节。",
-        "zh-Hant": "GlobalComix 土耳其語漫畫分區，收錄《Boşluk》等創作者發行作品。僅提供原站免登入即可閱讀的免費章節。",
-        "en": "GlobalComix’s Turkish catalogue includes creator releases such as Boşluk. Reading is limited to chapters available free without signing in.",
-        "ja": "『Boşluk』など、クリエイターが発表するトルコ語漫画を集めた GlobalComix のカタログ。ログイン不要の無料公開話を読めます。",
-        "ko": "《Boşluk》 등 창작자가 공개한 튀르키예어 만화를 모은 GlobalComix 카탈로그입니다. 로그인 없이 무료로 공개된 회차만 읽을 수 있습니다."
+        "zh-Hans": "土耳其语独立作者把异能写进打工和家庭日常，也让少年从梦中获得力量，让海盗在群岛间卷入魔法与火药的纷争。",
+        "zh-Hant": "土耳其語獨立作者把異能寫進工作和家庭日常，也讓少年從夢中獲得力量，讓海盜在群島間捲入魔法與火藥的紛爭。",
+        "en": "Turkish-language indie creators on GlobalComix bring superpowers into work and family life, give a teenager powers in his sleep and send pirates into a struggle over magic and gunpowder.",
+        "ja": "トルコ語のインディーズ漫画では、仕事や家庭に超能力が入り込み、少年は夢の中で力を手に入れ、海賊たちは魔法と火薬をめぐる争いに巻き込まれます。",
+        "ko": "튀르키예어 인디 작가들은 직장과 가정에 초능력을 들이고, 소년에게는 꿈속에서 힘을 주고, 해적들에게는 마법과 화약을 둘러싼 모험을 안겨 줍니다."
       },
       "author": {
         "zh-Hans": "Koma 书源贡献者",
@@ -207,5 +207,6 @@
   },
   "id": "com.globalcomix.tr.koma",
   "nsfw": true,
-  "contentRating": "nsfw"
+  "contentRating": "nsfw",
+  "version": "0.1.1"
 }

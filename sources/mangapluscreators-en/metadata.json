@@ -27,9 +27,32 @@
     "defaultLocale": "en",
     "messages": {
       "source.description": {
-        "zh-Hans": "集英社的漫画投稿平台，这里收录英文投稿，有独立短篇也有连载。平台每月评选作品，获奖者有机会在 MANGA Plus 刊载。",
-        "zh-Hant": "集英社的漫畫投稿平台，這裡收錄英文投稿，有獨立短篇也有連載。平台每月評選作品，得獎者有機會在 MANGA Plus 刊載。",
-        "en": "Shueisha's open submission platform features English-language one-shots and series from independent creators. Its Monthly Awards can lead to publication on MANGA Plus."
+        "zh-Hans": "这里汇集独立作者投给集英社平台的英文漫画，从一话讲完的短篇到原创连载，每月得奖作品还有机会登上集英社漫画平台。",
+        "zh-Hant": "這裡匯集獨立作者投給集英社平台的英文漫畫，從一話講完的短篇到原創連載，每月得獎作品還有機會登上集英社漫畫平台。",
+        "en": "Read English one-shots and original series submitted by independent creators to Shueisha’s platform. Monthly Awards winners can go on to appear on MANGA Plus.",
+        "ja": "独立作家が集英社の投稿サイトに寄せた英語漫画。読み切りからオリジナル連載まであり、月例賞の受賞作はMANGA Plusに掲載されることもあります。",
+        "ko": "독립 창작자가 슈에이샤 투고 플랫폼에 올린 영어 만화입니다. 한 화로 끝나는 단편부터 오리지널 연재까지 있으며, 월간 수상작은 MANGA Plus에 실릴 기회를 얻습니다."
+      }
+    }
+  },
+  "version": "0.1.11",
+  "localizedDescriptions": {
+    "zh-Hans": "这里汇集独立作者投给集英社平台的英文漫画，从一话讲完的短篇到原创连载，每月得奖作品还有机会登上集英社漫画平台。",
+    "zh-Hant": "這裡匯集獨立作者投給集英社平台的英文漫畫，從一話講完的短篇到原創連載，每月得獎作品還有機會登上集英社漫畫平台。",
+    "en": "Read English one-shots and original series submitted by independent creators to Shueisha’s platform. Monthly Awards winners can go on to appear on MANGA Plus.",
+    "ja": "独立作家が集英社の投稿サイトに寄せた英語漫画。読み切りからオリジナル連載まであり、月例賞の受賞作はMANGA Plusに掲載されることもあります。",
+    "ko": "독립 창작자가 슈에이샤 투고 플랫폼에 올린 영어 만화입니다. 한 화로 끝나는 단편부터 오리지널 연재까지 있으며, 월간 수상작은 MANGA Plus에 실릴 기회를 얻습니다."
+  },
+  "presentation": {
+    "version": 1,
+    "defaultLocale": "en",
+    "texts": {
+      "description": {
+        "zh-Hans": "这里汇集独立作者投给集英社平台的英文漫画，从一话讲完的短篇到原创连载，每月得奖作品还有机会登上集英社漫画平台。",
+        "zh-Hant": "這裡匯集獨立作者投給集英社平台的英文漫畫，從一話講完的短篇到原創連載，每月得獎作品還有機會登上集英社漫畫平台。",
+        "en": "Read English one-shots and original series submitted by independent creators to Shueisha’s platform. Monthly Awards winners can go on to appear on MANGA Plus.",
+        "ja": "独立作家が集英社の投稿サイトに寄せた英語漫画。読み切りからオリジナル連載まであり、月例賞の受賞作はMANGA Plusに掲載されることもあります。",
+        "ko": "독립 창작자가 슈에이샤 투고 플랫폼에 올린 영어 만화입니다. 한 화로 끝나는 단편부터 오리지널 연재까지 있으며, 월간 수상작은 MANGA Plus에 실릴 기회를 얻습니다."
       }
     }
   }

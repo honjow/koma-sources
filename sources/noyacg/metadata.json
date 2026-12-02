@@ -16,9 +16,32 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hant": "NoyAcg 是漫畫與同人誌社群，書目分全年齡、成人及綜合範圍。受保護內容需要在原站登入，是否可讀依網站與帳號狀態而定。",
-        "zh-Hans": "NoyAcg 是漫画与同人志社区，书目分全年龄、成人及综合范围。受保护内容需要在原站登录，是否可读依网站与账号状态而定。",
-        "en": "NoyAcg’s comics and doujinshi, with all-ages and adult selections. Protected content needs website login and account access."
+        "zh-Hans": "繁中漫画与同人志社区，既有独立创作者的本子，也有围绕动漫游戏角色衍生的作品。记得作者名字就能接着找同一位的其他本。",
+        "zh-Hant": "繁中漫畫與同人誌社群，既有獨立創作者的本子，也有圍繞動漫遊戲角色衍生的作品。記得作者名字就能接著找同一位的其他本。",
+        "en": "A Traditional Chinese comics and doujinshi community with independent books and fan works based on anime and games. Follow a creator’s name to find more of their work.",
+        "ja": "繁体字中国語の漫画・同人誌コミュニティ。個人作家の本やアニメ・ゲームの二次創作があり、気になった作者の別の本も探せます。",
+        "ko": "번체 중국어 만화·동인지 커뮤니티입니다. 독립 창작자의 책과 애니메이션·게임 팬 작품이 있으며, 마음에 드는 작가의 다른 책도 찾아볼 수 있습니다."
+      }
+    }
+  },
+  "version": "0.1.16",
+  "localizedDescriptions": {
+    "zh-Hans": "繁中漫画与同人志社区，既有独立创作者的本子，也有围绕动漫游戏角色衍生的作品。记得作者名字就能接着找同一位的其他本。",
+    "zh-Hant": "繁中漫畫與同人誌社群，既有獨立創作者的本子，也有圍繞動漫遊戲角色衍生的作品。記得作者名字就能接著找同一位的其他本。",
+    "en": "A Traditional Chinese comics and doujinshi community with independent books and fan works based on anime and games. Follow a creator’s name to find more of their work.",
+    "ja": "繁体字中国語の漫画・同人誌コミュニティ。個人作家の本やアニメ・ゲームの二次創作があり、気になった作者の別の本も探せます。",
+    "ko": "번체 중국어 만화·동인지 커뮤니티입니다. 독립 창작자의 책과 애니메이션·게임 팬 작품이 있으며, 마음에 드는 작가의 다른 책도 찾아볼 수 있습니다."
+  },
+  "presentation": {
+    "version": 1,
+    "defaultLocale": "zh-Hant",
+    "texts": {
+      "description": {
+        "zh-Hans": "繁中漫画与同人志社区，既有独立创作者的本子，也有围绕动漫游戏角色衍生的作品。记得作者名字就能接着找同一位的其他本。",
+        "zh-Hant": "繁中漫畫與同人誌社群，既有獨立創作者的本子，也有圍繞動漫遊戲角色衍生的作品。記得作者名字就能接著找同一位的其他本。",
+        "en": "A Traditional Chinese comics and doujinshi community with independent books and fan works based on anime and games. Follow a creator’s name to find more of their work.",
+        "ja": "繁体字中国語の漫画・同人誌コミュニティ。個人作家の本やアニメ・ゲームの二次創作があり、気になった作者の別の本も探せます。",
+        "ko": "번체 중국어 만화·동인지 커뮤니티입니다. 독립 창작자의 책과 애니메이션·게임 팬 작품이 있으며, 마음에 드는 작가의 다른 책도 찾아볼 수 있습니다."
       }
     }
   }

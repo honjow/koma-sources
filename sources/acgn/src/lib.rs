@@ -27,7 +27,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "繁中漫畫站，日漫、歐美漫畫與畫集都能找到。站上另有高清單行本區，題材細分至機戰、競技與美食。",
+    description: "動漫戲說為高清單行本留了專欄，也收錄畫集和四格。習慣繁中閱讀，可以一次翻完一整卷，也能挖到機戰或美食漫畫。",
     content_rating: "safe",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {
@@ -38,7 +38,7 @@ const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {
     listings: true,
     manga_list: true,
     home: false,
-    filters: true,
+    filters: false,
     settings: false,
     image_request: false,
     credentials: false,
@@ -220,41 +220,6 @@ fn catalog_page(path: &str, page: usize) -> Result<Value> {
     ))
 }
 
-fn filters(req: &[u8], args: &Value) -> Result<Value> {
-    let mut categories = vec![json!({"value":"","label":"全部"})];
-    if args["fetchFilterData"] == true {
-        for (path, name) in category_options()? {
-            categories.push(json!({"value":path,"label":name}));
-        }
-    }
-    let mut letters = vec![json!({"value":"","label":"全部"})];
-    for c in b'A'..=b'Z' {
-        let x = String::from(c as char);
-        letters.push(json!({"value":format!("pinyin-{}.htm",x.to_ascii_lowercase()),"label":x}))
-    }
-    letters.push(json!({"value":"pinyin-0-9.htm","label":"0-9"}));
-    let mut rows = Vec::new();
-    let modern = protocol::feature(req, b"source_filter_scope_header_v1")
-        && protocol::feature(req, b"source_filter_search_without_query_v1");
-    if modern {
-        rows.push(json!({"type":"header","name":"搜尋文字時忽略篩選；分類優先於字母"}))
-    }
-    let mut category = json!({"id":"category","name":"分類","type":"select","default":""});
-    if modern {
-        category["scope"] = json!("search");
-    }
-    if args["fetchFilterData"] == true {
-        category["options"] = json!(categories)
-    }
-    rows.push(category);
-    let mut letter =
-        json!({"id":"letter","name":"字母","type":"select","default":"","options":letters});
-    if modern {
-        letter["scope"] = json!("search");
-    }
-    rows.push(letter);
-    Ok(json!({"supportsFilterFetching":true,"useSearchForFilters":modern,"filters":rows}))
-}
 fn between<'a>(s: &'a str, start: &str, end: &str) -> Result<&'a str> {
     s.split_once(start)
         .and_then(|(_, x)| x.split_once(end))
@@ -618,7 +583,7 @@ fn run(op: &str, r: &[u8]) -> u32 {
         let networking = matches!(
             op,
             "get_listings" | "get_manga_list" | "search" | "get_manga" | "get_chapters" | "get_pages"
-        ) || (op == "get_filters" && v["fetchFilterData"] == true);
+        );
         if networking && !protocol::feature(r, b"source_request_limits_v1") {
             return Err("host_feature_required");
         }
@@ -629,7 +594,8 @@ fn run(op: &str, r: &[u8]) -> u32 {
                 _ => search(r, &v),
             },
             "search" => search(r, &v),
-            "get_filters" => filters(r, &v),
+            // Categories have direct listings. Keyword search uses a separate endpoint.
+            "get_filters" => Ok(json!({"useSearchForFilters":false,"filters":[]})),
             "get_manga" => detail(&v, r),
             "get_chapters" => chapters(&v),
             "get_pages" => pages(&v),

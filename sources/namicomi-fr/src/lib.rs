@@ -19,7 +19,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "fr",
     author: "Koma source contributors",
-    description: "NamiComi’s French catalogue includes creator and publisher releases such as Follement amoureuse... du grand-père de mon ex-fiancé !. Reading is limited to chapters available without signing in.",
+    description: "Explore indie comics on NamiComi in French. Get drawn into Western-style fantasy adventures or take a break between longer reads with a quick gag strip.",
     content_rating: "safe",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {
@@ -1052,7 +1052,7 @@ const SORT_OPTIONS: &[UiOption] = &[
 
 fn filter_schema(r: &[u8]) -> Result<usize, E> {
     if !filter_feature(r) {
-        let data = br#"{"filters":[]}"#;
+        let data = br#"{"filters":[],"useSearchForFilters":false}"#;
         payload_buf()[..data.len()].copy_from_slice(data);
         return Ok(data.len());
     }
@@ -1075,23 +1075,23 @@ fn filter_schema(r: &[u8]) -> Result<usize, E> {
     bytes(
         out,
         &mut n,
-        br#"{"supportsFilterFetching":true,"filters":["#,
+        br#"{"supportsFilterFetching":true,"useSearchForFilters":false,"filters":["#,
     )?;
+    // Keep the keyword availability setting separate from the legacy listing default.
     for (index, (prefix, key, label, options)) in [
-        (br#"{"id":"availableBrowse","scope":"browse","type":"select","default":"all","name":"#.as_slice(), "filter.available", "Readable chapters", AVAILABILITY_OPTIONS),
-        (br#"{"id":"availableSearch","scope":"search","type":"select","default":"available","name":"#, "filter.available", "Readable chapters", AVAILABILITY_OPTIONS),
-        (br#"{"id":"rating","type":"multiselect","name":"#, "filter.rating", "Content rating", &[
+        (br#"{"id":"availableSearch","scope":"search","type":"select","default":"available","name":"#.as_slice(), "filter.available", "Readable chapters", AVAILABILITY_OPTIONS),
+        (br#"{"id":"rating","scope":"search","type":"multiselect","name":"#, "filter.rating", "Content rating", &[
             (b"safe", "filter.rating.safe", "Safe"),
             (b"restricted", "filter.rating.restricted", "Restricted"),
             (b"mature", "filter.rating.mature", "Mature"),
         ]),
-        (br#"{"id":"status","type":"multiselect","name":"#, "filter.status", "Publication status", &[
+        (br#"{"id":"status","scope":"search","type":"multiselect","name":"#, "filter.status", "Publication status", &[
             (b"ongoing", "filter.status.ongoing", "Ongoing"),
             (b"completed", "filter.status.completed", "Completed"),
             (b"hiatus", "filter.status.hiatus", "On hiatus"),
             (b"cancelled", "filter.status.cancelled", "Cancelled"),
         ]),
-        (br#"{"id":"sort","type":"select","name":"#, "filter.sort", "Sort", SORT_OPTIONS),
+        (br#"{"id":"sort","scope":"search","type":"select","name":"#, "filter.sort", "Sort", SORT_OPTIONS),
     ].iter().enumerate() {
         if index != 0 {
             bytes(out, &mut n, b",")?;
@@ -1105,12 +1105,12 @@ fn filter_schema(r: &[u8]) -> Result<usize, E> {
     if dynamic_features {
         for (prefix, key, label) in [
             (
-                br#",{"id":"includedMode","type":"select","default":"and","name":"#.as_slice(),
+                br#",{"id":"includedMode","scope":"search","type":"select","default":"and","name":"#.as_slice(),
                 "filter.included_mode",
                 "Match included tags",
             ),
             (
-                br#",{"id":"excludedMode","type":"select","default":"or","name":"#,
+                br#",{"id":"excludedMode","scope":"search","type":"select","default":"or","name":"#,
                 "filter.excluded_mode",
                 "Match excluded tags",
             ),
@@ -1134,7 +1134,11 @@ fn filter_schema(r: &[u8]) -> Result<usize, E> {
         ] {
             bytes(out, &mut n, br#",{"id":"#)?;
             q(out, &mut n, id)?;
-            bytes(out, &mut n, br#","type":"tristate","name":"#)?;
+            bytes(
+                out,
+                &mut n,
+                br#","scope":"search","type":"tristate","name":"#,
+            )?;
             ui.write(out, &mut n, key, fallback)?;
             if let Some(tags) = tags {
                 write_tag_options(out, &mut n, tags, group)?;
@@ -1886,10 +1890,14 @@ fn listings(request: &[u8]) -> Result<usize, &'static str> {
     bytes(
         out,
         &mut n,
-        br#","supportsPaging":true},{"id":"latest","name":"#,
+        br#","supportsPaging":true,"supportsFilters":false},{"id":"latest","name":"#,
     )?;
     ui.write(out, &mut n, "listing.latest", "Latest")?;
-    bytes(out, &mut n, br#","supportsPaging":true}]}"#)?;
+    bytes(
+        out,
+        &mut n,
+        br#","supportsPaging":true,"supportsFilters":false}]}"#,
+    )?;
     Ok(n)
 }
 

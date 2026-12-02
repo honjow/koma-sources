@@ -1,6 +1,10 @@
 # webアクション
 
-双叶社官方漫画站，刊载 webアクション 与《漫画アクション》的连载、短篇及限时免费活动。 版本 0.1.0，最低 Koma 1.5.5。栏目、分类、设置和错误信息提供完整五语本地化。匿名阅读范围遵循原站，付费和下架话仍受限制。图标见 [ASSET_SOURCES.md](ASSET_SOURCES.md)。
+双叶社官方网漫站，《漫画行动》的作品与网站原创同台，从《地下城里的人们》的迷宫幕后，到新人漫画家的读切。 [原站资料](https://www.futabasha.co.jp/media-mix-info)
+
+最低 Koma 版本为 1.5.5。图标来源见 [ASSET_SOURCES.md](ASSET_SOURCES.md)。
+
+Koma 各栏目直接打开已有目录。官网合集分组只适用于列表和空词请求，`get_filters` 返回空筛选。源继续识别带 `filters.collection` 的旧请求。
 
 ## 移植前对照与行为边界
 
@@ -9,7 +13,7 @@
 | 行为 | 上游／原站 | Koma 调用与消费 |
 | --- | --- | --- |
 | 热门、最新 | seriesListIds 的 SerialGroup；按 likeCount 或 latestEpisode.publishedAt 排序，未提供点赞时保留站内顺序。 | get_manga_list → listing → gigaviewer_browse::collection；按作品 ID 去重。热门表示合集点赞排序，不冒充官网独立首页或独立排行榜。 |
-| 分类、短篇 | getFilterOptions 的 SerialGroup／Genre 节点，本次逐项访问实测。 | get_filters → filters；listing 和空关键词 search 消费 filters.collection。合集每 80 条返回游标，以 args.page.cursor 续页并核对前项身份。 |
+| 分类、短篇 | getFilterOptions 的 SerialGroup／Genre 节点，本次逐项访问实测。 | 旧的 listing 和空关键词 search 请求仍消费 filters.collection。合集每 80 条返回游标，以 args.page.cursor 续页并核对前项身份。 |
 | 关键词搜索 | POST /graphql，searchSeries(keyword)。非空词忽略合集筛选，与上游保持一致。 | search → gigaviewer_browse::search；非空词一批返回，无继续游标；空词查所选合集。 |
 | 作品详情 | series(databaseId) 的标题、作者、简介、封面及首话／首卷链接。 | get_manga → gigaviewer::Site::detail；保留系列身份，格式标签 Manga。 |
 | 完整章节 | readableProducts 的话／卷总数，GET /api/viewer/pagination_readable_products，以原站倒序 offset 续页。 | typed get_chapters → Site::chapters；话、卷分组，校验锚点和总数，不把残缺目录当成功。锁定／下架保留 locked:true、🔒 标识；隐藏开关各自默认关闭。 |

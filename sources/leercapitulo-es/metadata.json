@@ -10,11 +10,11 @@
     "ko": "LeerCapitulo"
   },
   "localizedDescriptions": {
-    "zh-Hans": "西班牙语漫画站，收录《ONE PIECE》《Nano máquina》等日漫、韩漫和国漫，并按题材与主题分类。",
-    "zh-Hant": "西班牙語漫畫站，收錄《ONE PIECE》《Nano máquina》等日漫、韓漫和國漫，並依題材與主題分類。",
-    "en": "Spanish manga, manhwa and manhua, including One Piece and Nano máquina, with genre and theme catalogues.",
-    "ja": "『ONE PIECE』『Nano máquina』などの日本・韓国・中国の漫画を、ジャンルやテーマごとに探せるスペイン語サイト。",
-    "ko": "One Piece와 Nano máquina 등 일본·한국·중국 만화를 장르와 테마로 분류한 스페인어 사이트입니다."
+    "zh-Hans": "西语书库汇集长篇日漫、韩漫末世冒险与国漫修炼连载，想换换画风和题材，在同一个书架就能接着读。",
+    "zh-Hant": "西語書庫匯集長篇日漫、韓漫末世冒險與中國漫畫的修煉連載，想換換畫風和題材，在同一個書架就能接著讀。",
+    "en": "Switch styles and genres on one Spanish-language bookshelf, from long-running Japanese manga to Korean post-apocalyptic adventures and Chinese cultivation serials.",
+    "ja": "スペイン語の本棚で、日本の長編漫画、韓国の終末冒険もの、中国の修行と成長を描く連載を、気分に合わせて読み分けられます。",
+    "ko": "스페인어 책장 한곳에서 일본 장편 만화, 한국의 포스트 아포칼립스 모험, 중국의 수련 연재물을 그림체와 취향에 따라 골라 읽을 수 있습니다."
   },
   "requestLimits": [
     {
@@ -80,11 +80,11 @@
         "ko": "LeerCapitulo"
       },
       "source.description": {
-        "zh-Hans": "西班牙语漫画站，收录《ONE PIECE》《Nano máquina》等日漫、韩漫和国漫，并按题材与主题分类。",
-        "zh-Hant": "西班牙語漫畫站，收錄《ONE PIECE》《Nano máquina》等日漫、韓漫和國漫，並依題材與主題分類。",
-        "en": "Spanish manga, manhwa and manhua, including One Piece and Nano máquina, with genre and theme catalogues.",
-        "ja": "『ONE PIECE』『Nano máquina』などの日本・韓国・中国の漫画を、ジャンルやテーマごとに探せるスペイン語サイト。",
-        "ko": "One Piece와 Nano máquina 등 일본·한국·중국 만화를 장르와 테마로 분류한 스페인어 사이트입니다."
+        "zh-Hans": "西语书库汇集长篇日漫、韩漫末世冒险与国漫修炼连载，想换换画风和题材，在同一个书架就能接着读。",
+        "zh-Hant": "西語書庫匯集長篇日漫、韓漫末世冒險與中國漫畫的修煉連載，想換換畫風和題材，在同一個書架就能接著讀。",
+        "en": "Switch styles and genres on one Spanish-language bookshelf, from long-running Japanese manga to Korean post-apocalyptic adventures and Chinese cultivation serials.",
+        "ja": "スペイン語の本棚で、日本の長編漫画、韓国の終末冒険もの、中国の修行と成長を描く連載を、気分に合わせて読み分けられます。",
+        "ko": "스페인어 책장 한곳에서 일본 장편 만화, 한국의 포스트 아포칼립스 모험, 중국의 수련 연재물을 그림체와 취향에 따라 골라 읽을 수 있습니다."
       },
       "listing.popular": {
         "zh-Hans": "热门",
@@ -1047,5 +1047,17 @@
       }
     }
   },
-  "chapterOrder": "newest_first"
+  "chapterOrder": "newest_first",
+  "presentation": {
+    "texts": {
+      "description": {
+        "zh-Hans": "西语书库汇集长篇日漫、韩漫末世冒险与国漫修炼连载，想换换画风和题材，在同一个书架就能接着读。",
+        "zh-Hant": "西語書庫匯集長篇日漫、韓漫末世冒險與中國漫畫的修煉連載，想換換畫風和題材，在同一個書架就能接著讀。",
+        "en": "Switch styles and genres on one Spanish-language bookshelf, from long-running Japanese manga to Korean post-apocalyptic adventures and Chinese cultivation serials.",
+        "ja": "スペイン語の本棚で、日本の長編漫画、韓国の終末冒険もの、中国の修行と成長を描く連載を、気分に合わせて読み分けられます。",
+        "ko": "스페인어 책장 한곳에서 일본 장편 만화, 한국의 포스트 아포칼립스 모험, 중국의 수련 연재물을 그림체와 취향에 따라 골라 읽을 수 있습니다."
+      }
+    }
+  },
+  "version": "0.1.1"
 }

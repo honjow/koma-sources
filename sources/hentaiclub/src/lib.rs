@@ -26,7 +26,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "紳士俱樂部的漫畫圖集，按題材標籤整理，並分為 R-15 與 R-18 分類；每部圖集整冊閱讀。",
+    description: "紳士會所收錄遊戲和動漫角色的真人角色扮演寫真，同一角色常有不同服裝版本。每組按整冊編排，可以順著拍攝主題翻看。",
     content_rating: "unknown",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {
@@ -37,7 +37,7 @@ const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {
     listings: true,
     manga_list: true,
     home: false,
-    filters: true,
+    filters: false,
     settings: false,
     image_request: true,
     credentials: false,
@@ -166,7 +166,8 @@ fn work(input: &Value, key: &str, prefix: &str) -> R<String> {
 }
 fn rate(r: &[u8]) -> R<()> {
     if protocol::feature(r, b"source_rate_limit_hentaiclub_v1")
-        || protocol::feature(r, b"source_request_limits_v1") {
+        || protocol::feature(r, b"source_request_limits_v1")
+    {
         Ok(())
     } else {
         Err("unsupported")
@@ -209,8 +210,19 @@ fn list(r: &[u8], input: &Value, search: bool) -> R<Value> {
     if Url::parse(query).is_ok_and(|u| matches!(u.scheme(), "https" | "http")) {
         return Err("not_implemented");
     }
-    let tag = input_filter(input, "tag")?;
-    let sort = input_filter(input, "sort")?;
+    let rating_listing = match (search, input["args"]["listingId"].as_str()) {
+        (false, Some(rating @ ("r15" | "r18"))) => Some(rating),
+        _ => None,
+    };
+    let tag = if rating_listing.is_some() {
+        ""
+    } else {
+        input_filter(input, "tag")?
+    };
+    let sort = match rating_listing {
+        Some(rating) => rating,
+        None => input_filter(input, "sort")?,
+    };
     if !["", "r15", "r18"].contains(&sort) {
         return Err("invalid_request");
     }
@@ -233,7 +245,12 @@ fn list(r: &[u8], input: &Value, search: bool) -> R<Value> {
         };
         Url::parse(&raw).map_err(|_| "invalid_request")?
     } else if !sort.is_empty() {
-        Url::parse(&format!("{}/sort/{}.html", BASE, sort)).map_err(|_| "invalid_request")?
+        let route = if rating_listing.is_some() && page > 1 {
+            format!("{BASE}/sort/{sort}-{page}.html")
+        } else {
+            format!("{BASE}/sort/{sort}.html")
+        };
+        Url::parse(&route).map_err(|_| "invalid_request")?
     } else {
         Url::parse(&if page == 1 {
             format!("{}/", BASE)
@@ -274,7 +291,14 @@ fn list(r: &[u8], input: &Value, search: bool) -> R<Value> {
         }
         items.push(card)
     }
-    let more = nodes.len() >= 24;
+    // For a rating listing, follow the site's numbered link and stop on the last page.
+    let more = if let Some(rating) = rating_listing {
+        let next = page + 1;
+        d.one(&format!("a[href='/sort/{rating}-{next}.html']"))
+            .is_some()
+    } else {
+        nodes.len() >= 24
+    };
     Ok(
         json!({"items":items,"page":{"hasMore":more,"nextCursor":if more{Some((page+1).to_string())}else{None}}}),
     )
@@ -309,7 +333,11 @@ fn detail(r: &[u8], input: &Value) -> R<Value> {
     if let Some(first) = content.one("div.post-item[data-src]") {
         let raw = first.attr("data-src")?.ok_or("parse_error")?;
         if !raw.is_empty() {
-            manga["cover"] = cover(&raw, &u, protocol::feature(r, b"source_public_cover_user_agent_v1"))?
+            manga["cover"] = cover(
+                &raw,
+                &u,
+                protocol::feature(r, b"source_public_cover_user_agent_v1"),
+            )?
         }
     }
     let tags = content
@@ -422,17 +450,15 @@ fn dispatch(op: &str, r: &[u8]) -> R<Value> {
     let _ = protocol::text(args, b"mangaUrl", &mut owner)?;
     let v: Value = serde_json::from_slice(r).map_err(|_| "invalid_request")?;
     match op {
-        "get_listings" => {
-            Ok(json!({"listings":[{"id":"popular","name":"热门","supportsPaging":true}]}))
-        }
-        "get_filters" => Ok(
-            json!({"filters":[{"id":"sort","name":"分类","type":"select","default":"","options":[{"value":"","label":"全部"},{"value":"r15","label":"R-15"},{"value":"r18","label":"R-18"}]},{"id":"tag","name":"标签 (输入标签名)","type":"text","default":""}]}),
+        "get_listings" => Ok(
+            json!({"listings":[{"id":"popular","name":"热门","supportsPaging":true,"supportsFilters":false},{"id":"r15","name":"R-15","supportsPaging":true,"supportsFilters":false},{"id":"r18","name":"R-18","supportsPaging":true,"supportsFilters":false}]}),
         ),
+        "get_filters" => Ok(json!({"useSearchForFilters":false,"filters":[]})),
         "search" => list(r, &v, true),
         "get_manga_list" => {
             if v["args"]["listingId"]
                 .as_str()
-                .is_some_and(|s| s != "popular")
+                .is_some_and(|s| !matches!(s, "popular" | "r15" | "r18"))
             {
                 return Err("not_implemented");
             }

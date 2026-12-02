@@ -1,6 +1,8 @@
 # マンガMeets（日语）
 
-集英社少女与女性漫画投稿平台，代表作《恋の1コマ (恋コマ)》。默认取真实周浏览榜，可按浏览量、喜欢数、编辑关注或题材发现公开漫画；排除セクシー分类、成人标签/明确成人词与locked作品。
+集英社让少女与女性漫画新人遇见编辑的投稿站。读者能发现编辑关注的作品，也能从一页恋爱短篇认识新作者。
+
+文案核对依据为站点的公开页面，取样 [原站](https://manga-meets.jp/)。
 
 ## 移植前的源码对照
 
@@ -22,7 +24,7 @@
 
 SOURCE_INFO → runtime.rs SDK ABI → protocol.rs站点实现；port_support.rs为独立工具副本，没有改动既有源或共享模块。仅读取HTTP状态和bodyText，不依赖响应headers。设置只来自请求settings，没有宿主设置导入。
 
-所有筛选在search消费；协商source_filter_search_without_query_v1，支持时useSearchForFilters=true，组scope=search；listings均supportsFilters=false，榜单忽略默认搜索筛选。args.page.cursor按原站页码读取，不把首页伪装为独立get_home。空筛选窗口保留真实nextCursor，不谎称已到末页。
+有关键词的 search 消费筛选。`get_filters` 返回 `useSearchForFilters: false`，筛选项为 `scope: search`，榜单为 `supportsFilters: false`。args.page.cursor按原站页码读取，不把首页伪装为独立get_home。空筛选窗口保留真实nextCursor，不谎称已到末页。
 
 get_pages只请求当前章节的目录/元数据及原站一次返回的完整页表，不逐页扫描HTML；get_image_request只处理指定图像，不预抓后续图片。正文均为公开非加扰JPEG/PNG/WebP，不需要wasm_image_v1处理器。图片保留原公开Referer/格式Accept，禁止外部URL、凭据、任意端口或AVIF。没有账号、购买、点赞等写操作；POST如无不声明。
 

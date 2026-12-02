@@ -27,9 +27,32 @@
     "defaultLocale": "zh-Hans",
     "messages": {
       "source.description": {
-        "zh-Hans": "成人漫画站HANMAN18，收录分话连载的作品，也有真人漫画。",
-        "zh-Hant": "成人漫畫站HANMAN18，收錄分話連載的作品，也有真人漫畫。",
-        "en": "Adult serial comics from HANMAN18, including illustrated and photographic comics."
+        "zh-Hans": "成人向中文书库以彩色韩漫条漫为主，都市关系剧和现代奇幻多为分话长篇，此外也有用真人照片讲故事的漫画。",
+        "zh-Hant": "成人向中文書庫以彩色韓漫條漫為主，都市關係劇和現代奇幻多為分話長篇，此外也有用真人照片說故事的漫畫。",
+        "en": "This adult Chinese-language library centers on full-color Korean webtoons, including long-running urban relationship dramas and modern fantasy. It also carries comics told through photographs.",
+        "ja": "成人向けの中国語サイト。カラーの韓国縦読み漫画を中心に、都会の人間ドラマや現代ファンタジーの長編、実写写真で物語を描く漫画もそろいます。",
+        "ko": "성인용 중국어 만화 사이트로, 컬러 한국 웹툰이 중심입니다. 도시의 관계 드라마와 현대 판타지 장편을 비롯해 실사 사진으로 이야기를 풀어낸 만화도 있습니다."
+      }
+    }
+  },
+  "version": "0.1.10",
+  "localizedDescriptions": {
+    "zh-Hans": "成人向中文书库以彩色韩漫条漫为主，都市关系剧和现代奇幻多为分话长篇，此外也有用真人照片讲故事的漫画。",
+    "zh-Hant": "成人向中文書庫以彩色韓漫條漫為主，都市關係劇和現代奇幻多為分話長篇，此外也有用真人照片說故事的漫畫。",
+    "en": "This adult Chinese-language library centers on full-color Korean webtoons, including long-running urban relationship dramas and modern fantasy. It also carries comics told through photographs.",
+    "ja": "成人向けの中国語サイト。カラーの韓国縦読み漫画を中心に、都会の人間ドラマや現代ファンタジーの長編、実写写真で物語を描く漫画もそろいます。",
+    "ko": "성인용 중국어 만화 사이트로, 컬러 한국 웹툰이 중심입니다. 도시의 관계 드라마와 현대 판타지 장편을 비롯해 실사 사진으로 이야기를 풀어낸 만화도 있습니다."
+  },
+  "presentation": {
+    "version": 1,
+    "defaultLocale": "zh-Hans",
+    "texts": {
+      "description": {
+        "zh-Hans": "成人向中文书库以彩色韩漫条漫为主，都市关系剧和现代奇幻多为分话长篇，此外也有用真人照片讲故事的漫画。",
+        "zh-Hant": "成人向中文書庫以彩色韓漫條漫為主，都市關係劇和現代奇幻多為分話長篇，此外也有用真人照片說故事的漫畫。",
+        "en": "This adult Chinese-language library centers on full-color Korean webtoons, including long-running urban relationship dramas and modern fantasy. It also carries comics told through photographs.",
+        "ja": "成人向けの中国語サイト。カラーの韓国縦読み漫画を中心に、都会の人間ドラマや現代ファンタジーの長編、実写写真で物語を描く漫画もそろいます。",
+        "ko": "성인용 중국어 만화 사이트로, 컬러 한국 웹툰이 중심입니다. 도시의 관계 드라마와 현대 판타지 장편을 비롯해 실사 사진으로 이야기를 풀어낸 만화도 있습니다."
       }
     }
   }

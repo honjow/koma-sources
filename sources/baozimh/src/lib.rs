@@ -116,7 +116,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh-Hant",
     author: "Koma",
-    description: "包子漫畫的繁中書庫裡能找到《大奉打更人》《一人之下》《開局一座山》等中國長篇漫畫，也收錄日韓漫畫。",
+    description: "包子漫畫的繁中書庫以數百話的中國長篇漫畫見長，也能追按季連載的韓漫條漫，或換一本日漫單行本慢慢看。",
     content_rating: "unknown",
 };
 
@@ -128,7 +128,7 @@ const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {
     listings: true,
     manga_list: true,
     home: true,
-    filters: true,
+    filters: false,
     settings: true,
     image_request: true,
     credentials: false,
@@ -1232,33 +1232,18 @@ fn run_get_pages(req: &[u8]) -> u32 {
     app_pages::run(req, chapter_id, slug, slot)
 }
 
-fn run_get_listings(req: &[u8]) -> u32 {
-    // Web latest ignores filters. App mirrors intentionally reuse popular,
-    // including its filters; expose only controls the selected branch consumes.
-    let chosen = mirror::selected(req);
-    let listings = if chosen.site == chosen.origin {
-        r#"{"listings":[{"id":"popular","name":"熱門","kind":"popular"},{"id":"latest","name":"最近更新","kind":"latest","supportsFilters":false}]}"#
-    } else {
-        r#"{"listings":[{"id":"popular","name":"熱門","kind":"popular"},{"id":"latest","name":"最近更新","kind":"latest"}]}"#
-    }.as_bytes();
+fn run_get_listings(_req: &[u8]) -> u32 {
+    let listings = r#"{"listings":[{"id":"popular","name":"熱門","kind":"popular","supportsFilters":false},{"id":"latest","name":"最近更新","kind":"latest","supportsFilters":false}]}"#.as_bytes();
     payload_buf()[..listings.len()].copy_from_slice(listings);
     write_success_payload("get_listings", listings.len())
 }
 
 fn run_get_filters(_req: &[u8]) -> u32 {
-    // Return filter definitions for baozimh classify page
-    // Filters: region, state, type (genre)
-    // Using &str (not byte string) because labels contain non-ASCII (Chinese)
-    const FILTERS_JSON: &str = "{\"filters\":[{\"id\":\"region\",\"name\":\"地區\",\"kind\":\"select\",\"options\":[{\"value\":\"all\",\"label\":\"全部\"},{\"value\":\"cn\",\"label\":\"國漫\"},{\"value\":\"jp\",\"label\":\"日本\"},{\"value\":\"kr\",\"label\":\"韓國\"},{\"value\":\"en\",\"label\":\"歐美\"}],\"default\":\"all\"},{\"id\":\"state\",\"name\":\"進度\",\"kind\":\"select\",\"options\":[{\"value\":\"all\",\"label\":\"全部\"},{\"value\":\"serial\",\"label\":\"連載中\"},{\"value\":\"pub\",\"label\":\"已完結\"}],\"default\":\"all\"},{\"id\":\"type\",\"name\":\"標籤\",\"kind\":\"select\",\"options\":[{\"value\":\"all\",\"label\":\"全部\"},{\"value\":\"lianai\",\"label\":\"戀愛\"},{\"value\":\"chunai\",\"label\":\"純愛\"},{\"value\":\"gufeng\",\"label\":\"古風\"},{\"value\":\"yineng\",\"label\":\"異能\"},{\"value\":\"xuanyi\",\"label\":\"懸疑\"},{\"value\":\"juqing\",\"label\":\"劇情\"},{\"value\":\"kehuan\",\"label\":\"科幻\"},{\"value\":\"qihuan\",\"label\":\"奇幻\"},{\"value\":\"xuanhuan\",\"label\":\"玄幻\"},{\"value\":\"chuanyue\",\"label\":\"穿越\"},{\"value\":\"mouxian\",\"label\":\"冒險\"},{\"value\":\"tuili\",\"label\":\"推理\"},{\"value\":\"wuxia\",\"label\":\"武俠\"},{\"value\":\"gedou\",\"label\":\"格鬥\"},{\"value\":\"zhanzheng\",\"label\":\"戰爭\"},{\"value\":\"rexie\",\"label\":\"熱血\"},{\"value\":\"gaoxiao\",\"label\":\"搞笑\"},{\"value\":\"danuzhu\",\"label\":\"大女主\"},{\"value\":\"dushi\",\"label\":\"都市\"},{\"value\":\"zongcai\",\"label\":\"總裁\"},{\"value\":\"hougong\",\"label\":\"後宮\"},{\"value\":\"richang\",\"label\":\"日常\"},{\"value\":\"hanman\",\"label\":\"韓漫\"},{\"value\":\"shaonian\",\"label\":\"少年\"},{\"value\":\"qita\",\"label\":\"其它\"}],\"default\":\"all\"},{\"id\":\"filter\",\"name\":\"標題開頭\",\"kind\":\"select\",\"options\":[{\"value\":\"*\",\"label\":\"全部\"},{\"value\":\"ABCD\",\"label\":\"ABCD\"},{\"value\":\"EFGH\",\"label\":\"EFGH\"},{\"value\":\"IJKL\",\"label\":\"IJKL\"},{\"value\":\"MNOP\",\"label\":\"MNOP\"},{\"value\":\"QRST\",\"label\":\"QRST\"},{\"value\":\"UVW\",\"label\":\"UVW\"},{\"value\":\"XYZ\",\"label\":\"XYZ\"},{\"value\":\"0-9\",\"label\":\"0-9\"}],\"default\":\"*\"}]}";
-    let filters_bytes = FILTERS_JSON.as_bytes();
-
-    let payload = payload_buf();
-    let flen = filters_bytes.len();
-    if flen > payload.len() {
-        return write_error("get_filters", "internal_error", "payload overflow");
-    }
-    payload[..flen].copy_from_slice(filters_bytes);
-    write_success_payload("get_filters", flen)
+    // Keyword search uses /search and does not accept /classify parameters.
+    response_buffer().write_success(
+        "get_filters",
+        br#"{"useSearchForFilters":false,"filters":[]}"#,
+    )
 }
 
 fn run_get_manga_list(req: &[u8]) -> u32 {

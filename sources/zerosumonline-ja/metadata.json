@@ -2,7 +2,7 @@
   "id": "com.zerosumonline.ja.koma",
   "sourceId": "com.zerosumonline.ja.koma",
   "name": "ゼロサムオンライン",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "language": "ja",
   "homepage": "https://zerosumonline.com",
   "nsfw": false,
@@ -27,11 +27,11 @@
         "ko": "ゼロサムオンライン"
       },
       "description": {
-        "zh-Hans": "一迅社的ゼロサムオンライン收录《馬鹿な女は愛せない、と離縁されましたので……！》《悪役のご令息のどうにかしたい日常》等女性向奇幻与恋爱漫画，提供官网当前免费公开的连载篇章。",
-        "zh-Hant": "一迅社的ゼロサムオンライン收錄《馬鹿な女は愛せない、と離縁されましたので……！》《悪役のご令息のどうにかしたい日常》等女性向奇幻與戀愛漫畫，提供官網目前免費公開的連載篇章。",
-        "en": "Ichijinsha’s Zero-Sum Online features fantasy and romance manga such as 馬鹿な女は愛せない、と離縁されましたので……！ and 悪役のご令息のどうにかしたい日常. This source reads the serial episodes currently offered free on the official site.",
-        "ja": "一迅社のゼロサムオンラインは、『馬鹿な女は愛せない、と離縁されましたので……！』『悪役のご令息のどうにかしたい日常』など、ファンタジーや恋愛を中心に漫画を連載。公式サイトで無料公開中の話を読めます。",
-        "ko": "이치진샤의 제로섬 온라인은 『馬鹿な女は愛せない、と離縁されましたので……！』, 『悪役のご令息のどうにかしたい日常』 등 판타지와 로맨스 만화를 연재합니다. 공식 사이트에서 현재 무료로 공개한 회차를 읽을 수 있습니다."
+        "zh-Hans": "一迅社的女性向漫画站，书迷千金在《书虫公主》里误解王子的心意，转生贵族则忙着改写反派剧本里的命运。",
+        "zh-Hant": "一迅社的女性向漫畫站，書迷千金在《書蟲公主》裡誤解王子的心意，轉生貴族則忙著改寫反派劇本裡的命運。",
+        "en": "Ichijinsha’s women’s manga catalogue pairs the misunderstandings of Bibliophile Princess with reincarnation fantasies about nobles rewriting their villainous fates.",
+        "ja": "一迅社の女性向けマンガサイト。『虫かぶり姫』の本好き令嬢と王子のすれ違いや、悪役の運命を変えようとする転生ファンタジーが楽しめます。",
+        "ko": "이치진샤의 여성향 만화 사이트입니다. 《책벌레 공주》의 엇갈린 마음부터 악역으로 환생한 귀족이 운명을 바꾸려는 판타지까지 만날 수 있습니다."
       }
     }
   },
@@ -271,11 +271,11 @@
         "ko": "ゼロサムオンライン"
       },
       "source.description": {
-        "zh-Hans": "一迅社的ゼロサムオンライン收录《馬鹿な女は愛せない、と離縁されましたので……！》《悪役のご令息のどうにかしたい日常》等女性向奇幻与恋爱漫画，提供官网当前免费公开的连载篇章。",
-        "zh-Hant": "一迅社的ゼロサムオンライン收錄《馬鹿な女は愛せない、と離縁されましたので……！》《悪役のご令息のどうにかしたい日常》等女性向奇幻與戀愛漫畫，提供官網目前免費公開的連載篇章。",
-        "en": "Ichijinsha’s Zero-Sum Online features fantasy and romance manga such as 馬鹿な女は愛せない、と離縁されましたので……！ and 悪役のご令息のどうにかしたい日常. This source reads the serial episodes currently offered free on the official site.",
-        "ja": "一迅社のゼロサムオンラインは、『馬鹿な女は愛せない、と離縁されましたので……！』『悪役のご令息のどうにかしたい日常』など、ファンタジーや恋愛を中心に漫画を連載。公式サイトで無料公開中の話を読めます。",
-        "ko": "이치진샤의 제로섬 온라인은 『馬鹿な女は愛せない、と離縁されましたので……！』, 『悪役のご令息のどうにかしたい日常』 등 판타지와 로맨스 만화를 연재합니다. 공식 사이트에서 현재 무료로 공개한 회차를 읽을 수 있습니다."
+        "zh-Hans": "一迅社的女性向漫画站，书迷千金在《书虫公主》里误解王子的心意，转生贵族则忙着改写反派剧本里的命运。",
+        "zh-Hant": "一迅社的女性向漫畫站，書迷千金在《書蟲公主》裡誤解王子的心意，轉生貴族則忙著改寫反派劇本裡的命運。",
+        "en": "Ichijinsha’s women’s manga catalogue pairs the misunderstandings of Bibliophile Princess with reincarnation fantasies about nobles rewriting their villainous fates.",
+        "ja": "一迅社の女性向けマンガサイト。『虫かぶり姫』の本好き令嬢と王子のすれ違いや、悪役の運命を変えようとする転生ファンタジーが楽しめます。",
+        "ko": "이치진샤의 여성향 만화 사이트입니다. 《책벌레 공주》의 엇갈린 마음부터 악역으로 환생한 귀족이 운명을 바꾸려는 판타지까지 만날 수 있습니다."
       }
     }
   },
@@ -322,5 +322,5 @@
       "processing": "保留官方原生像素与图形填色，转存 RGBA PNG；不放大、不重绘、不加圆角或阴影。"
     }
   },
-  "useSearchForFilters": true
+  "useSearchForFilters": false
 }

@@ -4,7 +4,7 @@
   "nsfw": false,
   "contentRating": "safe",
   "minAppVersion": "1.5.5",
-  "useSearchForFilters": true,
+  "useSearchForFilters": false,
   "localizedNames": {
     "zh-Hans": "MangaRead.org",
     "zh-Hant": "MangaRead.org",
@@ -339,11 +339,11 @@
         "ko": "현재 호스트에서 필요한 이미지 복원을 지원하지 않습니다."
       },
       "source.description": {
-        "zh-Hans": "MangaRead.org 的英语漫画书库，收录《Dragon Ball》《One Piece》及多部韩国连载漫画。本源排除成人标记与色情题材，仅保留图像漫画。",
-        "zh-Hant": "MangaRead.org 的英語漫畫書庫，收錄《Dragon Ball》《One Piece》及多部韓國連載漫畫。本源排除成人標記與色情題材，僅保留圖像漫畫。",
-        "en": "MangaRead.org’s English library includes Dragon Ball and One Piece alongside translated Korean serials. This edition excludes adult-marked works, erotic genres and prose novels.",
-        "ja": "MangaRead.orgの英語漫画ライブラリー。『Dragon Ball』『One Piece』や韓国の連載漫画を掲載。成人向けの指定や性的なジャンル、小説は除外します。",
-        "ko": "Dragon Ball, One Piece와 여러 한국 연재 만화의 영어판을 제공하는 MangaRead.org입니다. 성인 표시 작품, 성적 장르, 소설은 제외합니다."
+        "zh-Hans": "同一个英文书库里，既有适合回头补完的日本长篇，也有武侠修炼与异世界经营的更新，能在日漫、韩漫和国漫之间切换。",
+        "zh-Hant": "同一個英文書庫裡，既有適合回頭補完的日本長篇，也有武俠修煉與異世界經營的新章，能在日漫、韓漫和中國漫畫之間切換。",
+        "en": "MangaRead.org puts Japanese series you can binge alongside ongoing martial-arts, cultivation and otherworldly management stories in an English library spanning manga, manhwa and manhua.",
+        "ja": "まとめ読みしたい日本の長編から、武侠や修行、異世界経営ものの新着話まで。日本・韓国・中国の漫画を同じ英語の書庫で楽しめます。",
+        "ko": "몰아서 읽기 좋은 일본 장편부터 무협과 수련, 이세계 경영물의 새 회차까지, 한 영어 서고에서 일본·한국·중국 만화를 오가며 읽을 수 있습니다."
       },
       "filter.provider": {
         "zh-Hans": "原站顺序",
@@ -372,11 +372,11 @@
         "ko": "MangaRead.org"
       },
       "description": {
-        "zh-Hans": "MangaRead.org 的英语漫画书库，收录《Dragon Ball》《One Piece》及多部韩国连载漫画。本源排除成人标记与色情题材，仅保留图像漫画。",
-        "zh-Hant": "MangaRead.org 的英語漫畫書庫，收錄《Dragon Ball》《One Piece》及多部韓國連載漫畫。本源排除成人標記與色情題材，僅保留圖像漫畫。",
-        "en": "MangaRead.org’s English library includes Dragon Ball and One Piece alongside translated Korean serials. This edition excludes adult-marked works, erotic genres and prose novels.",
-        "ja": "MangaRead.orgの英語漫画ライブラリー。『Dragon Ball』『One Piece』や韓国の連載漫画を掲載。成人向けの指定や性的なジャンル、小説は除外します。",
-        "ko": "Dragon Ball, One Piece와 여러 한국 연재 만화의 영어판을 제공하는 MangaRead.org입니다. 성인 표시 작품, 성적 장르, 소설은 제외합니다."
+        "zh-Hans": "同一个英文书库里，既有适合回头补完的日本长篇，也有武侠修炼与异世界经营的更新，能在日漫、韩漫和国漫之间切换。",
+        "zh-Hant": "同一個英文書庫裡，既有適合回頭補完的日本長篇，也有武俠修煉與異世界經營的新章，能在日漫、韓漫和中國漫畫之間切換。",
+        "en": "MangaRead.org puts Japanese series you can binge alongside ongoing martial-arts, cultivation and otherworldly management stories in an English library spanning manga, manhwa and manhua.",
+        "ja": "まとめ読みしたい日本の長編から、武侠や修行、異世界経営ものの新着話まで。日本・韓国・中国の漫画を同じ英語の書庫で楽しめます。",
+        "ko": "몰아서 읽기 좋은 일본 장편부터 무협과 수련, 이세계 경영물의 새 회차까지, 한 영어 서고에서 일본·한국·중국 만화를 오가며 읽을 수 있습니다."
       }
     }
   },
@@ -418,5 +418,6 @@
       "originalSha256": "08cd67cfbdca54b5106d65d95496a30c795524b14161e9e575e42ff42faceba8",
       "processing": "Extract the complete independent 197x197 M emblem from the official 1039x197 header logo without resampling; matches the official favicon identity. No redraw, upscaling, white removal or added mask."
     }
-  }
+  },
+  "version": "0.1.1"
 }

@@ -28,11 +28,11 @@ static mut URL_BUF: [u8; URL_CAP] = [0; URL_CAP];
 const SOURCE_INFO: SourceInfo = SourceInfo {
     id: "com.zazhimi.koma",
     name: "杂志迷",
-    version: "0.1.6",
+    version: "0.1.7",
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "日本时尚杂志阅读来源，涵盖服饰、美妆、美发与居家生活等分类，按刊物期号收录。",
+    description: "整期收录日本生活时尚杂志，换季穿搭、美发造型和家居布置都能找到灵感，还能翻阅中文译本与往期合刊。",
     content_rating: "safe",
 };
 
@@ -577,8 +577,11 @@ pub extern "C" fn koma_source_get_home(_req_ptr: u32, _req_len: u32) -> u32 {
 }
 #[no_mangle]
 pub extern "C" fn koma_source_get_filters(req_ptr: u32, req_len: u32) -> u32 {
-    let req = match read_request(req_ptr,req_len) { Some(v)=>v, None=>return write_error("get_filters","invalid_request","empty request") };
-    let data=if filter_feature(req) { r###"{"filters":[{"id":"notice","name":"筛选条件（搜索关键字时无效）","type":"header","scope":"browse"},{"id":"category","name":"分类","type":"select","scope":"browse","options":[{"label":"女装服饰","value":"6"},{"label":"美妆美发","value":"8"},{"label":"时尚男士","value":"9"},{"label":"娱乐明星","value":"10"},{"label":"手工制作","value":"127"},{"label":"居家生活","value":"168"}]},{"id":"brand","name":"品牌","type":"select","scope":"browse","options":[{"label":"全部","value":"all"},{"label":"BeasUp","value":"36"},{"label":"美的","value":"48"},{"label":"VoCE","value":"51"},{"label":"MAQUIA","value":"53"},{"label":"nail venus","value":"65"},{"label":"ageha","value":"84"},{"label":"NAIL MAX","value":"109"},{"label":"Nail Up","value":"121"},{"label":"ar","value":"149"},{"label":"TOMOTOMO","value":"155"},{"label":"CHOKiCHOKi","value":"178"},{"label":"springヘア&ビューティー","value":"214"},{"label":"美ST","value":"357"},{"label":"LDK the Beauty","value":"361"},{"label":"preppy","value":"386"},{"label":"Nail Ex","value":"395"},{"label":"HAIR MODE","value":"400"},{"label":"其他美容美甲画册","value":"349"}]}]}"###.as_bytes() } else { b"{\"filters\":[]}" };
+    let _ = match read_request(req_ptr, req_len) {
+        Some(v) => v,
+        None => return write_error("get_filters", "invalid_request", "empty request"),
+    };
+    let data = br#"{"useSearchForFilters":false,"filters":[]}"#;
     response_buffer().write_success("get_filters", data)
 }
 #[no_mangle]

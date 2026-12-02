@@ -6,7 +6,32 @@ use koma_source_sdk::source::{SourceCapabilities, SourceInfo};
 use serde_json::Value;
 
 #[path = "../../gigaviewer_browse.rs"]
-mod browse;
+mod shared_browse;
+
+mod browse {
+    pub(crate) use super::shared_browse::{
+        collection, gigaviewer_exports, page, search, selected, Collection, Sort,
+    };
+    use super::{port_catalog::Labels, Result, Value};
+    use serde_json::json;
+
+    pub(crate) fn listings(labels: &Labels<'_>, ids: &[&str]) -> Result<Value> {
+        let mut data = super::shared_browse::listings(labels, ids)?;
+        if let Some(listings) = data["listings"].as_array_mut() {
+            for listing in listings {
+                listing["supportsFilters"] = json!(false);
+            }
+        }
+        Ok(data)
+    }
+
+    pub(crate) fn filters(_: &Labels<'_>, _: &[Collection]) -> Result<Value> {
+        // Collections are part of browsing. Keyword search uses the site's own search endpoint.
+        Ok(json!({"useSearchForFilters":false,"filters":[]}))
+    }
+
+    pub(crate) use super::shared_browse::settings;
+}
 #[path = "../../gigaviewer.rs"]
 mod giga;
 #[path = "../../port_support.rs"]
@@ -37,7 +62,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     language: "ja",
     version: env!("CARGO_PKG_VERSION"),
     api_version: "0.2",
-    description: "少年画報社の公式マンガサイト。『HELLSING』『それでも町は廻っている』などの代表作から新連載、読切まで掲載。原サイトで無料公開中の話を読めます。",
+    description: "少年画報社の新連載と名作が同居するウェブ漫画誌。『HELLSING』の吸血鬼バトルも、『それでも町は廻っている』の商店街の奇妙な日常も楽しめます。",
     author: "Koma source contributors",
     content_rating: "safe",
 };

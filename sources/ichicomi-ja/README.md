@@ -1,8 +1,10 @@
 # Ichijin Plus / 一迅プラス
 
-一迅社官方漫画站，汇集 Comic REX、comic HOWL、comic POOL、Comic 百合姬等编辑部作品，按厂牌和题材分类。阅读范围以原站公开话为准。
+一迅社旗下多家漫画编辑部齐聚一站，有百合姬的女孩恋爱、REX 的冒险连载、HOWL 的怪谈和 POOL 的日常恋爱喜剧。
 
-`com.ichicomi.ja.koma`，日文，版本 0.1.0，最低 Koma 1.5.5。栏目、筛选、设置和错误提供简中、繁中、英语、日语和韩语；作品标题、作者及正文保留原文。
+文案核对依据为站点的公开页面，取样 [原站](https://ichicomi.com/)。
+
+`com.ichicomi.ja.koma`，日文，版本 0.1.1，最低 Koma 1.5.5。栏目、筛选、设置和错误提供简中、繁中、英语、日语和韩语；作品标题、作者及正文保留原文。
 
 ## 移植前的源码对照
 
@@ -11,7 +13,7 @@
 | 行为 | 上游实现与默认值 | Koma 调用及消费 |
 | --- | --- | --- |
 | 热门、最新 | `getPopularManga/getLatestUpdates → fetchSeriesList` 合集并集去重，按点赞／最新话日期排序。无点赞时原序。 | `args.listingId → listing → browse::collection`。不是官网按日访问量榜单；没有独立首页。 |
-| 合集、筛选 | `getFilterOptions` 固定 SerialGroup / Genre；仅空词搜索消费上游分类。 | `get_filters → browse::filters` 暴露 34 项；空词 `search` 消费 `args.filters.collection`。热门／最新也支持该筛选；固定专栏只读对应原站合集，不声明筛选。 |
+| 合集、筛选 | `getFilterOptions` 固定 SerialGroup / Genre；仅空词搜索消费上游分类。 | 原站合集过滤仅适用于空词；栏目为 `supportsFilters: false`，`get_filters` 返回空列表和 `useSearchForFilters: false`。 |
 | 分页 | 上游先完整读取合集；搜索关键词结果单批返回。 | 合集 `browse::page` 每批 80 部，读取 `args.page.cursor` 的 offset 和上一部 ID，变化报 `catalog_changed`；终点 `hasMore=false`。原站完整合集没有因分页被截断。 |
 | 关键词 | POST `/graphql` 的 `searchSeries(keyword)`；非空词忽略分类。 | `search → browse::search → Site::search`，消费 `args.query`；非空词不接受续页 cursor，避免重复。 |
 | 详情与身份 | `series(databaseId)`，首话或首卷链接、简介、作者与封面。 | `args.mangaId → Site::detail`；作品 `ichicomi:<seriesId>`，话 `ichicomi-ch:<seriesId>:episode:<productId>`；卷使用 `volume`。 |

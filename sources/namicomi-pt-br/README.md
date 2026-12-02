@@ -1,11 +1,15 @@
 # NamiComi（巴西葡萄牙语）
 
-源 ID `com.namicomi.pt-br.koma`，语言 `pt-BR`。NamiComi 巴西葡萄牙语分区，收录《Me apaixonando pelo avô de meu ex-noivo》等创作者与发行方发布的巴葡语章节。仅提供原站匿名可读内容。
+巴西葡语区的独立创作社群活跃，校园生活遇上魔法的奇幻连载值得追，也能沿着作者的作品页发现新故事。 [原站目录](https://namicomi.com/pt-br/discover/comics)
+
+源 ID `com.namicomi.pt-br.koma`，语言 `pt-BR`。
+
+Koma 直接打开各栏目。`get_filters` 中的筛选项使用 `scope: "search"`，随关键词提交。
 
 | 行为 | 固定上游 → 宿主 → 本源消费位置 |
 | --- | --- |
 | 语言 | build.gradle.kts 声明 lang=pt-BR，NamiComi.extLang 显式映射为 pt-br；pt 另映射 pt-pt，不混用。SOURCE_INFO 与 typed Chapter.language 为 pt-BR；API availableTranslatedLanguages[]=pt-br / translatedLanguages[]=pt-br。 |
-| 列表、搜索和分页 | getPopularManga/getLatestUpdates/getSearchMangaList → get_manga_list/search → list。热门浏览量降序，最新及关键词默认发布时间降序，20项一页，args.page.cursor 保留offset，核对total与每页实际数量。浏览可读性默认all，非空搜索默认available，两个作用域独立。 |
+| 列表、搜索和分页 | getPopularManga/getLatestUpdates/getSearchMangaList → get_manga_list/search → list。热门浏览量降序，最新及关键词默认发布时间降序，20项一页，args.page.cursor 保留offset，核对total与每页实际数量。浏览保持可读性默认 all，关键词搜索默认 available。 |
 | 筛选 | Filters.kt → get_filters → filter_schema/apply_filters。可读性、分级、状态、排序、包含/排除标签与and/or；fetchFilterData 加动态及三态能力协商后读 /title/tags。 |
 | 详情 | get_manga → detail → /title/{id}，标题和简介 pt-br → pt → en → 首个站方值，公开链接 /pt-br/title/。这是本语言的显式回退；不改变旧源。 |
 | 目录、组与权限 | get_chapters → chapters，卷章双降序，每批200，核对总量、组织、作品与 translatedLanguage=pt-br，保留卷号、小数章、分组与稳定阅读顺序。/gating/check 只采用匿名返回的逐章授权，不绕过锁定。 |

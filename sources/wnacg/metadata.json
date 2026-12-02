@@ -131,9 +131,11 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hant": "WNACG 收錄同人誌、單行本、CG 與寫真／Cosplay 圖集，包含中文、日文及英文分類。部分內容需在原站登入。",
-        "zh-Hans": "WNACG 收录同人志、单行本、CG 与写真／Cosplay 图集，包含中文、日文及英文分类。部分内容需在原站登录。",
-        "en": "WNACG’s doujinshi, comic volumes, CG, photo and cosplay galleries in Chinese, Japanese and English. Some content needs login."
+        "zh-Hans": "绅士漫画以成人同人志和汉化本为主，既能找熟悉角色的二次创作，也能看到单行本之外的插画集与角色扮演摄影。",
+        "zh-Hant": "紳士漫畫以成人同人誌和漢化本為主，既能找熟悉角色的二次創作，也能看到單行本之外的插畫集與角色扮演攝影。",
+        "en": "WNACG specializes in adult doujinshi and Chinese translations, with fan works featuring familiar characters alongside collected manga, illustration sets, and cosplay photography.",
+        "ja": "成人向け同人誌や中国語訳が中心のギャラリー。おなじみのキャラクターの二次創作から、単行本、イラスト集、コスプレ写真まで揃います。",
+        "ko": "성인 동인지와 중국어 번역본이 중심인 갤러리입니다. 익숙한 캐릭터의 2차 창작부터 단행본, 일러스트 모음, 코스프레 사진까지 만날 수 있습니다."
       }
     }
   },
@@ -142,5 +144,26 @@
     "scopes": [
       "manga"
     ]
-  }
+  },
+  "localizedDescriptions": {
+    "zh-Hans": "绅士漫画以成人同人志和汉化本为主，既能找熟悉角色的二次创作，也能看到单行本之外的插画集与角色扮演摄影。",
+    "zh-Hant": "紳士漫畫以成人同人誌和漢化本為主，既能找熟悉角色的二次創作，也能看到單行本之外的插畫集與角色扮演攝影。",
+    "en": "WNACG specializes in adult doujinshi and Chinese translations, with fan works featuring familiar characters alongside collected manga, illustration sets, and cosplay photography.",
+    "ja": "成人向け同人誌や中国語訳が中心のギャラリー。おなじみのキャラクターの二次創作から、単行本、イラスト集、コスプレ写真まで揃います。",
+    "ko": "성인 동인지와 중국어 번역본이 중심인 갤러리입니다. 익숙한 캐릭터의 2차 창작부터 단행본, 일러스트 모음, 코스프레 사진까지 만날 수 있습니다."
+  },
+  "presentation": {
+    "version": 1,
+    "defaultLocale": "zh-Hant",
+    "texts": {
+      "description": {
+        "zh-Hans": "绅士漫画以成人同人志和汉化本为主，既能找熟悉角色的二次创作，也能看到单行本之外的插画集与角色扮演摄影。",
+        "zh-Hant": "紳士漫畫以成人同人誌和漢化本為主，既能找熟悉角色的二次創作，也能看到單行本之外的插畫集與角色扮演攝影。",
+        "en": "WNACG specializes in adult doujinshi and Chinese translations, with fan works featuring familiar characters alongside collected manga, illustration sets, and cosplay photography.",
+        "ja": "成人向け同人誌や中国語訳が中心のギャラリー。おなじみのキャラクターの二次創作から、単行本、イラスト集、コスプレ写真まで揃います。",
+        "ko": "성인 동인지와 중국어 번역본이 중심인 갤러리입니다. 익숙한 캐릭터의 2차 창작부터 단행본, 일러스트 모음, 코스프레 사진까지 만날 수 있습니다."
+      }
+    }
+  },
+  "version": "0.1.13"
 }

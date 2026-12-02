@@ -6,7 +6,32 @@ use koma_source_sdk::source::{SourceCapabilities, SourceInfo};
 use serde_json::Value;
 
 #[path = "../../gigaviewer_browse.rs"]
-mod browse;
+mod browse_impl;
+
+// Keep the shared viewer and change only this site's catalogue declarations.
+mod browse {
+    use super::{browse_impl, port::Result, port_catalog::Labels};
+    use serde_json::{json, Value};
+
+    pub(crate) use browse_impl::{
+        collection, gigaviewer_exports, page, search, selected, settings, Collection, Sort,
+    };
+
+    pub(crate) fn listings(labels: &Labels<'_>, ids: &[&str]) -> Result<Value> {
+        let mut result = browse_impl::listings(labels, ids)?;
+        if let Some(rows) = result["listings"].as_array_mut() {
+            for row in rows {
+                row["supportsFilters"] = json!(false);
+            }
+        }
+        Ok(result)
+    }
+
+    pub(crate) fn filters(_labels: &Labels<'_>, _collections: &[Collection]) -> Result<Value> {
+        // The upstream collection selector only affects an empty search.
+        Ok(json!({"filters":[],"useSearchForFilters":false}))
+    }
+}
 #[path = "../../gigaviewer.rs"]
 mod giga;
 #[path = "../../port_support.rs"]
@@ -37,7 +62,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     language: "ja",
     version: env!("CARGO_PKG_VERSION"),
     api_version: "0.2",
-    description: "一迅社の公式Webマンガサイト。Comic REX、comic HOWL、comic POOL、コミック百合姫などの作品を編集部・ジャンル別に掲載しています。原サイトで無料公開中の話を読めます。",
+    description: "一迅社のレーベルを一か所で。コミック百合姫の恋、Comic REXの冒険、comic HOWLの怪談、comic POOLの日常ラブコメが楽しめます。",
     author: "Koma source contributors",
     content_rating: "safe",
 };
@@ -48,7 +73,7 @@ const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {
     pages: true,
     listings: true,
     manga_list: true,
-    filters: true,
+    filters: false,
     settings: true,
     home: false,
     credentials: false,

@@ -1,6 +1,8 @@
 # NamiComi
 
-NamiComi 拉美西班牙语区收录《Un Héroe Deprimido》《Limonada Rosada》等独立漫画，涵盖超级英雄与日常喜剧。本源仅提供 safe 分级漫画及可匿名阅读的 es-419 章节，与欧洲西班牙语区分开收录。
+拉美西语目录有情绪低落的超级英雄和酸甜的日常爱情，也有当地创作者把大学生活写成带悬疑色彩的独立漫画。
+
+文案核对依据为按章节语言查询的 [NamiComi 目录](https://api.namicomi.com/title/search?availableTranslatedLanguages%5B%5D=es-419&hasAvailableChapters=true)，取样 `depressed-hero`、`pink-lemonade`、`dark-strange`。
 
 ## 移植前的源码对照
 
@@ -23,7 +25,7 @@ NamiComi 拉美西班牙语区收录《Un Héroe Deprimido》《Limonada Rosada�
 
 ## Koma 调用链与生产边界
 
-`get_listings → get_manga_list(args.listingId,args.page.cursor)` 与 `get_filters → search(args.query,args.filters,args.page.cursor)` 分离；所有榜单 supportsFilters=false，筛选 scope=search，仅协商 `source_filter_search_without_query_v1` 后输出 useSearchForFilters=true。空结果强制终止游标，禁止宿主空页自动连翻。设置只从请求 `settings` 读取，不使用 get_setting。HTTP 只读状态和 bodyText，不依赖响应 headers。失败沿原协议错误码返回，瞬时网络错误最多一次重试。
+`get_listings → get_manga_list(args.listingId,args.page.cursor)` 与 `get_filters → search(args.query,args.filters,args.page.cursor)` 分离；所有榜单为 `supportsFilters: false`，筛选项为 `scope: search`，`get_filters` 返回 `useSearchForFilters: false`。空结果强制终止游标，禁止宿主空页自动连翻。设置只从请求 `settings` 读取，不使用 get_setting。HTTP 只读状态和 bodyText，不依赖响应 headers。失败沿原协议错误码返回，瞬时网络错误最多一次重试。
 
 交付运行的是最终 `.koma` 解出的 source.wasm，检查 koma_host imports 生产白名单。全套双 Referer 实图、像素参考、官方原件/包内图标审阅与保护快照在 `dist/wave-41/evidence/`；这不代表 App 真机验收，本次不操作设备。
 

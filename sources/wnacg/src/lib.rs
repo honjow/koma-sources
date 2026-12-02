@@ -53,7 +53,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "WNACG 收錄同人誌、單行本、CG 與寫真／Cosplay 圖集，包含中文、日文及英文分類。部分內容需在原站登入。",
+    description: "紳士漫畫以成人同人誌和漢化本為主，既能找熟悉角色的二次創作，也能看到單行本之外的插畫集與角色扮演攝影。",
     content_rating: "nsfw",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {
@@ -793,36 +793,10 @@ const CATEGORIES: [(&str, &str); 21] = [
     ("AI图集", "37"),
     ("未分類相冊", "0"),
 ];
-fn filters(r: &[u8], v: &Value) -> R<Value> {
-    let cx = Context::metadata(v)?;
-    let mut cats = CATEGORIES
-        .iter()
-        .map(|(l, id)| json!({"value":id,"label":l}))
-        .collect::<Vec<_>>();
-    for (l, id) in cx.categories() {
-        cats.push(json!({"value":id,"label":l}))
-    }
-    let scope = protocol::feature(r, b"source_filter_scope_header_v1");
-    let mut rows = Vec::new();
-    if scope {
-        rows.push(json!({"type":"header","name":"注意：排序仅用于关键词搜索"}))
-    }
-    rows.push(json!({"id":"sort","name":"排序","type":"select","default":"create_time_DESC","options":[{"value":"create_time_DESC","label":"最新"},{"value":"heat_day_DESC","label":"今日热门"},{"value":"heat_week_DESC","label":"本周热门"},{"value":"heat_month_DESC","label":"本月热门"},{"value":"heat_year_DESC","label":"今年热门"}]}));
-    if scope {
-        rows.push(json!({"type":"header","name":"注意：分类和标签均不支持搜索"}));
-        rows.push(json!({"type":"header","name":"注意：在 WebView 中登录后刷新列表并重置，可显示韩漫等分类"}))
-    }
-    rows.push(json!({"id":"category","name":"分类","type":"select","default":"","options":cats}));
-    if scope {
-        rows.push(json!({"type":"header","name":"注意：排行仅在未选分类和标签时生效"}))
-    }
-    rows.push(json!({"id":"ranking","name":"排行","type":"select","default":"week","options":[{"value":"week","label":"本周"},{"value":"day","label":"今日"},{"value":"month","label":"本月"},{"value":"year","label":"今年"}]}));
-    if scope {
-        rows.push(json!({"type":"header","name":"注意：仅支持 1 个标签，不支持分类"}))
-    }
-    rows.push(json!({"id":"tag","name":"标签","type":"text","default":""}));
-    Ok(json!({"filters":rows}))
+fn filters() -> Value {
+    json!({"useSearchForFilters":false,"filters":[{"id":"sort","name":"排序","type":"select","scope":"search","default":"create_time_DESC","options":[{"value":"create_time_DESC","label":"最新"},{"value":"heat_day_DESC","label":"今日热门"},{"value":"heat_week_DESC","label":"本周热门"},{"value":"heat_month_DESC","label":"本月热门"},{"value":"heat_year_DESC","label":"今年热门"}]}]})
 }
+
 fn settings(r: &[u8], v: &Value) -> R<Value> {
     // The upstream preference rejects invalid values before saving. Old Hosts
     // may still consume existing values with the unchanged getter fallback,
@@ -855,7 +829,7 @@ fn dispatch(op: &str, r: &[u8]) -> R<Value> {
     let v: Value = serde_json::from_slice(r).map_err(|_| E::from("invalid_request"))?;
     match op {
         "get_listings" => Ok(
-            json!({"listings":[{"id":"latest","name":"最新","supportsPaging":true},{"id":"popular","name":"热门","supportsPaging":true}]}),
+            json!({"listings":[{"id":"latest","name":"最新","supportsPaging":true,"supportsFilters":false},{"id":"popular","name":"热门","supportsPaging":true,"supportsFilters":false}]}),
         ),
         "get_manga_list" => list(r, &v, false),
         "search" => list(r, &v, true),
@@ -869,7 +843,7 @@ fn dispatch(op: &str, r: &[u8]) -> R<Value> {
         "get_pages" => pages(r, &v),
         "get_comments" => comments::get(r, &v),
         "get_image_request" => image_request(r, &v),
-        "get_filters" => filters(r, &v),
+        "get_filters" => Ok(filters()),
         "get_settings" => settings(r, &v),
         "get_authentication" => {
             if !protocol::feature(r, b"source_authentication_v1") {

@@ -28,9 +28,32 @@
     "defaultLocale": "zh-Hans",
     "messages": {
       "source.description": {
-        "zh-Hans": "由创作者自行发布网络漫画的平台。本源选择中文作品，并可选择显示作者随页附言。",
-        "zh-Hant": "由創作者自行發布網路漫畫的平台。本源選擇中文作品，並可選擇顯示作者隨頁附言。",
-        "en": "Creator-published webcomics hosted on Comic Fury. This source selects Chinese works and offers optional author notes."
+        "zh-Hans": "从中文短篇到长线连载，漫画家在各自的作品站更新，也常在画页下写创作手记。读完一页还能看看作者当时怎么想。",
+        "zh-Hant": "從中文短篇到長線連載，漫畫家在各自的作品站更新，也常在畫頁下寫創作手記。讀完一頁還能看看作者當時怎麼想。",
+        "en": "Chinese-language one-shots and ongoing webcomics live on individual creator-run sites. Page notes can give you a glimpse into what the artist was thinking as the story took shape.",
+        "ja": "中国語の短編から長期連載まで、作家が自分の作品サイトで更新します。ページ下の作者コメントから、描いたときの思いや制作の裏話も読めます。",
+        "ko": "중국어 단편부터 장기 연재까지 작가가 각자의 작품 사이트에서 연재합니다. 페이지 아래의 작가 노트에서 작업 당시의 생각과 뒷이야기도 읽을 수 있습니다."
+      }
+    }
+  },
+  "version": "0.1.13",
+  "localizedDescriptions": {
+    "zh-Hans": "从中文短篇到长线连载，漫画家在各自的作品站更新，也常在画页下写创作手记。读完一页还能看看作者当时怎么想。",
+    "zh-Hant": "從中文短篇到長線連載，漫畫家在各自的作品站更新，也常在畫頁下寫創作手記。讀完一頁還能看看作者當時怎麼想。",
+    "en": "Chinese-language one-shots and ongoing webcomics live on individual creator-run sites. Page notes can give you a glimpse into what the artist was thinking as the story took shape.",
+    "ja": "中国語の短編から長期連載まで、作家が自分の作品サイトで更新します。ページ下の作者コメントから、描いたときの思いや制作の裏話も読めます。",
+    "ko": "중국어 단편부터 장기 연재까지 작가가 각자의 작품 사이트에서 연재합니다. 페이지 아래의 작가 노트에서 작업 당시의 생각과 뒷이야기도 읽을 수 있습니다."
+  },
+  "presentation": {
+    "version": 1,
+    "defaultLocale": "zh-Hans",
+    "texts": {
+      "description": {
+        "zh-Hans": "从中文短篇到长线连载，漫画家在各自的作品站更新，也常在画页下写创作手记。读完一页还能看看作者当时怎么想。",
+        "zh-Hant": "從中文短篇到長線連載，漫畫家在各自的作品站更新，也常在畫頁下寫創作手記。讀完一頁還能看看作者當時怎麼想。",
+        "en": "Chinese-language one-shots and ongoing webcomics live on individual creator-run sites. Page notes can give you a glimpse into what the artist was thinking as the story took shape.",
+        "ja": "中国語の短編から長期連載まで、作家が自分の作品サイトで更新します。ページ下の作者コメントから、描いたときの思いや制作の裏話も読めます。",
+        "ko": "중국어 단편부터 장기 연재까지 작가가 각자의 작품 사이트에서 연재합니다. 페이지 아래의 작가 노트에서 작업 당시의 생각과 뒷이야기도 읽을 수 있습니다."
       }
     }
   }

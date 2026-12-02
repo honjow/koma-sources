@@ -30,7 +30,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "禁漫天堂（JM）的漫畫與分集圖集，按站內分類及標籤整理。此入口提供匿名公開內容，帳號收藏與簽到請在原站使用。",
+    description: "禁漫天堂的成人向圖集裡，中文同人誌與原創分集漫畫並存。常見短篇整冊和多集合輯，還能用編號認準同一本作品。",
     content_rating: "nsfw",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {
@@ -914,7 +914,7 @@ fn list(c: &Context, input: &Value, search: bool) -> R<Value> {
     )
 }
 fn select_filter(id: &str, name: &str, default: &str, options: Vec<(String, String)>) -> Value {
-    json!({"id":id,"name":name,"type":"select","default":default,"options":options.into_iter().map(|(l,v)|json!({"label":l,"value":v})).collect::<Vec<_>>()})
+    json!({"id":id,"name":name,"type":"select","scope":"search","default":default,"options":options.into_iter().map(|(l,v)|json!({"label":l,"value":v})).collect::<Vec<_>>()})
 }
 fn choices(a: &[(&str, &str)]) -> Vec<(String, String)> {
     a.iter()
@@ -922,35 +922,13 @@ fn choices(a: &[(&str, &str)]) -> Vec<(String, String)> {
         .collect()
 }
 fn filters(r: &[u8], input: &Value) -> R<Value> {
-    let mut out = alloc::vec![select_filter(
-        "favorites",
-        "收藏夹",
-        "0",
-        choices(&[("关闭", "0"), ("启用", "1")])
-    )];
-    if protocol::feature(r, b"source_filter_scope_header_v1") {
-        out.push(json!({"type":"header","name":"搜索或选择标签时不按类型和时间筛选"}))
-    }
+    // Keyword search combines with tags, order and search type.
+    let mut out = Vec::new();
     if protocol::feature(r, b"source_filter_fetching_v1")
         && input["args"]["fetchFilterData"] == true
     {
         let c = Context::new(r, input)?;
         let data = c.api("categories", &[])?;
-        let mut cats = Vec::new();
-        for g in ary(&data, "categories")? {
-            let name = strv(g, "name")?;
-            let slug = g["slug"].as_str().filter(|s| !s.is_empty()).unwrap_or("0");
-            cats.push((name.to_string(), slug.to_string()));
-            if let Some(Value::Array(a)) = g.get("sub_categories") {
-                for sub in a {
-                    cats.push((
-                        format!("{} · {}", name, strv(sub, "name")?),
-                        format!("{}_{}", slug, strv(sub, "slug")?),
-                    ))
-                }
-            }
-        }
-        out.push(select_filter("category", "按类型", "0", cats));
         let mut seen = BTreeSet::new();
         for b in ary(&data, "blocks")? {
             let name = strv(b, "title")?;
@@ -965,9 +943,6 @@ fn filters(r: &[u8], input: &Value) -> R<Value> {
             out.push(select_filter(&format!("tag:{}", name), name, "", tags));
         }
     }
-    if !out.iter().any(|v| v["id"] == "category") {
-        out.push(json!({"id":"category","name":"按类型","type":"select","default":"0"}));
-    }
     out.push(select_filter(
         "sort",
         "排序",
@@ -978,15 +953,6 @@ fn filters(r: &[u8], input: &Value) -> R<Value> {
             ("最多爱心", "tf"),
             ("最多图片", "mp"),
         ]),
-    ));
-    if protocol::feature(r, b"source_filter_scope_header_v1") {
-        out.push(json!({"type":"header","name":"时间只用于最多浏览"}))
-    }
-    out.push(select_filter(
-        "time",
-        "时间",
-        "",
-        choices(&[("全部", ""), ("今天", "t"), ("这周", "w"), ("本月", "m")]),
     ));
     out.push(select_filter(
         "type",
@@ -1000,15 +966,15 @@ fn filters(r: &[u8], input: &Value) -> R<Value> {
             ("登场人物", "character"),
         ]),
     ));
-    Ok(json!({"supportsFilterFetching":true,"filters":out}))
+    Ok(json!({"supportsFilterFetching":true,"useSearchForFilters":false,"filters":out}))
 }
 fn dispatch(op: &str, r: &[u8]) -> R<Value> {
     protocol::request(r).map_err(E::from)?;
     let input = json_value(r)?;
     match op {
-        "get_listings" => {
-            Ok(json!({"listings":[{"id":"popular","name":"热门"},{"id":"latest","name":"最新"}]}))
-        }
+        "get_listings" => Ok(
+            json!({"listings":[{"id":"popular","name":"热门","supportsFilters":false},{"id":"latest","name":"最新","supportsFilters":false}]}),
+        ),
         "get_settings" => Ok(
             json!({"settings":[{"id":"preferred_mirror","name":"网站线路","kind":"select","default":"0","options":MIRRORS.iter().enumerate().map(|(i,h)|json!({"label":h,"value":i.to_string()})).collect::<Vec<_>>()},{"id":"BLOCK_GENRES_LIST","name":"屏蔽词列表","kind":"text","default":"// 例如 \"YAOI cos 扶他 毛絨絨 獵奇 韩漫 韓漫\", 关键词之间用空格分离, 大小写不敏感, \"//\"后的字符会被忽略"}]}),
         ),

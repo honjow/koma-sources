@@ -5,11 +5,11 @@ use koma_source_sdk::{build_get_request, decode_json_body_into, host};
 const SOURCE_INFO: SourceInfo = SourceInfo {
     id: "com.weicomic.ronshaonien.zh-hant.koma",
     name: "創漫繁中・隆少年",
-    version: "0.1.5",
+    version: "0.1.6",
     api_version: "0.2",
     language: "zh-Hant",
     author: "Koma",
-    description: "創漫（Weicomic）公開的 ULTIMATE 原創繁中漫畫《隆少年》，單一作品 30 頁完整閱讀，公開瀏覽。",
+    description: "《隆少年》是臺灣漫畫作者 ULTIMATE 在創意漫畫大亂鬥發表的原創短篇，把少年的中二勁和非打不可的熱血畫成一場對決。",
     content_rating: "unknown",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {
@@ -704,7 +704,7 @@ fn run_get_image_request(req: &[u8]) -> u32 {
     result("get_image_request", inner(req))
 }
 fn run_get_listings(_req: &[u8]) -> u32 {
-    let b = "{\"listings\":[{\"id\":\"listing:official\",\"name\":\"創漫一般作品\"}]}".as_bytes();
+    let b = "{\"listings\":[{\"id\":\"listing:official\",\"supportsFilters\":false,\"name\":\"創漫一般作品\"}]}".as_bytes();
     payload_buf()[..b.len()].copy_from_slice(b);
     write_success_payload("get_listings", b.len())
 }
@@ -712,7 +712,9 @@ fn run_get_home(_req: &[u8]) -> u32 {
     write_error("get_home", "not_implemented", "")
 }
 fn run_get_filters(_req: &[u8]) -> u32 {
-    write_error("get_filters", "not_implemented", "")
+    let data = br#"{"useSearchForFilters":false,"filters":[]}"#;
+    payload_buf()[..data.len()].copy_from_slice(data);
+    write_success_payload("get_filters", data.len())
 }
 fn run_get_settings(_req: &[u8]) -> u32 {
     write_error("get_settings", "not_implemented", "")

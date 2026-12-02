@@ -4,12 +4,12 @@
   "homepage": "https://wunau.com/abukuma",
   "language": "zh-Hant",
   "author": "Koma source contributors",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "nsfw": false,
   "contentRating": "safe",
   "minAppVersion": "1.5.5",
   "icon": "icon.png",
-  "useSearchForFilters": true,
+  "useSearchForFilters": false,
   "requestLimits": [
     {
       "group": "abukuma-zh-hant-public",
@@ -216,11 +216,11 @@
         "ko": "阿布熊 Abukuma"
       },
       "source.description": {
-        "zh-Hans": "WÜNAU 的阿布熊原创建作档案，收录《雨天过后》《耶稣关门》等阿布熊与鹅吉的繁体中文短篇。",
-        "zh-Hant": "WÜNAU 的阿布熊原創檔案，收錄《雨天過後》《耶穌關門》等阿布熊與鵝吉的繁體中文短篇。",
-        "en": "WÜNAU’s Traditional Chinese comic shorts about Abukuma and his friends, including After the Rain and Jesus Closes the Door.",
-        "ja": "WÜNAU の繁体字中国語コミック。阿布熊と仲間たちの短編「雨天過後」「耶穌關門」などを収録。",
-        "ko": "아부쿠마와 친구들의 일상을 그린 WÜNAU의 번체 중국어 단편 만화로, 「雨天過後」와 「耶穌關門」을 만나볼 수 있습니다."
+        "zh-Hans": "台湾创作品牌 WÜNAU 笔下，阿布熊和鹅吉把雨天、出门和朋友相处的小插曲，变成带着温柔幽默的繁体中文短篇。",
+        "zh-Hant": "臺灣創作品牌 WÜNAU 筆下，阿布熊和鵝吉把雨天、出門和朋友相處的小插曲，變成帶著溫柔幽默的繁體中文短篇。",
+        "en": "Taiwanese creator brand WÜNAU turns rainy days, outings, and little moments between friends into gently funny Traditional Chinese short comics starring Abukuma and Goosey.",
+        "ja": "台湾の創作ブランドWÜNAUが描く阿布熊と鵝吉。雨の日やお出かけ、友だちとの小さな出来事を、やさしいユーモアの繁体字中国語短編にしています。",
+        "ko": "대만 창작 브랜드 WÜNAU의 아부쿠마와 어지가 비 오는 날, 외출, 친구와의 작은 일화를 다정한 유머가 담긴 번체 중국어 단편으로 그립니다."
       }
     }
   },
@@ -230,5 +230,25 @@
     "en": "阿布熊 Abukuma",
     "ja": "阿布熊 Abukuma",
     "ko": "阿布熊 Abukuma"
+  },
+  "localizedDescriptions": {
+    "zh-Hans": "台湾创作品牌 WÜNAU 笔下，阿布熊和鹅吉把雨天、出门和朋友相处的小插曲，变成带着温柔幽默的繁体中文短篇。",
+    "zh-Hant": "臺灣創作品牌 WÜNAU 筆下，阿布熊和鵝吉把雨天、出門和朋友相處的小插曲，變成帶著溫柔幽默的繁體中文短篇。",
+    "en": "Taiwanese creator brand WÜNAU turns rainy days, outings, and little moments between friends into gently funny Traditional Chinese short comics starring Abukuma and Goosey.",
+    "ja": "台湾の創作ブランドWÜNAUが描く阿布熊と鵝吉。雨の日やお出かけ、友だちとの小さな出来事を、やさしいユーモアの繁体字中国語短編にしています。",
+    "ko": "대만 창작 브랜드 WÜNAU의 아부쿠마와 어지가 비 오는 날, 외출, 친구와의 작은 일화를 다정한 유머가 담긴 번체 중국어 단편으로 그립니다."
+  },
+  "presentation": {
+    "version": 1,
+    "defaultLocale": "en",
+    "texts": {
+      "description": {
+        "zh-Hans": "台湾创作品牌 WÜNAU 笔下，阿布熊和鹅吉把雨天、出门和朋友相处的小插曲，变成带着温柔幽默的繁体中文短篇。",
+        "zh-Hant": "臺灣創作品牌 WÜNAU 筆下，阿布熊和鵝吉把雨天、出門和朋友相處的小插曲，變成帶著溫柔幽默的繁體中文短篇。",
+        "en": "Taiwanese creator brand WÜNAU turns rainy days, outings, and little moments between friends into gently funny Traditional Chinese short comics starring Abukuma and Goosey.",
+        "ja": "台湾の創作ブランドWÜNAUが描く阿布熊と鵝吉。雨の日やお出かけ、友だちとの小さな出来事を、やさしいユーモアの繁体字中国語短編にしています。",
+        "ko": "대만 창작 브랜드 WÜNAU의 아부쿠마와 어지가 비 오는 날, 외출, 친구와의 작은 일화를 다정한 유머가 담긴 번체 중국어 단편으로 그립니다."
+      }
+    }
   }
 }

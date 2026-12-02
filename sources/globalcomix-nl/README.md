@@ -1,6 +1,8 @@
 # GlobalComix（荷兰语 / Nederlands）
 
-GlobalComix 荷兰语漫画分区，收录《Jolene postermagazines》等创作者发行作品。仅提供原站无需登录即可阅读的免费章节。
+荷语目录里有作者自办的牛仔讽刺海报漫画、配着字谜的节日短篇，还有公主结伴探险的荷语原创连环画。
+
+文案核对依据为对应语种的 [GlobalComix 目录](https://globalcomix.com/browse/nl/comics) 和实际目录接口返回的作品页，取样 [样本 1](https://globalcomix.com/c/jolene-postermagazine-number-1), [样本 2](https://globalcomix.com/c/diontoons-easter-comics-), [样本 3](https://globalcomix.com/c/de-avonturen-van-pjotr)。
 
 ID `com.globalcomix.nl.koma`，语言`nl`（Nederlands），版本0.1.0，API0.2，nsfw=true、contentRating=nsfw，最低Koma1.5.5。五语资料完整；零参source_info固定英文简介，与metadata/presentation同一基准文案投影。直接复用既有globalcomix_common.rs、globalcomix_comments.rs、globalcomix_ui.rs；本波不改共享模块任何字节，解析、权限、设置和输出逻辑不变；既有es/it/pt源文件不修改。
 

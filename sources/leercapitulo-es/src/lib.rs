@@ -38,7 +38,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     version: env!("CARGO_PKG_VERSION"),
     api_version: "0.2",
     language: "es",
-    description: "Spanish manga, manhwa and manhua, including One Piece and Nano máquina, with genre and theme catalogues.",
+    description: "Switch styles and genres on one Spanish-language bookshelf, from long-running Japanese manga to Korean post-apocalyptic adventures and Chinese cultivation serials.",
     author: "Koma source contributors",
     content_rating: "sfw",
 };
@@ -392,7 +392,7 @@ fn run_get_listings(request: &[u8]) -> u32 {
         .map(|(id, fallback, catalog)| {
             Ok(json!({
                 "id":id,"name":labels.text(&format!("listing.{id}"),fallback)?,
-                "supportsPaging":catalog,"supportsFilters":catalog
+                "supportsPaging":catalog,"supportsFilters":false
             }))
         })
         .collect::<Result<Vec<_>>>()?;
@@ -415,11 +415,11 @@ fn run_get_filters(request: &[u8]) -> u32 {
                 options.push(json!({"value":key,"label":label}));
             }
             filters.push(
-                json!({"type":"select","id":id,"name":labels.text(&format!("filter.{id}"),id)?,
+                json!({"type":"select","id":id,"scope":"search","name":labels.text(&format!("filter.{id}"),id)?,
                 "default":if *id == "sort" {"az"} else {""},"options":options}),
             );
         }
-        Ok(json!({"filters":filters}))
+        Ok(json!({"filters":filters,"useSearchForFilters":false}))
     })
 }
 

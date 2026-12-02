@@ -1,8 +1,10 @@
 # Joymii Hub
 
-Joymii Hub 按模特整理 Joymii 摄影图集，包括 Lily B 的 Lonely Passion 与 Paula S 的 Beautiful Jewel。每套保留原站照片顺序，排除视频条目。
+这里的成人摄影套图像电影剧照，暖色室内光与人物特写交替，同一场景从全景到细节，靠一组镜头铺出情绪。
 
-Koma ID `com.joymiihub.koma`，language=all，version0.1.0，API0.2，nsfw=true/contentRating=nsfw，minAppVersion1.5.5。Mihon sourceId `8421979328901634475`；标准键 `joymii hub/all/1`，MD5前8字节大端清除符号位。versionCode与source versionId分开，前者不参与ID哈希。work/chapter均保留以/开头的原站图集路径，单套单章；samePageOrder=true。
+文案核对依据为站点的公开页面，取样 [原站](https://www.joymiihub.com/sort/newest/)、[厂牌或栏目说明](https://www.joymii.com/)。
+
+Koma ID `com.joymiihub.koma`，language=all，version0.1.1，API0.2，nsfw=true/contentRating=nsfw，minAppVersion1.5.5。Mihon sourceId `8421979328901634475`；标准键 `joymii hub/all/1`，MD5前8字节大端清除符号位。versionCode与source versionId分开，前者不参与ID哈希。work/chapter均保留以/开头的原站图集路径，单套单章；samePageOrder=true。
 
 ## 移植前的源码对照
 
@@ -14,7 +16,7 @@ Koma ID `com.joymiihub.koma`，language=all，version0.1.0，API0.2，nsfw=true/
 | --- | --- |
 | 热门/最新gridapi content=updates、sort=trending/newest、mpage；原始figure>=20续页 | get_listings/get_manga_list→browse(args.listingId,args.page.cursor)；排除.icon-play视频，不用过滤后的卡片数量截断分页。 |
 | 关键词/search/post/<query>/mpage/n/，忽略筛选 | search→browse query.trim；以两套原站套图名分别验证可搜到。 |
-| 空词GridFilter字段序content=pix/quality/label/ord；多选标签+连接 | get_filters→filters与search→browse；order=0/popular/newest、quality=0/hd；标签来自/sort/newest/#filter-a section[data-slot=tags] label中的.txt/input。上游“关键词忽略筛选”说明在此保留。 |
+| 空词GridFilter字段序content=pix/quality/label/ord；多选标签+连接 | 上游从 /sort/newest/ 读取标签。Koma 栏目为 `supportsFilters: false`，`get_filters` 返回空列表和 `useSearchForFilters: false`。 |
 | header h1、p.link-btn作者/标签、#content>p | get_manga→detail；明确继承原#content>p可能包含标签文本的行为，不暗改旧包。 |
 | 图集单章，原图.list-gallery a[href^=https://cdn.] | get_chapters→GroupedChapters完整pageCount；get_pages→gallery，作品/章节归属一致。保留全部原图DOM序，不混入封面/UI/相关推荐。混合帖仅取图锚点。 |
 | 图像公开请求 | get_image_request→本站与精确CDN host的HTTPS图片，附公开Referer；无/有Referer各做真实curl对照。 |

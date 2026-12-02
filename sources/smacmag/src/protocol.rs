@@ -94,15 +94,12 @@ fn filters(r: &[u8]) -> Result<Value> {
     let all = label(r, AWARDS[0].1)?;
     let gp = label(r, AWARDS[1].1)?;
     let ex = label(r, AWARDS[2].1)?;
-    Ok(search_filters(
-        r,
-        alloc::vec![port_support::select(
-            "award",
-            &label(r, "filter.award")?,
-            "search",
-            &[("", &all), ("gp", &gp), ("excellence", &ex)]
-        )],
-    ))
+    Ok(search_filters(alloc::vec![port_support::select(
+        "award",
+        &label(r, "filter.award")?,
+        "search",
+        &[("", &all), ("gp", &gp), ("excellence", &ex)]
+    )]))
 }
 
 fn archive() -> Result<Value> {

@@ -18,11 +18,11 @@
     "defaultLocale": "en",
     "messages": {
       "source.description": {
-        "zh-Hans": "GlobalComix 荷兰语漫画分区，收录《Jolene postermagazines》等创作者发行作品。仅提供原站无需登录即可阅读的免费章节。",
-        "zh-Hant": "GlobalComix 荷蘭語漫畫分區，收錄《Jolene postermagazines》等創作者發行作品。僅提供原站免登入即可閱讀的免費章節。",
-        "en": "GlobalComix’s Dutch catalogue includes creator releases such as Jolene postermagazines. Reading is limited to chapters available free without signing in.",
-        "ja": "『Jolene postermagazines』など、クリエイターが発表するオランダ語漫画を集めた GlobalComix のカタログ。ログイン不要の無料公開話を読めます。",
-        "ko": "《Jolene postermagazines》 등 창작자가 공개한 네덜란드어 만화를 모은 GlobalComix 카탈로그입니다. 로그인 없이 무료로 공개된 회차만 읽을 수 있습니다."
+        "zh-Hans": "荷语目录里有作者自办的牛仔讽刺海报漫画、配着字谜的节日短篇，还有公主结伴探险的荷语原创连环画。",
+        "zh-Hant": "荷語目錄裡有作者自辦的牛仔諷刺海報漫畫、配著字謎的節日短篇，還有公主結伴探險的荷語原創連環漫畫。",
+        "en": "The Dutch GlobalComix catalogue includes a creator-run satirical cowgirl poster magazine, holiday shorts with word puzzles and original Dutch adventure comics featuring a princess.",
+        "ja": "オランダ語版には、作家が自ら発行するカウガール風刺漫画のポスター誌、言葉パズル付きの季節の短編、お姫さまと旅するオリジナル冒険漫画が並びます。",
+        "ko": "네덜란드어 목록에는 작가가 직접 펴내는 카우걸 풍자 포스터 만화, 낱말 퍼즐을 곁들인 명절 단편, 공주와 함께 모험을 떠나는 창작 만화가 있습니다."
       },
       "listing.popular": {
         "zh-Hans": "热门漫画",
@@ -190,11 +190,11 @@
         "ko": "GlobalComix"
       },
       "description": {
-        "zh-Hans": "GlobalComix 荷兰语漫画分区，收录《Jolene postermagazines》等创作者发行作品。仅提供原站无需登录即可阅读的免费章节。",
-        "zh-Hant": "GlobalComix 荷蘭語漫畫分區，收錄《Jolene postermagazines》等創作者發行作品。僅提供原站免登入即可閱讀的免費章節。",
-        "en": "GlobalComix’s Dutch catalogue includes creator releases such as Jolene postermagazines. Reading is limited to chapters available free without signing in.",
-        "ja": "『Jolene postermagazines』など、クリエイターが発表するオランダ語漫画を集めた GlobalComix のカタログ。ログイン不要の無料公開話を読めます。",
-        "ko": "《Jolene postermagazines》 등 창작자가 공개한 네덜란드어 만화를 모은 GlobalComix 카탈로그입니다. 로그인 없이 무료로 공개된 회차만 읽을 수 있습니다."
+        "zh-Hans": "荷语目录里有作者自办的牛仔讽刺海报漫画、配着字谜的节日短篇，还有公主结伴探险的荷语原创连环画。",
+        "zh-Hant": "荷語目錄裡有作者自辦的牛仔諷刺海報漫畫、配著字謎的節日短篇，還有公主結伴探險的荷語原創連環漫畫。",
+        "en": "The Dutch GlobalComix catalogue includes a creator-run satirical cowgirl poster magazine, holiday shorts with word puzzles and original Dutch adventure comics featuring a princess.",
+        "ja": "オランダ語版には、作家が自ら発行するカウガール風刺漫画のポスター誌、言葉パズル付きの季節の短編、お姫さまと旅するオリジナル冒険漫画が並びます。",
+        "ko": "네덜란드어 목록에는 작가가 직접 펴내는 카우걸 풍자 포스터 만화, 낱말 퍼즐을 곁들인 명절 단편, 공주와 함께 모험을 떠나는 창작 만화가 있습니다."
       },
       "author": {
         "zh-Hans": "Koma 书源贡献者",
@@ -207,5 +207,6 @@
   },
   "id": "com.globalcomix.nl.koma",
   "nsfw": true,
-  "contentRating": "nsfw"
+  "contentRating": "nsfw",
+  "version": "0.1.1"
 }

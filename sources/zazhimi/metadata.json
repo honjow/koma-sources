@@ -20,10 +20,33 @@
     "defaultLocale": "zh-Hans",
     "messages": {
       "source.description": {
-        "zh-Hans": "日本时尚杂志阅读来源，涵盖服饰、美妆、美发与居家生活等分类，按刊物期号收录。",
-        "zh-Hant": "日本時尚雜誌閱讀來源，涵蓋服飾、美妝、美髮與居家生活等分類，按刊物期號收錄。",
-        "en": "Japanese fashion magazines covering clothing, beauty, hair and home life, organised by publication and issue."
+        "zh-Hans": "整期收录日本生活时尚杂志，换季穿搭、美发造型和家居布置都能找到灵感，还能翻阅中文译本与往期合刊。",
+        "zh-Hant": "整期收錄日本生活時尚雜誌，換季穿搭、美髮造型和居家布置都能找到靈感，也能翻閱中文譯本與過往合刊。",
+        "en": "Browse full issues of Japanese fashion and lifestyle magazines for seasonal outfits, hairstyles, and home decor ideas. You can also revisit back issues in combined editions and browse Chinese translations.",
+        "ja": "日本のファッション・暮らしの雑誌を丸ごと読めます。季節の着こなしやヘアスタイル、インテリアのヒントを探せるほか、中国語訳やバックナンバーの合併号も楽しめます。",
+        "ko": "일본 패션·생활 잡지를 한 호씩 통째로 읽을 수 있습니다. 계절 코디와 헤어스타일, 집 꾸미기 아이디어를 찾고 중국어 번역판과 지난 호 합본도 펼쳐 보세요."
       }
     }
-  }
+  },
+  "localizedDescriptions": {
+    "zh-Hans": "整期收录日本生活时尚杂志，换季穿搭、美发造型和家居布置都能找到灵感，还能翻阅中文译本与往期合刊。",
+    "zh-Hant": "整期收錄日本生活時尚雜誌，換季穿搭、美髮造型和居家布置都能找到靈感，也能翻閱中文譯本與過往合刊。",
+    "en": "Browse full issues of Japanese fashion and lifestyle magazines for seasonal outfits, hairstyles, and home decor ideas. You can also revisit back issues in combined editions and browse Chinese translations.",
+    "ja": "日本のファッション・暮らしの雑誌を丸ごと読めます。季節の着こなしやヘアスタイル、インテリアのヒントを探せるほか、中国語訳やバックナンバーの合併号も楽しめます。",
+    "ko": "일본 패션·생활 잡지를 한 호씩 통째로 읽을 수 있습니다. 계절 코디와 헤어스타일, 집 꾸미기 아이디어를 찾고 중국어 번역판과 지난 호 합본도 펼쳐 보세요."
+  },
+  "presentation": {
+    "version": 1,
+    "defaultLocale": "zh-Hans",
+    "texts": {
+      "description": {
+        "zh-Hans": "整期收录日本生活时尚杂志，换季穿搭、美发造型和家居布置都能找到灵感，还能翻阅中文译本与往期合刊。",
+        "zh-Hant": "整期收錄日本生活時尚雜誌，換季穿搭、美髮造型和居家布置都能找到靈感，也能翻閱中文譯本與過往合刊。",
+        "en": "Browse full issues of Japanese fashion and lifestyle magazines for seasonal outfits, hairstyles, and home decor ideas. You can also revisit back issues in combined editions and browse Chinese translations.",
+        "ja": "日本のファッション・暮らしの雑誌を丸ごと読めます。季節の着こなしやヘアスタイル、インテリアのヒントを探せるほか、中国語訳やバックナンバーの合併号も楽しめます。",
+        "ko": "일본 패션·생활 잡지를 한 호씩 통째로 읽을 수 있습니다. 계절 코디와 헤어스타일, 집 꾸미기 아이디어를 찾고 중국어 번역판과 지난 호 합본도 펼쳐 보세요."
+      }
+    }
+  },
+  "version": "0.1.7"
 }

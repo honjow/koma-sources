@@ -2,7 +2,7 @@
 
 ## 站点简介
 
-WEBTOON's English catalogue spans vertical-scroll series like the Original Lore Olympus and independent comics published by creators on CANVAS.
+English-language comics made for vertical scrolling, from WEBTOON Originals like Omniscient Reader to stories indie creators publish themselves on CANVAS.
 
 ## List summaries
 

@@ -15,7 +15,7 @@ fn selected_base(r: &[u8]) -> &'static [u8] {
         _ => BASE,
     }
 }
-const SOURCE_INFO: SourceInfo = SourceInfo { id:"com.manhuashe.koma", name:"漫画社 (Manhuashe)", version:env!("CARGO_PKG_VERSION"), api_version:"0.2",language:"zh",author:"Koma",description: "漫畫社的熱門書目以中國長篇漫畫為主，能找到《風起蒼嵐》《絕世武神》《精衛》。",content_rating:"nsfw" };
+const SOURCE_INFO: SourceInfo = SourceInfo { id:"com.manhuashe.koma", name:"漫画社 (Manhuashe)", version:env!("CARGO_PKG_VERSION"), api_version:"0.2",language:"zh",author:"Koma",description: "漫畫社的熱門榜常見網文改編的中國長篇漫畫，從宗門修煉鬥到末世求生。想一口氣看完整個故事，也有專門的完結書架。",content_rating:"nsfw" };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {
     search: true,
     manga_detail: true,
@@ -1101,7 +1101,7 @@ fn run_get_pages(r: &[u8]) -> u32 {
     execute("get_pages", pages(r))
 }
 fn run_get_listings(_: &[u8]) -> u32 {
-    let data="{\"listings\":[{\"id\":\"popular\",\"name\":\"热门漫画\",\"supportsPaging\":true},{\"id\":\"latest\",\"name\":\"最新漫画\",\"supportsPaging\":true}]}".as_bytes();
+    let data="{\"listings\":[{\"id\":\"popular\",\"name\":\"热门漫画\",\"supportsPaging\":true,\"supportsFilters\":false},{\"id\":\"latest\",\"name\":\"最新漫画\",\"supportsPaging\":true,\"supportsFilters\":false}]}".as_bytes();
     payload_buf()[..data.len()].copy_from_slice(data);
     write_success_payload("get_listings", data.len())
 }
@@ -1109,7 +1109,10 @@ fn run_get_home(_: &[u8]) -> u32 {
     write_error("get_home", "not_implemented", "not supported")
 }
 fn run_get_filters(_: &[u8]) -> u32 {
-    write_error("get_filters", "not_implemented", "not supported")
+    response_buffer().write_success(
+        "get_filters",
+        br#"{"useSearchForFilters":false,"filters":[]}"#,
+    )
 }
 fn run_get_settings(_: &[u8]) -> u32 {
     let p = r#"{"settings":[{"id":"preferredMirror","name":"首选镜像","kind":"select","default":"https://www.311s.com","options":[{"value":"https://www.311s.com","label":"www.311s.com"},{"value":"https://www.m206.com","label":"www.m206.com"}]}]}"#.as_bytes();

@@ -13,7 +13,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "快看是《怦然心動》《甜美的咬痕》《谷圍南亭》等中國原創條漫的連載平台。作品既有校園愛情，也有懸疑與奇幻，部分章節須購買。",
+    description: "快看的中國原創彩色條漫，從《谷圍南亭》的嶺南民俗懸疑，到獨家簽約的青春戀愛長篇，都用直式畫幅帶讀者入戲。",
     content_rating: "safe",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {
@@ -24,7 +24,7 @@ const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {
     listings: true,
     manga_list: true,
     home: false,
-    filters: true,
+    filters: false,
     settings: false,
     credentials: false,
     image_request: true,
@@ -378,7 +378,7 @@ fn browse(req: &[u8], op: &str) -> u32 {
     page_end(op, &mut n, next)
 }
 fn run_get_listings(_req: &[u8]) -> u32 {
-    let data=r#"{"listings":[{"id":"popular","name":"热门","kind":"popular"},{"id":"latest","name":"最近更新","kind":"latest"}]}"#.as_bytes();
+    let data=r#"{"listings":[{"id":"popular","name":"热门","kind":"popular","supportsFilters":false},{"id":"latest","name":"最近更新","kind":"latest","supportsFilters":false}]}"#.as_bytes();
     payload_buf()[..data.len()].copy_from_slice(data);
     write_success_payload("get_listings", data.len())
 }
@@ -637,10 +637,12 @@ fn run_get_image_request(req: &[u8]) -> u32 {
 fn run_get_home(_r: &[u8]) -> u32 {
     write_error("get_home", "not_implemented", "not supported")
 }
-fn run_get_filters(r: &[u8]) -> u32 {
-    let schema=if browse_filters_supported(r) {r###"{"filters":[{"type":"header","scope":"browse","name":"注意：不影響按標題搜索"},{"id":"genre","name":"题材","type":"select","scope":"browse","options":[{"value":"0","label":"全部"},{"value":"20","label":"恋爱"},{"value":"46","label":"古风"},{"value":"80","label":"穿越"},{"value":"77","label":"大女主"},{"value":"47","label":"青春"},{"value":"92","label":"非人类"},{"value":"22","label":"奇幻"},{"value":"48","label":"都市"},{"value":"52","label":"总裁"},{"value":"82","label":"强剧情"},{"value":"63","label":"玄幻"},{"value":"86","label":"系统"},{"value":"65","label":"悬疑"},{"value":"91","label":"末世"},{"value":"67","label":"热血"},{"value":"62","label":"萌系"},{"value":"71","label":"搞笑"},{"value":"89","label":"重生"},{"value":"68","label":"异能"},{"value":"93","label":"冒险"},{"value":"85","label":"武侠"},{"value":"72","label":"竞技"},{"value":"54","label":"正能量"}]},{"id":"region","name":"区域","type":"select","scope":"browse","options":[{"value":"1","label":"全部"},{"value":"2","label":"国漫"},{"value":"3","label":"韩漫"},{"value":"4","label":"日漫"}]},{"id":"pays","name":"属性","type":"select","scope":"browse","options":[{"value":"0","label":"全部"},{"value":"1","label":"免费"},{"value":"2","label":"付费"},{"value":"3","label":"VIP抢先看"}]},{"id":"status","name":"进度","type":"select","scope":"browse","options":[{"value":"0","label":"全部"},{"value":"1","label":"连载中"},{"value":"2","label":"已完结"}]},{"id":"sort","name":"排序","type":"select","scope":"browse","options":[{"value":"1","label":"推荐"},{"value":"2","label":"最火热"},{"value":"3","label":"新上架"}]}]}"###.as_bytes()} else {b"{\"filters\":[]}"};
-    payload_buf()[..schema.len()].copy_from_slice(schema);
-    write_success_payload("get_filters",schema.len())
+fn run_get_filters(_r: &[u8]) -> u32 {
+    // The title lookup API does not consume the catalog parameters.
+    response_buffer().write_success(
+        "get_filters",
+        br#"{"useSearchForFilters":false,"filters":[]}"#,
+    )
 }
 fn run_get_settings(_r: &[u8]) -> u32 {
     write_error("get_settings", "not_implemented", "not supported")

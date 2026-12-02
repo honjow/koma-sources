@@ -1,11 +1,11 @@
 {
-  "version": "0.1.0",
+  "version": "0.1.1",
   "author": "Koma source contributors",
   "nsfw": false,
   "contentRating": "suggestive",
   "minAppVersion": "1.5.5",
   "icon": "icon.png",
-  "useSearchForFilters": true,
+  "useSearchForFilters": false,
   "localization": {
     "version": 1,
     "defaultLocale": "en",
@@ -200,11 +200,11 @@
         "ko": "최신순"
       },
       "source.description": {
-        "zh-Hans": "饭团漫画的繁中原创短篇和连载，有《奶奶回来了！》等恐怖漫画，也有《要不要考虑喜欢我》等校园恋爱故事。仅提供公开章节。",
-        "zh-Hant": "飯糰漫畫的繁中原創短篇和連載，有《奶奶回來了！》等恐怖漫畫，也有《要不要考慮喜歡我》等校園戀愛故事。僅提供公開章節。",
-        "en": "Original Traditional Chinese serials and short comics from Fàntuán, including the horror comic 奶奶回來了！ and school romance 要不要考慮喜歡我. Only public chapters are readable.",
-        "ja": "繁体字中国語のオリジナル漫画サイト。ホラー『奶奶回來了！』や学園恋愛『要不要考慮喜歡我』など、公開話を収録。",
-        "ko": "번체 중국어 창작 만화 사이트입니다. 공포 만화 《奶奶回來了！》와 학원 로맨스 《要不要考慮喜歡我》 등 공개 회차를 제공합니다."
+        "zh-Hans": "饭团漫画以繁体中文原创故事见长，既有《奶奶回来了！》那样把恐怖藏进家里日常的短篇，也有校园里的青涩暗恋故事。",
+        "zh-Hant": "飯糰漫畫以繁體中文原創故事見長，既有《奶奶回來了！》那樣把恐怖藏進家裡日常的短篇，也有校園裡的青澀暗戀故事。",
+        "en": "Fàntuán specializes in original Traditional Chinese comics, from shorts like Grandma Is Back!, where the familiar home becomes unsettling, to stories of tentative school crushes.",
+        "ja": "繁体字中国語のオリジナル漫画が揃う飯糰漫畫。家の日常に怖さが潜む『奶奶回來了！』のような短編も、学校で芽生える初々しい片思いも読めます。",
+        "ko": "번체 중국어 창작 만화가 강점입니다. 익숙한 집 안에 공포가 숨어드는 《할머니가 돌아왔다!》 같은 단편부터 교실에서 싹트는 풋풋한 짝사랑까지 만날 수 있습니다."
       },
       "status.ongoing": {
         "zh-Hans": "连载中",
@@ -284,12 +284,19 @@
         "ko": "판퇀 만화"
       },
       "description": {
-        "zh-Hans": "饭团漫画的繁中原创短篇和连载，有《奶奶回来了！》等恐怖漫画，也有《要不要考虑喜欢我》等校园恋爱故事。仅提供公开章节。",
-        "zh-Hant": "飯糰漫畫的繁中原創短篇和連載，有《奶奶回來了！》等恐怖漫畫，也有《要不要考慮喜歡我》等校園戀愛故事。僅提供公開章節。",
-        "en": "Original Traditional Chinese serials and short comics from Fàntuán, including the horror comic 奶奶回來了！ and school romance 要不要考慮喜歡我. Only public chapters are readable.",
-        "ja": "繁体字中国語のオリジナル漫画サイト。ホラー『奶奶回來了！』や学園恋愛『要不要考慮喜歡我』など、公開話を収録。",
-        "ko": "번체 중국어 창작 만화 사이트입니다. 공포 만화 《奶奶回來了！》와 학원 로맨스 《要不要考慮喜歡我》 등 공개 회차를 제공합니다."
+        "zh-Hans": "饭团漫画以繁体中文原创故事见长，既有《奶奶回来了！》那样把恐怖藏进家里日常的短篇，也有校园里的青涩暗恋故事。",
+        "zh-Hant": "飯糰漫畫以繁體中文原創故事見長，既有《奶奶回來了！》那樣把恐怖藏進家裡日常的短篇，也有校園裡的青澀暗戀故事。",
+        "en": "Fàntuán specializes in original Traditional Chinese comics, from shorts like Grandma Is Back!, where the familiar home becomes unsettling, to stories of tentative school crushes.",
+        "ja": "繁体字中国語のオリジナル漫画が揃う飯糰漫畫。家の日常に怖さが潜む『奶奶回來了！』のような短編も、学校で芽生える初々しい片思いも読めます。",
+        "ko": "번체 중국어 창작 만화가 강점입니다. 익숙한 집 안에 공포가 숨어드는 《할머니가 돌아왔다!》 같은 단편부터 교실에서 싹트는 풋풋한 짝사랑까지 만날 수 있습니다."
       }
     }
+  },
+  "localizedDescriptions": {
+    "zh-Hans": "饭团漫画以繁体中文原创故事见长，既有《奶奶回来了！》那样把恐怖藏进家里日常的短篇，也有校园里的青涩暗恋故事。",
+    "zh-Hant": "飯糰漫畫以繁體中文原創故事見長，既有《奶奶回來了！》那樣把恐怖藏進家裡日常的短篇，也有校園裡的青澀暗戀故事。",
+    "en": "Fàntuán specializes in original Traditional Chinese comics, from shorts like Grandma Is Back!, where the familiar home becomes unsettling, to stories of tentative school crushes.",
+    "ja": "繁体字中国語のオリジナル漫画が揃う飯糰漫畫。家の日常に怖さが潜む『奶奶回來了！』のような短編も、学校で芽生える初々しい片思いも読めます。",
+    "ko": "번체 중국어 창작 만화가 강점입니다. 익숙한 집 안에 공포가 숨어드는 《할머니가 돌아왔다!》 같은 단편부터 교실에서 싹트는 풋풋한 짝사랑까지 만날 수 있습니다."
   }
 }

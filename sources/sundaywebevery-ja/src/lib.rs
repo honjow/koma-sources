@@ -39,7 +39,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     language: "ja",
     version: env!("CARGO_PKG_VERSION"),
     api_version: "0.2",
-    description: "小学館の公式マンガサイト。『名探偵コナン』などの連載や読切、夜サンデーの公開話を掲載しています。",
+    description: "小学館の公式マンガサイト。『名探偵コナン』などの少年サンデー作品と、サンデーうぇぶりから生まれた新連載が並びます。",
     author: "Koma source contributors",
     content_rating: "mixed",
 };
@@ -50,7 +50,7 @@ const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {
     pages: true,
     listings: true,
     manga_list: true,
-    filters: true,
+    filters: false,
     settings: true,
     home: false,
     credentials: false,
@@ -129,7 +129,24 @@ fn listing(args: &Value) -> Result<Vec<Value>> {
 }
 
 mod browse {
-    pub(crate) use crate::giga_browse::{filters, gigaviewer_exports, listings, page, settings};
+    use super::{giga_browse, port_catalog::Labels, Collection, Result, Value};
+    pub(crate) use giga_browse::{gigaviewer_exports, page, settings};
+
+    pub(crate) fn listings(labels: &Labels<'_>, ids: &[&str]) -> Result<Value> {
+        let mut result = giga_browse::listings(labels, ids)?;
+        if let Some(rows) = result["listings"].as_array_mut() {
+            for row in rows {
+                row["supportsFilters"] = Value::Bool(false);
+            }
+        }
+        Ok(result)
+    }
+
+    // GigaViewer collections are used by browse and empty-query search only.
+    // Keep accepting legacy requests without presenting a no-op keyword filter.
+    pub(crate) fn filters(_: &Labels<'_>, _: &[Collection]) -> Result<Value> {
+        Ok(serde_json::json!({"filters":[],"useSearchForFilters":false}))
+    }
 
     pub(crate) fn search(
         site: &super::giga::Site,

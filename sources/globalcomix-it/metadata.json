@@ -18,11 +18,11 @@
     "defaultLocale": "en",
     "messages": {
       "source.description": {
-        "zh-Hans": "GlobalComix 意大利语漫画分区，收录《Whisper ITA》等创作者发行作品。提供原站无需登录即可阅读的免费章节，订阅或购买内容仍受原站权限限制。",
-        "zh-Hant": "GlobalComix 義大利語漫畫分區，收錄《Whisper ITA》等創作者發行作品。提供原站免登入即可閱讀的免費章節，訂閱或購買內容仍受原站權限限制。",
-        "en": "GlobalComix’s Italian catalogue includes creator releases such as Whisper ITA. Read chapters offered free without signing in; subscription and purchase restrictions still apply.",
-        "ja": "『Whisper ITA』など、クリエイターが発表するイタリア語漫画を集めた GlobalComix のカタログ。ログイン不要の無料公開話を読めます。定額制や購入が必要な話は対象外です。",
-        "ko": "《Whisper ITA》 등 창작자가 공개한 이탈리아어 만화를 모은 GlobalComix 카탈로그입니다. 로그인 없이 무료로 공개된 회차를 읽을 수 있으며 구독·구매가 필요한 회차는 원본 사이트의 이용 제한을 따릅니다."
+        "zh-Hans": "意大利语目录从独立作者笔下的无声王子和声音魔法，到米兰街头的超能力故事，也收录海外漫画的意语版本。",
+        "zh-Hant": "義大利語目錄從獨立作者筆下的無聲王子和聲音魔法，到米蘭街頭的超能力故事，也收錄海外漫畫的義語版本。",
+        "en": "GlobalComix in Italian features indie stories about a silent prince in a world of voice magic and superpowers on the streets of Milan, alongside Italian editions of comics from abroad.",
+        "ja": "イタリア語版には、声が魔法になる世界の無口な王子や、ミラノの街で超能力に目覚める主人公を描いたインディーズ漫画があり、海外作品の翻訳も読めます。",
+        "ko": "이탈리아어 목록에는 목소리가 마법이 되는 세계의 말 못 하는 왕자와 밀라노 거리의 초능력자를 그린 인디 만화가 있습니다. 해외 만화의 이탈리아어판도 볼 수 있습니다."
       },
       "listing.popular": {
         "zh-Hans": "热门漫画",
@@ -190,11 +190,11 @@
         "ko": "GlobalComix"
       },
       "description": {
-        "zh-Hans": "GlobalComix 意大利语漫画分区，收录《Whisper ITA》等创作者发行作品。提供原站无需登录即可阅读的免费章节，订阅或购买内容仍受原站权限限制。",
-        "zh-Hant": "GlobalComix 義大利語漫畫分區，收錄《Whisper ITA》等創作者發行作品。提供原站免登入即可閱讀的免費章節，訂閱或購買內容仍受原站權限限制。",
-        "en": "GlobalComix’s Italian catalogue includes creator releases such as Whisper ITA. Read chapters offered free without signing in; subscription and purchase restrictions still apply.",
-        "ja": "『Whisper ITA』など、クリエイターが発表するイタリア語漫画を集めた GlobalComix のカタログ。ログイン不要の無料公開話を読めます。定額制や購入が必要な話は対象外です。",
-        "ko": "《Whisper ITA》 등 창작자가 공개한 이탈리아어 만화를 모은 GlobalComix 카탈로그입니다. 로그인 없이 무료로 공개된 회차를 읽을 수 있으며 구독·구매가 필요한 회차는 원본 사이트의 이용 제한을 따릅니다."
+        "zh-Hans": "意大利语目录从独立作者笔下的无声王子和声音魔法，到米兰街头的超能力故事，也收录海外漫画的意语版本。",
+        "zh-Hant": "義大利語目錄從獨立作者筆下的無聲王子和聲音魔法，到米蘭街頭的超能力故事，也收錄海外漫畫的義語版本。",
+        "en": "GlobalComix in Italian features indie stories about a silent prince in a world of voice magic and superpowers on the streets of Milan, alongside Italian editions of comics from abroad.",
+        "ja": "イタリア語版には、声が魔法になる世界の無口な王子や、ミラノの街で超能力に目覚める主人公を描いたインディーズ漫画があり、海外作品の翻訳も読めます。",
+        "ko": "이탈리아어 목록에는 목소리가 마법이 되는 세계의 말 못 하는 왕자와 밀라노 거리의 초능력자를 그린 인디 만화가 있습니다. 해외 만화의 이탈리아어판도 볼 수 있습니다."
       },
       "author": {
         "zh-Hans": "Koma 书源贡献者",
@@ -204,5 +204,6 @@
         "ko": "Koma 소스 기여자"
       }
     }
-  }
+  },
+  "version": "0.1.1"
 }

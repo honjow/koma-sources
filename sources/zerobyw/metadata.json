@@ -26,10 +26,33 @@
     "defaultLocale": "zh-Hans",
     "messages": {
       "source.description": {
-        "zh-Hans": "Zero搬运网的漫画资源，包含中文翻译与机翻版本；部分章节需登录或VIP权限。",
-        "zh-Hant": "Zero搬運網的漫畫資源，包含中文翻譯與機翻版本；部分章節需登入或VIP權限。",
-        "en": "Comics from Zero, including Chinese and machine-translated editions. Some chapters require login or VIP access."
+        "zh-Hans": "Zero搬运网以日漫中文译作为主，既有汉化组完成的译本，也有追更时可先尝鲜的机翻本，适合找想补的单行本和连载。",
+        "zh-Hant": "Zero搬運網以日漫中文譯作為主，既有漢化組完成的譯本，也有追更時可先嚐鮮的機翻本，適合找想補的單行本和連載。",
+        "en": "Zero focuses on Japanese manga in Chinese, with fan-translated editions and machine-translated releases for readers who want an early look at an ongoing series.",
+        "ja": "日本の漫画を中国語で楽しめるZero搬運網。翻訳グループによる版と機械翻訳版があり、単行本の読み返しや連載の先取りに使えます。",
+        "ko": "일본 만화의 중국어 번역본이 중심입니다. 번역팀이 옮긴 판본과 기계 번역본이 있어 놓친 단행본을 읽거나 연재의 다음 내용을 미리 볼 수 있습니다."
       }
     }
-  }
+  },
+  "localizedDescriptions": {
+    "zh-Hans": "Zero搬运网以日漫中文译作为主，既有汉化组完成的译本，也有追更时可先尝鲜的机翻本，适合找想补的单行本和连载。",
+    "zh-Hant": "Zero搬運網以日漫中文譯作為主，既有漢化組完成的譯本，也有追更時可先嚐鮮的機翻本，適合找想補的單行本和連載。",
+    "en": "Zero focuses on Japanese manga in Chinese, with fan-translated editions and machine-translated releases for readers who want an early look at an ongoing series.",
+    "ja": "日本の漫画を中国語で楽しめるZero搬運網。翻訳グループによる版と機械翻訳版があり、単行本の読み返しや連載の先取りに使えます。",
+    "ko": "일본 만화의 중국어 번역본이 중심입니다. 번역팀이 옮긴 판본과 기계 번역본이 있어 놓친 단행본을 읽거나 연재의 다음 내용을 미리 볼 수 있습니다."
+  },
+  "presentation": {
+    "version": 1,
+    "defaultLocale": "zh-Hans",
+    "texts": {
+      "description": {
+        "zh-Hans": "Zero搬运网以日漫中文译作为主，既有汉化组完成的译本，也有追更时可先尝鲜的机翻本，适合找想补的单行本和连载。",
+        "zh-Hant": "Zero搬運網以日漫中文譯作為主，既有漢化組完成的譯本，也有追更時可先嚐鮮的機翻本，適合找想補的單行本和連載。",
+        "en": "Zero focuses on Japanese manga in Chinese, with fan-translated editions and machine-translated releases for readers who want an early look at an ongoing series.",
+        "ja": "日本の漫画を中国語で楽しめるZero搬運網。翻訳グループによる版と機械翻訳版があり、単行本の読み返しや連載の先取りに使えます。",
+        "ko": "일본 만화의 중국어 번역본이 중심입니다. 번역팀이 옮긴 판본과 기계 번역본이 있어 놓친 단행본을 읽거나 연재의 다음 내용을 미리 볼 수 있습니다."
+      }
+    }
+  },
+  "version": "0.1.16"
 }

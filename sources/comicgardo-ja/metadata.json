@@ -174,11 +174,11 @@
         "ko": "코믹 가르도"
       },
       "source.description": {
-        "zh-Hans": "Overlap 官方漫画站，收录《平凡职业造就世界最强》等轻小说改编漫画，以及选集和完结作品。",
-        "zh-Hant": "Overlap 官方漫畫站，收錄《平凡職業造就世界最強》等輕小說改編漫畫，以及選集和完結作品。",
-        "en": "Overlap’s official manga site, featuring light novel adaptations such as Arifureta: From Commonplace to World’s Strongest, alongside anthologies and completed series.",
-        "ja": "オーバーラップの公式マンガサイト。『ありふれた職業で世界最強』などのライトノベルのコミカライズに加え、アンソロジーや連載終了作品を掲載しています。",
-        "ko": "오버랩 공식 만화 사이트로, 《흔해빠진 직업으로 세계최강》 등 라이트 노벨 원작 만화와 앤솔러지, 완결작을 제공합니다."
+        "zh-Hans": "Overlap 把自家轻小说里的幻想世界搬进漫画。从《平凡职业造就世界最强》的深渊逆袭，到异世界奇幻里的冒险与恋情。",
+        "zh-Hant": "Overlap 把自家輕小說裡的幻想世界搬進漫畫。從《平凡職業造就世界最強》的深淵逆襲，到異世界奇幻裡的冒險與戀情。",
+        "en": "Overlap brings its light novels to comics, from the abyss-to-hero arc of Arifureta: From Commonplace to World’s Strongest to otherworldly adventures and romances.",
+        "ja": "オーバーラップのライトノベルを漫画で。『ありふれた職業で世界最強』の奈落からの逆転劇をはじめ、異世界の冒険や恋が楽しめます。",
+        "ko": "오버랩의 라이트 노벨 속 세계를 만화로 만납니다. 《흔해빠진 직업으로 세계최강》의 나락에서 시작되는 역전극부터 이세계의 모험과 로맨스까지 이어집니다."
       }
     }
   },
@@ -191,5 +191,26 @@
         "comic-gardo.com"
       ]
     }
-  ]
+  ],
+  "localizedDescriptions": {
+    "zh-Hans": "Overlap 把自家轻小说里的幻想世界搬进漫画。从《平凡职业造就世界最强》的深渊逆袭，到异世界奇幻里的冒险与恋情。",
+    "zh-Hant": "Overlap 把自家輕小說裡的幻想世界搬進漫畫。從《平凡職業造就世界最強》的深淵逆襲，到異世界奇幻裡的冒險與戀情。",
+    "en": "Overlap brings its light novels to comics, from the abyss-to-hero arc of Arifureta: From Commonplace to World’s Strongest to otherworldly adventures and romances.",
+    "ja": "オーバーラップのライトノベルを漫画で。『ありふれた職業で世界最強』の奈落からの逆転劇をはじめ、異世界の冒険や恋が楽しめます。",
+    "ko": "오버랩의 라이트 노벨 속 세계를 만화로 만납니다. 《흔해빠진 직업으로 세계최강》의 나락에서 시작되는 역전극부터 이세계의 모험과 로맨스까지 이어집니다."
+  },
+  "presentation": {
+    "version": 1,
+    "defaultLocale": "ja",
+    "texts": {
+      "description": {
+        "zh-Hans": "Overlap 把自家轻小说里的幻想世界搬进漫画。从《平凡职业造就世界最强》的深渊逆袭，到异世界奇幻里的冒险与恋情。",
+        "zh-Hant": "Overlap 把自家輕小說裡的幻想世界搬進漫畫。從《平凡職業造就世界最強》的深淵逆襲，到異世界奇幻裡的冒險與戀情。",
+        "en": "Overlap brings its light novels to comics, from the abyss-to-hero arc of Arifureta: From Commonplace to World’s Strongest to otherworldly adventures and romances.",
+        "ja": "オーバーラップのライトノベルを漫画で。『ありふれた職業で世界最強』の奈落からの逆転劇をはじめ、異世界の冒険や恋が楽しめます。",
+        "ko": "오버랩의 라이트 노벨 속 세계를 만화로 만납니다. 《흔해빠진 직업으로 세계최강》의 나락에서 시작되는 역전극부터 이세계의 모험과 로맨스까지 이어집니다."
+      }
+    }
+  },
+  "version": "0.1.1"
 }

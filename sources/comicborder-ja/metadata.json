@@ -118,11 +118,11 @@
         "ko": "コミックボーダー"
       },
       "source.description": {
-        "zh-Hans": "リイド社（LEED）旗下的官方漫画站，刊载《皮肉屋魔神と死にたがりの少女 シン・悪魔の辞典》《カムヤライド》等作品，每周五更新。作品按官网首页顺序展示，可阅读当前免费公开章节。",
-        "zh-Hant": "リイド社（LEED）旗下的官方漫畫站，刊載《皮肉屋魔神と死にたがりの少女 シン・悪魔の辞典》《カムヤライド》等作品，每週五更新。作品依官網首頁順序展示，可閱讀目前免費公開章節。",
-        "en": "LEED Publishing’s official manga site features 皮肉屋魔神と死にたがりの少女 シン・悪魔の辞典 and カムヤライド, with Friday updates. Titles follow the website’s homepage order; chapters are readable while offered free.",
-        "ja": "リイド社の公式マンガサイト。『皮肉屋魔神と死にたがりの少女 シン・悪魔の辞典』『カムヤライド』などを掲載し、毎週金曜更新。作品は公式トップページの掲載順で並び、無料公開中の話を読めます。",
-        "ko": "리이드사의 공식 만화 사이트로, 《皮肉屋魔神と死にたがりの少女 シン・悪魔の辞典》와 《カムヤライド》 등을 연재하며 매주 금요일에 업데이트됩니다. 작품은 공식 홈페이지 순서로 표시되며 무료 공개 중인 회차를 읽을 수 있습니다."
+        "zh-Hans": "利伊德社的漫画网刊，既有《カムヤライド》那样重释日本古代神话的动作冒险，也给风格强烈的暗黑奇幻留出一席之地。",
+        "zh-Hant": "利伊德社的漫畫網刊，既有《カムヤライド》那樣重釋日本古代神話的動作冒險，也給風格強烈的暗黑奇幻留出一席之地。",
+        "en": "Leed’s web magazine makes room for bold dark fantasy and action adventures like Kamuy Ride, which puts a new spin on ancient Japanese myths.",
+        "ja": "リイド社のウェブ漫画誌。古代日本の神話を大胆に読み替えるアクション『カムヤライド』から、クセの強いダークファンタジーまで揃います。",
+        "ko": "리이드사의 웹 만화 잡지입니다. 일본 고대 신화를 새롭게 풀어낸 액션 《카무야라이드》부터 개성이 강한 다크 판타지까지 만날 수 있습니다."
       }
     }
   },
@@ -155,11 +155,11 @@
         "ko": "コミックボーダー"
       },
       "description": {
-        "zh-Hans": "リイド社（LEED）旗下的官方漫画站，刊载《皮肉屋魔神と死にたがりの少女 シン・悪魔の辞典》《カムヤライド》等作品，每周五更新。作品按官网首页顺序展示，可阅读当前免费公开章节。",
-        "zh-Hant": "リイド社（LEED）旗下的官方漫畫站，刊載《皮肉屋魔神と死にたがりの少女 シン・悪魔の辞典》《カムヤライド》等作品，每週五更新。作品依官網首頁順序展示，可閱讀目前免費公開章節。",
-        "en": "LEED Publishing’s official manga site features 皮肉屋魔神と死にたがりの少女 シン・悪魔の辞典 and カムヤライド, with Friday updates. Titles follow the website’s homepage order; chapters are readable while offered free.",
-        "ja": "リイド社の公式マンガサイト。『皮肉屋魔神と死にたがりの少女 シン・悪魔の辞典』『カムヤライド』などを掲載し、毎週金曜更新。作品は公式トップページの掲載順で並び、無料公開中の話を読めます。",
-        "ko": "리이드사의 공식 만화 사이트로, 《皮肉屋魔神と死にたがりの少女 シン・悪魔の辞典》와 《カムヤライド》 등을 연재하며 매주 금요일에 업데이트됩니다. 작품은 공식 홈페이지 순서로 표시되며 무료 공개 중인 회차를 읽을 수 있습니다."
+        "zh-Hans": "利伊德社的漫画网刊，既有《カムヤライド》那样重释日本古代神话的动作冒险，也给风格强烈的暗黑奇幻留出一席之地。",
+        "zh-Hant": "利伊德社的漫畫網刊，既有《カムヤライド》那樣重釋日本古代神話的動作冒險，也給風格強烈的暗黑奇幻留出一席之地。",
+        "en": "Leed’s web magazine makes room for bold dark fantasy and action adventures like Kamuy Ride, which puts a new spin on ancient Japanese myths.",
+        "ja": "リイド社のウェブ漫画誌。古代日本の神話を大胆に読み替えるアクション『カムヤライド』から、クセの強いダークファンタジーまで揃います。",
+        "ko": "리이드사의 웹 만화 잡지입니다. 일본 고대 신화를 새롭게 풀어낸 액션 《카무야라이드》부터 개성이 강한 다크 판타지까지 만날 수 있습니다."
       },
       "author": {
         "zh-Hans": "Koma 书源贡献者",
@@ -185,5 +185,13 @@
         "targetIdSegment": 3
       }
     }
-  }
+  },
+  "localizedDescriptions": {
+    "zh-Hans": "利伊德社的漫画网刊，既有《カムヤライド》那样重释日本古代神话的动作冒险，也给风格强烈的暗黑奇幻留出一席之地。",
+    "zh-Hant": "利伊德社的漫畫網刊，既有《カムヤライド》那樣重釋日本古代神話的動作冒險，也給風格強烈的暗黑奇幻留出一席之地。",
+    "en": "Leed’s web magazine makes room for bold dark fantasy and action adventures like Kamuy Ride, which puts a new spin on ancient Japanese myths.",
+    "ja": "リイド社のウェブ漫画誌。古代日本の神話を大胆に読み替えるアクション『カムヤライド』から、クセの強いダークファンタジーまで揃います。",
+    "ko": "리이드사의 웹 만화 잡지입니다. 일본 고대 신화를 새롭게 풀어낸 액션 《카무야라이드》부터 개성이 강한 다크 판타지까지 만날 수 있습니다."
+  },
+  "version": "0.1.1"
 }

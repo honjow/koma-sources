@@ -31,8 +31,8 @@ HTML 列表只解析 `.exemptComicList .exemptComic-box` 的受限数据 literal
 - 原 zip/mapNotNull 会截断长度不等的页对或忽略坏图行。遵守 Koma 已采用的不丢页边界，
   这类响应整次返回解析失败；有效重复图片保留各自位置和 PageID。
 - 无效的旧 latest 偏好按原 allowedValue 回退；明确的搜索筛选输入保持严格类型/取值校验。
-- 当前 get_filters 的实际加载请求由 fetchFilterData 门控，普通筛选元数据不发网络。
-  参考保存的 theme cache 在其 getFilterList 中不用于替代 data；本移植不另造公开缓存键。
+- `search/comic` 的关键词请求与目录分支分离，不消费目录题材、地区或榜单字段。
+  `get_filters` 返回空列表，最新栏目的原有设置和旧请求的目录分支仍由现有逻辑处理。
 
 宿主适配：
 - API 访问要求 `source_http_copymanga_api_v1`。宿主仅在 API 26 起为三个已声明的

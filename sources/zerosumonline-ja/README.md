@@ -1,8 +1,10 @@
 # ゼロサムオンライン
 
-一迅社的ゼロサムオンライン收录《馬鹿な女は愛せない、と離縁されましたので……！》《悪役のご令息のどうにかしたい日常》等女性向奇幻与恋爱漫画，提供官网当前免费公开的连载篇章。
+一迅社的女性向漫画站，书迷千金在《书虫公主》里误解王子的心意，转生贵族则忙着改写反派剧本里的命运。 [原站资料](https://zerosumonline.com/works/series)
 
-版本0.1.0，language=ja，safe / nsfw=false，最低Koma 1.5.5。
+Koma 直接打开各栏目。`get_filters` 中的筛选项使用 `scope: "search"`，随关键词提交。
+
+版本0.1.1，language=ja，safe / nsfw=false，最低Koma 1.5.5。
 
 ## 移植前的源码对照
 
@@ -16,7 +18,7 @@
 | 真实字段 | 旧DTO的slug/authors/thumbnail，对应当前JSON是tag/author/imgUrl | model::project；只以真实当前字段投影，封面/author/简介缺失保持none/[]/空；一部不完整作品不会导致整页失败 |
 | 最新/作品目录 | 原站sort=date/title/author；上游无独立热门 | listings区分最近更新(date)与作品目录(title)，不冒充热门排行；browse非search忽略默认搜索筛选 |
 | 搜索+筛选 | 上游/search?keyword=q，空词/list+sort | 一个完整/list请求，在当前完整目录的name/author内匹配归一化关键词，然后20项分页；sort仍由官方接口处理。真实支持有词+排序、无词排序；无空列表带next |
-| 无词筛选协商 | Koma正式宿主状态机契约 | get_filters仅在source_filter_search_without_query_v1协商后输出useSearchForFilters；选项scope=search；所有listings supportsFilters=false |
+| 筛选作用域 | Koma 浏览和搜索入口 | 排序随关键词提交，各浏览栏目使用原有默认顺序。 |
 | 详情 | /title?tag=slug | details/project；本次JSON字段无可信连载状态/题材，不虚构status/tags，保留unknown/[] |
 | 目录/权限 | /title返回公开chapters | chapters；按startTime与ID从旧到新，显示顺逆序独立；仅公开目录中的章节可传入viewer，越界返回chapter_locked |
 | 页表 | POST /viewer?chapter_id=id，空正文，format=json | reader校验titleTag；只取pages[].imageUrl，排除endingAds和书店入口，一次接口给整章地址，完整顺序保留 |

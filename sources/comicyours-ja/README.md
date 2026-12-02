@@ -1,6 +1,6 @@
 # COMIC Y-OURS
 
-少年画報社官方漫画站，汇集《HELLSING》《それでも町は廻っている》等代表作，以及新连载与短篇。可按原站公开范围阅读免费章节。
+少年画报社的新旧漫画在这里碰面，一边是《皇家国教骑士团》的吸血鬼激战，一边是《女仆咖啡厅》的商店街怪趣日常。
 
 源 ID `com.comicyours.ja.koma`，语言 ja，safe，0.1.0，最低 Koma 1.5.5。真实运营方：**少年画報社 / Shonengahosha**；官网页脚版权已实网核对，原始 HTML 与请求哈希在 dist/wave-19/evidence/intake.json。
 

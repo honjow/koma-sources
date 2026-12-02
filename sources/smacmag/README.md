@@ -1,6 +1,10 @@
 # SILENT MANGA AUDITION
 
-The public winning entries of the Japanese wordless manga competition. Each award entry is a standalone read. The source language is `all` because the comics are wordless. Scope is the editor-selected awards catalog, which includes international and Taiwan contests.
+日本无对白漫画大赛的获奖作品来自世界各地，几页纸就用表情、动作和分镜讲完一个故事，跨过语言也能读懂。 [原站资料](https://www.manga-audition.com/awards/)
+
+正文为无对白漫画，书源语言标记为 all。选集来自主办方国际赛和台湾赛获奖目录。
+
+Koma 直接打开各栏目。`get_filters` 中的筛选项使用 `scope: "search"`，随关键词提交。
 
 ## 移植前的源码对照
 

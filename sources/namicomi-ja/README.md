@@ -1,11 +1,15 @@
 # NamiComi（日语）
 
-源 ID `com.namicomi.ja.koma`，语言 `ja`。NamiComi 日语分区，收录《異世界令嬢が恋に落ちたのは元婚約者のおじい様でした》等创作者与发行方发布的日语章节。仅提供原站匿名可读内容。
+日语区有独立作者面向海外读者发表的连载，部分作品备有日文和英文版，方便对照着读，也能分享给朋友。 [原站目录](https://namicomi.com/ja/discover/comics)
+
+源 ID `com.namicomi.ja.koma`，语言 `ja`。
+
+Koma 直接打开各栏目。`get_filters` 中的筛选项使用 `scope: "search"`，随关键词提交。
 
 | 行为 | 固定上游 → 宿主 → 本源消费位置 |
 | --- | --- |
 | 语言 | 固定上游 lang=ja，extLang 不触发特殊映射而保持 ja；SOURCE_INFO 与 typed Chapter.language 均为 ja。API availableTranslatedLanguages[]=ja / translatedLanguages[]=ja。 |
-| 列表、搜索和分页 | getPopularManga/getLatestUpdates/getSearchMangaList → get_manga_list/search → list。热门浏览量降序，最新及关键词默认发布时间降序，20项一页，args.page.cursor 保留offset，核对total与每页实际数量。浏览可读性默认all，非空搜索默认available，两个作用域独立。 |
+| 列表、搜索和分页 | getPopularManga/getLatestUpdates/getSearchMangaList → get_manga_list/search → list。热门浏览量降序，最新及关键词默认发布时间降序，20项一页，args.page.cursor 保留offset，核对total与每页实际数量。浏览保持可读性默认 all，关键词搜索默认 available。 |
 | 筛选 | Filters.kt → get_filters → filter_schema/apply_filters。可读性、分级、状态、排序、包含/排除标签与and/or；fetchFilterData 加动态及三态能力协商后读 /title/tags。 |
 | 详情 | get_manga → detail → /title/{id}，标题和简介 ja → en → 首个站方值，公开链接 /ja/title/。这是本语言的显式回退；不改变旧源。 |
 | 目录、组与权限 | get_chapters → chapters，卷章双降序，每批200，核对总量、组织、作品与 translatedLanguage=ja，保留卷号、小数章、分组与稳定阅读顺序。/gating/check 只采用匿名返回的逐章授权，不绕过锁定。 |
@@ -25,7 +29,7 @@
 
 ## 本语言分区实网对照
 
-2026-11-28 独立探测官网 /ja、热门/最新/关键词及免费可读条件。原站 hasAvailableChapters=true、availableTranslatedLanguages[]=ja 返回 63 部作品；代表作《異世界令嬢が恋に落ちたのは元婚約者のおじい様でした》，API 目录 3 章，样本公开话 44 页，初探前3张原图全部HTTP 200并成功解码。最终包内 source.wasm 的重新联网验证以 dist/wave-17/verification.json 为准。
+2026-11-28 独立探测官网 /ja、热门/最新/关键词及免费可读条件。原站 hasAvailableChapters=true、availableTranslatedLanguages[]=ja 返回 63 部作品；抽样作品的 API 目录 3 章，样本公开话 44 页，初探前3张原图全部HTTP 200并成功解码。最终包内 source.wasm 的重新联网验证以 dist/wave-17/verification.json 为准。
 
 本次只新增语言分身，不抽取或修改既有实现。按固定上游 build.gradle.kts 声明，lang 与 extLang 均为 ja，Mihon计算键精确为 `namicomi/ja/1`。完整继承意大利语源的显式请求校验、匿名gating、游标和章节分组；不移植账号登录、付费权限回退。
 

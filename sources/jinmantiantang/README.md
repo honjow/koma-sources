@@ -19,7 +19,7 @@
 
 | 行为 | 上游与 Koma 实现 |
 | --- | --- |
-| 匿名列表与检索 | `Jinmantiantang.getPopularManga`、`getLatestUpdates`、`getSearchManga` 对应 `get_manga_list`、`search`。保留热门、最新、ID 和地址直达、文字、分类及标签搜索、原分页。动态分类和标签由 `get_filters` 读取 `/categories`。宿主将所选值交给 `get_manga_list` 或 `search`，源内 `list` 按 API 原样编码分类 slug（包括大小写），默认 `c=0` 对应最新 A 漫。禁漫汉化组按 [官网搜索入口](https://18comic.ink/search/photos?main_tag=0&search_query=%E7%A6%81%E6%BC%AB%E6%B1%89%E5%8C%96%E7%BB%84) 使用站内搜索。保留有合法作品 ID 的空标题条目，由宿主显示原有编号备用标题。 |
+| 匿名列表与检索 | `Jinmantiantang.getPopularManga`、`getLatestUpdates`、`getSearchManga` 对应 `get_manga_list`、`search`。保留热门、最新、ID 和地址直达、文字、分类及标签搜索、原分页。搜索标签由 `get_filters` 从 `/categories` 的标签区读取；旧目录参数继续受理。宿主将所选值交给 `get_manga_list` 或 `search`，源内 `list` 按 API 原样编码分类 slug（包括大小写），默认 `c=0` 对应最新 A 漫。禁漫汉化组按 [官网搜索入口](https://18comic.ink/search/photos?main_tag=0&search_query=%E7%A6%81%E6%BC%AB%E6%B1%89%E5%8C%96%E7%BB%84) 使用站内搜索。保留有合法作品 ID 的空标题条目，由宿主显示原有编号备用标题。 |
 | 作品与章节 | `fetchMangaUpdate` 对应 `get_manga`、`get_chapters`。保留原标题实体处理、详情字段、分集标题和顺序。章 ID 包含作品与章节原始身份。正文先验证所属目录，页 ID 使用原始位置，重复位置照常保留。 |
 | 正文图片 | `ScrambledImageInterceptor` 的原条带算法映射为必需 `jm_stripes_v1`。包声明、`get_pages` 和 `get_image_request` 一起交给 Koma。正式 App 在可选图片处理前按行数还原，真实 GIF 依实际字节透传。封面有独立作品校验，无解扰提示。 |
 | 镜像与限流 | 匿名 API 从上游服务目录取主机。Koma 的每次 WASM 实例复用已有私有会话保存非敏感主机，网络失败按代失效。专属限流按 API origin 共用 3 次/2 秒，普通封面和图片请求不计入 API 窗口。 |
@@ -28,3 +28,7 @@
 请求需要 `source_rate_limit_jm_v1`。需解扰的图片需要 `source_required_image_decode_jm_stripes_v1`。缺少能力时返回明确提示。匿名 API 的传输失败、原站拒绝和已移除作品或章节分别处理。
 
 本地以 73 部真实作品、4842 个目录位置和 9142 个页图位置验证匿名路径。生产解扰算法与 8 张真实条带图的独立还原结果逐像素一致。原图标和许可见 [ASSET_SOURCES.md](ASSET_SOURCES.md)、[LICENSE](LICENSE)、[NOTICE](NOTICE) 和 [THIRD_PARTY_LICENSES.txt](THIRD_PARTY_LICENSES.txt)。
+
+## Koma 栏目与关键词搜索
+
+`get_filters` 仅展示关键词请求会消费的标签、排序和搜索范围，`search` 把关键词与所选标签送往原站搜索。类型和时间属于目录请求，收藏属于原站账号入口。

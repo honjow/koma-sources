@@ -1,6 +1,10 @@
 # GlobalComix（法语）
 
-源 ID `com.globalcomix.fr.koma`，语言 `fr`，NSFW。收录 GlobalComix 法语独立漫画与创作者发行作品，例如《Entwined》；阅读范围依原站匿名授权，不能读取的章节不会绕过权限。
+法语目录把独立漫画和各地创作者的法语版放在一起，可以在暗色奇幻、带寓言味的动物短篇和校园百合间换着读。
+
+文案核对依据为对应语种的 [GlobalComix 目录](https://globalcomix.com/browse/fr/comics) 和实际目录接口返回的作品页，取样 [样本 1](https://globalcomix.com/c/cat-goat-dog), [样本 2](https://globalcomix.com/c/cheerleader-x-goth-gl-)。
+
+源 ID `com.globalcomix.fr.koma`，语言 `fr`，分级 NSFW。
 
 | 行为 | 上游 → Koma → 本源实际消费 |
 | --- | --- |

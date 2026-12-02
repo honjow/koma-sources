@@ -198,11 +198,11 @@
         "ko": "응답이 너무 커서 전체를 불러올 수 없습니다."
       },
       "source.description": {
-        "zh-Hans": "Joymii Hub 按模特整理 Joymii 摄影图集，包括 Lily B 的 Lonely Passion 与 Paula S 的 Beautiful Jewel。每套保留原站照片顺序，排除视频条目。",
-        "zh-Hant": "Joymii Hub 按模特兒整理 Joymii 攝影圖集，包括 Lily B 的 Lonely Passion 與 Paula S 的 Beautiful Jewel。每套保留原站照片順序，排除影片項目。",
-        "en": "Joymii Hub organizes Joymii photo sets by model, including Lily B’s Lonely Passion and Paula S’s Beautiful Jewel. Photos retain the site’s original order; video entries are excluded.",
-        "ja": "Joymii Hubでは、Lily BのLonely PassionやPaula SのBeautiful Jewelなど、Joymiiの写真集をモデル別に探せます。写真は原サイトの掲載順で、動画は対象外です。",
-        "ko": "Joymii Hub는 Lily B의 Lonely Passion과 Paula S의 Beautiful Jewel 등 Joymii 화보를 모델별로 모아 제공합니다. 사진은 원래 순서를 유지하며 동영상 항목은 제외합니다."
+        "zh-Hans": "这里的成人摄影套图像电影剧照，暖色室内光与人物特写交替，同一场景从全景到细节，靠一组镜头铺出情绪。",
+        "zh-Hant": "這裡的成人攝影套圖像電影劇照，暖色室內光與人物特寫交替，同一場景從全景到細節，靠一組鏡頭鋪出情緒。",
+        "en": "Joymii Hub collects adult photo sets with a cinematic feel. Warm interiors, wider establishing shots and close-ups build a mood across each sequence.",
+        "ja": "Joymiiの成人向け写真集は映画のスチールのよう。暖色の室内で、引きのショットとクローズアップを織り交ぜ、ひとつの場面の空気を伝えます。",
+        "ko": "Joymii의 성인 화보는 영화 스틸처럼 보입니다. 따뜻한 실내 조명 아래 넓은 장면과 인물 클로즈업을 오가며 한 장면의 분위기를 담아냅니다."
       },
       "source.name": {
         "zh-Hans": "Joymii Hub",
@@ -240,12 +240,13 @@
         "ko": "Joymii Hub"
       },
       "description": {
-        "zh-Hans": "Joymii Hub 按模特整理 Joymii 摄影图集，包括 Lily B 的 Lonely Passion 与 Paula S 的 Beautiful Jewel。每套保留原站照片顺序，排除视频条目。",
-        "zh-Hant": "Joymii Hub 按模特兒整理 Joymii 攝影圖集，包括 Lily B 的 Lonely Passion 與 Paula S 的 Beautiful Jewel。每套保留原站照片順序，排除影片項目。",
-        "en": "Joymii Hub organizes Joymii photo sets by model, including Lily B’s Lonely Passion and Paula S’s Beautiful Jewel. Photos retain the site’s original order; video entries are excluded.",
-        "ja": "Joymii Hubでは、Lily BのLonely PassionやPaula SのBeautiful Jewelなど、Joymiiの写真集をモデル別に探せます。写真は原サイトの掲載順で、動画は対象外です。",
-        "ko": "Joymii Hub는 Lily B의 Lonely Passion과 Paula S의 Beautiful Jewel 등 Joymii 화보를 모델별로 모아 제공합니다. 사진은 원래 순서를 유지하며 동영상 항목은 제외합니다."
+        "zh-Hans": "这里的成人摄影套图像电影剧照，暖色室内光与人物特写交替，同一场景从全景到细节，靠一组镜头铺出情绪。",
+        "zh-Hant": "這裡的成人攝影套圖像電影劇照，暖色室內光與人物特寫交替，同一場景從全景到細節，靠一組鏡頭鋪出情緒。",
+        "en": "Joymii Hub collects adult photo sets with a cinematic feel. Warm interiors, wider establishing shots and close-ups build a mood across each sequence.",
+        "ja": "Joymiiの成人向け写真集は映画のスチールのよう。暖色の室内で、引きのショットとクローズアップを織り交ぜ、ひとつの場面の空気を伝えます。",
+        "ko": "Joymii의 성인 화보는 영화 스틸처럼 보입니다. 따뜻한 실내 조명 아래 넓은 장면과 인물 클로즈업을 오가며 한 장면의 분위기를 담아냅니다."
       }
     }
-  }
+  },
+  "version": "0.1.1"
 }

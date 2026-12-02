@@ -31,7 +31,7 @@ const METADATA: &[u8] = include_bytes!("../metadata.json");
 const SOURCE_INFO: SourceInfo = SourceInfo {
     id: "com.mangapill.en.koma", name: "Mangapill", language: "en",
     version: env!("CARGO_PKG_VERSION"), api_version: "0.2",
-    description: "An English manga library featuring One Piece, Berserk and Gachiakuta, with one-shots, doujinshi and original English comics. The site no longer carries manhwa.",
+    description: "A clean reading layout for Japanese manga in English. Catch up on new chapters, revisit older classics, or dig into one-shots and fan comics.",
     author: "Koma source contributors", content_rating: "mixed",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {
@@ -503,7 +503,7 @@ fn run_get_listings(r: &[u8]) -> u32 {
 fn run_get_filters(r: &[u8]) -> u32 {
     call("get_filters", r, |a| {
         if a["listingId"].as_str().is_some_and(|s| !s.is_empty()) {
-            return Ok(json!({"filters":[]}));
+            return Ok(json!({"filters":[],"useSearchForFilters":false}));
         }
         let l = Labels::new(METADATA, r)?;
         let mut filters = Vec::new();
@@ -512,9 +512,9 @@ fn run_get_filters(r: &[u8]) -> u32 {
                 .iter()
                 .map(|v| Ok(json!({"value":v,"label":l.text(&format!("option.{key}.{v}"),v)?})))
                 .collect::<Result<Vec<_>>>()?;
-            filters.push(json!({"id":key,"type":if key=="genre"{"multiselect"}else{"select"},"name":l.text(&format!("filter.{key}"),key)?,"default":if key=="genre"{json!([])}else{json!("")},"options":options}));
+            filters.push(json!({"id":key,"scope":"search","type":if key=="genre"{"multiselect"}else{"select"},"name":l.text(&format!("filter.{key}"),key)?,"default":if key=="genre"{json!([])}else{json!("")},"options":options}));
         }
-        Ok(json!({"filters":filters}))
+        Ok(json!({"filters":filters,"useSearchForFilters":false}))
     })
 }
 fn run_get_settings(r: &[u8]) -> u32 {

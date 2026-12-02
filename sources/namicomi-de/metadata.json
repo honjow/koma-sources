@@ -34,11 +34,11 @@
     "defaultLocale": "en",
     "messages": {
       "source.description": {
-        "zh-Hans": "NamiComi 德语分区，收录《Verliebt in den Großvater meines Ex-Verlobten》等创作者与发行方发布的德语章节。仅提供原站匿名可读内容。",
-        "zh-Hant": "NamiComi 德語分區，收錄《Verliebt in den Großvater meines Ex-Verlobten》等創作者與發行方發布的德語章節。僅提供原站免登入可讀內容。",
-        "en": "NamiComi’s German catalogue includes creator and publisher releases such as Verliebt in den Großvater meines Ex-Verlobten. Reading is limited to chapters available without signing in.",
-        "ja": "『Verliebt in den Großvater meines Ex-Verlobten』など、作家や出版社の作品を掲載する NamiComi のドイツ語版。ログイン不要の公開話を読めます。",
-        "ko": "《Verliebt in den Großvater meines Ex-Verlobten》 등 창작자와 출판사가 공개한 독일어 회차를 제공하는 NamiComi 분류입니다. 로그인 없이 읽을 수 있는 회차만 제공합니다."
+        "zh-Hans": "用德语读独立作者画的反套路恋爱和日常怪谈，从被附身后意外动心的大小姐，到假装凡人和朋友相处的死神。",
+        "zh-Hant": "用德語讀獨立作者畫的反套路戀愛和日常怪談，從被附身後意外動心的大小姐，到假裝凡人和朋友相處的死神。",
+        "en": "Read offbeat romance and supernatural slice-of-life comics in German, from a lady whose love life changes after a possession to a Grim Reaper posing as a mortal to see a friend.",
+        "ja": "ドイツ語で読む一風変わった恋愛と怪異の日常。異世界の女性に乗り移られて思わぬ恋をする令嬢や、友人の前で人間のふりをする死神が登場します。",
+        "ko": "독일어로 읽는 색다른 로맨스와 일상 속 괴담입니다. 빙의로 뜻밖의 사랑을 만난 영애부터 친구와 지내려고 인간인 척하는 사신까지 등장합니다."
       },
       "listing.popular": {
         "zh-Hans": "热门漫画",
@@ -497,11 +497,11 @@
         "ko": "NamiComi"
       },
       "description": {
-        "zh-Hans": "NamiComi 德语分区，收录《Verliebt in den Großvater meines Ex-Verlobten》等创作者与发行方发布的德语章节。仅提供原站匿名可读内容。",
-        "zh-Hant": "NamiComi 德語分區，收錄《Verliebt in den Großvater meines Ex-Verlobten》等創作者與發行方發布的德語章節。僅提供原站免登入可讀內容。",
-        "en": "NamiComi’s German catalogue includes creator and publisher releases such as Verliebt in den Großvater meines Ex-Verlobten. Reading is limited to chapters available without signing in.",
-        "ja": "『Verliebt in den Großvater meines Ex-Verlobten』など、作家や出版社の作品を掲載する NamiComi のドイツ語版。ログイン不要の公開話を読めます。",
-        "ko": "《Verliebt in den Großvater meines Ex-Verlobten》 등 창작자와 출판사가 공개한 독일어 회차를 제공하는 NamiComi 분류입니다. 로그인 없이 읽을 수 있는 회차만 제공합니다."
+        "zh-Hans": "用德语读独立作者画的反套路恋爱和日常怪谈，从被附身后意外动心的大小姐，到假装凡人和朋友相处的死神。",
+        "zh-Hant": "用德語讀獨立作者畫的反套路戀愛和日常怪談，從被附身後意外動心的大小姐，到假裝凡人和朋友相處的死神。",
+        "en": "Read offbeat romance and supernatural slice-of-life comics in German, from a lady whose love life changes after a possession to a Grim Reaper posing as a mortal to see a friend.",
+        "ja": "ドイツ語で読む一風変わった恋愛と怪異の日常。異世界の女性に乗り移られて思わぬ恋をする令嬢や、友人の前で人間のふりをする死神が登場します。",
+        "ko": "독일어로 읽는 색다른 로맨스와 일상 속 괴담입니다. 빙의로 뜻밖의 사랑을 만난 영애부터 친구와 지내려고 인간인 척하는 사신까지 등장합니다."
       },
       "author": {
         "zh-Hans": "Koma 书源贡献者",
@@ -511,5 +511,6 @@
         "ko": "Koma 소스 기여자"
       }
     }
-  }
+  },
+  "version": "0.1.1"
 }

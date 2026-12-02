@@ -4,12 +4,12 @@
   "homepage": "https://kirapo.jp/meteor",
   "language": "ja",
   "author": "Koma source contributors",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "nsfw": false,
   "contentRating": "suggestive",
   "minAppVersion": "1.5.5",
   "icon": "icon.png",
-  "useSearchForFilters": true,
+  "useSearchForFilters": false,
   "requestLimits": [
     {
       "group": "comicmeteor-ja-public",
@@ -221,11 +221,11 @@
         "ko": "최신작"
       },
       "source.description": {
-        "zh-Hans": "Flex Comix 的 COMICメテオ 日语漫画品牌，收录《邪神ちゃんドロップキック》等作品的公开章节。",
-        "zh-Hant": "Flex Comix 的 COMICメテオ 日語漫畫品牌，收錄《邪神ちゃんドロップキック》等作品的公開章節。",
-        "en": "Flex Comix’s COMIC Meteor label on Kiraboshi Portal, with public Japanese chapters including 邪神ちゃんドロップキック.",
-        "ja": "きらポで公開されるフレックスコミックスのCOMICメテオ作品。『邪神ちゃんドロップキック』などの公開エピソードを収録。",
-        "ko": "키라포에서 제공하는 플렉스 코믹스의 COMIC 메테오 작품입니다. 『邪神ちゃんドロップキック』 등의 공개 회차를 제공합니다."
+        "zh-Hans": "流星漫画网刊主打奇想与冒险，《邪神与厨二病少女》把恶魔召唤变成同居闹剧，也有少年漫画式的奇幻冒险和热血对战。",
+        "zh-Hant": "流星漫畫網刊主打奇想與冒險，《邪神與廚二病少女》把惡魔召喚變成同居鬧劇，也有少年漫畫式的奇幻冒險和熱血對戰。",
+        "en": "Flex Comix’s COMIC Meteor features fantasy adventures and big battles alongside offbeat comedies like Dropkick on My Devil!, where summoning a demon turns into a roommate farce.",
+        "ja": "フレックスコミックスのウェブ漫画誌。悪魔召喚が同居騒動になる『邪神ちゃんドロップキック』のようなギャグも、ファンタジーの冒険やバトルも楽しめます。",
+        "ko": "플렉스 코믹스의 웹 만화 잡지입니다. 악마 소환이 동거 소동으로 이어지는 《사신 짱 드롭킥》 같은 코미디와 판타지 모험, 열혈 배틀을 만날 수 있습니다."
       },
       "source.name": {
         "zh-Hans": "COMICメテオ",
@@ -249,5 +249,25 @@
   ],
   "wasmBuild": {
     "imageProcessorCrate": "koma_polaris_ptimg_processor"
+  },
+  "localizedDescriptions": {
+    "zh-Hans": "流星漫画网刊主打奇想与冒险，《邪神与厨二病少女》把恶魔召唤变成同居闹剧，也有少年漫画式的奇幻冒险和热血对战。",
+    "zh-Hant": "流星漫畫網刊主打奇想與冒險，《邪神與廚二病少女》把惡魔召喚變成同居鬧劇，也有少年漫畫式的奇幻冒險和熱血對戰。",
+    "en": "Flex Comix’s COMIC Meteor features fantasy adventures and big battles alongside offbeat comedies like Dropkick on My Devil!, where summoning a demon turns into a roommate farce.",
+    "ja": "フレックスコミックスのウェブ漫画誌。悪魔召喚が同居騒動になる『邪神ちゃんドロップキック』のようなギャグも、ファンタジーの冒険やバトルも楽しめます。",
+    "ko": "플렉스 코믹스의 웹 만화 잡지입니다. 악마 소환이 동거 소동으로 이어지는 《사신 짱 드롭킥》 같은 코미디와 판타지 모험, 열혈 배틀을 만날 수 있습니다."
+  },
+  "presentation": {
+    "version": 1,
+    "defaultLocale": "en",
+    "texts": {
+      "description": {
+        "zh-Hans": "流星漫画网刊主打奇想与冒险，《邪神与厨二病少女》把恶魔召唤变成同居闹剧，也有少年漫画式的奇幻冒险和热血对战。",
+        "zh-Hant": "流星漫畫網刊主打奇想與冒險，《邪神與廚二病少女》把惡魔召喚變成同居鬧劇，也有少年漫畫式的奇幻冒險和熱血對戰。",
+        "en": "Flex Comix’s COMIC Meteor features fantasy adventures and big battles alongside offbeat comedies like Dropkick on My Devil!, where summoning a demon turns into a roommate farce.",
+        "ja": "フレックスコミックスのウェブ漫画誌。悪魔召喚が同居騒動になる『邪神ちゃんドロップキック』のようなギャグも、ファンタジーの冒険やバトルも楽しめます。",
+        "ko": "플렉스 코믹스의 웹 만화 잡지입니다. 악마 소환이 동거 소동으로 이어지는 《사신 짱 드롭킥》 같은 코미디와 판타지 모험, 열혈 배틀을 만날 수 있습니다."
+      }
+    }
   }
 }

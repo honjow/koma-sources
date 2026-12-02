@@ -8,7 +8,7 @@ const CLIENT: &str = "Koma-Source-poorlydrawnlines/0.1.0";
 const HAS_SETTINGS: bool = false;
 const HAS_FILTERS: bool = true;
 const ORDER_KEY: &str = "chapterOrder_poorlydrawnlines";
-const DESCRIPTION: &str = "Reza Farazmand’s Poorly Drawn Lines turns everyday life into absurd encounters between people and animals, including strips such as On the Road and Through it All. This edition covers the creator’s comic category, excluding blog posts, book promotions, news and animation announcements.";
+const DESCRIPTION: &str = "Reza Farazmand gives his animals a few lines and a straight face, then lets an ordinary conversation take a wonderfully absurd turn in the last panel.";
 const METADATA: &[u8] = include_bytes!("../metadata.json");
 const SOURCE_INFO: SourceInfo = SourceInfo {
     id: ID,

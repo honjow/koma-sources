@@ -5,11 +5,11 @@ use koma_source_sdk::{build_get_request, decode_json_body_into, host};
 const SOURCE_INFO: SourceInfo = SourceInfo {
     id: "com.ncsoft.bns.zh-hant.koma",
     name: "劍靈官方繁中漫畫",
-    version: "0.1.4",
+    version: env!("CARGO_PKG_VERSION"),
     api_version: "0.2",
     language: "zh-Hant",
     author: "Koma",
-    description: "NCsoft 台服劍靈官網「無塵篇」官方漫畫，收錄《悲運的徒弟，無塵》與《慟哭的星》上下兩集，共三個閱讀單元，公開瀏覽無需登入。",
+    description: "台服《劍靈》官漫從無日峰的同門往事寫起，講述洪門弟子無塵如何走上歧途，以及他對師兄弟始終割捨不下的牽掛。",
     content_rating: "unknown",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {
@@ -912,7 +912,7 @@ fn run_get_image_request(req: &[u8]) -> u32 {
     result("get_image_request", inner(req))
 }
 fn run_get_listings(_req: &[u8]) -> u32 {
-    let b = "{\"listings\":[{\"id\":\"listing:official\",\"name\":\"官方漫畫\"}]}".as_bytes();
+    let b = "{\"listings\":[{\"id\":\"listing:official\",\"name\":\"官方漫畫\",\"supportsFilters\":false}]}".as_bytes();
     payload_buf()[..b.len()].copy_from_slice(b);
     write_success_payload("get_listings", b.len())
 }
@@ -920,7 +920,10 @@ fn run_get_home(_req: &[u8]) -> u32 {
     write_error("get_home", "not_implemented", "")
 }
 fn run_get_filters(_req: &[u8]) -> u32 {
-    write_error("get_filters", "not_implemented", "")
+    response_buffer().write_success(
+        "get_filters",
+        br#"{"useSearchForFilters":false,"filters":[]}"#,
+    )
 }
 fn run_get_settings(_req: &[u8]) -> u32 {
     write_error("get_settings", "not_implemented", "")

@@ -2,7 +2,7 @@
   "id": "com.badmachinery.en.koma",
   "sourceId": "com.badmachinery.en.koma",
   "name": "Bad Machinery",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "language": "en",
   "homepage": "https://badmachinery.com",
   "nsfw": false,
@@ -27,11 +27,11 @@
         "ko": "Bad Machinery"
       },
       "description": {
-        "zh-Hans": "John Allison 的作者官网，收录《Circus Windows》《Author Unknown》及《Solver》等公开故事与原文附记。按站方故事目录分卷阅读，付费商店和 Patreon 提前阅读不在收录范围内。",
-        "zh-Hant": "John Allison 的作者官網，收錄《Circus Windows》《Author Unknown》與《Solver》等公開故事及原文附記。依站方故事目錄閱讀，付費商店與 Patreon 搶先閱讀不在收錄範圍內。",
-        "en": "John Allison’s official site publishes Circus Windows, Author Unknown, Solver and other serial stories with the original author notes. This edition follows the public story archive and excludes store purchases and Patreon previews.",
-        "ja": "John Allisonの公式サイトで公開されている『Circus Windows』『Author Unknown』『Solver』などの連作と作者コメントを収録。公式のストーリー目次に沿って読み進められ、有料書籍やPatreon先行公開は含みません。",
-        "ko": "John Allison의 공식 사이트에서 공개한 『Circus Windows』, 『Author Unknown』, 『Solver』 등의 연작과 작가 후기를 제공합니다. 공식 이야기 목차를 따르며 유료 도서와 Patreon 선공개는 포함하지 않습니다."
+        "zh-Hans": "英国漫画家约翰·艾利森的作者站，跟着《Solver》里的洛蒂和朋友们解谜，怪事总和英式俏皮对白及小镇人情搅在一起。",
+        "zh-Hant": "英國漫畫家約翰・艾利森的作者站，跟著《Solver》裡的洛蒂和朋友們解謎，怪事總和英式俏皮對白及小鎮人情攪在一起。",
+        "en": "British cartoonist John Allison’s own site follows Lottie and friends in Solver, where strange mysteries mingle with quick British banter and small-town relationships.",
+        "ja": "英国の漫画家ジョン・アリソンの個人サイト。『Solver』のロッティと仲間たちが出会う怪事件に、英国らしい軽妙な会話と町の人間模様が絡みます。",
+        "ko": "영국 만화가 존 앨리슨의 작가 사이트입니다. 《Solver》의 로티와 친구들이 풀어 가는 기묘한 사건에 재치 있는 영국식 대화와 동네 사람들의 사연이 얽힙니다."
       }
     }
   },
@@ -264,11 +264,11 @@
         "ko": "Bad Machinery"
       },
       "source.description": {
-        "zh-Hans": "John Allison 的作者官网，收录《Circus Windows》《Author Unknown》及《Solver》等公开故事与原文附记。按站方故事目录分卷阅读，付费商店和 Patreon 提前阅读不在收录范围内。",
-        "zh-Hant": "John Allison 的作者官網，收錄《Circus Windows》《Author Unknown》與《Solver》等公開故事及原文附記。依站方故事目錄閱讀，付費商店與 Patreon 搶先閱讀不在收錄範圍內。",
-        "en": "John Allison’s official site publishes Circus Windows, Author Unknown, Solver and other serial stories with the original author notes. This edition follows the public story archive and excludes store purchases and Patreon previews.",
-        "ja": "John Allisonの公式サイトで公開されている『Circus Windows』『Author Unknown』『Solver』などの連作と作者コメントを収録。公式のストーリー目次に沿って読み進められ、有料書籍やPatreon先行公開は含みません。",
-        "ko": "John Allison의 공식 사이트에서 공개한 『Circus Windows』, 『Author Unknown』, 『Solver』 등의 연작과 작가 후기를 제공합니다. 공식 이야기 목차를 따르며 유료 도서와 Patreon 선공개는 포함하지 않습니다."
+        "zh-Hans": "英国漫画家约翰·艾利森的作者站，跟着《Solver》里的洛蒂和朋友们解谜，怪事总和英式俏皮对白及小镇人情搅在一起。",
+        "zh-Hant": "英國漫畫家約翰・艾利森的作者站，跟著《Solver》裡的洛蒂和朋友們解謎，怪事總和英式俏皮對白及小鎮人情攪在一起。",
+        "en": "British cartoonist John Allison’s own site follows Lottie and friends in Solver, where strange mysteries mingle with quick British banter and small-town relationships.",
+        "ja": "英国の漫画家ジョン・アリソンの個人サイト。『Solver』のロッティと仲間たちが出会う怪事件に、英国らしい軽妙な会話と町の人間模様が絡みます。",
+        "ko": "영국 만화가 존 앨리슨의 작가 사이트입니다. 《Solver》의 로티와 친구들이 풀어 가는 기묘한 사건에 재치 있는 영국식 대화와 동네 사람들의 사연이 얽힙니다."
       },
       "listing.ongoing": {
         "zh-Hans": "连载中",
@@ -328,7 +328,7 @@
       }
     }
   },
-  "useSearchForFilters": true,
+  "useSearchForFilters": false,
   "requestLimits": [
     {
       "group": "badmachinery-en-site",
@@ -355,5 +355,12 @@
       "processing": "保持原生像素与填色，居中置于透明正方形画布；不放大、不重绘、不添加圆角/阴影。",
       "notes": "官网当前head明确引用的512px站点图标原件；不是外站图片代理。"
     }
+  },
+  "localizedDescriptions": {
+    "zh-Hans": "英国漫画家约翰·艾利森的作者站，跟着《Solver》里的洛蒂和朋友们解谜，怪事总和英式俏皮对白及小镇人情搅在一起。",
+    "zh-Hant": "英國漫畫家約翰・艾利森的作者站，跟著《Solver》裡的洛蒂和朋友們解謎，怪事總和英式俏皮對白及小鎮人情攪在一起。",
+    "en": "British cartoonist John Allison’s own site follows Lottie and friends in Solver, where strange mysteries mingle with quick British banter and small-town relationships.",
+    "ja": "英国の漫画家ジョン・アリソンの個人サイト。『Solver』のロッティと仲間たちが出会う怪事件に、英国らしい軽妙な会話と町の人間模様が絡みます。",
+    "ko": "영국 만화가 존 앨리슨의 작가 사이트입니다. 《Solver》의 로티와 친구들이 풀어 가는 기묘한 사건에 재치 있는 영국식 대화와 동네 사람들의 사연이 얽힙니다."
   }
 }

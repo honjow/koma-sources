@@ -1,6 +1,12 @@
 # NamiComi（西班牙语）
 
-源 ID `com.namicomi.es.koma`，公开语言 `es`，分级 safe。收录创作者在 NamiComi 发布的西班牙语章节，例如《RE: united》的西语版；站方真实语言标识为 `es-es`。
+用欧洲西班牙语读独立奇幻，从分隔天地的兄妹冒险，到原本以西语创作的神话改编漫画，能碰到不同画风的连载。
+
+文案核对依据为按章节语言查询的 [NamiComi 目录](https://api.namicomi.com/title/search?availableTranslatedLanguages%5B%5D=es-es&hasAvailableChapters=true)，取样 `re-united`、`alma-oscura-the-awakening`。
+
+栏目使用各自原有榜单排序。可读性、评级、状态、排序和动态标签的筛选入口在关键词搜索中提供。
+
+源 ID `com.namicomi.es.koma`，公开语言 `es`，站点章节语种 `es-es`，分级 safe。
 
 | 行为 | 上游 → Koma → 本源实际消费 |
 | --- | --- |

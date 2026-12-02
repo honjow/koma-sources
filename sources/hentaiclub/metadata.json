@@ -35,9 +35,32 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hant": "紳士俱樂部的漫畫圖集，按題材標籤整理，並分為 R-15 與 R-18 分類；每部圖集整冊閱讀。",
-        "zh-Hans": "绅士俱乐部的漫画图集，按题材标签整理，并分为 R-15 与 R-18 分类；每部图集整册阅读。",
-        "en": "HentaiClub’s tagged comic galleries are organized into R-15 and R-18 categories. Each gallery is read as a complete book."
+        "zh-Hans": "绅士会所收录游戏和动漫角色的真人扮装写真，同一角色常有不同服装版本。每组按整册编排，可以顺着拍摄主题翻看。",
+        "zh-Hant": "紳士會所收錄遊戲和動漫角色的真人角色扮演寫真，同一角色常有不同服裝版本。每組按整冊編排，可以順著拍攝主題翻看。",
+        "en": "HentaiClub collects cosplay photo shoots of game and anime characters. You will often find the same character in different outfits, with each themed shoot collected in one album.",
+        "ja": "ゲームやアニメのキャラクターの実写コスプレ写真集。同じキャラクターでも衣装違いの撮影があり、テーマごとに一冊のアルバムにまとまっています。",
+        "ko": "게임과 애니메이션 캐릭터의 실사 코스프레 사진을 모았습니다. 같은 캐릭터도 여러 의상으로 만날 수 있으며, 촬영 주제마다 앨범 한 권에 담았습니다."
+      }
+    }
+  },
+  "version": "0.1.9",
+  "localizedDescriptions": {
+    "zh-Hans": "绅士会所收录游戏和动漫角色的真人扮装写真，同一角色常有不同服装版本。每组按整册编排，可以顺着拍摄主题翻看。",
+    "zh-Hant": "紳士會所收錄遊戲和動漫角色的真人角色扮演寫真，同一角色常有不同服裝版本。每組按整冊編排，可以順著拍攝主題翻看。",
+    "en": "HentaiClub collects cosplay photo shoots of game and anime characters. You will often find the same character in different outfits, with each themed shoot collected in one album.",
+    "ja": "ゲームやアニメのキャラクターの実写コスプレ写真集。同じキャラクターでも衣装違いの撮影があり、テーマごとに一冊のアルバムにまとまっています。",
+    "ko": "게임과 애니메이션 캐릭터의 실사 코스프레 사진을 모았습니다. 같은 캐릭터도 여러 의상으로 만날 수 있으며, 촬영 주제마다 앨범 한 권에 담았습니다."
+  },
+  "presentation": {
+    "version": 1,
+    "defaultLocale": "zh-Hant",
+    "texts": {
+      "description": {
+        "zh-Hans": "绅士会所收录游戏和动漫角色的真人扮装写真，同一角色常有不同服装版本。每组按整册编排，可以顺着拍摄主题翻看。",
+        "zh-Hant": "紳士會所收錄遊戲和動漫角色的真人角色扮演寫真，同一角色常有不同服裝版本。每組按整冊編排，可以順著拍攝主題翻看。",
+        "en": "HentaiClub collects cosplay photo shoots of game and anime characters. You will often find the same character in different outfits, with each themed shoot collected in one album.",
+        "ja": "ゲームやアニメのキャラクターの実写コスプレ写真集。同じキャラクターでも衣装違いの撮影があり、テーマごとに一冊のアルバムにまとまっています。",
+        "ko": "게임과 애니메이션 캐릭터의 실사 코스프레 사진을 모았습니다. 같은 캐릭터도 여러 의상으로 만날 수 있으며, 촬영 주제마다 앨범 한 권에 담았습니다."
       }
     }
   }

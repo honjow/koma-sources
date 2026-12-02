@@ -57,7 +57,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "漫畫1234收錄國漫、日漫、韓漫、歐美及同人漫畫，包含熱血冒險、戀愛日常與四格等作品。",
+    description: "漫畫一二三四把中國長篇、韓漫條漫和歐美漫畫擺在同一處，還留有同人漫畫專區，追完主線也能接著找不同畫風的故事。",
     content_rating: "safe",
 };
 
@@ -69,7 +69,7 @@ const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {
     listings: true,
     manga_list: true,
     home: false,
-    filters: true,
+    filters: false,
     settings: false,
     image_request: true,
     credentials: false,
@@ -1017,7 +1017,7 @@ pub extern "C" fn koma_source_get_pages(req_ptr: u32, req_len: u32) -> u32 {
 
 #[no_mangle]
 pub extern "C" fn koma_source_get_listings(_req_ptr: u32, _req_len: u32) -> u32 {
-    response_buffer().write_success("get_listings", "{\"listings\":[{\"id\":\"popular\",\"name\":\"热门\"},{\"id\":\"latest\",\"name\":\"最新\"}]}".as_bytes())
+    response_buffer().write_success("get_listings", "{\"listings\":[{\"id\":\"popular\",\"name\":\"热门\",\"supportsFilters\":false},{\"id\":\"latest\",\"name\":\"最新\",\"supportsFilters\":false}]}".as_bytes())
 }
 
 #[no_mangle]
@@ -1027,63 +1027,14 @@ pub extern "C" fn koma_source_get_home(_req_ptr: u32, _req_len: u32) -> u32 {
 
 #[no_mangle]
 pub extern "C" fn koma_source_get_filters(req_ptr: u32, req_len: u32) -> u32 {
-    let Some(req) = read_request(req_ptr, req_len) else {
+    if read_request(req_ptr, req_len).is_none() {
         return write_error("get_filters", "invalid_request", "empty request");
-    };
-    // Older hosts have no scope contract: preserve the 0.1.4 empty schema.
-    let supported = json_object_member(req, b"hostFeatures").map(|v| {
-        let v = trim_ascii(v);
-        v.starts_with(b"[") && v.ends_with(b"]") && v[1..v.len()-1].split(|c| *c == b',')
-            .any(|item| trim_ascii(item) == b"\"source_filter_scope_header_v1\"")
-    }).unwrap_or(false);
-    if !supported { return response_buffer().write_success("get_filters", br#"{"filters":[]}"#); }
-    let fetch_supported = json_object_member(req, b"hostFeatures").map(|v| {
-        let v=trim_ascii(v); v.starts_with(b"[") && v.ends_with(b"]") && v[1..v.len()-1].split(|c| *c==b',')
-            .any(|item| trim_ascii(item)==b"\"source_filter_fetching_v1\"")
-    }).unwrap_or(false);
-    let fetching = fetch_supported && json_object_member(args(req), b"fetchFilterData") == Some(b"true".as_slice());
-    if fetch_supported && !fetching {
-        // The stable genre ID keeps a saved value until options arrive on demand.
-        return response_buffer().write_success("get_filters", r#"{"supportsFilterFetching":true,"filters":[{"id":"genre","name":"题材","type":"select","scope":"browse","default":"0"},{"id":"status","name":"状态","type":"select","scope":"browse","options":[{"value":"0","label":"全部"},{"value":"1","label":"连载"},{"value":"2","label":"完结"}],"default":"0"},{"id":"sort","name":"排序","type":"select","scope":"browse","options":[{"value":"id","label":"最新"},{"value":"hits","label":"热门"},{"value":"addtime","label":"更新"}]}]}"#.as_bytes());
     }
-    let out = payload_buf();
-    let mut n = 0;
-    let prefix = if fetch_supported { br#"{"supportsFilterFetching":true,"filters":["#.as_slice() } else { br#"{"filters":["#.as_slice() };
-    if !write_bytes(out, &mut n, prefix) { return write_error("get_filters", "internal_error", "overflow"); }
-    let mut genre_written = false;
-    let fetched = fetch_body(b"https://m.wmh1234.com/category/");
-    if fetching { if let Err(e) = fetched { let (code,message)=fetch_error_code(e); return write_error("get_filters",code,message); } }
-    // Older scope-aware hosts keep their original eager, optional fetch.
-    if let Ok(len) = fetched {
-        let html = unsafe { core::slice::from_raw_parts(core::ptr::addr_of!(BODY_BUF).cast::<u8>(), len) };
-        if let Ok(d) = html_parse(html) {
-            let doc = OwnedDescriptor(d);
-            if let Ok(batch) = DescriptorBatch::select(doc.0, b"a.filter-tag") {
-                if batch.count > 0 && batch.count <= 512 {
-                    let mut entries = 0;
-                    let mut options = [0; 32768];
-                    let mut used = 0;
-                    for i in 0..batch.count {
-                        let Some(node) = batch.at(i) else { continue };
-                        let mut h = [0; 256]; let mut t = [0; 512];
-                        let Some(href) = attr_into(node, b"href", &mut h) else { continue };
-                        // The page also marks status/sort links filter-tag; only
-                        // the provider's tags route is a genre option.
-                        let Some(id) = href.strip_prefix(b"/category/tags/") else { continue };
-                        let Some(name) = text_into(node, &mut t) else { continue };
-                        if name.is_empty() || id.len() > 10 || number(id).is_none() { continue; }
-                        if !(entries == 0 || write_bytes(&mut options, &mut used, b",")) || !write_bytes(&mut options, &mut used, br##"{"value":""##) || !write_bytes(&mut options, &mut used, id) || !write_bytes(&mut options, &mut used, br##"","label":""##) || !append_json_escaped(&mut options, &mut used, name) || !write_bytes(&mut options, &mut used, br#""}"#) { return write_error("get_filters", "internal_error", "genre overflow"); }
-                        entries += 1;
-                    }
-                    if entries > 0 && (!write_bytes(out, &mut n, r#"{"id":"genre","name":"题材","type":"select","scope":"browse","options":["#.as_bytes()) || !write_bytes(out, &mut n, &options[..used]) || !write_bytes(out, &mut n, br#"],"default":"0"},"#)) { return write_error("get_filters", "internal_error", "overflow"); }
-                    genre_written = entries > 0;
-                }
-            }
-        }
-    }
-    if fetching && !genre_written { return write_error("get_filters", "parse_error", "genre options unavailable"); }
-    if !write_bytes(out, &mut n, r#"{"id":"status","name":"状态","type":"select","scope":"browse","options":[{"value":"0","label":"全部"},{"value":"1","label":"连载"},{"value":"2","label":"完结"}],"default":"0"},{"id":"sort","name":"排序","type":"select","scope":"browse","options":[{"value":"id","label":"最新"},{"value":"hits","label":"热门"},{"value":"addtime","label":"更新"}]}]}"#.as_bytes()) { return write_error("get_filters", "internal_error", "overflow"); }
-    write_success_payload("get_filters", n)
+    // The directory route handles filters only without a keyword.
+    response_buffer().write_success(
+        "get_filters",
+        br#"{"useSearchForFilters":false,"filters":[]}"#,
+    )
 }
 
 #[no_mangle]

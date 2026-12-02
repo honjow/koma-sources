@@ -29,9 +29,32 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hant": "92漫畫收錄連載分話、單行本及其他分組作品，書目按少年、少女、青年等讀者分類整理。",
-        "zh-Hans": "92漫画收录连载分话、单行本及其他分组作品，书目按少年、少女、青年等读者分类整理。",
-        "en": "92 Manhua carries serialized chapters, collected volumes and other editions, with shonen, shojo and seinen catalogue sections."
+        "zh-Hans": "九二漫画保留不少日漫的高清单行本，同一部作品也可能有连载分话和番外。想补旧作时，可以按卷慢慢读完整篇故事。",
+        "zh-Hant": "九二漫畫保留不少日漫的高清單行本，同一部作品也可能有連載分話和番外。想補舊作時，可以按卷慢慢讀完整篇故事。",
+        "en": "92 Manga carries high-resolution Japanese collected volumes, sometimes alongside serialized chapters and extras for the same title. Older stories can be revisited volume by volume.",
+        "ja": "九二漫画には日本漫画の高画質な単行本が豊富で、作品によっては連載版や番外編もあります。昔の作品を一巻ずつ読み返すのに向いています。",
+        "ko": "92만화에는 일본 만화 고화질 단행본이 많고, 같은 작품의 연재분이나 외전도 함께 실릴 때가 있습니다. 오래된 작품을 권별로 다시 읽기 좋습니다."
+      }
+    }
+  },
+  "version": "0.1.15",
+  "localizedDescriptions": {
+    "zh-Hans": "九二漫画保留不少日漫的高清单行本，同一部作品也可能有连载分话和番外。想补旧作时，可以按卷慢慢读完整篇故事。",
+    "zh-Hant": "九二漫畫保留不少日漫的高清單行本，同一部作品也可能有連載分話和番外。想補舊作時，可以按卷慢慢讀完整篇故事。",
+    "en": "92 Manga carries high-resolution Japanese collected volumes, sometimes alongside serialized chapters and extras for the same title. Older stories can be revisited volume by volume.",
+    "ja": "九二漫画には日本漫画の高画質な単行本が豊富で、作品によっては連載版や番外編もあります。昔の作品を一巻ずつ読み返すのに向いています。",
+    "ko": "92만화에는 일본 만화 고화질 단행본이 많고, 같은 작품의 연재분이나 외전도 함께 실릴 때가 있습니다. 오래된 작품을 권별로 다시 읽기 좋습니다."
+  },
+  "presentation": {
+    "version": 1,
+    "defaultLocale": "zh-Hant",
+    "texts": {
+      "description": {
+        "zh-Hans": "九二漫画保留不少日漫的高清单行本，同一部作品也可能有连载分话和番外。想补旧作时，可以按卷慢慢读完整篇故事。",
+        "zh-Hant": "九二漫畫保留不少日漫的高清單行本，同一部作品也可能有連載分話和番外。想補舊作時，可以按卷慢慢讀完整篇故事。",
+        "en": "92 Manga carries high-resolution Japanese collected volumes, sometimes alongside serialized chapters and extras for the same title. Older stories can be revisited volume by volume.",
+        "ja": "九二漫画には日本漫画の高画質な単行本が豊富で、作品によっては連載版や番外編もあります。昔の作品を一巻ずつ読み返すのに向いています。",
+        "ko": "92만화에는 일본 만화 고화질 단행본이 많고, 같은 작품의 연재분이나 외전도 함께 실릴 때가 있습니다. 오래된 작품을 권별로 다시 읽기 좋습니다."
       }
     }
   }

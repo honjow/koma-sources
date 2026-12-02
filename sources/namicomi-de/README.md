@@ -1,6 +1,12 @@
 # NamiComi（德语）
 
-源 ID `com.namicomi.de.koma`，语言 `de`。NamiComi 德语分区，收录《Verliebt in den Großvater meines Ex-Verlobten》等创作者与发行方发布的德语章节。仅提供原站匿名可读内容。
+用德语读独立作者画的反套路恋爱和日常怪谈，从被附身后意外动心的大小姐，到假装凡人和朋友相处的死神。
+
+文案核对依据为按章节语言查询的 [NamiComi 目录](https://api.namicomi.com/title/search?availableTranslatedLanguages%5B%5D=de&hasAvailableChapters=true)，取样 `falling-in-love-with-my-ex-fiance-s-grandfather`、`i-m-mortal`。
+
+栏目使用各自原有榜单排序。可读性、评级、状态、排序和动态标签的筛选入口在关键词搜索中提供。
+
+源 ID `com.namicomi.de.koma`，语言 `de`。
 
 | 行为 | 固定上游 → 宿主 → 本源消费位置 |
 | --- | --- |

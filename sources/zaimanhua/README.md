@@ -1,10 +1,10 @@
 # 再漫画
 
-## 0.1.15 簡介與多語言顯示
+## 0.1.16 簡介與多語言顯示
 
-再漫畫收錄日韓、港台、大陸及歐美漫畫，涵蓋冒險、戀愛與科幻等題材。部分章節受原站帳號或等級限制。
+再漫畫把國產網路連載和日漫、韓漫放在同一個中文書庫，除了追更，還能從章節吐槽裡看到讀者對劇情反轉的即時反應。
 
-零參 `source_info` 固定使用以上基準簡介；`metadata.localization` 僅新增 `source.description` 的繁中、簡中與英文文案，供支援的宿主顯示。
+零參 `source_info` 固定使用以上基準簡介；`metadata.localization` 提供 `source.description` 的繁中、簡中、英文、日文與韓文文案，供支援的宿主顯示。
 
 当前源版本 `0.1.11`，稳定身份 `com.zaimanhua.koma`；官方移动主页 `https://m.zaimanhua.com`，API 保持 `https://v4api.zaimanhua.com/app/v1`。官方原图标及素材归属见 `ASSET_SOURCES.md`。
 

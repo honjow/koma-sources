@@ -16,9 +16,32 @@
     "defaultLocale": "zh-Hans",
     "messages": {
       "source.description": {
-        "zh-Hans": "咚漫的简体中文连载漫画，按星期安排更新。本源阅读范围限原站公开章节。",
-        "zh-Hant": "咚漫的簡體中文連載漫畫，按星期安排更新。本源閱讀範圍限原站公開章節。",
-        "en": "Simplified Chinese serial comics from Dongman, with a weekly update schedule. Reading is limited to publicly available episodes."
+        "zh-Hans": "咚漫把韩国网漫和中国原创连载带到简中条漫书架。彩色长画幅从校园恋爱滑到都市悬疑，还能按星期追更。",
+        "zh-Hant": "咚漫把韓國網漫和中國原創連載帶到簡中條漫書架。彩色長畫幅從校園戀愛滑到都市懸疑，還能按星期追更。",
+        "en": "Dongman brings Korean webtoons and original Chinese series to readers in Simplified Chinese. Scroll through full-color school romances and urban thrillers, with a weekly schedule for ongoing stories.",
+        "ja": "韓国ウェブトゥーンと中国オリジナルの連載を簡体字中国語で。学園恋愛から都会のサスペンスまで、カラーの縦読み漫画を曜日ごとに追えます。",
+        "ko": "한국 웹툰과 중국 오리지널 연재작을 간체 중국어로 읽을 수 있습니다. 학원 로맨스부터 도시 스릴러까지 컬러 세로 만화를 요일별로 따라갈 수 있습니다."
+      }
+    }
+  },
+  "version": "0.1.11",
+  "localizedDescriptions": {
+    "zh-Hans": "咚漫把韩国网漫和中国原创连载带到简中条漫书架。彩色长画幅从校园恋爱滑到都市悬疑，还能按星期追更。",
+    "zh-Hant": "咚漫把韓國網漫和中國原創連載帶到簡中條漫書架。彩色長畫幅從校園戀愛滑到都市懸疑，還能按星期追更。",
+    "en": "Dongman brings Korean webtoons and original Chinese series to readers in Simplified Chinese. Scroll through full-color school romances and urban thrillers, with a weekly schedule for ongoing stories.",
+    "ja": "韓国ウェブトゥーンと中国オリジナルの連載を簡体字中国語で。学園恋愛から都会のサスペンスまで、カラーの縦読み漫画を曜日ごとに追えます。",
+    "ko": "한국 웹툰과 중국 오리지널 연재작을 간체 중국어로 읽을 수 있습니다. 학원 로맨스부터 도시 스릴러까지 컬러 세로 만화를 요일별로 따라갈 수 있습니다."
+  },
+  "presentation": {
+    "version": 1,
+    "defaultLocale": "zh-Hans",
+    "texts": {
+      "description": {
+        "zh-Hans": "咚漫把韩国网漫和中国原创连载带到简中条漫书架。彩色长画幅从校园恋爱滑到都市悬疑，还能按星期追更。",
+        "zh-Hant": "咚漫把韓國網漫和中國原創連載帶到簡中條漫書架。彩色長畫幅從校園戀愛滑到都市懸疑，還能按星期追更。",
+        "en": "Dongman brings Korean webtoons and original Chinese series to readers in Simplified Chinese. Scroll through full-color school romances and urban thrillers, with a weekly schedule for ongoing stories.",
+        "ja": "韓国ウェブトゥーンと中国オリジナルの連載を簡体字中国語で。学園恋愛から都会のサスペンスまで、カラーの縦読み漫画を曜日ごとに追えます。",
+        "ko": "한국 웹툰과 중국 오리지널 연재작을 간체 중국어로 읽을 수 있습니다. 학원 로맨스부터 도시 스릴러까지 컬러 세로 만화를 요일별로 따라갈 수 있습니다."
       }
     }
   }

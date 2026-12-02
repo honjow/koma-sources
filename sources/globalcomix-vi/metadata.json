@@ -18,11 +18,11 @@
     "defaultLocale": "en",
     "messages": {
       "source.description": {
-        "zh-Hans": "GlobalComix 越南语漫画分区，收录《HAPPY the Series》等创作者作品的越南语版本。仅提供原站无需登录即可阅读的免费章节。",
-        "zh-Hant": "GlobalComix 越南語漫畫分區，收錄《HAPPY the Series》等創作者作品的越南語版本。僅提供原站免登入即可閱讀的免費章節。",
-        "en": "GlobalComix’s Vietnamese catalogue includes creator releases such as HAPPY the Series. Reading is limited to chapters available free without signing in.",
-        "ja": "『HAPPY the Series』などのベトナム語版を掲載する GlobalComix のカタログ。ログイン不要の無料公開話を読めます。",
-        "ko": "《HAPPY the Series》 등 창작자 작품의 베트남어판을 제공하는 GlobalComix 카탈로그입니다. 로그인 없이 무료로 공개된 회차만 읽을 수 있습니다."
+        "zh-Hans": "越南语独立漫画里，神秘族群共居在元素石创造的土地上，还有借超自然寄生展开的冒险，以及海外漫画的越语译本。",
+        "zh-Hant": "越南語獨立漫畫裡，神祕族群共居在元素石創造的土地上，還有由超自然寄生展開的冒險，以及海外漫畫的越語譯本。",
+        "en": "GlobalComix in Vietnamese features indie adventures in lands shaped by elemental stones, stories of supernatural symbiosis and Vietnamese editions of overseas comics.",
+        "ja": "ベトナム語版には、元素の石が生み出した地で暮らす不思議な種族の物語、超常の存在との共生を描く冒険、海外漫画のベトナム語版が並びます。",
+        "ko": "베트남어 목록에서는 원소의 돌이 만든 땅의 신비한 종족 이야기와 초자연적 공생에서 시작되는 모험, 해외 만화의 베트남어판을 만날 수 있습니다."
       },
       "listing.popular": {
         "zh-Hans": "热门漫画",
@@ -190,11 +190,11 @@
         "ko": "GlobalComix"
       },
       "description": {
-        "zh-Hans": "GlobalComix 越南语漫画分区，收录《HAPPY the Series》等创作者作品的越南语版本。仅提供原站无需登录即可阅读的免费章节。",
-        "zh-Hant": "GlobalComix 越南語漫畫分區，收錄《HAPPY the Series》等創作者作品的越南語版本。僅提供原站免登入即可閱讀的免費章節。",
-        "en": "GlobalComix’s Vietnamese catalogue includes creator releases such as HAPPY the Series. Reading is limited to chapters available free without signing in.",
-        "ja": "『HAPPY the Series』などのベトナム語版を掲載する GlobalComix のカタログ。ログイン不要の無料公開話を読めます。",
-        "ko": "《HAPPY the Series》 등 창작자 작품의 베트남어판을 제공하는 GlobalComix 카탈로그입니다. 로그인 없이 무료로 공개된 회차만 읽을 수 있습니다."
+        "zh-Hans": "越南语独立漫画里，神秘族群共居在元素石创造的土地上，还有借超自然寄生展开的冒险，以及海外漫画的越语译本。",
+        "zh-Hant": "越南語獨立漫畫裡，神祕族群共居在元素石創造的土地上，還有由超自然寄生展開的冒險，以及海外漫畫的越語譯本。",
+        "en": "GlobalComix in Vietnamese features indie adventures in lands shaped by elemental stones, stories of supernatural symbiosis and Vietnamese editions of overseas comics.",
+        "ja": "ベトナム語版には、元素の石が生み出した地で暮らす不思議な種族の物語、超常の存在との共生を描く冒険、海外漫画のベトナム語版が並びます。",
+        "ko": "베트남어 목록에서는 원소의 돌이 만든 땅의 신비한 종족 이야기와 초자연적 공생에서 시작되는 모험, 해외 만화의 베트남어판을 만날 수 있습니다."
       },
       "author": {
         "zh-Hans": "Koma 书源贡献者",
@@ -207,5 +207,6 @@
   },
   "id": "com.globalcomix.vi.koma",
   "nsfw": true,
-  "contentRating": "nsfw"
+  "contentRating": "nsfw",
+  "version": "0.1.1"
 }

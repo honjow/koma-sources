@@ -35,3 +35,7 @@
 0章不算可读通过：同租约当前进程安全标签事后有界读取stdout/stderr均0B，不能据此断言HTTP/章节成功或错误。现get_chapters仍请求同getDetail并读mangaEpisode/mangaWords/mangaRolls；已有同实体真实详情三数组全空。正式012 WASM对该保留响应离线回放实际ok:true/items[]。同一真实响应明确 mangaHideReason=“抱歉,该漫画已经被屏蔽”、authority=0；其readMode建议外站搜索，未跟随。该保留样本已能解释自身空目录，但未保留Native当次完整响应，不冒逐字绑定。网页HTML的成年确认只是隐藏通用模板，当前DM5_ISSHOWADULT=False，不能冒成本次原因；不重复API、不绕屏蔽或夹带章节分类修改。安全日志manhuaren012-safe-log237-001/run-metadata.json；离线原件manhuaren012-chapters10684-retained-offline.json。
 
 搜索先解码请求中的 JSON 转义，再按既有站点请求规则编码用户输入；空查询、分页和其他已有行为保持不变。
+
+## Koma 栏目与关键词搜索
+
+Koma 的 `get_listings` 将上游目录的更新、新作、完结状态上提为栏目，`get_manga_list` 将其映射到原 `sort` 值 1、2、3，复用同一个目录取数方法。关键词搜索走 `getSearchManga`，只传关键词及页偏移，因此 `get_filters` 返回空列表。

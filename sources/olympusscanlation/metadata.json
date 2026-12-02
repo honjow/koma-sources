@@ -1,4 +1,5 @@
 {
+  "version": "0.1.1",
   "icon": "icon.png",
   "homepage": "https://olympusxyz.com",
   "nsfw": false,
@@ -10,6 +11,13 @@
     "en": "Olympus Scanlation",
     "ja": "Olympus Scanlation",
     "ko": "Olympus Scanlation"
+  },
+  "localizedDescriptions": {
+    "zh-Hans": "西语漫画译组擅长魔法学院、奇幻重生与动作条漫，更新节奏稳定，适合追着连载看主角一路闯关变强。",
+    "zh-Hant": "西語漫畫翻譯組擅長魔法學院、奇幻重生與動作條漫，更新節奏穩定，適合跟著連載看主角一路闖關變強。",
+    "en": "A Spanish-language scanlation group with regular updates of magic-academy, fantasy reincarnation, and action webtoons. Follow the characters as they grow stronger with each new challenge.",
+    "ja": "魔法学園、転生ファンタジー、アクション系の縦読み漫画を得意とするスペイン語の翻訳グループです。定期的な更新で、難関を越えて強くなる主人公を追えます。",
+    "ko": "마법 학교, 판타지 환생물, 액션 웹툰을 스페인어로 옮기는 팀입니다. 꾸준히 올라오는 최신화를 따라 주인공이 난관을 넘고 강해지는 과정을 즐길 수 있습니다."
   },
   "localization": {
     "version": 1,
@@ -135,11 +143,11 @@
         "ko": "Olympus Scanlation"
       },
       "source.description": {
-        "zh-Hans": "Olympus Scanlation 的西班牙语漫画，收录《El Blinker genio de la academia mágica》等奇幻连载，可按原站题材与连载状态选读；不含文字小说。",
-        "zh-Hant": "Olympus Scanlation 的西班牙語漫畫，收錄《El Blinker genio de la academia mágica》等奇幻連載，可按原站題材與連載狀態選讀；不含文字小說。",
-        "en": "Spanish-language comics from Olympus Scanlation, including the fantasy serial El Blinker genio de la academia mágica, with the site’s genre and publication-status catalog. Prose novels are excluded.",
-        "ja": "Olympus Scanlationのスペイン語漫画。ファンタジー連載『El Blinker genio de la academia mágica』などを掲載し、原サイトのジャンルや連載状況から探せます。文字だけの小説は含めません。",
-        "ko": "Olympus Scanlation의 스페인어 만화로, 판타지 연재작 El Blinker genio de la academia mágica 등을 원본 사이트의 장르와 연재 상태별로 볼 수 있습니다. 글로만 된 소설은 제외합니다."
+        "zh-Hans": "西语漫画译组擅长魔法学院、奇幻重生与动作条漫，更新节奏稳定，适合追着连载看主角一路闯关变强。",
+        "zh-Hant": "西語漫畫翻譯組擅長魔法學院、奇幻重生與動作條漫，更新節奏穩定，適合跟著連載看主角一路闖關變強。",
+        "en": "A Spanish-language scanlation group with regular updates of magic-academy, fantasy reincarnation, and action webtoons. Follow the characters as they grow stronger with each new challenge.",
+        "ja": "魔法学園、転生ファンタジー、アクション系の縦読み漫画を得意とするスペイン語の翻訳グループです。定期的な更新で、難関を越えて強くなる主人公を追えます。",
+        "ko": "마법 학교, 판타지 환생물, 액션 웹툰을 스페인어로 옮기는 팀입니다. 꾸준히 올라오는 최신화를 따라 주인공이 난관을 넘고 강해지는 과정을 즐길 수 있습니다."
       },
       "filter.order": {
         "zh-Hans": "排序",
@@ -749,11 +757,11 @@
         "ko": "Olympus Scanlation"
       },
       "description": {
-        "zh-Hans": "Olympus Scanlation 的西班牙语漫画，收录《El Blinker genio de la academia mágica》等奇幻连载，可按原站题材与连载状态选读；不含文字小说。",
-        "zh-Hant": "Olympus Scanlation 的西班牙語漫畫，收錄《El Blinker genio de la academia mágica》等奇幻連載，可按原站題材與連載狀態選讀；不含文字小說。",
-        "en": "Spanish-language comics from Olympus Scanlation, including the fantasy serial El Blinker genio de la academia mágica, with the site’s genre and publication-status catalog. Prose novels are excluded.",
-        "ja": "Olympus Scanlationのスペイン語漫画。ファンタジー連載『El Blinker genio de la academia mágica』などを掲載し、原サイトのジャンルや連載状況から探せます。文字だけの小説は含めません。",
-        "ko": "Olympus Scanlation의 스페인어 만화로, 판타지 연재작 El Blinker genio de la academia mágica 등을 원본 사이트의 장르와 연재 상태별로 볼 수 있습니다. 글로만 된 소설은 제외합니다."
+        "zh-Hans": "西语漫画译组擅长魔法学院、奇幻重生与动作条漫，更新节奏稳定，适合追着连载看主角一路闯关变强。",
+        "zh-Hant": "西語漫畫翻譯組擅長魔法學院、奇幻重生與動作條漫，更新節奏穩定，適合跟著連載看主角一路闖關變強。",
+        "en": "A Spanish-language scanlation group with regular updates of magic-academy, fantasy reincarnation, and action webtoons. Follow the characters as they grow stronger with each new challenge.",
+        "ja": "魔法学園、転生ファンタジー、アクション系の縦読み漫画を得意とするスペイン語の翻訳グループです。定期的な更新で、難関を越えて強くなる主人公を追えます。",
+        "ko": "마법 학교, 판타지 환생물, 액션 웹툰을 스페인어로 옮기는 팀입니다. 꾸준히 올라오는 최신화를 따라 주인공이 난관을 넘고 강해지는 과정을 즐길 수 있습니다."
       }
     }
   },

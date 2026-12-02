@@ -1,6 +1,8 @@
 # GlobalComix（西班牙语）
 
-GlobalComix 西班牙语漫画分区，收录《DBS: BLACK F》等创作者发行作品。提供原站无需登录即可阅读的免费章节，订阅或购买内容仍受原站权限限制。
+西语目录把独立作者的漫画和海外图像小说译本放在一起，从中世纪罪案读到悬空城市，也能找到原创的超级英雄故事。
+
+文案核对依据为对应语种的 [GlobalComix 目录](https://globalcomix.com/browse/es/comics) 和实际目录接口返回的作品页，取样 [样本 1](https://globalcomix.com/c/nottingham), [样本 2](https://globalcomix.com/c/freakier-than-normal)。
 
 ID `com.globalcomix.es.koma`，语言`es`，版本0.1.0，API0.2，contentRating/nsfw均为nsfw/true，最低Koma1.5.5。零参SOURCE_INFO固定为英文简介，与五语metadata/presentation同一文案投影。新三源仅共享globalcomix_common.rs、globalcomix_ui.rs和globalcomix_comments.rs；既有GlobalComix源零改动。
 

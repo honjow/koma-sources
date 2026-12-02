@@ -145,7 +145,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "en",
     author: "Koma",
-    description: "Manga in multiple languages. Chapter language is selectable, with English as default; externally hosted chapters are excluded.",
+    description: "A manga library maintained by translators and fans. Chapters in several languages and releases from different scanlation groups share a title page, so you can follow the team you know.",
     content_rating: "unknown",
 };
 
@@ -436,7 +436,7 @@ fn run_search(req: &[u8]) -> u32 {
         && append_content_rating_query(url_buf, &mut url_cursor, req, true)
         && write_bytes(url_buf, &mut url_cursor, original_language::query(req, b"originalLanguage_en", true));
     if !ok { return write_error("search", "internal_error", "url overflow"); }
-    // The same visible filters apply to search as to the catalogue. Missing or
+    // The visible filters refine keyword search. Missing or
     // default values retain the original search URL and API relevance order.
     let filters = json_object_member(args, b"filters").unwrap_or(b"{}");
     for (key, prefix) in [(b"status".as_slice(),b"&status%5B%5D=".as_slice()),(b"demographic".as_slice(),b"&publicationDemographic%5B%5D=".as_slice())] {
@@ -1155,7 +1155,7 @@ fn run_get_listings(_req: &[u8]) -> u32 {
     // A listing is a browse entry point, not a manga result. Keep these stable
     // identifiers so every host can render a semantic browse menu without a
     // network request, then let get_manga_list resolve the corresponding order.
-    const LISTINGS_JSON: &[u8] = br#"{"listings":[{"id":"listing:popular","name":"Popular","kind":"popular"},{"id":"listing:latest","name":"Latest Updates","kind":"latest"},{"id":"listing:top_rated","name":"Top Rated","kind":"top_rated"}]}"#;
+    const LISTINGS_JSON: &[u8] = br#"{"listings":[{"id":"listing:popular","name":"Popular","kind":"popular","supportsFilters":false},{"id":"listing:latest","name":"Latest Updates","kind":"latest","supportsFilters":false},{"id":"listing:top_rated","name":"Top Rated","kind":"top_rated","supportsFilters":false}]}"#;
     let payload = payload_buf();
     if LISTINGS_JSON.len() > payload.len() {
         return write_error("get_listings", "internal_error", "overflow");
@@ -1170,7 +1170,7 @@ fn run_get_filters(_req: &[u8]) -> u32 {
     // MangaDex filters: status, contentRating, publicationDemographic, order
     // We keep a static definition; tags would require an API call to /manga/tag
     // but the most useful browsing filters are these fixed enums.
-    const FILTERS_JSON: &[u8] = br#"{"filters":[{"id":"status","name":"Status","kind":"select","options":[{"value":"all","label":"All"},{"value":"ongoing","label":"Ongoing"},{"value":"completed","label":"Completed"},{"value":"hiatus","label":"Hiatus"},{"value":"cancelled","label":"Cancelled"}],"default":"all"},{"id":"contentRating","name":"Content Rating","kind":"select","options":[{"value":"all","label":"All"},{"value":"safe","label":"Safe"},{"value":"suggestive","label":"Suggestive"},{"value":"erotica","label":"Erotica"}],"default":"all"},{"id":"demographic","name":"Demographic","kind":"select","options":[{"value":"all","label":"All"},{"value":"shounen","label":"Shounen"},{"value":"shoujo","label":"Shoujo"},{"value":"seinen","label":"Seinen"},{"value":"josei","label":"Josei"}],"default":"all"},{"id":"order","name":"Order By","kind":"select","options":[{"value":"relevance","label":"Relevance"},{"value":"followedCount","label":"Popularity"},{"value":"latestUploadedChapter","label":"Latest Upload"},{"value":"createdAt","label":"Newest"},{"value":"title","label":"Title"}],"default":"relevance"}]}"#;
+    const FILTERS_JSON: &[u8] = br#"{"useSearchForFilters":false,"filters":[{"scope":"search","id":"status","name":"Status","kind":"select","options":[{"value":"all","label":"All"},{"value":"ongoing","label":"Ongoing"},{"value":"completed","label":"Completed"},{"value":"hiatus","label":"Hiatus"},{"value":"cancelled","label":"Cancelled"}],"default":"all"},{"scope":"search","id":"contentRating","name":"Content Rating","kind":"select","options":[{"value":"all","label":"All"},{"value":"safe","label":"Safe"},{"value":"suggestive","label":"Suggestive"},{"value":"erotica","label":"Erotica"}],"default":"all"},{"scope":"search","id":"demographic","name":"Demographic","kind":"select","options":[{"value":"all","label":"All"},{"value":"shounen","label":"Shounen"},{"value":"shoujo","label":"Shoujo"},{"value":"seinen","label":"Seinen"},{"value":"josei","label":"Josei"}],"default":"all"},{"scope":"search","id":"order","name":"Order By","kind":"select","options":[{"value":"relevance","label":"Relevance"},{"value":"followedCount","label":"Popularity"},{"value":"latestUploadedChapter","label":"Latest Upload"},{"value":"createdAt","label":"Newest"},{"value":"title","label":"Title"}],"default":"relevance"}]}"#;
 
     let payload = payload_buf();
     let flen = FILTERS_JSON.len();

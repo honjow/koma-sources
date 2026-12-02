@@ -1,6 +1,8 @@
 # GlobalComix（泰语 / ไทย）
 
-GlobalComix 泰语漫画分区，收录《Dr. Quench》等创作者作品的泰语版本。仅提供原站无需登录即可阅读的免费章节。
+泰语目录把本土史诗《拉玛坚》画成漫画，也收录由泰语恐怖小说改编的密室惊悚故事，以及海外漫画的泰语版。
+
+文案核对依据为对应语种的 [GlobalComix 目录](https://globalcomix.com/browse/th/comics) 和实际目录接口返回的作品页，取样 [样本 1](https://globalcomix.com/c/ramakien-the-comic), [样本 2](https://globalcomix.com/c/--42)。
 
 ID `com.globalcomix.th.koma`，语言`th`（ไทย），版本0.1.0，API0.2，nsfw=true、contentRating=nsfw，最低Koma1.5.5。五语资料完整；零参source_info固定英文简介，与metadata/presentation同一基准文案投影。直接复用既有globalcomix_common.rs、globalcomix_comments.rs、globalcomix_ui.rs；本波不改共享模块任何字节，解析、权限、设置和输出逻辑不变；既有es/it/pt源文件不修改。
 

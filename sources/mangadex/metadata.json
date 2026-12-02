@@ -21,9 +21,32 @@
     "defaultLocale": "en",
     "messages": {
       "source.description": {
-        "zh-Hans": "收录多语言版本的漫画平台。本源可选择章节语言，默认英语；外站阅读章节不在范围内。",
-        "zh-Hant": "收錄多語言版本的漫畫平台。本源可選擇章節語言，預設英語；外站閱讀章節不在範圍內。",
-        "en": "Manga in multiple languages. Chapter language is selectable, with English as default; externally hosted chapters are excluded."
+        "zh-Hans": "多语译者和同好共同维护的漫画库。同一部作品汇集不同语种和译组的章节，追外语连载时也容易认出自己熟悉的译组。",
+        "zh-Hant": "多語譯者和同好共同維護的漫畫庫。同一部作品匯集不同語種和譯組的章節，追外語連載時也容易認出自己熟悉的譯組。",
+        "en": "A manga library maintained by translators and fans. Chapters in several languages and releases from different scanlation groups share a title page, so you can follow the team you know.",
+        "ja": "翻訳者とファンが支える漫画ライブラリー。同じ作品に複数言語や翻訳グループの話が集まり、おなじみのグループの翻訳を追いやすくなっています。",
+        "ko": "번역가와 팬이 함께 가꾸는 만화 라이브러리입니다. 한 작품에 여러 언어와 번역팀의 회차가 모여 있어 익숙한 팀의 번역을 이어 보기 좋습니다."
+      }
+    }
+  },
+  "version": "0.1.33",
+  "localizedDescriptions": {
+    "zh-Hans": "多语译者和同好共同维护的漫画库。同一部作品汇集不同语种和译组的章节，追外语连载时也容易认出自己熟悉的译组。",
+    "zh-Hant": "多語譯者和同好共同維護的漫畫庫。同一部作品匯集不同語種和譯組的章節，追外語連載時也容易認出自己熟悉的譯組。",
+    "en": "A manga library maintained by translators and fans. Chapters in several languages and releases from different scanlation groups share a title page, so you can follow the team you know.",
+    "ja": "翻訳者とファンが支える漫画ライブラリー。同じ作品に複数言語や翻訳グループの話が集まり、おなじみのグループの翻訳を追いやすくなっています。",
+    "ko": "번역가와 팬이 함께 가꾸는 만화 라이브러리입니다. 한 작품에 여러 언어와 번역팀의 회차가 모여 있어 익숙한 팀의 번역을 이어 보기 좋습니다."
+  },
+  "presentation": {
+    "version": 1,
+    "defaultLocale": "en",
+    "texts": {
+      "description": {
+        "zh-Hans": "多语译者和同好共同维护的漫画库。同一部作品汇集不同语种和译组的章节，追外语连载时也容易认出自己熟悉的译组。",
+        "zh-Hant": "多語譯者和同好共同維護的漫畫庫。同一部作品匯集不同語種和譯組的章節，追外語連載時也容易認出自己熟悉的譯組。",
+        "en": "A manga library maintained by translators and fans. Chapters in several languages and releases from different scanlation groups share a title page, so you can follow the team you know.",
+        "ja": "翻訳者とファンが支える漫画ライブラリー。同じ作品に複数言語や翻訳グループの話が集まり、おなじみのグループの翻訳を追いやすくなっています。",
+        "ko": "번역가와 팬이 함께 가꾸는 만화 라이브러리입니다. 한 작품에 여러 언어와 번역팀의 회차가 모여 있어 익숙한 팀의 번역을 이어 보기 좋습니다."
       }
     }
   }

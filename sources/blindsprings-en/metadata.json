@@ -2,7 +2,7 @@
   "id": "com.blindsprings.en.koma",
   "sourceId": "com.blindsprings.en.koma",
   "name": "Blindsprings",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "language": "en",
   "homepage": "https://www.blindsprings.com/comic/archive",
   "author": "Koma source contributors",
@@ -10,7 +10,7 @@
   "contentRating": "safe",
   "minAppVersion": "1.5.5",
   "icon": "icon.png",
-  "useSearchForFilters": true,
+  "useSearchForFilters": false,
   "requestLimits": [
     {
       "group": "blindsprings-en-site",
@@ -39,11 +39,11 @@
         "ko": "Blindsprings"
       },
       "description": {
-        "zh-Hans": "Kadi Fedoruk 的全彩奇幻漫画。公主 Tamaura 离开与精灵立约的森林，走进三百年后的世界。收录官网公开的编号正篇及第二部序章。",
-        "zh-Hant": "Kadi Fedoruk 的全彩奇幻漫畫。公主 Tamaura 離開與精靈立約的森林，走進三百年後的世界。收錄官網公開的編號正篇及第二部序章。",
-        "en": "Kadi Fedoruk’s color fantasy follows Princess Tamaura out of her enchanted forest and into a world changed by three centuries. Read the numbered story and its second-book prologue.",
-        "ja": "ケイディ・フェドルクのカラー・ファンタジー。タマウラ姫は精霊と契約した森を出て、三百年が過ぎた世界に足を踏み入れる。公開された本編と第2部の序章を収録。",
-        "ko": "케이디 페도룩의 컬러 판타지. 타마우라 공주가 정령과 약속을 맺은 숲을 떠나 삼백 년이 흐른 세상으로 나섭니다. 공개된 본편과 두 번째 책의 프롤로그를 담았습니다."
+        "zh-Hans": "卡迪·费多鲁克的全彩童话奇幻，公主塔玛拉离开精灵栖居的森林，发现外面的世界已过三百年，魔法也在消退。",
+        "zh-Hant": "卡迪・費多魯克的全彩童話奇幻，公主塔瑪拉離開精靈棲居的森林，發現外面的世界已過三百年，魔法也在消退。",
+        "en": "In Kadi Fedoruk’s full-color fairy tale, Princess Tamaura leaves a forest inhabited by spirits to find that three centuries have passed and magic is fading.",
+        "ja": "カディ・フェドルクのフルカラーのおとぎ話。精霊の森を出たタマウラ姫を待っていたのは、三百年が過ぎ、魔法が消えつつある世界でした。",
+        "ko": "카디 페도룩의 풀컬러 판타지 동화입니다. 정령의 숲을 나온 타마우라 공주는 바깥세상에 삼백 년이 흘렀고 마법이 사라져 간다는 걸 알게 됩니다."
       }
     }
   },
@@ -241,11 +241,11 @@
         "ko": "최신순"
       },
       "source.description": {
-        "zh-Hans": "Kadi Fedoruk 的全彩奇幻漫画。公主 Tamaura 离开与精灵立约的森林，走进三百年后的世界。收录官网公开的编号正篇及第二部序章。",
-        "zh-Hant": "Kadi Fedoruk 的全彩奇幻漫畫。公主 Tamaura 離開與精靈立約的森林，走進三百年後的世界。收錄官網公開的編號正篇及第二部序章。",
-        "en": "Kadi Fedoruk’s color fantasy follows Princess Tamaura out of her enchanted forest and into a world changed by three centuries. Read the numbered story and its second-book prologue.",
-        "ja": "ケイディ・フェドルクのカラー・ファンタジー。タマウラ姫は精霊と契約した森を出て、三百年が過ぎた世界に足を踏み入れる。公開された本編と第2部の序章を収録。",
-        "ko": "케이디 페도룩의 컬러 판타지. 타마우라 공주가 정령과 약속을 맺은 숲을 떠나 삼백 년이 흐른 세상으로 나섭니다. 공개된 본편과 두 번째 책의 프롤로그를 담았습니다."
+        "zh-Hans": "卡迪·费多鲁克的全彩童话奇幻，公主塔玛拉离开精灵栖居的森林，发现外面的世界已过三百年，魔法也在消退。",
+        "zh-Hant": "卡迪・費多魯克的全彩童話奇幻，公主塔瑪拉離開精靈棲居的森林，發現外面的世界已過三百年，魔法也在消退。",
+        "en": "In Kadi Fedoruk’s full-color fairy tale, Princess Tamaura leaves a forest inhabited by spirits to find that three centuries have passed and magic is fading.",
+        "ja": "カディ・フェドルクのフルカラーのおとぎ話。精霊の森を出たタマウラ姫を待っていたのは、三百年が過ぎ、魔法が消えつつある世界でした。",
+        "ko": "카디 페도룩의 풀컬러 판타지 동화입니다. 정령의 숲을 나온 타마우라 공주는 바깥세상에 삼백 년이 흘렀고 마법이 사라져 간다는 걸 알게 됩니다."
       },
       "status.ongoing": {
         "zh-Hans": "连载中",

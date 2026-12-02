@@ -182,10 +182,7 @@ fn select(r: &[u8], id: &str, name: &str, entries: &[(&str, &str)]) -> Result<Va
 }
 
 fn filters(r: &[u8]) -> Result<Value> {
-    let mut data = json!({"filters":[select(r,"status","filter.status",STATES)?,select(r,"sort","filter.sort",SORTS)?]});
-    if koma_source_sdk::source_protocol::feature(r, b"source_filter_search_without_query_v1") {
-        data["useSearchForFilters"] = json!(true);
-    }
+    let data = json!({"useSearchForFilters":false,"filters":[select(r,"status","filter.status",STATES)?,select(r,"sort","filter.sort",SORTS)?]});
     Ok(data)
 }
 

@@ -18,11 +18,11 @@
     "defaultLocale": "en",
     "messages": {
       "source.description": {
-        "zh-Hans": "GlobalComix 印尼语漫画分区，收录《in/habitants》等创作者作品的印尼语版本。仅提供原站无需登录即可阅读的免费章节。",
-        "zh-Hant": "GlobalComix 印尼語漫畫分區，收錄《in/habitants》等創作者作品的印尼語版本。僅提供原站免登入即可閱讀的免費章節。",
-        "en": "GlobalComix’s Indonesian catalogue includes creator releases such as in/habitants. Reading is limited to chapters available free without signing in.",
-        "ja": "『in/habitants』などのインドネシア語版を掲載する GlobalComix のカタログ。ログイン不要の無料公開話を読めます。",
-        "ko": "《in/habitants》 등 창작자 작품의 인도네시아어판을 제공하는 GlobalComix 카탈로그입니다. 로그인 없이 무료로 공개된 회차만 읽을 수 있습니다."
+        "zh-Hans": "印尼语目录有本地作者画的马塔兰王国历史与三宝垄博物馆冒险，也能读到海外独立漫画的赛博朋克故事。",
+        "zh-Hant": "印尼語目錄有在地作者畫的馬塔蘭王國歷史與三寶壟博物館冒險，也能讀到海外獨立漫畫的賽博龐克故事。",
+        "en": "GlobalComix in Indonesian features local creators’ comics about the Mataram Sultanate and museum adventures in Semarang, alongside Indonesian editions of indie cyberpunk stories from abroad.",
+        "ja": "インドネシア語版には、地元作家が描くマタラム王国の歴史やスマランの博物館を舞台にした冒険、海外インディーズ漫画のサイバーパンク作品が並びます。",
+        "ko": "인도네시아어 목록에는 현지 작가가 그린 마타람 왕국의 역사와 스마랑 박물관 모험담, 해외 인디 사이버펑크 만화의 번역판이 있습니다."
       },
       "listing.popular": {
         "zh-Hans": "热门漫画",
@@ -190,11 +190,11 @@
         "ko": "GlobalComix"
       },
       "description": {
-        "zh-Hans": "GlobalComix 印尼语漫画分区，收录《in/habitants》等创作者作品的印尼语版本。仅提供原站无需登录即可阅读的免费章节。",
-        "zh-Hant": "GlobalComix 印尼語漫畫分區，收錄《in/habitants》等創作者作品的印尼語版本。僅提供原站免登入即可閱讀的免費章節。",
-        "en": "GlobalComix’s Indonesian catalogue includes creator releases such as in/habitants. Reading is limited to chapters available free without signing in.",
-        "ja": "『in/habitants』などのインドネシア語版を掲載する GlobalComix のカタログ。ログイン不要の無料公開話を読めます。",
-        "ko": "《in/habitants》 등 창작자 작품의 인도네시아어판을 제공하는 GlobalComix 카탈로그입니다. 로그인 없이 무료로 공개된 회차만 읽을 수 있습니다."
+        "zh-Hans": "印尼语目录有本地作者画的马塔兰王国历史与三宝垄博物馆冒险，也能读到海外独立漫画的赛博朋克故事。",
+        "zh-Hant": "印尼語目錄有在地作者畫的馬塔蘭王國歷史與三寶壟博物館冒險，也能讀到海外獨立漫畫的賽博龐克故事。",
+        "en": "GlobalComix in Indonesian features local creators’ comics about the Mataram Sultanate and museum adventures in Semarang, alongside Indonesian editions of indie cyberpunk stories from abroad.",
+        "ja": "インドネシア語版には、地元作家が描くマタラム王国の歴史やスマランの博物館を舞台にした冒険、海外インディーズ漫画のサイバーパンク作品が並びます。",
+        "ko": "인도네시아어 목록에는 현지 작가가 그린 마타람 왕국의 역사와 스마랑 박물관 모험담, 해외 인디 사이버펑크 만화의 번역판이 있습니다."
       },
       "author": {
         "zh-Hans": "Koma 书源贡献者",
@@ -207,5 +207,6 @@
   },
   "id": "com.globalcomix.id.koma",
   "nsfw": true,
-  "contentRating": "nsfw"
+  "contentRating": "nsfw",
+  "version": "0.1.1"
 }

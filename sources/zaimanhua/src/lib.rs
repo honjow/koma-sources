@@ -43,7 +43,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "再漫畫收錄日韓、港台、大陸及歐美漫畫，涵蓋冒險、戀愛與科幻等題材。部分章節受原站帳號或等級限制。",
+    description: "再漫畫把國產網路連載和日漫、韓漫放在同一個中文書庫，除了追更，還能從章節吐槽裡看到讀者對劇情反轉的即時反應。",
     content_rating: "unknown",
 };
 
@@ -1166,13 +1166,13 @@ fn run_get_listings(_req: &[u8]) -> u32 {
     let payload = payload_buf();
     let mut c = 0usize;
     // Build listings JSON with Chinese labels (UTF-8)
-    let ok = write_bytes(payload, &mut c, br#"{"listings":[{"id":"latest","name":""#)
+    let ok = write_bytes(payload, &mut c, br#"{"listings":[{"id":"latest","supportsFilters":false,"name":""#)
         && write_bytes(payload, &mut c, &[0xe6, 0x9c, 0x80, 0xe6, 0x96, 0xb0, 0xe6, 0x9b, 0xb4, 0xe6, 0x96, 0xb0]) // 最新更新
-        && write_bytes(payload, &mut c, br#""},{"id":"popular_rank","name":""#)
+        && write_bytes(payload, &mut c, br#""},{"id":"popular_rank","supportsFilters":false,"name":""#)
         && write_bytes(payload, &mut c, &[0xe4, 0xba, 0xba, 0xe6, 0xb0, 0x94, 0xe6, 0x8e, 0x92, 0xe8, 0xa1, 0x8c]) // 人气排行
-        && write_bytes(payload, &mut c, br#""},{"id":"subscribe_rank","name":""#)
+        && write_bytes(payload, &mut c, br#""},{"id":"subscribe_rank","supportsFilters":false,"name":""#)
         && write_bytes(payload, &mut c, &[0xe8, 0xae, 0xa2, 0xe9, 0x98, 0x85, 0xe6, 0x8e, 0x92, 0xe8, 0xa1, 0x8c]) // 订阅排行
-        && write_bytes(payload, &mut c, br#""},{"id":"comment_rank","name":""#)
+        && write_bytes(payload, &mut c, br#""},{"id":"comment_rank","supportsFilters":false,"name":""#)
         && write_bytes(payload, &mut c, &[0xe5, 0x90, 0x90, 0xe6, 0xa7, 0xbd, 0xe6, 0x8e, 0x92, 0xe8, 0xa1, 0x8c]) // 吐槽排行
         && write_bytes(payload, &mut c, br#""}]}"#);
     if !ok {
@@ -1292,7 +1292,11 @@ fn run_get_home(_req: &[u8]) -> u32 {
 }
 
 fn run_get_filters(req: &[u8]) -> u32 {
-    let schema=if browse_filters_supported(req) {r###"{"filters":[{"id":"search_by_id","name":"启用ID跳转（搜索纯数字时）","type":"check","scope":"search","default":false},{"type":"header","scope":"browse","name":"排行榜（搜索时无效）"},{"id":"by_time","name":"榜单","type":"select","scope":"browse","options":[{"label":"不查看榜单","value":"none"},{"label":"日排行","value":"0"},{"label":"周排行","value":"1"},{"label":"月排行","value":"2"},{"label":"总排行","value":"3"}]},{"id":"rank_type","name":"排序","type":"select","scope":"browse","options":[{"label":"人气","value":"0"},{"label":"吐槽","value":"1"},{"label":"订阅","value":"2"}]},{"type":"header","scope":"browse","name":"分类(搜索/查看排行榜时无效)"},{"id":"sortType","name":"排序","type":"select","scope":"browse","options":[{"label":"更新排序","value":"1"},{"label":"人气排序","value":"2"}]},{"id":"status","name":"进度","type":"select","scope":"browse","options":[{"label":"全部","value":"0"},{"label":"连载中","value":"2309"},{"label":"已完结","value":"2310"},{"label":"短篇","value":"29205"}]},{"id":"cate","name":"读者群","type":"select","scope":"browse","options":[{"label":"全部","value":"0"},{"label":"少年漫画","value":"3262"},{"label":"少女漫画","value":"3263"},{"label":"青年漫画","value":"3264"},{"label":"女青漫画","value":"13626"}]},{"id":"zone","name":"地区","type":"select","scope":"browse","options":[{"label":"全部","value":"0"},{"label":"日本","value":"2304"},{"label":"韩国","value":"2305"},{"label":"欧美","value":"2306"},{"label":"港台","value":"2307"},{"label":"内地","value":"2308"},{"label":"其他","value":"8435"}]},{"id":"theme","name":"题材","type":"select","scope":"browse","options":[{"label":"全部","value":"0"},{"label":"冒险","value":"4"},{"label":"欢乐向","value":"5"},{"label":"格斗","value":"6"},{"label":"科幻","value":"7"},{"label":"爱情","value":"8"},{"label":"侦探","value":"9"},{"label":"竞技","value":"10"},{"label":"魔法","value":"11"},{"label":"神鬼","value":"12"},{"label":"校园","value":"13"},{"label":"惊悚","value":"14"},{"label":"其他","value":"16"},{"label":"四格","value":"17"},{"label":"亲情","value":"3242"},{"label":"ゆり","value":"3243"},{"label":"秀吉","value":"3244"},{"label":"悬疑","value":"3245"},{"label":"纯爱","value":"3246"},{"label":"热血","value":"3248"},{"label":"泛爱","value":"3249"},{"label":"历史","value":"3250"},{"label":"战争","value":"3251"},{"label":"萌系","value":"3252"},{"label":"宅系","value":"3253"},{"label":"治愈","value":"3254"},{"label":"励志","value":"3255"},{"label":"武侠","value":"3324"},{"label":"机战","value":"3325"},{"label":"音乐舞蹈","value":"3326"},{"label":"美食","value":"3327"},{"label":"职场","value":"3328"},{"label":"西方魔幻","value":"3365"},{"label":"高清单行","value":"4459"},{"label":"TS","value":"4518"},{"label":"东方","value":"5077"},{"label":"魔幻","value":"5806"},{"label":"奇幻","value":"5848"},{"label":"节操","value":"6219"},{"label":"轻小说","value":"6316"},{"label":"颜艺","value":"6437"},{"label":"搞笑","value":"7568"},{"label":"仙侠","value":"7900"},{"label":"舰娘","value":"13627"},{"label":"动画","value":"17192"},{"label":"AA","value":"18522"},{"label":"福瑞","value":"23323"},{"label":"生存","value":"23388"},{"label":"日常","value":"30788"},{"label":"画集","value":"31137"}]}]}"###.as_bytes()} else {b"{\"filters\":[]}"};
+    let schema = if browse_filters_supported(req) {
+        r#"{"useSearchForFilters":false,"filters":[{"id":"search_by_id","name":"启用ID跳转（搜索纯数字时）","type":"check","scope":"search","default":false}]}"#.as_bytes()
+    } else {
+        br#"{"useSearchForFilters":false,"filters":[]}"#.as_slice()
+    };
     payload_buf()[..schema.len()].copy_from_slice(schema);
     write_success_payload("get_filters",schema.len())
 }
