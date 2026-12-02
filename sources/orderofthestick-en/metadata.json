@@ -1,0 +1,83 @@
+{
+  "id": "com.giantitp.oots.en.koma",
+  "sourceId": "com.giantitp.oots.en.koma",
+  "name": "The Order of the Stick",
+  "version": "0.1.0",
+  "language": "en",
+  "homepage": "https://www.giantitp.com",
+  "nsfw": false,
+  "contentRating": "safe",
+  "minAppVersion": "1.5.5",
+  "icon": "icon.png",
+  "localizedNames": {
+    "zh-Hans": "The Order of the Stick",
+    "zh-Hant": "The Order of the Stick",
+    "en": "The Order of the Stick",
+    "ja": "The Order of the Stick",
+    "ko": "The Order of the Stick"
+  },
+  "localizedDescriptions": {
+    "zh-Hans": "《The Order of the Stick》是 Rich Burlew 创作的英语奇幻网络漫画。作品以火柴人画风呈现一支冒险队伍的经历，并以《龙与地下城》的规则和惯例构成叙事与幽默。",
+    "zh-Hant": "《The Order of the Stick》是 Rich Burlew 創作的英語奇幻網路漫畫。作品以火柴人畫風呈現一支冒險隊伍的經歷，並以《龍與地下城》的規則和慣例構成敘事與幽默。",
+    "en": "The Order of the Stick is an English-language fantasy webcomic by Rich Burlew. It follows a party of adventurers drawn as stick figures and draws much of its humor from the rules and conventions of Dungeons & Dragons.",
+    "ja": "『The Order of the Stick』は、Rich Burlewによる英語のファンタジーウェブ漫画。棒人間で描かれた冒険者一行を主人公とし、『ダンジョンズ＆ドラゴンズ』のルールや慣習を題材にしている。",
+    "ko": "《The Order of the Stick》은 리치 벌루가 창작한 영어 판타지 웹 만화다. 막대인간으로 그린 모험가 일행을 주인공으로 삼고, 《던전 앤 드래곤》의 규칙과 관습을 이야기와 유머에 활용한다."
+  },
+  "presentation": {
+    "version": 1,
+    "texts": {
+      "name": {
+        "zh-Hans": "The Order of the Stick",
+        "zh-Hant": "The Order of the Stick",
+        "en": "The Order of the Stick",
+        "ja": "The Order of the Stick",
+        "ko": "The Order of the Stick"
+      },
+      "description": {
+        "zh-Hans": "《The Order of the Stick》是 Rich Burlew 创作的英语奇幻网络漫画。作品以火柴人画风呈现一支冒险队伍的经历，并以《龙与地下城》的规则和惯例构成叙事与幽默。",
+        "zh-Hant": "《The Order of the Stick》是 Rich Burlew 創作的英語奇幻網路漫畫。作品以火柴人畫風呈現一支冒險隊伍的經歷，並以《龍與地下城》的規則和慣例構成敘事與幽默。",
+        "en": "The Order of the Stick is an English-language fantasy webcomic by Rich Burlew. It follows a party of adventurers drawn as stick figures and draws much of its humor from the rules and conventions of Dungeons & Dragons.",
+        "ja": "『The Order of the Stick』は、Rich Burlewによる英語のファンタジーウェブ漫画。棒人間で描かれた冒険者一行を主人公とし、『ダンジョンズ＆ドラゴンズ』のルールや慣習を題材にしている。",
+        "ko": "《The Order of the Stick》은 리치 벌루가 창작한 영어 판타지 웹 만화다. 막대인간으로 그린 모험가 일행을 주인공으로 삼고, 《던전 앤 드래곤》의 규칙과 관습을 이야기와 유머에 활용한다."
+      }
+    }
+  },
+  "localization": {
+    "version": 1,
+    "defaultLocale": "en",
+    "messages": {
+      "source.name": {
+        "zh-Hans": "The Order of the Stick",
+        "zh-Hant": "The Order of the Stick",
+        "en": "The Order of the Stick",
+        "ja": "The Order of the Stick",
+        "ko": "The Order of the Stick"
+      },
+      "source.description": {
+        "zh-Hans": "《The Order of the Stick》是 Rich Burlew 创作的英语奇幻网络漫画。作品以火柴人画风呈现一支冒险队伍的经历，并以《龙与地下城》的规则和惯例构成叙事与幽默。",
+        "zh-Hant": "《The Order of the Stick》是 Rich Burlew 創作的英語奇幻網路漫畫。作品以火柴人畫風呈現一支冒險隊伍的經歷，並以《龍與地下城》的規則和慣例構成敘事與幽默。",
+        "en": "The Order of the Stick is an English-language fantasy webcomic by Rich Burlew. It follows a party of adventurers drawn as stick figures and draws much of its humor from the rules and conventions of Dungeons & Dragons.",
+        "ja": "『The Order of the Stick』は、Rich Burlewによる英語のファンタジーウェブ漫画。棒人間で描かれた冒険者一行を主人公とし、『ダンジョンズ＆ドラゴンズ』のルールや慣習を題材にしている。",
+        "ko": "《The Order of the Stick》은 리치 벌루가 창작한 영어 판타지 웹 만화다. 막대인간으로 그린 모험가 일행을 주인공으로 삼고, 《던전 앤 드래곤》의 규칙과 관습을 이야기와 유머에 활용한다."
+      }
+    }
+  },
+  "useSearchForFilters": false,
+  "assetProvenance": {
+    "icon": {
+      "sourceUrl": "https://i.giantitp.com/redesign/Icon_Comics_OOTS.gif",
+      "originalFile": "assets/official.gif",
+      "originalDimensions": [
+        184,
+        174
+      ],
+      "originalSha256": "ee517e3061310789d57d58d67a2ef20d38e9e1331557bd7365114b0da982821c",
+      "outputDimensions": [
+        184,
+        184
+      ],
+      "outputSha256": "d1c06e2d919630b2b0eae76b0d1aea6ad8250643d48e1eb464b6a10831c6a3b3",
+      "processing": "保留官方原生像素和填色，透明居中补方。"
+    }
+  }
+}

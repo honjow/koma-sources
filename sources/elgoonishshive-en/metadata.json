@@ -1,0 +1,83 @@
+{
+  "id": "com.egscomics.en.koma",
+  "sourceId": "com.egscomics.en.koma",
+  "name": "El Goonish Shive",
+  "version": "0.1.0",
+  "language": "en",
+  "homepage": "https://www.egscomics.com",
+  "nsfw": false,
+  "contentRating": "suggestive",
+  "minAppVersion": "1.5.5",
+  "icon": "icon.png",
+  "localizedNames": {
+    "zh-Hans": "El Goonish Shive",
+    "zh-Hant": "El Goonish Shive",
+    "en": "El Goonish Shive",
+    "ja": "El Goonish Shive",
+    "ko": "El Goonish Shive"
+  },
+  "localizedDescriptions": {
+    "zh-Hans": "《El Goonish Shive》是 Dan Shive 于 2002 年开始发表的英语网络漫画，讲述一群青少年的日常生活与超自然经历。作者官网还收录短篇栏目 EGS:NP 和以独立漫画、速写为主的 Sketchbook。",
+    "zh-Hant": "《El Goonish Shive》是 Dan Shive 自 2002 年開始發表的英語網路漫畫，描寫一群青少年的日常生活與超自然經歷。作者官網另收錄短篇欄目 EGS:NP，以及以獨立漫畫、速寫為主的 Sketchbook。",
+    "en": "El Goonish Shive is an English-language webcomic that Dan Shive began publishing in 2002. It follows a group of teenagers through everyday life and supernatural events. The author's site also hosts EGS:NP short stories and a Sketchbook section of one-off comics and sketches.",
+    "ja": "『El Goonish Shive』は、Dan Shiveが2002年に発表を始めた英語のウェブ漫画。十代の若者たちの日常と超常現象を描く。作者のサイトには短編の「EGS:NP」と、読み切り漫画やスケッチを収めた「Sketchbook」もある。",
+    "ko": "《El Goonish Shive》는 댄 샤이브가 2002년부터 발표한 영어 웹 만화다. 십 대 청소년들의 일상과 초자연적 사건을 그린다. 작가의 웹사이트에는 단편 코너 EGS:NP와 독립된 만화와 스케치를 모은 Sketchbook도 있다."
+  },
+  "presentation": {
+    "version": 1,
+    "texts": {
+      "name": {
+        "zh-Hans": "El Goonish Shive",
+        "zh-Hant": "El Goonish Shive",
+        "en": "El Goonish Shive",
+        "ja": "El Goonish Shive",
+        "ko": "El Goonish Shive"
+      },
+      "description": {
+        "zh-Hans": "《El Goonish Shive》是 Dan Shive 于 2002 年开始发表的英语网络漫画，讲述一群青少年的日常生活与超自然经历。作者官网还收录短篇栏目 EGS:NP 和以独立漫画、速写为主的 Sketchbook。",
+        "zh-Hant": "《El Goonish Shive》是 Dan Shive 自 2002 年開始發表的英語網路漫畫，描寫一群青少年的日常生活與超自然經歷。作者官網另收錄短篇欄目 EGS:NP，以及以獨立漫畫、速寫為主的 Sketchbook。",
+        "en": "El Goonish Shive is an English-language webcomic that Dan Shive began publishing in 2002. It follows a group of teenagers through everyday life and supernatural events. The author's site also hosts EGS:NP short stories and a Sketchbook section of one-off comics and sketches.",
+        "ja": "『El Goonish Shive』は、Dan Shiveが2002年に発表を始めた英語のウェブ漫画。十代の若者たちの日常と超常現象を描く。作者のサイトには短編の「EGS:NP」と、読み切り漫画やスケッチを収めた「Sketchbook」もある。",
+        "ko": "《El Goonish Shive》는 댄 샤이브가 2002년부터 발표한 영어 웹 만화다. 십 대 청소년들의 일상과 초자연적 사건을 그린다. 작가의 웹사이트에는 단편 코너 EGS:NP와 독립된 만화와 스케치를 모은 Sketchbook도 있다."
+      }
+    }
+  },
+  "localization": {
+    "version": 1,
+    "defaultLocale": "en",
+    "messages": {
+      "source.name": {
+        "zh-Hans": "El Goonish Shive",
+        "zh-Hant": "El Goonish Shive",
+        "en": "El Goonish Shive",
+        "ja": "El Goonish Shive",
+        "ko": "El Goonish Shive"
+      },
+      "source.description": {
+        "zh-Hans": "《El Goonish Shive》是 Dan Shive 于 2002 年开始发表的英语网络漫画，讲述一群青少年的日常生活与超自然经历。作者官网还收录短篇栏目 EGS:NP 和以独立漫画、速写为主的 Sketchbook。",
+        "zh-Hant": "《El Goonish Shive》是 Dan Shive 自 2002 年開始發表的英語網路漫畫，描寫一群青少年的日常生活與超自然經歷。作者官網另收錄短篇欄目 EGS:NP，以及以獨立漫畫、速寫為主的 Sketchbook。",
+        "en": "El Goonish Shive is an English-language webcomic that Dan Shive began publishing in 2002. It follows a group of teenagers through everyday life and supernatural events. The author's site also hosts EGS:NP short stories and a Sketchbook section of one-off comics and sketches.",
+        "ja": "『El Goonish Shive』は、Dan Shiveが2002年に発表を始めた英語のウェブ漫画。十代の若者たちの日常と超常現象を描く。作者のサイトには短編の「EGS:NP」と、読み切り漫画やスケッチを収めた「Sketchbook」もある。",
+        "ko": "《El Goonish Shive》는 댄 샤이브가 2002년부터 발표한 영어 웹 만화다. 십 대 청소년들의 일상과 초자연적 사건을 그린다. 작가의 웹사이트에는 단편 코너 EGS:NP와 독립된 만화와 스케치를 모은 Sketchbook도 있다."
+      }
+    }
+  },
+  "useSearchForFilters": false,
+  "assetProvenance": {
+    "icon": {
+      "sourceUrl": "https://www.egscomics.com/images/logo.gif",
+      "originalFile": "assets/official.gif",
+      "originalDimensions": [
+        207,
+        109
+      ],
+      "originalSha256": "8e1b2f076c812b7b358ed9179b9fa6786eb7031423a319765665c8aae2f78b0f",
+      "outputDimensions": [
+        207,
+        207
+      ],
+      "outputSha256": "55640dc170c9f4d0bc5733b6218af218f44027b299a3985483e80973f9d3bfce",
+      "processing": "保留官方原生像素和填色，透明居中补方。"
+    }
+  }
+}

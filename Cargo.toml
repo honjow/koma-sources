@@ -407,5 +407,8 @@ members = [
   "sources/coronaex-ja",
   "sources/dragonmail-es",
   "sources/drive-en",
+  "sources/orderofthestick-en",
+  "sources/elgoonishshive-en",
+  "sources/theglassscientists-en",
   "image-processors/coronaex-tiles",
 ]

@@ -2257,6 +2257,16 @@ dependencies = [
 ]
 
 [[package]]
+name = "koma_elgoonishshive_en_source"
+version = "0.1.0"
+dependencies = [
+ "dlmalloc",
+ "koma_source_sdk",
+ "serde_json",
+ "url",
+]
+
+[[package]]
 name = "koma_elitebabes_source"
 version = "0.1.2"
 dependencies = [
@@ -3929,6 +3939,16 @@ dependencies = [
 ]
 
 [[package]]
+name = "koma_orderofthestick_en_source"
+version = "0.1.0"
+dependencies = [
+ "dlmalloc",
+ "koma_source_sdk",
+ "serde_json",
+ "url",
+]
+
+[[package]]
 name = "koma_ourfeel_ja_source"
 version = "0.1.2"
 dependencies = [
@@ -4463,6 +4483,16 @@ dependencies = [
 [[package]]
 name = "koma_thegamercat_en_source"
 version = "0.1.3"
+dependencies = [
+ "dlmalloc",
+ "koma_source_sdk",
+ "serde_json",
+ "url",
+]
+
+[[package]]
+name = "koma_theglassscientists_en_source"
+version = "0.1.0"
 dependencies = [
  "dlmalloc",
  "koma_source_sdk",

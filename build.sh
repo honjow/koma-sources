@@ -422,6 +422,9 @@ maliki-fr|maliki-fr|false|1.5.5
 coronaex-ja|coronaex-ja|false|1.5.5
 dragonmail-es|dragonmail-es|false|1.5.5
 drive-en|drive-en|false|1.5.5
+orderofthestick-en|orderofthestick-en|false|1.5.5
+elgoonishshive-en|elgoonishshive-en|false|1.5.5
+theglassscientists-en|theglassscientists-en|false|1.5.5
 '
 
 SOURCE_APP_VERSION_RE='^(0|[1-9][0-9]{0,8})\.(0|[1-9][0-9]{0,8})\.(0|[1-9][0-9]{0,8})$'

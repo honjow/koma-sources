@@ -1,0 +1,83 @@
+{
+  "id": "com.theglassscientists.en.koma",
+  "sourceId": "com.theglassscientists.en.koma",
+  "name": "The Glass Scientists",
+  "version": "0.1.0",
+  "language": "en",
+  "homepage": "https://www.theglassscientists.com",
+  "nsfw": false,
+  "contentRating": "suggestive",
+  "minAppVersion": "1.5.5",
+  "icon": "icon.png",
+  "localizedNames": {
+    "zh-Hans": "The Glass Scientists",
+    "zh-Hant": "The Glass Scientists",
+    "en": "The Glass Scientists",
+    "ja": "The Glass Scientists",
+    "ko": "The Glass Scientists"
+  },
+  "localizedDescriptions": {
+    "zh-Hans": "《The Glass Scientists》是 Sage Cotugno 创作的英语历史奇幻网络漫画。作品以维多利亚时代的伦敦为背景，借用《化身博士》等文学作品中的人物，描写亨利·杰基尔与一群科学家的经历。",
+    "zh-Hant": "《The Glass Scientists》是 Sage Cotugno 創作的英語歷史奇幻網路漫畫。作品以維多利亞時代的倫敦為背景，借用《化身博士》等文學作品中的人物，描寫亨利・傑基爾與一群科學家的經歷。",
+    "en": "The Glass Scientists is an English-language historical fantasy webcomic by Sage Cotugno. Set in Victorian London, it follows Henry Jekyll and a group of scientists and draws on characters from works including Strange Case of Dr Jekyll and Mr Hyde.",
+    "ja": "『The Glass Scientists』は、Sage Cotugnoによる英語の歴史ファンタジーウェブ漫画。ヴィクトリア朝のロンドンを舞台に、『ジキル博士とハイド氏』などの文学作品の登場人物を取り入れ、ヘンリー・ジキルと科学者たちを描く。",
+    "ko": "《The Glass Scientists》는 세이지 코투뇨가 창작한 영어 역사 판타지 웹 만화다. 빅토리아 시대 런던을 배경으로 《지킬 박사와 하이드 씨》 등의 등장인물을 차용해 헨리 지킬과 과학자들의 이야기를 그린다."
+  },
+  "presentation": {
+    "version": 1,
+    "texts": {
+      "name": {
+        "zh-Hans": "The Glass Scientists",
+        "zh-Hant": "The Glass Scientists",
+        "en": "The Glass Scientists",
+        "ja": "The Glass Scientists",
+        "ko": "The Glass Scientists"
+      },
+      "description": {
+        "zh-Hans": "《The Glass Scientists》是 Sage Cotugno 创作的英语历史奇幻网络漫画。作品以维多利亚时代的伦敦为背景，借用《化身博士》等文学作品中的人物，描写亨利·杰基尔与一群科学家的经历。",
+        "zh-Hant": "《The Glass Scientists》是 Sage Cotugno 創作的英語歷史奇幻網路漫畫。作品以維多利亞時代的倫敦為背景，借用《化身博士》等文學作品中的人物，描寫亨利・傑基爾與一群科學家的經歷。",
+        "en": "The Glass Scientists is an English-language historical fantasy webcomic by Sage Cotugno. Set in Victorian London, it follows Henry Jekyll and a group of scientists and draws on characters from works including Strange Case of Dr Jekyll and Mr Hyde.",
+        "ja": "『The Glass Scientists』は、Sage Cotugnoによる英語の歴史ファンタジーウェブ漫画。ヴィクトリア朝のロンドンを舞台に、『ジキル博士とハイド氏』などの文学作品の登場人物を取り入れ、ヘンリー・ジキルと科学者たちを描く。",
+        "ko": "《The Glass Scientists》는 세이지 코투뇨가 창작한 영어 역사 판타지 웹 만화다. 빅토리아 시대 런던을 배경으로 《지킬 박사와 하이드 씨》 등의 등장인물을 차용해 헨리 지킬과 과학자들의 이야기를 그린다."
+      }
+    }
+  },
+  "localization": {
+    "version": 1,
+    "defaultLocale": "en",
+    "messages": {
+      "source.name": {
+        "zh-Hans": "The Glass Scientists",
+        "zh-Hant": "The Glass Scientists",
+        "en": "The Glass Scientists",
+        "ja": "The Glass Scientists",
+        "ko": "The Glass Scientists"
+      },
+      "source.description": {
+        "zh-Hans": "《The Glass Scientists》是 Sage Cotugno 创作的英语历史奇幻网络漫画。作品以维多利亚时代的伦敦为背景，借用《化身博士》等文学作品中的人物，描写亨利·杰基尔与一群科学家的经历。",
+        "zh-Hant": "《The Glass Scientists》是 Sage Cotugno 創作的英語歷史奇幻網路漫畫。作品以維多利亞時代的倫敦為背景，借用《化身博士》等文學作品中的人物，描寫亨利・傑基爾與一群科學家的經歷。",
+        "en": "The Glass Scientists is an English-language historical fantasy webcomic by Sage Cotugno. Set in Victorian London, it follows Henry Jekyll and a group of scientists and draws on characters from works including Strange Case of Dr Jekyll and Mr Hyde.",
+        "ja": "『The Glass Scientists』は、Sage Cotugnoによる英語の歴史ファンタジーウェブ漫画。ヴィクトリア朝のロンドンを舞台に、『ジキル博士とハイド氏』などの文学作品の登場人物を取り入れ、ヘンリー・ジキルと科学者たちを描く。",
+        "ko": "《The Glass Scientists》는 세이지 코투뇨가 창작한 영어 역사 판타지 웹 만화다. 빅토리아 시대 런던을 배경으로 《지킬 박사와 하이드 씨》 등의 등장인물을 차용해 헨리 지킬과 과학자들의 이야기를 그린다."
+      }
+    }
+  },
+  "useSearchForFilters": false,
+  "assetProvenance": {
+    "icon": {
+      "sourceUrl": "https://www.theglassscientists.com/uploads/1580340199-logo2.png",
+      "originalFile": "assets/official.png",
+      "originalDimensions": [
+        860,
+        381
+      ],
+      "originalSha256": "ec106c67d5b28b48a9b7e8a72af4de2c888e8ffedd051477a1c7c3abeb5b09e4",
+      "outputDimensions": [
+        860,
+        860
+      ],
+      "outputSha256": "9fa357017ef677f62aba1f7b74371c6b2cada4a648fdfdfefb005a61d83994c7",
+      "processing": "保留官方原生像素和填色，透明居中补方。"
+    }
+  }
+}
