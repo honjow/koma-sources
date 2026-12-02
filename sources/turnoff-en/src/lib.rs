@@ -8,7 +8,7 @@ const CLIENT: &str = "Koma-Source-turnoff-en/0.1.0";
 const HAS_SETTINGS: bool = false;
 const HAS_FILTERS: bool = true;
 const ORDER_KEY: &str = "chapterOrder_to";
-const DESCRIPTION: &str = "Command-line pipes throw tantrums and blue screens steal the show. Daniel Stori makes geek jokes out of system failures and life as a developer.";
+const DESCRIPTION: &str = "turnoff.us is an English-language webcomic by Daniel Stori about software development, operating systems and working in IT.";
 const METADATA: &[u8] = include_bytes!("../metadata.json");
 const SOURCE_INFO: SourceInfo = SourceInfo {
     id: ID,

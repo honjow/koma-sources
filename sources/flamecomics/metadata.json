@@ -13,11 +13,11 @@
     "ko": "Flame Comics"
   },
   "localizedDescriptions": {
-    "zh-Hans": "紧跟热门韩漫的英文更新，末日求生、塔防闯关和主角回归后步步逆袭的长篇是这里的主力，适合一路追更。",
-    "zh-Hant": "緊跟熱門韓漫的英文更新，末日求生、塔防闖關，以及主角回歸後步步逆襲的長篇是這裡的主力，適合一路追更。",
-    "en": "Keep up with frequent English updates of popular Korean webcomics. Long series about surviving the apocalypse, clearing tower-defense stages, or going back in time to turn the tables are the main draw.",
-    "ja": "人気韓国ウェブ漫画の英訳をこまめに更新。終末のサバイバル、タワーディフェンスのステージ攻略、過去に戻った主人公が形勢を逆転する長編を追えます。",
-    "ko": "인기 한국 웹툰의 영어판이 자주 올라옵니다. 종말에서 살아남거나 타워 디펜스 스테이지를 공략하고, 과거로 돌아간 주인공이 역전을 펼치는 장편이 주를 이룹니다."
+    "zh-Hans": "英文漫画翻译网站，主要刊载韩国网络条漫的民间译本，以奇幻与动作连载为主。",
+    "zh-Hant": "英文漫畫翻譯網站，主要刊載韓國網路條漫的民間譯本，以奇幻與動作連載為主。",
+    "en": "Flame Comics publishes English fan translations of Korean webtoons, chiefly fantasy and action serials.",
+    "ja": "Flame Comics は韓国のウェブトゥーンを扱う英語のファン翻訳サイトで、ファンタジーやアクションの連載が中心。",
+    "ko": "플레임 코믹스는 한국 웹툰의 영어 팬 번역본을 싣는 사이트로, 판타지와 액션 연재물이 중심이다."
   },
   "localization": {
     "version": 1,
@@ -339,11 +339,11 @@
         "ko": "{name}: 전체 이용가 정지 이미지 {count}장."
       },
       "source.description": {
-        "zh-Hans": "紧跟热门韩漫的英文更新，末日求生、塔防闯关和主角回归后步步逆袭的长篇是这里的主力，适合一路追更。",
-        "zh-Hant": "緊跟熱門韓漫的英文更新，末日求生、塔防闖關，以及主角回歸後步步逆襲的長篇是這裡的主力，適合一路追更。",
-        "en": "Keep up with frequent English updates of popular Korean webcomics. Long series about surviving the apocalypse, clearing tower-defense stages, or going back in time to turn the tables are the main draw.",
-        "ja": "人気韓国ウェブ漫画の英訳をこまめに更新。終末のサバイバル、タワーディフェンスのステージ攻略、過去に戻った主人公が形勢を逆転する長編を追えます。",
-        "ko": "인기 한국 웹툰의 영어판이 자주 올라옵니다. 종말에서 살아남거나 타워 디펜스 스테이지를 공략하고, 과거로 돌아간 주인공이 역전을 펼치는 장편이 주를 이룹니다."
+        "zh-Hans": "英文漫画翻译网站，主要刊载韩国网络条漫的民间译本，以奇幻与动作连载为主。",
+        "zh-Hant": "英文漫畫翻譯網站，主要刊載韓國網路條漫的民間譯本，以奇幻與動作連載為主。",
+        "en": "Flame Comics publishes English fan translations of Korean webtoons, chiefly fantasy and action serials.",
+        "ja": "Flame Comics は韓国のウェブトゥーンを扱う英語のファン翻訳サイトで、ファンタジーやアクションの連載が中心。",
+        "ko": "플레임 코믹스는 한국 웹툰의 영어 팬 번역본을 싣는 사이트로, 판타지와 액션 연재물이 중심이다."
       },
       "error.client_error": {
         "zh-Hans": "原站返回了无法读取的响应。",
@@ -365,11 +365,11 @@
         "ko": "Flame Comics"
       },
       "description": {
-        "zh-Hans": "紧跟热门韩漫的英文更新，末日求生、塔防闯关和主角回归后步步逆袭的长篇是这里的主力，适合一路追更。",
-        "zh-Hant": "緊跟熱門韓漫的英文更新，末日求生、塔防闖關，以及主角回歸後步步逆襲的長篇是這裡的主力，適合一路追更。",
-        "en": "Keep up with frequent English updates of popular Korean webcomics. Long series about surviving the apocalypse, clearing tower-defense stages, or going back in time to turn the tables are the main draw.",
-        "ja": "人気韓国ウェブ漫画の英訳をこまめに更新。終末のサバイバル、タワーディフェンスのステージ攻略、過去に戻った主人公が形勢を逆転する長編を追えます。",
-        "ko": "인기 한국 웹툰의 영어판이 자주 올라옵니다. 종말에서 살아남거나 타워 디펜스 스테이지를 공략하고, 과거로 돌아간 주인공이 역전을 펼치는 장편이 주를 이룹니다."
+        "zh-Hans": "英文漫画翻译网站，主要刊载韩国网络条漫的民间译本，以奇幻与动作连载为主。",
+        "zh-Hant": "英文漫畫翻譯網站，主要刊載韓國網路條漫的民間譯本，以奇幻與動作連載為主。",
+        "en": "Flame Comics publishes English fan translations of Korean webtoons, chiefly fantasy and action serials.",
+        "ja": "Flame Comics は韓国のウェブトゥーンを扱う英語のファン翻訳サイトで、ファンタジーやアクションの連載が中心。",
+        "ko": "플레임 코믹스는 한국 웹툰의 영어 팬 번역본을 싣는 사이트로, 판타지와 액션 연재물이 중심이다."
       }
     }
   },
@@ -410,5 +410,5 @@
       "samePageOrder": true
     }
   },
-  "version": "0.1.1"
+  "version": "0.1.2"
 }

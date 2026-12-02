@@ -34,7 +34,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh-Hant",
     author: "Koma",
-    description: "BOOK☆WALKER 台版把日漫的繁中單行本、台灣原創漫畫和獨家的「店長創作祭」作品集放進同一家電子書店。許多卷冊可以先試閱幾頁，看看台版翻譯和排版合不合口味。",
+    description: "臺灣電子書店BOOK☆WALKER的漫畫書目，涵蓋日本漫畫的繁體中文版及臺灣原創漫畫，並刊載部分試閱章節。",
     content_rating: "unknown",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

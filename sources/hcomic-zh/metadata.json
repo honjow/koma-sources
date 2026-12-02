@@ -10,32 +10,32 @@
     "defaultLocale": "zh-Hans",
     "messages": {
       "source.description": {
-        "zh-Hans": "H-Comic 的招牌是中文全彩成人漫画。翻开就是一整册图文，适合想在一次阅读里看完一个故事的人。",
-        "zh-Hant": "H-Comic 的招牌是中文全彩成人漫畫。翻開就是一整冊圖文，適合想一次看完一個故事的人。",
-        "en": "Full-color adult comics in Chinese are H-Comic’s specialty. Each gallery opens as a single book, suited to reading a story in one sitting.",
-        "ja": "H-Comicの看板は中国語のフルカラー成人向け漫画です。一冊ずつまとまっているので、気になる物語を一気に読みたいときに向いています。",
-        "ko": "H-Comic은 중국어 풀컬러 성인 만화를 주력으로 합니다. 한 권씩 열어 읽는 구성이라 이야기를 한 번에 끝까지 보고 싶을 때 어울립니다."
+        "zh-Hans": "H-Comic 是中文成人漫画网站，主要收录全彩漫画，作品多以独立图册形式刊载。",
+        "zh-Hant": "H-Comic 是中文成人漫畫網站，主要收錄全彩漫畫，作品多以獨立圖冊形式刊載。",
+        "en": "H-Comic is a Chinese-language adult comics site whose catalogue consists mainly of full-color works presented as individual albums.",
+        "ja": "H-Comicは中国語の成人向け漫画サイトで、フルカラー漫画を中心に、作品ごとに一冊の形で掲載する。",
+        "ko": "H-Comic은 중국어 성인 만화 사이트로, 풀컬러 만화를 주로 수록하며 작품 대부분이 개별 앨범 단위로 게시된다."
       }
     }
   },
-  "version": "0.1.6",
+  "version": "0.1.7",
   "localizedDescriptions": {
-    "zh-Hans": "H-Comic 的招牌是中文全彩成人漫画。翻开就是一整册图文，适合想在一次阅读里看完一个故事的人。",
-    "zh-Hant": "H-Comic 的招牌是中文全彩成人漫畫。翻開就是一整冊圖文，適合想一次看完一個故事的人。",
-    "en": "Full-color adult comics in Chinese are H-Comic’s specialty. Each gallery opens as a single book, suited to reading a story in one sitting.",
-    "ja": "H-Comicの看板は中国語のフルカラー成人向け漫画です。一冊ずつまとまっているので、気になる物語を一気に読みたいときに向いています。",
-    "ko": "H-Comic은 중국어 풀컬러 성인 만화를 주력으로 합니다. 한 권씩 열어 읽는 구성이라 이야기를 한 번에 끝까지 보고 싶을 때 어울립니다."
+    "zh-Hans": "H-Comic 是中文成人漫画网站，主要收录全彩漫画，作品多以独立图册形式刊载。",
+    "zh-Hant": "H-Comic 是中文成人漫畫網站，主要收錄全彩漫畫，作品多以獨立圖冊形式刊載。",
+    "en": "H-Comic is a Chinese-language adult comics site whose catalogue consists mainly of full-color works presented as individual albums.",
+    "ja": "H-Comicは中国語の成人向け漫画サイトで、フルカラー漫画を中心に、作品ごとに一冊の形で掲載する。",
+    "ko": "H-Comic은 중국어 성인 만화 사이트로, 풀컬러 만화를 주로 수록하며 작품 대부분이 개별 앨범 단위로 게시된다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hans",
     "texts": {
       "description": {
-        "zh-Hans": "H-Comic 的招牌是中文全彩成人漫画。翻开就是一整册图文，适合想在一次阅读里看完一个故事的人。",
-        "zh-Hant": "H-Comic 的招牌是中文全彩成人漫畫。翻開就是一整冊圖文，適合想一次看完一個故事的人。",
-        "en": "Full-color adult comics in Chinese are H-Comic’s specialty. Each gallery opens as a single book, suited to reading a story in one sitting.",
-        "ja": "H-Comicの看板は中国語のフルカラー成人向け漫画です。一冊ずつまとまっているので、気になる物語を一気に読みたいときに向いています。",
-        "ko": "H-Comic은 중국어 풀컬러 성인 만화를 주력으로 합니다. 한 권씩 열어 읽는 구성이라 이야기를 한 번에 끝까지 보고 싶을 때 어울립니다."
+        "zh-Hans": "H-Comic 是中文成人漫画网站，主要收录全彩漫画，作品多以独立图册形式刊载。",
+        "zh-Hant": "H-Comic 是中文成人漫畫網站，主要收錄全彩漫畫，作品多以獨立圖冊形式刊載。",
+        "en": "H-Comic is a Chinese-language adult comics site whose catalogue consists mainly of full-color works presented as individual albums.",
+        "ja": "H-Comicは中国語の成人向け漫画サイトで、フルカラー漫画を中心に、作品ごとに一冊の形で掲載する。",
+        "ko": "H-Comic은 중국어 성인 만화 사이트로, 풀컬러 만화를 주로 수록하며 작품 대부분이 개별 앨범 단위로 게시된다."
       }
     }
   }

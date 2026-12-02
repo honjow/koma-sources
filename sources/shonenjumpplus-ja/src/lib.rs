@@ -43,7 +43,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     version: env!("CARGO_PKG_VERSION"),
     api_version: "0.2",
     description:
-        "『SPY×FAMILY』『ダンダダン』『怪獣８号』が生まれた集英社のウェブ漫画誌。連載の更新を追う合間には、作風の異なる読み切りも楽しめます。",
+        "少年ジャンプ＋は集英社のウェブ漫画誌で、『SPY×FAMILY』などのオリジナル連載や読み切りを掲載する。",
     author: "Koma source contributors",
     content_rating: "mixed",
 };

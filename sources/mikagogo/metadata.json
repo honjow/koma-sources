@@ -1,5 +1,5 @@
 {
-  "version": "0.1.4",
+  "version": "0.1.5",
   "homepage": "https://mikagogo.com",
   "localizedNames": {
     "zh-Hans": "米卡插画",
@@ -14,11 +14,31 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "米卡插画是次元小镇的动漫图册。从 Pixiv 画师专题到游戏角色的同人壁纸和真人 Cosplay，喜欢同一个角色也能看到几种不同的演绎。",
-        "zh-Hant": "米卡插畫是次元小鎮的動漫圖冊。從 Pixiv 繪師專題到遊戲角色的同人桌布與真人 Cosplay，喜歡同一個角色也能看見不同的演繹。",
-        "en": "Mikagogo, from Dimtown, features Pixiv artists, fan-made game wallpapers and cosplay shoots. It’s a place to see familiar characters interpreted in different ways.",
-        "ja": "次元小鎮のイラストギャラリー。Pixiv作家の特集やゲームのファンアート壁紙、コスプレ写真で、同じキャラクターの違った魅力を楽しめます。",
-        "ko": "디멘션 타운의 일러스트 갤러리입니다. 픽시브 작가 특집, 게임 팬아트 배경화면, 코스프레 화보에서 같은 캐릭터의 다양한 모습을 만날 수 있습니다."
+        "zh-Hans": "米卡插画是次元小镇的中文图集网站，收录插画师专题、动漫与游戏角色同人图，以及角色扮演摄影。",
+        "zh-Hant": "米卡插畫是次元小鎮的中文圖集網站，收錄插畫家專題、動漫與遊戲角色同人圖，以及角色扮演攝影。",
+        "en": "Mika Illustration is the Chinese-language gallery of Dimension Town. It features illustrator collections, fan art of anime and game characters, and cosplay photography.",
+        "ja": "米卡插画は次元小鎮の中国語ギャラリー。イラストレーター別の特集、アニメやゲームのキャラクターを描いたファンアート、コスプレ写真を掲載する。",
+        "ko": "미카 일러스트는 차원소진의 중국어 이미지 갤러리로, 일러스트레이터 특집과 애니메이션·게임 캐릭터 팬아트, 코스프레 사진을 수록한다."
+      }
+    }
+  },
+  "localizedDescriptions": {
+    "zh-Hans": "米卡插画是次元小镇的中文图集网站，收录插画师专题、动漫与游戏角色同人图，以及角色扮演摄影。",
+    "zh-Hant": "米卡插畫是次元小鎮的中文圖集網站，收錄插畫家專題、動漫與遊戲角色同人圖，以及角色扮演攝影。",
+    "en": "Mika Illustration is the Chinese-language gallery of Dimension Town. It features illustrator collections, fan art of anime and game characters, and cosplay photography.",
+    "ja": "米卡插画は次元小鎮の中国語ギャラリー。イラストレーター別の特集、アニメやゲームのキャラクターを描いたファンアート、コスプレ写真を掲載する。",
+    "ko": "미카 일러스트는 차원소진의 중국어 이미지 갤러리로, 일러스트레이터 특집과 애니메이션·게임 캐릭터 팬아트, 코스프레 사진을 수록한다."
+  },
+  "presentation": {
+    "version": 1,
+    "defaultLocale": "zh-Hant",
+    "texts": {
+      "description": {
+        "zh-Hans": "米卡插画是次元小镇的中文图集网站，收录插画师专题、动漫与游戏角色同人图，以及角色扮演摄影。",
+        "zh-Hant": "米卡插畫是次元小鎮的中文圖集網站，收錄插畫家專題、動漫與遊戲角色同人圖，以及角色扮演攝影。",
+        "en": "Mika Illustration is the Chinese-language gallery of Dimension Town. It features illustrator collections, fan art of anime and game characters, and cosplay photography.",
+        "ja": "米卡插画は次元小鎮の中国語ギャラリー。イラストレーター別の特集、アニメやゲームのキャラクターを描いたファンアート、コスプレ写真を掲載する。",
+        "ko": "미카 일러스트는 차원소진의 중국어 이미지 갤러리로, 일러스트레이터 특집과 애니메이션·게임 캐릭터 팬아트, 코스프레 사진을 수록한다."
       }
     }
   }

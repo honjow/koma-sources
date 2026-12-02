@@ -2,7 +2,7 @@
   "id": "com.atomicrobo.en.koma",
   "sourceId": "com.atomicrobo.en.koma",
   "name": "Atomic Robo",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "language": "en",
   "homepage": "https://www.atomic-robo.com",
   "author": "Koma source contributors",
@@ -39,11 +39,11 @@
         "ko": "Atomic Robo"
       },
       "description": {
-        "zh-Hans": "特斯拉造出的机器人阿托米克·罗博活跃了近一个世纪，从战时行动到现代实验室事故，一路用科学和冷幽默收拾烂摊子。",
-        "zh-Hant": "特斯拉造出的機器人阿托米克・羅博活躍了近一個世紀，從戰時行動到現代實驗室事故，一路用科學和冷幽默收拾爛攤子。",
-        "en": "Built by Nikola Tesla, Atomic Robo spends the better part of a century tackling wartime missions and modern lab disasters with science and a dry sense of humor.",
-        "ja": "ニコラ・テスラが造ったロボット、アトミック・ロボ。戦時中の任務から現代の研究所の事故まで、約一世紀にわたり科学と皮肉で難題を切り抜けます。",
-        "ko": "니콜라 테슬라가 만든 로봇 아토믹 로보는 한 세기 가까이 전시 임무와 현대 연구소의 사고를 과학과 건조한 유머로 해결합니다."
+        "zh-Hans": "美国英语科幻网络漫画《阿托米克·罗博》的官网，作品以特斯拉制造的机器人及其历险为主线。",
+        "zh-Hant": "美國英語科幻網路漫畫《阿托米克・羅博》的官網，作品以特斯拉製造的機器人及其歷險為主線。",
+        "en": "The official site of Atomic Robo, an American science-fiction webcomic in English about the adventures of a robot built by Nikola Tesla.",
+        "ja": "米国の英語SFウェブコミック『Atomic Robo』の公式サイト。ニコラ・テスラが製作したロボットの冒険を描く。",
+        "ko": "미국의 영어 SF 웹만화 《아토믹 로보》의 공식 사이트로, 니콜라 테슬라가 만든 로봇의 모험을 그린다."
       }
     }
   },
@@ -234,11 +234,11 @@
         "ko": "최신순"
       },
       "source.description": {
-        "zh-Hans": "特斯拉造出的机器人阿托米克·罗博活跃了近一个世纪，从战时行动到现代实验室事故，一路用科学和冷幽默收拾烂摊子。",
-        "zh-Hant": "特斯拉造出的機器人阿托米克・羅博活躍了近一個世紀，從戰時行動到現代實驗室事故，一路用科學和冷幽默收拾爛攤子。",
-        "en": "Built by Nikola Tesla, Atomic Robo spends the better part of a century tackling wartime missions and modern lab disasters with science and a dry sense of humor.",
-        "ja": "ニコラ・テスラが造ったロボット、アトミック・ロボ。戦時中の任務から現代の研究所の事故まで、約一世紀にわたり科学と皮肉で難題を切り抜けます。",
-        "ko": "니콜라 테슬라가 만든 로봇 아토믹 로보는 한 세기 가까이 전시 임무와 현대 연구소의 사고를 과학과 건조한 유머로 해결합니다."
+        "zh-Hans": "美国英语科幻网络漫画《阿托米克·罗博》的官网，作品以特斯拉制造的机器人及其历险为主线。",
+        "zh-Hant": "美國英語科幻網路漫畫《阿托米克・羅博》的官網，作品以特斯拉製造的機器人及其歷險為主線。",
+        "en": "The official site of Atomic Robo, an American science-fiction webcomic in English about the adventures of a robot built by Nikola Tesla.",
+        "ja": "米国の英語SFウェブコミック『Atomic Robo』の公式サイト。ニコラ・テスラが製作したロボットの冒険を描く。",
+        "ko": "미국의 영어 SF 웹만화 《아토믹 로보》의 공식 사이트로, 니콜라 테슬라가 만든 로봇의 모험을 그린다."
       },
       "status.ongoing": {
         "zh-Hans": "连载中",
@@ -287,10 +287,10 @@
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "特斯拉造出的机器人阿托米克·罗博活跃了近一个世纪，从战时行动到现代实验室事故，一路用科学和冷幽默收拾烂摊子。",
-    "zh-Hant": "特斯拉造出的機器人阿托米克・羅博活躍了近一個世紀，從戰時行動到現代實驗室事故，一路用科學和冷幽默收拾爛攤子。",
-    "en": "Built by Nikola Tesla, Atomic Robo spends the better part of a century tackling wartime missions and modern lab disasters with science and a dry sense of humor.",
-    "ja": "ニコラ・テスラが造ったロボット、アトミック・ロボ。戦時中の任務から現代の研究所の事故まで、約一世紀にわたり科学と皮肉で難題を切り抜けます。",
-    "ko": "니콜라 테슬라가 만든 로봇 아토믹 로보는 한 세기 가까이 전시 임무와 현대 연구소의 사고를 과학과 건조한 유머로 해결합니다."
+    "zh-Hans": "美国英语科幻网络漫画《阿托米克·罗博》的官网，作品以特斯拉制造的机器人及其历险为主线。",
+    "zh-Hant": "美國英語科幻網路漫畫《阿托米克・羅博》的官網，作品以特斯拉製造的機器人及其歷險為主線。",
+    "en": "The official site of Atomic Robo, an American science-fiction webcomic in English about the adventures of a robot built by Nikola Tesla.",
+    "ja": "米国の英語SFウェブコミック『Atomic Robo』の公式サイト。ニコラ・テスラが製作したロボットの冒険を描く。",
+    "ko": "미국의 영어 SF 웹만화 《아토믹 로보》의 공식 사이트로, 니콜라 테슬라가 만든 로봇의 모험을 그린다."
   }
 }

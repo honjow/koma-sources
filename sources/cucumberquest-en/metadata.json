@@ -1,15 +1,15 @@
 {
   "localizedDescriptions": {
-    "zh-Hans": "胆怯的兔子少年和跃跃欲试的妹妹踏上旅程，在色彩明亮的梦境王国结交伙伴，也把勇者讨伐魔王的套路翻了个面。",
-    "zh-Hant": "膽怯的兔子少年和躍躍欲試的妹妹踏上旅程，在色彩明亮的夢境王國結交夥伴，也把勇者討伐魔王的套路翻了個面。",
-    "en": "In Cucumber Quest, a timid bunny and his fearless little sister make friends across the colorful kingdoms of Dreamside and turn the classic quest to defeat a dark lord on its head.",
-    "ja": "気弱なウサギの少年とやる気満々の妹が、色鮮やかなドリームサイドの王国を旅して仲間を見つけます。魔王を倒す王道の冒険をひっくり返す『Cucumber Quest』。",
-    "ko": "겁 많은 토끼 소년과 의욕 넘치는 여동생이 알록달록한 드림사이드 왕국을 여행하며 친구를 만납니다. 마왕을 물리치는 전형적인 용사 모험을 뒤집는 『Cucumber Quest』입니다."
+    "zh-Hans": "漫画家 GGDG 创作的英文奇幻网络漫画，讲述兔族兄妹在梦境世界对抗灾厄骑士的故事。",
+    "zh-Hant": "漫畫家 GGDG 創作的英文奇幻網路漫畫，講述兔族兄妹在夢境世界對抗災厄騎士的故事。",
+    "en": "Cucumber Quest is an English-language fantasy webcomic by GGDG It follows two rabbit siblings as they confront the Nightmare Knight in Dreamside.",
+    "ja": "『Cucumber Quest』はGGDGによる英語のファンタジーウェブ漫画で、ウサギの兄妹がドリームサイドでナイトメア・ナイトに立ち向かう物語。",
+    "ko": "《큐컴버 퀘스트》는 GGDG가 만든 영어 판타지 웹 만화로, 토끼 남매가 드림사이드에서 악몽의 기사에 맞서는 이야기다."
   },
   "id": "com.cucumberquest.en.koma",
   "sourceId": "com.cucumberquest.en.koma",
   "name": "Cucumber Quest",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "language": "en",
   "homepage": "https://cucumber.gigidigi.com",
   "author": "Koma source contributors",
@@ -52,11 +52,11 @@
         "ko": "Cucumber Quest"
       },
       "description": {
-        "zh-Hans": "胆怯的兔子少年和跃跃欲试的妹妹踏上旅程，在色彩明亮的梦境王国结交伙伴，也把勇者讨伐魔王的套路翻了个面。",
-        "zh-Hant": "膽怯的兔子少年和躍躍欲試的妹妹踏上旅程，在色彩明亮的夢境王國結交夥伴，也把勇者討伐魔王的套路翻了個面。",
-        "en": "In Cucumber Quest, a timid bunny and his fearless little sister make friends across the colorful kingdoms of Dreamside and turn the classic quest to defeat a dark lord on its head.",
-        "ja": "気弱なウサギの少年とやる気満々の妹が、色鮮やかなドリームサイドの王国を旅して仲間を見つけます。魔王を倒す王道の冒険をひっくり返す『Cucumber Quest』。",
-        "ko": "겁 많은 토끼 소년과 의욕 넘치는 여동생이 알록달록한 드림사이드 왕국을 여행하며 친구를 만납니다. 마왕을 물리치는 전형적인 용사 모험을 뒤집는 『Cucumber Quest』입니다."
+        "zh-Hans": "漫画家 GGDG 创作的英文奇幻网络漫画，讲述兔族兄妹在梦境世界对抗灾厄骑士的故事。",
+        "zh-Hant": "漫畫家 GGDG 創作的英文奇幻網路漫畫，講述兔族兄妹在夢境世界對抗災厄騎士的故事。",
+        "en": "Cucumber Quest is an English-language fantasy webcomic by GGDG It follows two rabbit siblings as they confront the Nightmare Knight in Dreamside.",
+        "ja": "『Cucumber Quest』はGGDGによる英語のファンタジーウェブ漫画で、ウサギの兄妹がドリームサイドでナイトメア・ナイトに立ち向かう物語。",
+        "ko": "《큐컴버 퀘스트》는 GGDG가 만든 영어 판타지 웹 만화로, 토끼 남매가 드림사이드에서 악몽의 기사에 맞서는 이야기다."
       }
     }
   },
@@ -310,11 +310,11 @@
         "ko": "Cucumber Quest"
       },
       "source.description": {
-        "zh-Hans": "胆怯的兔子少年和跃跃欲试的妹妹踏上旅程，在色彩明亮的梦境王国结交伙伴，也把勇者讨伐魔王的套路翻了个面。",
-        "zh-Hant": "膽怯的兔子少年和躍躍欲試的妹妹踏上旅程，在色彩明亮的夢境王國結交夥伴，也把勇者討伐魔王的套路翻了個面。",
-        "en": "In Cucumber Quest, a timid bunny and his fearless little sister make friends across the colorful kingdoms of Dreamside and turn the classic quest to defeat a dark lord on its head.",
-        "ja": "気弱なウサギの少年とやる気満々の妹が、色鮮やかなドリームサイドの王国を旅して仲間を見つけます。魔王を倒す王道の冒険をひっくり返す『Cucumber Quest』。",
-        "ko": "겁 많은 토끼 소년과 의욕 넘치는 여동생이 알록달록한 드림사이드 왕국을 여행하며 친구를 만납니다. 마왕을 물리치는 전형적인 용사 모험을 뒤집는 『Cucumber Quest』입니다."
+        "zh-Hans": "漫画家 GGDG 创作的英文奇幻网络漫画，讲述兔族兄妹在梦境世界对抗灾厄骑士的故事。",
+        "zh-Hant": "漫畫家 GGDG 創作的英文奇幻網路漫畫，講述兔族兄妹在夢境世界對抗災厄騎士的故事。",
+        "en": "Cucumber Quest is an English-language fantasy webcomic by GGDG It follows two rabbit siblings as they confront the Nightmare Knight in Dreamside.",
+        "ja": "『Cucumber Quest』はGGDGによる英語のファンタジーウェブ漫画で、ウサギの兄妹がドリームサイドでナイトメア・ナイトに立ち向かう物語。",
+        "ko": "《큐컴버 퀘스트》는 GGDG가 만든 영어 판타지 웹 만화로, 토끼 남매가 드림사이드에서 악몽의 기사에 맞서는 이야기다."
       }
     }
   },

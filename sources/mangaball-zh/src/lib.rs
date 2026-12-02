@@ -21,7 +21,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "在 MangaBall 找國漫、日漫和韓國條漫的中文章節。章節旁的翻譯組署名能幫你認出自己一直在追的譯本。",
+    description: "漫畫社群 MangaBall 的中文內容分區，收錄中國漫畫及日本漫畫、韓國條漫的中文譯本，並註明譯組。",
     content_rating: "nsfw",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

@@ -64,7 +64,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     version: env!("CARGO_PKG_VERSION"),
     api_version: "0.2",
     description:
-        "講談社の『モーニング』『アフタヌーン』などの雑誌連載と、ここだけのオリジナルが一堂に。少年漫画から青年群像劇まで、編集部ごとの持ち味を楽しめます。",
+        "コミックDAYSは講談社の公式漫画配信サイト。『モーニング』『アフタヌーン』などの雑誌連載と、サイト独自のオリジナル作品を掲載する。",
     author: "Koma source contributors",
     content_rating: "mixed",
 };

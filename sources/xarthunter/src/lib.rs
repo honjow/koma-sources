@@ -6,7 +6,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     version: env!("CARGO_PKG_VERSION"),
     api_version: "0.2",
     author: "Koma source contributors",
-    description: "Photo essays featuring models from the adult photography brand X-Art, with series that use indoor settings, soft light and sequential framing to create an intimate atmosphere.",
+    description: "X-Art Hunter is an English-language gallery of work from the adult photography brand X-Art, organized by model and photo series.",
     content_rating: "nsfw",
 };
 const BASE: &str = "https://www.xarthunter.com";

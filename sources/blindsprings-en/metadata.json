@@ -2,7 +2,7 @@
   "id": "com.blindsprings.en.koma",
   "sourceId": "com.blindsprings.en.koma",
   "name": "Blindsprings",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "language": "en",
   "homepage": "https://www.blindsprings.com/comic/archive",
   "author": "Koma source contributors",
@@ -39,11 +39,11 @@
         "ko": "Blindsprings"
       },
       "description": {
-        "zh-Hans": "卡迪·费多鲁克的全彩童话奇幻，公主塔玛拉离开精灵栖居的森林，发现外面的世界已过三百年，魔法也在消退。",
-        "zh-Hant": "卡迪・費多魯克的全彩童話奇幻，公主塔瑪拉離開精靈棲居的森林，發現外面的世界已過三百年，魔法也在消退。",
-        "en": "In Kadi Fedoruk’s full-color fairy tale, Princess Tamaura leaves a forest inhabited by spirits to find that three centuries have passed and magic is fading.",
-        "ja": "カディ・フェドルクのフルカラーのおとぎ話。精霊の森を出たタマウラ姫を待っていたのは、三百年が過ぎ、魔法が消えつつある世界でした。",
-        "ko": "카디 페도룩의 풀컬러 판타지 동화입니다. 정령의 숲을 나온 타마우라 공주는 바깥세상에 삼백 년이 흘렀고 마법이 사라져 간다는 걸 알게 됩니다."
+        "zh-Hans": "卡迪·费多鲁克创作的全彩英语奇幻网络漫画，以公主离开精灵栖居的森林后的经历为主线。",
+        "zh-Hant": "卡迪・費多魯克創作的全彩英語奇幻網路漫畫，以公主離開精靈棲居的森林後的經歷為主線。",
+        "en": "Blindsprings is a full-color English-language fantasy webcomic by Kadi Fedoruk. It follows a princess after she leaves a forest inhabited by spirits.",
+        "ja": "『Blindsprings』はカディ・フェドルクによる英語のフルカラー・ファンタジーウェブコミック。精霊が住む森を出た王女の物語を描く。",
+        "ko": "《블라인드스프링스》는 카디 페도루크의 영어 컬러 판타지 웹만화로, 정령이 사는 숲을 떠난 공주의 이야기를 그린다."
       }
     }
   },
@@ -241,11 +241,11 @@
         "ko": "최신순"
       },
       "source.description": {
-        "zh-Hans": "卡迪·费多鲁克的全彩童话奇幻，公主塔玛拉离开精灵栖居的森林，发现外面的世界已过三百年，魔法也在消退。",
-        "zh-Hant": "卡迪・費多魯克的全彩童話奇幻，公主塔瑪拉離開精靈棲居的森林，發現外面的世界已過三百年，魔法也在消退。",
-        "en": "In Kadi Fedoruk’s full-color fairy tale, Princess Tamaura leaves a forest inhabited by spirits to find that three centuries have passed and magic is fading.",
-        "ja": "カディ・フェドルクのフルカラーのおとぎ話。精霊の森を出たタマウラ姫を待っていたのは、三百年が過ぎ、魔法が消えつつある世界でした。",
-        "ko": "카디 페도룩의 풀컬러 판타지 동화입니다. 정령의 숲을 나온 타마우라 공주는 바깥세상에 삼백 년이 흘렀고 마법이 사라져 간다는 걸 알게 됩니다."
+        "zh-Hans": "卡迪·费多鲁克创作的全彩英语奇幻网络漫画，以公主离开精灵栖居的森林后的经历为主线。",
+        "zh-Hant": "卡迪・費多魯克創作的全彩英語奇幻網路漫畫，以公主離開精靈棲居的森林後的經歷為主線。",
+        "en": "Blindsprings is a full-color English-language fantasy webcomic by Kadi Fedoruk. It follows a princess after she leaves a forest inhabited by spirits.",
+        "ja": "『Blindsprings』はカディ・フェドルクによる英語のフルカラー・ファンタジーウェブコミック。精霊が住む森を出た王女の物語を描く。",
+        "ko": "《블라인드스프링스》는 카디 페도루크의 영어 컬러 판타지 웹만화로, 정령이 사는 숲을 떠난 공주의 이야기를 그린다."
       },
       "status.ongoing": {
         "zh-Hans": "连载中",
@@ -278,5 +278,12 @@
       "outputSha256": "757a07c9bb390e9037b8ef5b8bf0b054deb30388a0d9ffb9807c71f43b775d71",
       "processing": "从作者角色页的原图裁取Tamaura 的头部和肩部，原像素方形坐标 (286, 56, 516, 286)。保留画内原配色与背景，去掉画框或人物介绍。"
     }
+  },
+  "localizedDescriptions": {
+    "zh-Hans": "卡迪·费多鲁克创作的全彩英语奇幻网络漫画，以公主离开精灵栖居的森林后的经历为主线。",
+    "zh-Hant": "卡迪・費多魯克創作的全彩英語奇幻網路漫畫，以公主離開精靈棲居的森林後的經歷為主線。",
+    "en": "Blindsprings is a full-color English-language fantasy webcomic by Kadi Fedoruk. It follows a princess after she leaves a forest inhabited by spirits.",
+    "ja": "『Blindsprings』はカディ・フェドルクによる英語のフルカラー・ファンタジーウェブコミック。精霊が住む森を出た王女の物語を描く。",
+    "ko": "《블라인드스프링스》는 카디 페도루크의 영어 컬러 판타지 웹만화로, 정령이 사는 숲을 떠난 공주의 이야기를 그린다."
   }
 }

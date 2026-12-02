@@ -1,5 +1,5 @@
 {
-  "version": "0.1.1",
+  "version": "0.1.2",
   "identity": {
     "mihon": {
       "sourceIds": [
@@ -31,22 +31,22 @@
   },
   "homepage": "https://namicomi.com/it",
   "localizedDescriptions": {
-    "zh-Hans": "意大利语区能发现独立作者的全彩条漫，恋爱里的小插曲与日常相处是轻松开读的题材，也适合有空时接着追。",
-    "zh-Hant": "義大利語區能發現獨立作者的全彩條漫，戀愛裡的小插曲與日常相處是輕鬆開讀的題材，也適合有空時接著追。",
-    "en": "Discover full-color indie webtoons on NamiComi in Italian. Everyday romance and small relationship mishaps make for easy reading you can dip back into whenever you like.",
-    "ja": "NamiComiのイタリア語圏では、自主制作のフルカラー縦読み漫画に出会えます。恋の小さなすれ違いや何気ない日常を描く連載を、空いた時間に気軽に楽しめます。",
-    "ko": "NamiComi 이탈리아어권에서 독립 작가들의 풀컬러 웹툰을 만나 보세요. 연애의 작은 해프닝과 소소한 일상을 그린 연재를 틈날 때마다 가볍게 이어 읽기 좋습니다."
+    "zh-Hans": "独立漫画自出版平台 NamiComi 的意大利语书目，收录创作者发布的作品，部分作品另有其他语种版本。",
+    "zh-Hant": "獨立漫畫自出版平台 NamiComi 的義大利語書目，收錄創作者發表的作品，部分作品另有其他語言版本。",
+    "en": "The Italian catalog of NamiComi, a platform for self-published comics. It lists works published by their creators, some of which also have editions in other languages.",
+    "ja": "漫画の自主出版プラットフォームNamiComiのイタリア語作品一覧。作者が公開した漫画を収録し、一部の作品には他言語版もある。",
+    "ko": "만화 자가 출판 플랫폼 NamiComi의 이탈리아어 작품 목록이다. 창작자가 직접 공개한 만화를 수록하며, 일부 작품은 다른 언어로도 발행된다."
   },
   "localization": {
     "version": 1,
     "defaultLocale": "en",
     "messages": {
       "source.description": {
-        "zh-Hans": "意大利语区能发现独立作者的全彩条漫，恋爱里的小插曲与日常相处是轻松开读的题材，也适合有空时接着追。",
-        "zh-Hant": "義大利語區能發現獨立作者的全彩條漫，戀愛裡的小插曲與日常相處是輕鬆開讀的題材，也適合有空時接著追。",
-        "en": "Discover full-color indie webtoons on NamiComi in Italian. Everyday romance and small relationship mishaps make for easy reading you can dip back into whenever you like.",
-        "ja": "NamiComiのイタリア語圏では、自主制作のフルカラー縦読み漫画に出会えます。恋の小さなすれ違いや何気ない日常を描く連載を、空いた時間に気軽に楽しめます。",
-        "ko": "NamiComi 이탈리아어권에서 독립 작가들의 풀컬러 웹툰을 만나 보세요. 연애의 작은 해프닝과 소소한 일상을 그린 연재를 틈날 때마다 가볍게 이어 읽기 좋습니다."
+        "zh-Hans": "独立漫画自出版平台 NamiComi 的意大利语书目，收录创作者发布的作品，部分作品另有其他语种版本。",
+        "zh-Hant": "獨立漫畫自出版平台 NamiComi 的義大利語書目，收錄創作者發表的作品，部分作品另有其他語言版本。",
+        "en": "The Italian catalog of NamiComi, a platform for self-published comics. It lists works published by their creators, some of which also have editions in other languages.",
+        "ja": "漫画の自主出版プラットフォームNamiComiのイタリア語作品一覧。作者が公開した漫画を収録し、一部の作品には他言語版もある。",
+        "ko": "만화 자가 출판 플랫폼 NamiComi의 이탈리아어 작품 목록이다. 창작자가 직접 공개한 만화를 수록하며, 일부 작품은 다른 언어로도 발행된다."
       },
       "listing.popular": {
         "zh-Hans": "热门漫画",
@@ -505,11 +505,11 @@
         "ko": "NamiComi"
       },
       "description": {
-        "zh-Hans": "意大利语区能发现独立作者的全彩条漫，恋爱里的小插曲与日常相处是轻松开读的题材，也适合有空时接着追。",
-        "zh-Hant": "義大利語區能發現獨立作者的全彩條漫，戀愛裡的小插曲與日常相處是輕鬆開讀的題材，也適合有空時接著追。",
-        "en": "Discover full-color indie webtoons on NamiComi in Italian. Everyday romance and small relationship mishaps make for easy reading you can dip back into whenever you like.",
-        "ja": "NamiComiのイタリア語圏では、自主制作のフルカラー縦読み漫画に出会えます。恋の小さなすれ違いや何気ない日常を描く連載を、空いた時間に気軽に楽しめます。",
-        "ko": "NamiComi 이탈리아어권에서 독립 작가들의 풀컬러 웹툰을 만나 보세요. 연애의 작은 해프닝과 소소한 일상을 그린 연재를 틈날 때마다 가볍게 이어 읽기 좋습니다."
+        "zh-Hans": "独立漫画自出版平台 NamiComi 的意大利语书目，收录创作者发布的作品，部分作品另有其他语种版本。",
+        "zh-Hant": "獨立漫畫自出版平台 NamiComi 的義大利語書目，收錄創作者發表的作品，部分作品另有其他語言版本。",
+        "en": "The Italian catalog of NamiComi, a platform for self-published comics. It lists works published by their creators, some of which also have editions in other languages.",
+        "ja": "漫画の自主出版プラットフォームNamiComiのイタリア語作品一覧。作者が公開した漫画を収録し、一部の作品には他言語版もある。",
+        "ko": "만화 자가 출판 플랫폼 NamiComi의 이탈리아어 작품 목록이다. 창작자가 직접 공개한 만화를 수록하며, 일부 작품은 다른 언어로도 발행된다."
       },
       "author": {
         "zh-Hans": "Koma 书源贡献者",

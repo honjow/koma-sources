@@ -8,7 +8,7 @@ const CLIENT: &str = "Koma-Source-buttersafe/0.1.0";
 const HAS_SETTINGS: bool = false;
 const HAS_FILTERS: bool = true;
 const ORDER_KEY: &str = "chapterOrder_buttersafe";
-const DESCRIPTION: &str = "Alex Culang and Raynato Castro draw simple-looking English shorts that get increasingly absurd. Even something as ordinary as sleeping alone can lead to a wonderfully unexpected punch line.";
+const DESCRIPTION: &str = "Buttersafe is an English-language webcomic by Alex Culang and Raynato Castro, made up mainly of standalone short comics in the absurdist comedy tradition.";
 const METADATA: &[u8] = include_bytes!("../metadata.json");
 const SOURCE_INFO: SourceInfo = SourceInfo {
     id: ID,

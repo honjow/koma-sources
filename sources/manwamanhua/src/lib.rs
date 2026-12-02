@@ -76,7 +76,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "漫蛙有大量中文譯本的韓漫，BL、GL 和 TL 都有各自的長篇連載。有些作品同時收錄不同譯本，也能找到台版用詞和譯名。",
+    description: "以韓國條漫中文譯本為主的漫蛙漫畫網站，收錄耽美、百合與女性向戀愛長篇，部分作品有多個譯本。",
     content_rating: "nsfw",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

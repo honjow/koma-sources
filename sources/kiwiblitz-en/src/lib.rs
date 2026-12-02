@@ -8,7 +8,7 @@ const CLIENT: &str = "Koma-Source-kiwiblitz-en/0.1.0";
 const HAS_SETTINGS: bool = true;
 const HAS_FILTERS: bool = true;
 const ORDER_KEY: &str = "chapterOrder_kb";
-const DESCRIPTION: &str = "In the near future, a few teens try to become superheroes, one in a kiwi-shaped mech. American superhero energy meets the imagination of Japanese robot anime.";
+const DESCRIPTION: &str = "Kiwi Blitz is an English-language science fiction webcomic by Mary Cagle about teenagers using mecha to fight crime in the near future.";
 const METADATA: &[u8] = include_bytes!("../metadata.json");
 const SOURCE_INFO: SourceInfo = SourceInfo {
     id: ID,

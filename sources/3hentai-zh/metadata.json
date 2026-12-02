@@ -1,22 +1,22 @@
 {
-  "version": "0.1.11",
+  "version": "0.1.12",
   "localizedDescriptions": {
-    "zh-Hans": "面向中文读者的成人漫画图集，从同人社团的小册到个人画师的原创短篇，同一创作者的不同作品也能连起来看。",
-    "zh-Hant": "面向中文讀者的成人漫畫圖集，從同人社團的小冊到個人畫師的原創短篇，同一創作者的不同作品也能連起來看。",
-    "en": "A Chinese-language adult manga archive spanning doujin circles’ booklets and independent artists’ original shorts, with more work to discover from the same creators.",
-    "ja": "中国語で読める成人向け漫画のギャラリー。同人サークルの冊子から個人作家のオリジナル短編まで、気に入った作家の別作品にも出会えます。",
-    "ko": "동인 서클의 소책자부터 개인 작가의 창작 단편까지 만날 수 있는 중국어 성인 만화 모음입니다. 마음에 드는 작가의 다른 작품도 이어서 찾아볼 수 있습니다."
+    "zh-Hans": "成人漫画图库3Hentai的中文分区，主要收录同人社团和个人画师创作的成人向漫画。",
+    "zh-Hant": "成人漫畫圖庫3Hentai的中文分區，主要收錄同人社團與個人繪師創作的成人向漫畫。",
+    "en": "The Chinese-language section of the adult manga archive 3Hentai mainly contains comics by dōjin circles and independent artists.",
+    "ja": "成人向け漫画アーカイブ3Hentaiの中国語部門。同人サークルや個人作家による成人向け漫画を主に収録する。",
+    "ko": "성인 만화 아카이브 3Hentai의 중국어 섹션으로, 동인 서클과 개인 작가가 그린 성인 만화를 주로 수록한다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hant",
     "texts": {
       "description": {
-        "zh-Hans": "面向中文读者的成人漫画图集，从同人社团的小册到个人画师的原创短篇，同一创作者的不同作品也能连起来看。",
-        "zh-Hant": "面向中文讀者的成人漫畫圖集，從同人社團的小冊到個人畫師的原創短篇，同一創作者的不同作品也能連起來看。",
-        "en": "A Chinese-language adult manga archive spanning doujin circles’ booklets and independent artists’ original shorts, with more work to discover from the same creators.",
-        "ja": "中国語で読める成人向け漫画のギャラリー。同人サークルの冊子から個人作家のオリジナル短編まで、気に入った作家の別作品にも出会えます。",
-        "ko": "동인 서클의 소책자부터 개인 작가의 창작 단편까지 만날 수 있는 중국어 성인 만화 모음입니다. 마음에 드는 작가의 다른 작품도 이어서 찾아볼 수 있습니다."
+        "zh-Hans": "成人漫画图库3Hentai的中文分区，主要收录同人社团和个人画师创作的成人向漫画。",
+        "zh-Hant": "成人漫畫圖庫3Hentai的中文分區，主要收錄同人社團與個人繪師創作的成人向漫畫。",
+        "en": "The Chinese-language section of the adult manga archive 3Hentai mainly contains comics by dōjin circles and independent artists.",
+        "ja": "成人向け漫画アーカイブ3Hentaiの中国語部門。同人サークルや個人作家による成人向け漫画を主に収録する。",
+        "ko": "성인 만화 아카이브 3Hentai의 중국어 섹션으로, 동인 서클과 개인 작가가 그린 성인 만화를 주로 수록한다."
       }
     }
   },
@@ -31,11 +31,11 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "面向中文读者的成人漫画图集，从同人社团的小册到个人画师的原创短篇，同一创作者的不同作品也能连起来看。",
-        "zh-Hant": "面向中文讀者的成人漫畫圖集，從同人社團的小冊到個人畫師的原創短篇，同一創作者的不同作品也能連起來看。",
-        "en": "A Chinese-language adult manga archive spanning doujin circles’ booklets and independent artists’ original shorts, with more work to discover from the same creators.",
-        "ja": "中国語で読める成人向け漫画のギャラリー。同人サークルの冊子から個人作家のオリジナル短編まで、気に入った作家の別作品にも出会えます。",
-        "ko": "동인 서클의 소책자부터 개인 작가의 창작 단편까지 만날 수 있는 중국어 성인 만화 모음입니다. 마음에 드는 작가의 다른 작품도 이어서 찾아볼 수 있습니다."
+        "zh-Hans": "成人漫画图库3Hentai的中文分区，主要收录同人社团和个人画师创作的成人向漫画。",
+        "zh-Hant": "成人漫畫圖庫3Hentai的中文分區，主要收錄同人社團與個人繪師創作的成人向漫畫。",
+        "en": "The Chinese-language section of the adult manga archive 3Hentai mainly contains comics by dōjin circles and independent artists.",
+        "ja": "成人向け漫画アーカイブ3Hentaiの中国語部門。同人サークルや個人作家による成人向け漫画を主に収録する。",
+        "ko": "성인 만화 아카이브 3Hentai의 중국어 섹션으로, 동인 서클과 개인 작가가 그린 성인 만화를 주로 수록한다."
       }
     }
   }

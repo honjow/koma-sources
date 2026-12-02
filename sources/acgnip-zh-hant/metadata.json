@@ -1,6 +1,6 @@
 {
   "id": "com.acgnip.zh.hant.koma",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "author": "Koma source contributors",
   "name": "ACGNIP",
   "language": "zh-Hant",
@@ -197,11 +197,11 @@
         "ko": "ACGNIP 홍콩 만화"
       },
       "source.description": {
-        "zh-Hans": "香港漫画平台，从郑健和在《封神纪》里重写古代神话，到华小二用港漫的拳脚与线条画出《拳皇十四》的格斗世界。",
-        "zh-Hant": "香港漫畫平台，從鄭健和在《封神紀》裡重寫古代神話，到華小二用港漫的拳腳與線條畫出《拳皇14》的格鬥世界。",
-        "en": "Read Hong Kong comics on ACGNIP, from Cheng Kin-wo’s retelling of ancient mythology in Feng Shen Ji to Wa Siu-yee’s take on The King of Fighters XIV.",
-        "ja": "鄭健和が古代神話を描き直した『封神紀』から、華小二が香港マンガの筆致で描く『ザ・キング・オブ・ファイターズ XIV』までそろう香港のマンガサイト。",
-        "ko": "정젠허가 고대 신화를 새로 그린 《봉신기》부터 화샤오얼이 홍콩 만화의 필치로 그린 《더 킹 오브 파이터즈 XIV》까지 만나는 홍콩 만화 사이트입니다."
+        "zh-Hans": "ACGNIP是香港动漫资讯与漫画平台，刊载繁体中文香港漫画连载，并发布本地漫画家访谈及行业新闻。",
+        "zh-Hant": "ACGNIP是香港動漫資訊與漫畫平台，刊載繁體中文香港漫畫連載，並發布本地漫畫家訪談及業界新聞。",
+        "en": "ACGNIP is a Hong Kong comics and news platform that publishes Hong Kong comics in Traditional Chinese, interviews with local cartoonists, and industry news.",
+        "ja": "ACGNIPは香港の漫画・情報プラットフォーム。繁体字中国語による香港漫画の連載、地元漫画家へのインタビュー、業界ニュースを掲載する。",
+        "ko": "ACGNIP는 홍콩의 만화·뉴스 플랫폼으로, 번체 중국어 홍콩 만화 연재작과 현지 만화가 인터뷰, 업계 소식을 게재한다."
       },
       "source.author": {
         "zh-Hans": "Koma source contributors",
@@ -223,5 +223,25 @@
       "permits": 4,
       "periodMs": 650
     }
-  ]
+  ],
+  "localizedDescriptions": {
+    "zh-Hans": "ACGNIP是香港动漫资讯与漫画平台，刊载繁体中文香港漫画连载，并发布本地漫画家访谈及行业新闻。",
+    "zh-Hant": "ACGNIP是香港動漫資訊與漫畫平台，刊載繁體中文香港漫畫連載，並發布本地漫畫家訪談及業界新聞。",
+    "en": "ACGNIP is a Hong Kong comics and news platform that publishes Hong Kong comics in Traditional Chinese, interviews with local cartoonists, and industry news.",
+    "ja": "ACGNIPは香港の漫画・情報プラットフォーム。繁体字中国語による香港漫画の連載、地元漫画家へのインタビュー、業界ニュースを掲載する。",
+    "ko": "ACGNIP는 홍콩의 만화·뉴스 플랫폼으로, 번체 중국어 홍콩 만화 연재작과 현지 만화가 인터뷰, 업계 소식을 게재한다."
+  },
+  "presentation": {
+    "version": 1,
+    "defaultLocale": "zh-Hant",
+    "texts": {
+      "description": {
+        "zh-Hans": "ACGNIP是香港动漫资讯与漫画平台，刊载繁体中文香港漫画连载，并发布本地漫画家访谈及行业新闻。",
+        "zh-Hant": "ACGNIP是香港動漫資訊與漫畫平台，刊載繁體中文香港漫畫連載，並發布本地漫畫家訪談及業界新聞。",
+        "en": "ACGNIP is a Hong Kong comics and news platform that publishes Hong Kong comics in Traditional Chinese, interviews with local cartoonists, and industry news.",
+        "ja": "ACGNIPは香港の漫画・情報プラットフォーム。繁体字中国語による香港漫画の連載、地元漫画家へのインタビュー、業界ニュースを掲載する。",
+        "ko": "ACGNIP는 홍콩의 만화·뉴스 플랫폼으로, 번체 중국어 홍콩 만화 연재작과 현지 만화가 인터뷰, 업계 소식을 게재한다."
+      }
+    }
+  }
 }

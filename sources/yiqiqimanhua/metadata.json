@@ -17,11 +17,11 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "177 漫画除了中日文成人漫画，也收录以全彩插画为主的 CG 画集。有些画集全程无字，想单纯看画面时可以整册翻完。",
-        "zh-Hant": "177 漫畫除了中日文成人漫畫，也收錄以全彩插畫為主的 CG 畫集。有些畫集全程無字，想單純看畫面時可以整冊翻完。",
-        "en": "177 Manga pairs Chinese- and Japanese-language adult comics with full-color CG art books. Some collections have no text at all, so you can turn through an entire book just for the illustrations.",
-        "ja": "177漫畫では、中国語・日本語の成人向け漫画に加え、フルカラーイラストを集めたCG画集も読めます。文字がまったくない画集もあり、絵だけを眺めたいときに一冊まるごと楽しめます。",
-        "ko": "177만화는 중국어·일본어 성인 만화와 풀컬러 일러스트 중심의 CG 화집을 함께 선보입니다. 글이 전혀 없는 화집도 있어 그림만 보고 싶을 때 한 권을 쭉 넘겨 볼 수 있습니다."
+        "zh-Hans": "中文成人漫画与插画图集网站，以中日文成人漫画及全彩数字插画集为主，亦收录无对白作品。",
+        "zh-Hant": "中文成人漫畫與插畫圖集網站，以中日文成人漫畫及全彩數位插畫集為主，亦收錄無對白作品。",
+        "en": "177 Comics is a Chinese-language adult comics and art site with Chinese and Japanese manga, color digital art books and wordless works.",
+        "ja": "177漫畫は中国語の成人向け漫画・イラストサイト。中国語と日本語の成人漫画、フルカラーのCG集、台詞のない作品を掲載する。",
+        "ko": "177만화는 중국어 성인 만화 및 일러스트 사이트로, 중국어와 일본어 성인 만화, 컬러 디지털 화집, 대사 없는 작품을 수록한다."
       },
       "listing.popular": {
         "zh-Hant": "熱門排行",
@@ -95,24 +95,24 @@
       }
     }
   },
-  "version": "0.1.4",
+  "version": "0.1.5",
   "localizedDescriptions": {
-    "zh-Hans": "177 漫画除了中日文成人漫画，也收录以全彩插画为主的 CG 画集。有些画集全程无字，想单纯看画面时可以整册翻完。",
-    "zh-Hant": "177 漫畫除了中日文成人漫畫，也收錄以全彩插畫為主的 CG 畫集。有些畫集全程無字，想單純看畫面時可以整冊翻完。",
-    "en": "177 Manga pairs Chinese- and Japanese-language adult comics with full-color CG art books. Some collections have no text at all, so you can turn through an entire book just for the illustrations.",
-    "ja": "177漫畫では、中国語・日本語の成人向け漫画に加え、フルカラーイラストを集めたCG画集も読めます。文字がまったくない画集もあり、絵だけを眺めたいときに一冊まるごと楽しめます。",
-    "ko": "177만화는 중국어·일본어 성인 만화와 풀컬러 일러스트 중심의 CG 화집을 함께 선보입니다. 글이 전혀 없는 화집도 있어 그림만 보고 싶을 때 한 권을 쭉 넘겨 볼 수 있습니다."
+    "zh-Hans": "中文成人漫画与插画图集网站，以中日文成人漫画及全彩数字插画集为主，亦收录无对白作品。",
+    "zh-Hant": "中文成人漫畫與插畫圖集網站，以中日文成人漫畫及全彩數位插畫集為主，亦收錄無對白作品。",
+    "en": "177 Comics is a Chinese-language adult comics and art site with Chinese and Japanese manga, color digital art books and wordless works.",
+    "ja": "177漫畫は中国語の成人向け漫画・イラストサイト。中国語と日本語の成人漫画、フルカラーのCG集、台詞のない作品を掲載する。",
+    "ko": "177만화는 중국어 성인 만화 및 일러스트 사이트로, 중국어와 일본어 성인 만화, 컬러 디지털 화집, 대사 없는 작품을 수록한다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hant",
     "texts": {
       "description": {
-        "zh-Hans": "177 漫画除了中日文成人漫画，也收录以全彩插画为主的 CG 画集。有些画集全程无字，想单纯看画面时可以整册翻完。",
-        "zh-Hant": "177 漫畫除了中日文成人漫畫，也收錄以全彩插畫為主的 CG 畫集。有些畫集全程無字，想單純看畫面時可以整冊翻完。",
-        "en": "177 Manga pairs Chinese- and Japanese-language adult comics with full-color CG art books. Some collections have no text at all, so you can turn through an entire book just for the illustrations.",
-        "ja": "177漫畫では、中国語・日本語の成人向け漫画に加え、フルカラーイラストを集めたCG画集も読めます。文字がまったくない画集もあり、絵だけを眺めたいときに一冊まるごと楽しめます。",
-        "ko": "177만화는 중국어·일본어 성인 만화와 풀컬러 일러스트 중심의 CG 화집을 함께 선보입니다. 글이 전혀 없는 화집도 있어 그림만 보고 싶을 때 한 권을 쭉 넘겨 볼 수 있습니다."
+        "zh-Hans": "中文成人漫画与插画图集网站，以中日文成人漫画及全彩数字插画集为主，亦收录无对白作品。",
+        "zh-Hant": "中文成人漫畫與插畫圖集網站，以中日文成人漫畫及全彩數位插畫集為主，亦收錄無對白作品。",
+        "en": "177 Comics is a Chinese-language adult comics and art site with Chinese and Japanese manga, color digital art books and wordless works.",
+        "ja": "177漫畫は中国語の成人向け漫画・イラストサイト。中国語と日本語の成人漫画、フルカラーのCG集、台詞のない作品を掲載する。",
+        "ko": "177만화는 중국어 성인 만화 및 일러스트 사이트로, 중국어와 일본어 성인 만화, 컬러 디지털 화집, 대사 없는 작품을 수록한다."
       }
     }
   }

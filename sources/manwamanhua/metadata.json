@@ -1,5 +1,5 @@
 {
-  "version": "0.1.4",
+  "version": "0.1.5",
   "homepage": "https://manwacn.cc",
   "chapterOrder": "newest_first",
   "requiredImageDecodes": [
@@ -29,11 +29,31 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "漫蛙有大量中文译本的韩漫，BL、GL 和 TL 都有各自的长篇连载。有些作品同时收录不同译本，也能找到台版用词和译名。",
-        "zh-Hant": "漫蛙有大量中文譯本的韓漫，BL、GL 和 TL 都有各自的長篇連載。有些作品同時收錄不同譯本，也能找到台版用詞和譯名。",
-        "en": "Manwa has a deep Chinese-language catalogue of Korean webtoons, with long-running BL, GL and TL series. Some titles appear in more than one translation, including Taiwanese editions.",
-        "ja": "韓国ウェブトゥーンの中国語訳が豊富で、BL・GL・TLの長期連載も充実。作品によっては台湾版など、異なる翻訳が並んでいます。",
-        "ko": "중국어로 번역된 한국 웹툰이 많고 BL·GL·TL 장편 연재도 풍부합니다. 같은 작품의 대만판을 비롯해 여러 번역본을 만날 수 있습니다."
+        "zh-Hans": "以韩国条漫中文译本为主的漫蛙漫画网站，收录耽美、百合与女性向恋爱长篇，部分作品有多个译本。",
+        "zh-Hant": "以韓國條漫中文譯本為主的漫蛙漫畫網站，收錄耽美、百合與女性向戀愛長篇，部分作品有多個譯本。",
+        "en": "Manwa Manhua is a site focused on Chinese translations of Korean webtoons, including long-running BL, GL and romance series aimed at women. Some works have multiple translations.",
+        "ja": "漫蛙漫画は、韓国のウェブトゥーンの中国語訳を中心に扱うサイト。BL、百合、女性向け恋愛の長編を掲載し、複数の翻訳版がある作品も収録する。",
+        "ko": "만와만화는 한국 웹툰의 중국어 번역본을 중심으로 BL, GL, 여성향 로맨스 장편을 수록하며, 일부 작품은 여러 번역본으로 게재한다."
+      }
+    }
+  },
+  "localizedDescriptions": {
+    "zh-Hans": "以韩国条漫中文译本为主的漫蛙漫画网站，收录耽美、百合与女性向恋爱长篇，部分作品有多个译本。",
+    "zh-Hant": "以韓國條漫中文譯本為主的漫蛙漫畫網站，收錄耽美、百合與女性向戀愛長篇，部分作品有多個譯本。",
+    "en": "Manwa Manhua is a site focused on Chinese translations of Korean webtoons, including long-running BL, GL and romance series aimed at women. Some works have multiple translations.",
+    "ja": "漫蛙漫画は、韓国のウェブトゥーンの中国語訳を中心に扱うサイト。BL、百合、女性向け恋愛の長編を掲載し、複数の翻訳版がある作品も収録する。",
+    "ko": "만와만화는 한국 웹툰의 중국어 번역본을 중심으로 BL, GL, 여성향 로맨스 장편을 수록하며, 일부 작품은 여러 번역본으로 게재한다."
+  },
+  "presentation": {
+    "version": 1,
+    "defaultLocale": "zh-Hant",
+    "texts": {
+      "description": {
+        "zh-Hans": "以韩国条漫中文译本为主的漫蛙漫画网站，收录耽美、百合与女性向恋爱长篇，部分作品有多个译本。",
+        "zh-Hant": "以韓國條漫中文譯本為主的漫蛙漫畫網站，收錄耽美、百合與女性向戀愛長篇，部分作品有多個譯本。",
+        "en": "Manwa Manhua is a site focused on Chinese translations of Korean webtoons, including long-running BL, GL and romance series aimed at women. Some works have multiple translations.",
+        "ja": "漫蛙漫画は、韓国のウェブトゥーンの中国語訳を中心に扱うサイト。BL、百合、女性向け恋愛の長編を掲載し、複数の翻訳版がある作品も収録する。",
+        "ko": "만와만화는 한국 웹툰의 중국어 번역본을 중심으로 BL, GL, 여성향 로맨스 장편을 수록하며, 일부 작품은 여러 번역본으로 게재한다."
       }
     }
   }

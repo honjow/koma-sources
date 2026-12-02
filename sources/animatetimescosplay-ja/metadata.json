@@ -4,7 +4,7 @@
   "homepage": "https://www.animatetimes.com/cosplay/",
   "language": "ja",
   "author": "Koma source contributors",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "nsfw": false,
   "contentRating": "suggestive",
   "minAppVersion": "1.5.5",
@@ -196,11 +196,11 @@
         "ko": "코스프레 사진"
       },
       "source.description": {
-        "zh-Hans": "动画资讯站的角色扮演摄影栏目，从大型漫展的群像拍到游戏角色的棚拍专访，看看服装和妆容怎样还原角色。",
-        "zh-Hant": "動畫資訊站的角色扮演攝影欄目，從大型漫展的群像拍到遊戲角色的寫真專訪，看看服裝和妝容怎樣還原角色。",
-        "en": "Animate Times pairs cosplay photo reports from events such as Ultra acosta! with game-cosplay portrait interviews about how the looks came together.",
-        "ja": "Ultra acosta!などの会場フォトレポートと、「ゲマコス」の撮り下ろしインタビューで、レイヤーが衣装や撮影に込めた工夫を見られます。",
-        "ko": "애니메이트 타임즈의 코스프레 코너입니다. 울트라 아코스타 현장 사진과 게임 코스프레 촬영 인터뷰에서 의상과 연출에 담긴 아이디어를 만나보세요."
+        "zh-Hans": "日本动画资讯媒体的角色扮演专栏，刊载展会摄影报道和以游戏角色扮装为主题的人物访谈。",
+        "zh-Hant": "日本動畫資訊媒體的角色扮演專欄，刊載展會攝影報導與以遊戲角色扮裝為主題的人物專訪。",
+        "en": "The cosplay section of Japan’s Animate Times publishes convention photo reports and interviews with cosplayers portraying video game characters.",
+        "ja": "日本のアニメ情報メディア「アニメイトタイムズ」のコスプレ欄。イベントの写真レポートや、ゲームキャラクターに扮したコスプレイヤーへのインタビューを掲載する。",
+        "ko": "일본 애니메이션 정보 매체 애니메이트 타임즈의 코스프레 코너로, 행사 사진 기사와 게임 캐릭터를 재현한 코스플레이어 인터뷰를 게재한다."
       },
       "source.name": {
         "zh-Hans": "アニメイトタイムズ コスプレ",
@@ -218,5 +218,25 @@
     "ja": "アニメイトタイムズ コスプレ",
     "ko": "アニメイトタイムズ コスプレ"
   },
-  "sourceId": "com.animatetimes.cosplay.ja.koma"
+  "sourceId": "com.animatetimes.cosplay.ja.koma",
+  "localizedDescriptions": {
+    "zh-Hans": "日本动画资讯媒体的角色扮演专栏，刊载展会摄影报道和以游戏角色扮装为主题的人物访谈。",
+    "zh-Hant": "日本動畫資訊媒體的角色扮演專欄，刊載展會攝影報導與以遊戲角色扮裝為主題的人物專訪。",
+    "en": "The cosplay section of Japan’s Animate Times publishes convention photo reports and interviews with cosplayers portraying video game characters.",
+    "ja": "日本のアニメ情報メディア「アニメイトタイムズ」のコスプレ欄。イベントの写真レポートや、ゲームキャラクターに扮したコスプレイヤーへのインタビューを掲載する。",
+    "ko": "일본 애니메이션 정보 매체 애니메이트 타임즈의 코스프레 코너로, 행사 사진 기사와 게임 캐릭터를 재현한 코스플레이어 인터뷰를 게재한다."
+  },
+  "presentation": {
+    "version": 1,
+    "defaultLocale": "en",
+    "texts": {
+      "description": {
+        "zh-Hans": "日本动画资讯媒体的角色扮演专栏，刊载展会摄影报道和以游戏角色扮装为主题的人物访谈。",
+        "zh-Hant": "日本動畫資訊媒體的角色扮演專欄，刊載展會攝影報導與以遊戲角色扮裝為主題的人物專訪。",
+        "en": "The cosplay section of Japan’s Animate Times publishes convention photo reports and interviews with cosplayers portraying video game characters.",
+        "ja": "日本のアニメ情報メディア「アニメイトタイムズ」のコスプレ欄。イベントの写真レポートや、ゲームキャラクターに扮したコスプレイヤーへのインタビューを掲載する。",
+        "ko": "일본 애니메이션 정보 매체 애니메이트 타임즈의 코스프레 코너로, 행사 사진 기사와 게임 캐릭터를 재현한 코스플레이어 인터뷰를 게재한다."
+      }
+    }
+  }
 }

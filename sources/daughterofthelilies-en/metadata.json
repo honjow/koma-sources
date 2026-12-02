@@ -1,15 +1,15 @@
 {
   "localizedDescriptions": {
-    "zh-Hans": "蒙面法师西斯尔加入猎魔小队，在奇幻冒险中试着接纳自己。来自不同种族的旅伴，也渐渐成了她自己选的家人。",
-    "zh-Hant": "蒙面法師西斯爾加入獵魔小隊，在奇幻冒險中試著接納自己。來自不同種族的旅伴，也漸漸成了她自己選的家人。",
-    "en": "In Daughter of the Lilies, Thistle, a masked mage, joins a band of monster hunters and learns to accept herself as her unlikely traveling companions become a family.",
-    "ja": "仮面の魔法使いシスルは怪物狩りの一行に加わり、冒険のなかで自分を受け入れようとします。種族の異なる仲間はやがて、自分で選んだ家族になっていきます。",
-    "ko": "가면을 쓴 마법사 시슬이 괴물 사냥단에 합류합니다. 모험을 하며 자신을 받아들이는 법을 배우고, 서로 다른 종족의 동료들은 그녀가 선택한 가족이 되어 갑니다."
+    "zh-Hans": "梅格·西弗鲁德创作的英文奇幻网络漫画，围绕蒙面法师西斯尔及其加入的猎魔小队展开。",
+    "zh-Hant": "梅格·西弗魯德創作的英文奇幻網路漫畫，圍繞蒙面法師西斯爾及其加入的獵魔小隊展開。",
+    "en": "Daughter of the Lilies is an English-language fantasy webcomic created by Meg Syverud. It follows a masked mage named Thistle and the band of monster hunters she joins.",
+    "ja": "『Daughter of the Lilies』はメグ・シヴァルードが創作した英語のファンタジーウェブ漫画で、仮面の魔法使いシスルと、彼女が加わった怪物退治の一団を描く。",
+    "ko": "《도터 오브 더 릴리스》는 메그 시버루드가 창작한 영어 판타지 웹 만화로, 가면을 쓴 마법사 시슬과 그가 합류한 괴물 사냥단의 이야기다."
   },
   "id": "com.daughterofthelilies.en.koma",
   "sourceId": "com.daughterofthelilies.en.koma",
   "name": "Daughter of the Lilies",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "language": "en",
   "homepage": "https://www.daughterofthelilies.com/chapter/book-i-a-girl-with-no-face/",
   "author": "Koma source contributors",
@@ -46,11 +46,11 @@
         "ko": "Daughter of the Lilies"
       },
       "description": {
-        "zh-Hans": "蒙面法师西斯尔加入猎魔小队，在奇幻冒险中试着接纳自己。来自不同种族的旅伴，也渐渐成了她自己选的家人。",
-        "zh-Hant": "蒙面法師西斯爾加入獵魔小隊，在奇幻冒險中試著接納自己。來自不同種族的旅伴，也漸漸成了她自己選的家人。",
-        "en": "In Daughter of the Lilies, Thistle, a masked mage, joins a band of monster hunters and learns to accept herself as her unlikely traveling companions become a family.",
-        "ja": "仮面の魔法使いシスルは怪物狩りの一行に加わり、冒険のなかで自分を受け入れようとします。種族の異なる仲間はやがて、自分で選んだ家族になっていきます。",
-        "ko": "가면을 쓴 마법사 시슬이 괴물 사냥단에 합류합니다. 모험을 하며 자신을 받아들이는 법을 배우고, 서로 다른 종족의 동료들은 그녀가 선택한 가족이 되어 갑니다."
+        "zh-Hans": "梅格·西弗鲁德创作的英文奇幻网络漫画，围绕蒙面法师西斯尔及其加入的猎魔小队展开。",
+        "zh-Hant": "梅格·西弗魯德創作的英文奇幻網路漫畫，圍繞蒙面法師西斯爾及其加入的獵魔小隊展開。",
+        "en": "Daughter of the Lilies is an English-language fantasy webcomic created by Meg Syverud. It follows a masked mage named Thistle and the band of monster hunters she joins.",
+        "ja": "『Daughter of the Lilies』はメグ・シヴァルードが創作した英語のファンタジーウェブ漫画で、仮面の魔法使いシスルと、彼女が加わった怪物退治の一団を描く。",
+        "ko": "《도터 오브 더 릴리스》는 메그 시버루드가 창작한 영어 판타지 웹 만화로, 가면을 쓴 마법사 시슬과 그가 합류한 괴물 사냥단의 이야기다."
       }
     }
   },
@@ -248,11 +248,11 @@
         "ko": "최신순"
       },
       "source.description": {
-        "zh-Hans": "蒙面法师西斯尔加入猎魔小队，在奇幻冒险中试着接纳自己。来自不同种族的旅伴，也渐渐成了她自己选的家人。",
-        "zh-Hant": "蒙面法師西斯爾加入獵魔小隊，在奇幻冒險中試著接納自己。來自不同種族的旅伴，也漸漸成了她自己選的家人。",
-        "en": "In Daughter of the Lilies, Thistle, a masked mage, joins a band of monster hunters and learns to accept herself as her unlikely traveling companions become a family.",
-        "ja": "仮面の魔法使いシスルは怪物狩りの一行に加わり、冒険のなかで自分を受け入れようとします。種族の異なる仲間はやがて、自分で選んだ家族になっていきます。",
-        "ko": "가면을 쓴 마법사 시슬이 괴물 사냥단에 합류합니다. 모험을 하며 자신을 받아들이는 법을 배우고, 서로 다른 종족의 동료들은 그녀가 선택한 가족이 되어 갑니다."
+        "zh-Hans": "梅格·西弗鲁德创作的英文奇幻网络漫画，围绕蒙面法师西斯尔及其加入的猎魔小队展开。",
+        "zh-Hant": "梅格·西弗魯德創作的英文奇幻網路漫畫，圍繞蒙面法師西斯爾及其加入的獵魔小隊展開。",
+        "en": "Daughter of the Lilies is an English-language fantasy webcomic created by Meg Syverud. It follows a masked mage named Thistle and the band of monster hunters she joins.",
+        "ja": "『Daughter of the Lilies』はメグ・シヴァルードが創作した英語のファンタジーウェブ漫画で、仮面の魔法使いシスルと、彼女が加わった怪物退治の一団を描く。",
+        "ko": "《도터 오브 더 릴리스》는 메그 시버루드가 창작한 영어 판타지 웹 만화로, 가면을 쓴 마법사 시슬과 그가 합류한 괴물 사냥단의 이야기다."
       },
       "status.ongoing": {
         "zh-Hans": "连载中",

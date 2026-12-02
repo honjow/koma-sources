@@ -28,7 +28,7 @@ const METADATA: &[u8] = include_bytes!("../metadata.json");
 const SOURCE_INFO: koma_source_sdk::source::SourceInfo = info(
     "com.foamgirl.koma",
     "FoamGirl",
-    "Known for extensive Chinese studio collections (XiuRen, TuiGirl, Bololi, UGirls, MyGirl, MFStar) alongside Japanese, Korean, Thai glamour and cosplay sets.",
+    "FoamGirl is an Asian photography archive centered on portrait sets by Chinese studios, with additional Japanese, Korean and Thai sets and cosplay photography.",
 );
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {
     image_request: true,

@@ -4,7 +4,7 @@
   "homepage": "https://www.jeffjenkinsphotography.com/#/portfolio",
   "language": "en",
   "author": "Koma source contributors",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "nsfw": false,
   "contentRating": "suggestive",
   "minAppVersion": "1.5.5",
@@ -221,11 +221,11 @@
         "ko": "Jeff Jenkins 코스프레 사진"
       },
       "source.description": {
-        "zh-Hans": "杰夫詹金斯把游戏里的盔甲与道具拍进现实，用棚拍和外景的光线塑造人物，从法环的骑士到辐射废土都有自己的气氛。",
-        "zh-Hant": "傑夫詹金斯把遊戲裡的盔甲與道具拍進現實，用棚拍和外景的光線塑造人物，從法環的騎士到異塵餘生的廢土都有自己的氣氛。",
-        "en": "Jeff Jenkins brings game armor and props into the real world, using studio and location lighting to give Elden Ring knights and Fallout wastelanders their own atmosphere.",
-        "ja": "ジェフ・ジェンキンスがゲームの鎧や小道具を現実の光で撮影。スタジオと屋外を使い分け、エルデンリングの騎士やFalloutの荒野に独自の空気を与えます。",
-        "ko": "제프 젠킨스는 게임 속 갑옷과 소품을 현실로 옮깁니다. 스튜디오와 야외의 빛을 활용해 엘든 링의 기사와 폴아웃의 황무지에 각기 다른 분위기를 더합니다."
+        "zh-Hans": "杰夫·詹金斯的个人摄影作品集，以游戏角色扮演人像为主，包含影棚与外景拍摄。",
+        "zh-Hant": "傑夫·詹金斯的個人攝影作品集，以遊戲角色扮演人像為主，包含攝影棚與外景拍攝。",
+        "en": "Jeff Jenkins’s personal photography portfolio features video game cosplay portraits shot in studios and on location.",
+        "ja": "ジェフ・ジェンキンスの個人写真作品集で、ゲームキャラクターのコスプレポートレートを中心に、スタジオ撮影とロケ撮影の作品を掲載する。",
+        "ko": "제프 젱킨스의 개인 사진 포트폴리오로, 게임 캐릭터 코스프레 인물 사진을 중심으로 스튜디오와 현장 촬영 작품을 수록한다."
       }
     }
   },
@@ -237,22 +237,22 @@
     "ko": "Jeff Jenkins 코스프레 사진"
   },
   "localizedDescriptions": {
-    "zh-Hans": "杰夫詹金斯把游戏里的盔甲与道具拍进现实，用棚拍和外景的光线塑造人物，从法环的骑士到辐射废土都有自己的气氛。",
-    "zh-Hant": "傑夫詹金斯把遊戲裡的盔甲與道具拍進現實，用棚拍和外景的光線塑造人物，從法環的騎士到異塵餘生的廢土都有自己的氣氛。",
-    "en": "Jeff Jenkins brings game armor and props into the real world, using studio and location lighting to give Elden Ring knights and Fallout wastelanders their own atmosphere.",
-    "ja": "ジェフ・ジェンキンスがゲームの鎧や小道具を現実の光で撮影。スタジオと屋外を使い分け、エルデンリングの騎士やFalloutの荒野に独自の空気を与えます。",
-    "ko": "제프 젠킨스는 게임 속 갑옷과 소품을 현실로 옮깁니다. 스튜디오와 야외의 빛을 활용해 엘든 링의 기사와 폴아웃의 황무지에 각기 다른 분위기를 더합니다."
+    "zh-Hans": "杰夫·詹金斯的个人摄影作品集，以游戏角色扮演人像为主，包含影棚与外景拍摄。",
+    "zh-Hant": "傑夫·詹金斯的個人攝影作品集，以遊戲角色扮演人像為主，包含攝影棚與外景拍攝。",
+    "en": "Jeff Jenkins’s personal photography portfolio features video game cosplay portraits shot in studios and on location.",
+    "ja": "ジェフ・ジェンキンスの個人写真作品集で、ゲームキャラクターのコスプレポートレートを中心に、スタジオ撮影とロケ撮影の作品を掲載する。",
+    "ko": "제프 젱킨스의 개인 사진 포트폴리오로, 게임 캐릭터 코스프레 인물 사진을 중심으로 스튜디오와 현장 촬영 작품을 수록한다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "en",
     "texts": {
       "description": {
-        "zh-Hans": "杰夫詹金斯把游戏里的盔甲与道具拍进现实，用棚拍和外景的光线塑造人物，从法环的骑士到辐射废土都有自己的气氛。",
-        "zh-Hant": "傑夫詹金斯把遊戲裡的盔甲與道具拍進現實，用棚拍和外景的光線塑造人物，從法環的騎士到異塵餘生的廢土都有自己的氣氛。",
-        "en": "Jeff Jenkins brings game armor and props into the real world, using studio and location lighting to give Elden Ring knights and Fallout wastelanders their own atmosphere.",
-        "ja": "ジェフ・ジェンキンスがゲームの鎧や小道具を現実の光で撮影。スタジオと屋外を使い分け、エルデンリングの騎士やFalloutの荒野に独自の空気を与えます。",
-        "ko": "제프 젠킨스는 게임 속 갑옷과 소품을 현실로 옮깁니다. 스튜디오와 야외의 빛을 활용해 엘든 링의 기사와 폴아웃의 황무지에 각기 다른 분위기를 더합니다."
+        "zh-Hans": "杰夫·詹金斯的个人摄影作品集，以游戏角色扮演人像为主，包含影棚与外景拍摄。",
+        "zh-Hant": "傑夫·詹金斯的個人攝影作品集，以遊戲角色扮演人像為主，包含攝影棚與外景拍攝。",
+        "en": "Jeff Jenkins’s personal photography portfolio features video game cosplay portraits shot in studios and on location.",
+        "ja": "ジェフ・ジェンキンスの個人写真作品集で、ゲームキャラクターのコスプレポートレートを中心に、スタジオ撮影とロケ撮影の作品を掲載する。",
+        "ko": "제프 젱킨스의 개인 사진 포트폴리오로, 게임 캐릭터 코스프레 인물 사진을 중심으로 스튜디오와 현장 촬영 작품을 수록한다."
       }
     }
   }

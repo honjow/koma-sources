@@ -1,7 +1,7 @@
 #![no_std]
 const SOURCE_INFO: SourceInfo = SourceInfo {
  id:"com.globalcomix.vi.koma",name:"GlobalComix",version:env!("CARGO_PKG_VERSION"),api_version:"0.2",
- language:"vi",author:"Koma source contributors",description:"GlobalComix in Vietnamese features indie adventures in lands shaped by elemental stones, stories of supernatural symbiosis and Vietnamese editions of overseas comics.",content_rating:"nsfw",
+ language:"vi",author:"Koma source contributors",description:"The Vietnamese-language catalogue of the digital comics platform GlobalComix includes works published by independent creators.",content_rating:"nsfw",
 };
 const METADATA: &[u8] = include_bytes!("../metadata.json");
 const LANG: &[u8] = b"vi";

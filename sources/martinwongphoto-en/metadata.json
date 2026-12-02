@@ -4,7 +4,7 @@
   "homepage": "https://www.martinwongphoto.com/cosplay-photography/",
   "language": "en",
   "author": "Koma source contributors",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "nsfw": false,
   "contentRating": "suggestive",
   "minAppVersion": "1.5.5",
@@ -165,11 +165,11 @@
         "ko": "공개 접근이 허용되지 않은 콘텐츠입니다."
       },
       "source.description": {
-        "zh-Hans": "洛杉矶摄影师用商业大片的灯光与构图拍角色扮演，从服装纹理到人物神态都清晰可见，有些作品还登上了时代广场。",
-        "zh-Hant": "洛杉磯攝影師用商業大片的燈光與構圖拍角色扮演，從服裝紋理到人物神態都清晰可見，有些作品還登上了時代廣場。",
-        "en": "This Los Angeles photographer brings campaign lighting and composition to cosplay portraits, drawing out costume textures and expressions. Some portraits have appeared in Times Square.",
-        "ja": "ロサンゼルスの写真家が広告撮影で培った照明と構図で、衣装の質感や表情を写し取ります。タイムズスクエアに掲出されたポートレートもあります。",
-        "ko": "로스앤젤레스 사진가가 광고 촬영의 조명과 구도로 코스프레 의상의 질감과 인물의 표정을 살립니다. 일부 인물 사진은 타임스스퀘어에도 걸렸습니다."
+        "zh-Hans": "洛杉矶摄影师马丁·黄的英文作品集，角色扮演摄影栏目收录以服装造型与人物肖像为主的作品。",
+        "zh-Hant": "洛杉磯攝影師馬丁・黃的英文作品集，角色扮演攝影專欄收錄以服裝造型與人物肖像為主的作品。",
+        "en": "The English-language portfolio of Los Angeles photographer Martin Wong includes a cosplay section focused on costumed portraits.",
+        "ja": "ロサンゼルスを拠点とする写真家マーティン・ウォンの英語作品集。コスプレ写真の部門では、衣装を着用した人物のポートレートを掲載する。",
+        "ko": "로스앤젤레스에서 활동하는 사진가 마틴 웡의 영어 포트폴리오로, 코스프레 부문에는 캐릭터 의상을 입은 인물의 사진을 수록한다."
       },
       "source.name": {
         "zh-Hans": "Martin Wong Photo",
@@ -223,22 +223,22 @@
     "ko": "Martin Wong Photo"
   },
   "localizedDescriptions": {
-    "zh-Hans": "洛杉矶摄影师用商业大片的灯光与构图拍角色扮演，从服装纹理到人物神态都清晰可见，有些作品还登上了时代广场。",
-    "zh-Hant": "洛杉磯攝影師用商業大片的燈光與構圖拍角色扮演，從服裝紋理到人物神態都清晰可見，有些作品還登上了時代廣場。",
-    "en": "This Los Angeles photographer brings campaign lighting and composition to cosplay portraits, drawing out costume textures and expressions. Some portraits have appeared in Times Square.",
-    "ja": "ロサンゼルスの写真家が広告撮影で培った照明と構図で、衣装の質感や表情を写し取ります。タイムズスクエアに掲出されたポートレートもあります。",
-    "ko": "로스앤젤레스 사진가가 광고 촬영의 조명과 구도로 코스프레 의상의 질감과 인물의 표정을 살립니다. 일부 인물 사진은 타임스스퀘어에도 걸렸습니다."
+    "zh-Hans": "洛杉矶摄影师马丁·黄的英文作品集，角色扮演摄影栏目收录以服装造型与人物肖像为主的作品。",
+    "zh-Hant": "洛杉磯攝影師馬丁・黃的英文作品集，角色扮演攝影專欄收錄以服裝造型與人物肖像為主的作品。",
+    "en": "The English-language portfolio of Los Angeles photographer Martin Wong includes a cosplay section focused on costumed portraits.",
+    "ja": "ロサンゼルスを拠点とする写真家マーティン・ウォンの英語作品集。コスプレ写真の部門では、衣装を着用した人物のポートレートを掲載する。",
+    "ko": "로스앤젤레스에서 활동하는 사진가 마틴 웡의 영어 포트폴리오로, 코스프레 부문에는 캐릭터 의상을 입은 인물의 사진을 수록한다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "en",
     "texts": {
       "description": {
-        "zh-Hans": "洛杉矶摄影师用商业大片的灯光与构图拍角色扮演，从服装纹理到人物神态都清晰可见，有些作品还登上了时代广场。",
-        "zh-Hant": "洛杉磯攝影師用商業大片的燈光與構圖拍角色扮演，從服裝紋理到人物神態都清晰可見，有些作品還登上了時代廣場。",
-        "en": "This Los Angeles photographer brings campaign lighting and composition to cosplay portraits, drawing out costume textures and expressions. Some portraits have appeared in Times Square.",
-        "ja": "ロサンゼルスの写真家が広告撮影で培った照明と構図で、衣装の質感や表情を写し取ります。タイムズスクエアに掲出されたポートレートもあります。",
-        "ko": "로스앤젤레스 사진가가 광고 촬영의 조명과 구도로 코스프레 의상의 질감과 인물의 표정을 살립니다. 일부 인물 사진은 타임스스퀘어에도 걸렸습니다."
+        "zh-Hans": "洛杉矶摄影师马丁·黄的英文作品集，角色扮演摄影栏目收录以服装造型与人物肖像为主的作品。",
+        "zh-Hant": "洛杉磯攝影師馬丁・黃的英文作品集，角色扮演攝影專欄收錄以服裝造型與人物肖像為主的作品。",
+        "en": "The English-language portfolio of Los Angeles photographer Martin Wong includes a cosplay section focused on costumed portraits.",
+        "ja": "ロサンゼルスを拠点とする写真家マーティン・ウォンの英語作品集。コスプレ写真の部門では、衣装を着用した人物のポートレートを掲載する。",
+        "ko": "로스앤젤레스에서 활동하는 사진가 마틴 웡의 영어 포트폴리오로, 코스프레 부문에는 캐릭터 의상을 입은 인물의 사진을 수록한다."
       }
     }
   }

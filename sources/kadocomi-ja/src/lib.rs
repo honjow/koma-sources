@@ -46,7 +46,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     language: "ja",
     version: env!("CARGO_PKG_VERSION"),
     api_version: "0.2",
-    description: "KADOKAWAの漫画誌やレーベルを横断して新作に出会えます。ガンダムの外伝、ライトノベル原作の異世界冒険、カドコミオリジナル連載がそろいます。",
+    description: "カドコミはKADOKAWAの公式ウェブ漫画サイトで、同社の漫画誌やレーベルの連載に加え、カドコミオリジナル作品を掲載する。",
     author: "Koma source contributors",
     content_rating: "mixed",
 };

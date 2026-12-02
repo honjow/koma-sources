@@ -38,7 +38,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     version: env!("CARGO_PKG_VERSION"),
     api_version: "0.2",
     description:
-        "村田雄介作画の『ワンパンマン』が連載を始めた集英社の青年マンガサイト。新鋭作家の読切や個性豊かな新連載も見つかります。",
+        "集英社が運営する青年向けウェブ漫画サイト。オリジナル連載と読み切りを掲載し、村田雄介による『ワンパンマン』の連載が始まった。",
     author: "Koma source contributors",
     content_rating: "mixed",
 };

@@ -65,11 +65,11 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "禁漫天堂的成人向图集里，中文同人志与原创分集漫画并存。常见短篇整册和多集合集，还能用编号认准同一本作品。",
-        "zh-Hant": "禁漫天堂的成人向圖集裡，中文同人誌與原創分集漫畫並存。常見短篇整冊和多集合輯，還能用編號認準同一本作品。",
-        "en": "JMComic’s adult library mixes Chinese-language doujinshi with original episodic comics. It includes single-book shorts and multi-part collections, each with an album number.",
-        "ja": "成人向けの禁漫天堂には、中国語の同人誌とオリジナル連載が並びます。一冊で読める短編や複数話の合集があり、作品番号が目印になります。",
-        "ko": "성인용 JMComic에는 중국어 동인지와 오리지널 연재 만화가 함께 있습니다. 한 권짜리 단편과 여러 화를 묶은 합본을 작품 번호로 구분할 수 있습니다."
+        "zh-Hans": "禁漫天堂是中文成人漫画网站，收录同人志、原创连载及多集合集，图库以独立编号标识作品。",
+        "zh-Hant": "禁漫天堂是中文成人漫畫網站，收錄同人誌、原創連載及多集合輯，圖庫以獨立編號標示作品。",
+        "en": "JMComic is a Chinese-language adult comics site featuring dōjinshi, original serials and multi-part collections. The catalogue assigns each title a numeric identifier.",
+        "ja": "禁漫天堂は中国語の成人向け漫画サイトで、同人誌、オリジナル連載、複数話をまとめた作品を収録し、作品ごとに番号を付けている。",
+        "ko": "JMComic은 중국어 성인 만화 사이트로, 동인지·오리지널 연재작·여러 회차를 묶은 합본을 수록하고 작품마다 고유 번호를 부여한다."
       }
     }
   },
@@ -79,24 +79,24 @@
       "manga"
     ]
   },
-  "version": "0.1.13",
+  "version": "0.1.14",
   "localizedDescriptions": {
-    "zh-Hans": "禁漫天堂的成人向图集里，中文同人志与原创分集漫画并存。常见短篇整册和多集合集，还能用编号认准同一本作品。",
-    "zh-Hant": "禁漫天堂的成人向圖集裡，中文同人誌與原創分集漫畫並存。常見短篇整冊和多集合輯，還能用編號認準同一本作品。",
-    "en": "JMComic’s adult library mixes Chinese-language doujinshi with original episodic comics. It includes single-book shorts and multi-part collections, each with an album number.",
-    "ja": "成人向けの禁漫天堂には、中国語の同人誌とオリジナル連載が並びます。一冊で読める短編や複数話の合集があり、作品番号が目印になります。",
-    "ko": "성인용 JMComic에는 중국어 동인지와 오리지널 연재 만화가 함께 있습니다. 한 권짜리 단편과 여러 화를 묶은 합본을 작품 번호로 구분할 수 있습니다."
+    "zh-Hans": "禁漫天堂是中文成人漫画网站，收录同人志、原创连载及多集合集，图库以独立编号标识作品。",
+    "zh-Hant": "禁漫天堂是中文成人漫畫網站，收錄同人誌、原創連載及多集合輯，圖庫以獨立編號標示作品。",
+    "en": "JMComic is a Chinese-language adult comics site featuring dōjinshi, original serials and multi-part collections. The catalogue assigns each title a numeric identifier.",
+    "ja": "禁漫天堂は中国語の成人向け漫画サイトで、同人誌、オリジナル連載、複数話をまとめた作品を収録し、作品ごとに番号を付けている。",
+    "ko": "JMComic은 중국어 성인 만화 사이트로, 동인지·오리지널 연재작·여러 회차를 묶은 합본을 수록하고 작품마다 고유 번호를 부여한다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hant",
     "texts": {
       "description": {
-        "zh-Hans": "禁漫天堂的成人向图集里，中文同人志与原创分集漫画并存。常见短篇整册和多集合集，还能用编号认准同一本作品。",
-        "zh-Hant": "禁漫天堂的成人向圖集裡，中文同人誌與原創分集漫畫並存。常見短篇整冊和多集合輯，還能用編號認準同一本作品。",
-        "en": "JMComic’s adult library mixes Chinese-language doujinshi with original episodic comics. It includes single-book shorts and multi-part collections, each with an album number.",
-        "ja": "成人向けの禁漫天堂には、中国語の同人誌とオリジナル連載が並びます。一冊で読める短編や複数話の合集があり、作品番号が目印になります。",
-        "ko": "성인용 JMComic에는 중국어 동인지와 오리지널 연재 만화가 함께 있습니다. 한 권짜리 단편과 여러 화를 묶은 합본을 작품 번호로 구분할 수 있습니다."
+        "zh-Hans": "禁漫天堂是中文成人漫画网站，收录同人志、原创连载及多集合集，图库以独立编号标识作品。",
+        "zh-Hant": "禁漫天堂是中文成人漫畫網站，收錄同人誌、原創連載及多集合輯，圖庫以獨立編號標示作品。",
+        "en": "JMComic is a Chinese-language adult comics site featuring dōjinshi, original serials and multi-part collections. The catalogue assigns each title a numeric identifier.",
+        "ja": "禁漫天堂は中国語の成人向け漫画サイトで、同人誌、オリジナル連載、複数話をまとめた作品を収録し、作品ごとに番号を付けている。",
+        "ko": "JMComic은 중국어 성인 만화 사이트로, 동인지·오리지널 연재작·여러 회차를 묶은 합본을 수록하고 작품마다 고유 번호를 부여한다."
       }
     }
   }

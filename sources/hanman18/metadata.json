@@ -27,32 +27,32 @@
     "defaultLocale": "zh-Hans",
     "messages": {
       "source.description": {
-        "zh-Hans": "成人向中文书库以彩色韩漫条漫为主，都市关系剧和现代奇幻多为分话长篇，此外也有用真人照片讲故事的漫画。",
-        "zh-Hant": "成人向中文書庫以彩色韓漫條漫為主，都市關係劇和現代奇幻多為分話長篇，此外也有用真人照片說故事的漫畫。",
-        "en": "This adult Chinese-language library centers on full-color Korean webtoons, including long-running urban relationship dramas and modern fantasy. It also carries comics told through photographs.",
-        "ja": "成人向けの中国語サイト。カラーの韓国縦読み漫画を中心に、都会の人間ドラマや現代ファンタジーの長編、実写写真で物語を描く漫画もそろいます。",
-        "ko": "성인용 중국어 만화 사이트로, 컬러 한국 웹툰이 중심입니다. 도시의 관계 드라마와 현대 판타지 장편을 비롯해 실사 사진으로 이야기를 풀어낸 만화도 있습니다."
+        "zh-Hans": "韩漫十八是中文成人漫画网站，以韩国全彩条漫译本为主，另收录少量以真人照片编排的漫画。",
+        "zh-Hant": "韓漫十八是中文成人漫畫網站，以韓國全彩條漫譯本為主，另收錄少量以真人照片編排的漫畫。",
+        "en": "Hanman18 is a Chinese-language adult comics site focused on translated Korean full-color webtoons. Its catalogue also includes some photo comics.",
+        "ja": "Hanman18は韓国のフルカラーウェブトゥーンの中国語訳を中心とする成人向け漫画サイトで、実写写真を使った漫画も扱う。",
+        "ko": "Hanman18은 한국 풀컬러 웹툰의 중국어 번역판을 중심으로 다루는 성인 만화 사이트로, 실사 사진을 활용한 만화도 일부 수록한다."
       }
     }
   },
-  "version": "0.1.10",
+  "version": "0.1.11",
   "localizedDescriptions": {
-    "zh-Hans": "成人向中文书库以彩色韩漫条漫为主，都市关系剧和现代奇幻多为分话长篇，此外也有用真人照片讲故事的漫画。",
-    "zh-Hant": "成人向中文書庫以彩色韓漫條漫為主，都市關係劇和現代奇幻多為分話長篇，此外也有用真人照片說故事的漫畫。",
-    "en": "This adult Chinese-language library centers on full-color Korean webtoons, including long-running urban relationship dramas and modern fantasy. It also carries comics told through photographs.",
-    "ja": "成人向けの中国語サイト。カラーの韓国縦読み漫画を中心に、都会の人間ドラマや現代ファンタジーの長編、実写写真で物語を描く漫画もそろいます。",
-    "ko": "성인용 중국어 만화 사이트로, 컬러 한국 웹툰이 중심입니다. 도시의 관계 드라마와 현대 판타지 장편을 비롯해 실사 사진으로 이야기를 풀어낸 만화도 있습니다."
+    "zh-Hans": "韩漫十八是中文成人漫画网站，以韩国全彩条漫译本为主，另收录少量以真人照片编排的漫画。",
+    "zh-Hant": "韓漫十八是中文成人漫畫網站，以韓國全彩條漫譯本為主，另收錄少量以真人照片編排的漫畫。",
+    "en": "Hanman18 is a Chinese-language adult comics site focused on translated Korean full-color webtoons. Its catalogue also includes some photo comics.",
+    "ja": "Hanman18は韓国のフルカラーウェブトゥーンの中国語訳を中心とする成人向け漫画サイトで、実写写真を使った漫画も扱う。",
+    "ko": "Hanman18은 한국 풀컬러 웹툰의 중국어 번역판을 중심으로 다루는 성인 만화 사이트로, 실사 사진을 활용한 만화도 일부 수록한다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hans",
     "texts": {
       "description": {
-        "zh-Hans": "成人向中文书库以彩色韩漫条漫为主，都市关系剧和现代奇幻多为分话长篇，此外也有用真人照片讲故事的漫画。",
-        "zh-Hant": "成人向中文書庫以彩色韓漫條漫為主，都市關係劇和現代奇幻多為分話長篇，此外也有用真人照片說故事的漫畫。",
-        "en": "This adult Chinese-language library centers on full-color Korean webtoons, including long-running urban relationship dramas and modern fantasy. It also carries comics told through photographs.",
-        "ja": "成人向けの中国語サイト。カラーの韓国縦読み漫画を中心に、都会の人間ドラマや現代ファンタジーの長編、実写写真で物語を描く漫画もそろいます。",
-        "ko": "성인용 중국어 만화 사이트로, 컬러 한국 웹툰이 중심입니다. 도시의 관계 드라마와 현대 판타지 장편을 비롯해 실사 사진으로 이야기를 풀어낸 만화도 있습니다."
+        "zh-Hans": "韩漫十八是中文成人漫画网站，以韩国全彩条漫译本为主，另收录少量以真人照片编排的漫画。",
+        "zh-Hant": "韓漫十八是中文成人漫畫網站，以韓國全彩條漫譯本為主，另收錄少量以真人照片編排的漫畫。",
+        "en": "Hanman18 is a Chinese-language adult comics site focused on translated Korean full-color webtoons. Its catalogue also includes some photo comics.",
+        "ja": "Hanman18は韓国のフルカラーウェブトゥーンの中国語訳を中心とする成人向け漫画サイトで、実写写真を使った漫画も扱う。",
+        "ko": "Hanman18은 한국 풀컬러 웹툰의 중국어 번역판을 중심으로 다루는 성인 만화 사이트로, 실사 사진을 활용한 만화도 일부 수록한다."
       }
     }
   }

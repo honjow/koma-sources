@@ -19,7 +19,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "th",
     author: "Koma source contributors",
-    description: "WEBTOON’s Thai edition combines Korean action fantasy in Thai translation with local creators’ webtoons inspired by Thai folklore and ghost stories.",
+    description: "WEBTOON's Thai edition carries contracted and translated webcomic series, alongside creator-published works on CANVAS.",
     content_rating: "safe",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

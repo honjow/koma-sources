@@ -2,7 +2,7 @@
   "id": "com.comicpolaris.ja.koma",
   "sourceId": "com.comicpolaris.ja.koma",
   "name": "COMICポラリス",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "language": "ja",
   "homepage": "https://kirapo.jp/polaris",
   "nsfw": false,
@@ -203,11 +203,11 @@
         "ko": "COMICポラリス"
       },
       "source.description": {
-        "zh-Hans": "北极星漫画擅长写柔软的日常，不善交际的作家与猫轮流讲述同居生活，喜欢可爱小物的大叔也有自己的温暖小故事。",
-        "zh-Hant": "北極星漫畫擅長寫柔軟的日常，不善交際的作家與貓輪流講述同居生活，喜歡可愛小物的大叔也有自己的溫暖小故事。",
-        "en": "COMIC Polaris finds warmth in everyday life. A lonely novelist and his cat take turns telling the story of living together, and a man with a soft spot for cute things gets a story of his own.",
-        "ja": "COMICポラリスのやさしい日常漫画。人付き合いが苦手な小説家と猫がそれぞれの目線で同居を語り、可愛いもの好きのおじさんにも心温まる物語があります。",
-        "ko": "코믹 폴라리스는 다정한 일상을 그립니다. 사람을 어려워하는 소설가와 고양이가 각자의 눈으로 동거를 이야기하고, 귀여운 물건을 좋아하는 아저씨도 주인공이 됩니다."
+        "zh-Hans": "日本 Flex Comix 旗下的女性向网络漫画杂志，以日常、恋爱及人际关系为主要题材。",
+        "zh-Hant": "日本 Flex Comix 旗下的女性向網路漫畫雜誌，以日常、戀愛及人際關係為主要題材。",
+        "en": "Comic Polaris is a Japanese web manga magazine from Flex Comix aimed at women, with serials about everyday life, romance and relationships.",
+        "ja": "COMICポラリスはフレックスコミックスの女性向けウェブ漫画誌で、日常や恋愛、人間関係を描く作品を連載する。",
+        "ko": "코믹 폴라리스는 일본 플렉스 코믹스의 여성 대상 웹 만화 잡지로, 일상과 연애, 인간관계를 그린 작품을 연재한다."
       },
       "listing.popular": {
         "zh-Hans": "作品目录",
@@ -418,11 +418,11 @@
         "ko": "COMICポラリス"
       },
       "description": {
-        "zh-Hans": "北极星漫画擅长写柔软的日常，不善交际的作家与猫轮流讲述同居生活，喜欢可爱小物的大叔也有自己的温暖小故事。",
-        "zh-Hant": "北極星漫畫擅長寫柔軟的日常，不善交際的作家與貓輪流講述同居生活，喜歡可愛小物的大叔也有自己的溫暖小故事。",
-        "en": "COMIC Polaris finds warmth in everyday life. A lonely novelist and his cat take turns telling the story of living together, and a man with a soft spot for cute things gets a story of his own.",
-        "ja": "COMICポラリスのやさしい日常漫画。人付き合いが苦手な小説家と猫がそれぞれの目線で同居を語り、可愛いもの好きのおじさんにも心温まる物語があります。",
-        "ko": "코믹 폴라리스는 다정한 일상을 그립니다. 사람을 어려워하는 소설가와 고양이가 각자의 눈으로 동거를 이야기하고, 귀여운 물건을 좋아하는 아저씨도 주인공이 됩니다."
+        "zh-Hans": "日本 Flex Comix 旗下的女性向网络漫画杂志，以日常、恋爱及人际关系为主要题材。",
+        "zh-Hant": "日本 Flex Comix 旗下的女性向網路漫畫雜誌，以日常、戀愛及人際關係為主要題材。",
+        "en": "Comic Polaris is a Japanese web manga magazine from Flex Comix aimed at women, with serials about everyday life, romance and relationships.",
+        "ja": "COMICポラリスはフレックスコミックスの女性向けウェブ漫画誌で、日常や恋愛、人間関係を描く作品を連載する。",
+        "ko": "코믹 폴라리스는 일본 플렉스 코믹스의 여성 대상 웹 만화 잡지로, 일상과 연애, 인간관계를 그린 작품을 연재한다."
       }
     }
   },
@@ -472,10 +472,10 @@
     "imageProcessorCrate": "koma_polaris_ptimg_processor"
   },
   "localizedDescriptions": {
-    "zh-Hans": "北极星漫画擅长写柔软的日常，不善交际的作家与猫轮流讲述同居生活，喜欢可爱小物的大叔也有自己的温暖小故事。",
-    "zh-Hant": "北極星漫畫擅長寫柔軟的日常，不善交際的作家與貓輪流講述同居生活，喜歡可愛小物的大叔也有自己的溫暖小故事。",
-    "en": "COMIC Polaris finds warmth in everyday life. A lonely novelist and his cat take turns telling the story of living together, and a man with a soft spot for cute things gets a story of his own.",
-    "ja": "COMICポラリスのやさしい日常漫画。人付き合いが苦手な小説家と猫がそれぞれの目線で同居を語り、可愛いもの好きのおじさんにも心温まる物語があります。",
-    "ko": "코믹 폴라리스는 다정한 일상을 그립니다. 사람을 어려워하는 소설가와 고양이가 각자의 눈으로 동거를 이야기하고, 귀여운 물건을 좋아하는 아저씨도 주인공이 됩니다."
+    "zh-Hans": "日本 Flex Comix 旗下的女性向网络漫画杂志，以日常、恋爱及人际关系为主要题材。",
+    "zh-Hant": "日本 Flex Comix 旗下的女性向網路漫畫雜誌，以日常、戀愛及人際關係為主要題材。",
+    "en": "Comic Polaris is a Japanese web manga magazine from Flex Comix aimed at women, with serials about everyday life, romance and relationships.",
+    "ja": "COMICポラリスはフレックスコミックスの女性向けウェブ漫画誌で、日常や恋愛、人間関係を描く作品を連載する。",
+    "ko": "코믹 폴라리스는 일본 플렉스 코믹스의 여성 대상 웹 만화 잡지로, 일상과 연애, 인간관계를 그린 작품을 연재한다."
   }
 }

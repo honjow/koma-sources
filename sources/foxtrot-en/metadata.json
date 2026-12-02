@@ -2,7 +2,7 @@
   "id": "com.foxtrot.en.koma",
   "sourceId": "com.foxtrot.en.koma",
   "name": "FoxTrot",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "language": "en",
   "homepage": "https://foxtrot.com",
   "nsfw": false,
@@ -27,11 +27,11 @@
         "ko": "FoxTrot"
       },
       "description": {
-        "zh-Hans": "比尔阿门德画的是一个总被小儿子带偏的郊区家庭。游戏、科学实验和兄妹斗嘴，让普通周末也像一场失控的极客派对。",
-        "zh-Hant": "比爾阿門德畫的是一個總被小兒子帶偏的郊區家庭。電玩、科學實驗和兄妹鬥嘴，讓普通週末也像一場失控的極客派對。",
-        "en": "In Bill Amend’s suburban family strip, the youngest Fox can derail any weekend. Video games, science experiments and sibling sniping make a party out of nerdy chaos.",
-        "ja": "ビル・アメンドが描く郊外の一家は、末っ子に振り回されがち。ゲームに科学実験、きょうだいの口げんかと、週末はいつもオタク騒ぎです。",
-        "ko": "빌 아멘드가 그리는 교외의 가족은 막내 때문에 늘 한바탕 소동을 겪습니다. 게임과 과학 실험, 형제자매의 말다툼이 평범한 주말을 뒤집어 놓습니다."
+        "zh-Hans": "美国漫画家比尔·阿门德创作的英文报刊漫画，以福克斯一家的郊区生活、科技与流行文化为题材。",
+        "zh-Hant": "美國漫畫家比爾・阿門德創作的英文報刊漫畫，以福克斯一家的郊區生活、科技與流行文化為題材。",
+        "en": "FoxTrot is an American newspaper comic strip by Bill Amend about the suburban Fox family, with recurring themes of science, technology and popular culture.",
+        "ja": "『FoxTrot』は米国の漫画家ビル・アメンドによる英語の新聞漫画。郊外に住むフォックス一家を描き、科学技術や大衆文化を題材とする。",
+        "ko": "《폭스트롯》은 미국 만화가 빌 어멘드의 영어 신문 연재 만화로, 교외에 사는 폭스 가족의 생활과 과학기술, 대중문화를 다룬다."
       }
     }
   },
@@ -250,11 +250,11 @@
         "ko": "FoxTrot"
       },
       "source.description": {
-        "zh-Hans": "比尔阿门德画的是一个总被小儿子带偏的郊区家庭。游戏、科学实验和兄妹斗嘴，让普通周末也像一场失控的极客派对。",
-        "zh-Hant": "比爾阿門德畫的是一個總被小兒子帶偏的郊區家庭。電玩、科學實驗和兄妹鬥嘴，讓普通週末也像一場失控的極客派對。",
-        "en": "In Bill Amend’s suburban family strip, the youngest Fox can derail any weekend. Video games, science experiments and sibling sniping make a party out of nerdy chaos.",
-        "ja": "ビル・アメンドが描く郊外の一家は、末っ子に振り回されがち。ゲームに科学実験、きょうだいの口げんかと、週末はいつもオタク騒ぎです。",
-        "ko": "빌 아멘드가 그리는 교외의 가족은 막내 때문에 늘 한바탕 소동을 겪습니다. 게임과 과학 실험, 형제자매의 말다툼이 평범한 주말을 뒤집어 놓습니다."
+        "zh-Hans": "美国漫画家比尔·阿门德创作的英文报刊漫画，以福克斯一家的郊区生活、科技与流行文化为题材。",
+        "zh-Hant": "美國漫畫家比爾・阿門德創作的英文報刊漫畫，以福克斯一家的郊區生活、科技與流行文化為題材。",
+        "en": "FoxTrot is an American newspaper comic strip by Bill Amend about the suburban Fox family, with recurring themes of science, technology and popular culture.",
+        "ja": "『FoxTrot』は米国の漫画家ビル・アメンドによる英語の新聞漫画。郊外に住むフォックス一家を描き、科学技術や大衆文化を題材とする。",
+        "ko": "《폭스트롯》은 미국 만화가 빌 어멘드의 영어 신문 연재 만화로, 교외에 사는 폭스 가족의 생활과 과학기술, 대중문화를 다룬다."
       },
       "sort.site": {
         "zh-Hans": "官网顺序",
@@ -336,10 +336,10 @@
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "比尔阿门德画的是一个总被小儿子带偏的郊区家庭。游戏、科学实验和兄妹斗嘴，让普通周末也像一场失控的极客派对。",
-    "zh-Hant": "比爾阿門德畫的是一個總被小兒子帶偏的郊區家庭。電玩、科學實驗和兄妹鬥嘴，讓普通週末也像一場失控的極客派對。",
-    "en": "In Bill Amend’s suburban family strip, the youngest Fox can derail any weekend. Video games, science experiments and sibling sniping make a party out of nerdy chaos.",
-    "ja": "ビル・アメンドが描く郊外の一家は、末っ子に振り回されがち。ゲームに科学実験、きょうだいの口げんかと、週末はいつもオタク騒ぎです。",
-    "ko": "빌 아멘드가 그리는 교외의 가족은 막내 때문에 늘 한바탕 소동을 겪습니다. 게임과 과학 실험, 형제자매의 말다툼이 평범한 주말을 뒤집어 놓습니다."
+    "zh-Hans": "美国漫画家比尔·阿门德创作的英文报刊漫画，以福克斯一家的郊区生活、科技与流行文化为题材。",
+    "zh-Hant": "美國漫畫家比爾・阿門德創作的英文報刊漫畫，以福克斯一家的郊區生活、科技與流行文化為題材。",
+    "en": "FoxTrot is an American newspaper comic strip by Bill Amend about the suburban Fox family, with recurring themes of science, technology and popular culture.",
+    "ja": "『FoxTrot』は米国の漫画家ビル・アメンドによる英語の新聞漫画。郊外に住むフォックス一家を描き、科学技術や大衆文化を題材とする。",
+    "ko": "《폭스트롯》은 미국 만화가 빌 어멘드의 영어 신문 연재 만화로, 교외에 사는 폭스 가족의 생활과 과학기술, 대중문화를 다룬다."
   }
 }

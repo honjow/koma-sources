@@ -19,7 +19,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "it",
     author: "Koma source contributors",
-    description: "Discover full-color indie webtoons on NamiComi in Italian. Everyday romance and small relationship mishaps make for easy reading you can dip back into whenever you like.",
+    description: "The Italian catalog of NamiComi, a platform for self-published comics. It lists works published by their creators, some of which also have editions in other languages.",
     content_rating: "safe",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

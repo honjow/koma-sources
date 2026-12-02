@@ -8,7 +8,7 @@ const CLIENT: &str = "Koma-Source-teadragonsociety-en/0.1.0";
 const HAS_SETTINGS: bool = true;
 const HAS_FILTERS: bool = true;
 const ORDER_KEY: &str = "chapterOrder_tds";
-const DESCRIPTION: &str = "A smith's apprentice rescues a tea dragon and learns to care for the little creatures that grow tea leaves. A two-time Eisner winner about craft, friendship and memory.";
+const DESCRIPTION: &str = "The Tea Dragon Society is an English-language children’s fantasy graphic novel by K. O’Neill about a blacksmith’s apprentice who learns to care for tea dragons. It won two Eisner Awards.";
 const METADATA: &[u8] = include_bytes!("../metadata.json");
 const SOURCE_INFO: SourceInfo = SourceInfo {
     id: ID,

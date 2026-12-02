@@ -62,7 +62,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     language: "ja",
     version: env!("CARGO_PKG_VERSION"),
     api_version: "0.2",
-    description: "少年画報社の新連載と名作が同居するウェブ漫画誌。『HELLSING』の吸血鬼バトルも、『それでも町は廻っている』の商店街の奇妙な日常も楽しめます。",
+    description: "コミックY-oursは少年画報社のウェブ漫画誌で、オリジナル連載や同社の漫画誌に掲載された過去の作品を収録する。",
     author: "Koma source contributors",
     content_rating: "safe",
 };

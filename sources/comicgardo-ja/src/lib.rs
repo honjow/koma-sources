@@ -62,7 +62,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     language: "ja",
     version: env!("CARGO_PKG_VERSION"),
     api_version: "0.2",
-    description: "オーバーラップのライトノベルを漫画で。『ありふれた職業で世界最強』の奈落からの逆転劇をはじめ、異世界の冒険や恋が楽しめます。",
+    description: "コミックガルドはオーバーラップのウェブ漫画誌で、ライトノベルの漫画化作品やオリジナル連載を掲載する。",
     author: "Koma source contributors",
     content_rating: "mixed",
 };

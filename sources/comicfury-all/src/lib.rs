@@ -5,7 +5,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     language: "all",
     version: env!("CARGO_PKG_VERSION"),
     api_version: "0.2",
-    description: "Independent creators run their own comic sites on Comic Fury. Explore the deer on a journey in Golden Shrike alongside comics in many languages and stories told without words.",
+    description: "The all-languages directory of Comic Fury, an independent webcomic hosting community, lists creator-run sites for original comics in multiple languages, including wordless works.",
     author: "Koma source contributors",
     content_rating: "unknown",
 };

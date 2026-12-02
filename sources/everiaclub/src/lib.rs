@@ -39,7 +39,7 @@ const METADATA: &[u8] = include_bytes!("../metadata.json");
 const SOURCE_INFO: SourceInfo = info(
     "com.everiaclub.koma",
     "Everia.club",
-    "A go-to Asian photobook archive prized for Japanese magazine digital gravure (FRIDAY, FLASH, Weekly Playboy) and idol sets, alongside Korean, Thai, Chinese shoots and cosplay.",
+    "Everia.club is an Asian photography archive centered on Japanese gravure weeklies and idol photobooks, with additional sets from Korea, Thailand and Chinese-speaking regions.",
 );
 const SOURCE_CAPS: SourceCapabilities = CAPS;
 

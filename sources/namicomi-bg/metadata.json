@@ -2,7 +2,7 @@
   "id": "com.namicomi.bg.koma",
   "sourceId": "com.namicomi.bg.koma",
   "name": "NamiComi",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "language": "bg",
   "homepage": "https://namicomi.com/bg",
   "nsfw": false,
@@ -623,11 +623,11 @@
         "ko": "4컷 만화"
       },
       "source.description": {
-        "zh-Hans": "保加利亚语目录适合想找反乌托邦漫画的读者，从财团掌控的城市到少年组织反抗，能看到独立创作者译介的不同世界。",
-        "zh-Hant": "保加利亞語目錄適合想找反烏托邦漫畫的讀者，從財團掌控的城市到少年組織反抗，能看到獨立創作者譯介的不同世界。",
-        "en": "NamiComi’s Bulgarian editions are a place to find indie dystopian comics, from cities in the grip of powerful corporations to young people joining a rebellion.",
-        "ja": "ブルガリア語版には、巨大企業に支配された街や反乱に加わる若者を描いたインディーズのディストピア漫画がそろいます。",
-        "ko": "불가리아어 목록에서 거대 기업에 지배당하는 도시와 반란에 뛰어드는 청소년을 그린 인디 디스토피아 만화를 만날 수 있습니다."
+        "zh-Hans": "独立漫画自出版平台 NamiComi 的保加利亚语书目，收录创作者发布的作品，部分作品另有其他语种版本。",
+        "zh-Hant": "獨立漫畫自出版平台 NamiComi 的保加利亞語書目，收錄創作者發表的作品，部分作品另有其他語言版本。",
+        "en": "The Bulgarian catalog of NamiComi, a platform for self-published comics. It lists works published by their creators, some of which also have editions in other languages.",
+        "ja": "漫画の自主出版プラットフォームNamiComiのブルガリア語作品一覧。作者が公開した漫画を収録し、一部の作品には他言語版もある。",
+        "ko": "만화 자가 출판 플랫폼 NamiComi의 불가리아어 작품 목록이다. 창작자가 직접 공개한 만화를 수록하며, 일부 작품은 다른 언어로도 발행된다."
       },
       "source.name": {
         "zh-Hans": "NamiComi",
@@ -663,11 +663,11 @@
         "ko": "NamiComi"
       },
       "description": {
-        "zh-Hans": "保加利亚语目录适合想找反乌托邦漫画的读者，从财团掌控的城市到少年组织反抗，能看到独立创作者译介的不同世界。",
-        "zh-Hant": "保加利亞語目錄適合想找反烏托邦漫畫的讀者，從財團掌控的城市到少年組織反抗，能看到獨立創作者譯介的不同世界。",
-        "en": "NamiComi’s Bulgarian editions are a place to find indie dystopian comics, from cities in the grip of powerful corporations to young people joining a rebellion.",
-        "ja": "ブルガリア語版には、巨大企業に支配された街や反乱に加わる若者を描いたインディーズのディストピア漫画がそろいます。",
-        "ko": "불가리아어 목록에서 거대 기업에 지배당하는 도시와 반란에 뛰어드는 청소년을 그린 인디 디스토피아 만화를 만날 수 있습니다."
+        "zh-Hans": "独立漫画自出版平台 NamiComi 的保加利亚语书目，收录创作者发布的作品，部分作品另有其他语种版本。",
+        "zh-Hant": "獨立漫畫自出版平台 NamiComi 的保加利亞語書目，收錄創作者發表的作品，部分作品另有其他語言版本。",
+        "en": "The Bulgarian catalog of NamiComi, a platform for self-published comics. It lists works published by their creators, some of which also have editions in other languages.",
+        "ja": "漫画の自主出版プラットフォームNamiComiのブルガリア語作品一覧。作者が公開した漫画を収録し、一部の作品には他言語版もある。",
+        "ko": "만화 자가 출판 플랫폼 NamiComi의 불가리아어 작품 목록이다. 창작자가 직접 공개한 만화를 수록하며, 일부 작품은 다른 언어로도 발행된다."
       },
       "author": {
         "zh-Hans": "Koma 书源贡献者",
@@ -719,5 +719,12 @@
       ],
       "embedded": true
     }
+  },
+  "localizedDescriptions": {
+    "zh-Hans": "独立漫画自出版平台 NamiComi 的保加利亚语书目，收录创作者发布的作品，部分作品另有其他语种版本。",
+    "zh-Hant": "獨立漫畫自出版平台 NamiComi 的保加利亞語書目，收錄創作者發表的作品，部分作品另有其他語言版本。",
+    "en": "The Bulgarian catalog of NamiComi, a platform for self-published comics. It lists works published by their creators, some of which also have editions in other languages.",
+    "ja": "漫画の自主出版プラットフォームNamiComiのブルガリア語作品一覧。作者が公開した漫画を収録し、一部の作品には他言語版もある。",
+    "ko": "만화 자가 출판 플랫폼 NamiComi의 불가리아어 작품 목록이다. 창작자가 직접 공개한 만화를 수록하며, 일부 작품은 다른 언어로도 발행된다."
   }
 }

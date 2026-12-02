@@ -8,7 +8,7 @@ const CLIENT: &str = "Koma-Source-wormworldsaga-en/0.1.0";
 const HAS_SETTINGS: bool = true;
 const HAS_FILTERS: bool = true;
 const ORDER_KEY: &str = "chapterOrder_wws";
-const DESCRIPTION: &str = "A boy steps through a painting in his grandmother's attic into a world of forests and strange creatures. Detailed digital art unrolls in one continuous scroll.";
+const DESCRIPTION: &str = "The English edition of German cartoonist Daniel Lieske's fantasy graphic novel follows a boy in another world in a continuous vertical format.";
 const METADATA: &[u8] = include_bytes!("../metadata.json");
 const SOURCE_INFO: SourceInfo = SourceInfo {
     id: ID,

@@ -38,7 +38,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "漫畫manga 偏重中文長篇網漫與網文改編，從民俗異能到古風探案，都能從頭一路追下去。",
+    description: "以中文長篇網路漫畫為主的漫畫網站，收錄網路小說改編作品，題材包括民俗奇幻與古裝探案。",
     content_rating: "unknown",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

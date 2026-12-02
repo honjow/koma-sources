@@ -1,15 +1,15 @@
 {
   "localizedDescriptions": {
-    "zh-Hans": "少年科珀和会说话又有些胆小的狗弗雷德作伴，从日常闲聊走进喷气背包和陌生风景组成的彩色短篇冒险。",
-    "zh-Hant": "少年科珀和會說話又有些膽小的狗弗雷德作伴，從日常閒聊走進噴氣背包和陌生風景組成的彩色短篇冒險。",
-    "en": "Kazu Kibuishi’s color comic follows quiet Copper and his nervous talking dog Fred. Everyday moments turn into daydreams of jetpacks and journeys through strange landscapes.",
-    "ja": "カズ・キブイシのカラー漫画。物静かな少年コッパーと心配性のしゃべる犬フレッドの日常が、ジェットパックで空を飛ぶような空想の冒険に変わります。",
-    "ko": "카즈 키부이시의 컬러 만화입니다. 조용한 소년 코퍼와 걱정 많은 말하는 개 프레드의 일상은 제트팩을 타고 낯선 풍경을 누비는 상상 속 모험으로 이어집니다."
+    "zh-Hans": "Kazu Kibuishi 创作的英文全彩网络漫画，以少年科珀和会说话的狗弗雷德为主角，由一系列独立短篇组成。",
+    "zh-Hant": "Kazu Kibuishi 創作的英文全彩網路漫畫，以少年科珀和會說話的狗弗雷德為主角，由一系列獨立短篇組成。",
+    "en": "Copper is a full-color English-language webcomic by Kazu Kibuishi. Its self-contained stories follow a boy named Copper and his talking dog, Fred.",
+    "ja": "『Copper』はカズ・キブイシによる英語のフルカラーウェブ漫画で、少年コッパーと人の言葉を話す犬フレッドを主人公とする短編で構成される。",
+    "ko": "《코퍼》는 카즈 키부이시가 만든 영어 컬러 웹 만화로, 소년 코퍼와 말을 하는 개 프레드가 등장하는 짧은 독립 에피소드로 구성된다."
   },
   "id": "com.copper.en.koma",
   "sourceId": "com.copper.en.koma",
   "name": "Copper",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "language": "en",
   "homepage": "https://www.boltcityproductions.com/copper",
   "author": "Koma source contributors",
@@ -47,11 +47,11 @@
         "ko": "Copper"
       },
       "description": {
-        "zh-Hans": "少年科珀和会说话又有些胆小的狗弗雷德作伴，从日常闲聊走进喷气背包和陌生风景组成的彩色短篇冒险。",
-        "zh-Hant": "少年科珀和會說話又有些膽小的狗弗雷德作伴，從日常閒聊走進噴氣背包和陌生風景組成的彩色短篇冒險。",
-        "en": "Kazu Kibuishi’s color comic follows quiet Copper and his nervous talking dog Fred. Everyday moments turn into daydreams of jetpacks and journeys through strange landscapes.",
-        "ja": "カズ・キブイシのカラー漫画。物静かな少年コッパーと心配性のしゃべる犬フレッドの日常が、ジェットパックで空を飛ぶような空想の冒険に変わります。",
-        "ko": "카즈 키부이시의 컬러 만화입니다. 조용한 소년 코퍼와 걱정 많은 말하는 개 프레드의 일상은 제트팩을 타고 낯선 풍경을 누비는 상상 속 모험으로 이어집니다."
+        "zh-Hans": "Kazu Kibuishi 创作的英文全彩网络漫画，以少年科珀和会说话的狗弗雷德为主角，由一系列独立短篇组成。",
+        "zh-Hant": "Kazu Kibuishi 創作的英文全彩網路漫畫，以少年科珀和會說話的狗弗雷德為主角，由一系列獨立短篇組成。",
+        "en": "Copper is a full-color English-language webcomic by Kazu Kibuishi. Its self-contained stories follow a boy named Copper and his talking dog, Fred.",
+        "ja": "『Copper』はカズ・キブイシによる英語のフルカラーウェブ漫画で、少年コッパーと人の言葉を話す犬フレッドを主人公とする短編で構成される。",
+        "ko": "《코퍼》는 카즈 키부이시가 만든 영어 컬러 웹 만화로, 소년 코퍼와 말을 하는 개 프레드가 등장하는 짧은 독립 에피소드로 구성된다."
       }
     }
   },
@@ -249,11 +249,11 @@
         "ko": "최신순"
       },
       "source.description": {
-        "zh-Hans": "少年科珀和会说话又有些胆小的狗弗雷德作伴，从日常闲聊走进喷气背包和陌生风景组成的彩色短篇冒险。",
-        "zh-Hant": "少年科珀和會說話又有些膽小的狗弗雷德作伴，從日常閒聊走進噴氣背包和陌生風景組成的彩色短篇冒險。",
-        "en": "Kazu Kibuishi’s color comic follows quiet Copper and his nervous talking dog Fred. Everyday moments turn into daydreams of jetpacks and journeys through strange landscapes.",
-        "ja": "カズ・キブイシのカラー漫画。物静かな少年コッパーと心配性のしゃべる犬フレッドの日常が、ジェットパックで空を飛ぶような空想の冒険に変わります。",
-        "ko": "카즈 키부이시의 컬러 만화입니다. 조용한 소년 코퍼와 걱정 많은 말하는 개 프레드의 일상은 제트팩을 타고 낯선 풍경을 누비는 상상 속 모험으로 이어집니다."
+        "zh-Hans": "Kazu Kibuishi 创作的英文全彩网络漫画，以少年科珀和会说话的狗弗雷德为主角，由一系列独立短篇组成。",
+        "zh-Hant": "Kazu Kibuishi 創作的英文全彩網路漫畫，以少年科珀和會說話的狗弗雷德為主角，由一系列獨立短篇組成。",
+        "en": "Copper is a full-color English-language webcomic by Kazu Kibuishi. Its self-contained stories follow a boy named Copper and his talking dog, Fred.",
+        "ja": "『Copper』はカズ・キブイシによる英語のフルカラーウェブ漫画で、少年コッパーと人の言葉を話す犬フレッドを主人公とする短編で構成される。",
+        "ko": "《코퍼》는 카즈 키부이시가 만든 영어 컬러 웹 만화로, 소년 코퍼와 말을 하는 개 프레드가 등장하는 짧은 독립 에피소드로 구성된다."
       },
       "status.unknown": {
         "zh-Hans": "未标明",

@@ -1,5 +1,5 @@
 {
-  "version": "0.1.1",
+  "version": "0.1.2",
   "icon": "icon.png",
   "localizedNames": {
     "zh-Hans": "AComics（俄语）",
@@ -14,11 +14,11 @@
     "defaultLocale": "en",
     "messages": {
       "source.description": {
-        "zh-Hans": "从 2008 年起，俄语画师和译者就在这里连载独立漫画。除了本土原创，也能读到爱好者带来的世界各地作品俄译版。",
-        "zh-Hant": "自 2008 年起，俄語畫師和譯者就在這裡連載獨立漫畫。除了本土原創，也能讀到愛好者帶來的各國作品俄譯版。",
-        "en": "Since 2008, Russian-speaking artists and translators have shared independent webcomics here, from homegrown serials to fan translations from around the world.",
-        "ja": "2008年からロシア語圏の作家や翻訳者が集うウェブコミックの投稿サイト。地元のオリジナル連載も、ファンがロシア語に訳した海外作品も読めます。",
-        "ko": "2008년부터 러시아어권 작가와 번역자가 독립 웹만화를 선보이는 곳입니다. 러시아어 창작 연재와 팬들이 번역한 해외 작품을 함께 만날 수 있습니다."
+        "zh-Hans": "俄语独立网络漫画社区，刊载俄语原创连载及爱好者翻译的海外漫画。",
+        "zh-Hant": "俄语独立网络漫画社区，刊载俄语原创连载及爱好者翻译的海外漫画。",
+        "en": "Acomics is a Russian-language community for independent webcomics. It hosts original Russian-language series and fan translations of international comics.",
+        "ja": "Acomicsはロシア語圏のインディーズウェブ漫画コミュニティ。ロシア語のオリジナル連載と、ファンがロシア語に翻訳した海外作品を掲載する。",
+        "ko": "Acomics는 러시아어권 독립 웹만화 커뮤니티로, 러시아어 창작 연재작과 팬들이 러시아어로 번역한 해외 만화를 게재한다."
       },
       "listing.popular": {
         "zh-Hans": "热门",
@@ -334,6 +334,26 @@
         "en": "Minimum issues",
         "ja": "最小話数",
         "ko": "최소 회차 수"
+      }
+    }
+  },
+  "localizedDescriptions": {
+    "zh-Hans": "俄语独立网络漫画社区，刊载俄语原创连载及爱好者翻译的海外漫画。",
+    "zh-Hant": "俄语独立网络漫画社区，刊载俄语原创连载及爱好者翻译的海外漫画。",
+    "en": "Acomics is a Russian-language community for independent webcomics. It hosts original Russian-language series and fan translations of international comics.",
+    "ja": "Acomicsはロシア語圏のインディーズウェブ漫画コミュニティ。ロシア語のオリジナル連載と、ファンがロシア語に翻訳した海外作品を掲載する。",
+    "ko": "Acomics는 러시아어권 독립 웹만화 커뮤니티로, 러시아어 창작 연재작과 팬들이 러시아어로 번역한 해외 만화를 게재한다."
+  },
+  "presentation": {
+    "version": 1,
+    "defaultLocale": "en",
+    "texts": {
+      "description": {
+        "zh-Hans": "俄语独立网络漫画社区，刊载俄语原创连载及爱好者翻译的海外漫画。",
+        "zh-Hant": "俄语独立网络漫画社区，刊载俄语原创连载及爱好者翻译的海外漫画。",
+        "en": "Acomics is a Russian-language community for independent webcomics. It hosts original Russian-language series and fan translations of international comics.",
+        "ja": "Acomicsはロシア語圏のインディーズウェブ漫画コミュニティ。ロシア語のオリジナル連載と、ファンがロシア語に翻訳した海外作品を掲載する。",
+        "ko": "Acomics는 러시아어권 독립 웹만화 커뮤니티로, 러시아어 창작 연재작과 팬들이 러시아어로 번역한 해외 만화를 게재한다."
       }
     }
   }

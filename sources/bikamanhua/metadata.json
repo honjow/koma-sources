@@ -15,11 +15,31 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "这家哔咔同名网站把国漫的修真、战斗和小说改编，与日韩的恋爱、纯爱和西式奇幻放在同一个中文书库里。想从热血长篇换到轻松日常，有不少选择。",
-        "zh-Hant": "這家嗶咔同名網站把中國漫畫的修真、戰鬥和小說改編，與日韓的戀愛、純愛和西式奇幻放在同一個中文書庫。想從熱血長篇換到輕鬆日常，有不少選擇。",
-        "en": "This Bika namesake site brings Chinese cultivation sagas and novel adaptations together with Japanese and Korean romance and Western-style fantasy in a Chinese-language catalogue. There’s plenty of room to switch from long action series to quieter slice-of-life stories.",
-        "ja": "同名のウェブサイト「哔咔漫画」では、修仙ものや小説原作の中国漫画と、日韓の恋愛や西洋風ファンタジーを中国語で読めます。熱いバトルの長編から気軽な日常ものまで揃っています。",
-        "ko": "동명의 비카 만화 웹사이트입니다. 중국의 수련 판타지와 소설 원작 만화부터 일본·한국의 로맨스와 서양풍 판타지까지 중국어로 만날 수 있습니다. 액션 장편에서 가벼운 일상물로 넘어가기에도 좋습니다."
+        "zh-Hans": "哔咔漫画是中文漫画网站，收录中国原创及日韩漫画译本，题材包括修真、奇幻和恋爱。",
+        "zh-Hant": "嗶咔漫畫是中文漫畫網站，收錄中國原創及日韓漫畫譯本，題材包括修真、奇幻與戀愛。",
+        "en": "Bika Manhua is a Chinese-language comics site that catalogs original Chinese comics and translations of Japanese and Korean works. Its genres include cultivation fantasy, other fantasy, and romance.",
+        "ja": "嗶咔漫畫は中国語の漫画サイト。中国のオリジナル漫画や日本・韓国の漫画の中国語訳を扱い、修仙、ファンタジー、恋愛などの作品を収録する。",
+        "ko": "비카 만화는 중국어 만화 사이트로, 중국 창작 만화와 일본·한국 만화의 중국어 번역본을 수록한다. 주요 장르에는 수련 판타지, 기타 판타지, 로맨스가 있다."
+      }
+    }
+  },
+  "localizedDescriptions": {
+    "zh-Hans": "哔咔漫画是中文漫画网站，收录中国原创及日韩漫画译本，题材包括修真、奇幻和恋爱。",
+    "zh-Hant": "嗶咔漫畫是中文漫畫網站，收錄中國原創及日韓漫畫譯本，題材包括修真、奇幻與戀愛。",
+    "en": "Bika Manhua is a Chinese-language comics site that catalogs original Chinese comics and translations of Japanese and Korean works. Its genres include cultivation fantasy, other fantasy, and romance.",
+    "ja": "嗶咔漫畫は中国語の漫画サイト。中国のオリジナル漫画や日本・韓国の漫画の中国語訳を扱い、修仙、ファンタジー、恋愛などの作品を収録する。",
+    "ko": "비카 만화는 중국어 만화 사이트로, 중국 창작 만화와 일본·한국 만화의 중국어 번역본을 수록한다. 주요 장르에는 수련 판타지, 기타 판타지, 로맨스가 있다."
+  },
+  "presentation": {
+    "version": 1,
+    "defaultLocale": "zh-Hant",
+    "texts": {
+      "description": {
+        "zh-Hans": "哔咔漫画是中文漫画网站，收录中国原创及日韩漫画译本，题材包括修真、奇幻和恋爱。",
+        "zh-Hant": "嗶咔漫畫是中文漫畫網站，收錄中國原創及日韓漫畫譯本，題材包括修真、奇幻與戀愛。",
+        "en": "Bika Manhua is a Chinese-language comics site that catalogs original Chinese comics and translations of Japanese and Korean works. Its genres include cultivation fantasy, other fantasy, and romance.",
+        "ja": "嗶咔漫畫は中国語の漫画サイト。中国のオリジナル漫画や日本・韓国の漫画の中国語訳を扱い、修仙、ファンタジー、恋愛などの作品を収録する。",
+        "ko": "비카 만화는 중국어 만화 사이트로, 중국 창작 만화와 일본·한국 만화의 중국어 번역본을 수록한다. 주요 장르에는 수련 판타지, 기타 판타지, 로맨스가 있다."
       }
     }
   }

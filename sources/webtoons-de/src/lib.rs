@@ -19,7 +19,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "de",
     author: "Koma source contributors",
-    description: "WEBTOON’s German edition brings Korean romance and palace fantasy to German readers, with German-language stories from independent creators on CANVAS alongside the official serials.",
+    description: "WEBTOON's German edition carries contracted and translated webcomic series, alongside creator-published works on CANVAS.",
     content_rating: "safe",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

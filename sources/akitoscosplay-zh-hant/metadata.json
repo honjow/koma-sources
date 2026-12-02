@@ -4,27 +4,27 @@
     "defaultLocale": "en",
     "texts": {
       "description": {
-        "zh-Hans": "台湾摄影师 Akito.S 的漫展场外相册。从 FF、PF 到 CWT，一场往往有数百张现场人像，可以慢慢看同一场活动里不同 Coser 的造型和演绎。",
-        "zh-Hant": "台灣攝影師 Akito.S 的漫展場外相簿。從 FF、PF 到 CWT，一場往往有數百張現場人像，可以慢慢看同一場活動裡不同 Coser 的造型和演繹。",
-        "en": "Taiwanese photographer Akito.S shoots cosplay outside conventions such as FF, PF and CWT. With hundreds of portraits from many individual outings, you can linger over how different cosplayers interpret their characters at the same event.",
-        "ja": "台湾の写真家Akito.Sが、FF・PF・CWTなどの会場外で撮ったコスプレ写真。数百枚に及ぶ回も多く、同じイベントで出会ったさまざまな衣装やキャラクター表現をじっくり見られます。",
-        "ko": "대만 사진가 Akito.S가 FF·PF·CWT 행사장 밖에서 찍은 코스프레 앨범입니다. 한 행사에 수백 장씩 담긴 사진을 넘기며 코스어마다 다른 의상과 캐릭터 해석을 살펴볼 수 있습니다."
+        "zh-Hans": "台湾摄影师的个人漫展相册，收录开拓动漫祭、台湾同人志贩售会等活动的场外扮装人像。",
+        "zh-Hant": "臺灣攝影師Akito.S的個人漫展相簿，收錄開拓動漫祭、臺灣同人誌販售會等活動的場外扮裝人像。",
+        "en": "Taiwanese photographer Akito.S publishes cosplay portraits taken outside convention venues, including at Fancy Frontier and Comic World Taiwan.",
+        "ja": "台湾の写真家Akito.Sの個人写真集。Fancy FrontierやComic World Taiwanなどのイベント会場外で撮影したコスプレイヤーのポートレートを収録する。",
+        "ko": "대만 사진가 Akito.S의 개인 사진 아카이브로, 팬시 프런티어와 코믹 월드 타이완 등 행사장 밖에서 촬영한 코스플레이어 인물 사진을 수록한다."
       }
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "台湾摄影师 Akito.S 的漫展场外相册。从 FF、PF 到 CWT，一场往往有数百张现场人像，可以慢慢看同一场活动里不同 Coser 的造型和演绎。",
-    "zh-Hant": "台灣攝影師 Akito.S 的漫展場外相簿。從 FF、PF 到 CWT，一場往往有數百張現場人像，可以慢慢看同一場活動裡不同 Coser 的造型和演繹。",
-    "en": "Taiwanese photographer Akito.S shoots cosplay outside conventions such as FF, PF and CWT. With hundreds of portraits from many individual outings, you can linger over how different cosplayers interpret their characters at the same event.",
-    "ja": "台湾の写真家Akito.Sが、FF・PF・CWTなどの会場外で撮ったコスプレ写真。数百枚に及ぶ回も多く、同じイベントで出会ったさまざまな衣装やキャラクター表現をじっくり見られます。",
-    "ko": "대만 사진가 Akito.S가 FF·PF·CWT 행사장 밖에서 찍은 코스프레 앨범입니다. 한 행사에 수백 장씩 담긴 사진을 넘기며 코스어마다 다른 의상과 캐릭터 해석을 살펴볼 수 있습니다."
+    "zh-Hans": "台湾摄影师的个人漫展相册，收录开拓动漫祭、台湾同人志贩售会等活动的场外扮装人像。",
+    "zh-Hant": "臺灣攝影師Akito.S的個人漫展相簿，收錄開拓動漫祭、臺灣同人誌販售會等活動的場外扮裝人像。",
+    "en": "Taiwanese photographer Akito.S publishes cosplay portraits taken outside convention venues, including at Fancy Frontier and Comic World Taiwan.",
+    "ja": "台湾の写真家Akito.Sの個人写真集。Fancy FrontierやComic World Taiwanなどのイベント会場外で撮影したコスプレイヤーのポートレートを収録する。",
+    "ko": "대만 사진가 Akito.S의 개인 사진 아카이브로, 팬시 프런티어와 코믹 월드 타이완 등 행사장 밖에서 촬영한 코스플레이어 인물 사진을 수록한다."
   },
   "id": "com.akitoscosplay.zh-hant.koma",
   "name": "Akito.S Cosplay（PIXNET）",
   "homepage": "https://akitosbus.pixnet.net/albums",
   "language": "zh-Hant",
   "author": "Koma source contributors",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "nsfw": false,
   "contentRating": "suggestive",
   "minAppVersion": "1.5.5",
@@ -243,11 +243,11 @@
         "ko": "Akito.S 코스프레 사진 (PIXNET)"
       },
       "source.description": {
-        "zh-Hans": "台湾摄影师 Akito.S 的漫展场外相册。从 FF、PF 到 CWT，一场往往有数百张现场人像，可以慢慢看同一场活动里不同 Coser 的造型和演绎。",
-        "zh-Hant": "台灣攝影師 Akito.S 的漫展場外相簿。從 FF、PF 到 CWT，一場往往有數百張現場人像，可以慢慢看同一場活動裡不同 Coser 的造型和演繹。",
-        "en": "Taiwanese photographer Akito.S shoots cosplay outside conventions such as FF, PF and CWT. With hundreds of portraits from many individual outings, you can linger over how different cosplayers interpret their characters at the same event.",
-        "ja": "台湾の写真家Akito.Sが、FF・PF・CWTなどの会場外で撮ったコスプレ写真。数百枚に及ぶ回も多く、同じイベントで出会ったさまざまな衣装やキャラクター表現をじっくり見られます。",
-        "ko": "대만 사진가 Akito.S가 FF·PF·CWT 행사장 밖에서 찍은 코스프레 앨범입니다. 한 행사에 수백 장씩 담긴 사진을 넘기며 코스어마다 다른 의상과 캐릭터 해석을 살펴볼 수 있습니다."
+        "zh-Hans": "台湾摄影师的个人漫展相册，收录开拓动漫祭、台湾同人志贩售会等活动的场外扮装人像。",
+        "zh-Hant": "臺灣攝影師Akito.S的個人漫展相簿，收錄開拓動漫祭、臺灣同人誌販售會等活動的場外扮裝人像。",
+        "en": "Taiwanese photographer Akito.S publishes cosplay portraits taken outside convention venues, including at Fancy Frontier and Comic World Taiwan.",
+        "ja": "台湾の写真家Akito.Sの個人写真集。Fancy FrontierやComic World Taiwanなどのイベント会場外で撮影したコスプレイヤーのポートレートを収録する。",
+        "ko": "대만 사진가 Akito.S의 개인 사진 아카이브로, 팬시 프런티어와 코믹 월드 타이완 등 행사장 밖에서 촬영한 코스플레이어 인물 사진을 수록한다."
       }
     }
   },

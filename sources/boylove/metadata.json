@@ -26,32 +26,32 @@
     "defaultLocale": "zh-Hans",
     "messages": {
       "source.description": {
-        "zh-Hans": "香香腐宅专做中文 BL 漫画，韩式彩色条漫占有一席之地。既能读清水校园恋爱，也有面向成年读者的恋爱长篇，想看哪种感情戏都找得到。",
-        "zh-Hant": "香香腐宅專做中文 BL 漫畫，韓式彩色條漫佔有一席之地。既能讀清水校園戀愛，也有面向成年讀者的戀愛長篇，想看哪種感情戲都找得到。",
-        "en": "BoyLove specializes in BL comics in Chinese, with a strong selection of full-color Korean webtoons. The stories range from gentle campus romances to long-form romances for adults.",
-        "ja": "香香腐宅は中国語で読めるBL漫画のサイトで、韓国のフルカラーウェブトゥーンも充実しています。淡い学園恋愛から大人向けの長編ロマンスまで楽しめます。",
-        "ko": "샹샹푸자이는 중국어 BL 만화에 집중하며 한국 풀컬러 웹툰도 폭넓게 다룹니다. 풋풋한 학원 로맨스부터 성인 독자를 위한 장편 로맨스까지 읽을 수 있습니다."
+        "zh-Hans": "香香腐宅是中文耽美漫画网站，以韩国彩色条漫译本为主要内容，部分作品面向成人。",
+        "zh-Hant": "香香腐宅是中文耽美漫畫網站，以韓國彩色條漫譯本為主要內容，部分作品面向成人。",
+        "en": "Boylove is a Chinese-language boys’ love comics site centered on translations of full-color Korean webtoons. Some titles are intended for adults.",
+        "ja": "香香腐宅は中国語のボーイズラブ漫画サイト。韓国のフルカラー縦読み漫画の翻訳作品を中心に扱い、一部に成人向け作品を含む。",
+        "ko": "향향부택은 중국어 BL 만화 사이트로 한국 컬러 웹툰의 번역본을 주로 수록한다. 일부 작품은 성인 대상이다."
       }
     }
   },
-  "version": "0.1.5",
+  "version": "0.1.6",
   "localizedDescriptions": {
-    "zh-Hans": "香香腐宅专做中文 BL 漫画，韩式彩色条漫占有一席之地。既能读清水校园恋爱，也有面向成年读者的恋爱长篇，想看哪种感情戏都找得到。",
-    "zh-Hant": "香香腐宅專做中文 BL 漫畫，韓式彩色條漫佔有一席之地。既能讀清水校園戀愛，也有面向成年讀者的戀愛長篇，想看哪種感情戲都找得到。",
-    "en": "BoyLove specializes in BL comics in Chinese, with a strong selection of full-color Korean webtoons. The stories range from gentle campus romances to long-form romances for adults.",
-    "ja": "香香腐宅は中国語で読めるBL漫画のサイトで、韓国のフルカラーウェブトゥーンも充実しています。淡い学園恋愛から大人向けの長編ロマンスまで楽しめます。",
-    "ko": "샹샹푸자이는 중국어 BL 만화에 집중하며 한국 풀컬러 웹툰도 폭넓게 다룹니다. 풋풋한 학원 로맨스부터 성인 독자를 위한 장편 로맨스까지 읽을 수 있습니다."
+    "zh-Hans": "香香腐宅是中文耽美漫画网站，以韩国彩色条漫译本为主要内容，部分作品面向成人。",
+    "zh-Hant": "香香腐宅是中文耽美漫畫網站，以韓國彩色條漫譯本為主要內容，部分作品面向成人。",
+    "en": "Boylove is a Chinese-language boys’ love comics site centered on translations of full-color Korean webtoons. Some titles are intended for adults.",
+    "ja": "香香腐宅は中国語のボーイズラブ漫画サイト。韓国のフルカラー縦読み漫画の翻訳作品を中心に扱い、一部に成人向け作品を含む。",
+    "ko": "향향부택은 중국어 BL 만화 사이트로 한국 컬러 웹툰의 번역본을 주로 수록한다. 일부 작품은 성인 대상이다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hans",
     "texts": {
       "description": {
-        "zh-Hans": "香香腐宅专做中文 BL 漫画，韩式彩色条漫占有一席之地。既能读清水校园恋爱，也有面向成年读者的恋爱长篇，想看哪种感情戏都找得到。",
-        "zh-Hant": "香香腐宅專做中文 BL 漫畫，韓式彩色條漫佔有一席之地。既能讀清水校園戀愛，也有面向成年讀者的戀愛長篇，想看哪種感情戲都找得到。",
-        "en": "BoyLove specializes in BL comics in Chinese, with a strong selection of full-color Korean webtoons. The stories range from gentle campus romances to long-form romances for adults.",
-        "ja": "香香腐宅は中国語で読めるBL漫画のサイトで、韓国のフルカラーウェブトゥーンも充実しています。淡い学園恋愛から大人向けの長編ロマンスまで楽しめます。",
-        "ko": "샹샹푸자이는 중국어 BL 만화에 집중하며 한국 풀컬러 웹툰도 폭넓게 다룹니다. 풋풋한 학원 로맨스부터 성인 독자를 위한 장편 로맨스까지 읽을 수 있습니다."
+        "zh-Hans": "香香腐宅是中文耽美漫画网站，以韩国彩色条漫译本为主要内容，部分作品面向成人。",
+        "zh-Hant": "香香腐宅是中文耽美漫畫網站，以韓國彩色條漫譯本為主要內容，部分作品面向成人。",
+        "en": "Boylove is a Chinese-language boys’ love comics site centered on translations of full-color Korean webtoons. Some titles are intended for adults.",
+        "ja": "香香腐宅は中国語のボーイズラブ漫画サイト。韓国のフルカラー縦読み漫画の翻訳作品を中心に扱い、一部に成人向け作品を含む。",
+        "ko": "향향부택은 중국어 BL 만화 사이트로 한국 컬러 웹툰의 번역본을 주로 수록한다. 일부 작품은 성인 대상이다."
       }
     }
   }

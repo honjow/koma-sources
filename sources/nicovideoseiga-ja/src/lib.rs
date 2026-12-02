@@ -26,7 +26,7 @@ static ALLOCATOR: dlmalloc::GlobalDlmalloc = dlmalloc::GlobalDlmalloc;
 const SITE: &str = "https://manga.nicovideo.jp/";
 const API: &str = "https://api.nicomanga.jp/api/v1/app/manga/";
 const METADATA: &[u8] = include_bytes!("../metadata.json");
-const SOURCE_INFO: SourceInfo = SourceInfo {id:"com.nicovideoseiga.ja.koma",name:"ニコニコ漫画",version:env!("CARGO_PKG_VERSION"),api_version:"0.2",language:"ja",description:"ニコニコ静画のイラスト投稿文化から生まれたニコニコ漫画。出版社の公式連載とユーザーの4コマや二次創作が並び、原サイトでは画面を流れるコメントで読者のツッコミも楽しめます。",author:"Koma source contributors",content_rating:"mixed"};
+const SOURCE_INFO: SourceInfo = SourceInfo {id:"com.nicovideoseiga.ja.koma",name:"ニコニコ漫画",version:env!("CARGO_PKG_VERSION"),api_version:"0.2",language:"ja",description:"ニコニコ静画の投稿サービスを母体とする日本の漫画配信サイトで、出版社の公式連載とユーザー投稿の創作・二次創作漫画を掲載する。",author:"Koma source contributors",content_rating:"mixed"};
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {
     search: true,
     manga_detail: true,

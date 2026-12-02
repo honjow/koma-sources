@@ -1,22 +1,22 @@
 {
-  "version": "0.1.6",
+  "version": "0.1.7",
   "localizedDescriptions": {
-    "zh-Hans": "台湾智慧财产局把商标、专利这些容易听糊涂的概念画成小故事。给店铺取名或想保护一个新点子时，可以先从这些短篇读起。",
-    "zh-Hant": "臺灣智慧財產局把商標、專利這些容易聽糊塗的概念畫成小故事。替店鋪取名或想保護一個新點子時，可以先從這些短篇讀起。",
-    "en": "Taiwan’s Intellectual Property Office turns trademarks and patents into short comics. They’re a quick introduction if you’re naming a shop or wondering how to protect an invention.",
-    "ja": "台湾の智慧財産局が、商標や特許の話を短編漫画にしました。お店の名前を決めたいときや、発明をどう守るか気になったときの入門に。",
-    "ko": "대만 지식재산국이 상표와 특허를 짧은 만화로 풀어냅니다. 가게 이름을 짓거나 새 발명을 보호하는 방법이 궁금할 때 읽기 좋습니다."
+    "zh-Hans": "台湾经济部智慧财产局的迷你漫画专栏，以繁体中文短篇介绍商标、专利及其他知识产权概念。",
+    "zh-Hant": "臺灣經濟部智慧財產局的迷你漫畫專欄，以繁體中文短篇介紹商標、專利及其他智慧財產權概念。",
+    "en": "Taiwan's Intellectual Property Office publishes short comics in Traditional Chinese about trademarks, patents and other intellectual property concepts.",
+    "ja": "台湾の経済部智慧財産局による繁体字中国語の短編漫画コーナー。商標や特許など、知的財産の基礎を扱う。",
+    "ko": "대만 경제부 지식재산국의 번체 중국어 단편 만화 코너로, 상표와 특허 등 지식재산의 기본 개념을 다룬다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hant",
     "texts": {
       "description": {
-        "zh-Hans": "台湾智慧财产局把商标、专利这些容易听糊涂的概念画成小故事。给店铺取名或想保护一个新点子时，可以先从这些短篇读起。",
-        "zh-Hant": "臺灣智慧財產局把商標、專利這些容易聽糊塗的概念畫成小故事。替店鋪取名或想保護一個新點子時，可以先從這些短篇讀起。",
-        "en": "Taiwan’s Intellectual Property Office turns trademarks and patents into short comics. They’re a quick introduction if you’re naming a shop or wondering how to protect an invention.",
-        "ja": "台湾の智慧財産局が、商標や特許の話を短編漫画にしました。お店の名前を決めたいときや、発明をどう守るか気になったときの入門に。",
-        "ko": "대만 지식재산국이 상표와 특허를 짧은 만화로 풀어냅니다. 가게 이름을 짓거나 새 발명을 보호하는 방법이 궁금할 때 읽기 좋습니다."
+        "zh-Hans": "台湾经济部智慧财产局的迷你漫画专栏，以繁体中文短篇介绍商标、专利及其他知识产权概念。",
+        "zh-Hant": "臺灣經濟部智慧財產局的迷你漫畫專欄，以繁體中文短篇介紹商標、專利及其他智慧財產權概念。",
+        "en": "Taiwan's Intellectual Property Office publishes short comics in Traditional Chinese about trademarks, patents and other intellectual property concepts.",
+        "ja": "台湾の経済部智慧財産局による繁体字中国語の短編漫画コーナー。商標や特許など、知的財産の基礎を扱う。",
+        "ko": "대만 경제부 지식재산국의 번체 중국어 단편 만화 코너로, 상표와 특허 등 지식재산의 기본 개념을 다룬다."
       }
     }
   },
@@ -26,11 +26,11 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "台湾智慧财产局把商标、专利这些容易听糊涂的概念画成小故事。给店铺取名或想保护一个新点子时，可以先从这些短篇读起。",
-        "zh-Hant": "臺灣智慧財產局把商標、專利這些容易聽糊塗的概念畫成小故事。替店鋪取名或想保護一個新點子時，可以先從這些短篇讀起。",
-        "en": "Taiwan’s Intellectual Property Office turns trademarks and patents into short comics. They’re a quick introduction if you’re naming a shop or wondering how to protect an invention.",
-        "ja": "台湾の智慧財産局が、商標や特許の話を短編漫画にしました。お店の名前を決めたいときや、発明をどう守るか気になったときの入門に。",
-        "ko": "대만 지식재산국이 상표와 특허를 짧은 만화로 풀어냅니다. 가게 이름을 짓거나 새 발명을 보호하는 방법이 궁금할 때 읽기 좋습니다."
+        "zh-Hans": "台湾经济部智慧财产局的迷你漫画专栏，以繁体中文短篇介绍商标、专利及其他知识产权概念。",
+        "zh-Hant": "臺灣經濟部智慧財產局的迷你漫畫專欄，以繁體中文短篇介紹商標、專利及其他智慧財產權概念。",
+        "en": "Taiwan's Intellectual Property Office publishes short comics in Traditional Chinese about trademarks, patents and other intellectual property concepts.",
+        "ja": "台湾の経済部智慧財産局による繁体字中国語の短編漫画コーナー。商標や特許など、知的財産の基礎を扱う。",
+        "ko": "대만 경제부 지식재산국의 번체 중국어 단편 만화 코너로, 상표와 특허 등 지식재산의 기본 개념을 다룬다."
       }
     }
   }

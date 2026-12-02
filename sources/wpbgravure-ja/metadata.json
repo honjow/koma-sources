@@ -4,20 +4,20 @@
     "defaultLocale": "en",
     "texts": {
       "description": {
-        "zh-Hans": "集英社《周刊花花公子》的写真专栏把镜头对准日本写真艺人，棚拍与外景呈现不同造型，采访也聊到拍摄构思和出道经历。",
-        "zh-Hant": "集英社《週刊花花公子》的寫真專欄把鏡頭對準日本寫真藝人，棚拍與外景呈現不同造型，訪談也聊到拍攝構想和出道經歷。",
-        "en": "Shueisha's Weekly Playboy pairs studio and location portraits of Japanese gravure performers with interviews about the shoots and their paths into the field.",
-        "ja": "集英社『週刊プレイボーイ』のグラビア写真特集。スタジオとロケで異なる表情を写し、インタビューでは撮影の工夫やデビューの経緯にも迫る。",
-        "ko": "슈에이샤의 주간 플레이보이 사진 코너는 일본 그라비아 출연자의 스튜디오와 야외 화보를 담고, 인터뷰에서 촬영 구상과 데뷔 이야기를 전한다."
+        "zh-Hans": "日本集英社《周刊花花公子》官方网站的写真专栏，刊载写真艺人的棚拍、外景肖像及日语访谈。",
+        "zh-Hant": "日本集英社《週刊花花公子》官方網站的寫真專欄，刊載寫真藝人的棚拍、外景肖像及日語專訪。",
+        "en": "Shueisha's Weekly Playboy website runs a gravure section with studio and location portraits and interviews in Japanese.",
+        "ja": "集英社の『週刊プレイボーイ』公式サイトのグラビア欄。グラビアで活動するタレントのスタジオ・ロケ写真やインタビューを掲載する。",
+        "ko": "슈에이샤의 《주간 플레이보이》 공식 웹사이트 화보 코너로, 그라비아 모델의 스튜디오 및 야외 사진과 일본어 인터뷰를 싣는다."
       }
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "集英社《周刊花花公子》的写真专栏把镜头对准日本写真艺人，棚拍与外景呈现不同造型，采访也聊到拍摄构思和出道经历。",
-    "zh-Hant": "集英社《週刊花花公子》的寫真專欄把鏡頭對準日本寫真藝人，棚拍與外景呈現不同造型，訪談也聊到拍攝構想和出道經歷。",
-    "en": "Shueisha's Weekly Playboy pairs studio and location portraits of Japanese gravure performers with interviews about the shoots and their paths into the field.",
-    "ja": "集英社『週刊プレイボーイ』のグラビア写真特集。スタジオとロケで異なる表情を写し、インタビューでは撮影の工夫やデビューの経緯にも迫る。",
-    "ko": "슈에이샤의 주간 플레이보이 사진 코너는 일본 그라비아 출연자의 스튜디오와 야외 화보를 담고, 인터뷰에서 촬영 구상과 데뷔 이야기를 전한다."
+    "zh-Hans": "日本集英社《周刊花花公子》官方网站的写真专栏，刊载写真艺人的棚拍、外景肖像及日语访谈。",
+    "zh-Hant": "日本集英社《週刊花花公子》官方網站的寫真專欄，刊載寫真藝人的棚拍、外景肖像及日語專訪。",
+    "en": "Shueisha's Weekly Playboy website runs a gravure section with studio and location portraits and interviews in Japanese.",
+    "ja": "集英社の『週刊プレイボーイ』公式サイトのグラビア欄。グラビアで活動するタレントのスタジオ・ロケ写真やインタビューを掲載する。",
+    "ko": "슈에이샤의 《주간 플레이보이》 공식 웹사이트 화보 코너로, 그라비아 모델의 스튜디오 및 야외 사진과 일본어 인터뷰를 싣는다."
   },
   "useSearchForFilters": false,
   "id": "com.wpb.gravure.ja.koma",
@@ -25,7 +25,7 @@
   "homepage": "https://wpb.shueisha.co.jp/gravure/news/photo/",
   "language": "ja",
   "author": "Koma source contributors",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "minAppVersion": "1.5.5",
   "icon": "icon.png",
   "nsfw": true,
@@ -199,11 +199,11 @@
         "ko": "週プレNEWS グラビア"
       },
       "source.description": {
-        "zh-Hans": "集英社《周刊花花公子》的写真专栏把镜头对准日本写真艺人，棚拍与外景呈现不同造型，采访也聊到拍摄构思和出道经历。",
-        "zh-Hant": "集英社《週刊花花公子》的寫真專欄把鏡頭對準日本寫真藝人，棚拍與外景呈現不同造型，訪談也聊到拍攝構想和出道經歷。",
-        "en": "Shueisha's Weekly Playboy pairs studio and location portraits of Japanese gravure performers with interviews about the shoots and their paths into the field.",
-        "ja": "集英社『週刊プレイボーイ』のグラビア写真特集。スタジオとロケで異なる表情を写し、インタビューでは撮影の工夫やデビューの経緯にも迫る。",
-        "ko": "슈에이샤의 주간 플레이보이 사진 코너는 일본 그라비아 출연자의 스튜디오와 야외 화보를 담고, 인터뷰에서 촬영 구상과 데뷔 이야기를 전한다."
+        "zh-Hans": "日本集英社《周刊花花公子》官方网站的写真专栏，刊载写真艺人的棚拍、外景肖像及日语访谈。",
+        "zh-Hant": "日本集英社《週刊花花公子》官方網站的寫真專欄，刊載寫真藝人的棚拍、外景肖像及日語專訪。",
+        "en": "Shueisha's Weekly Playboy website runs a gravure section with studio and location portraits and interviews in Japanese.",
+        "ja": "集英社の『週刊プレイボーイ』公式サイトのグラビア欄。グラビアで活動するタレントのスタジオ・ロケ写真やインタビューを掲載する。",
+        "ko": "슈에이샤의 《주간 플레이보이》 공식 웹사이트 화보 코너로, 그라비아 모델의 스튜디오 및 야외 사진과 일본어 인터뷰를 싣는다."
       }
     }
   }

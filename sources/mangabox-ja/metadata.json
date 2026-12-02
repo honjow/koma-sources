@@ -339,11 +339,11 @@
         "ko": "현재 호스트에서 필요한 이미지 복원을 지원하지 않습니다."
       },
       "source.description": {
-        "zh-Hans": "从日本手机漫画杂志起家的平台，原创连载能把反派注定一死的游戏剧本，翻成主角步步拆解死亡预告的悬念故事。",
-        "zh-Hant": "從日本手機漫畫雜誌起家的平台，原創連載能把反派注定一死的遊戲劇本，翻成主角步步拆解死亡預告的懸念故事。",
-        "en": "Launched by DeNA, MangaBox publishes original Japanese serials such as a suspenseful game-world story in which the villain fights to undo his scripted death.",
-        "ja": "DeNAが立ち上げた漫画サイト。悪役が死ぬはずのゲームの筋書きを、主人公が一つずつ覆していくサスペンスなど、オリジナル連載が楽しめます。",
-        "ko": "디엔에이가 시작한 일본 만화 플랫폼. 악역의 죽음이 예정된 게임에서 주인공이 사망 플래그를 하나씩 뒤집는 긴장감 넘치는 이야기 등 오리지널 연재를 선보입니다."
+        "zh-Hans": "由日本公司 DeNA 创办的日语漫画平台，最初以手机漫画杂志形式发行，刊载原创连载与改编作品。",
+        "zh-Hant": "由日本公司 DeNA 創辦的日語漫畫平台，最初以手機漫畫雜誌形式發行，刊載原創連載與改編作品。",
+        "en": "MangaBox is a Japanese comics platform founded by DeNA as a mobile manga magazine. It publishes original series and adaptations.",
+        "ja": "マンガボックスはDeNAが携帯端末向け漫画雑誌として創刊した日本の漫画配信サービス。オリジナル連載や漫画化作品を掲載する。",
+        "ko": "망가박스는 일본 기업 DeNA가 모바일 만화 잡지로 시작한 일본어 만화 플랫폼으로, 오리지널 연재작과 각색 만화를 게재한다."
       },
       "filter.provider": {
         "zh-Hans": "原站顺序",
@@ -365,11 +365,11 @@
         "ko": "MangaBox (일본어)"
       },
       "description": {
-        "zh-Hans": "从日本手机漫画杂志起家的平台，原创连载能把反派注定一死的游戏剧本，翻成主角步步拆解死亡预告的悬念故事。",
-        "zh-Hant": "從日本手機漫畫雜誌起家的平台，原創連載能把反派注定一死的遊戲劇本，翻成主角步步拆解死亡預告的懸念故事。",
-        "en": "Launched by DeNA, MangaBox publishes original Japanese serials such as a suspenseful game-world story in which the villain fights to undo his scripted death.",
-        "ja": "DeNAが立ち上げた漫画サイト。悪役が死ぬはずのゲームの筋書きを、主人公が一つずつ覆していくサスペンスなど、オリジナル連載が楽しめます。",
-        "ko": "디엔에이가 시작한 일본 만화 플랫폼. 악역의 죽음이 예정된 게임에서 주인공이 사망 플래그를 하나씩 뒤집는 긴장감 넘치는 이야기 등 오리지널 연재를 선보입니다."
+        "zh-Hans": "由日本公司 DeNA 创办的日语漫画平台，最初以手机漫画杂志形式发行，刊载原创连载与改编作品。",
+        "zh-Hant": "由日本公司 DeNA 創辦的日語漫畫平台，最初以手機漫畫雜誌形式發行，刊載原創連載與改編作品。",
+        "en": "MangaBox is a Japanese comics platform founded by DeNA as a mobile manga magazine. It publishes original series and adaptations.",
+        "ja": "マンガボックスはDeNAが携帯端末向け漫画雑誌として創刊した日本の漫画配信サービス。オリジナル連載や漫画化作品を掲載する。",
+        "ko": "망가박스는 일본 기업 DeNA가 모바일 만화 잡지로 시작한 일본어 만화 플랫폼으로, 오리지널 연재작과 각색 만화를 게재한다."
       }
     }
   },
@@ -416,12 +416,12 @@
       "processing": "Official native 229x229 touch artwork. Retain the original white mark at native pixel scale; reconstruct only its blue underlay from unshadowed official background samples to remove the diagonal UI shadow/rounded mask, then crop blue padding to 159x159. No glyph redraw or upscaling. Original and reconstruction are reviewed together."
     }
   },
-  "version": "0.1.2",
+  "version": "0.1.3",
   "localizedDescriptions": {
-    "zh-Hans": "从日本手机漫画杂志起家的平台，原创连载能把反派注定一死的游戏剧本，翻成主角步步拆解死亡预告的悬念故事。",
-    "zh-Hant": "從日本手機漫畫雜誌起家的平台，原創連載能把反派注定一死的遊戲劇本，翻成主角步步拆解死亡預告的懸念故事。",
-    "en": "Launched by DeNA, MangaBox publishes original Japanese serials such as a suspenseful game-world story in which the villain fights to undo his scripted death.",
-    "ja": "DeNAが立ち上げた漫画サイト。悪役が死ぬはずのゲームの筋書きを、主人公が一つずつ覆していくサスペンスなど、オリジナル連載が楽しめます。",
-    "ko": "디엔에이가 시작한 일본 만화 플랫폼. 악역의 죽음이 예정된 게임에서 주인공이 사망 플래그를 하나씩 뒤집는 긴장감 넘치는 이야기 등 오리지널 연재를 선보입니다."
+    "zh-Hans": "由日本公司 DeNA 创办的日语漫画平台，最初以手机漫画杂志形式发行，刊载原创连载与改编作品。",
+    "zh-Hant": "由日本公司 DeNA 創辦的日語漫畫平台，最初以手機漫畫雜誌形式發行，刊載原創連載與改編作品。",
+    "en": "MangaBox is a Japanese comics platform founded by DeNA as a mobile manga magazine. It publishes original series and adaptations.",
+    "ja": "マンガボックスはDeNAが携帯端末向け漫画雑誌として創刊した日本の漫画配信サービス。オリジナル連載や漫画化作品を掲載する。",
+    "ko": "망가박스는 일본 기업 DeNA가 모바일 만화 잡지로 시작한 일본어 만화 플랫폼으로, 오리지널 연재작과 각색 만화를 게재한다."
   }
 }

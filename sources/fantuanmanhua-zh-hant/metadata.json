@@ -1,5 +1,5 @@
 {
-  "version": "0.1.1",
+  "version": "0.1.2",
   "author": "Koma source contributors",
   "nsfw": false,
   "contentRating": "suggestive",
@@ -200,11 +200,11 @@
         "ko": "최신순"
       },
       "source.description": {
-        "zh-Hans": "饭团漫画以繁体中文原创故事见长，既有《奶奶回来了！》那样把恐怖藏进家里日常的短篇，也有校园里的青涩暗恋故事。",
-        "zh-Hant": "飯糰漫畫以繁體中文原創故事見長，既有《奶奶回來了！》那樣把恐怖藏進家裡日常的短篇，也有校園裡的青澀暗戀故事。",
-        "en": "Fàntuán specializes in original Traditional Chinese comics, from shorts like Grandma Is Back!, where the familiar home becomes unsettling, to stories of tentative school crushes.",
-        "ja": "繁体字中国語のオリジナル漫画が揃う飯糰漫畫。家の日常に怖さが潜む『奶奶回來了！』のような短編も、学校で芽生える初々しい片思いも読めます。",
-        "ko": "번체 중국어 창작 만화가 강점입니다. 익숙한 집 안에 공포가 숨어드는 《할머니가 돌아왔다!》 같은 단편부터 교실에서 싹트는 풋풋한 짝사랑까지 만날 수 있습니다."
+        "zh-Hans": "饭团漫画是繁体中文原创漫画平台，刊载校园恋爱、悬疑恐怖等题材的连载与短篇。",
+        "zh-Hant": "飯糰漫畫是繁體中文原創漫畫平台，刊載校園戀愛、懸疑恐怖等題材的連載與短篇。",
+        "en": "Fàntuán is a platform for original Traditional Chinese comics, with serials and short works in genres including school romance and horror.",
+        "ja": "飯糰漫畫は繁体字中国語のオリジナル漫画プラットフォームで、学園恋愛やサスペンス、ホラーの連載と短編を掲載する。",
+        "ko": "판퇀 만화는 번체 중국어 창작 만화 플랫폼으로, 학원 로맨스와 미스터리, 공포 등의 연재작과 단편을 게재한다."
       },
       "status.ongoing": {
         "zh-Hans": "连载中",
@@ -284,19 +284,19 @@
         "ko": "판퇀 만화"
       },
       "description": {
-        "zh-Hans": "饭团漫画以繁体中文原创故事见长，既有《奶奶回来了！》那样把恐怖藏进家里日常的短篇，也有校园里的青涩暗恋故事。",
-        "zh-Hant": "飯糰漫畫以繁體中文原創故事見長，既有《奶奶回來了！》那樣把恐怖藏進家裡日常的短篇，也有校園裡的青澀暗戀故事。",
-        "en": "Fàntuán specializes in original Traditional Chinese comics, from shorts like Grandma Is Back!, where the familiar home becomes unsettling, to stories of tentative school crushes.",
-        "ja": "繁体字中国語のオリジナル漫画が揃う飯糰漫畫。家の日常に怖さが潜む『奶奶回來了！』のような短編も、学校で芽生える初々しい片思いも読めます。",
-        "ko": "번체 중국어 창작 만화가 강점입니다. 익숙한 집 안에 공포가 숨어드는 《할머니가 돌아왔다!》 같은 단편부터 교실에서 싹트는 풋풋한 짝사랑까지 만날 수 있습니다."
+        "zh-Hans": "饭团漫画是繁体中文原创漫画平台，刊载校园恋爱、悬疑恐怖等题材的连载与短篇。",
+        "zh-Hant": "飯糰漫畫是繁體中文原創漫畫平台，刊載校園戀愛、懸疑恐怖等題材的連載與短篇。",
+        "en": "Fàntuán is a platform for original Traditional Chinese comics, with serials and short works in genres including school romance and horror.",
+        "ja": "飯糰漫畫は繁体字中国語のオリジナル漫画プラットフォームで、学園恋愛やサスペンス、ホラーの連載と短編を掲載する。",
+        "ko": "판퇀 만화는 번체 중국어 창작 만화 플랫폼으로, 학원 로맨스와 미스터리, 공포 등의 연재작과 단편을 게재한다."
       }
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "饭团漫画以繁体中文原创故事见长，既有《奶奶回来了！》那样把恐怖藏进家里日常的短篇，也有校园里的青涩暗恋故事。",
-    "zh-Hant": "飯糰漫畫以繁體中文原創故事見長，既有《奶奶回來了！》那樣把恐怖藏進家裡日常的短篇，也有校園裡的青澀暗戀故事。",
-    "en": "Fàntuán specializes in original Traditional Chinese comics, from shorts like Grandma Is Back!, where the familiar home becomes unsettling, to stories of tentative school crushes.",
-    "ja": "繁体字中国語のオリジナル漫画が揃う飯糰漫畫。家の日常に怖さが潜む『奶奶回來了！』のような短編も、学校で芽生える初々しい片思いも読めます。",
-    "ko": "번체 중국어 창작 만화가 강점입니다. 익숙한 집 안에 공포가 숨어드는 《할머니가 돌아왔다!》 같은 단편부터 교실에서 싹트는 풋풋한 짝사랑까지 만날 수 있습니다."
+    "zh-Hans": "饭团漫画是繁体中文原创漫画平台，刊载校园恋爱、悬疑恐怖等题材的连载与短篇。",
+    "zh-Hant": "飯糰漫畫是繁體中文原創漫畫平台，刊載校園戀愛、懸疑恐怖等題材的連載與短篇。",
+    "en": "Fàntuán is a platform for original Traditional Chinese comics, with serials and short works in genres including school romance and horror.",
+    "ja": "飯糰漫畫は繁体字中国語のオリジナル漫画プラットフォームで、学園恋愛やサスペンス、ホラーの連載と短編を掲載する。",
+    "ko": "판퇀 만화는 번체 중국어 창작 만화 플랫폼으로, 학원 로맨스와 미스터리, 공포 등의 연재작과 단편을 게재한다."
   }
 }

@@ -64,7 +64,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "想翻找早期的日漫單行本與短篇，或接著追新近譯成中文的韓漫，都可以來 90 漫畫網。既有成冊的舊作，也有近期逐話更新的新連載。",
+    description: "90 漫畫網是中文漫畫網站，收錄日本漫畫的單行本和獨立短篇，以及韓國漫畫的中文連載譯本。",
     content_rating: "nsfw",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

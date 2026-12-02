@@ -45,7 +45,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "想在一个中文书库里追国漫玄幻、日漫少年长篇和韩漫网漫，可以逛如漫画同名站。日榜、周榜和月榜也适合用来找新坑或翻回人气老作。",
+    description: "如漫画同名站为中文漫画网站，收录国产网络连载、日本少年漫画及韩国网络漫画的中文译本。",
     content_rating: "safe",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

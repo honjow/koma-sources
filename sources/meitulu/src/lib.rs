@@ -22,7 +22,7 @@ const LANGUAGE: &str = "zh-Hans";
 const METADATA: &[u8] = include_bytes!("../metadata.json");
 const SOURCE_INFO: koma_source_sdk::source::SourceInfo = info(
     "com.meitulu.koma", "美图录",
-    "汇集台湾 Beautyleg 外景、内地摄影机构编号套图与日韩写真，许多相册标注了尺寸和张数，含成人内容。",
+    "美图录是中文写真图库，收录中国内地、港台及日韩的摄影机构和模特写真，包含成人内容。",
 );
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {
     filters: false,

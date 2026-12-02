@@ -44,7 +44,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "漫画人的港台书架上有港式武侠、格斗长篇，也能翻到早年的完结作品。部分书目同时保留连载、单行本或番外。",
+    description: "漫画人是中文漫画网站，设有港台漫画栏目，收录香港武侠、格斗漫画及部分作品的单行本与番外。",
     content_rating: "unknown",
 };
 

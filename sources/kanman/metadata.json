@@ -14,11 +14,31 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "看漫画适合找可以一口气追很久的国漫，尤其是网文改编的玄幻修炼长篇，也有不少古风与都市恋爱。部分章节需要付费。",
-        "zh-Hant": "看漫畫適合找能一口氣追很久的中國漫畫，尤其是網文改編的玄幻修煉長篇，也有不少古風與都會戀愛。部分章節須付費。",
-        "en": "Kanman is a good place for a long Chinese series, especially cultivation fantasy adapted from web novels. It also has plenty of period and modern romance, and some chapters require payment.",
-        "ja": "看漫画は、じっくり追える中国漫画の長編が充実。ウェブ小説原作の修仙ファンタジーが目立ち、中華時代ものや現代恋愛も揃っています。一部の話は有料です。",
-        "ko": "칸만은 오래 정주행할 중국 장편을 찾기 좋은 곳입니다. 웹소설 원작의 수련 판타지가 두드러지고 시대극과 현대 로맨스도 풍부합니다. 일부 회차는 유료입니다."
+        "zh-Hans": "看漫画是以中国大陆网络漫画为主的中文平台，收录网络小说改编的玄幻长篇，以及古风和都市恋爱作品。",
+        "zh-Hant": "看漫畫是以中國大陸網路漫畫為主的中文平台，收錄網路小說改編的玄幻長篇，以及古風和都會戀愛作品。",
+        "en": "Kanman is a Chinese-language platform focused on mainland Chinese webcomics. Its catalogue includes long-form fantasy adapted from web novels and historical and contemporary romance.",
+        "ja": "看漫畫は中国大陸のウェブ漫画を中心とする中国語のサイトで、ウェブ小説を原作とする長編ファンタジーや、中華風の時代もの、現代の恋愛漫画を扱う。",
+        "ko": "칸만은 중국 본토 웹만화를 중심으로 하는 중국어 플랫폼으로, 웹소설 원작 장편 판타지와 시대물 및 현대 로맨스를 수록한다."
+      }
+    }
+  },
+  "localizedDescriptions": {
+    "zh-Hans": "看漫画是以中国大陆网络漫画为主的中文平台，收录网络小说改编的玄幻长篇，以及古风和都市恋爱作品。",
+    "zh-Hant": "看漫畫是以中國大陸網路漫畫為主的中文平台，收錄網路小說改編的玄幻長篇，以及古風和都會戀愛作品。",
+    "en": "Kanman is a Chinese-language platform focused on mainland Chinese webcomics. Its catalogue includes long-form fantasy adapted from web novels and historical and contemporary romance.",
+    "ja": "看漫畫は中国大陸のウェブ漫画を中心とする中国語のサイトで、ウェブ小説を原作とする長編ファンタジーや、中華風の時代もの、現代の恋愛漫画を扱う。",
+    "ko": "칸만은 중국 본토 웹만화를 중심으로 하는 중국어 플랫폼으로, 웹소설 원작 장편 판타지와 시대물 및 현대 로맨스를 수록한다."
+  },
+  "presentation": {
+    "version": 1,
+    "defaultLocale": "zh-Hant",
+    "texts": {
+      "description": {
+        "zh-Hans": "看漫画是以中国大陆网络漫画为主的中文平台，收录网络小说改编的玄幻长篇，以及古风和都市恋爱作品。",
+        "zh-Hant": "看漫畫是以中國大陸網路漫畫為主的中文平台，收錄網路小說改編的玄幻長篇，以及古風和都會戀愛作品。",
+        "en": "Kanman is a Chinese-language platform focused on mainland Chinese webcomics. Its catalogue includes long-form fantasy adapted from web novels and historical and contemporary romance.",
+        "ja": "看漫畫は中国大陸のウェブ漫画を中心とする中国語のサイトで、ウェブ小説を原作とする長編ファンタジーや、中華風の時代もの、現代の恋愛漫画を扱う。",
+        "ko": "칸만은 중국 본토 웹만화를 중심으로 하는 중국어 플랫폼으로, 웹소설 원작 장편 판타지와 시대물 및 현대 로맨스를 수록한다."
       }
     }
   }

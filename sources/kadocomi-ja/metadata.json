@@ -90,11 +90,11 @@
         "ko": "콘텐츠를 불러오지 못했습니다."
       },
       "source.description": {
-        "zh-Hans": "从角川旗下多家漫画杂志和厂牌找新作，能读到高达机甲外传、轻小说改编的异世界冒险，也有角川漫画站原创连载。",
-        "zh-Hant": "從角川旗下多家漫畫雜誌和廠牌找新作，能讀到鋼彈機甲外傳、輕小說改編的異世界冒險，也有角川漫畫站原創連載。",
-        "en": "Kadocomi brings together KADOKAWA’s manga magazines and imprints, with Gundam spin-offs, isekai adventures adapted from light novels and original Kadocomi serials.",
-        "ja": "KADOKAWAの漫画誌やレーベルを横断して新作に出会えます。ガンダムの外伝、ライトノベル原作の異世界冒険、カドコミオリジナル連載がそろいます。",
-        "ko": "카도코미는 카도카와 산하 여러 만화 잡지와 레이블을 한곳에 모았습니다. 건담 외전, 라이트노벨을 원작으로 한 이세계 모험, 카도코미 오리지널 연재를 만날 수 있습니다."
+        "zh-Hans": "KadoComi 是角川旗下的官方日语漫画平台，刊载旗下漫画杂志、出版品牌及平台原创连载。",
+        "zh-Hant": "KadoComi 是角川旗下的官方日語漫畫平台，刊載旗下漫畫雜誌、出版品牌及平台原創連載。",
+        "en": "KadoComi is KADOKAWA’s official Japanese-language manga platform, publishing series from its manga magazines and imprints as well as original KadoComi serials.",
+        "ja": "カドコミはKADOKAWAの公式ウェブ漫画サイトで、同社の漫画誌やレーベルの連載に加え、カドコミオリジナル作品を掲載する。",
+        "ko": "카도코미는 카도카와의 공식 일본어 만화 플랫폼으로, 자사 만화 잡지와 출판 레이블의 연재물 및 카도코미 오리지널 작품을 게재한다."
       },
       "filter.sort": {
         "zh-Hans": "搜索排序",
@@ -133,5 +133,25 @@
       }
     }
   },
-  "version": "0.1.1"
+  "version": "0.1.2",
+  "localizedDescriptions": {
+    "zh-Hans": "KadoComi 是角川旗下的官方日语漫画平台，刊载旗下漫画杂志、出版品牌及平台原创连载。",
+    "zh-Hant": "KadoComi 是角川旗下的官方日語漫畫平台，刊載旗下漫畫雜誌、出版品牌及平台原創連載。",
+    "en": "KadoComi is KADOKAWA’s official Japanese-language manga platform, publishing series from its manga magazines and imprints as well as original KadoComi serials.",
+    "ja": "カドコミはKADOKAWAの公式ウェブ漫画サイトで、同社の漫画誌やレーベルの連載に加え、カドコミオリジナル作品を掲載する。",
+    "ko": "카도코미는 카도카와의 공식 일본어 만화 플랫폼으로, 자사 만화 잡지와 출판 레이블의 연재물 및 카도코미 오리지널 작품을 게재한다."
+  },
+  "presentation": {
+    "version": 1,
+    "defaultLocale": "ja",
+    "texts": {
+      "description": {
+        "zh-Hans": "KadoComi 是角川旗下的官方日语漫画平台，刊载旗下漫画杂志、出版品牌及平台原创连载。",
+        "zh-Hant": "KadoComi 是角川旗下的官方日語漫畫平台，刊載旗下漫畫雜誌、出版品牌及平台原創連載。",
+        "en": "KadoComi is KADOKAWA’s official Japanese-language manga platform, publishing series from its manga magazines and imprints as well as original KadoComi serials.",
+        "ja": "カドコミはKADOKAWAの公式ウェブ漫画サイトで、同社の漫画誌やレーベルの連載に加え、カドコミオリジナル作品を掲載する。",
+        "ko": "카도코미는 카도카와의 공식 일본어 만화 플랫폼으로, 자사 만화 잡지와 출판 레이블의 연재물 및 카도코미 오리지널 작품을 게재한다."
+      }
+    }
+  }
 }

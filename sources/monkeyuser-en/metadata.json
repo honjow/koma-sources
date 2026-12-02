@@ -2,7 +2,7 @@
   "id": "com.monkeyuser.en.koma",
   "sourceId": "com.monkeyuser.en.koma",
   "name": "MonkeyUser",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "language": "en",
   "homepage": "https://www.monkeyuser.com",
   "author": "Koma source contributors",
@@ -266,11 +266,11 @@
         "ko": "만화"
       },
       "source.description": {
-        "zh-Hans": "写代码的人才懂的冷幽默，把备份失手、产品需求和人工智能的胡话画成几格，让每次技术事故都多一个笑点。",
-        "zh-Hant": "寫程式的人才懂的冷幽默，把備份失手、產品需求和人工智慧的胡話畫成幾格，讓每次技術事故都多一個笑點。",
-        "en": "Deadpan developer humor in a few panels, where botched backups, product requests and AI nonsense turn everyday technical mishaps into punch lines.",
-        "ja": "バックアップの失敗、仕様の注文、AIの珍回答を数コマで描く、プログラマーなら身に覚えのある乾いたユーモアです。",
-        "ko": "백업 실수, 제품 요구 사항, 인공지능의 엉뚱한 답을 몇 컷에 담습니다. 개발자라면 익숙할 기술 사고가 무심한 농담으로 바뀝니다."
+        "zh-Hans": "MonkeyUser 是以软件开发为主题的英文网络短篇漫画，题材包括编程、技术团队协作和科技行业。",
+        "zh-Hant": "MonkeyUser 是以軟體開發為主題的英文網路短篇漫畫，題材包括程式設計、技術團隊協作與科技產業。",
+        "en": "MonkeyUser is an English-language webcomic that satirizes programming, software teams, and the technology industry in short strips.",
+        "ja": "MonkeyUserは、プログラミングや開発チーム、テクノロジー業界を風刺する英語の短編ウェブ漫画である。",
+        "ko": "MonkeyUser는 프로그래밍과 개발팀의 협업, 기술 업계를 풍자하는 영어 단편 웹만화다."
       }
     },
     "version": 1
@@ -287,11 +287,11 @@
         "ko": "MonkeyUser"
       },
       "description": {
-        "zh-Hans": "写代码的人才懂的冷幽默，把备份失手、产品需求和人工智能的胡话画成几格，让每次技术事故都多一个笑点。",
-        "zh-Hant": "寫程式的人才懂的冷幽默，把備份失手、產品需求和人工智慧的胡話畫成幾格，讓每次技術事故都多一個笑點。",
-        "en": "Deadpan developer humor in a few panels, where botched backups, product requests and AI nonsense turn everyday technical mishaps into punch lines.",
-        "ja": "バックアップの失敗、仕様の注文、AIの珍回答を数コマで描く、プログラマーなら身に覚えのある乾いたユーモアです。",
-        "ko": "백업 실수, 제품 요구 사항, 인공지능의 엉뚱한 답을 몇 컷에 담습니다. 개발자라면 익숙할 기술 사고가 무심한 농담으로 바뀝니다."
+        "zh-Hans": "MonkeyUser 是以软件开发为主题的英文网络短篇漫画，题材包括编程、技术团队协作和科技行业。",
+        "zh-Hant": "MonkeyUser 是以軟體開發為主題的英文網路短篇漫畫，題材包括程式設計、技術團隊協作與科技產業。",
+        "en": "MonkeyUser is an English-language webcomic that satirizes programming, software teams, and the technology industry in short strips.",
+        "ja": "MonkeyUserは、プログラミングや開発チーム、テクノロジー業界を風刺する英語の短編ウェブ漫画である。",
+        "ko": "MonkeyUser는 프로그래밍과 개발팀의 협업, 기술 업계를 풍자하는 영어 단편 웹만화다."
       }
     }
   },
@@ -323,10 +323,10 @@
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "写代码的人才懂的冷幽默，把备份失手、产品需求和人工智能的胡话画成几格，让每次技术事故都多一个笑点。",
-    "zh-Hant": "寫程式的人才懂的冷幽默，把備份失手、產品需求和人工智慧的胡話畫成幾格，讓每次技術事故都多一個笑點。",
-    "en": "Deadpan developer humor in a few panels, where botched backups, product requests and AI nonsense turn everyday technical mishaps into punch lines.",
-    "ja": "バックアップの失敗、仕様の注文、AIの珍回答を数コマで描く、プログラマーなら身に覚えのある乾いたユーモアです。",
-    "ko": "백업 실수, 제품 요구 사항, 인공지능의 엉뚱한 답을 몇 컷에 담습니다. 개발자라면 익숙할 기술 사고가 무심한 농담으로 바뀝니다."
+    "zh-Hans": "MonkeyUser 是以软件开发为主题的英文网络短篇漫画，题材包括编程、技术团队协作和科技行业。",
+    "zh-Hant": "MonkeyUser 是以軟體開發為主題的英文網路短篇漫畫，題材包括程式設計、技術團隊協作與科技產業。",
+    "en": "MonkeyUser is an English-language webcomic that satirizes programming, software teams, and the technology industry in short strips.",
+    "ja": "MonkeyUserは、プログラミングや開発チーム、テクノロジー業界を風刺する英語の短編ウェブ漫画である。",
+    "ko": "MonkeyUser는 프로그래밍과 개발팀의 협업, 기술 업계를 풍자하는 영어 단편 웹만화다."
   }
 }

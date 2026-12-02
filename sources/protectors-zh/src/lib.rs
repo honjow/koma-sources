@@ -9,7 +9,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "《那些需要守护的》官方四格小剧场。到具现灵的课堂听一课，再跟着伽利略部长过一天，看看这群伙伴离开防线后的日常。",
+    description: "《那些需要守护的》官方四格漫画栏目，刊于游戏的 TapTap 社区，以具现灵等角色的日常为题材。",
     content_rating: "unknown",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

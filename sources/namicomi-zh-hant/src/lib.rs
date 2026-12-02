@@ -14,7 +14,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh-Hant",
     author: "Koma",
-    description: "在 NamiComi 讀繁體中文漫畫，可以發現作者自己發表的原創故事。有些作者會為同一部作品發表多種語言版本，習慣讀繁體的讀者也能跟上。",
+    description: "獨立漫畫自出版平台 NamiComi 的繁體中文書目，收錄創作者發表的作品，部分作品另有其他語言版本。",
     content_rating: "safe",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

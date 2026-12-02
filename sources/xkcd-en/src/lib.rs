@@ -29,7 +29,7 @@ const ARCHIVE: &str = "https://xkcd.com/archive/";
 const COVER: &str = "https://xkcd.com/s/0b7742.png";
 const CHAPTERS_PER_RESPONSE: usize = 1000;
 const ARCHIVE_SELECTION_SIZE: usize = 2048;
-const DESCRIPTION: &str = "Randall Munroe's stick figures find dry humor in math, science and programmer obsessions, often with an extra joke in the original site's hover text.";
+const DESCRIPTION: &str = "xkcd is Randall Munroe's English-language webcomic about mathematics, science, computing and daily life, with stick figures and hover captions.";
 const SOURCE_INFO: SourceInfo = SourceInfo {
     id: "com.xkcd.en.koma",
     name: "xkcd",

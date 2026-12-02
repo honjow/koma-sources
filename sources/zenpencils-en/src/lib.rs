@@ -8,7 +8,7 @@ const CLIENT: &str = "Koma-Source-zenpencils-en/0.1.0";
 const HAS_SETTINGS: bool = true;
 const HAS_FILTERS: bool = true;
 const ORDER_KEY: &str = "chapterOrder_zp";
-const DESCRIPTION: &str = "An Australian cartoonist turns lines from writers and scientists into short visual stories, giving courage, curiosity and creative anxiety faces of their own.";
+const DESCRIPTION: &str = "Zen Pencils is an English-language webcomic by Australian cartoonist Gavin Aung Than, who adapts quotations from writers, scientists and others.";
 const METADATA: &[u8] = include_bytes!("../metadata.json");
 const SOURCE_INFO: SourceInfo = SourceInfo {
     id: ID,

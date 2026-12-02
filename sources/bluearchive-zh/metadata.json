@@ -1,22 +1,22 @@
 {
-  "version": "0.1.4",
+  "version": "0.1.5",
   "localizedDescriptions": {
-    "zh-Hans": "《蔚蓝档案》中国官网的中文四格漫画。任务之外，基沃托斯的学生们也有校园日常和小插曲，几格就能读完一话。",
-    "zh-Hant": "《蔚藍檔案》中國官網的中文四格漫畫。任務之外，奇普托斯的學生們也有校園日常和小插曲，幾格就能讀完一話。",
-    "en": "Official Chinese Blue Archive four-panel comics. Spend a few panels with the students of Kivotos between missions, as they get up to small school-day misadventures.",
-    "ja": "『ブルーアーカイブ』中国公式サイトの中国語4コマ。任務の合間に、キヴォトスの生徒たちの学園生活やちょっとした騒動を数コマで楽しめます。",
-    "ko": "《블루 아카이브》 중국 공식 사이트의 중국어 4컷 만화입니다. 임무 사이사이 키보토스 학생들의 학교생활과 작은 소동을 몇 컷으로 즐길 수 있습니다."
+    "zh-Hans": "游戏《蔚蓝档案》中国官网的简体中文四格漫画，以基沃托斯学生的校园生活为主题。",
+    "zh-Hant": "遊戲《蔚藍檔案》中國官網的簡體中文四格漫畫，以基沃托斯學生的校園生活為主題。",
+    "en": "The Chinese official site for Blue Archive publishes Simplified Chinese four-panel comics about the school lives of students in Kivotos.",
+    "ja": "ゲーム『ブルーアーカイブ』の中国公式サイトに掲載される簡体字中国語の四コマ漫画。キヴォトスの生徒たちの学校生活を描く。",
+    "ko": "게임 《블루 아카이브》 중국 공식 사이트에 게재되는 간체 중국어 4컷 만화로, 키보토스 학생들의 학교생활을 다룬다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hans",
     "texts": {
       "description": {
-        "zh-Hans": "《蔚蓝档案》中国官网的中文四格漫画。任务之外，基沃托斯的学生们也有校园日常和小插曲，几格就能读完一话。",
-        "zh-Hant": "《蔚藍檔案》中國官網的中文四格漫畫。任務之外，奇普托斯的學生們也有校園日常和小插曲，幾格就能讀完一話。",
-        "en": "Official Chinese Blue Archive four-panel comics. Spend a few panels with the students of Kivotos between missions, as they get up to small school-day misadventures.",
-        "ja": "『ブルーアーカイブ』中国公式サイトの中国語4コマ。任務の合間に、キヴォトスの生徒たちの学園生活やちょっとした騒動を数コマで楽しめます。",
-        "ko": "《블루 아카이브》 중국 공식 사이트의 중국어 4컷 만화입니다. 임무 사이사이 키보토스 학생들의 학교생활과 작은 소동을 몇 컷으로 즐길 수 있습니다."
+        "zh-Hans": "游戏《蔚蓝档案》中国官网的简体中文四格漫画，以基沃托斯学生的校园生活为主题。",
+        "zh-Hant": "遊戲《蔚藍檔案》中國官網的簡體中文四格漫畫，以基沃托斯學生的校園生活為主題。",
+        "en": "The Chinese official site for Blue Archive publishes Simplified Chinese four-panel comics about the school lives of students in Kivotos.",
+        "ja": "ゲーム『ブルーアーカイブ』の中国公式サイトに掲載される簡体字中国語の四コマ漫画。キヴォトスの生徒たちの学校生活を描く。",
+        "ko": "게임 《블루 아카이브》 중국 공식 사이트에 게재되는 간체 중국어 4컷 만화로, 키보토스 학생들의 학교생활을 다룬다."
       }
     }
   },
@@ -27,11 +27,11 @@
     "defaultLocale": "zh-Hans",
     "messages": {
       "source.description": {
-        "zh-Hans": "《蔚蓝档案》中国官网的中文四格漫画。任务之外，基沃托斯的学生们也有校园日常和小插曲，几格就能读完一话。",
-        "zh-Hant": "《蔚藍檔案》中國官網的中文四格漫畫。任務之外，奇普托斯的學生們也有校園日常和小插曲，幾格就能讀完一話。",
-        "en": "Official Chinese Blue Archive four-panel comics. Spend a few panels with the students of Kivotos between missions, as they get up to small school-day misadventures.",
-        "ja": "『ブルーアーカイブ』中国公式サイトの中国語4コマ。任務の合間に、キヴォトスの生徒たちの学園生活やちょっとした騒動を数コマで楽しめます。",
-        "ko": "《블루 아카이브》 중국 공식 사이트의 중국어 4컷 만화입니다. 임무 사이사이 키보토스 학생들의 학교생활과 작은 소동을 몇 컷으로 즐길 수 있습니다."
+        "zh-Hans": "游戏《蔚蓝档案》中国官网的简体中文四格漫画，以基沃托斯学生的校园生活为主题。",
+        "zh-Hant": "遊戲《蔚藍檔案》中國官網的簡體中文四格漫畫，以基沃托斯學生的校園生活為主題。",
+        "en": "The Chinese official site for Blue Archive publishes Simplified Chinese four-panel comics about the school lives of students in Kivotos.",
+        "ja": "ゲーム『ブルーアーカイブ』の中国公式サイトに掲載される簡体字中国語の四コマ漫画。キヴォトスの生徒たちの学校生活を描く。",
+        "ko": "게임 《블루 아카이브》 중국 공식 사이트에 게재되는 간체 중국어 4컷 만화로, 키보토스 학생들의 학교생활을 다룬다."
       }
     }
   }

@@ -1,21 +1,21 @@
 {
   "localizedDescriptions": {
-    "zh-Hans": "摄影师与角色扮演者留下社区合拍相册，从北美漫展里抓到的瞬间，到离开展馆后为角色专门设计的外景肖像。",
-    "zh-Hant": "攝影師與角色扮演者留下社群合拍相簿，從北美漫展裡抓到的瞬間，到離開展館後為角色專門設計的外景肖像。",
-    "en": "Photographers and cosplayers left a community archive of their collaborations, from candid moments at North American conventions to character portraits staged on location away from the show floor.",
-    "ja": "北米のイベントで切り取った一瞬から、会場の外でキャラクターに合わせて撮ったロケ写真まで。カメラマンとコスプレイヤーの共同制作が残るコミュニティです。",
-    "ko": "북미 컨벤션의 순간을 포착한 사진부터 행사장 밖에서 캐릭터에 맞춰 연출한 로케이션 인물 사진까지, 사진가와 코스플레이어가 함께 만든 앨범을 만날 수 있습니다."
+    "zh-Hans": "面向角色扮演者和摄影师的英语社区，其相册收录北美漫展活动摄影及成员合作拍摄的角色肖像。",
+    "zh-Hant": "面向角色扮演者和攝影師的英語社群，其相簿收錄北美漫展活動攝影及成員合作拍攝的角色肖像。",
+    "en": "Cospix is an English-language community for cosplayers and photographers. Its galleries document North American conventions and portrait shoots organized by members.",
+    "ja": "Cospixはコスプレイヤーと写真家のための英語圏のコミュニティで、北米のイベント写真や、会員が共同で撮影したコスプレポートレートを掲載する。",
+    "ko": "코스픽스는 코스플레이어와 사진가를 위한 영어권 커뮤니티로, 북미의 행사 사진과 회원들이 협업해 촬영한 캐릭터 인물 사진을 수록한다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "en",
     "texts": {
       "description": {
-        "zh-Hans": "摄影师与角色扮演者留下社区合拍相册，从北美漫展里抓到的瞬间，到离开展馆后为角色专门设计的外景肖像。",
-        "zh-Hant": "攝影師與角色扮演者留下社群合拍相簿，從北美漫展裡抓到的瞬間，到離開展館後為角色專門設計的外景肖像。",
-        "en": "Photographers and cosplayers left a community archive of their collaborations, from candid moments at North American conventions to character portraits staged on location away from the show floor.",
-        "ja": "北米のイベントで切り取った一瞬から、会場の外でキャラクターに合わせて撮ったロケ写真まで。カメラマンとコスプレイヤーの共同制作が残るコミュニティです。",
-        "ko": "북미 컨벤션의 순간을 포착한 사진부터 행사장 밖에서 캐릭터에 맞춰 연출한 로케이션 인물 사진까지, 사진가와 코스플레이어가 함께 만든 앨범을 만날 수 있습니다."
+        "zh-Hans": "面向角色扮演者和摄影师的英语社区，其相册收录北美漫展活动摄影及成员合作拍摄的角色肖像。",
+        "zh-Hant": "面向角色扮演者和攝影師的英語社群，其相簿收錄北美漫展活動攝影及成員合作拍攝的角色肖像。",
+        "en": "Cospix is an English-language community for cosplayers and photographers. Its galleries document North American conventions and portrait shoots organized by members.",
+        "ja": "Cospixはコスプレイヤーと写真家のための英語圏のコミュニティで、北米のイベント写真や、会員が共同で撮影したコスプレポートレートを掲載する。",
+        "ko": "코스픽스는 코스플레이어와 사진가를 위한 영어권 커뮤니티로, 북미의 행사 사진과 회원들이 협업해 촬영한 캐릭터 인물 사진을 수록한다."
       }
     }
   },
@@ -23,7 +23,7 @@
   "name": "Cospix",
   "language": "en",
   "homepage": "https://cospix.net/gallery",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "author": "Koma source contributors",
   "contentRating": "suggestive",
   "nsfw": false,
@@ -182,11 +182,11 @@
         "ko": "Cospix 코스프레 사진"
       },
       "source.description": {
-        "zh-Hans": "摄影师与角色扮演者留下社区合拍相册，从北美漫展里抓到的瞬间，到离开展馆后为角色专门设计的外景肖像。",
-        "zh-Hant": "攝影師與角色扮演者留下社群合拍相簿，從北美漫展裡抓到的瞬間，到離開展館後為角色專門設計的外景肖像。",
-        "en": "Photographers and cosplayers left a community archive of their collaborations, from candid moments at North American conventions to character portraits staged on location away from the show floor.",
-        "ja": "北米のイベントで切り取った一瞬から、会場の外でキャラクターに合わせて撮ったロケ写真まで。カメラマンとコスプレイヤーの共同制作が残るコミュニティです。",
-        "ko": "북미 컨벤션의 순간을 포착한 사진부터 행사장 밖에서 캐릭터에 맞춰 연출한 로케이션 인물 사진까지, 사진가와 코스플레이어가 함께 만든 앨범을 만날 수 있습니다."
+        "zh-Hans": "面向角色扮演者和摄影师的英语社区，其相册收录北美漫展活动摄影及成员合作拍摄的角色肖像。",
+        "zh-Hant": "面向角色扮演者和攝影師的英語社群，其相簿收錄北美漫展活動攝影及成員合作拍攝的角色肖像。",
+        "en": "Cospix is an English-language community for cosplayers and photographers. Its galleries document North American conventions and portrait shoots organized by members.",
+        "ja": "Cospixはコスプレイヤーと写真家のための英語圏のコミュニティで、北米のイベント写真や、会員が共同で撮影したコスプレポートレートを掲載する。",
+        "ko": "코스픽스는 코스플레이어와 사진가를 위한 영어권 커뮤니티로, 북미의 행사 사진과 회원들이 협업해 촬영한 캐릭터 인물 사진을 수록한다."
       },
       "source.author": {
         "zh-Hans": "Koma source contributors",

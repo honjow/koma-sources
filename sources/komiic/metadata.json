@@ -56,11 +56,11 @@
         "en": "Komiic"
       },
       "source.description": {
-        "zh-Hans": "繁中日漫同一部作品若有单话和单行本，会分开列出。除了追新话、补整卷，也能沿着读者推荐发现平时没留意的作品。",
-        "zh-Hant": "繁中日漫同一部作品若有單話和單行本，會分開列出。除了追新話、補整卷，也能沿著讀者推薦發現平時沒留意的作品。",
-        "en": "Komiic’s Traditional Chinese manga library separates individual chapters and collected volumes when both exist. Reader picks can lead you to series you might otherwise miss.",
-        "ja": "繁体字中国語のKomiicでは、単話と単行本がそろう作品は別々に並びます。新話を追ったり一巻ずつ読んだりしながら、読者のおすすめで新しい作品にも出会えます。",
-        "ko": "번체 중국어로 일본 만화를 읽을 수 있습니다. 낱화와 단행본이 모두 있으면 따로 표시되며, 독자 추천을 통해 놓쳤던 작품도 발견할 수 있습니다."
+        "zh-Hans": "Komiic 是以日本漫画繁体中文译本为主的网站，同一作品的连载分话和单行本分别编目。",
+        "zh-Hant": "Komiic 是以日本漫畫繁體中文譯本為主的網站，同一作品的連載分話和單行本分別編目。",
+        "en": "Komiic is a site focused on Traditional Chinese translations of Japanese manga. Serialized chapters and collected volumes of the same title are catalogued separately.",
+        "ja": "Komiicは日本漫画の繁体字中国語訳を中心とするサイトで、同一作品の連載各話と単行本を別々に掲載する。",
+        "ko": "Komiic은 일본 만화의 중국어 번체 번역판을 주로 수록하는 사이트로, 같은 작품의 연재 회차와 단행본을 따로 분류한다."
       },
       "authentication.usernameLabel": {
         "zh-Hant": "電子郵件",
@@ -199,24 +199,24 @@
       }
     }
   },
-  "version": "0.1.28",
+  "version": "0.1.29",
   "localizedDescriptions": {
-    "zh-Hans": "繁中日漫同一部作品若有单话和单行本，会分开列出。除了追新话、补整卷，也能沿着读者推荐发现平时没留意的作品。",
-    "zh-Hant": "繁中日漫同一部作品若有單話和單行本，會分開列出。除了追新話、補整卷，也能沿著讀者推薦發現平時沒留意的作品。",
-    "en": "Komiic’s Traditional Chinese manga library separates individual chapters and collected volumes when both exist. Reader picks can lead you to series you might otherwise miss.",
-    "ja": "繁体字中国語のKomiicでは、単話と単行本がそろう作品は別々に並びます。新話を追ったり一巻ずつ読んだりしながら、読者のおすすめで新しい作品にも出会えます。",
-    "ko": "번체 중국어로 일본 만화를 읽을 수 있습니다. 낱화와 단행본이 모두 있으면 따로 표시되며, 독자 추천을 통해 놓쳤던 작품도 발견할 수 있습니다."
+    "zh-Hans": "Komiic 是以日本漫画繁体中文译本为主的网站，同一作品的连载分话和单行本分别编目。",
+    "zh-Hant": "Komiic 是以日本漫畫繁體中文譯本為主的網站，同一作品的連載分話和單行本分別編目。",
+    "en": "Komiic is a site focused on Traditional Chinese translations of Japanese manga. Serialized chapters and collected volumes of the same title are catalogued separately.",
+    "ja": "Komiicは日本漫画の繁体字中国語訳を中心とするサイトで、同一作品の連載各話と単行本を別々に掲載する。",
+    "ko": "Komiic은 일본 만화의 중국어 번체 번역판을 주로 수록하는 사이트로, 같은 작품의 연재 회차와 단행본을 따로 분류한다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hant",
     "texts": {
       "description": {
-        "zh-Hans": "繁中日漫同一部作品若有单话和单行本，会分开列出。除了追新话、补整卷，也能沿着读者推荐发现平时没留意的作品。",
-        "zh-Hant": "繁中日漫同一部作品若有單話和單行本，會分開列出。除了追新話、補整卷，也能沿著讀者推薦發現平時沒留意的作品。",
-        "en": "Komiic’s Traditional Chinese manga library separates individual chapters and collected volumes when both exist. Reader picks can lead you to series you might otherwise miss.",
-        "ja": "繁体字中国語のKomiicでは、単話と単行本がそろう作品は別々に並びます。新話を追ったり一巻ずつ読んだりしながら、読者のおすすめで新しい作品にも出会えます。",
-        "ko": "번체 중국어로 일본 만화를 읽을 수 있습니다. 낱화와 단행본이 모두 있으면 따로 표시되며, 독자 추천을 통해 놓쳤던 작품도 발견할 수 있습니다."
+        "zh-Hans": "Komiic 是以日本漫画繁体中文译本为主的网站，同一作品的连载分话和单行本分别编目。",
+        "zh-Hant": "Komiic 是以日本漫畫繁體中文譯本為主的網站，同一作品的連載分話和單行本分別編目。",
+        "en": "Komiic is a site focused on Traditional Chinese translations of Japanese manga. Serialized chapters and collected volumes of the same title are catalogued separately.",
+        "ja": "Komiicは日本漫画の繁体字中国語訳を中心とするサイトで、同一作品の連載各話と単行本を別々に掲載する。",
+        "ko": "Komiic은 일본 만화의 중국어 번체 번역판을 주로 수록하는 사이트로, 같은 작품의 연재 회차와 단행본을 따로 분류한다."
       }
     }
   }

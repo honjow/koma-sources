@@ -4,7 +4,7 @@
   "homepage": "https://times.abema.tv/anime/cosplay",
   "language": "ja",
   "author": "Koma source contributors",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "minAppVersion": "1.5.5",
   "icon": "icon.png",
   "nsfw": false,
@@ -173,11 +173,11 @@
         "ko": "AnimeFreaks 코스프레"
       },
       "source.description": {
-        "zh-Hans": "从池袋万圣节到日本动画展，跟着动漫媒体的镜头看现场角色扮装，也能读到扮演者对假发、妆容和道具的讲究。",
-        "zh-Hant": "從池袋萬聖節到日本動畫展，跟著動漫媒體的鏡頭看現場角色扮裝，也能讀到扮演者對假髮、妝容和道具的講究。",
-        "en": "ABEMA’s AnimeFreaks goes from Ikebukuro Halloween to AnimeJapan with cosplay photo reports and interviews about the wigs, makeup, and props behind each look.",
-        "ja": "アニメフリークスのコスプレ取材。池ハロからAnimeJapanまで、会場写真とインタビューでウィッグやメイク、小道具の工夫を追います。",
-        "ko": "이케부쿠로 핼러윈부터 애니메재팬까지, ABEMA 애니메 프릭스가 코스프레 현장 사진과 인터뷰로 가발, 메이크업, 소품에 담긴 노하우를 전합니다."
+        "zh-Hans": "日本ABEMA TIMES旗下动画媒体的角色扮演栏目，刊载展会摄影报道及有关妆容、假发和道具制作的访谈。",
+        "zh-Hant": "日本ABEMA TIMES旗下動畫媒體的角色扮演專欄，刊載展會攝影報導及有關妝容、假髮與道具製作的訪談。",
+        "en": "The cosplay section of Japan’s Anime Freaks, part of ABEMA TIMES, publishes event photography and interviews on makeup, wigs, and prop making.",
+        "ja": "ABEMA TIMESのアニメメディア「アニメフリークス」のコスプレ欄。イベントの写真レポートや、メイク、ウィッグ、小道具の制作に関するインタビューを掲載する。",
+        "ko": "일본 ABEMA TIMES의 애니메이션 매체 애니메 프릭스가 운영하는 코스프레 코너로, 행사 사진과 분장, 가발, 소품 제작에 관한 인터뷰를 게재한다."
       },
       "listing.latest": {
         "zh-Hans": "最近更新",
@@ -199,6 +199,26 @@
         "en": "Recent photographs",
         "ja": "新着写真",
         "ko": "최신 사진"
+      }
+    }
+  },
+  "localizedDescriptions": {
+    "zh-Hans": "日本ABEMA TIMES旗下动画媒体的角色扮演栏目，刊载展会摄影报道及有关妆容、假发和道具制作的访谈。",
+    "zh-Hant": "日本ABEMA TIMES旗下動畫媒體的角色扮演專欄，刊載展會攝影報導及有關妝容、假髮與道具製作的訪談。",
+    "en": "The cosplay section of Japan’s Anime Freaks, part of ABEMA TIMES, publishes event photography and interviews on makeup, wigs, and prop making.",
+    "ja": "ABEMA TIMESのアニメメディア「アニメフリークス」のコスプレ欄。イベントの写真レポートや、メイク、ウィッグ、小道具の制作に関するインタビューを掲載する。",
+    "ko": "일본 ABEMA TIMES의 애니메이션 매체 애니메 프릭스가 운영하는 코스프레 코너로, 행사 사진과 분장, 가발, 소품 제작에 관한 인터뷰를 게재한다."
+  },
+  "presentation": {
+    "version": 1,
+    "defaultLocale": "en",
+    "texts": {
+      "description": {
+        "zh-Hans": "日本ABEMA TIMES旗下动画媒体的角色扮演栏目，刊载展会摄影报道及有关妆容、假发和道具制作的访谈。",
+        "zh-Hant": "日本ABEMA TIMES旗下動畫媒體的角色扮演專欄，刊載展會攝影報導及有關妝容、假髮與道具製作的訪談。",
+        "en": "The cosplay section of Japan’s Anime Freaks, part of ABEMA TIMES, publishes event photography and interviews on makeup, wigs, and prop making.",
+        "ja": "ABEMA TIMESのアニメメディア「アニメフリークス」のコスプレ欄。イベントの写真レポートや、メイク、ウィッグ、小道具の制作に関するインタビューを掲載する。",
+        "ko": "일본 ABEMA TIMES의 애니메이션 매체 애니메 프릭스가 운영하는 코스프레 코너로, 행사 사진과 분장, 가발, 소품 제작에 관한 인터뷰를 게재한다."
       }
     }
   }

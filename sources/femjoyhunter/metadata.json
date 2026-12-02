@@ -198,11 +198,11 @@
         "ko": "응답이 너무 커서 전체를 불러올 수 없습니다."
       },
       "source.description": {
-        "zh-Hans": "按模特翻看 Femjoy 成人艺术人像，柔和的自然光映着窗边陈设与户外景色，照片像一组安静的日常片段。",
-        "zh-Hant": "按模特翻看 Femjoy 成人藝術人像，柔和的自然光映著窗邊陳設與戶外景色，照片像一組安靜的日常片段。",
-        "en": "Femjoy Hunter collects adult art portraits by model. Soft natural light, window-side settings and outdoor scenes give the sets a quiet, candid feel.",
-        "ja": "モデル別に楽しむFemjoyの成人向けアート写真。窓辺や屋外の柔らかな自然光が、日常のひとこまのような雰囲気を生みます。",
-        "ko": "모델별로 만나는 Femjoy의 성인 예술 사진. 창가와 야외의 부드러운 자연광이 일상의 한 장면처럼 차분한 분위기를 냅니다."
+        "zh-Hans": "成人艺术人像图库，收录摄影厂牌 Femjoy 的模特写真，以自然光肖像和户外取景为主。",
+        "zh-Hant": "成人藝術人像圖庫，收錄攝影品牌 Femjoy 的模特兒寫真，以自然光肖像和戶外取景為主。",
+        "en": "Femjoy Hunter archives adult model photography from Femjoy, including natural-light portraits and outdoor sets.",
+        "ja": "Femjoy Hunter は写真レーベル Femjoy の成人向けモデル写真を収録するアーカイブで、自然光を用いたポートレートや屋外撮影を扱う。",
+        "ko": "펨조이 헌터는 사진 브랜드 펨조이의 성인 모델 화보를 모은 아카이브로, 자연광 인물 사진과 야외 촬영물을 수록한다."
       }
     }
   },
@@ -233,13 +233,20 @@
         "ko": "Femjoy Hunter"
       },
       "description": {
-        "zh-Hans": "按模特翻看 Femjoy 成人艺术人像，柔和的自然光映着窗边陈设与户外景色，照片像一组安静的日常片段。",
-        "zh-Hant": "按模特翻看 Femjoy 成人藝術人像，柔和的自然光映著窗邊陳設與戶外景色，照片像一組安靜的日常片段。",
-        "en": "Femjoy Hunter collects adult art portraits by model. Soft natural light, window-side settings and outdoor scenes give the sets a quiet, candid feel.",
-        "ja": "モデル別に楽しむFemjoyの成人向けアート写真。窓辺や屋外の柔らかな自然光が、日常のひとこまのような雰囲気を生みます。",
-        "ko": "모델별로 만나는 Femjoy의 성인 예술 사진. 창가와 야외의 부드러운 자연광이 일상의 한 장면처럼 차분한 분위기를 냅니다."
+        "zh-Hans": "成人艺术人像图库，收录摄影厂牌 Femjoy 的模特写真，以自然光肖像和户外取景为主。",
+        "zh-Hant": "成人藝術人像圖庫，收錄攝影品牌 Femjoy 的模特兒寫真，以自然光肖像和戶外取景為主。",
+        "en": "Femjoy Hunter archives adult model photography from Femjoy, including natural-light portraits and outdoor sets.",
+        "ja": "Femjoy Hunter は写真レーベル Femjoy の成人向けモデル写真を収録するアーカイブで、自然光を用いたポートレートや屋外撮影を扱う。",
+        "ko": "펨조이 헌터는 사진 브랜드 펨조이의 성인 모델 화보를 모은 아카이브로, 자연광 인물 사진과 야외 촬영물을 수록한다."
       }
     }
   },
-  "version": "0.1.1"
+  "version": "0.1.2",
+  "localizedDescriptions": {
+    "zh-Hans": "成人艺术人像图库，收录摄影厂牌 Femjoy 的模特写真，以自然光肖像和户外取景为主。",
+    "zh-Hant": "成人藝術人像圖庫，收錄攝影品牌 Femjoy 的模特兒寫真，以自然光肖像和戶外取景為主。",
+    "en": "Femjoy Hunter archives adult model photography from Femjoy, including natural-light portraits and outdoor sets.",
+    "ja": "Femjoy Hunter は写真レーベル Femjoy の成人向けモデル写真を収録するアーカイブで、自然光を用いたポートレートや屋外撮影を扱う。",
+    "ko": "펨조이 헌터는 사진 브랜드 펨조이의 성인 모델 화보를 모은 아카이브로, 자연광 인물 사진과 야외 촬영물을 수록한다."
+  }
 }

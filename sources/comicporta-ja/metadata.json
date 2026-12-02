@@ -1,21 +1,21 @@
 {
   "localizedDescriptions": {
-    "zh-Hans": "日本东出版社的漫画站，让巨蛾成为家里的伙伴，让妖怪和人类做邻居。奇幻从这些有点怪又温暖的日常里长出来。",
-    "zh-Hant": "日本東出版社的漫畫站，讓巨蛾成為家裡的夥伴，讓妖怪和人類做鄰居。奇幻從這些有點怪又溫暖的日常裡長出來。",
-    "en": "East Press’s COMIC Porta finds whimsy in everyday life, with giant moths as household companions and human neighbors sharing a town with yokai.",
-    "ja": "イースト・プレスのCOMICポルタ。大きな蛾と暮らしたり、妖怪と人間がご近所づきあいをしたり。不思議がすぐそばにある日常を描く漫画が並びます。",
-    "ko": "이스트 프레스의 COMIC 포르타에서는 커다란 나방과 한집에 살고 요괴가 이웃이 됩니다. 평범한 하루에 스며든 신비를 그리는 만화를 만날 수 있습니다."
+    "zh-Hans": "日本东出版社旗下的日语网络漫画杂志，刊载日常与奇幻题材连载，并出版部分作品的单行本。",
+    "zh-Hant": "日本東出版社旗下的日語網路漫畫雜誌，刊載日常與奇幻題材連載，並出版部分作品的單行本。",
+    "en": "COMIC Porta is a Japanese web manga magazine from East Press. It publishes slice-of-life and fantasy serials, some of which appear in collected volumes.",
+    "ja": "COMICポルタはイースト・プレスのウェブ漫画誌で、日常ものやファンタジーを連載し、一部の作品を単行本として刊行する。",
+    "ko": "코믹 포르타는 일본 이스트 프레스의 웹 만화 잡지로, 일상물과 판타지 만화를 연재하며 일부 작품은 단행본으로도 출간된다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "en",
     "texts": {
       "description": {
-        "zh-Hans": "日本东出版社的漫画站，让巨蛾成为家里的伙伴，让妖怪和人类做邻居。奇幻从这些有点怪又温暖的日常里长出来。",
-        "zh-Hant": "日本東出版社的漫畫站，讓巨蛾成為家裡的夥伴，讓妖怪和人類做鄰居。奇幻從這些有點怪又溫暖的日常裡長出來。",
-        "en": "East Press’s COMIC Porta finds whimsy in everyday life, with giant moths as household companions and human neighbors sharing a town with yokai.",
-        "ja": "イースト・プレスのCOMICポルタ。大きな蛾と暮らしたり、妖怪と人間がご近所づきあいをしたり。不思議がすぐそばにある日常を描く漫画が並びます。",
-        "ko": "이스트 프레스의 COMIC 포르타에서는 커다란 나방과 한집에 살고 요괴가 이웃이 됩니다. 평범한 하루에 스며든 신비를 그리는 만화를 만날 수 있습니다."
+        "zh-Hans": "日本东出版社旗下的日语网络漫画杂志，刊载日常与奇幻题材连载，并出版部分作品的单行本。",
+        "zh-Hant": "日本東出版社旗下的日語網路漫畫雜誌，刊載日常與奇幻題材連載，並出版部分作品的單行本。",
+        "en": "COMIC Porta is a Japanese web manga magazine from East Press. It publishes slice-of-life and fantasy serials, some of which appear in collected volumes.",
+        "ja": "COMICポルタはイースト・プレスのウェブ漫画誌で、日常ものやファンタジーを連載し、一部の作品を単行本として刊行する。",
+        "ko": "코믹 포르타는 일본 이스트 프레스의 웹 만화 잡지로, 일상물과 판타지 만화를 연재하며 일부 작품은 단행본으로도 출간된다."
       }
     }
   },
@@ -24,7 +24,7 @@
   "homepage": "https://comic-porta.com/",
   "language": "ja",
   "author": "Koma source contributors",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "minAppVersion": "1.5.5",
   "icon": "icon.png",
   "nsfw": false,
@@ -192,11 +192,11 @@
         "ko": "COMIC 포르타"
       },
       "source.description": {
-        "zh-Hans": "日本东出版社的漫画站，让巨蛾成为家里的伙伴，让妖怪和人类做邻居。奇幻从这些有点怪又温暖的日常里长出来。",
-        "zh-Hant": "日本東出版社的漫畫站，讓巨蛾成為家裡的夥伴，讓妖怪和人類做鄰居。奇幻從這些有點怪又溫暖的日常裡長出來。",
-        "en": "East Press’s COMIC Porta finds whimsy in everyday life, with giant moths as household companions and human neighbors sharing a town with yokai.",
-        "ja": "イースト・プレスのCOMICポルタ。大きな蛾と暮らしたり、妖怪と人間がご近所づきあいをしたり。不思議がすぐそばにある日常を描く漫画が並びます。",
-        "ko": "이스트 프레스의 COMIC 포르타에서는 커다란 나방과 한집에 살고 요괴가 이웃이 됩니다. 평범한 하루에 스며든 신비를 그리는 만화를 만날 수 있습니다."
+        "zh-Hans": "日本东出版社旗下的日语网络漫画杂志，刊载日常与奇幻题材连载，并出版部分作品的单行本。",
+        "zh-Hant": "日本東出版社旗下的日語網路漫畫雜誌，刊載日常與奇幻題材連載，並出版部分作品的單行本。",
+        "en": "COMIC Porta is a Japanese web manga magazine from East Press. It publishes slice-of-life and fantasy serials, some of which appear in collected volumes.",
+        "ja": "COMICポルタはイースト・プレスのウェブ漫画誌で、日常ものやファンタジーを連載し、一部の作品を単行本として刊行する。",
+        "ko": "코믹 포르타는 일본 이스트 프레스의 웹 만화 잡지로, 일상물과 판타지 만화를 연재하며 일부 작품은 단행본으로도 출간된다."
       },
       "listing.latest": {
         "zh-Hans": "最近更新",

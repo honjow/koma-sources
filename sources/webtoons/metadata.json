@@ -12,32 +12,32 @@
     "defaultLocale": "en",
     "messages": {
       "source.description": {
-        "zh-Hans": "英文竖屏条漫的聚集地，既有《全知读者视角》这样的平台签约连载，也有独立作者在 CANVAS 自己发表的故事。",
-        "zh-Hant": "英文直式條漫的聚集地，既有《全知讀者視角》這樣的平台簽約連載，也有獨立作者在 CANVAS 自己發表的故事。",
-        "en": "English-language comics made for vertical scrolling, from WEBTOON Originals like Omniscient Reader to stories indie creators publish themselves on CANVAS.",
-        "ja": "英語の縦読み漫画が集まるWEBTOON。『全知的な読者の視点から』のようなORIGINALSに加え、CANVASで独立作家が発表する作品も楽しめます。",
-        "ko": "영어 세로 스크롤 만화가 모이는 곳입니다. 《전지적 독자 시점》 같은 오리지널 연재작과 독립 작가가 캔버스에 직접 올리는 작품을 함께 만날 수 있습니다."
+        "zh-Hans": "WEBTOON 的英语网络漫画分区，刊载平台签约连载和翻译作品，并收录 CANVAS 的作者投稿。",
+        "zh-Hant": "WEBTOON 的英語網路漫畫分區，刊載平台簽約連載和翻譯作品，並收錄 CANVAS 的創作者投稿。",
+        "en": "WEBTOON's English edition carries contracted and translated webcomic series, alongside creator-published works on CANVAS.",
+        "ja": "WEBTOONの英語版。契約作家の連載や翻訳作品に加え、CANVASで作家が自主公開する作品を掲載する。",
+        "ko": "WEBTOON의 영어판으로, 계약 연재작과 번역 웹툰을 싣고 CANVAS에 창작자가 직접 공개한 작품도 수록한다."
       }
     }
   },
-  "version": "0.1.13",
+  "version": "0.1.14",
   "localizedDescriptions": {
-    "zh-Hans": "英文竖屏条漫的聚集地，既有《全知读者视角》这样的平台签约连载，也有独立作者在 CANVAS 自己发表的故事。",
-    "zh-Hant": "英文直式條漫的聚集地，既有《全知讀者視角》這樣的平台簽約連載，也有獨立作者在 CANVAS 自己發表的故事。",
-    "en": "English-language comics made for vertical scrolling, from WEBTOON Originals like Omniscient Reader to stories indie creators publish themselves on CANVAS.",
-    "ja": "英語の縦読み漫画が集まるWEBTOON。『全知的な読者の視点から』のようなORIGINALSに加え、CANVASで独立作家が発表する作品も楽しめます。",
-    "ko": "영어 세로 스크롤 만화가 모이는 곳입니다. 《전지적 독자 시점》 같은 오리지널 연재작과 독립 작가가 캔버스에 직접 올리는 작품을 함께 만날 수 있습니다."
+    "zh-Hans": "WEBTOON 的英语网络漫画分区，刊载平台签约连载和翻译作品，并收录 CANVAS 的作者投稿。",
+    "zh-Hant": "WEBTOON 的英語網路漫畫分區，刊載平台簽約連載和翻譯作品，並收錄 CANVAS 的創作者投稿。",
+    "en": "WEBTOON's English edition carries contracted and translated webcomic series, alongside creator-published works on CANVAS.",
+    "ja": "WEBTOONの英語版。契約作家の連載や翻訳作品に加え、CANVASで作家が自主公開する作品を掲載する。",
+    "ko": "WEBTOON의 영어판으로, 계약 연재작과 번역 웹툰을 싣고 CANVAS에 창작자가 직접 공개한 작품도 수록한다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "en",
     "texts": {
       "description": {
-        "zh-Hans": "英文竖屏条漫的聚集地，既有《全知读者视角》这样的平台签约连载，也有独立作者在 CANVAS 自己发表的故事。",
-        "zh-Hant": "英文直式條漫的聚集地，既有《全知讀者視角》這樣的平台簽約連載，也有獨立作者在 CANVAS 自己發表的故事。",
-        "en": "English-language comics made for vertical scrolling, from WEBTOON Originals like Omniscient Reader to stories indie creators publish themselves on CANVAS.",
-        "ja": "英語の縦読み漫画が集まるWEBTOON。『全知的な読者の視点から』のようなORIGINALSに加え、CANVASで独立作家が発表する作品も楽しめます。",
-        "ko": "영어 세로 스크롤 만화가 모이는 곳입니다. 《전지적 독자 시점》 같은 오리지널 연재작과 독립 작가가 캔버스에 직접 올리는 작품을 함께 만날 수 있습니다."
+        "zh-Hans": "WEBTOON 的英语网络漫画分区，刊载平台签约连载和翻译作品，并收录 CANVAS 的作者投稿。",
+        "zh-Hant": "WEBTOON 的英語網路漫畫分區，刊載平台簽約連載和翻譯作品，並收錄 CANVAS 的創作者投稿。",
+        "en": "WEBTOON's English edition carries contracted and translated webcomic series, alongside creator-published works on CANVAS.",
+        "ja": "WEBTOONの英語版。契約作家の連載や翻訳作品に加え、CANVASで作家が自主公開する作品を掲載する。",
+        "ko": "WEBTOON의 영어판으로, 계약 연재작과 번역 웹툰을 싣고 CANVAS에 창작자가 직접 공개한 작품도 수록한다."
       }
     }
   }

@@ -2,7 +2,7 @@
   "id": "com.sakana.en.koma",
   "sourceId": "com.sakana.en.koma",
   "name": "Sakana",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "language": "en",
   "homepage": "https://www.sakana-comic.com/comic/archive",
   "author": "Koma source contributors",
@@ -39,11 +39,11 @@
         "ko": "Sakana"
       },
       "description": {
-        "zh-Hans": "东京筑地鱼市的兄弟俩白天忙着卖鱼，下班又被同事和朋友卷进恋爱难题。几格一回的连载越读越有人情味。",
-        "zh-Hant": "東京築地魚市的兄弟倆白天忙著賣魚，下班又被同事和朋友捲進戀愛難題。幾格一回的連載越讀越有人情味。",
-        "en": "Two brothers sell fish at Tokyo’s Tsukiji Market and get drawn into romantic complications with friends and coworkers. The short strips build a warm, ongoing story.",
-        "ja": "東京・築地市場で魚を売る兄弟は、仕事の外でも同僚や友人たちの恋の騒動に巻き込まれます。数コマずつ読み進めるほど、人情味が増す連載です。",
-        "ko": "도쿄 쓰키지 시장에서 생선을 파는 형제는 퇴근 뒤에도 동료와 친구들의 연애 소동에 휘말립니다. 몇 컷씩 이어지는 이야기에 사람 사는 정이 쌓입니다."
+        "zh-Hans": "马德琳·鲁珀特创作的英文连载网络漫画，以东京筑地鱼市为背景，描绘兄弟及同事的工作与恋爱。",
+        "zh-Hant": "瑪德琳·魯珀特創作的英語連載網路漫畫，以東京築地魚市場為背景，描繪兄弟與同事的工作及戀愛。",
+        "en": "Sakana is an English-language webcomic by Madeline Rupert about the work and romantic lives of two brothers and their coworkers at Tokyo’s Tsukiji fish market.",
+        "ja": "『Sakana』はマデリン・ルパートの英語ウェブ漫画で、東京の築地市場を舞台に、兄弟と同僚の仕事や恋愛を描く。",
+        "ko": "《Sakana》는 매들린 루퍼트의 영어 연재 웹코믹으로, 도쿄 쓰키지 수산시장을 배경으로 형제와 동료들의 일과 연애를 그린다."
       }
     }
   },
@@ -241,11 +241,11 @@
         "ko": "최신순"
       },
       "source.description": {
-        "zh-Hans": "东京筑地鱼市的兄弟俩白天忙着卖鱼，下班又被同事和朋友卷进恋爱难题。几格一回的连载越读越有人情味。",
-        "zh-Hant": "東京築地魚市的兄弟倆白天忙著賣魚，下班又被同事和朋友捲進戀愛難題。幾格一回的連載越讀越有人情味。",
-        "en": "Two brothers sell fish at Tokyo’s Tsukiji Market and get drawn into romantic complications with friends and coworkers. The short strips build a warm, ongoing story.",
-        "ja": "東京・築地市場で魚を売る兄弟は、仕事の外でも同僚や友人たちの恋の騒動に巻き込まれます。数コマずつ読み進めるほど、人情味が増す連載です。",
-        "ko": "도쿄 쓰키지 시장에서 생선을 파는 형제는 퇴근 뒤에도 동료와 친구들의 연애 소동에 휘말립니다. 몇 컷씩 이어지는 이야기에 사람 사는 정이 쌓입니다."
+        "zh-Hans": "马德琳·鲁珀特创作的英文连载网络漫画，以东京筑地鱼市为背景，描绘兄弟及同事的工作与恋爱。",
+        "zh-Hant": "瑪德琳·魯珀特創作的英語連載網路漫畫，以東京築地魚市場為背景，描繪兄弟與同事的工作及戀愛。",
+        "en": "Sakana is an English-language webcomic by Madeline Rupert about the work and romantic lives of two brothers and their coworkers at Tokyo’s Tsukiji fish market.",
+        "ja": "『Sakana』はマデリン・ルパートの英語ウェブ漫画で、東京の築地市場を舞台に、兄弟と同僚の仕事や恋愛を描く。",
+        "ko": "《Sakana》는 매들린 루퍼트의 영어 연재 웹코믹으로, 도쿄 쓰키지 수산시장을 배경으로 형제와 동료들의 일과 연애를 그린다."
       },
       "status.ongoing": {
         "zh-Hans": "连载中",
@@ -280,10 +280,10 @@
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "东京筑地鱼市的兄弟俩白天忙着卖鱼，下班又被同事和朋友卷进恋爱难题。几格一回的连载越读越有人情味。",
-    "zh-Hant": "東京築地魚市的兄弟倆白天忙著賣魚，下班又被同事和朋友捲進戀愛難題。幾格一回的連載越讀越有人情味。",
-    "en": "Two brothers sell fish at Tokyo’s Tsukiji Market and get drawn into romantic complications with friends and coworkers. The short strips build a warm, ongoing story.",
-    "ja": "東京・築地市場で魚を売る兄弟は、仕事の外でも同僚や友人たちの恋の騒動に巻き込まれます。数コマずつ読み進めるほど、人情味が増す連載です。",
-    "ko": "도쿄 쓰키지 시장에서 생선을 파는 형제는 퇴근 뒤에도 동료와 친구들의 연애 소동에 휘말립니다. 몇 컷씩 이어지는 이야기에 사람 사는 정이 쌓입니다."
+    "zh-Hans": "马德琳·鲁珀特创作的英文连载网络漫画，以东京筑地鱼市为背景，描绘兄弟及同事的工作与恋爱。",
+    "zh-Hant": "瑪德琳·魯珀特創作的英語連載網路漫畫，以東京築地魚市場為背景，描繪兄弟與同事的工作及戀愛。",
+    "en": "Sakana is an English-language webcomic by Madeline Rupert about the work and romantic lives of two brothers and their coworkers at Tokyo’s Tsukiji fish market.",
+    "ja": "『Sakana』はマデリン・ルパートの英語ウェブ漫画で、東京の築地市場を舞台に、兄弟と同僚の仕事や恋愛を描く。",
+    "ko": "《Sakana》는 매들린 루퍼트의 영어 연재 웹코믹으로, 도쿄 쓰키지 수산시장을 배경으로 형제와 동료들의 일과 연애를 그린다."
   }
 }

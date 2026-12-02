@@ -2,7 +2,7 @@
   "id": "com.schlockmercenary.en.koma",
   "sourceId": "com.schlockmercenary.en.koma",
   "name": "Schlock Mercenary",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "language": "en",
   "homepage": "https://www.schlockmercenary.com",
   "nsfw": false,
@@ -27,11 +27,11 @@
         "ko": "Schlock Mercenary"
       },
       "description": {
-        "zh-Hans": "整整二十年不间断的每日太空歌剧，追随一队星际佣兵接活、闯祸，在异星战事和飞船科技之间见缝插针地讲冷笑话。",
-        "zh-Hant": "整整二十年不間斷的每日太空歌劇，追隨一隊星際傭兵接活、闖禍，在異星戰事和飛船科技之間見縫插針地講冷笑話。",
-        "en": "A space opera published daily for twenty straight years. Follow interstellar mercenaries through contracts, mishaps and alien wars, with deadpan jokes amid the starship tech.",
-        "ja": "20年間毎日続いたスペースオペラ。星間傭兵たちが仕事を請けては騒ぎを起こし、異星の戦争や宇宙船の技術の合間に乾いた冗談が飛びます。",
-        "ko": "20년 동안 하루도 빠짐없이 이어진 스페이스 오페라입니다. 성간 용병들이 의뢰를 받고 사고를 치는 사이, 외계 전쟁과 우주선 기술에 무심한 농담이 끼어듭니다."
+        "zh-Hans": "霍华德·泰勒创作的英文科幻网络漫画，以星际佣兵部队为主角，曾连续二十年每日刊载。",
+        "zh-Hant": "霍華德·泰勒創作的英語科幻網路漫畫，以星際傭兵部隊為主角，曾連續二十年每日刊載。",
+        "en": "Schlock Mercenary is an English-language science fiction webcomic by Howard Tayler about an interstellar mercenary company. It ran daily for twenty years.",
+        "ja": "『Schlock Mercenary』はハワード・テイラーによる英語のSFウェブ漫画で、宇宙の傭兵部隊を描き、20年間にわたり毎日連載された。",
+        "ko": "《Schlock Mercenary》는 하워드 테일러의 영어 SF 웹코믹이다. 성간 용병 부대를 주인공으로 20년간 매일 연재됐다."
       }
     }
   },
@@ -250,11 +250,11 @@
         "ko": "Schlock Mercenary"
       },
       "source.description": {
-        "zh-Hans": "整整二十年不间断的每日太空歌剧，追随一队星际佣兵接活、闯祸，在异星战事和飞船科技之间见缝插针地讲冷笑话。",
-        "zh-Hant": "整整二十年不間斷的每日太空歌劇，追隨一隊星際傭兵接活、闖禍，在異星戰事和飛船科技之間見縫插針地講冷笑話。",
-        "en": "A space opera published daily for twenty straight years. Follow interstellar mercenaries through contracts, mishaps and alien wars, with deadpan jokes amid the starship tech.",
-        "ja": "20年間毎日続いたスペースオペラ。星間傭兵たちが仕事を請けては騒ぎを起こし、異星の戦争や宇宙船の技術の合間に乾いた冗談が飛びます。",
-        "ko": "20년 동안 하루도 빠짐없이 이어진 스페이스 오페라입니다. 성간 용병들이 의뢰를 받고 사고를 치는 사이, 외계 전쟁과 우주선 기술에 무심한 농담이 끼어듭니다."
+        "zh-Hans": "霍华德·泰勒创作的英文科幻网络漫画，以星际佣兵部队为主角，曾连续二十年每日刊载。",
+        "zh-Hant": "霍華德·泰勒創作的英語科幻網路漫畫，以星際傭兵部隊為主角，曾連續二十年每日刊載。",
+        "en": "Schlock Mercenary is an English-language science fiction webcomic by Howard Tayler about an interstellar mercenary company. It ran daily for twenty years.",
+        "ja": "『Schlock Mercenary』はハワード・テイラーによる英語のSFウェブ漫画で、宇宙の傭兵部隊を描き、20年間にわたり毎日連載された。",
+        "ko": "《Schlock Mercenary》는 하워드 테일러의 영어 SF 웹코믹이다. 성간 용병 부대를 주인공으로 20년간 매일 연재됐다."
       },
       "sort.site": {
         "zh-Hans": "官网顺序",
@@ -305,10 +305,10 @@
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "整整二十年不间断的每日太空歌剧，追随一队星际佣兵接活、闯祸，在异星战事和飞船科技之间见缝插针地讲冷笑话。",
-    "zh-Hant": "整整二十年不間斷的每日太空歌劇，追隨一隊星際傭兵接活、闖禍，在異星戰事和飛船科技之間見縫插針地講冷笑話。",
-    "en": "A space opera published daily for twenty straight years. Follow interstellar mercenaries through contracts, mishaps and alien wars, with deadpan jokes amid the starship tech.",
-    "ja": "20年間毎日続いたスペースオペラ。星間傭兵たちが仕事を請けては騒ぎを起こし、異星の戦争や宇宙船の技術の合間に乾いた冗談が飛びます。",
-    "ko": "20년 동안 하루도 빠짐없이 이어진 스페이스 오페라입니다. 성간 용병들이 의뢰를 받고 사고를 치는 사이, 외계 전쟁과 우주선 기술에 무심한 농담이 끼어듭니다."
+    "zh-Hans": "霍华德·泰勒创作的英文科幻网络漫画，以星际佣兵部队为主角，曾连续二十年每日刊载。",
+    "zh-Hant": "霍華德·泰勒創作的英語科幻網路漫畫，以星際傭兵部隊為主角，曾連續二十年每日刊載。",
+    "en": "Schlock Mercenary is an English-language science fiction webcomic by Howard Tayler about an interstellar mercenary company. It ran daily for twenty years.",
+    "ja": "『Schlock Mercenary』はハワード・テイラーによる英語のSFウェブ漫画で、宇宙の傭兵部隊を描き、20年間にわたり毎日連載された。",
+    "ko": "《Schlock Mercenary》는 하워드 테일러의 영어 SF 웹코믹이다. 성간 용병 부대를 주인공으로 20년간 매일 연재됐다."
   }
 }

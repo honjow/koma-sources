@@ -5,32 +5,32 @@
     "defaultLocale": "zh-Hans",
     "messages": {
       "source.description": {
-        "zh-Hans": "《原神》官方漫画从风神与旧蒙德的传说讲起，接着写安柏与柯莱的相遇，以及愚人众在旅行者抵达前留下的阴影。",
-        "zh-Hant": "《原神》官方漫畫從風神與舊蒙德的傳說講起，接著寫安柏與柯萊的相遇，以及愚人眾在旅行者抵達前留下的陰影。",
-        "en": "The official Genshin Impact comic opens with legends of the Anemo Archon and old Mondstadt, then follows Amber and Collei as they cross paths under the shadow of the Fatui, before the Traveler arrives.",
-        "ja": "『原神』公式漫画。風神と昔のモンドの伝説に始まり、旅人が訪れる前のアンバーとコレイの出会い、そしてファデュイの影を描きます。",
-        "ko": "《원신》 공식 만화입니다. 바람의 신과 옛 몬드의 전설에서 시작해 여행자가 오기 전 엠버와 콜레이의 만남, 그리고 우인단이 드리운 그림자를 그립니다."
+        "zh-Hans": "米哈游在《原神》官网发布的中文漫画，以游戏主线前的蒙德为背景，讲述安柏与柯莱的故事。",
+        "zh-Hant": "米哈遊在《原神》官網發布的中文漫畫，以遊戲主線前的蒙德為背景，講述安柏與柯萊的故事。",
+        "en": "miHoYo’s official Chinese-language Genshin Impact comic follows Amber and Collei in Mondstadt before the events of the main game.",
+        "ja": "miHoYo が『原神』の公式サイトで公開した中国語漫画。ゲーム本編に先立つモンドを舞台に、アンバーとコレイを描く。",
+        "ko": "미호요가 《원신》 공식 사이트에 공개한 중국어 만화로, 게임 본편 이전의 몬드에서 앰버와 콜레이의 이야기를 다룬다."
       }
     }
   },
-  "version": "0.1.5",
+  "version": "0.1.6",
   "localizedDescriptions": {
-    "zh-Hans": "《原神》官方漫画从风神与旧蒙德的传说讲起，接着写安柏与柯莱的相遇，以及愚人众在旅行者抵达前留下的阴影。",
-    "zh-Hant": "《原神》官方漫畫從風神與舊蒙德的傳說講起，接著寫安柏與柯萊的相遇，以及愚人眾在旅行者抵達前留下的陰影。",
-    "en": "The official Genshin Impact comic opens with legends of the Anemo Archon and old Mondstadt, then follows Amber and Collei as they cross paths under the shadow of the Fatui, before the Traveler arrives.",
-    "ja": "『原神』公式漫画。風神と昔のモンドの伝説に始まり、旅人が訪れる前のアンバーとコレイの出会い、そしてファデュイの影を描きます。",
-    "ko": "《원신》 공식 만화입니다. 바람의 신과 옛 몬드의 전설에서 시작해 여행자가 오기 전 엠버와 콜레이의 만남, 그리고 우인단이 드리운 그림자를 그립니다."
+    "zh-Hans": "米哈游在《原神》官网发布的中文漫画，以游戏主线前的蒙德为背景，讲述安柏与柯莱的故事。",
+    "zh-Hant": "米哈遊在《原神》官網發布的中文漫畫，以遊戲主線前的蒙德為背景，講述安柏與柯萊的故事。",
+    "en": "miHoYo’s official Chinese-language Genshin Impact comic follows Amber and Collei in Mondstadt before the events of the main game.",
+    "ja": "miHoYo が『原神』の公式サイトで公開した中国語漫画。ゲーム本編に先立つモンドを舞台に、アンバーとコレイを描く。",
+    "ko": "미호요가 《원신》 공식 사이트에 공개한 중국어 만화로, 게임 본편 이전의 몬드에서 앰버와 콜레이의 이야기를 다룬다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hans",
     "texts": {
       "description": {
-        "zh-Hans": "《原神》官方漫画从风神与旧蒙德的传说讲起，接着写安柏与柯莱的相遇，以及愚人众在旅行者抵达前留下的阴影。",
-        "zh-Hant": "《原神》官方漫畫從風神與舊蒙德的傳說講起，接著寫安柏與柯萊的相遇，以及愚人眾在旅行者抵達前留下的陰影。",
-        "en": "The official Genshin Impact comic opens with legends of the Anemo Archon and old Mondstadt, then follows Amber and Collei as they cross paths under the shadow of the Fatui, before the Traveler arrives.",
-        "ja": "『原神』公式漫画。風神と昔のモンドの伝説に始まり、旅人が訪れる前のアンバーとコレイの出会い、そしてファデュイの影を描きます。",
-        "ko": "《원신》 공식 만화입니다. 바람의 신과 옛 몬드의 전설에서 시작해 여행자가 오기 전 엠버와 콜레이의 만남, 그리고 우인단이 드리운 그림자를 그립니다."
+        "zh-Hans": "米哈游在《原神》官网发布的中文漫画，以游戏主线前的蒙德为背景，讲述安柏与柯莱的故事。",
+        "zh-Hant": "米哈遊在《原神》官網發布的中文漫畫，以遊戲主線前的蒙德為背景，講述安柏與柯萊的故事。",
+        "en": "miHoYo’s official Chinese-language Genshin Impact comic follows Amber and Collei in Mondstadt before the events of the main game.",
+        "ja": "miHoYo が『原神』の公式サイトで公開した中国語漫画。ゲーム本編に先立つモンドを舞台に、アンバーとコレイを描く。",
+        "ko": "미호요가 《원신》 공식 사이트에 공개한 중국어 만화로, 게임 본편 이전의 몬드에서 앰버와 콜레이의 이야기를 다룬다."
       }
     }
   }

@@ -1,5 +1,5 @@
 {
-  "version": "0.1.1",
+  "version": "0.1.2",
   "icon": "icon.png",
   "homepage": "https://ourfeel.jp",
   "minAppVersion": "1.5.5",
@@ -133,11 +133,11 @@
         "ko": "OUR FEEL"
       },
       "source.description": {
-        "zh-Hans": "日本漫画编辑团队创办的女性漫画品牌，从《普通女孩》里的青春心事，到描绘亲密关系与日常生活的漫画随笔。",
-        "zh-Hant": "日本漫畫編輯團隊創辦的女性漫畫品牌，從《普通女孩》裡的青春心事，到描繪親密關係與日常生活的漫畫隨筆。",
-        "en": "Chou Cream’s women’s manga label traces the small turns in everyday life, from the growing pains of Aoi Mamoru’s Futsū no Onnanoko to comics essays about relationships.",
-        "ja": "シュークリームの女性マンガレーベル。蒼井まもる『ふつうの女の子』の青春の揺れや、人との関係と日々の暮らしを描くコミックエッセイがそろいます。",
-        "ko": "슈크림의 여성 만화 레이블입니다. 아오이 마모루의 《평범한 여자아이》에 담긴 사춘기 고민부터 관계와 일상을 그린 만화 에세이까지 만날 수 있습니다."
+        "zh-Hans": "日本漫画出版社 Shu-Cream 旗下的女性漫画数字品牌，刊载原创连载、单篇漫画与漫画随笔。",
+        "zh-Hant": "日本漫畫出版社 Shu-Cream 旗下的女性漫畫數位品牌，刊載原創連載、單篇漫畫與漫畫隨筆。",
+        "en": "OUR FEEL is a digital josei manga imprint of Japanese publisher Shu-Cream, publishing original serials, one-shots, and comics essays.",
+        "ja": "OUR FEELは日本の漫画出版社シュークリームの女性向け電子漫画レーベルで、オリジナル連載、読み切り、コミックエッセイを掲載する。",
+        "ko": "OUR FEEL은 일본 만화 출판사 슈크림의 여성 만화 디지털 레이블로, 오리지널 연재작과 단편 만화, 만화 에세이를 싣는다."
       },
       "collection.all": {
         "zh-Hans": "全部作品",
@@ -212,11 +212,11 @@
         "ko": "OUR FEEL"
       },
       "description": {
-        "zh-Hans": "日本漫画编辑团队创办的女性漫画品牌，从《普通女孩》里的青春心事，到描绘亲密关系与日常生活的漫画随笔。",
-        "zh-Hant": "日本漫畫編輯團隊創辦的女性漫畫品牌，從《普通女孩》裡的青春心事，到描繪親密關係與日常生活的漫畫隨筆。",
-        "en": "Chou Cream’s women’s manga label traces the small turns in everyday life, from the growing pains of Aoi Mamoru’s Futsū no Onnanoko to comics essays about relationships.",
-        "ja": "シュークリームの女性マンガレーベル。蒼井まもる『ふつうの女の子』の青春の揺れや、人との関係と日々の暮らしを描くコミックエッセイがそろいます。",
-        "ko": "슈크림의 여성 만화 레이블입니다. 아오이 마모루의 《평범한 여자아이》에 담긴 사춘기 고민부터 관계와 일상을 그린 만화 에세이까지 만날 수 있습니다."
+        "zh-Hans": "日本漫画出版社 Shu-Cream 旗下的女性漫画数字品牌，刊载原创连载、单篇漫画与漫画随笔。",
+        "zh-Hant": "日本漫畫出版社 Shu-Cream 旗下的女性漫畫數位品牌，刊載原創連載、單篇漫畫與漫畫隨筆。",
+        "en": "OUR FEEL is a digital josei manga imprint of Japanese publisher Shu-Cream, publishing original serials, one-shots, and comics essays.",
+        "ja": "OUR FEELは日本の漫画出版社シュークリームの女性向け電子漫画レーベルで、オリジナル連載、読み切り、コミックエッセイを掲載する。",
+        "ko": "OUR FEEL은 일본 만화 출판사 슈크림의 여성 만화 디지털 레이블로, 오리지널 연재작과 단편 만화, 만화 에세이를 싣는다."
       },
       "author": {
         "zh-Hans": "Koma 书源贡献者",
@@ -242,5 +242,12 @@
         "targetIdSegment": 3
       }
     }
+  },
+  "localizedDescriptions": {
+    "zh-Hans": "日本漫画出版社 Shu-Cream 旗下的女性漫画数字品牌，刊载原创连载、单篇漫画与漫画随笔。",
+    "zh-Hant": "日本漫畫出版社 Shu-Cream 旗下的女性漫畫數位品牌，刊載原創連載、單篇漫畫與漫畫隨筆。",
+    "en": "OUR FEEL is a digital josei manga imprint of Japanese publisher Shu-Cream, publishing original serials, one-shots, and comics essays.",
+    "ja": "OUR FEELは日本の漫画出版社シュークリームの女性向け電子漫画レーベルで、オリジナル連載、読み切り、コミックエッセイを掲載する。",
+    "ko": "OUR FEEL은 일본 만화 출판사 슈크림의 여성 만화 디지털 레이블로, 오리지널 연재작과 단편 만화, 만화 에세이를 싣는다."
   }
 }

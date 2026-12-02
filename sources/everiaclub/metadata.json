@@ -10,11 +10,11 @@
     "ko": "Everia.club"
   },
   "localizedDescriptions": {
-    "zh-Hans": "以日本主流周刊与青年志电子写真集（FRIDAY、FLASH、周刊 Playboy 等）及人气偶像写真见长的老牌亚洲写真库，同时收录韩、泰、华语人像与 Cosplay。",
-    "zh-Hant": "以日本主流週刊與青年誌電子寫真集（FRIDAY、FLASH、週刊 Playboy 等）及人氣偶像寫真見長的老牌亞洲寫真庫，同時收錄韓、泰、華語人像與 Cosplay。",
-    "en": "A go-to Asian photobook archive prized for Japanese magazine digital gravure (FRIDAY, FLASH, Weekly Playboy) and idol sets, alongside Korean, Thai, Chinese shoots and cosplay.",
-    "ja": "FRIDAY・FLASH・週刊プレイボーイなどのデジタル写真集やアイドルグラビアの充実ぶりで知られる老舗サイト。韓国・タイ・中華圏のグラビアやコスプレも豊富です。",
-    "ko": "FRIDAY·FLASH·주간 플레이보이 등 일본 잡지 디지털 화보와 아이돌 사진집으로 유명한 아시아 아카이브로, 한국·태국·중화권 화보와 코스프레도 함께 제공합니다."
+    "zh-Hans": "亚洲写真资料站，以日本写真周刊及偶像写真集为主，兼收韩国、泰国及华语地区作品。",
+    "zh-Hant": "亞洲寫真資料站，以日本寫真週刊及偶像寫真集為主，兼收韓國、泰國及華語地區作品。",
+    "en": "Everia.club is an Asian photography archive centered on Japanese gravure weeklies and idol photobooks, with additional sets from Korea, Thailand and Chinese-speaking regions.",
+    "ja": "Everia.club は日本の週刊誌グラビアやアイドル写真集を中心に、韓国、タイ、中国語圏の写真作品も収録するアジアの写真アーカイブ。",
+    "ko": "에버리아 클럽은 일본 주간지 그라비아와 아이돌 화보집을 중심으로 한국, 태국, 중화권 화보도 수록하는 아시아 사진 아카이브다."
   },
   "requestLimits": [
     {
@@ -38,11 +38,11 @@
         "ko": "Everia.club"
       },
       "source.description": {
-        "zh-Hans": "以日本主流周刊与青年志电子写真集（FRIDAY、FLASH、周刊 Playboy 等）及人气偶像写真见长的老牌亚洲写真库，同时收录韩、泰、华语人像与 Cosplay。",
-        "zh-Hant": "以日本主流週刊與青年誌電子寫真集（FRIDAY、FLASH、週刊 Playboy 等）及人氣偶像寫真見長的老牌亞洲寫真庫，同時收錄韓、泰、華語人像與 Cosplay。",
-        "en": "A go-to Asian photobook archive prized for Japanese magazine digital gravure (FRIDAY, FLASH, Weekly Playboy) and idol sets, alongside Korean, Thai, Chinese shoots and cosplay.",
-        "ja": "FRIDAY・FLASH・週刊プレイボーイなどのデジタル写真集やアイドルグラビアの充実ぶりで知られる老舗サイト。韓国・タイ・中華圏のグラビアやコスプレも豊富です。",
-        "ko": "FRIDAY·FLASH·주간 플레이보이 등 일본 잡지 디지털 화보와 아이돌 사진집으로 유명한 아시아 아카이브로, 한국·태국·중화권 화보와 코스프레도 함께 제공합니다."
+        "zh-Hans": "亚洲写真资料站，以日本写真周刊及偶像写真集为主，兼收韩国、泰国及华语地区作品。",
+        "zh-Hant": "亞洲寫真資料站，以日本寫真週刊及偶像寫真集為主，兼收韓國、泰國及華語地區作品。",
+        "en": "Everia.club is an Asian photography archive centered on Japanese gravure weeklies and idol photobooks, with additional sets from Korea, Thailand and Chinese-speaking regions.",
+        "ja": "Everia.club は日本の週刊誌グラビアやアイドル写真集を中心に、韓国、タイ、中国語圏の写真作品も収録するアジアの写真アーカイブ。",
+        "ko": "에버리아 클럽은 일본 주간지 그라비아와 아이돌 화보집을 중심으로 한국, 태국, 중화권 화보도 수록하는 아시아 사진 아카이브다."
       },
       "listing.latest": {
         "zh-Hans": "最新发布",
@@ -183,6 +183,19 @@
         "en": "Exclude tag",
         "ja": "除外するタグ",
         "ko": "제외 태그"
+      }
+    }
+  },
+  "presentation": {
+    "version": 1,
+    "defaultLocale": "en",
+    "texts": {
+      "description": {
+        "zh-Hans": "亚洲写真资料站，以日本写真周刊及偶像写真集为主，兼收韩国、泰国及华语地区作品。",
+        "zh-Hant": "亞洲寫真資料站，以日本寫真週刊及偶像寫真集為主，兼收韓國、泰國及華語地區作品。",
+        "en": "Everia.club is an Asian photography archive centered on Japanese gravure weeklies and idol photobooks, with additional sets from Korea, Thailand and Chinese-speaking regions.",
+        "ja": "Everia.club は日本の週刊誌グラビアやアイドル写真集を中心に、韓国、タイ、中国語圏の写真作品も収録するアジアの写真アーカイブ。",
+        "ko": "에버리아 클럽은 일본 주간지 그라비아와 아이돌 화보집을 중심으로 한국, 태국, 중화권 화보도 수록하는 아시아 사진 아카이브다."
       }
     }
   }

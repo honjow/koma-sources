@@ -4,27 +4,27 @@
     "defaultLocale": "en",
     "texts": {
       "description": {
-        "zh-Hans": "在 BaoBua 看越南艺人的人像和当地 Coser 的角色摄影，也可以换换风格，翻翻秀人系列及其他亚洲写真。含成人内容。",
-        "zh-Hant": "在 BaoBua 看越南藝人的人像和當地 Coser 的角色攝影，也可以換換風格，翻翻秀人系列及其他亞洲寫真。含成人內容。",
-        "en": "Browse portraits of Vietnamese entertainers and cosplay by local creators on BaoBua, or switch things up with Xiuren shoots and other Asian photo sets. Includes adult content.",
-        "ja": "ベトナムの芸能人のポートレートや現地のコスプレ写真を楽しめます。雰囲気を変えたいときは、秀人の撮影シリーズやアジア各地の写真集もどうぞ。成人向けを含みます。",
-        "ko": "베트남 연예인의 인물 사진과 현지 코스어의 사진을 살펴보세요. 다른 분위기가 당길 때는 중국 슈런 시리즈와 아시아 각지의 화보도 볼 수 있습니다. 성인 콘텐츠가 포함되어 있습니다."
+        "zh-Hans": "以越南艺人人像和当地角色扮装摄影为主的亚洲写真图库，另收录中国等地的成人向写真。",
+        "zh-Hant": "以越南藝人人像與當地角色扮裝攝影為主的亞洲寫真圖庫，另收錄中國等地的成人向寫真。",
+        "en": "BaoBua is an Asian photography archive focused on portraits of Vietnamese entertainers and local cosplay photography. It also contains adult photo sets from China and elsewhere.",
+        "ja": "BaoBuaはベトナムの芸能人のポートレートと現地のコスプレ写真を中心とするアジアの写真アーカイブ。中国などの成人向け写真集も収録する。",
+        "ko": "BaoBua는 베트남 연예인 인물 사진과 현지 코스프레 사진을 중심으로 한 아시아 사진 아카이브다. 중국 등에서 제작한 성인 화보도 수록한다."
       }
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "在 BaoBua 看越南艺人的人像和当地 Coser 的角色摄影，也可以换换风格，翻翻秀人系列及其他亚洲写真。含成人内容。",
-    "zh-Hant": "在 BaoBua 看越南藝人的人像和當地 Coser 的角色攝影，也可以換換風格，翻翻秀人系列及其他亞洲寫真。含成人內容。",
-    "en": "Browse portraits of Vietnamese entertainers and cosplay by local creators on BaoBua, or switch things up with Xiuren shoots and other Asian photo sets. Includes adult content.",
-    "ja": "ベトナムの芸能人のポートレートや現地のコスプレ写真を楽しめます。雰囲気を変えたいときは、秀人の撮影シリーズやアジア各地の写真集もどうぞ。成人向けを含みます。",
-    "ko": "베트남 연예인의 인물 사진과 현지 코스어의 사진을 살펴보세요. 다른 분위기가 당길 때는 중국 슈런 시리즈와 아시아 각지의 화보도 볼 수 있습니다. 성인 콘텐츠가 포함되어 있습니다."
+    "zh-Hans": "以越南艺人人像和当地角色扮装摄影为主的亚洲写真图库，另收录中国等地的成人向写真。",
+    "zh-Hant": "以越南藝人人像與當地角色扮裝攝影為主的亞洲寫真圖庫，另收錄中國等地的成人向寫真。",
+    "en": "BaoBua is an Asian photography archive focused on portraits of Vietnamese entertainers and local cosplay photography. It also contains adult photo sets from China and elsewhere.",
+    "ja": "BaoBuaはベトナムの芸能人のポートレートと現地のコスプレ写真を中心とするアジアの写真アーカイブ。中国などの成人向け写真集も収録する。",
+    "ko": "BaoBua는 베트남 연예인 인물 사진과 현지 코스프레 사진을 중심으로 한 아시아 사진 아카이브다. 중국 등에서 제작한 성인 화보도 수록한다."
   },
   "id": "com.baobua.koma",
   "name": "BaoBua",
   "homepage": "https://baobua.net/",
   "language": "all",
   "author": "Koma source contributors",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "minAppVersion": "1.5.5",
   "icon": "icon.png",
   "useSearchForFilters": false,
@@ -278,11 +278,11 @@
         "ko": "BaoBua"
       },
       "source.description": {
-        "zh-Hans": "在 BaoBua 看越南艺人的人像和当地 Coser 的角色摄影，也可以换换风格，翻翻秀人系列及其他亚洲写真。含成人内容。",
-        "zh-Hant": "在 BaoBua 看越南藝人的人像和當地 Coser 的角色攝影，也可以換換風格，翻翻秀人系列及其他亞洲寫真。含成人內容。",
-        "en": "Browse portraits of Vietnamese entertainers and cosplay by local creators on BaoBua, or switch things up with Xiuren shoots and other Asian photo sets. Includes adult content.",
-        "ja": "ベトナムの芸能人のポートレートや現地のコスプレ写真を楽しめます。雰囲気を変えたいときは、秀人の撮影シリーズやアジア各地の写真集もどうぞ。成人向けを含みます。",
-        "ko": "베트남 연예인의 인물 사진과 현지 코스어의 사진을 살펴보세요. 다른 분위기가 당길 때는 중국 슈런 시리즈와 아시아 각지의 화보도 볼 수 있습니다. 성인 콘텐츠가 포함되어 있습니다."
+        "zh-Hans": "以越南艺人人像和当地角色扮装摄影为主的亚洲写真图库，另收录中国等地的成人向写真。",
+        "zh-Hant": "以越南藝人人像與當地角色扮裝攝影為主的亞洲寫真圖庫，另收錄中國等地的成人向寫真。",
+        "en": "BaoBua is an Asian photography archive focused on portraits of Vietnamese entertainers and local cosplay photography. It also contains adult photo sets from China and elsewhere.",
+        "ja": "BaoBuaはベトナムの芸能人のポートレートと現地のコスプレ写真を中心とするアジアの写真アーカイブ。中国などの成人向け写真集も収録する。",
+        "ko": "BaoBua는 베트남 연예인 인물 사진과 현지 코스프레 사진을 중심으로 한 아시아 사진 아카이브다. 중국 등에서 제작한 성인 화보도 수록한다."
       }
     }
   },

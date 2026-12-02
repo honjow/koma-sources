@@ -57,7 +57,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "漫畫一二三四把中國長篇、韓漫條漫和歐美漫畫擺在同一處，還留有同人漫畫專區，追完主線也能接著找不同畫風的故事。",
+    description: "漫畫一二三四是中文漫畫網站，收錄中國長篇漫畫及韓國條漫、歐美漫畫譯本，另設同人漫畫專區。",
     content_rating: "safe",
 };
 

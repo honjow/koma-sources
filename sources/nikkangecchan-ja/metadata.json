@@ -4,7 +4,7 @@
   "homepage": "https://nikkangecchan.jp/",
   "language": "ja",
   "author": "Koma source contributors",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "minAppVersion": "1.5.5",
   "icon": "icon.png",
   "nsfw": false,
@@ -172,11 +172,11 @@
         "ko": "전체 연재"
       },
       "source.description": {
-        "zh-Hans": "秋田书店《月刊少年 Champion》官方免费网络漫画站，主打每日可追的原创搞笑短篇、萌系日常与本志热门作品的衍生番外。",
-        "zh-Hant": "秋田書店《月刊少年 Champion》官方免費網路漫畫站，主打每日可追的原創搞笑短篇、萌系日常與本誌熱門作品的衍生番外。",
-        "en": "Akita Shoten’s official free daily web manga hub for Monthly Shōnen Champion, featuring original comedy shorts, slice-of-life strips and spin-offs.",
-        "ja": "秋田書店『月刊少年チャンピオン』の公式無料Web漫画サイト。「毎日読める月チャン」を掲げ、オリジナルギャグ短編やほのぼの日常作、本誌スピンオフを連載。",
-        "ko": "아키타 쇼텐 〈월간 소년 챔피언〉의 공식 무료 웹만화 사이트로, 매일 가볍게 즐길 수 있는 오리지널 개그·일상 단편과 본지 스핀오프를 연재합니다."
+        "zh-Hans": "日刊月チャン是秋田书店《月刊少年冠军》旗下的日语漫画网站，刊载原创及衍生四格漫画。",
+        "zh-Hant": "日刊月チャン是秋田書店《月刊少年 Champion》旗下的日語漫畫網站，刊載原創及衍生四格漫畫。",
+        "en": "Nikkan Gecchan is Akita Shoten’s Japanese-language comics site associated with Monthly Shōnen Champion. It publishes original and spin-off four-panel manga.",
+        "ja": "日刊月チャンは秋田書店の『月刊少年チャンピオン』と連動するウェブ漫画サイトで、オリジナルやスピンオフの4コマ漫画を掲載する。",
+        "ko": "닛칸 겟찬은 아키타쇼텐의 《월간 소년 챔피언》과 연계된 일본어 웹만화 사이트로, 창작 및 파생 네 컷 만화를 싣는다."
       }
     }
   },
@@ -195,22 +195,22 @@
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "秋田书店《月刊少年 Champion》官方免费网络漫画站，主打每日可追的原创搞笑短篇、萌系日常与本志热门作品的衍生番外。",
-    "zh-Hant": "秋田書店《月刊少年 Champion》官方免費網路漫畫站，主打每日可追的原創搞笑短篇、萌系日常與本誌熱門作品的衍生番外。",
-    "en": "Akita Shoten’s official free daily web manga hub for Monthly Shōnen Champion, featuring original comedy shorts, slice-of-life strips and spin-offs.",
-    "ja": "秋田書店『月刊少年チャンピオン』の公式無料Web漫画サイト。「毎日読める月チャン」を掲げ、オリジナルギャグ短編やほのぼの日常作、本誌スピンオフを連載。",
-    "ko": "아키타 쇼텐 〈월간 소년 챔피언〉의 공식 무료 웹만화 사이트로, 매일 가볍게 즐길 수 있는 오리지널 개그·일상 단편과 본지 스핀오프를 연재합니다."
+    "zh-Hans": "日刊月チャン是秋田书店《月刊少年冠军》旗下的日语漫画网站，刊载原创及衍生四格漫画。",
+    "zh-Hant": "日刊月チャン是秋田書店《月刊少年 Champion》旗下的日語漫畫網站，刊載原創及衍生四格漫畫。",
+    "en": "Nikkan Gecchan is Akita Shoten’s Japanese-language comics site associated with Monthly Shōnen Champion. It publishes original and spin-off four-panel manga.",
+    "ja": "日刊月チャンは秋田書店の『月刊少年チャンピオン』と連動するウェブ漫画サイトで、オリジナルやスピンオフの4コマ漫画を掲載する。",
+    "ko": "닛칸 겟찬은 아키타쇼텐의 《월간 소년 챔피언》과 연계된 일본어 웹만화 사이트로, 창작 및 파생 네 컷 만화를 싣는다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "en",
     "texts": {
       "description": {
-        "zh-Hans": "秋田书店《月刊少年 Champion》官方免费网络漫画站，主打每日可追的原创搞笑短篇、萌系日常与本志热门作品的衍生番外。",
-        "zh-Hant": "秋田書店《月刊少年 Champion》官方免費網路漫畫站，主打每日可追的原創搞笑短篇、萌系日常與本誌熱門作品的衍生番外。",
-        "en": "Akita Shoten’s official free daily web manga hub for Monthly Shōnen Champion, featuring original comedy shorts, slice-of-life strips and spin-offs.",
-        "ja": "秋田書店『月刊少年チャンピオン』の公式無料Web漫画サイト。「毎日読める月チャン」を掲げ、オリジナルギャグ短編やほのぼの日常作、本誌スピンオフを連載。",
-        "ko": "아키타 쇼텐 〈월간 소년 챔피언〉의 공식 무료 웹만화 사이트로, 매일 가볍게 즐길 수 있는 오리지널 개그·일상 단편과 본지 스핀오프를 연재합니다."
+        "zh-Hans": "日刊月チャン是秋田书店《月刊少年冠军》旗下的日语漫画网站，刊载原创及衍生四格漫画。",
+        "zh-Hant": "日刊月チャン是秋田書店《月刊少年 Champion》旗下的日語漫畫網站，刊載原創及衍生四格漫畫。",
+        "en": "Nikkan Gecchan is Akita Shoten’s Japanese-language comics site associated with Monthly Shōnen Champion. It publishes original and spin-off four-panel manga.",
+        "ja": "日刊月チャンは秋田書店の『月刊少年チャンピオン』と連動するウェブ漫画サイトで、オリジナルやスピンオフの4コマ漫画を掲載する。",
+        "ko": "닛칸 겟찬은 아키타쇼텐의 《월간 소년 챔피언》과 연계된 일본어 웹만화 사이트로, 창작 및 파생 네 컷 만화를 싣는다."
       }
     }
   }

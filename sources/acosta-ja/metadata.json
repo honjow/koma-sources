@@ -1,5 +1,5 @@
 {
-  "version": "0.1.1",
+  "version": "0.1.2",
   "author": "Koma source contributors",
   "nsfw": false,
   "contentRating": "safe",
@@ -200,11 +200,11 @@
         "ko": "최신순"
       },
       "source.description": {
-        "zh-Hans": "acosta! 是日本规模最大的 Cosplay 活动之一，这里是主办方发布的现场相册。从池袋 Sunshine City 到横滨的屋顶露台，活动摄影师把角色造型和城市里的取景一同拍进照片。",
-        "zh-Hant": "acosta! 是日本規模最大的 Cosplay 活動之一，這裡是主辦方發布的現場相簿。從池袋 Sunshine City 到橫濱的屋頂露臺，活動攝影師把角色造型與城市取景一同拍進照片。",
-        "en": "The official galleries of acosta!, one of Japan’s largest cosplay events. From Ikebukuro Sunshine City to a rooftop deck in Yokohama, event photographers capture costumes against the backdrop of the city.",
-        "ja": "日本最大級のコスプレイベント「acosta!」の公式ギャラリー。池袋サンシャインシティから横浜の屋上デッキまで、街を背景にしたコスプレ姿をイベントカメラマンの写真で楽しめます。",
-        "ko": "일본 최대 규모 코스프레 행사 중 하나인 acosta!의 공식 현장 갤러리입니다. 이케부쿠로 선샤인시티부터 요코하마의 옥상 데크까지, 행사 사진가가 도시를 배경으로 코스프레를 담았습니다."
+        "zh-Hans": "日本角色扮演活动acosta!的官方摄影档案，收录主办方在池袋等地举办活动的现场相册与扮装人像。",
+        "zh-Hant": "日本角色扮演活動acosta!的官方攝影檔案，收錄主辦單位在池袋等地舉辦活動的現場相簿與扮裝人像。",
+        "en": "The official photo archive of Japan’s acosta! cosplay events contains event galleries and portraits from Ikebukuro and other venues.",
+        "ja": "日本のコスプレイベントacosta!の公式写真アーカイブ。池袋など各会場のイベント写真やコスプレイヤーのポートレートを収録する。",
+        "ko": "일본 코스프레 행사 acosta!의 공식 사진 아카이브로, 이케부쿠로 등 여러 개최지의 현장 사진과 코스플레이어 인물 사진을 수록한다."
       },
       "status.ongoing": {
         "zh-Hans": "连载中",
@@ -409,12 +409,19 @@
         "ko": "acosta! 행사 사진"
       },
       "description": {
-        "zh-Hans": "acosta! 是日本规模最大的 Cosplay 活动之一，这里是主办方发布的现场相册。从池袋 Sunshine City 到横滨的屋顶露台，活动摄影师把角色造型和城市里的取景一同拍进照片。",
-        "zh-Hant": "acosta! 是日本規模最大的 Cosplay 活動之一，這裡是主辦方發布的現場相簿。從池袋 Sunshine City 到橫濱的屋頂露臺，活動攝影師把角色造型與城市取景一同拍進照片。",
-        "en": "The official galleries of acosta!, one of Japan’s largest cosplay events. From Ikebukuro Sunshine City to a rooftop deck in Yokohama, event photographers capture costumes against the backdrop of the city.",
-        "ja": "日本最大級のコスプレイベント「acosta!」の公式ギャラリー。池袋サンシャインシティから横浜の屋上デッキまで、街を背景にしたコスプレ姿をイベントカメラマンの写真で楽しめます。",
-        "ko": "일본 최대 규모 코스프레 행사 중 하나인 acosta!의 공식 현장 갤러리입니다. 이케부쿠로 선샤인시티부터 요코하마의 옥상 데크까지, 행사 사진가가 도시를 배경으로 코스프레를 담았습니다."
+        "zh-Hans": "日本角色扮演活动acosta!的官方摄影档案，收录主办方在池袋等地举办活动的现场相册与扮装人像。",
+        "zh-Hant": "日本角色扮演活動acosta!的官方攝影檔案，收錄主辦單位在池袋等地舉辦活動的現場相簿與扮裝人像。",
+        "en": "The official photo archive of Japan’s acosta! cosplay events contains event galleries and portraits from Ikebukuro and other venues.",
+        "ja": "日本のコスプレイベントacosta!の公式写真アーカイブ。池袋など各会場のイベント写真やコスプレイヤーのポートレートを収録する。",
+        "ko": "일본 코스프레 행사 acosta!의 공식 사진 아카이브로, 이케부쿠로 등 여러 개최지의 현장 사진과 코스플레이어 인물 사진을 수록한다."
       }
     }
+  },
+  "localizedDescriptions": {
+    "zh-Hans": "日本角色扮演活动acosta!的官方摄影档案，收录主办方在池袋等地举办活动的现场相册与扮装人像。",
+    "zh-Hant": "日本角色扮演活動acosta!的官方攝影檔案，收錄主辦單位在池袋等地舉辦活動的現場相簿與扮裝人像。",
+    "en": "The official photo archive of Japan’s acosta! cosplay events contains event galleries and portraits from Ikebukuro and other venues.",
+    "ja": "日本のコスプレイベントacosta!の公式写真アーカイブ。池袋など各会場のイベント写真やコスプレイヤーのポートレートを収録する。",
+    "ko": "일본 코스프레 행사 acosta!의 공식 사진 아카이브로, 이케부쿠로 등 여러 개최지의 현장 사진과 코스플레이어 인물 사진을 수록한다."
   }
 }

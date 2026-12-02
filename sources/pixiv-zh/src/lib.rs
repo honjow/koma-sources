@@ -6,7 +6,7 @@ use koma_source_sdk::{
     json_utils::*,
     source::{SourceCapabilities, SourceInfo},
 };
-const SOURCE_INFO:SourceInfo=SourceInfo{id:"com.pixiv.zh.koma",name:"pixiv",version:"0.1.20",api_version:"0.2",language:"zh",author:"Koma",description: "在 pixiv 讀創作者自己發表的全年齡漫畫。可以先看一篇獨立短作，喜歡這個畫風或人物，再順著作者和系列接著讀。",content_rating:"nsfw"};
+const SOURCE_INFO:SourceInfo=SourceInfo{id:"com.pixiv.zh.koma",name:"pixiv",version:"0.1.21",api_version:"0.2",language:"zh",author:"Koma",description: "pixiv 是日本插畫與漫畫投稿社群，此漫畫目錄收錄創作者發表的全年齡單篇與原創系列。",content_rating:"nsfw"};
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {
     search: true,
     manga_detail: true,

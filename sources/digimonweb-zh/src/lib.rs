@@ -28,7 +28,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "薮野展也绘制的官方漫画《DIGIMON DREAMERS》中文版。爱打游戏的鼓堂律被召进数码世界，和自己养大的脉冲兽一起寻找打破进化诅咒的办法。",
+    description: "数码宝贝官网发布的《DIGIMON DREAMERS》中文版，由薮野展也绘制，以少年鼓堂律与脉冲兽为主角。",
     content_rating: "safe",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

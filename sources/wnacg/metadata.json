@@ -131,11 +131,11 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "绅士漫画以成人同人志和汉化本为主，既能找熟悉角色的二次创作，也能看到单行本之外的插画集与角色扮演摄影。",
-        "zh-Hant": "紳士漫畫以成人同人誌和漢化本為主，既能找熟悉角色的二次創作，也能看到單行本之外的插畫集與角色扮演攝影。",
-        "en": "WNACG specializes in adult doujinshi and Chinese translations, with fan works featuring familiar characters alongside collected manga, illustration sets, and cosplay photography.",
-        "ja": "成人向け同人誌や中国語訳が中心のギャラリー。おなじみのキャラクターの二次創作から、単行本、イラスト集、コスプレ写真まで揃います。",
-        "ko": "성인 동인지와 중국어 번역본이 중심인 갤러리입니다. 익숙한 캐릭터의 2차 창작부터 단행본, 일러스트 모음, 코스프레 사진까지 만날 수 있습니다."
+        "zh-Hans": "绅士漫画是中文成人漫画与图集网站，以同人志和成人漫画中文译本为主，也收录插画集与角色扮演摄影。",
+        "zh-Hant": "紳士漫畫是中文成人漫畫與圖集網站，以同人誌和成人漫畫中文譯本為主，也收錄插畫集與角色扮演攝影。",
+        "en": "WNACG is a Chinese-language adult comics and image site with doujinshi, translated adult manga, illustration books and cosplay photography.",
+        "ja": "紳士漫畫は中国語の成人向け漫画・画像サイト。同人誌や成人向け漫画の中国語訳を中心に、イラスト集やコスプレ写真も掲載する。",
+        "ko": "WNACG는 중국어 성인 만화 및 화보 사이트로, 동인지와 성인 만화의 중국어 번역본을 중심으로 일러스트집과 코스프레 사진도 수록한다."
       }
     }
   },
@@ -146,24 +146,24 @@
     ]
   },
   "localizedDescriptions": {
-    "zh-Hans": "绅士漫画以成人同人志和汉化本为主，既能找熟悉角色的二次创作，也能看到单行本之外的插画集与角色扮演摄影。",
-    "zh-Hant": "紳士漫畫以成人同人誌和漢化本為主，既能找熟悉角色的二次創作，也能看到單行本之外的插畫集與角色扮演攝影。",
-    "en": "WNACG specializes in adult doujinshi and Chinese translations, with fan works featuring familiar characters alongside collected manga, illustration sets, and cosplay photography.",
-    "ja": "成人向け同人誌や中国語訳が中心のギャラリー。おなじみのキャラクターの二次創作から、単行本、イラスト集、コスプレ写真まで揃います。",
-    "ko": "성인 동인지와 중국어 번역본이 중심인 갤러리입니다. 익숙한 캐릭터의 2차 창작부터 단행본, 일러스트 모음, 코스프레 사진까지 만날 수 있습니다."
+    "zh-Hans": "绅士漫画是中文成人漫画与图集网站，以同人志和成人漫画中文译本为主，也收录插画集与角色扮演摄影。",
+    "zh-Hant": "紳士漫畫是中文成人漫畫與圖集網站，以同人誌和成人漫畫中文譯本為主，也收錄插畫集與角色扮演攝影。",
+    "en": "WNACG is a Chinese-language adult comics and image site with doujinshi, translated adult manga, illustration books and cosplay photography.",
+    "ja": "紳士漫畫は中国語の成人向け漫画・画像サイト。同人誌や成人向け漫画の中国語訳を中心に、イラスト集やコスプレ写真も掲載する。",
+    "ko": "WNACG는 중국어 성인 만화 및 화보 사이트로, 동인지와 성인 만화의 중국어 번역본을 중심으로 일러스트집과 코스프레 사진도 수록한다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hant",
     "texts": {
       "description": {
-        "zh-Hans": "绅士漫画以成人同人志和汉化本为主，既能找熟悉角色的二次创作，也能看到单行本之外的插画集与角色扮演摄影。",
-        "zh-Hant": "紳士漫畫以成人同人誌和漢化本為主，既能找熟悉角色的二次創作，也能看到單行本之外的插畫集與角色扮演攝影。",
-        "en": "WNACG specializes in adult doujinshi and Chinese translations, with fan works featuring familiar characters alongside collected manga, illustration sets, and cosplay photography.",
-        "ja": "成人向け同人誌や中国語訳が中心のギャラリー。おなじみのキャラクターの二次創作から、単行本、イラスト集、コスプレ写真まで揃います。",
-        "ko": "성인 동인지와 중국어 번역본이 중심인 갤러리입니다. 익숙한 캐릭터의 2차 창작부터 단행본, 일러스트 모음, 코스프레 사진까지 만날 수 있습니다."
+        "zh-Hans": "绅士漫画是中文成人漫画与图集网站，以同人志和成人漫画中文译本为主，也收录插画集与角色扮演摄影。",
+        "zh-Hant": "紳士漫畫是中文成人漫畫與圖集網站，以同人誌和成人漫畫中文譯本為主，也收錄插畫集與角色扮演攝影。",
+        "en": "WNACG is a Chinese-language adult comics and image site with doujinshi, translated adult manga, illustration books and cosplay photography.",
+        "ja": "紳士漫畫は中国語の成人向け漫画・画像サイト。同人誌や成人向け漫画の中国語訳を中心に、イラスト集やコスプレ写真も掲載する。",
+        "ko": "WNACG는 중국어 성인 만화 및 화보 사이트로, 동인지와 성인 만화의 중국어 번역본을 중심으로 일러스트집과 코스프레 사진도 수록한다."
       }
     }
   },
-  "version": "0.1.13"
+  "version": "0.1.14"
 }

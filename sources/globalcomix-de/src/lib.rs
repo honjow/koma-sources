@@ -2,7 +2,7 @@
 const SOURCE_INFO: SourceInfo = SourceInfo {
     id: "com.globalcomix.de.koma", name: "GlobalComix", version: env!("CARGO_PKG_VERSION"),
     api_version: "0.2", language: "de", author: "Koma source contributors",
-    description: "The German GlobalComix catalogue ranges from indie family dramas with buried secrets to cyberpunk stories about everyday people and science fiction told without dialogue.", content_rating: "nsfw",
+    description: "The German-language catalogue of the digital comics platform GlobalComix includes works published by independent creators.", content_rating: "nsfw",
 };
 const METADATA: &[u8] = include_bytes!("../metadata.json");
 const LANG: &[u8] = b"de";

@@ -3,7 +3,7 @@
   "name": "G33K-HQ Cosplay Galleries",
   "language": "en",
   "homepage": "https://g33khq.org/category/photography",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "author": "Koma source contributors",
   "contentRating": "suggestive",
   "nsfw": false,
@@ -162,11 +162,11 @@
         "ko": "G33K-HQ 코스프레 사진"
       },
       "source.description": {
-        "zh-Hans": "从加州漫展外的同好集合到场馆里的角色扮演合照，摄影师跟着人群走，拍出北美漫展里临时组队和重逢的热闹。",
-        "zh-Hant": "從加州漫展外的同好集合到場館裡的角色扮演合照，攝影師跟著人群走，拍出北美漫展裡臨時組隊與重逢的熱鬧。",
-        "en": "At California conventions like Fanime, photographers follow the crowd from outdoor fan meetups to cosplay group shots, catching the bustle of impromptu teams and reunions.",
-        "ja": "カリフォルニアのFanimeなどで、会場外のファンの集まりから館内のコスプレ集合写真まで、即席のチームや再会でにぎわう風景を写します。",
-        "ko": "캘리포니아의 패니메 같은 행사에서 야외 팬 모임과 전시장 코스프레 단체 사진을 담아, 즉석에서 팀을 꾸리고 다시 만나는 현장의 활기를 전합니다."
+        "zh-Hans": "美国流行文化媒体的摄影栏目，以加州动漫展的角色扮演肖像和同好团体合照为主。",
+        "zh-Hant": "美國流行文化媒體的攝影專欄，以加州動漫展的角色扮演肖像和同好團體合照為主。",
+        "en": "G33K-HQ’s photography section covers California anime conventions through cosplay portraits and group photographs.",
+        "ja": "米国のポップカルチャーメディア G33K-HQ の写真欄。カリフォルニア州のアニメイベントで撮影されたコスプレの個人写真や集合写真を中心とする。",
+        "ko": "미국 대중문화 매체 G33K-HQ의 사진 코너로, 캘리포니아 애니메이션 행사에서 촬영한 코스프레 인물 사진과 단체 사진을 주로 싣는다."
       },
       "source.author": {
         "zh-Hans": "Koma source contributors",
@@ -216,22 +216,22 @@
     }
   ],
   "localizedDescriptions": {
-    "zh-Hans": "从加州漫展外的同好集合到场馆里的角色扮演合照，摄影师跟着人群走，拍出北美漫展里临时组队和重逢的热闹。",
-    "zh-Hant": "從加州漫展外的同好集合到場館裡的角色扮演合照，攝影師跟著人群走，拍出北美漫展裡臨時組隊與重逢的熱鬧。",
-    "en": "At California conventions like Fanime, photographers follow the crowd from outdoor fan meetups to cosplay group shots, catching the bustle of impromptu teams and reunions.",
-    "ja": "カリフォルニアのFanimeなどで、会場外のファンの集まりから館内のコスプレ集合写真まで、即席のチームや再会でにぎわう風景を写します。",
-    "ko": "캘리포니아의 패니메 같은 행사에서 야외 팬 모임과 전시장 코스프레 단체 사진을 담아, 즉석에서 팀을 꾸리고 다시 만나는 현장의 활기를 전합니다."
+    "zh-Hans": "美国流行文化媒体的摄影栏目，以加州动漫展的角色扮演肖像和同好团体合照为主。",
+    "zh-Hant": "美國流行文化媒體的攝影專欄，以加州動漫展的角色扮演肖像和同好團體合照為主。",
+    "en": "G33K-HQ’s photography section covers California anime conventions through cosplay portraits and group photographs.",
+    "ja": "米国のポップカルチャーメディア G33K-HQ の写真欄。カリフォルニア州のアニメイベントで撮影されたコスプレの個人写真や集合写真を中心とする。",
+    "ko": "미국 대중문화 매체 G33K-HQ의 사진 코너로, 캘리포니아 애니메이션 행사에서 촬영한 코스프레 인물 사진과 단체 사진을 주로 싣는다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "en",
     "texts": {
       "description": {
-        "zh-Hans": "从加州漫展外的同好集合到场馆里的角色扮演合照，摄影师跟着人群走，拍出北美漫展里临时组队和重逢的热闹。",
-        "zh-Hant": "從加州漫展外的同好集合到場館裡的角色扮演合照，攝影師跟著人群走，拍出北美漫展裡臨時組隊與重逢的熱鬧。",
-        "en": "At California conventions like Fanime, photographers follow the crowd from outdoor fan meetups to cosplay group shots, catching the bustle of impromptu teams and reunions.",
-        "ja": "カリフォルニアのFanimeなどで、会場外のファンの集まりから館内のコスプレ集合写真まで、即席のチームや再会でにぎわう風景を写します。",
-        "ko": "캘리포니아의 패니메 같은 행사에서 야외 팬 모임과 전시장 코스프레 단체 사진을 담아, 즉석에서 팀을 꾸리고 다시 만나는 현장의 활기를 전합니다."
+        "zh-Hans": "美国流行文化媒体的摄影栏目，以加州动漫展的角色扮演肖像和同好团体合照为主。",
+        "zh-Hant": "美國流行文化媒體的攝影專欄，以加州動漫展的角色扮演肖像和同好團體合照為主。",
+        "en": "G33K-HQ’s photography section covers California anime conventions through cosplay portraits and group photographs.",
+        "ja": "米国のポップカルチャーメディア G33K-HQ の写真欄。カリフォルニア州のアニメイベントで撮影されたコスプレの個人写真や集合写真を中心とする。",
+        "ko": "미국 대중문화 매체 G33K-HQ의 사진 코너로, 캘리포니아 애니메이션 행사에서 촬영한 코스프레 인물 사진과 단체 사진을 주로 싣는다."
       }
     }
   }

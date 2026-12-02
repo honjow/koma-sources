@@ -1,23 +1,23 @@
 {
-  "version": "0.1.3",
+  "version": "0.1.4",
   "supportsFilters": false,
   "localizedDescriptions": {
-    "zh-Hans": "读漫屋主打人气网文改编的长篇国漫，修炼升级、搞笑吐槽与热血打斗都能一口气追下去。",
-    "zh-Hant": "讀漫屋主打人氣網路小說改編的長篇中國漫畫，修練升級、搞笑吐槽和熱血打鬥，一話接一話看得過癮。",
-    "en": "Dumanwu focuses on long-running Chinese comics adapted from popular web novels. Settle in for cultivation, wisecracks, and action-packed fights.",
-    "ja": "読漫屋では、人気ウェブ小説を原作とする中国の長編漫画が中心。修行で強くなる展開や笑えるツッコミ、熱いバトルを一気に追えます。",
-    "ko": "두만우는 인기 웹소설을 각색한 중국 장편 만화가 중심입니다. 수련하며 강해지는 이야기와 재치 있는 농담, 열띤 전투를 한꺼번에 즐길 수 있습니다."
+    "zh-Hans": "读漫屋是中文漫画网站，收录连载及完结国漫，内容包括网络小说改编的玄幻与修仙长篇。",
+    "zh-Hant": "讀漫屋是中文漫畫網站，收錄連載及完結的中國漫畫，包括網路小說改編的玄幻與修仙長篇。",
+    "en": "Dumanwu is a Chinese-language comics site with ongoing and completed Chinese series, including fantasy and cultivation comics adapted from web novels.",
+    "ja": "讀漫屋は中国語の漫画サイトで、ウェブ小説を原作とする玄幻・修仙漫画など、中国の連載作品や完結作品を掲載する。",
+    "ko": "두만우는 중국어 만화 사이트로, 웹소설을 각색한 판타지와 수선물 등 중국 만화의 연재작과 완결작을 수록한다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hant",
     "texts": {
       "description": {
-        "zh-Hans": "读漫屋主打人气网文改编的长篇国漫，修炼升级、搞笑吐槽与热血打斗都能一口气追下去。",
-        "zh-Hant": "讀漫屋主打人氣網路小說改編的長篇中國漫畫，修練升級、搞笑吐槽和熱血打鬥，一話接一話看得過癮。",
-        "en": "Dumanwu focuses on long-running Chinese comics adapted from popular web novels. Settle in for cultivation, wisecracks, and action-packed fights.",
-        "ja": "読漫屋では、人気ウェブ小説を原作とする中国の長編漫画が中心。修行で強くなる展開や笑えるツッコミ、熱いバトルを一気に追えます。",
-        "ko": "두만우는 인기 웹소설을 각색한 중국 장편 만화가 중심입니다. 수련하며 강해지는 이야기와 재치 있는 농담, 열띤 전투를 한꺼번에 즐길 수 있습니다."
+        "zh-Hans": "读漫屋是中文漫画网站，收录连载及完结国漫，内容包括网络小说改编的玄幻与修仙长篇。",
+        "zh-Hant": "讀漫屋是中文漫畫網站，收錄連載及完結的中國漫畫，包括網路小說改編的玄幻與修仙長篇。",
+        "en": "Dumanwu is a Chinese-language comics site with ongoing and completed Chinese series, including fantasy and cultivation comics adapted from web novels.",
+        "ja": "讀漫屋は中国語の漫画サイトで、ウェブ小説を原作とする玄幻・修仙漫画など、中国の連載作品や完結作品を掲載する。",
+        "ko": "두만우는 중국어 만화 사이트로, 웹소설을 각색한 판타지와 수선물 등 중국 만화의 연재작과 완결작을 수록한다."
       }
     }
   },
@@ -28,11 +28,11 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "读漫屋主打人气网文改编的长篇国漫，修炼升级、搞笑吐槽与热血打斗都能一口气追下去。",
-        "zh-Hant": "讀漫屋主打人氣網路小說改編的長篇中國漫畫，修練升級、搞笑吐槽和熱血打鬥，一話接一話看得過癮。",
-        "en": "Dumanwu focuses on long-running Chinese comics adapted from popular web novels. Settle in for cultivation, wisecracks, and action-packed fights.",
-        "ja": "読漫屋では、人気ウェブ小説を原作とする中国の長編漫画が中心。修行で強くなる展開や笑えるツッコミ、熱いバトルを一気に追えます。",
-        "ko": "두만우는 인기 웹소설을 각색한 중국 장편 만화가 중심입니다. 수련하며 강해지는 이야기와 재치 있는 농담, 열띤 전투를 한꺼번에 즐길 수 있습니다."
+        "zh-Hans": "读漫屋是中文漫画网站，收录连载及完结国漫，内容包括网络小说改编的玄幻与修仙长篇。",
+        "zh-Hant": "讀漫屋是中文漫畫網站，收錄連載及完結的中國漫畫，包括網路小說改編的玄幻與修仙長篇。",
+        "en": "Dumanwu is a Chinese-language comics site with ongoing and completed Chinese series, including fantasy and cultivation comics adapted from web novels.",
+        "ja": "讀漫屋は中国語の漫画サイトで、ウェブ小説を原作とする玄幻・修仙漫画など、中国の連載作品や完結作品を掲載する。",
+        "ko": "두만우는 중국어 만화 사이트로, 웹소설을 각색한 판타지와 수선물 등 중국 만화의 연재작과 완결작을 수록한다."
       }
     }
   }

@@ -34,11 +34,11 @@
     "defaultLocale": "en",
     "messages": {
       "source.description": {
-        "zh-Hans": "阿拉伯语作者在这里连载双胞胎的日常笑话和城市奇幻，也能读到以古埃及神话为灵感的独立条漫阿语版。",
-        "zh-Hant": "阿拉伯語作者在這裡連載雙胞胎的日常笑話和城市奇幻，也能讀到以古埃及神話為靈感的獨立條漫阿語版。",
-        "en": "Arabic-speaking creators on NamiComi tell everyday comedies about twins and urban fantasy, alongside Arabic editions of indie webcomics inspired by ancient Egyptian myths.",
-        "ja": "アラビア語の作家が双子の日常コメディや都市ファンタジーを連載しています。古代エジプト神話に着想を得たインディーズの縦読み漫画のアラビア語版も読めます。",
-        "ko": "아랍어 창작자들이 쌍둥이의 일상 코미디와 도시 판타지를 연재합니다. 고대 이집트 신화에서 영감을 받은 인디 웹툰의 아랍어판도 볼 수 있습니다."
+        "zh-Hans": "独立漫画自出版平台 NamiComi 的阿拉伯语书目，收录创作者发布的作品，部分作品另有其他语种版本。",
+        "zh-Hant": "獨立漫畫自出版平台 NamiComi 的阿拉伯語書目，收錄創作者發表的作品，部分作品另有其他語言版本。",
+        "en": "The Arabic catalog of NamiComi, a platform for self-published comics. It lists works published by their creators, some of which also have editions in other languages.",
+        "ja": "漫画の自主出版プラットフォームNamiComiのアラビア語作品一覧。作者が公開した漫画を収録し、一部の作品には他言語版もある。",
+        "ko": "만화 자가 출판 플랫폼 NamiComi의 아랍어 작품 목록이다. 창작자가 직접 공개한 만화를 수록하며, 일부 작품은 다른 언어로도 발행된다."
       },
       "listing.popular": {
         "zh-Hans": "热门漫画",
@@ -497,11 +497,11 @@
         "ko": "NamiComi"
       },
       "description": {
-        "zh-Hans": "阿拉伯语作者在这里连载双胞胎的日常笑话和城市奇幻，也能读到以古埃及神话为灵感的独立条漫阿语版。",
-        "zh-Hant": "阿拉伯語作者在這裡連載雙胞胎的日常笑話和城市奇幻，也能讀到以古埃及神話為靈感的獨立條漫阿語版。",
-        "en": "Arabic-speaking creators on NamiComi tell everyday comedies about twins and urban fantasy, alongside Arabic editions of indie webcomics inspired by ancient Egyptian myths.",
-        "ja": "アラビア語の作家が双子の日常コメディや都市ファンタジーを連載しています。古代エジプト神話に着想を得たインディーズの縦読み漫画のアラビア語版も読めます。",
-        "ko": "아랍어 창작자들이 쌍둥이의 일상 코미디와 도시 판타지를 연재합니다. 고대 이집트 신화에서 영감을 받은 인디 웹툰의 아랍어판도 볼 수 있습니다."
+        "zh-Hans": "独立漫画自出版平台 NamiComi 的阿拉伯语书目，收录创作者发布的作品，部分作品另有其他语种版本。",
+        "zh-Hant": "獨立漫畫自出版平台 NamiComi 的阿拉伯語書目，收錄創作者發表的作品，部分作品另有其他語言版本。",
+        "en": "The Arabic catalog of NamiComi, a platform for self-published comics. It lists works published by their creators, some of which also have editions in other languages.",
+        "ja": "漫画の自主出版プラットフォームNamiComiのアラビア語作品一覧。作者が公開した漫画を収録し、一部の作品には他言語版もある。",
+        "ko": "만화 자가 출판 플랫폼 NamiComi의 아랍어 작품 목록이다. 창작자가 직접 공개한 만화를 수록하며, 일부 작품은 다른 언어로도 발행된다."
       },
       "author": {
         "zh-Hans": "Koma 书源贡献者",
@@ -512,5 +512,12 @@
       }
     }
   },
-  "version": "0.1.1"
+  "version": "0.1.2",
+  "localizedDescriptions": {
+    "zh-Hans": "独立漫画自出版平台 NamiComi 的阿拉伯语书目，收录创作者发布的作品，部分作品另有其他语种版本。",
+    "zh-Hant": "獨立漫畫自出版平台 NamiComi 的阿拉伯語書目，收錄創作者發表的作品，部分作品另有其他語言版本。",
+    "en": "The Arabic catalog of NamiComi, a platform for self-published comics. It lists works published by their creators, some of which also have editions in other languages.",
+    "ja": "漫画の自主出版プラットフォームNamiComiのアラビア語作品一覧。作者が公開した漫画を収録し、一部の作品には他言語版もある。",
+    "ko": "만화 자가 출판 플랫폼 NamiComi의 아랍어 작품 목록이다. 창작자가 직접 공개한 만화를 수록하며, 일부 작품은 다른 언어로도 발행된다."
+  }
 }

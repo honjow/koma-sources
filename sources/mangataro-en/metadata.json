@@ -1,5 +1,5 @@
 {
-  "version": "0.1.1",
+  "version": "0.1.2",
   "icon": "icon.png",
   "homepage": "https://mangataro.org/",
   "minAppVersion": "1.5.5",
@@ -11,11 +11,11 @@
     "ko": "MangaTaro"
   },
   "localizedDescriptions": {
-    "zh-Hans": "MangaTaro 的英语漫画书库里，既有传统分镜的日漫，也有适合一口气追下去的韩式武林长条和中式修仙漫画。",
-    "zh-Hant": "MangaTaro 的英語漫畫書庫裡，既有傳統分鏡的日漫，也有適合一口氣追下去的韓式武林條漫與中式修仙漫畫。",
-    "en": "MangaTaro’s English-language library pairs traditional Japanese manga with binge-worthy Korean murim webtoons and Chinese cultivation sagas.",
-    "ja": "英語で読む日本のページ漫画に加え、韓国の武林ウェブトゥーンや中国の修仙ものも。武術や修行を描く長編を一気に読みたいときにぴったりです。",
-    "ko": "영어로 읽는 일본 만화부터 한국 무림 웹툰과 중국 수선물까지 모여 있습니다. 무술과 수련을 그린 장편을 몰아 읽기 좋습니다."
+    "zh-Hans": "英语漫画网站，收录日本漫画、韩国武侠条漫及中国修仙网漫等作品的英语译本。",
+    "zh-Hant": "英語漫畫網站，收錄日本漫畫、韓國武俠條漫及中國修仙網漫等作品的英語譯本。",
+    "en": "MangaTaro is a comics site that hosts English translations of Japanese manga, Korean martial arts webtoons and Chinese cultivation comics.",
+    "ja": "MangaTaroは、日本の漫画、韓国の武侠ウェブトゥーン、中国の修仙ウェブ漫画などの英訳を掲載するサイト。",
+    "ko": "MangaTaro는 일본 만화, 한국 무협 웹툰, 중국 수선 웹 만화 등의 영어 번역본을 수록하는 만화 사이트다."
   },
   "localization": {
     "version": 1,
@@ -120,11 +120,11 @@
         "ko": "MangaTaro"
       },
       "source.description": {
-        "zh-Hans": "MangaTaro 的英语漫画书库里，既有传统分镜的日漫，也有适合一口气追下去的韩式武林长条和中式修仙漫画。",
-        "zh-Hant": "MangaTaro 的英語漫畫書庫裡，既有傳統分鏡的日漫，也有適合一口氣追下去的韓式武林條漫與中式修仙漫畫。",
-        "en": "MangaTaro’s English-language library pairs traditional Japanese manga with binge-worthy Korean murim webtoons and Chinese cultivation sagas.",
-        "ja": "英語で読む日本のページ漫画に加え、韓国の武林ウェブトゥーンや中国の修仙ものも。武術や修行を描く長編を一気に読みたいときにぴったりです。",
-        "ko": "영어로 읽는 일본 만화부터 한국 무림 웹툰과 중국 수선물까지 모여 있습니다. 무술과 수련을 그린 장편을 몰아 읽기 좋습니다."
+        "zh-Hans": "英语漫画网站，收录日本漫画、韩国武侠条漫及中国修仙网漫等作品的英语译本。",
+        "zh-Hant": "英語漫畫網站，收錄日本漫畫、韓國武俠條漫及中國修仙網漫等作品的英語譯本。",
+        "en": "MangaTaro is a comics site that hosts English translations of Japanese manga, Korean martial arts webtoons and Chinese cultivation comics.",
+        "ja": "MangaTaroは、日本の漫画、韓国の武侠ウェブトゥーン、中国の修仙ウェブ漫画などの英訳を掲載するサイト。",
+        "ko": "MangaTaro는 일본 만화, 한국 무협 웹툰, 중국 수선 웹 만화 등의 영어 번역본을 수록하는 만화 사이트다."
       },
       "filter.genre": {
         "zh-Hans": "类型题材",
@@ -383,5 +383,18 @@
       ]
     }
   ],
-  "chapterOrder": "newest_first"
+  "chapterOrder": "newest_first",
+  "presentation": {
+    "version": 1,
+    "defaultLocale": "en",
+    "texts": {
+      "description": {
+        "zh-Hans": "英语漫画网站，收录日本漫画、韩国武侠条漫及中国修仙网漫等作品的英语译本。",
+        "zh-Hant": "英語漫畫網站，收錄日本漫畫、韓國武俠條漫及中國修仙網漫等作品的英語譯本。",
+        "en": "MangaTaro is a comics site that hosts English translations of Japanese manga, Korean martial arts webtoons and Chinese cultivation comics.",
+        "ja": "MangaTaroは、日本の漫画、韓国の武侠ウェブトゥーン、中国の修仙ウェブ漫画などの英訳を掲載するサイト。",
+        "ko": "MangaTaro는 일본 만화, 한국 무협 웹툰, 중국 수선 웹 만화 등의 영어 번역본을 수록하는 만화 사이트다."
+      }
+    }
+  }
 }

@@ -26,7 +26,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "紳士會所收錄遊戲和動漫角色的真人角色扮演寫真，同一角色常有不同服裝版本。每組按整冊編排，可以順著拍攝主題翻看。",
+    description: "紳士會所是中文寫真網站，收錄以動畫和遊戲角色為題材的真人角色扮演圖集，包含成人向內容。",
     content_rating: "unknown",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

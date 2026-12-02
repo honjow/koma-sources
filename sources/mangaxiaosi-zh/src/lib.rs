@@ -18,7 +18,7 @@ fn request_origin(r: &[u8]) -> &'static [u8] {
         _ => WEB,
     }
 }
-const SOURCE_INFO:SourceInfo=SourceInfo{id:"com.mangaxiaosi.zh.koma",name:"Manga Xiao Si",version:env!("CARGO_PKG_VERSION"),api_version:"0.2",language:"zh",author:"Koma",description:"漫小肆偏爱发生在现代都市里的成人韩漫，从居酒屋打工到公司办公室，熟悉的场景常是故事的起点。作品卡上有剧情梗概，挑新连载时就能先看看故事怎么开场。",content_rating:"nsfw"};
+const SOURCE_INFO:SourceInfo=SourceInfo{id:"com.mangaxiaosi.zh.koma",name:"Manga Xiao Si",version:env!("CARGO_PKG_VERSION"),api_version:"0.2",language:"zh",author:"Koma",description:"漫小肆是收录中文译本的成人漫画网站，主要刊载以现代都市生活与人际关系为题材的韩国条漫。",content_rating:"nsfw"};
 #[allow(dead_code)]
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {
     search: true,

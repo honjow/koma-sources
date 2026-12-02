@@ -23,32 +23,32 @@
     "defaultLocale": "zh-Hans",
     "messages": {
       "source.description": {
-        "zh-Hans": "爱看漫把国漫玄幻长篇与韩式奇幻条漫放在同一书库，主打主角逆袭成长题材，换画风追更很方便。",
-        "zh-Hant": "愛看漫把中國玄幻長篇與韓式奇幻條漫放在同一書庫，主打主角逆襲成長的故事，想換個畫風追連載也方便。",
-        "en": "Aikanman brings long-running Chinese fantasy comics and Korean fantasy webtoons into one catalog. Both offer plenty of underdog stories to follow in different art styles.",
-        "ja": "愛看漫では、中国の長編ファンタジー漫画と韓国の縦読みファンタジーを一緒に探せます。逆境から成長していく主人公の物語を、異なる絵柄で楽しめます。",
-        "ko": "아이칸만은 중국 판타지 장편과 한국 판타지 웹툰을 한데 모았습니다. 역경을 딛고 성장하는 주인공의 이야기를 서로 다른 화풍으로 골라 읽을 수 있습니다."
+        "zh-Hans": "爱看漫是中文网络漫画网站，收录中国大陆的玄幻连载和韩国奇幻条漫译本，常见主角成长题材。",
+        "zh-Hant": "愛看漫是中文網路漫畫網站，收錄中國大陸的玄幻連載和韓國奇幻條漫譯本，常見主角成長題材。",
+        "en": "iKanManhua is a Chinese-language webcomics site featuring mainland Chinese fantasy series and translations of Korean fantasy webtoons, often centered on a protagonist’s growth.",
+        "ja": "愛看漫は中国語のウェブ漫画サイトで、中国大陸の玄幻漫画と韓国のファンタジーウェブトゥーンの翻訳版を掲載する。主人公の成長を描いた連載が多い。",
+        "ko": "아이칸만은 중국어 웹만화 사이트로, 중국 본토의 현환 연재작과 한국 판타지 웹툰의 번역판을 수록한다. 주인공의 성장을 다룬 작품이 많다."
       }
     }
   },
-  "version": "0.1.6",
+  "version": "0.1.7",
   "localizedDescriptions": {
-    "zh-Hans": "爱看漫把国漫玄幻长篇与韩式奇幻条漫放在同一书库，主打主角逆袭成长题材，换画风追更很方便。",
-    "zh-Hant": "愛看漫把中國玄幻長篇與韓式奇幻條漫放在同一書庫，主打主角逆襲成長的故事，想換個畫風追連載也方便。",
-    "en": "Aikanman brings long-running Chinese fantasy comics and Korean fantasy webtoons into one catalog. Both offer plenty of underdog stories to follow in different art styles.",
-    "ja": "愛看漫では、中国の長編ファンタジー漫画と韓国の縦読みファンタジーを一緒に探せます。逆境から成長していく主人公の物語を、異なる絵柄で楽しめます。",
-    "ko": "아이칸만은 중국 판타지 장편과 한국 판타지 웹툰을 한데 모았습니다. 역경을 딛고 성장하는 주인공의 이야기를 서로 다른 화풍으로 골라 읽을 수 있습니다."
+    "zh-Hans": "爱看漫是中文网络漫画网站，收录中国大陆的玄幻连载和韩国奇幻条漫译本，常见主角成长题材。",
+    "zh-Hant": "愛看漫是中文網路漫畫網站，收錄中國大陸的玄幻連載和韓國奇幻條漫譯本，常見主角成長題材。",
+    "en": "iKanManhua is a Chinese-language webcomics site featuring mainland Chinese fantasy series and translations of Korean fantasy webtoons, often centered on a protagonist’s growth.",
+    "ja": "愛看漫は中国語のウェブ漫画サイトで、中国大陸の玄幻漫画と韓国のファンタジーウェブトゥーンの翻訳版を掲載する。主人公の成長を描いた連載が多い。",
+    "ko": "아이칸만은 중국어 웹만화 사이트로, 중국 본토의 현환 연재작과 한국 판타지 웹툰의 번역판을 수록한다. 주인공의 성장을 다룬 작품이 많다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hans",
     "texts": {
       "description": {
-        "zh-Hans": "爱看漫把国漫玄幻长篇与韩式奇幻条漫放在同一书库，主打主角逆袭成长题材，换画风追更很方便。",
-        "zh-Hant": "愛看漫把中國玄幻長篇與韓式奇幻條漫放在同一書庫，主打主角逆襲成長的故事，想換個畫風追連載也方便。",
-        "en": "Aikanman brings long-running Chinese fantasy comics and Korean fantasy webtoons into one catalog. Both offer plenty of underdog stories to follow in different art styles.",
-        "ja": "愛看漫では、中国の長編ファンタジー漫画と韓国の縦読みファンタジーを一緒に探せます。逆境から成長していく主人公の物語を、異なる絵柄で楽しめます。",
-        "ko": "아이칸만은 중국 판타지 장편과 한국 판타지 웹툰을 한데 모았습니다. 역경을 딛고 성장하는 주인공의 이야기를 서로 다른 화풍으로 골라 읽을 수 있습니다."
+        "zh-Hans": "爱看漫是中文网络漫画网站，收录中国大陆的玄幻连载和韩国奇幻条漫译本，常见主角成长题材。",
+        "zh-Hant": "愛看漫是中文網路漫畫網站，收錄中國大陸的玄幻連載和韓國奇幻條漫譯本，常見主角成長題材。",
+        "en": "iKanManhua is a Chinese-language webcomics site featuring mainland Chinese fantasy series and translations of Korean fantasy webtoons, often centered on a protagonist’s growth.",
+        "ja": "愛看漫は中国語のウェブ漫画サイトで、中国大陸の玄幻漫画と韓国のファンタジーウェブトゥーンの翻訳版を掲載する。主人公の成長を描いた連載が多い。",
+        "ko": "아이칸만은 중국어 웹만화 사이트로, 중국 본토의 현환 연재작과 한국 판타지 웹툰의 번역판을 수록한다. 주인공의 성장을 다룬 작품이 많다."
       }
     }
   }

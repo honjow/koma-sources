@@ -17,7 +17,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "把国产仙侠、韩国条漫和日本连载放在一起追，中文更新卡会写到具体季与话，长篇主线、番外和特别篇也容易分辨。",
+    description: "喵趣漫画是中文漫画网站，收录国产仙侠漫画、韩国条漫和日本连载漫画，部分作品包含番外与特别篇。",
     content_rating: "safe",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

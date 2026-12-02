@@ -4,7 +4,7 @@
   "homepage": "https://wunau.com/abukuma",
   "language": "zh-Hant",
   "author": "Koma source contributors",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "nsfw": false,
   "contentRating": "safe",
   "minAppVersion": "1.5.5",
@@ -216,11 +216,11 @@
         "ko": "阿布熊 Abukuma"
       },
       "source.description": {
-        "zh-Hans": "台湾创作品牌 WÜNAU 笔下，阿布熊和鹅吉把雨天、出门和朋友相处的小插曲，变成带着温柔幽默的繁体中文短篇。",
-        "zh-Hant": "臺灣創作品牌 WÜNAU 筆下，阿布熊和鵝吉把雨天、出門和朋友相處的小插曲，變成帶著溫柔幽默的繁體中文短篇。",
-        "en": "Taiwanese creator brand WÜNAU turns rainy days, outings, and little moments between friends into gently funny Traditional Chinese short comics starring Abukuma and Goosey.",
-        "ja": "台湾の創作ブランドWÜNAUが描く阿布熊と鵝吉。雨の日やお出かけ、友だちとの小さな出来事を、やさしいユーモアの繁体字中国語短編にしています。",
-        "ko": "대만 창작 브랜드 WÜNAU의 아부쿠마와 어지가 비 오는 날, 외출, 친구와의 작은 일화를 다정한 유머가 담긴 번체 중국어 단편으로 그립니다."
+        "zh-Hans": "台湾创作品牌WÜNAU推出的繁体中文短篇漫画，以阿布熊和鹅吉为主角，描写朋友间的日常生活。",
+        "zh-Hant": "臺灣創作品牌WÜNAU推出的繁體中文短篇漫畫，以阿布熊和鵝吉為主角，描寫朋友間的日常生活。",
+        "en": "Abukuma is a Traditional Chinese short comic by the Taiwanese creative brand WÜNAU. It depicts the everyday lives of Abukuma and Goosey.",
+        "ja": "台湾のクリエイティブブランドWÜNAUによる繁体字中国語の短編漫画。阿布熊と鵝吉を主人公に、友人同士の日常を描く。",
+        "ko": "대만 창작 브랜드 WÜNAU의 번체 중국어 단편 만화로, 아부쿠마와 구시를 주인공으로 친구들의 일상을 그린다."
       }
     }
   },
@@ -232,22 +232,22 @@
     "ko": "阿布熊 Abukuma"
   },
   "localizedDescriptions": {
-    "zh-Hans": "台湾创作品牌 WÜNAU 笔下，阿布熊和鹅吉把雨天、出门和朋友相处的小插曲，变成带着温柔幽默的繁体中文短篇。",
-    "zh-Hant": "臺灣創作品牌 WÜNAU 筆下，阿布熊和鵝吉把雨天、出門和朋友相處的小插曲，變成帶著溫柔幽默的繁體中文短篇。",
-    "en": "Taiwanese creator brand WÜNAU turns rainy days, outings, and little moments between friends into gently funny Traditional Chinese short comics starring Abukuma and Goosey.",
-    "ja": "台湾の創作ブランドWÜNAUが描く阿布熊と鵝吉。雨の日やお出かけ、友だちとの小さな出来事を、やさしいユーモアの繁体字中国語短編にしています。",
-    "ko": "대만 창작 브랜드 WÜNAU의 아부쿠마와 어지가 비 오는 날, 외출, 친구와의 작은 일화를 다정한 유머가 담긴 번체 중국어 단편으로 그립니다."
+    "zh-Hans": "台湾创作品牌WÜNAU推出的繁体中文短篇漫画，以阿布熊和鹅吉为主角，描写朋友间的日常生活。",
+    "zh-Hant": "臺灣創作品牌WÜNAU推出的繁體中文短篇漫畫，以阿布熊和鵝吉為主角，描寫朋友間的日常生活。",
+    "en": "Abukuma is a Traditional Chinese short comic by the Taiwanese creative brand WÜNAU. It depicts the everyday lives of Abukuma and Goosey.",
+    "ja": "台湾のクリエイティブブランドWÜNAUによる繁体字中国語の短編漫画。阿布熊と鵝吉を主人公に、友人同士の日常を描く。",
+    "ko": "대만 창작 브랜드 WÜNAU의 번체 중국어 단편 만화로, 아부쿠마와 구시를 주인공으로 친구들의 일상을 그린다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "en",
     "texts": {
       "description": {
-        "zh-Hans": "台湾创作品牌 WÜNAU 笔下，阿布熊和鹅吉把雨天、出门和朋友相处的小插曲，变成带着温柔幽默的繁体中文短篇。",
-        "zh-Hant": "臺灣創作品牌 WÜNAU 筆下，阿布熊和鵝吉把雨天、出門和朋友相處的小插曲，變成帶著溫柔幽默的繁體中文短篇。",
-        "en": "Taiwanese creator brand WÜNAU turns rainy days, outings, and little moments between friends into gently funny Traditional Chinese short comics starring Abukuma and Goosey.",
-        "ja": "台湾の創作ブランドWÜNAUが描く阿布熊と鵝吉。雨の日やお出かけ、友だちとの小さな出来事を、やさしいユーモアの繁体字中国語短編にしています。",
-        "ko": "대만 창작 브랜드 WÜNAU의 아부쿠마와 어지가 비 오는 날, 외출, 친구와의 작은 일화를 다정한 유머가 담긴 번체 중국어 단편으로 그립니다."
+        "zh-Hans": "台湾创作品牌WÜNAU推出的繁体中文短篇漫画，以阿布熊和鹅吉为主角，描写朋友间的日常生活。",
+        "zh-Hant": "臺灣創作品牌WÜNAU推出的繁體中文短篇漫畫，以阿布熊和鵝吉為主角，描寫朋友間的日常生活。",
+        "en": "Abukuma is a Traditional Chinese short comic by the Taiwanese creative brand WÜNAU. It depicts the everyday lives of Abukuma and Goosey.",
+        "ja": "台湾のクリエイティブブランドWÜNAUによる繁体字中国語の短編漫画。阿布熊と鵝吉を主人公に、友人同士の日常を描く。",
+        "ko": "대만 창작 브랜드 WÜNAU의 번체 중국어 단편 만화로, 아부쿠마와 구시를 주인공으로 친구들의 일상을 그린다."
       }
     }
   }

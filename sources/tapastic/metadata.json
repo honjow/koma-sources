@@ -4,32 +4,32 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "独立作者的英文彩色条漫与平台出品同台。小说改编是招牌，比如转世成魔法少年的故事就在这里从文字长篇变成条漫。",
-        "zh-Hant": "獨立作者的英文彩色條漫與平台出品同台。小說改編是招牌，例如轉世成魔法少年的故事就在這裡從文字長篇變成條漫。",
-        "en": "Independent English-language color webcomics share a home with Tapas Originals. Novel adaptations are a signature, including the story of a king reborn as a boy in a world of magic.",
-        "ja": "独立作家の英語カラー縦読み漫画とTapasのオリジナル作品が並びます。魔法の世界に少年として転生した王の物語など、小説の漫画化が見どころです。",
-        "ko": "독립 작가의 영어 컬러 웹툰과 타파스 오리지널을 함께 읽을 수 있습니다. 마법 세계의 소년으로 다시 태어난 왕의 이야기처럼 소설을 각색한 웹툰이 대표적입니다."
+        "zh-Hans": "Tapas 是以英语为主的数字漫画与小说平台，刊载独立创作者投稿、平台原创及小说改编条漫。",
+        "zh-Hant": "Tapas 是以英語為主的數位漫畫與小說平台，刊載獨立創作者投稿、平台原創及小說改編條漫。",
+        "en": "Tapas is a primarily English-language digital comics and fiction platform that publishes community submissions, Tapas Originals and webcomic adaptations of novels.",
+        "ja": "Tapasは英語を主とするデジタル漫画・小説プラットフォームで、個人作家の投稿作品、独自の連載、小説を原作とする縦読み漫画を掲載する。",
+        "ko": "Tapas는 영어를 주로 사용하는 디지털 만화·소설 플랫폼으로, 독립 창작자의 투고작과 자체 오리지널, 소설을 각색한 웹툰을 싣는다."
       }
     }
   },
-  "version": "0.1.6",
+  "version": "0.1.7",
   "localizedDescriptions": {
-    "zh-Hans": "独立作者的英文彩色条漫与平台出品同台。小说改编是招牌，比如转世成魔法少年的故事就在这里从文字长篇变成条漫。",
-    "zh-Hant": "獨立作者的英文彩色條漫與平台出品同台。小說改編是招牌，例如轉世成魔法少年的故事就在這裡從文字長篇變成條漫。",
-    "en": "Independent English-language color webcomics share a home with Tapas Originals. Novel adaptations are a signature, including the story of a king reborn as a boy in a world of magic.",
-    "ja": "独立作家の英語カラー縦読み漫画とTapasのオリジナル作品が並びます。魔法の世界に少年として転生した王の物語など、小説の漫画化が見どころです。",
-    "ko": "독립 작가의 영어 컬러 웹툰과 타파스 오리지널을 함께 읽을 수 있습니다. 마법 세계의 소년으로 다시 태어난 왕의 이야기처럼 소설을 각색한 웹툰이 대표적입니다."
+    "zh-Hans": "Tapas 是以英语为主的数字漫画与小说平台，刊载独立创作者投稿、平台原创及小说改编条漫。",
+    "zh-Hant": "Tapas 是以英語為主的數位漫畫與小說平台，刊載獨立創作者投稿、平台原創及小說改編條漫。",
+    "en": "Tapas is a primarily English-language digital comics and fiction platform that publishes community submissions, Tapas Originals and webcomic adaptations of novels.",
+    "ja": "Tapasは英語を主とするデジタル漫画・小説プラットフォームで、個人作家の投稿作品、独自の連載、小説を原作とする縦読み漫画を掲載する。",
+    "ko": "Tapas는 영어를 주로 사용하는 디지털 만화·소설 플랫폼으로, 독립 창작자의 투고작과 자체 오리지널, 소설을 각색한 웹툰을 싣는다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hant",
     "texts": {
       "description": {
-        "zh-Hans": "独立作者的英文彩色条漫与平台出品同台。小说改编是招牌，比如转世成魔法少年的故事就在这里从文字长篇变成条漫。",
-        "zh-Hant": "獨立作者的英文彩色條漫與平台出品同台。小說改編是招牌，例如轉世成魔法少年的故事就在這裡從文字長篇變成條漫。",
-        "en": "Independent English-language color webcomics share a home with Tapas Originals. Novel adaptations are a signature, including the story of a king reborn as a boy in a world of magic.",
-        "ja": "独立作家の英語カラー縦読み漫画とTapasのオリジナル作品が並びます。魔法の世界に少年として転生した王の物語など、小説の漫画化が見どころです。",
-        "ko": "독립 작가의 영어 컬러 웹툰과 타파스 오리지널을 함께 읽을 수 있습니다. 마법 세계의 소년으로 다시 태어난 왕의 이야기처럼 소설을 각색한 웹툰이 대표적입니다."
+        "zh-Hans": "Tapas 是以英语为主的数字漫画与小说平台，刊载独立创作者投稿、平台原创及小说改编条漫。",
+        "zh-Hant": "Tapas 是以英語為主的數位漫畫與小說平台，刊載獨立創作者投稿、平台原創及小說改編條漫。",
+        "en": "Tapas is a primarily English-language digital comics and fiction platform that publishes community submissions, Tapas Originals and webcomic adaptations of novels.",
+        "ja": "Tapasは英語を主とするデジタル漫画・小説プラットフォームで、個人作家の投稿作品、独自の連載、小説を原作とする縦読み漫画を掲載する。",
+        "ko": "Tapas는 영어를 주로 사용하는 디지털 만화·소설 플랫폼으로, 독립 창작자의 투고작과 자체 오리지널, 소설을 각색한 웹툰을 싣는다."
       }
     }
   }

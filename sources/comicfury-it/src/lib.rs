@@ -5,7 +5,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     language: "it",
     version: env!("CARGO_PKG_VERSION"),
     api_version: "0.2",
-    description: "Italian-language indie webcomics bring planetary science fiction together with fantasy by Italian creators, including editions made to carry stories across languages.",
+    description: "The Italian section of Comic Fury, an independent webcomic hosting community, lists comics published in Italian on sites run by their creators.",
     author: "Koma source contributors",
     content_rating: "unknown",
 };

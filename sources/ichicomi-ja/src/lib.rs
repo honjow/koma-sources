@@ -62,7 +62,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     language: "ja",
     version: env!("CARGO_PKG_VERSION"),
     api_version: "0.2",
-    description: "一迅社のレーベルを一か所で。コミック百合姫の恋、Comic REXの冒険、comic HOWLの怪談、comic POOLの日常ラブコメが楽しめます。",
+    description: "一迅プラスは一迅社の公式漫画サイトで、『コミック百合姫』『月刊Comic REX』や同社のウェブ漫画レーベルの作品を掲載する。",
     author: "Koma source contributors",
     content_rating: "safe",
 };

@@ -2,7 +2,7 @@
   "id": "com.checkplease.en.koma",
   "sourceId": "com.checkplease.en.koma",
   "name": "Check, Please!",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "language": "en",
   "homepage": "https://www.checkpleasecomic.com/archive/",
   "author": "Koma source contributors",
@@ -30,11 +30,11 @@
     "ko": "Check, Please!"
   },
   "localizedDescriptions": {
-    "zh-Hans": "Ngozi Ukazu 的大学冰球成长漫画：曾练花滑、爱烤派的 Eric 加入冰球队后找到归属，也对队长 Jack 动了心。",
-    "zh-Hant": "Ngozi Ukazu 的大學冰球成長漫畫：曾練花式滑冰、愛烤派的 Eric 加入冰球隊後找到歸屬，也對隊長 Jack 動了心。",
-    "en": "In Ngozi Ukazu’s college hockey comic, former figure skater and pie baker Eric finds his place on the team and falls for its captain, Jack.",
-    "ja": "ンゴジ・ウカズの大学アイスホッケー青春漫画。元フィギュア選手でパイ作りが好きなエリックは、チームに居場所を見つけ、主将のジャックに恋をする。",
-    "ko": "응고지 우카주의 대학 아이스하키 성장 만화. 파이 굽기를 좋아하는 전 피겨 선수 에릭은 팀에서 제자리를 찾고 주장 잭에게 반한다."
+    "zh-Hans": "美国漫画家恩戈齐·乌卡祖创作的英语网络漫画，以大学冰球队成员的成长与恋爱为主线。",
+    "zh-Hant": "美國漫畫家恩戈齊・烏卡祖創作的英語網路漫畫，以大學冰球隊成員的成長與戀愛為主線。",
+    "en": "Check, Please! is an English-language webcomic by American cartoonist Ngozi Ukazu about coming of age and romance on a college ice hockey team.",
+    "ja": "『Check, Please!』は米国の漫画家ンゴジ・ウカズによる英語のウェブコミック。大学のアイスホッケーチームの選手たちの成長と恋愛を描く。",
+    "ko": "《체크, 플리즈!》는 미국 만화가 응고지 우카주가 그린 영어 웹만화로, 대학 아이스하키팀 선수들의 성장과 연애를 다룬다."
   },
   "presentation": {
     "version": 1,
@@ -47,11 +47,11 @@
         "ko": "Check, Please!"
       },
       "description": {
-        "zh-Hans": "Ngozi Ukazu 的大学冰球成长漫画：曾练花滑、爱烤派的 Eric 加入冰球队后找到归属，也对队长 Jack 动了心。",
-        "zh-Hant": "Ngozi Ukazu 的大學冰球成長漫畫：曾練花式滑冰、愛烤派的 Eric 加入冰球隊後找到歸屬，也對隊長 Jack 動了心。",
-        "en": "In Ngozi Ukazu’s college hockey comic, former figure skater and pie baker Eric finds his place on the team and falls for its captain, Jack.",
-        "ja": "ンゴジ・ウカズの大学アイスホッケー青春漫画。元フィギュア選手でパイ作りが好きなエリックは、チームに居場所を見つけ、主将のジャックに恋をする。",
-        "ko": "응고지 우카주의 대학 아이스하키 성장 만화. 파이 굽기를 좋아하는 전 피겨 선수 에릭은 팀에서 제자리를 찾고 주장 잭에게 반한다."
+        "zh-Hans": "美国漫画家恩戈齐·乌卡祖创作的英语网络漫画，以大学冰球队成员的成长与恋爱为主线。",
+        "zh-Hant": "美國漫畫家恩戈齊・烏卡祖創作的英語網路漫畫，以大學冰球隊成員的成長與戀愛為主線。",
+        "en": "Check, Please! is an English-language webcomic by American cartoonist Ngozi Ukazu about coming of age and romance on a college ice hockey team.",
+        "ja": "『Check, Please!』は米国の漫画家ンゴジ・ウカズによる英語のウェブコミック。大学のアイスホッケーチームの選手たちの成長と恋愛を描く。",
+        "ko": "《체크, 플리즈!》는 미국 만화가 응고지 우카주가 그린 영어 웹만화로, 대학 아이스하키팀 선수들의 성장과 연애를 다룬다."
       }
     }
   },
@@ -249,11 +249,11 @@
         "ko": "최신순"
       },
       "source.description": {
-        "zh-Hans": "Ngozi Ukazu 的大学冰球成长漫画：曾练花滑、爱烤派的 Eric 加入冰球队后找到归属，也对队长 Jack 动了心。",
-        "zh-Hant": "Ngozi Ukazu 的大學冰球成長漫畫：曾練花式滑冰、愛烤派的 Eric 加入冰球隊後找到歸屬，也對隊長 Jack 動了心。",
-        "en": "In Ngozi Ukazu’s college hockey comic, former figure skater and pie baker Eric finds his place on the team and falls for its captain, Jack.",
-        "ja": "ンゴジ・ウカズの大学アイスホッケー青春漫画。元フィギュア選手でパイ作りが好きなエリックは、チームに居場所を見つけ、主将のジャックに恋をする。",
-        "ko": "응고지 우카주의 대학 아이스하키 성장 만화. 파이 굽기를 좋아하는 전 피겨 선수 에릭은 팀에서 제자리를 찾고 주장 잭에게 반한다."
+        "zh-Hans": "美国漫画家恩戈齐·乌卡祖创作的英语网络漫画，以大学冰球队成员的成长与恋爱为主线。",
+        "zh-Hant": "美國漫畫家恩戈齊・烏卡祖創作的英語網路漫畫，以大學冰球隊成員的成長與戀愛為主線。",
+        "en": "Check, Please! is an English-language webcomic by American cartoonist Ngozi Ukazu about coming of age and romance on a college ice hockey team.",
+        "ja": "『Check, Please!』は米国の漫画家ンゴジ・ウカズによる英語のウェブコミック。大学のアイスホッケーチームの選手たちの成長と恋愛を描く。",
+        "ko": "《체크, 플리즈!》는 미국 만화가 응고지 우카주가 그린 영어 웹만화로, 대학 아이스하키팀 선수들의 성장과 연애를 다룬다."
       },
       "status.unknown": {
         "zh-Hans": "未标明",

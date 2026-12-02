@@ -4,23 +4,23 @@
     "defaultLocale": "en",
     "texts": {
       "description": {
-        "zh-Hans": "兰德尔·门罗让火柴人聊数学、科学和程序员的怪念头，几笔就能画出冷幽默，原站悬停图注里往往还有一层笑料。",
-        "zh-Hant": "蘭德爾·門羅讓火柴人聊數學、科學和程式設計師的怪念頭，幾筆就能畫出冷幽默，原站滑鼠停留時的圖說往往還有一層笑料。",
-        "en": "Randall Munroe's stick figures find dry humor in math, science and programmer obsessions, often with an extra joke in the original site's hover text.",
-        "ja": "ランドール・マンローの棒人間が数学、科学、プログラマーのこだわりを乾いた笑いに。原サイトのマウスオーバー文にもオチが潜む。",
-        "ko": "랜들 먼로의 막대인간이 수학과 과학, 프로그래머의 별난 생각을 건조한 유머로 그린다. 원본 사이트의 마우스 오버 문구에도 종종 농담이 숨어 있다."
+        "zh-Hans": "兰德尔·门罗创作的英文网络漫画，以简笔人物表现数学、科学、计算机及日常生活题材，原作附有补充图注。",
+        "zh-Hant": "蘭德爾·門羅創作的英文網路漫畫，以簡筆人物表現數學、科學、電腦及日常生活題材，原作附有補充圖說。",
+        "en": "xkcd is Randall Munroe's English-language webcomic about mathematics, science, computing and daily life, with stick figures and hover captions.",
+        "ja": "xkcdはランドール・マンローによる英語のウェブ漫画。棒人間と補足のキャプションを用い、数学、科学、コンピューター、日常生活を題材にする。",
+        "ko": "xkcd는 랜들 먼로의 영어 웹코믹으로, 막대인간 그림과 부가 설명을 통해 수학, 과학, 컴퓨팅, 일상생활을 다룬다."
       }
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "兰德尔·门罗让火柴人聊数学、科学和程序员的怪念头，几笔就能画出冷幽默，原站悬停图注里往往还有一层笑料。",
-    "zh-Hant": "蘭德爾·門羅讓火柴人聊數學、科學和程式設計師的怪念頭，幾筆就能畫出冷幽默，原站滑鼠停留時的圖說往往還有一層笑料。",
-    "en": "Randall Munroe's stick figures find dry humor in math, science and programmer obsessions, often with an extra joke in the original site's hover text.",
-    "ja": "ランドール・マンローの棒人間が数学、科学、プログラマーのこだわりを乾いた笑いに。原サイトのマウスオーバー文にもオチが潜む。",
-    "ko": "랜들 먼로의 막대인간이 수학과 과학, 프로그래머의 별난 생각을 건조한 유머로 그린다. 원본 사이트의 마우스 오버 문구에도 종종 농담이 숨어 있다."
+    "zh-Hans": "兰德尔·门罗创作的英文网络漫画，以简笔人物表现数学、科学、计算机及日常生活题材，原作附有补充图注。",
+    "zh-Hant": "蘭德爾·門羅創作的英文網路漫畫，以簡筆人物表現數學、科學、電腦及日常生活題材，原作附有補充圖說。",
+    "en": "xkcd is Randall Munroe's English-language webcomic about mathematics, science, computing and daily life, with stick figures and hover captions.",
+    "ja": "xkcdはランドール・マンローによる英語のウェブ漫画。棒人間と補足のキャプションを用い、数学、科学、コンピューター、日常生活を題材にする。",
+    "ko": "xkcd는 랜들 먼로의 영어 웹코믹으로, 막대인간 그림과 부가 설명을 통해 수학, 과학, 컴퓨팅, 일상생활을 다룬다."
   },
   "useSearchForFilters": false,
-  "version": "0.1.1",
+  "version": "0.1.2",
   "localizedNames": {
     "zh-Hans": "xkcd",
     "zh-Hant": "xkcd",
@@ -35,11 +35,11 @@
     "defaultLocale": "en",
     "messages": {
       "source.description": {
-        "zh-Hans": "兰德尔·门罗让火柴人聊数学、科学和程序员的怪念头，几笔就能画出冷幽默，原站悬停图注里往往还有一层笑料。",
-        "zh-Hant": "蘭德爾·門羅讓火柴人聊數學、科學和程式設計師的怪念頭，幾筆就能畫出冷幽默，原站滑鼠停留時的圖說往往還有一層笑料。",
-        "en": "Randall Munroe's stick figures find dry humor in math, science and programmer obsessions, often with an extra joke in the original site's hover text.",
-        "ja": "ランドール・マンローの棒人間が数学、科学、プログラマーのこだわりを乾いた笑いに。原サイトのマウスオーバー文にもオチが潜む。",
-        "ko": "랜들 먼로의 막대인간이 수학과 과학, 프로그래머의 별난 생각을 건조한 유머로 그린다. 원본 사이트의 마우스 오버 문구에도 종종 농담이 숨어 있다."
+        "zh-Hans": "兰德尔·门罗创作的英文网络漫画，以简笔人物表现数学、科学、计算机及日常生活题材，原作附有补充图注。",
+        "zh-Hant": "蘭德爾·門羅創作的英文網路漫畫，以簡筆人物表現數學、科學、電腦及日常生活題材，原作附有補充圖說。",
+        "en": "xkcd is Randall Munroe's English-language webcomic about mathematics, science, computing and daily life, with stick figures and hover captions.",
+        "ja": "xkcdはランドール・マンローによる英語のウェブ漫画。棒人間と補足のキャプションを用い、数学、科学、コンピューター、日常生活を題材にする。",
+        "ko": "xkcd는 랜들 먼로의 영어 웹코믹으로, 막대인간 그림과 부가 설명을 통해 수학, 과학, 컴퓨팅, 일상생활을 다룬다."
       },
       "listing.popular": {
         "zh-Hans": "xkcd 漫画",

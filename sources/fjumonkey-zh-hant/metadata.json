@@ -6,32 +6,32 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "辅大猴用四格记下台湾生活里那些小尴尬和临时冒出的怪点子。短短几格就抖出包袱，读起来像朋友讲自己今天又碰到了什么怪事。",
-        "zh-Hant": "輔大猴用四格記下台灣生活裡的小尷尬和臨時冒出的怪點子。短短幾格就抖出包袱，讀起來像朋友在講自己今天又碰到什麼怪事。",
-        "en": "FJU Monkey packs awkward everyday moments and odd little ideas from life in Taiwan into four panels. Each punchline feels like a friend telling you what weird thing happened to them today.",
-        "ja": "輔大猴は台湾の日常で出くわす気まずい瞬間や、ふと浮かんだ妙な思いつきを四コマにします。友達から今日の珍事件を聞くような気楽さで読めます。",
-        "ko": "푸다원숭이는 대만의 일상에서 겪은 민망한 순간과 불쑥 떠오른 엉뚱한 생각을 네 컷에 담습니다. 친구가 오늘 겪은 별난 일을 들려주는 듯한 재미가 있습니다."
+        "zh-Hans": "台湾漫画作者辅大猴在个人博客发表的繁体中文四格漫画，题材取自日常生活与人际互动。",
+        "zh-Hant": "臺灣漫畫作者輔大猴在個人部落格發表的繁體中文四格漫畫，題材取自日常生活與人際互動。",
+        "en": "Taiwanese cartoonist FJU Monkey’s blog publishes four-panel comics in Traditional Chinese about everyday life and social interactions.",
+        "ja": "台湾の漫画家・輔大猴が個人ブログで発表する繁体字中国語の四コマ漫画。日常生活や人付き合いを題材とする。",
+        "ko": "대만 만화가 푸다허우가 개인 블로그에 발표한 번체 중국어 네 컷 만화로, 일상생활과 인간관계를 소재로 한다."
       }
     }
   },
-  "version": "0.1.7",
+  "version": "0.1.8",
   "localizedDescriptions": {
-    "zh-Hans": "辅大猴用四格记下台湾生活里那些小尴尬和临时冒出的怪点子。短短几格就抖出包袱，读起来像朋友讲自己今天又碰到了什么怪事。",
-    "zh-Hant": "輔大猴用四格記下台灣生活裡的小尷尬和臨時冒出的怪點子。短短幾格就抖出包袱，讀起來像朋友在講自己今天又碰到什麼怪事。",
-    "en": "FJU Monkey packs awkward everyday moments and odd little ideas from life in Taiwan into four panels. Each punchline feels like a friend telling you what weird thing happened to them today.",
-    "ja": "輔大猴は台湾の日常で出くわす気まずい瞬間や、ふと浮かんだ妙な思いつきを四コマにします。友達から今日の珍事件を聞くような気楽さで読めます。",
-    "ko": "푸다원숭이는 대만의 일상에서 겪은 민망한 순간과 불쑥 떠오른 엉뚱한 생각을 네 컷에 담습니다. 친구가 오늘 겪은 별난 일을 들려주는 듯한 재미가 있습니다."
+    "zh-Hans": "台湾漫画作者辅大猴在个人博客发表的繁体中文四格漫画，题材取自日常生活与人际互动。",
+    "zh-Hant": "臺灣漫畫作者輔大猴在個人部落格發表的繁體中文四格漫畫，題材取自日常生活與人際互動。",
+    "en": "Taiwanese cartoonist FJU Monkey’s blog publishes four-panel comics in Traditional Chinese about everyday life and social interactions.",
+    "ja": "台湾の漫画家・輔大猴が個人ブログで発表する繁体字中国語の四コマ漫画。日常生活や人付き合いを題材とする。",
+    "ko": "대만 만화가 푸다허우가 개인 블로그에 발표한 번체 중국어 네 컷 만화로, 일상생활과 인간관계를 소재로 한다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hant",
     "texts": {
       "description": {
-        "zh-Hans": "辅大猴用四格记下台湾生活里那些小尴尬和临时冒出的怪点子。短短几格就抖出包袱，读起来像朋友讲自己今天又碰到了什么怪事。",
-        "zh-Hant": "輔大猴用四格記下台灣生活裡的小尷尬和臨時冒出的怪點子。短短幾格就抖出包袱，讀起來像朋友在講自己今天又碰到什麼怪事。",
-        "en": "FJU Monkey packs awkward everyday moments and odd little ideas from life in Taiwan into four panels. Each punchline feels like a friend telling you what weird thing happened to them today.",
-        "ja": "輔大猴は台湾の日常で出くわす気まずい瞬間や、ふと浮かんだ妙な思いつきを四コマにします。友達から今日の珍事件を聞くような気楽さで読めます。",
-        "ko": "푸다원숭이는 대만의 일상에서 겪은 민망한 순간과 불쑥 떠오른 엉뚱한 생각을 네 컷에 담습니다. 친구가 오늘 겪은 별난 일을 들려주는 듯한 재미가 있습니다."
+        "zh-Hans": "台湾漫画作者辅大猴在个人博客发表的繁体中文四格漫画，题材取自日常生活与人际互动。",
+        "zh-Hant": "臺灣漫畫作者輔大猴在個人部落格發表的繁體中文四格漫畫，題材取自日常生活與人際互動。",
+        "en": "Taiwanese cartoonist FJU Monkey’s blog publishes four-panel comics in Traditional Chinese about everyday life and social interactions.",
+        "ja": "台湾の漫画家・輔大猴が個人ブログで発表する繁体字中国語の四コマ漫画。日常生活や人付き合いを題材とする。",
+        "ko": "대만 만화가 푸다허우가 개인 블로그에 발표한 번체 중국어 네 컷 만화로, 일상생활과 인간관계를 소재로 한다."
       }
     }
   }

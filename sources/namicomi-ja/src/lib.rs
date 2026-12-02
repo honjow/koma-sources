@@ -19,7 +19,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "ja",
     author: "Koma source contributors",
-    description: "Independent creators on NamiComi publish Japanese-language serials for readers around the world. Some have both Japanese and English editions, making them easy to read side by side or share with friends.",
+    description: "The Japanese catalog of NamiComi, a platform for self-published comics. It lists works published by their creators, some of which also have editions in other languages.",
     content_rating: "safe",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

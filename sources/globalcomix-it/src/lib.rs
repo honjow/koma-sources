@@ -1,7 +1,7 @@
 #![no_std]
 const SOURCE_INFO:SourceInfo=SourceInfo {
  id:"com.globalcomix.it.koma",name:"GlobalComix",version:env!("CARGO_PKG_VERSION"),api_version:"0.2",
- language:"it",author:"Koma source contributors",description:"GlobalComix in Italian features indie stories about a silent prince in a world of voice magic and superpowers on the streets of Milan, alongside Italian editions of comics from abroad.",content_rating:"nsfw",
+ language:"it",author:"Koma source contributors",description:"The Italian-language catalogue of the digital comics platform GlobalComix includes works published by independent creators.",content_rating:"nsfw",
 };
 const METADATA: &[u8] = include_bytes!("../metadata.json");
 const LANG: &[u8] = b"it";

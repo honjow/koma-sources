@@ -13,7 +13,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "快看的中國原創彩色條漫，從《谷圍南亭》的嶺南民俗懸疑，到獨家簽約的青春戀愛長篇，都用直式畫幅帶讀者入戲。",
+    description: "快看是中國大陸的中文漫畫平台，主要刊載原創全彩直式條漫，題材包括青春戀愛、懸疑和民俗奇幻。",
     content_rating: "safe",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

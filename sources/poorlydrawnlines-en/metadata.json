@@ -2,7 +2,7 @@
   "id": "com.poorlydrawnlines.en.koma",
   "sourceId": "com.poorlydrawnlines.en.koma",
   "name": "Poorly Drawn Lines",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "language": "en",
   "homepage": "https://poorlydrawnlines.com",
   "nsfw": false,
@@ -27,11 +27,11 @@
         "ko": "Poorly Drawn Lines"
       },
       "description": {
-        "zh-Hans": "雷扎·法拉兹曼德用寥寥几笔画出一本正经的动物，让平常的一句闲聊在最后一格拐进冷面又荒唐的笑话里。",
-        "zh-Hant": "雷札・法拉茲曼德用寥寥幾筆畫出一本正經的動物，讓平常的一句閒聊在最後一格拐進冷面又荒唐的笑話裡。",
-        "en": "Reza Farazmand gives his animals a few lines and a straight face, then lets an ordinary conversation take a wonderfully absurd turn in the last panel.",
-        "ja": "レザ・ファラズマンドが少ない線で描く、真顔の動物たち。何げない会話が最後のコマで不条理な笑いに転がります。",
-        "ko": "레자 파라즈만드는 몇 줄의 선으로 진지한 표정의 동물을 그립니다. 평범한 잡담은 마지막 칸에서 엉뚱하고 무심한 농담으로 뒤집힙니다."
+        "zh-Hans": "雷扎·法拉兹曼德创作的英文短篇网络漫画，以动物角色、日常对话和荒诞幽默为主要特色。",
+        "zh-Hant": "雷扎·法拉茲曼德創作的英語短篇網路漫畫，以動物角色、日常對話與荒誕幽默為主要特色。",
+        "en": "Poorly Drawn Lines is an English-language webcomic by Reza Farazmand, featuring animal characters, everyday dialogue and absurdist humor.",
+        "ja": "『Poorly Drawn Lines』はレザ・ファラズマンドによる英語の短編ウェブ漫画で、動物の登場人物や日常会話を題材とした不条理なユーモアを特徴とする。",
+        "ko": "《Poorly Drawn Lines》는 레자 파라즈맨드가 그린 영어 단편 웹코믹으로, 동물 캐릭터와 일상 대화를 소재로 부조리한 유머를 다룬다."
       }
     }
   },
@@ -264,11 +264,11 @@
         "ko": "Poorly Drawn Lines"
       },
       "source.description": {
-        "zh-Hans": "雷扎·法拉兹曼德用寥寥几笔画出一本正经的动物，让平常的一句闲聊在最后一格拐进冷面又荒唐的笑话里。",
-        "zh-Hant": "雷札・法拉茲曼德用寥寥幾筆畫出一本正經的動物，讓平常的一句閒聊在最後一格拐進冷面又荒唐的笑話裡。",
-        "en": "Reza Farazmand gives his animals a few lines and a straight face, then lets an ordinary conversation take a wonderfully absurd turn in the last panel.",
-        "ja": "レザ・ファラズマンドが少ない線で描く、真顔の動物たち。何げない会話が最後のコマで不条理な笑いに転がります。",
-        "ko": "레자 파라즈만드는 몇 줄의 선으로 진지한 표정의 동물을 그립니다. 평범한 잡담은 마지막 칸에서 엉뚱하고 무심한 농담으로 뒤집힙니다."
+        "zh-Hans": "雷扎·法拉兹曼德创作的英文短篇网络漫画，以动物角色、日常对话和荒诞幽默为主要特色。",
+        "zh-Hant": "雷扎·法拉茲曼德創作的英語短篇網路漫畫，以動物角色、日常對話與荒誕幽默為主要特色。",
+        "en": "Poorly Drawn Lines is an English-language webcomic by Reza Farazmand, featuring animal characters, everyday dialogue and absurdist humor.",
+        "ja": "『Poorly Drawn Lines』はレザ・ファラズマンドによる英語の短編ウェブ漫画で、動物の登場人物や日常会話を題材とした不条理なユーモアを特徴とする。",
+        "ko": "《Poorly Drawn Lines》는 레자 파라즈맨드가 그린 영어 단편 웹코믹으로, 동물 캐릭터와 일상 대화를 소재로 부조리한 유머를 다룬다."
       }
     }
   },
@@ -299,5 +299,12 @@
       "outputSha256": "70c49aa2aea2eaebae83ae55a9fa3d0f46e679a56965a1f862f7aca6e414862e",
       "processing": "原生像素仅转存RGBA；不放大、不裁切、不重绘，不添加阴影、圆角或底板。"
     }
+  },
+  "localizedDescriptions": {
+    "zh-Hans": "雷扎·法拉兹曼德创作的英文短篇网络漫画，以动物角色、日常对话和荒诞幽默为主要特色。",
+    "zh-Hant": "雷扎·法拉茲曼德創作的英語短篇網路漫畫，以動物角色、日常對話與荒誕幽默為主要特色。",
+    "en": "Poorly Drawn Lines is an English-language webcomic by Reza Farazmand, featuring animal characters, everyday dialogue and absurdist humor.",
+    "ja": "『Poorly Drawn Lines』はレザ・ファラズマンドによる英語の短編ウェブ漫画で、動物の登場人物や日常会話を題材とした不条理なユーモアを特徴とする。",
+    "ko": "《Poorly Drawn Lines》는 레자 파라즈맨드가 그린 영어 단편 웹코믹으로, 동물 캐릭터와 일상 대화를 소재로 부조리한 유머를 다룬다."
   }
 }

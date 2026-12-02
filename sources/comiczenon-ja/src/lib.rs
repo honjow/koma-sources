@@ -62,7 +62,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     language: "ja",
     version: env!("CARGO_PKG_VERSION"),
     api_version: "0.2",
-    description: "コアミックスのゼノンプラス。『終末のワルキューレ』シリーズでは神々と人類が対決し、漫画賞の受賞作では新しい才能の読切に出会えます。",
+    description: "ゼノンプラスはコアミックスの公式漫画サイトで、『月刊コミックゼノン』の作品、ウェブオリジナル連載、漫画賞の受賞読み切りを掲載する。",
     author: "Koma source contributors",
     content_rating: "mixed",
 };

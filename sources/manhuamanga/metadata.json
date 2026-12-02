@@ -21,32 +21,32 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "漫画manga 偏重中文长篇网漫与网文改编，从民俗异能到古风探案都能从头一路追下去。",
-        "zh-Hant": "漫畫manga 偏重中文長篇網漫與網文改編，從民俗異能到古風探案，都能從頭一路追下去。",
-        "en": "ManhuaManga specializes in long-running Chinese webcomics and web novel adaptations. Start from the beginning with stories of folklore-inspired powers or mysteries set in ancient China.",
-        "ja": "漫畫mangaでは、中国語の長編ウェブ漫画やウェブ小説のコミカライズが中心です。民間伝承と異能を織り交ぜた物語から、中国の時代ものの謎解きまで、最初から追えます。",
-        "ko": "만화manga는 중국어 장편 웹툰과 웹소설 원작 만화를 주로 다룹니다. 민속과 이능력을 엮은 이야기부터 중국 시대극 추리물까지 처음부터 이어 읽을 수 있습니다."
+        "zh-Hans": "以中文长篇网络漫画为主的漫画网站，收录网络小说改编作品，题材包括民俗奇幻与古装探案。",
+        "zh-Hant": "以中文長篇網路漫畫為主的漫畫網站，收錄網路小說改編作品，題材包括民俗奇幻與古裝探案。",
+        "en": "Manhua Manga is a site focused on long-running Chinese-language webcomics, including adaptations of web novels in genres such as folkloric fantasy and historical mystery.",
+        "ja": "漫畫mangaは中国語の長編ウェブ漫画を中心としたサイト。民間伝承を題材にしたファンタジーや時代ミステリーなど、ウェブ小説の漫画化作品を掲載する。",
+        "ko": "만화manga는 중국어 장편 웹 만화를 중심으로, 민속 판타지와 시대 추리 등 웹소설을 각색한 작품을 수록하는 사이트다."
       }
     }
   },
-  "version": "0.1.3",
+  "version": "0.1.4",
   "localizedDescriptions": {
-    "zh-Hans": "漫画manga 偏重中文长篇网漫与网文改编，从民俗异能到古风探案都能从头一路追下去。",
-    "zh-Hant": "漫畫manga 偏重中文長篇網漫與網文改編，從民俗異能到古風探案，都能從頭一路追下去。",
-    "en": "ManhuaManga specializes in long-running Chinese webcomics and web novel adaptations. Start from the beginning with stories of folklore-inspired powers or mysteries set in ancient China.",
-    "ja": "漫畫mangaでは、中国語の長編ウェブ漫画やウェブ小説のコミカライズが中心です。民間伝承と異能を織り交ぜた物語から、中国の時代ものの謎解きまで、最初から追えます。",
-    "ko": "만화manga는 중국어 장편 웹툰과 웹소설 원작 만화를 주로 다룹니다. 민속과 이능력을 엮은 이야기부터 중국 시대극 추리물까지 처음부터 이어 읽을 수 있습니다."
+    "zh-Hans": "以中文长篇网络漫画为主的漫画网站，收录网络小说改编作品，题材包括民俗奇幻与古装探案。",
+    "zh-Hant": "以中文長篇網路漫畫為主的漫畫網站，收錄網路小說改編作品，題材包括民俗奇幻與古裝探案。",
+    "en": "Manhua Manga is a site focused on long-running Chinese-language webcomics, including adaptations of web novels in genres such as folkloric fantasy and historical mystery.",
+    "ja": "漫畫mangaは中国語の長編ウェブ漫画を中心としたサイト。民間伝承を題材にしたファンタジーや時代ミステリーなど、ウェブ小説の漫画化作品を掲載する。",
+    "ko": "만화manga는 중국어 장편 웹 만화를 중심으로, 민속 판타지와 시대 추리 등 웹소설을 각색한 작품을 수록하는 사이트다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hant",
     "texts": {
       "description": {
-        "zh-Hans": "漫画manga 偏重中文长篇网漫与网文改编，从民俗异能到古风探案都能从头一路追下去。",
-        "zh-Hant": "漫畫manga 偏重中文長篇網漫與網文改編，從民俗異能到古風探案，都能從頭一路追下去。",
-        "en": "ManhuaManga specializes in long-running Chinese webcomics and web novel adaptations. Start from the beginning with stories of folklore-inspired powers or mysteries set in ancient China.",
-        "ja": "漫畫mangaでは、中国語の長編ウェブ漫画やウェブ小説のコミカライズが中心です。民間伝承と異能を織り交ぜた物語から、中国の時代ものの謎解きまで、最初から追えます。",
-        "ko": "만화manga는 중국어 장편 웹툰과 웹소설 원작 만화를 주로 다룹니다. 민속과 이능력을 엮은 이야기부터 중국 시대극 추리물까지 처음부터 이어 읽을 수 있습니다."
+        "zh-Hans": "以中文长篇网络漫画为主的漫画网站，收录网络小说改编作品，题材包括民俗奇幻与古装探案。",
+        "zh-Hant": "以中文長篇網路漫畫為主的漫畫網站，收錄網路小說改編作品，題材包括民俗奇幻與古裝探案。",
+        "en": "Manhua Manga is a site focused on long-running Chinese-language webcomics, including adaptations of web novels in genres such as folkloric fantasy and historical mystery.",
+        "ja": "漫畫mangaは中国語の長編ウェブ漫画を中心としたサイト。民間伝承を題材にしたファンタジーや時代ミステリーなど、ウェブ小説の漫画化作品を掲載する。",
+        "ko": "만화manga는 중국어 장편 웹 만화를 중심으로, 민속 판타지와 시대 추리 등 웹소설을 각색한 작품을 수록하는 사이트다."
       }
     }
   }

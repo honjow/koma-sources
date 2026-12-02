@@ -18,11 +18,11 @@
     "defaultLocale": "en",
     "messages": {
       "source.description": {
-        "zh-Hans": "意大利语目录从独立作者笔下的无声王子和声音魔法，到米兰街头的超能力故事，也收录海外漫画的意语版本。",
-        "zh-Hant": "義大利語目錄從獨立作者筆下的無聲王子和聲音魔法，到米蘭街頭的超能力故事，也收錄海外漫畫的義語版本。",
-        "en": "GlobalComix in Italian features indie stories about a silent prince in a world of voice magic and superpowers on the streets of Milan, alongside Italian editions of comics from abroad.",
-        "ja": "イタリア語版には、声が魔法になる世界の無口な王子や、ミラノの街で超能力に目覚める主人公を描いたインディーズ漫画があり、海外作品の翻訳も読めます。",
-        "ko": "이탈리아어 목록에는 목소리가 마법이 되는 세계의 말 못 하는 왕자와 밀라노 거리의 초능력자를 그린 인디 만화가 있습니다. 해외 만화의 이탈리아어판도 볼 수 있습니다."
+        "zh-Hans": "数字漫画发行平台 GlobalComix 的意大利语目录，收录独立创作者以该语言发表的作品。",
+        "zh-Hant": "數位漫畫發行平台 GlobalComix 的義大利語目錄，收錄獨立創作者以該語言發表的作品。",
+        "en": "The Italian-language catalogue of the digital comics platform GlobalComix includes works published by independent creators.",
+        "ja": "デジタル漫画配信プラットフォーム GlobalComix のイタリア語カタログ。独立系の作家が発表した漫画を収録する。",
+        "ko": "디지털 만화 출판 플랫폼 글로벌코믹스의 이탈리아어 카탈로그로, 독립 창작자가 발표한 만화를 수록한다."
       },
       "listing.popular": {
         "zh-Hans": "热门漫画",
@@ -190,11 +190,11 @@
         "ko": "GlobalComix"
       },
       "description": {
-        "zh-Hans": "意大利语目录从独立作者笔下的无声王子和声音魔法，到米兰街头的超能力故事，也收录海外漫画的意语版本。",
-        "zh-Hant": "義大利語目錄從獨立作者筆下的無聲王子和聲音魔法，到米蘭街頭的超能力故事，也收錄海外漫畫的義語版本。",
-        "en": "GlobalComix in Italian features indie stories about a silent prince in a world of voice magic and superpowers on the streets of Milan, alongside Italian editions of comics from abroad.",
-        "ja": "イタリア語版には、声が魔法になる世界の無口な王子や、ミラノの街で超能力に目覚める主人公を描いたインディーズ漫画があり、海外作品の翻訳も読めます。",
-        "ko": "이탈리아어 목록에는 목소리가 마법이 되는 세계의 말 못 하는 왕자와 밀라노 거리의 초능력자를 그린 인디 만화가 있습니다. 해외 만화의 이탈리아어판도 볼 수 있습니다."
+        "zh-Hans": "数字漫画发行平台 GlobalComix 的意大利语目录，收录独立创作者以该语言发表的作品。",
+        "zh-Hant": "數位漫畫發行平台 GlobalComix 的義大利語目錄，收錄獨立創作者以該語言發表的作品。",
+        "en": "The Italian-language catalogue of the digital comics platform GlobalComix includes works published by independent creators.",
+        "ja": "デジタル漫画配信プラットフォーム GlobalComix のイタリア語カタログ。独立系の作家が発表した漫画を収録する。",
+        "ko": "디지털 만화 출판 플랫폼 글로벌코믹스의 이탈리아어 카탈로그로, 독립 창작자가 발표한 만화를 수록한다."
       },
       "author": {
         "zh-Hans": "Koma 书源贡献者",
@@ -205,5 +205,12 @@
       }
     }
   },
-  "version": "0.1.1"
+  "version": "0.1.2",
+  "localizedDescriptions": {
+    "zh-Hans": "数字漫画发行平台 GlobalComix 的意大利语目录，收录独立创作者以该语言发表的作品。",
+    "zh-Hant": "數位漫畫發行平台 GlobalComix 的義大利語目錄，收錄獨立創作者以該語言發表的作品。",
+    "en": "The Italian-language catalogue of the digital comics platform GlobalComix includes works published by independent creators.",
+    "ja": "デジタル漫画配信プラットフォーム GlobalComix のイタリア語カタログ。独立系の作家が発表した漫画を収録する。",
+    "ko": "디지털 만화 출판 플랫폼 글로벌코믹스의 이탈리아어 카탈로그로, 독립 창작자가 발표한 만화를 수록한다."
+  }
 }

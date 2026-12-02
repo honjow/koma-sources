@@ -4,27 +4,27 @@
     "defaultLocale": "zh-Hant",
     "texts": {
       "description": {
-        "zh-Hans": "从 WirForce Cosplay 大赛决赛走秀到 Coser 见面会，跟着台湾 4Gamers 的现场图看选手用道具还原角色。部分内容面向成人。",
-        "zh-Hant": "從 WirForce Cosplay 大賽決賽走秀到 Coser 見面會，跟著台灣 4Gamers 的現場照看選手用道具還原角色。部分內容限成人。",
-        "en": "From WirForce Cosplay finals to fan meetups, see props bring characters to life in Taiwan’s 4Gamers photos. Some content is for adults.",
-        "ja": "WirForceコスプレ決勝から交流会まで。台湾4Gamersの現地写真で小道具によるキャラ再現を。成人向けあり。",
-        "ko": "WirForce 코스프레 결선부터 팬미팅까지, 대만 4Gamers의 현장 사진으로 소품을 활용한 캐릭터 재현을 만나 보세요. 일부 성인용."
+        "zh-Hans": "台湾游戏媒体4Gamers的角色扮演栏目，刊载WirForce赛事、展会及扮演者见面会的摄影报道。部分内容面向成人。",
+        "zh-Hant": "臺灣遊戲媒體4Gamers的角色扮演專欄，刊載WirForce賽事、展會及扮裝者見面會的攝影報導。部分內容面向成人。",
+        "en": "The cosplay section of Taiwanese gaming outlet 4Gamers publishes photo coverage of WirForce competitions, conventions, and cosplayer meetups. Some material is intended for adults.",
+        "ja": "台湾のゲームメディア4Gamersのコスプレ欄。WirForceの大会や展示会、交流会の写真レポートを掲載する。一部に成人向けの内容を含む。",
+        "ko": "대만 게임 매체 4Gamers의 코스프레 섹션으로, WirForce 대회와 전시회, 코스플레이어 교류 행사의 사진 기사를 게재한다. 일부 콘텐츠는 성인 대상이다."
       }
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "从 WirForce Cosplay 大赛决赛走秀到 Coser 见面会，跟着台湾 4Gamers 的现场图看选手用道具还原角色。部分内容面向成人。",
-    "zh-Hant": "從 WirForce Cosplay 大賽決賽走秀到 Coser 見面會，跟著台灣 4Gamers 的現場照看選手用道具還原角色。部分內容限成人。",
-    "en": "From WirForce Cosplay finals to fan meetups, see props bring characters to life in Taiwan’s 4Gamers photos. Some content is for adults.",
-    "ja": "WirForceコスプレ決勝から交流会まで。台湾4Gamersの現地写真で小道具によるキャラ再現を。成人向けあり。",
-    "ko": "WirForce 코스프레 결선부터 팬미팅까지, 대만 4Gamers의 현장 사진으로 소품을 활용한 캐릭터 재현을 만나 보세요. 일부 성인용."
+    "zh-Hans": "台湾游戏媒体4Gamers的角色扮演栏目，刊载WirForce赛事、展会及扮演者见面会的摄影报道。部分内容面向成人。",
+    "zh-Hant": "臺灣遊戲媒體4Gamers的角色扮演專欄，刊載WirForce賽事、展會及扮裝者見面會的攝影報導。部分內容面向成人。",
+    "en": "The cosplay section of Taiwanese gaming outlet 4Gamers publishes photo coverage of WirForce competitions, conventions, and cosplayer meetups. Some material is intended for adults.",
+    "ja": "台湾のゲームメディア4Gamersのコスプレ欄。WirForceの大会や展示会、交流会の写真レポートを掲載する。一部に成人向けの内容を含む。",
+    "ko": "대만 게임 매체 4Gamers의 코스프레 섹션으로, WirForce 대회와 전시회, 코스플레이어 교류 행사의 사진 기사를 게재한다. 일부 콘텐츠는 성인 대상이다."
   },
   "id": "com.4gamerscosplay.zh-hant.koma",
   "name": "4Gamers Cosplay",
   "homepage": "https://www.4gamers.com.tw/news/tag/Cosplay",
   "language": "zh-Hant",
   "author": "Koma source contributors",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "nsfw": true,
   "contentRating": "explicit",
   "minAppVersion": "1.5.5",
@@ -194,11 +194,11 @@
         "ko": "4Gamers Cosplay"
       },
       "source.description": {
-        "zh-Hans": "从 WirForce Cosplay 大赛决赛走秀到 Coser 见面会，跟着台湾 4Gamers 的现场图看选手用道具还原角色。部分内容面向成人。",
-        "zh-Hant": "從 WirForce Cosplay 大賽決賽走秀到 Coser 見面會，跟著台灣 4Gamers 的現場照看選手用道具還原角色。部分內容限成人。",
-        "en": "From WirForce Cosplay finals to fan meetups, see props bring characters to life in Taiwan’s 4Gamers photos. Some content is for adults.",
-        "ja": "WirForceコスプレ決勝から交流会まで。台湾4Gamersの現地写真で小道具によるキャラ再現を。成人向けあり。",
-        "ko": "WirForce 코스프레 결선부터 팬미팅까지, 대만 4Gamers의 현장 사진으로 소품을 활용한 캐릭터 재현을 만나 보세요. 일부 성인용."
+        "zh-Hans": "台湾游戏媒体4Gamers的角色扮演栏目，刊载WirForce赛事、展会及扮演者见面会的摄影报道。部分内容面向成人。",
+        "zh-Hant": "臺灣遊戲媒體4Gamers的角色扮演專欄，刊載WirForce賽事、展會及扮裝者見面會的攝影報導。部分內容面向成人。",
+        "en": "The cosplay section of Taiwanese gaming outlet 4Gamers publishes photo coverage of WirForce competitions, conventions, and cosplayer meetups. Some material is intended for adults.",
+        "ja": "台湾のゲームメディア4Gamersのコスプレ欄。WirForceの大会や展示会、交流会の写真レポートを掲載する。一部に成人向けの内容を含む。",
+        "ko": "대만 게임 매체 4Gamers의 코스프레 섹션으로, WirForce 대회와 전시회, 코스플레이어 교류 행사의 사진 기사를 게재한다. 일부 콘텐츠는 성인 대상이다."
       },
       "source.author": {
         "zh-Hans": "Koma source contributors",

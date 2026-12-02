@@ -4,7 +4,7 @@
   "homepage": "https://www.fandomspotlite.com/category/conventions/con-photo-galleries",
   "language": "en",
   "author": "Koma source contributors",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "nsfw": false,
   "contentRating": "suggestive",
   "minAppVersion": "1.5.5",
@@ -201,11 +201,11 @@
         "ko": "Fandom Spotlite 행사 사진"
       },
       "source.description": {
-        "zh-Hans": "从华盛顿的漫展到宾夕法尼亚的动漫活动，现场摄影师拍下展馆里遇到的角色扮演者，像翻看一册美国东岸漫展相簿。",
-        "zh-Hant": "從華盛頓的漫展到賓夕法尼亞的動漫活動，現場攝影師拍下展館裡遇見的角色扮演者，像翻看一本美國東岸的漫展相簿。",
-        "en": "From Awesome Con in Washington to anime conventions in Pennsylvania, local photographers turn encounters with cosplayers into a photo album of the US East Coast con scene.",
-        "ja": "ワシントンのAwesome Conからペンシルベニアのアニメイベントまで、会場で出会ったコスプレイヤーを写す米国東海岸のイベント写真帳です。",
-        "ko": "워싱턴의 어썸콘부터 펜실베이니아의 애니메이션 행사까지, 현장에서 만난 코스플레이어들을 담은 미국 동부의 행사 사진첩입니다."
+        "zh-Hans": "美国流行文化媒体的漫展摄影栏目，主要刊载美国东岸动漫活动的角色扮演图集。",
+        "zh-Hant": "美國流行文化媒體的漫展攝影專欄，主要刊載美國東岸動漫活動的角色扮演圖集。",
+        "en": "Fandom Spotlite’s convention photography section features cosplay galleries from pop-culture events on the US East Coast.",
+        "ja": "米国のポップカルチャーメディア Fandom Spotlite のイベント写真欄で、主に米国東海岸のコンベンションで撮影されたコスプレ写真を掲載する。",
+        "ko": "미국 대중문화 매체 팬덤 스포트라이트의 행사 사진 코너로, 주로 미국 동부에서 열린 애니메이션 및 대중문화 행사의 코스프레 사진을 싣는다."
       }
     }
   },
@@ -217,22 +217,22 @@
     "ko": "Fandom Spotlite 행사 사진"
   },
   "localizedDescriptions": {
-    "zh-Hans": "从华盛顿的漫展到宾夕法尼亚的动漫活动，现场摄影师拍下展馆里遇到的角色扮演者，像翻看一册美国东岸漫展相簿。",
-    "zh-Hant": "從華盛頓的漫展到賓夕法尼亞的動漫活動，現場攝影師拍下展館裡遇見的角色扮演者，像翻看一本美國東岸的漫展相簿。",
-    "en": "From Awesome Con in Washington to anime conventions in Pennsylvania, local photographers turn encounters with cosplayers into a photo album of the US East Coast con scene.",
-    "ja": "ワシントンのAwesome Conからペンシルベニアのアニメイベントまで、会場で出会ったコスプレイヤーを写す米国東海岸のイベント写真帳です。",
-    "ko": "워싱턴의 어썸콘부터 펜실베이니아의 애니메이션 행사까지, 현장에서 만난 코스플레이어들을 담은 미국 동부의 행사 사진첩입니다."
+    "zh-Hans": "美国流行文化媒体的漫展摄影栏目，主要刊载美国东岸动漫活动的角色扮演图集。",
+    "zh-Hant": "美國流行文化媒體的漫展攝影專欄，主要刊載美國東岸動漫活動的角色扮演圖集。",
+    "en": "Fandom Spotlite’s convention photography section features cosplay galleries from pop-culture events on the US East Coast.",
+    "ja": "米国のポップカルチャーメディア Fandom Spotlite のイベント写真欄で、主に米国東海岸のコンベンションで撮影されたコスプレ写真を掲載する。",
+    "ko": "미국 대중문화 매체 팬덤 스포트라이트의 행사 사진 코너로, 주로 미국 동부에서 열린 애니메이션 및 대중문화 행사의 코스프레 사진을 싣는다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "en",
     "texts": {
       "description": {
-        "zh-Hans": "从华盛顿的漫展到宾夕法尼亚的动漫活动，现场摄影师拍下展馆里遇到的角色扮演者，像翻看一册美国东岸漫展相簿。",
-        "zh-Hant": "從華盛頓的漫展到賓夕法尼亞的動漫活動，現場攝影師拍下展館裡遇見的角色扮演者，像翻看一本美國東岸的漫展相簿。",
-        "en": "From Awesome Con in Washington to anime conventions in Pennsylvania, local photographers turn encounters with cosplayers into a photo album of the US East Coast con scene.",
-        "ja": "ワシントンのAwesome Conからペンシルベニアのアニメイベントまで、会場で出会ったコスプレイヤーを写す米国東海岸のイベント写真帳です。",
-        "ko": "워싱턴의 어썸콘부터 펜실베이니아의 애니메이션 행사까지, 현장에서 만난 코스플레이어들을 담은 미국 동부의 행사 사진첩입니다."
+        "zh-Hans": "美国流行文化媒体的漫展摄影栏目，主要刊载美国东岸动漫活动的角色扮演图集。",
+        "zh-Hant": "美國流行文化媒體的漫展攝影專欄，主要刊載美國東岸動漫活動的角色扮演圖集。",
+        "en": "Fandom Spotlite’s convention photography section features cosplay galleries from pop-culture events on the US East Coast.",
+        "ja": "米国のポップカルチャーメディア Fandom Spotlite のイベント写真欄で、主に米国東海岸のコンベンションで撮影されたコスプレ写真を掲載する。",
+        "ko": "미국 대중문화 매체 팬덤 스포트라이트의 행사 사진 코너로, 주로 미국 동부에서 열린 애니메이션 및 대중문화 행사의 코스프레 사진을 싣는다."
       }
     }
   }

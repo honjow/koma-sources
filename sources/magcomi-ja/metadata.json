@@ -293,11 +293,11 @@
         "ko": "MAGCOMI"
       },
       "source.description": {
-        "zh-Hans": "玛格花园的漫画编辑部，一边让少年借来历代天才的本事，一边写转生贵族闯荡异世界，两个奇幻世界各有自己的规则。",
-        "zh-Hant": "瑪格花園的漫畫編輯部，一邊讓少年借來歷代天才的本事，一邊寫轉生貴族闖蕩異世界，兩個奇幻世界各有自己的規則。",
-        "en": "Mag Garden gives fantasy different rules in different worlds, from a teen wielding the talents of past lives in Petals of Reincarnation to a noble reincarnated into another world.",
-        "ja": "マッグガーデン発の漫画サイト。『リィンカーネーションの花弁』の前世の才能を借りる戦いと、『転生貴族の異世界冒険録』の旅では、同じファンタジーでも世界のルールが違います。",
-        "ko": "맥가든의 만화 사이트. 《리인카네이션의 꽃잎》에서 전생의 재능을 빌리는 싸움과 귀족으로 환생한 주인공의 이세계 모험은 저마다 다른 판타지의 법칙을 보여 줍니다."
+        "zh-Hans": "日本出版社玛格花园旗下的漫画平台，刊载原创连载、轻小说改编漫画与独立短篇。",
+        "zh-Hant": "日本出版社瑪格花園旗下的漫畫平台，刊載原創連載、輕小說改編漫畫與獨立短篇。",
+        "en": "MAGCOMI is a digital comics platform run by the Japanese publisher Mag Garden. It publishes original series, light novel adaptations and one-shots.",
+        "ja": "マグコミは日本の出版社マッグガーデンが運営するウェブ漫画サイト。オリジナル連載、ライトノベルの漫画化作品、読み切りを掲載する。",
+        "ko": "매그코미는 일본 출판사 매그가든이 운영하는 웹 만화 플랫폼으로, 오리지널 연재작과 라이트 노벨 각색 만화, 단편을 게재한다."
       },
       "listing.ongoing": {
         "zh-Hans": "连载中",
@@ -318,24 +318,24 @@
       ]
     }
   ],
-  "version": "0.1.1",
+  "version": "0.1.2",
   "localizedDescriptions": {
-    "zh-Hans": "玛格花园的漫画编辑部，一边让少年借来历代天才的本事，一边写转生贵族闯荡异世界，两个奇幻世界各有自己的规则。",
-    "zh-Hant": "瑪格花園的漫畫編輯部，一邊讓少年借來歷代天才的本事，一邊寫轉生貴族闖蕩異世界，兩個奇幻世界各有自己的規則。",
-    "en": "Mag Garden gives fantasy different rules in different worlds, from a teen wielding the talents of past lives in Petals of Reincarnation to a noble reincarnated into another world.",
-    "ja": "マッグガーデン発の漫画サイト。『リィンカーネーションの花弁』の前世の才能を借りる戦いと、『転生貴族の異世界冒険録』の旅では、同じファンタジーでも世界のルールが違います。",
-    "ko": "맥가든의 만화 사이트. 《리인카네이션의 꽃잎》에서 전생의 재능을 빌리는 싸움과 귀족으로 환생한 주인공의 이세계 모험은 저마다 다른 판타지의 법칙을 보여 줍니다."
+    "zh-Hans": "日本出版社玛格花园旗下的漫画平台，刊载原创连载、轻小说改编漫画与独立短篇。",
+    "zh-Hant": "日本出版社瑪格花園旗下的漫畫平台，刊載原創連載、輕小說改編漫畫與獨立短篇。",
+    "en": "MAGCOMI is a digital comics platform run by the Japanese publisher Mag Garden. It publishes original series, light novel adaptations and one-shots.",
+    "ja": "マグコミは日本の出版社マッグガーデンが運営するウェブ漫画サイト。オリジナル連載、ライトノベルの漫画化作品、読み切りを掲載する。",
+    "ko": "매그코미는 일본 출판사 매그가든이 운영하는 웹 만화 플랫폼으로, 오리지널 연재작과 라이트 노벨 각색 만화, 단편을 게재한다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "ja",
     "texts": {
       "description": {
-        "zh-Hans": "玛格花园的漫画编辑部，一边让少年借来历代天才的本事，一边写转生贵族闯荡异世界，两个奇幻世界各有自己的规则。",
-        "zh-Hant": "瑪格花園的漫畫編輯部，一邊讓少年借來歷代天才的本事，一邊寫轉生貴族闖蕩異世界，兩個奇幻世界各有自己的規則。",
-        "en": "Mag Garden gives fantasy different rules in different worlds, from a teen wielding the talents of past lives in Petals of Reincarnation to a noble reincarnated into another world.",
-        "ja": "マッグガーデン発の漫画サイト。『リィンカーネーションの花弁』の前世の才能を借りる戦いと、『転生貴族の異世界冒険録』の旅では、同じファンタジーでも世界のルールが違います。",
-        "ko": "맥가든의 만화 사이트. 《리인카네이션의 꽃잎》에서 전생의 재능을 빌리는 싸움과 귀족으로 환생한 주인공의 이세계 모험은 저마다 다른 판타지의 법칙을 보여 줍니다."
+        "zh-Hans": "日本出版社玛格花园旗下的漫画平台，刊载原创连载、轻小说改编漫画与独立短篇。",
+        "zh-Hant": "日本出版社瑪格花園旗下的漫畫平台，刊載原創連載、輕小說改編漫畫與獨立短篇。",
+        "en": "MAGCOMI is a digital comics platform run by the Japanese publisher Mag Garden. It publishes original series, light novel adaptations and one-shots.",
+        "ja": "マグコミは日本の出版社マッグガーデンが運営するウェブ漫画サイト。オリジナル連載、ライトノベルの漫画化作品、読み切りを掲載する。",
+        "ko": "매그코미는 일본 출판사 매그가든이 운영하는 웹 만화 플랫폼으로, 오리지널 연재작과 라이트 노벨 각색 만화, 단편을 게재한다."
       }
     }
   }

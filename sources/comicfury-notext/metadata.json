@@ -1,11 +1,11 @@
 {
-  "version": "0.1.1",
+  "version": "0.1.2",
   "localizedDescriptions": {
-    "zh-Hans": "无对白短篇用眼神、动作和分镜讲故事，爱捡小东西的孩子与结识幽灵的小猫，都能让不同语言的读者会意。",
-    "zh-Hant": "無對白短篇用眼神、動作和分鏡講故事，愛撿小東西的孩子與結識幽靈的小貓，都能讓不同語言的讀者會意。",
-    "en": "Wordless comics use glances, gestures and panels to follow a child who treasures little finds and a curious cat who befriends a ghost. Their stories travel across languages.",
-    "ja": "せりふのない漫画では、小さな拾い物を大切にする子や幽霊と友達になるネコの物語が、視線やしぐさ、コマ割りで言葉の壁を越えて伝わります。",
-    "ko": "대사 없는 만화에서는 주워 온 작은 물건을 아끼는 아이와 유령과 친구가 되는 고양이의 이야기가 눈빛과 몸짓, 컷의 흐름을 타고 언어의 벽을 넘습니다."
+    "zh-Hans": "独立网络漫画托管社区 Comic Fury 的无文字分区，收录作者在各自站点发布的无文字漫画。",
+    "zh-Hant": "獨立網路漫畫代管社群 Comic Fury 的無文字分區，收錄作者在各自站點發表的無文字漫畫。",
+    "en": "The No Text section of Comic Fury, an independent webcomic hosting community, lists wordless comics published on sites managed by their creators.",
+    "ja": "独立系ウェブ漫画のホスティングコミュニティComic Furyの文字なし部門。作者が個別のサイトで公開する文字のない漫画を掲載する。",
+    "ko": "독립 웹 만화 호스팅 커뮤니티 코믹 퓨리의 무문자 분류로, 창작자가 각자의 사이트에 공개한 글자 없는 만화를 수록한다."
   },
   "icon": "icon.png",
   "localizedNames": {
@@ -21,11 +21,11 @@
     "defaultLocale": "en",
     "messages": {
       "source.description": {
-        "zh-Hans": "无对白短篇用眼神、动作和分镜讲故事，爱捡小东西的孩子与结识幽灵的小猫，都能让不同语言的读者会意。",
-        "zh-Hant": "無對白短篇用眼神、動作和分鏡講故事，愛撿小東西的孩子與結識幽靈的小貓，都能讓不同語言的讀者會意。",
-        "en": "Wordless comics use glances, gestures and panels to follow a child who treasures little finds and a curious cat who befriends a ghost. Their stories travel across languages.",
-        "ja": "せりふのない漫画では、小さな拾い物を大切にする子や幽霊と友達になるネコの物語が、視線やしぐさ、コマ割りで言葉の壁を越えて伝わります。",
-        "ko": "대사 없는 만화에서는 주워 온 작은 물건을 아끼는 아이와 유령과 친구가 되는 고양이의 이야기가 눈빛과 몸짓, 컷의 흐름을 타고 언어의 벽을 넘습니다."
+        "zh-Hans": "独立网络漫画托管社区 Comic Fury 的无文字分区，收录作者在各自站点发布的无文字漫画。",
+        "zh-Hant": "獨立網路漫畫代管社群 Comic Fury 的無文字分區，收錄作者在各自站點發表的無文字漫畫。",
+        "en": "The No Text section of Comic Fury, an independent webcomic hosting community, lists wordless comics published on sites managed by their creators.",
+        "ja": "独立系ウェブ漫画のホスティングコミュニティComic Furyの文字なし部門。作者が個別のサイトで公開する文字のない漫画を掲載する。",
+        "ko": "독립 웹 만화 호스팅 커뮤니티 코믹 퓨리의 무문자 분류로, 창작자가 각자의 사이트에 공개한 글자 없는 만화를 수록한다."
       },
       "listing.popular": {
         "zh-Hans": "热门",
@@ -366,11 +366,11 @@
         "ko": "Comic Fury (글 없는 만화)"
       },
       "description": {
-        "zh-Hans": "无对白短篇用眼神、动作和分镜讲故事，爱捡小东西的孩子与结识幽灵的小猫，都能让不同语言的读者会意。",
-        "zh-Hant": "無對白短篇用眼神、動作和分鏡講故事，愛撿小東西的孩子與結識幽靈的小貓，都能讓不同語言的讀者會意。",
-        "en": "Wordless comics use glances, gestures and panels to follow a child who treasures little finds and a curious cat who befriends a ghost. Their stories travel across languages.",
-        "ja": "せりふのない漫画では、小さな拾い物を大切にする子や幽霊と友達になるネコの物語が、視線やしぐさ、コマ割りで言葉の壁を越えて伝わります。",
-        "ko": "대사 없는 만화에서는 주워 온 작은 물건을 아끼는 아이와 유령과 친구가 되는 고양이의 이야기가 눈빛과 몸짓, 컷의 흐름을 타고 언어의 벽을 넘습니다."
+        "zh-Hans": "独立网络漫画托管社区 Comic Fury 的无文字分区，收录作者在各自站点发布的无文字漫画。",
+        "zh-Hant": "獨立網路漫畫代管社群 Comic Fury 的無文字分區，收錄作者在各自站點發表的無文字漫畫。",
+        "en": "The No Text section of Comic Fury, an independent webcomic hosting community, lists wordless comics published on sites managed by their creators.",
+        "ja": "独立系ウェブ漫画のホスティングコミュニティComic Furyの文字なし部門。作者が個別のサイトで公開する文字のない漫画を掲載する。",
+        "ko": "독립 웹 만화 호스팅 커뮤니티 코믹 퓨리의 무문자 분류로, 창작자가 각자의 사이트에 공개한 글자 없는 만화를 수록한다."
       }
     }
   }

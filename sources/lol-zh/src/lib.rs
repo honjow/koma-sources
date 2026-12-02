@@ -9,7 +9,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "《英雄联盟》宇宙官方中文漫画，读拉克丝与艾希的身世、劫与慎的恩怨，也看 K/DA 幕后与星之守护者的故事。",
+    description: "《英雄联盟》宇宙的官方简体中文漫画栏目，收录以符文之地英雄及星之守护者等衍生设定为题材的漫画。",
     content_rating: "unknown",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

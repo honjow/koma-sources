@@ -7,7 +7,7 @@ const BASE: &str = "https://www.acgn.hk";
 const CLIENT: &str = "Koma-Source-acgnip-zh-hant/0.1.0";
 const HAS_FILTERS: bool = true;
 const DESCRIPTION: &str =
-    "香港漫畫平台，從鄭健和在《封神紀》裡重寫古代神話，到華小二用港漫的拳腳與線條畫出《拳皇14》的格鬥世界。";
+    "ACGNIP是香港動漫資訊與漫畫平台，刊載繁體中文香港漫畫連載，並發布本地漫畫家訪談及業界新聞。";
 const RATING: &str = "suggestive";
 const METADATA: &[u8] = include_bytes!("../metadata.json");
 const SOURCE_INFO: SourceInfo = SourceInfo {

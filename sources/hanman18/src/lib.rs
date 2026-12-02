@@ -61,7 +61,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "成人向中文书库以彩色韩漫条漫为主，都市关系剧和现代奇幻多为分话长篇，此外也有用真人照片讲故事的漫画。",
+    description: "韩漫十八是中文成人漫画网站，以韩国全彩条漫译本为主，另收录少量以真人照片编排的漫画。",
     content_rating: "nsfw",
 };
 

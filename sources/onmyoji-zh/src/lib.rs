@@ -9,7 +9,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "在网易阴阳师漫画屋，跟缘结神走进《风铃彩》的夜色，再翻到同人作者笔下的平安京，看式神开咖啡屋，把热闹日常画成连载。",
+    description: "网易《阴阳师》漫画屋是游戏的中文漫画栏目，收录以平安京和式神为题材的官方漫画及同人作品。",
     content_rating: "unknown",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

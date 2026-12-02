@@ -41,7 +41,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "龙禁漫有中文成人连载，也有用 3D 画面讲故事的短篇。想长期追一部作品，或找一部已经完结的漫画一口气读完，都有得选。",
+    description: "龙禁漫是中文成人漫画网站，收录连载与完结漫画，部分短篇采用三维渲染画面。",
     content_rating: "nsfw",
 };
 

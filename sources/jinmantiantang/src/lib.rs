@@ -30,7 +30,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "禁漫天堂的成人向圖集裡，中文同人誌與原創分集漫畫並存。常見短篇整冊和多集合輯，還能用編號認準同一本作品。",
+    description: "禁漫天堂是中文成人漫畫網站，收錄同人誌、原創連載及多集合輯，圖庫以獨立編號標示作品。",
     content_rating: "nsfw",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

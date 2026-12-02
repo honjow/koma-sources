@@ -1,12 +1,12 @@
 {
   "localizedDescriptions": {
-    "zh-Hans": "原创企划让漫画创作者把热血打斗与超自然设定搬上全彩长卷，夸张的动作分镜和鲜明的人物造型让冲突迅速升温。",
-    "zh-Hant": "原創企劃讓漫畫創作者把熱血打鬥與超自然設定搬上全彩長卷，誇張的動作分鏡和鮮明的人物造型讓衝突迅速升溫。",
-    "en": "VoyceMe Originals brings explosive fights and supernatural worlds to full-color scroll comics, with bold character designs and fast-moving action.",
-    "ja": "VoyceMeのオリジナル企画では、超常の世界と激しい戦いをフルカラーの縦読み漫画に。大胆なアクションと鮮烈なキャラクター造形が光る。",
-    "ko": "보이스미 오리지널은 초자연적 세계와 격렬한 전투를 컬러 세로형 만화에 담는다. 과감한 액션 연출과 뚜렷한 캐릭터 디자인이 돋보인다."
+    "zh-Hans": "发行英文原创漫画的数字出版平台，以动作及奇幻题材为主，作品多采用全彩竖向条漫形式。",
+    "zh-Hant": "發行英文原創漫畫的數位出版平台，以動作及奇幻題材為主，作品多採用全彩直式條漫形式。",
+    "en": "VoyceMe publishes original English-language comics, primarily action and fantasy series in full-color vertical-scroll format.",
+    "ja": "VoyceMeは英語のオリジナル漫画を刊行するデジタル出版プラットフォーム。アクションやファンタジーのフルカラー縦読み作品を中心に扱う。",
+    "ko": "VoyceMe는 영어 창작 만화를 발행하는 디지털 플랫폼으로, 액션과 판타지 장르의 컬러 세로 스크롤 연재작을 주로 싣는다."
   },
-  "version": "0.1.2",
+  "version": "0.1.3",
   "icon": "icon.png",
   "nsfw": false,
   "contentRating": "safe",
@@ -347,11 +347,11 @@
         "ko": "일요일"
       },
       "source.description": {
-        "zh-Hans": "原创企划让漫画创作者把热血打斗与超自然设定搬上全彩长卷，夸张的动作分镜和鲜明的人物造型让冲突迅速升温。",
-        "zh-Hant": "原創企劃讓漫畫創作者把熱血打鬥與超自然設定搬上全彩長卷，誇張的動作分鏡和鮮明的人物造型讓衝突迅速升溫。",
-        "en": "VoyceMe Originals brings explosive fights and supernatural worlds to full-color scroll comics, with bold character designs and fast-moving action.",
-        "ja": "VoyceMeのオリジナル企画では、超常の世界と激しい戦いをフルカラーの縦読み漫画に。大胆なアクションと鮮烈なキャラクター造形が光る。",
-        "ko": "보이스미 오리지널은 초자연적 세계와 격렬한 전투를 컬러 세로형 만화에 담는다. 과감한 액션 연출과 뚜렷한 캐릭터 디자인이 돋보인다."
+        "zh-Hans": "发行英文原创漫画的数字出版平台，以动作及奇幻题材为主，作品多采用全彩竖向条漫形式。",
+        "zh-Hant": "發行英文原創漫畫的數位出版平台，以動作及奇幻題材為主，作品多採用全彩直式條漫形式。",
+        "en": "VoyceMe publishes original English-language comics, primarily action and fantasy series in full-color vertical-scroll format.",
+        "ja": "VoyceMeは英語のオリジナル漫画を刊行するデジタル出版プラットフォーム。アクションやファンタジーのフルカラー縦読み作品を中心に扱う。",
+        "ko": "VoyceMe는 영어 창작 만화를 발행하는 디지털 플랫폼으로, 액션과 판타지 장르의 컬러 세로 스크롤 연재작을 주로 싣는다."
       },
       "chapter.limited": {
         "zh-Hans": "[访客范围外]",
@@ -373,11 +373,11 @@
         "ko": "Voyce.Me (오리지널)"
       },
       "description": {
-        "zh-Hans": "原创企划让漫画创作者把热血打斗与超自然设定搬上全彩长卷，夸张的动作分镜和鲜明的人物造型让冲突迅速升温。",
-        "zh-Hant": "原創企劃讓漫畫創作者把熱血打鬥與超自然設定搬上全彩長卷，誇張的動作分鏡和鮮明的人物造型讓衝突迅速升溫。",
-        "en": "VoyceMe Originals brings explosive fights and supernatural worlds to full-color scroll comics, with bold character designs and fast-moving action.",
-        "ja": "VoyceMeのオリジナル企画では、超常の世界と激しい戦いをフルカラーの縦読み漫画に。大胆なアクションと鮮烈なキャラクター造形が光る。",
-        "ko": "보이스미 오리지널은 초자연적 세계와 격렬한 전투를 컬러 세로형 만화에 담는다. 과감한 액션 연출과 뚜렷한 캐릭터 디자인이 돋보인다."
+        "zh-Hans": "发行英文原创漫画的数字出版平台，以动作及奇幻题材为主，作品多采用全彩竖向条漫形式。",
+        "zh-Hant": "發行英文原創漫畫的數位出版平台，以動作及奇幻題材為主，作品多採用全彩直式條漫形式。",
+        "en": "VoyceMe publishes original English-language comics, primarily action and fantasy series in full-color vertical-scroll format.",
+        "ja": "VoyceMeは英語のオリジナル漫画を刊行するデジタル出版プラットフォーム。アクションやファンタジーのフルカラー縦読み作品を中心に扱う。",
+        "ko": "VoyceMe는 영어 창작 만화를 발행하는 디지털 플랫폼으로, 액션과 판타지 장르의 컬러 세로 스크롤 연재작을 주로 싣는다."
       }
     }
   },

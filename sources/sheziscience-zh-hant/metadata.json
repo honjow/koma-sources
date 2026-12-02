@@ -4,7 +4,7 @@
   "homepage": "https://shezi.org.tw/science/",
   "language": "zh-Hant",
   "author": "Koma source contributors",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "nsfw": false,
   "contentRating": "safe",
   "minAppVersion": "1.5.5",
@@ -200,11 +200,11 @@
         "ko": "서쯔 과학 만화"
       },
       "source.description": {
-        "zh-Hans": "台北社子文教基金会把浮力、日食和蝴蝶的成长画成繁体科普短漫，让孩子从日常疑问读到背后的自然原理。",
-        "zh-Hant": "臺北社子文教基金會把浮力、日食和蝴蝶的成長畫成繁體科普短漫，讓孩子從日常疑問讀到背後的自然原理。",
-        "en": "Taipei’s Shezi Culture and Education Foundation turns buoyancy, solar eclipses and butterfly life cycles into short Traditional Chinese comics that explain the science behind everyday questions.",
-        "ja": "台北の社子文教基金会が、浮力や日食、チョウの成長を繁体字の短い科学漫画に。子どもの素朴な疑問から、自然の仕組みをひもときます。",
-        "ko": "타이베이의 서쯔 문화교육재단이 부력, 일식, 나비의 성장을 번체 중국어 과학 만화로 그립니다. 아이들이 일상의 궁금증에서 자연의 원리를 배울 수 있습니다."
+        "zh-Hans": "台北社子文教基金会的儿童科普漫画栏目，以繁体中文短篇介绍物理、天文与生物知识。",
+        "zh-Hant": "臺北社子文教基金會的兒童科普漫畫專欄，以繁體中文短篇介紹物理、天文與生物知識。",
+        "en": "Taipei’s Shezi Culture and Education Foundation publishes short science comics for children in Traditional Chinese, covering physics, astronomy and biology.",
+        "ja": "台北の社子文教基金会による子ども向け科学漫画コーナー。物理、天文、生物を題材とした繁体字中国語の短編を掲載する。",
+        "ko": "타이베이 서쯔문화교육재단의 어린이 과학 만화 코너다. 물리학, 천문학, 생물학을 다룬 번체 중국어 단편을 싣는다."
       }
     }
   },
@@ -216,22 +216,22 @@
     "ko": "서쯔 과학 만화"
   },
   "localizedDescriptions": {
-    "zh-Hans": "台北社子文教基金会把浮力、日食和蝴蝶的成长画成繁体科普短漫，让孩子从日常疑问读到背后的自然原理。",
-    "zh-Hant": "臺北社子文教基金會把浮力、日食和蝴蝶的成長畫成繁體科普短漫，讓孩子從日常疑問讀到背後的自然原理。",
-    "en": "Taipei’s Shezi Culture and Education Foundation turns buoyancy, solar eclipses and butterfly life cycles into short Traditional Chinese comics that explain the science behind everyday questions.",
-    "ja": "台北の社子文教基金会が、浮力や日食、チョウの成長を繁体字の短い科学漫画に。子どもの素朴な疑問から、自然の仕組みをひもときます。",
-    "ko": "타이베이의 서쯔 문화교육재단이 부력, 일식, 나비의 성장을 번체 중국어 과학 만화로 그립니다. 아이들이 일상의 궁금증에서 자연의 원리를 배울 수 있습니다."
+    "zh-Hans": "台北社子文教基金会的儿童科普漫画栏目，以繁体中文短篇介绍物理、天文与生物知识。",
+    "zh-Hant": "臺北社子文教基金會的兒童科普漫畫專欄，以繁體中文短篇介紹物理、天文與生物知識。",
+    "en": "Taipei’s Shezi Culture and Education Foundation publishes short science comics for children in Traditional Chinese, covering physics, astronomy and biology.",
+    "ja": "台北の社子文教基金会による子ども向け科学漫画コーナー。物理、天文、生物を題材とした繁体字中国語の短編を掲載する。",
+    "ko": "타이베이 서쯔문화교육재단의 어린이 과학 만화 코너다. 물리학, 천문학, 생물학을 다룬 번체 중국어 단편을 싣는다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "en",
     "texts": {
       "description": {
-        "zh-Hans": "台北社子文教基金会把浮力、日食和蝴蝶的成长画成繁体科普短漫，让孩子从日常疑问读到背后的自然原理。",
-        "zh-Hant": "臺北社子文教基金會把浮力、日食和蝴蝶的成長畫成繁體科普短漫，讓孩子從日常疑問讀到背後的自然原理。",
-        "en": "Taipei’s Shezi Culture and Education Foundation turns buoyancy, solar eclipses and butterfly life cycles into short Traditional Chinese comics that explain the science behind everyday questions.",
-        "ja": "台北の社子文教基金会が、浮力や日食、チョウの成長を繁体字の短い科学漫画に。子どもの素朴な疑問から、自然の仕組みをひもときます。",
-        "ko": "타이베이의 서쯔 문화교육재단이 부력, 일식, 나비의 성장을 번체 중국어 과학 만화로 그립니다. 아이들이 일상의 궁금증에서 자연의 원리를 배울 수 있습니다."
+        "zh-Hans": "台北社子文教基金会的儿童科普漫画栏目，以繁体中文短篇介绍物理、天文与生物知识。",
+        "zh-Hant": "臺北社子文教基金會的兒童科普漫畫專欄，以繁體中文短篇介紹物理、天文與生物知識。",
+        "en": "Taipei’s Shezi Culture and Education Foundation publishes short science comics for children in Traditional Chinese, covering physics, astronomy and biology.",
+        "ja": "台北の社子文教基金会による子ども向け科学漫画コーナー。物理、天文、生物を題材とした繁体字中国語の短編を掲載する。",
+        "ko": "타이베이 서쯔문화교육재단의 어린이 과학 만화 코너다. 물리학, 천문학, 생물학을 다룬 번체 중국어 단편을 싣는다."
       }
     }
   }

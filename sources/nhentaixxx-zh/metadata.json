@@ -27,32 +27,32 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "nhentai.xxx 的中文成人漫画既有以动漫或游戏角色为主的二创同人志，也有画师自己的原创本。书名常保留原文，找得到熟悉作品的中文译本。",
-        "zh-Hant": "nhentai.xxx 的中文成人漫畫既有動漫或遊戲角色的二創同人誌，也有畫師自己的原創本。書名常保留原文，找得到熟悉作品的中文譯本。",
-        "en": "The Chinese-language adult collection on nhentai.xxx includes doujinshi featuring anime or game characters alongside original books by the artists. The original title often appears beside the translation, making a familiar book easier to recognize.",
-        "ja": "nhentai.xxxの中国語成人向け漫画には、アニメやゲームの二次創作同人誌と作家のオリジナル本があります。原題が残っていることが多く、知っている本の中国語版も見つけやすいです。",
-        "ko": "nhentai.xxx의 중국어 성인 만화에는 애니메이션과 게임 캐릭터를 그린 2차 창작 동인지와 작가의 오리지널 작품이 함께 있습니다. 원제가 남아 있는 경우가 많아 익숙한 책의 중국어판을 알아보기 쉽습니다."
+        "zh-Hans": "NHentai.xxx 的中文书目收录成人原创漫画及同人志，二次创作多以动漫或游戏角色为题材。",
+        "zh-Hant": "NHentai.xxx 的中文書目收錄成人原創漫畫及同人誌，二次創作多以動漫或遊戲角色為題材。",
+        "en": "The Chinese-language catalog of NHentai.xxx collects original adult comics and fan dōjinshi, often based on anime, manga, or game characters.",
+        "ja": "NHentai.xxxの中国語作品一覧は、成人向けのオリジナル漫画と、アニメ・漫画・ゲームを題材とする二次創作同人誌を収録する。",
+        "ko": "NHentai.xxx의 중국어 목록은 성인 창작 만화와 애니메이션·만화·게임 캐릭터를 소재로 한 2차 창작 동인지를 수록한다."
       }
     }
   },
-  "version": "0.1.9",
+  "version": "0.1.10",
   "localizedDescriptions": {
-    "zh-Hans": "nhentai.xxx 的中文成人漫画既有以动漫或游戏角色为主的二创同人志，也有画师自己的原创本。书名常保留原文，找得到熟悉作品的中文译本。",
-    "zh-Hant": "nhentai.xxx 的中文成人漫畫既有動漫或遊戲角色的二創同人誌，也有畫師自己的原創本。書名常保留原文，找得到熟悉作品的中文譯本。",
-    "en": "The Chinese-language adult collection on nhentai.xxx includes doujinshi featuring anime or game characters alongside original books by the artists. The original title often appears beside the translation, making a familiar book easier to recognize.",
-    "ja": "nhentai.xxxの中国語成人向け漫画には、アニメやゲームの二次創作同人誌と作家のオリジナル本があります。原題が残っていることが多く、知っている本の中国語版も見つけやすいです。",
-    "ko": "nhentai.xxx의 중국어 성인 만화에는 애니메이션과 게임 캐릭터를 그린 2차 창작 동인지와 작가의 오리지널 작품이 함께 있습니다. 원제가 남아 있는 경우가 많아 익숙한 책의 중국어판을 알아보기 쉽습니다."
+    "zh-Hans": "NHentai.xxx 的中文书目收录成人原创漫画及同人志，二次创作多以动漫或游戏角色为题材。",
+    "zh-Hant": "NHentai.xxx 的中文書目收錄成人原創漫畫及同人誌，二次創作多以動漫或遊戲角色為題材。",
+    "en": "The Chinese-language catalog of NHentai.xxx collects original adult comics and fan dōjinshi, often based on anime, manga, or game characters.",
+    "ja": "NHentai.xxxの中国語作品一覧は、成人向けのオリジナル漫画と、アニメ・漫画・ゲームを題材とする二次創作同人誌を収録する。",
+    "ko": "NHentai.xxx의 중국어 목록은 성인 창작 만화와 애니메이션·만화·게임 캐릭터를 소재로 한 2차 창작 동인지를 수록한다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hant",
     "texts": {
       "description": {
-        "zh-Hans": "nhentai.xxx 的中文成人漫画既有以动漫或游戏角色为主的二创同人志，也有画师自己的原创本。书名常保留原文，找得到熟悉作品的中文译本。",
-        "zh-Hant": "nhentai.xxx 的中文成人漫畫既有動漫或遊戲角色的二創同人誌，也有畫師自己的原創本。書名常保留原文，找得到熟悉作品的中文譯本。",
-        "en": "The Chinese-language adult collection on nhentai.xxx includes doujinshi featuring anime or game characters alongside original books by the artists. The original title often appears beside the translation, making a familiar book easier to recognize.",
-        "ja": "nhentai.xxxの中国語成人向け漫画には、アニメやゲームの二次創作同人誌と作家のオリジナル本があります。原題が残っていることが多く、知っている本の中国語版も見つけやすいです。",
-        "ko": "nhentai.xxx의 중국어 성인 만화에는 애니메이션과 게임 캐릭터를 그린 2차 창작 동인지와 작가의 오리지널 작품이 함께 있습니다. 원제가 남아 있는 경우가 많아 익숙한 책의 중국어판을 알아보기 쉽습니다."
+        "zh-Hans": "NHentai.xxx 的中文书目收录成人原创漫画及同人志，二次创作多以动漫或游戏角色为题材。",
+        "zh-Hant": "NHentai.xxx 的中文書目收錄成人原創漫畫及同人誌，二次創作多以動漫或遊戲角色為題材。",
+        "en": "The Chinese-language catalog of NHentai.xxx collects original adult comics and fan dōjinshi, often based on anime, manga, or game characters.",
+        "ja": "NHentai.xxxの中国語作品一覧は、成人向けのオリジナル漫画と、アニメ・漫画・ゲームを題材とする二次創作同人誌を収録する。",
+        "ko": "NHentai.xxx의 중국어 목록은 성인 창작 만화와 애니메이션·만화·게임 캐릭터를 소재로 한 2차 창작 동인지를 수록한다."
       }
     }
   }

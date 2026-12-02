@@ -37,7 +37,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "ja",
     author: "Koma",
-    description: "星海社把原创四格带到推特每日连载，几格之内就从校园误会跳到日常奇想，让一转眼的小插曲变成想继续追的故事。",
+    description: "日本星海社运营的网络漫画栏目，连载日语原创四格漫画，并在社交媒体与出版社网站刊载。",
     content_rating: "safe",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

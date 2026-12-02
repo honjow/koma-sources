@@ -34,11 +34,11 @@
     "defaultLocale": "en",
     "messages": {
       "source.description": {
-        "zh-Hans": "独立作者可以在这里刊登自己的漫画，同一作品也能由作者或译者推出不同语种版本，英文读者能接触到各地的新故事。",
-        "zh-Hant": "獨立作者可以在這裡刊登自己的漫畫，同一作品也能由作者或譯者推出不同語種版本，英文讀者能接觸到各地的新故事。",
-        "en": "Independent creators publish their own comics here, and creators or translators can bring the same series to new languages. The English catalog brings together stories from around the world.",
-        "ja": "インディーズ作家が自作を発表し、作者や翻訳者が同じ作品の多言語版を届けられる場です。英語で各地の新しい物語に出会えます。",
-        "ko": "독립 작가가 직접 만화를 연재하고 작가나 번역자가 같은 작품의 여러 언어판을 선보입니다. 영어로 세계 곳곳의 새로운 이야기를 만날 수 있습니다."
+        "zh-Hans": "独立漫画自出版平台 NamiComi 的英语书目，收录创作者发布的作品，部分作品另有其他语种版本。",
+        "zh-Hant": "獨立漫畫自出版平台 NamiComi 的英語書目，收錄創作者發表的作品，部分作品另有其他語言版本。",
+        "en": "The English catalog of NamiComi, a platform for self-published comics. It lists works published by their creators, some of which also have editions in other languages.",
+        "ja": "漫画の自主出版プラットフォームNamiComiの英語作品一覧。作者が公開した漫画を収録し、一部の作品には他言語版もある。",
+        "ko": "만화 자가 출판 플랫폼 NamiComi의 영어 작품 목록이다. 창작자가 직접 공개한 만화를 수록하며, 일부 작품은 다른 언어로도 발행된다."
       },
       "listing.popular": {
         "zh-Hans": "热门漫画",
@@ -393,24 +393,24 @@
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "独立作者可以在这里刊登自己的漫画，同一作品也能由作者或译者推出不同语种版本，英文读者能接触到各地的新故事。",
-    "zh-Hant": "獨立作者可以在這裡刊登自己的漫畫，同一作品也能由作者或譯者推出不同語種版本，英文讀者能接觸到各地的新故事。",
-    "en": "Independent creators publish their own comics here, and creators or translators can bring the same series to new languages. The English catalog brings together stories from around the world.",
-    "ja": "インディーズ作家が自作を発表し、作者や翻訳者が同じ作品の多言語版を届けられる場です。英語で各地の新しい物語に出会えます。",
-    "ko": "독립 작가가 직접 만화를 연재하고 작가나 번역자가 같은 작품의 여러 언어판을 선보입니다. 영어로 세계 곳곳의 새로운 이야기를 만날 수 있습니다."
+    "zh-Hans": "独立漫画自出版平台 NamiComi 的英语书目，收录创作者发布的作品，部分作品另有其他语种版本。",
+    "zh-Hant": "獨立漫畫自出版平台 NamiComi 的英語書目，收錄創作者發表的作品，部分作品另有其他語言版本。",
+    "en": "The English catalog of NamiComi, a platform for self-published comics. It lists works published by their creators, some of which also have editions in other languages.",
+    "ja": "漫画の自主出版プラットフォームNamiComiの英語作品一覧。作者が公開した漫画を収録し、一部の作品には他言語版もある。",
+    "ko": "만화 자가 출판 플랫폼 NamiComi의 영어 작품 목록이다. 창작자가 직접 공개한 만화를 수록하며, 일부 작품은 다른 언어로도 발행된다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "en",
     "texts": {
       "description": {
-        "zh-Hans": "独立作者可以在这里刊登自己的漫画，同一作品也能由作者或译者推出不同语种版本，英文读者能接触到各地的新故事。",
-        "zh-Hant": "獨立作者可以在這裡刊登自己的漫畫，同一作品也能由作者或譯者推出不同語種版本，英文讀者能接觸到各地的新故事。",
-        "en": "Independent creators publish their own comics here, and creators or translators can bring the same series to new languages. The English catalog brings together stories from around the world.",
-        "ja": "インディーズ作家が自作を発表し、作者や翻訳者が同じ作品の多言語版を届けられる場です。英語で各地の新しい物語に出会えます。",
-        "ko": "독립 작가가 직접 만화를 연재하고 작가나 번역자가 같은 작품의 여러 언어판을 선보입니다. 영어로 세계 곳곳의 새로운 이야기를 만날 수 있습니다."
+        "zh-Hans": "独立漫画自出版平台 NamiComi 的英语书目，收录创作者发布的作品，部分作品另有其他语种版本。",
+        "zh-Hant": "獨立漫畫自出版平台 NamiComi 的英語書目，收錄創作者發表的作品，部分作品另有其他語言版本。",
+        "en": "The English catalog of NamiComi, a platform for self-published comics. It lists works published by their creators, some of which also have editions in other languages.",
+        "ja": "漫画の自主出版プラットフォームNamiComiの英語作品一覧。作者が公開した漫画を収録し、一部の作品には他言語版もある。",
+        "ko": "만화 자가 출판 플랫폼 NamiComi의 영어 작품 목록이다. 창작자가 직접 공개한 만화를 수록하며, 일부 작품은 다른 언어로도 발행된다."
       }
     }
   },
-  "version": "0.1.1"
+  "version": "0.1.2"
 }

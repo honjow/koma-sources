@@ -64,7 +64,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "看漫畫適合找能一口氣追很久的中國漫畫，尤其是網文改編的玄幻修煉長篇，也有不少古風與都會戀愛。部分章節須付費。",
+    description: "看漫畫是以中國大陸網路漫畫為主的中文平台，收錄網路小說改編的玄幻長篇，以及古風和都會戀愛作品。",
     content_rating: "safe",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

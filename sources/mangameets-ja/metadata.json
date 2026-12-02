@@ -318,11 +318,11 @@
         "ko": "표기 없음"
       },
       "source.description": {
-        "zh-Hans": "集英社让少女与女性漫画新人遇见编辑的投稿站。读者能发现编辑关注的作品，也能从一页恋爱短篇认识新作者。",
-        "zh-Hant": "集英社讓少女與女性漫畫新人遇見編輯的投稿站。讀者能發現編輯關注的作品，也能從一頁戀愛短篇認識新作者。",
-        "en": "Shueisha’s Manga Meets connects new shōjo and josei creators with editors. Discover submissions that caught an editor’s eye or meet a new artist through a one-page romance.",
-        "ja": "少女・女性向け漫画の新人と編集者が出会う集英社の投稿サイト。編集者が注目した投稿作や、恋のひとこまを描く短編から、新しい描き手を見つけられます。",
-        "ko": "슈에이샤에서 순정·여성 만화 신인과 편집자가 만나는 투고 사이트입니다. 편집자가 주목한 작품이나 한 페이지짜리 사랑 이야기에서 새 작가를 발견할 수 있습니다."
+        "zh-Hans": "日本集英社面向少女漫画和女性漫画创作者开设的投稿平台，刊载作者投稿并设有编辑评选。",
+        "zh-Hant": "日本集英社面向少女漫畫和女性漫畫創作者開設的投稿平台，刊載作者投稿並設有編輯評選。",
+        "en": "Manga Meets is a Japanese submission platform run by Shueisha for creators of shōjo and josei manga. It publishes submissions and features editorial selections.",
+        "ja": "マンガMeetsは、集英社の少女・女性向け漫画の投稿サイト。作者から寄せられた作品を掲載し、編集部による選考を行う。",
+        "ko": "망가 미츠는 일본 슈에이샤가 소녀 만화와 여성향 만화 창작자를 위해 개설한 투고 플랫폼으로, 투고작을 게재하고 편집부 심사를 진행한다."
       },
       "genre.youth": {
         "zh-Hans": "青春友情",
@@ -407,11 +407,11 @@
         "ko": "マンガMeets (일본어)"
       },
       "description": {
-        "zh-Hans": "集英社让少女与女性漫画新人遇见编辑的投稿站。读者能发现编辑关注的作品，也能从一页恋爱短篇认识新作者。",
-        "zh-Hant": "集英社讓少女與女性漫畫新人遇見編輯的投稿站。讀者能發現編輯關注的作品，也能從一頁戀愛短篇認識新作者。",
-        "en": "Shueisha’s Manga Meets connects new shōjo and josei creators with editors. Discover submissions that caught an editor’s eye or meet a new artist through a one-page romance.",
-        "ja": "少女・女性向け漫画の新人と編集者が出会う集英社の投稿サイト。編集者が注目した投稿作や、恋のひとこまを描く短編から、新しい描き手を見つけられます。",
-        "ko": "슈에이샤에서 순정·여성 만화 신인과 편집자가 만나는 투고 사이트입니다. 편집자가 주목한 작품이나 한 페이지짜리 사랑 이야기에서 새 작가를 발견할 수 있습니다."
+        "zh-Hans": "日本集英社面向少女漫画和女性漫画创作者开设的投稿平台，刊载作者投稿并设有编辑评选。",
+        "zh-Hant": "日本集英社面向少女漫畫和女性漫畫創作者開設的投稿平台，刊載作者投稿並設有編輯評選。",
+        "en": "Manga Meets is a Japanese submission platform run by Shueisha for creators of shōjo and josei manga. It publishes submissions and features editorial selections.",
+        "ja": "マンガMeetsは、集英社の少女・女性向け漫画の投稿サイト。作者から寄せられた作品を掲載し、編集部による選考を行う。",
+        "ko": "망가 미츠는 일본 슈에이샤가 소녀 만화와 여성향 만화 창작자를 위해 개설한 투고 플랫폼으로, 투고작을 게재하고 편집부 심사를 진행한다."
       }
     }
   },
@@ -447,5 +447,12 @@
       }
     }
   },
-  "version": "0.1.2"
+  "version": "0.1.3",
+  "localizedDescriptions": {
+    "zh-Hans": "日本集英社面向少女漫画和女性漫画创作者开设的投稿平台，刊载作者投稿并设有编辑评选。",
+    "zh-Hant": "日本集英社面向少女漫畫和女性漫畫創作者開設的投稿平台，刊載作者投稿並設有編輯評選。",
+    "en": "Manga Meets is a Japanese submission platform run by Shueisha for creators of shōjo and josei manga. It publishes submissions and features editorial selections.",
+    "ja": "マンガMeetsは、集英社の少女・女性向け漫画の投稿サイト。作者から寄せられた作品を掲載し、編集部による選考を行う。",
+    "ko": "망가 미츠는 일본 슈에이샤가 소녀 만화와 여성향 만화 창작자를 위해 개설한 투고 플랫폼으로, 투고작을 게재하고 편집부 심사를 진행한다."
+  }
 }

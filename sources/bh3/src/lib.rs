@@ -15,7 +15,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma source contributors",
-    description: "《崩坏3》官方漫画从《第二次崩坏》讲到女武神的餐桌，既补上游戏里的往事，也画出她们并肩作战之外的日常。",
+    description: "米哈游游戏《崩坏3》的官方简体中文漫画网站，刊载补充游戏世界观与角色背景的衍生作品。",
     content_rating: "safe",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

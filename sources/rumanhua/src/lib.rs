@@ -50,7 +50,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "如漫畫的中文書庫兼顧玄幻長篇連載和輕鬆有想像力的短篇。追完一部長篇，也能隨手翻幾話短故事換換口味。",
+    description: "如漫畫是中文漫畫網站，收錄長篇網路連載與短篇漫畫，內容包括中國玄幻及都會題材作品。",
     content_rating: "safe",
 };
 

@@ -1,5 +1,17 @@
 {
-  "version": "0.1.1",
+  "presentation": {
+    "version": 1,
+    "texts": {
+      "description": {
+        "zh-Hans": "法国网络开发者与插画师共同创作的网络条漫英文版，题材包括编程、开发团队日常及科技行业。",
+        "zh-Hant": "法國網頁開發者與插畫家共同創作的網路條漫英文版，題材包括程式設計、開發團隊日常及科技產業。",
+        "en": "CommitStrip is a webcomic created by French web developers and an illustrator. The English edition covers programming, life at a web agency and the tech industry.",
+        "ja": "CommitStripはフランスのウェブ開発者とイラストレーターによるウェブ漫画で、英語版にはプログラミングや制作会社の日常、IT業界を題材にした短編が掲載されている。",
+        "ko": "커밋스트립은 프랑스의 웹 개발자들과 삽화가가 함께 만든 웹 만화다. 영어판은 프로그래밍과 웹 제작사의 일상, 기술 업계의 소식을 소재로 삼는다."
+      }
+    }
+  },
+  "version": "0.1.2",
   "icon": "icon.png",
   "homepage": "https://www.commitstrip.com/en/",
   "minAppVersion": "0.1.0",
@@ -11,11 +23,11 @@
     "ko": "CommitStrip"
   },
   "localizedDescriptions": {
-    "zh-Hans": "一群做网站的程序员和一位插画师，把客户改需求、代码出故障和科技圈新闻画成了英文短漫画。写过代码的人，很难不在里面认出自己。",
-    "zh-Hant": "一群做網站的程式設計師和一位插畫家，把客戶改需求、程式出錯和科技圈新聞畫成了英文短漫畫。寫過程式的人，很難不在裡頭認出自己。",
-    "en": "Web developers and an illustrator turn shifting client requests, broken code and tech headlines into quick English-language comic strips any coder can relate to.",
-    "ja": "ウェブ開発者とイラストレーターが、突然の仕様変更やバグ、テック業界のニュースを英語のショート漫画に。コードを書いたことがある人ほど身に覚えのある笑いです。",
-    "ko": "웹 개발자들과 일러스트레이터가 고객의 요구 변경, 버그, 기술 업계 소식을 짧은 영어 만화로 그립니다. 코드를 써 본 사람이라면 웃으며 공감할 이야기입니다."
+    "zh-Hans": "法国网络开发者与插画师共同创作的网络条漫英文版，题材包括编程、开发团队日常及科技行业。",
+    "zh-Hant": "法國網頁開發者與插畫家共同創作的網路條漫英文版，題材包括程式設計、開發團隊日常及科技產業。",
+    "en": "CommitStrip is a webcomic created by French web developers and an illustrator. The English edition covers programming, life at a web agency and the tech industry.",
+    "ja": "CommitStripはフランスのウェブ開発者とイラストレーターによるウェブ漫画で、英語版にはプログラミングや制作会社の日常、IT業界を題材にした短編が掲載されている。",
+    "ko": "커밋스트립은 프랑스의 웹 개발자들과 삽화가가 함께 만든 웹 만화다. 영어판은 프로그래밍과 웹 제작사의 일상, 기술 업계의 소식을 소재로 삼는다."
   },
   "requestLimits": [
     {
@@ -67,11 +79,11 @@
         "ko": "CommitStrip"
       },
       "source.description": {
-        "zh-Hans": "一群做网站的程序员和一位插画师，把客户改需求、代码出故障和科技圈新闻画成了英文短漫画。写过代码的人，很难不在里面认出自己。",
-        "zh-Hant": "一群做網站的程式設計師和一位插畫家，把客戶改需求、程式出錯和科技圈新聞畫成了英文短漫畫。寫過程式的人，很難不在裡頭認出自己。",
-        "en": "Web developers and an illustrator turn shifting client requests, broken code and tech headlines into quick English-language comic strips any coder can relate to.",
-        "ja": "ウェブ開発者とイラストレーターが、突然の仕様変更やバグ、テック業界のニュースを英語のショート漫画に。コードを書いたことがある人ほど身に覚えのある笑いです。",
-        "ko": "웹 개발자들과 일러스트레이터가 고객의 요구 변경, 버그, 기술 업계 소식을 짧은 영어 만화로 그립니다. 코드를 써 본 사람이라면 웃으며 공감할 이야기입니다."
+        "zh-Hans": "法国网络开发者与插画师共同创作的网络条漫英文版，题材包括编程、开发团队日常及科技行业。",
+        "zh-Hant": "法國網頁開發者與插畫家共同創作的網路條漫英文版，題材包括程式設計、開發團隊日常及科技產業。",
+        "en": "CommitStrip is a webcomic created by French web developers and an illustrator. The English edition covers programming, life at a web agency and the tech industry.",
+        "ja": "CommitStripはフランスのウェブ開発者とイラストレーターによるウェブ漫画で、英語版にはプログラミングや制作会社の日常、IT業界を題材にした短編が掲載されている。",
+        "ko": "커밋스트립은 프랑스의 웹 개발자들과 삽화가가 함께 만든 웹 만화다. 영어판은 프로그래밍과 웹 제작사의 일상, 기술 업계의 소식을 소재로 삼는다."
       },
       "listing.latest": {
         "zh-Hans": "最新短漫",

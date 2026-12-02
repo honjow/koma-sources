@@ -5,11 +5,11 @@ use koma_source_sdk::{build_get_request, decode_json_body_into, host};
 const SOURCE_INFO: SourceInfo = SourceInfo {
     id: "com.oldmasterq.zh-hant.koma",
     name: "老夫子繁中・授權關聯站",
-    version: "0.1.5",
+    version: "0.1.6",
     api_version: "0.2",
     language: "zh-Hant",
     author: "Koma",
-    description: "《老夫子》官網的精選短篇。老夫子、大番薯和秦先生把街頭巷尾的小事鬧成笑話，幾格就能讀完一個港式冷幽默。",
+    description: "香港漫畫《老夫子》的官方繁體中文網站，收錄以老夫子、大番薯和秦先生為主角的幽默短篇。",
     content_rating: "unknown",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

@@ -3,7 +3,7 @@
   "name": "Plus Ultra Event Photos",
   "language": "en",
   "homepage": "https://plusultraentertainment.com/photos/",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "author": "Koma source contributors",
   "contentRating": "suggestive",
   "nsfw": false,
@@ -162,11 +162,11 @@
         "ko": "Plus Ultra 행사 사진"
       },
       "source.description": {
-        "zh-Hans": "纽约动漫展派对、华盛顿漫展走秀与会场摄影棚尽收镜头，不同摄影师拍下的造型和舞台风格各有辨识度。",
-        "zh-Hant": "紐約動漫展派對、華盛頓漫展走秀與會場攝影棚盡收鏡頭，不同攝影師拍下的造型和舞台風格各有辨識度。",
-        "en": "From AnimeNYC after-parties and Awesome Con catwalks to convention photo booths, different photographers give costumes and stage moments their own look.",
-        "ja": "AnimeNYCのアフターパーティー、ワシントンのAwesome Conのランウェイ、会場のフォトブースまで。衣装やステージを撮る写真家それぞれの持ち味が見えます。",
-        "ko": "애니메 NYC 뒤풀이, 워싱턴 어썸콘 런웨이, 행사장 포토 부스를 담았습니다. 여러 사진가가 의상과 무대의 순간을 각자의 스타일로 보여 줍니다."
+        "zh-Hans": "Plus Ultra Entertainment 的活动摄影档案，收录美国漫展的角色扮演走秀、肖像与会场照片。",
+        "zh-Hant": "Plus Ultra Entertainment 的活動攝影檔案，收錄美國動漫展的角色扮演走秀、肖像與會場照片。",
+        "en": "Plus Ultra Entertainment’s event photo archive documents cosplay runway shows, portraits and convention scenes in the United States.",
+        "ja": "Plus Ultra Entertainmentのイベント写真アーカイブ。米国のコンベンションを中心に、コスプレのランウェイ、ポートレート、会場写真を収録する。",
+        "ko": "Plus Ultra Entertainment의 행사 사진 아카이브다. 미국 컨벤션의 코스프레 런웨이, 인물 사진, 행사장 사진을 수록한다."
       },
       "source.author": {
         "zh-Hans": "Koma source contributors",
@@ -216,22 +216,22 @@
     }
   ],
   "localizedDescriptions": {
-    "zh-Hans": "纽约动漫展派对、华盛顿漫展走秀与会场摄影棚尽收镜头，不同摄影师拍下的造型和舞台风格各有辨识度。",
-    "zh-Hant": "紐約動漫展派對、華盛頓漫展走秀與會場攝影棚盡收鏡頭，不同攝影師拍下的造型和舞台風格各有辨識度。",
-    "en": "From AnimeNYC after-parties and Awesome Con catwalks to convention photo booths, different photographers give costumes and stage moments their own look.",
-    "ja": "AnimeNYCのアフターパーティー、ワシントンのAwesome Conのランウェイ、会場のフォトブースまで。衣装やステージを撮る写真家それぞれの持ち味が見えます。",
-    "ko": "애니메 NYC 뒤풀이, 워싱턴 어썸콘 런웨이, 행사장 포토 부스를 담았습니다. 여러 사진가가 의상과 무대의 순간을 각자의 스타일로 보여 줍니다."
+    "zh-Hans": "Plus Ultra Entertainment 的活动摄影档案，收录美国漫展的角色扮演走秀、肖像与会场照片。",
+    "zh-Hant": "Plus Ultra Entertainment 的活動攝影檔案，收錄美國動漫展的角色扮演走秀、肖像與會場照片。",
+    "en": "Plus Ultra Entertainment’s event photo archive documents cosplay runway shows, portraits and convention scenes in the United States.",
+    "ja": "Plus Ultra Entertainmentのイベント写真アーカイブ。米国のコンベンションを中心に、コスプレのランウェイ、ポートレート、会場写真を収録する。",
+    "ko": "Plus Ultra Entertainment의 행사 사진 아카이브다. 미국 컨벤션의 코스프레 런웨이, 인물 사진, 행사장 사진을 수록한다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "en",
     "texts": {
       "description": {
-        "zh-Hans": "纽约动漫展派对、华盛顿漫展走秀与会场摄影棚尽收镜头，不同摄影师拍下的造型和舞台风格各有辨识度。",
-        "zh-Hant": "紐約動漫展派對、華盛頓漫展走秀與會場攝影棚盡收鏡頭，不同攝影師拍下的造型和舞台風格各有辨識度。",
-        "en": "From AnimeNYC after-parties and Awesome Con catwalks to convention photo booths, different photographers give costumes and stage moments their own look.",
-        "ja": "AnimeNYCのアフターパーティー、ワシントンのAwesome Conのランウェイ、会場のフォトブースまで。衣装やステージを撮る写真家それぞれの持ち味が見えます。",
-        "ko": "애니메 NYC 뒤풀이, 워싱턴 어썸콘 런웨이, 행사장 포토 부스를 담았습니다. 여러 사진가가 의상과 무대의 순간을 각자의 스타일로 보여 줍니다."
+        "zh-Hans": "Plus Ultra Entertainment 的活动摄影档案，收录美国漫展的角色扮演走秀、肖像与会场照片。",
+        "zh-Hant": "Plus Ultra Entertainment 的活動攝影檔案，收錄美國動漫展的角色扮演走秀、肖像與會場照片。",
+        "en": "Plus Ultra Entertainment’s event photo archive documents cosplay runway shows, portraits and convention scenes in the United States.",
+        "ja": "Plus Ultra Entertainmentのイベント写真アーカイブ。米国のコンベンションを中心に、コスプレのランウェイ、ポートレート、会場写真を収録する。",
+        "ko": "Plus Ultra Entertainment의 행사 사진 아카이브다. 미국 컨벤션의 코스프레 런웨이, 인물 사진, 행사장 사진을 수록한다."
       }
     }
   }

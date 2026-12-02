@@ -21,32 +21,32 @@
     "defaultLocale": "zh-Hans",
     "messages": {
       "source.description": {
-        "zh-Hans": "《崩坏3》官方漫画从《第二次崩坏》讲到女武神的餐桌，既补上游戏里的往事，也画出她们并肩作战之外的日常。",
-        "zh-Hant": "《崩壞3》官方漫畫從《第二次崩壞》講到女武神的餐桌，既補上遊戲裡的往事，也畫出她們並肩作戰之外的日常。",
-        "en": "The official Honkai Impact 3rd comics fill in the game’s history in Second Eruption and spend time with the Valkyries off duty in Cooking with Valkyries.",
-        "ja": "『崩壊3rd』公式漫画。『第二次崩壊』ではゲームの過去を、『戦乙女の食卓』では戦いを離れた彼女たちの日常を描きます。",
-        "ko": "《붕괴3rd》 공식 만화입니다. 《제2차 붕괴》로 게임 속 과거를 돌아보고, 《발키리의 식탁》에서는 전투 밖 일상을 만납니다."
+        "zh-Hans": "米哈游游戏《崩坏3》的官方简体中文漫画网站，刊载补充游戏世界观与角色背景的衍生作品。",
+        "zh-Hant": "米哈遊遊戲《崩壞3》的官方簡體中文漫畫網站，刊載補充遊戲世界觀與角色背景的衍生作品。",
+        "en": "The official Simplified Chinese comics site for miHoYo’s Honkai Impact 3rd publishes tie-in comics that expand on the game’s setting and character histories.",
+        "ja": "miHoYoのゲーム『崩壊3rd』の簡体字中国語版公式漫画サイト。ゲームの世界観や登場人物の背景を補完する関連漫画を掲載する。",
+        "ko": "미호요의 게임 《붕괴3rd》의 간체 중국어 공식 만화 사이트로, 게임의 세계관과 등장인물의 배경을 다룬 파생 작품을 게재한다."
       }
     }
   },
-  "version": "0.1.7",
+  "version": "0.1.8",
   "localizedDescriptions": {
-    "zh-Hans": "《崩坏3》官方漫画从《第二次崩坏》讲到女武神的餐桌，既补上游戏里的往事，也画出她们并肩作战之外的日常。",
-    "zh-Hant": "《崩壞3》官方漫畫從《第二次崩壞》講到女武神的餐桌，既補上遊戲裡的往事，也畫出她們並肩作戰之外的日常。",
-    "en": "The official Honkai Impact 3rd comics fill in the game’s history in Second Eruption and spend time with the Valkyries off duty in Cooking with Valkyries.",
-    "ja": "『崩壊3rd』公式漫画。『第二次崩壊』ではゲームの過去を、『戦乙女の食卓』では戦いを離れた彼女たちの日常を描きます。",
-    "ko": "《붕괴3rd》 공식 만화입니다. 《제2차 붕괴》로 게임 속 과거를 돌아보고, 《발키리의 식탁》에서는 전투 밖 일상을 만납니다."
+    "zh-Hans": "米哈游游戏《崩坏3》的官方简体中文漫画网站，刊载补充游戏世界观与角色背景的衍生作品。",
+    "zh-Hant": "米哈遊遊戲《崩壞3》的官方簡體中文漫畫網站，刊載補充遊戲世界觀與角色背景的衍生作品。",
+    "en": "The official Simplified Chinese comics site for miHoYo’s Honkai Impact 3rd publishes tie-in comics that expand on the game’s setting and character histories.",
+    "ja": "miHoYoのゲーム『崩壊3rd』の簡体字中国語版公式漫画サイト。ゲームの世界観や登場人物の背景を補完する関連漫画を掲載する。",
+    "ko": "미호요의 게임 《붕괴3rd》의 간체 중국어 공식 만화 사이트로, 게임의 세계관과 등장인물의 배경을 다룬 파생 작품을 게재한다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hans",
     "texts": {
       "description": {
-        "zh-Hans": "《崩坏3》官方漫画从《第二次崩坏》讲到女武神的餐桌，既补上游戏里的往事，也画出她们并肩作战之外的日常。",
-        "zh-Hant": "《崩壞3》官方漫畫從《第二次崩壞》講到女武神的餐桌，既補上遊戲裡的往事，也畫出她們並肩作戰之外的日常。",
-        "en": "The official Honkai Impact 3rd comics fill in the game’s history in Second Eruption and spend time with the Valkyries off duty in Cooking with Valkyries.",
-        "ja": "『崩壊3rd』公式漫画。『第二次崩壊』ではゲームの過去を、『戦乙女の食卓』では戦いを離れた彼女たちの日常を描きます。",
-        "ko": "《붕괴3rd》 공식 만화입니다. 《제2차 붕괴》로 게임 속 과거를 돌아보고, 《발키리의 식탁》에서는 전투 밖 일상을 만납니다."
+        "zh-Hans": "米哈游游戏《崩坏3》的官方简体中文漫画网站，刊载补充游戏世界观与角色背景的衍生作品。",
+        "zh-Hant": "米哈遊遊戲《崩壞3》的官方簡體中文漫畫網站，刊載補充遊戲世界觀與角色背景的衍生作品。",
+        "en": "The official Simplified Chinese comics site for miHoYo’s Honkai Impact 3rd publishes tie-in comics that expand on the game’s setting and character histories.",
+        "ja": "miHoYoのゲーム『崩壊3rd』の簡体字中国語版公式漫画サイト。ゲームの世界観や登場人物の背景を補完する関連漫画を掲載する。",
+        "ko": "미호요의 게임 《붕괴3rd》의 간체 중국어 공식 만화 사이트로, 게임의 세계관과 등장인물의 배경을 다룬 파생 작품을 게재한다."
       }
     }
   }

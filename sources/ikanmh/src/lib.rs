@@ -37,7 +37,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "漫小肆以中文譯本的成人向韓漫為主。喜歡彩色條漫裡曖昧拉扯與情感糾葛的讀者，可以在這裡找到不少長篇連載。",
+    description: "漫小肆是中文成人漫畫網站，主要收錄韓國全彩條漫的中文譯本，以都會戀愛題材的長篇連載為主。",
     content_rating: "nsfw",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

@@ -339,11 +339,11 @@
         "ko": "일요일"
       },
       "source.description": {
-        "zh-Hans": "GANMA! 的日语原创从《和山田进行 LV.999 的恋爱》这样从网游聊起的爱情喜剧，到《多数欠》这样的生存悬疑。可以按星期追更，也可以到完结区挑一部慢慢读。",
-        "zh-Hant": "GANMA! 的日語原創從《和山田談場 Lv999 的戀愛》這類由線上遊戲展開的戀愛喜劇，到《多數欠》這樣的生存懸疑。可以按星期追更，也可以到完結區挑一部慢慢讀。",
-        "en": "GANMA!’s Japanese originals range from the online-gaming rom-com My Love Story with Yamada-kun at Lv999 to the survival thriller Tasuketsu. Follow the weekly schedule or pick something from the completed-series shelf.",
-        "ja": "ネトゲから始まるラブコメ『山田くんとLv999の恋をする』から、サバイバルサスペンス『多数欠』まで、GANMA!ならではのオリジナル漫画が揃います。曜日ごとに連載を追ったり、完結作を選んでじっくり読んだりできます。",
-        "ko": "온라인 게임에서 시작되는 로맨틱 코미디 《야마다 군과 Lv999의 사랑을 하다》부터 생존 스릴러 《다수결》까지 GANMA!의 일본어 오리지널을 만날 수 있습니다. 요일별로 연재를 따라가거나 완결작을 골라 읽기 좋습니다."
+        "zh-Hans": "日本 COMISMA 运营的数字漫画平台，以日语原创连载为主，刊载分页漫画及纵向条漫。",
+        "zh-Hant": "日本 COMISMA 營運的數位漫畫平台，以日語原創連載為主，刊載分頁漫畫及直式條漫。",
+        "en": "GANMA! is a Japanese digital manga platform operated by COMISMA. Its catalogue focuses on original Japanese serials in paginated and vertical-scroll formats.",
+        "ja": "GANMA! はコミスマが運営するデジタル漫画サービスで、日本語のオリジナル連載を中心に、ページ形式の漫画と縦読み漫画を掲載する。",
+        "ko": "간마는 일본 코미스마가 운영하는 디지털 만화 플랫폼으로, 일본어 창작 연재작을 중심으로 페이지형 만화와 세로형 웹툰을 게재한다."
       },
       "setting.hide_locked": {
         "zh-Hans": "隐藏锁定章节",
@@ -372,11 +372,11 @@
         "ko": "GANMA! (일본어)"
       },
       "description": {
-        "zh-Hans": "GANMA! 的日语原创从《和山田进行 LV.999 的恋爱》这样从网游聊起的爱情喜剧，到《多数欠》这样的生存悬疑。可以按星期追更，也可以到完结区挑一部慢慢读。",
-        "zh-Hant": "GANMA! 的日語原創從《和山田談場 Lv999 的戀愛》這類由線上遊戲展開的戀愛喜劇，到《多數欠》這樣的生存懸疑。可以按星期追更，也可以到完結區挑一部慢慢讀。",
-        "en": "GANMA!’s Japanese originals range from the online-gaming rom-com My Love Story with Yamada-kun at Lv999 to the survival thriller Tasuketsu. Follow the weekly schedule or pick something from the completed-series shelf.",
-        "ja": "ネトゲから始まるラブコメ『山田くんとLv999の恋をする』から、サバイバルサスペンス『多数欠』まで、GANMA!ならではのオリジナル漫画が揃います。曜日ごとに連載を追ったり、完結作を選んでじっくり読んだりできます。",
-        "ko": "온라인 게임에서 시작되는 로맨틱 코미디 《야마다 군과 Lv999의 사랑을 하다》부터 생존 스릴러 《다수결》까지 GANMA!의 일본어 오리지널을 만날 수 있습니다. 요일별로 연재를 따라가거나 완결작을 골라 읽기 좋습니다."
+        "zh-Hans": "日本 COMISMA 运营的数字漫画平台，以日语原创连载为主，刊载分页漫画及纵向条漫。",
+        "zh-Hant": "日本 COMISMA 營運的數位漫畫平台，以日語原創連載為主，刊載分頁漫畫及直式條漫。",
+        "en": "GANMA! is a Japanese digital manga platform operated by COMISMA. Its catalogue focuses on original Japanese serials in paginated and vertical-scroll formats.",
+        "ja": "GANMA! はコミスマが運営するデジタル漫画サービスで、日本語のオリジナル連載を中心に、ページ形式の漫画と縦読み漫画を掲載する。",
+        "ko": "간마는 일본 코미스마가 운영하는 디지털 만화 플랫폼으로, 일본어 창작 연재작을 중심으로 페이지형 만화와 세로형 웹툰을 게재한다."
       }
     }
   },
@@ -411,5 +411,12 @@
       "originalSha256": "83ecb4f1f86afba32353f4019dba598e925bed306faa11d6f3d26898d84d673e",
       "processing": "Decode the official native256 ICO frame. Remove only the white exterior outside the convex hull of the original yellow G outline, retaining white inside its natural circular brand shape. No new App rounding, shadow, upscaling or redraw."
     }
+  },
+  "localizedDescriptions": {
+    "zh-Hans": "日本 COMISMA 运营的数字漫画平台，以日语原创连载为主，刊载分页漫画及纵向条漫。",
+    "zh-Hant": "日本 COMISMA 營運的數位漫畫平台，以日語原創連載為主，刊載分頁漫畫及直式條漫。",
+    "en": "GANMA! is a Japanese digital manga platform operated by COMISMA. Its catalogue focuses on original Japanese serials in paginated and vertical-scroll formats.",
+    "ja": "GANMA! はコミスマが運営するデジタル漫画サービスで、日本語のオリジナル連載を中心に、ページ形式の漫画と縦読み漫画を掲載する。",
+    "ko": "간마는 일본 코미스마가 운영하는 디지털 만화 플랫폼으로, 일본어 창작 연재작을 중심으로 페이지형 만화와 세로형 웹툰을 게재한다."
   }
 }

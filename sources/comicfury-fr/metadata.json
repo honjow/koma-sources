@@ -1,11 +1,11 @@
 {
-  "version": "0.1.1",
+  "version": "0.1.2",
   "localizedDescriptions": {
-    "zh-Hans": "法语独立作者把日常小事画成荒诞短漫，也有人连载死灵法师的奇幻故事，从几格的笑点到长篇各有自己的画风。",
-    "zh-Hant": "法語獨立作者把日常小事畫成荒誕短漫，也有人連載死靈法師的奇幻故事，從幾格的笑點到長篇各有自己的畫風。",
-    "en": "French-language indie creators turn everyday moments into absurd little comics and follow necromancers through fantasy serials, with distinctive styles from quick gags to long stories.",
-    "ja": "日常の小さな出来事を不条理なショート漫画にする作家も、死霊術師のファンタジーを連載する作家も。数コマの笑いから長編まで絵柄もさまざまなフランス語圏です。",
-    "ko": "프랑스어권 독립 작가들이 일상의 사소한 일을 엉뚱한 단편으로 그리고, 강령술사의 판타지를 연재합니다. 몇 컷짜리 개그와 장편에서 저마다의 그림체가 살아납니다."
+    "zh-Hans": "独立网络漫画托管社区 Comic Fury 的法语分区，收录创作者在自建站点发布的法语网络漫画。",
+    "zh-Hant": "獨立網路漫畫代管社群 Comic Fury 的法語分區，收錄創作者在自建站點發表的法語網路漫畫。",
+    "en": "The French section of Comic Fury, an independent webcomic hosting community, lists comics published in French on sites run by their creators.",
+    "ja": "独立系ウェブ漫画のホスティングコミュニティComic Furyのフランス語部門。作者が個別のサイトで公開するフランス語のウェブ漫画を収録する。",
+    "ko": "독립 웹 만화 호스팅 커뮤니티 코믹 퓨리의 프랑스어 분류로, 창작자가 각자의 사이트에 공개한 프랑스어 웹 만화를 수록한다."
   },
   "icon": "icon.png",
   "localizedNames": {
@@ -21,11 +21,11 @@
     "defaultLocale": "en",
     "messages": {
       "source.description": {
-        "zh-Hans": "法语独立作者把日常小事画成荒诞短漫，也有人连载死灵法师的奇幻故事，从几格的笑点到长篇各有自己的画风。",
-        "zh-Hant": "法語獨立作者把日常小事畫成荒誕短漫，也有人連載死靈法師的奇幻故事，從幾格的笑點到長篇各有自己的畫風。",
-        "en": "French-language indie creators turn everyday moments into absurd little comics and follow necromancers through fantasy serials, with distinctive styles from quick gags to long stories.",
-        "ja": "日常の小さな出来事を不条理なショート漫画にする作家も、死霊術師のファンタジーを連載する作家も。数コマの笑いから長編まで絵柄もさまざまなフランス語圏です。",
-        "ko": "프랑스어권 독립 작가들이 일상의 사소한 일을 엉뚱한 단편으로 그리고, 강령술사의 판타지를 연재합니다. 몇 컷짜리 개그와 장편에서 저마다의 그림체가 살아납니다."
+        "zh-Hans": "独立网络漫画托管社区 Comic Fury 的法语分区，收录创作者在自建站点发布的法语网络漫画。",
+        "zh-Hant": "獨立網路漫畫代管社群 Comic Fury 的法語分區，收錄創作者在自建站點發表的法語網路漫畫。",
+        "en": "The French section of Comic Fury, an independent webcomic hosting community, lists comics published in French on sites run by their creators.",
+        "ja": "独立系ウェブ漫画のホスティングコミュニティComic Furyのフランス語部門。作者が個別のサイトで公開するフランス語のウェブ漫画を収録する。",
+        "ko": "독립 웹 만화 호스팅 커뮤니티 코믹 퓨리의 프랑스어 분류로, 창작자가 각자의 사이트에 공개한 프랑스어 웹 만화를 수록한다."
       },
       "listing.popular": {
         "zh-Hans": "热门",
@@ -366,11 +366,11 @@
         "ko": "Comic Fury (프랑스어)"
       },
       "description": {
-        "zh-Hans": "法语独立作者把日常小事画成荒诞短漫，也有人连载死灵法师的奇幻故事，从几格的笑点到长篇各有自己的画风。",
-        "zh-Hant": "法語獨立作者把日常小事畫成荒誕短漫，也有人連載死靈法師的奇幻故事，從幾格的笑點到長篇各有自己的畫風。",
-        "en": "French-language indie creators turn everyday moments into absurd little comics and follow necromancers through fantasy serials, with distinctive styles from quick gags to long stories.",
-        "ja": "日常の小さな出来事を不条理なショート漫画にする作家も、死霊術師のファンタジーを連載する作家も。数コマの笑いから長編まで絵柄もさまざまなフランス語圏です。",
-        "ko": "프랑스어권 독립 작가들이 일상의 사소한 일을 엉뚱한 단편으로 그리고, 강령술사의 판타지를 연재합니다. 몇 컷짜리 개그와 장편에서 저마다의 그림체가 살아납니다."
+        "zh-Hans": "独立网络漫画托管社区 Comic Fury 的法语分区，收录创作者在自建站点发布的法语网络漫画。",
+        "zh-Hant": "獨立網路漫畫代管社群 Comic Fury 的法語分區，收錄創作者在自建站點發表的法語網路漫畫。",
+        "en": "The French section of Comic Fury, an independent webcomic hosting community, lists comics published in French on sites run by their creators.",
+        "ja": "独立系ウェブ漫画のホスティングコミュニティComic Furyのフランス語部門。作者が個別のサイトで公開するフランス語のウェブ漫画を収録する。",
+        "ko": "독립 웹 만화 호스팅 커뮤니티 코믹 퓨리의 프랑스어 분류로, 창작자가 각자의 사이트에 공개한 프랑스어 웹 만화를 수록한다."
       }
     }
   }

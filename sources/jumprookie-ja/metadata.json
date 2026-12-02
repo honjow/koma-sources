@@ -2,7 +2,7 @@
   "id": "com.jumprookie.ja.koma",
   "sourceId": "com.jumprookie.ja.koma",
   "name": "ジャンプルーキー！",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "language": "ja",
   "homepage": "https://rookie.shonenjump.com",
   "nsfw": false,
@@ -623,11 +623,11 @@
         "ko": "4컷 만화"
       },
       "source.description": {
-        "zh-Hans": "集英社的读者投稿擂台，能先读到漫画新人的原创短篇和连载。投稿还可角逐《少年 Jump＋》独立连载资格。",
-        "zh-Hant": "集英社的讀者投稿擂臺，能先讀到新人的原創短篇和連載。投稿還可角逐《少年 Jump＋》獨立連載資格，搶先認識下一位新星。",
-        "en": "Read original one-shots and serials from newcomers on Shueisha’s Jump Rookie! Entries can compete for an indie serialization on Shonen Jump+, so you might discover the next breakout artist early.",
-        "ja": "集英社のマンガ投稿サービスで、新人のオリジナル読切や連載をいち早く。投稿作は少年ジャンプ＋のインディーズ連載権にも挑戦できます。",
-        "ko": "슈에이샤의 투고 무대에서 신인 작가의 창작 단편과 연재를 먼저 만나 보세요. 투고작은 소년 점프+의 인디 연재권에도 도전할 수 있습니다."
+        "zh-Hans": "Jump Rookie! 是集英社的日语漫画投稿平台，刊载原创短篇与连载，部分获《少年 Jump＋》连载资格。",
+        "zh-Hant": "Jump Rookie! 是集英社的日語漫畫投稿平台，刊載原創短篇與連載，部分獲《少年 Jump＋》連載資格。",
+        "en": "Jump Rookie! is Shueisha’s Japanese manga submission platform for original one-shots and serials. Selected submissions can earn a serialization slot on Shonen Jump+.",
+        "ja": "ジャンプルーキー！は集英社のオリジナル漫画投稿サービスで、日本語の読み切りや連載を掲載する。選出された投稿作には少年ジャンプ＋での連載権が付与される。",
+        "ko": "점프 루키!는 슈에이샤의 일본어 창작 만화 투고 플랫폼으로, 단편과 연재물을 게재한다. 선정된 투고작에는 《소년 점프+》 연재 기회가 주어진다."
       },
       "source.name": {
         "zh-Hans": "少年 Jump Rookie!（日语）",
@@ -663,11 +663,11 @@
         "ko": "점프 루키! (일본어)"
       },
       "description": {
-        "zh-Hans": "集英社的读者投稿擂台，能先读到漫画新人的原创短篇和连载。投稿还可角逐《少年 Jump＋》独立连载资格。",
-        "zh-Hant": "集英社的讀者投稿擂臺，能先讀到新人的原創短篇和連載。投稿還可角逐《少年 Jump＋》獨立連載資格，搶先認識下一位新星。",
-        "en": "Read original one-shots and serials from newcomers on Shueisha’s Jump Rookie! Entries can compete for an indie serialization on Shonen Jump+, so you might discover the next breakout artist early.",
-        "ja": "集英社のマンガ投稿サービスで、新人のオリジナル読切や連載をいち早く。投稿作は少年ジャンプ＋のインディーズ連載権にも挑戦できます。",
-        "ko": "슈에이샤의 투고 무대에서 신인 작가의 창작 단편과 연재를 먼저 만나 보세요. 투고작은 소년 점프+의 인디 연재권에도 도전할 수 있습니다."
+        "zh-Hans": "Jump Rookie! 是集英社的日语漫画投稿平台，刊载原创短篇与连载，部分获《少年 Jump＋》连载资格。",
+        "zh-Hant": "Jump Rookie! 是集英社的日語漫畫投稿平台，刊載原創短篇與連載，部分獲《少年 Jump＋》連載資格。",
+        "en": "Jump Rookie! is Shueisha’s Japanese manga submission platform for original one-shots and serials. Selected submissions can earn a serialization slot on Shonen Jump+.",
+        "ja": "ジャンプルーキー！は集英社のオリジナル漫画投稿サービスで、日本語の読み切りや連載を掲載する。選出された投稿作には少年ジャンプ＋での連載権が付与される。",
+        "ko": "점프 루키!는 슈에이샤의 일본어 창작 만화 투고 플랫폼으로, 단편과 연재물을 게재한다. 선정된 투고작에는 《소년 점프+》 연재 기회가 주어진다."
       },
       "author": {
         "zh-Hans": "Koma 书源贡献者",
@@ -714,5 +714,12 @@
         180
       ]
     }
+  },
+  "localizedDescriptions": {
+    "zh-Hans": "Jump Rookie! 是集英社的日语漫画投稿平台，刊载原创短篇与连载，部分获《少年 Jump＋》连载资格。",
+    "zh-Hant": "Jump Rookie! 是集英社的日語漫畫投稿平台，刊載原創短篇與連載，部分獲《少年 Jump＋》連載資格。",
+    "en": "Jump Rookie! is Shueisha’s Japanese manga submission platform for original one-shots and serials. Selected submissions can earn a serialization slot on Shonen Jump+.",
+    "ja": "ジャンプルーキー！は集英社のオリジナル漫画投稿サービスで、日本語の読み切りや連載を掲載する。選出された投稿作には少年ジャンプ＋での連載権が付与される。",
+    "ko": "점프 루키!는 슈에이샤의 일본어 창작 만화 투고 플랫폼으로, 단편과 연재물을 게재한다. 선정된 투고작에는 《소년 점프+》 연재 기회가 주어진다."
   }
 }

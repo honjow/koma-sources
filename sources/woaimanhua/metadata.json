@@ -1,23 +1,23 @@
 {
-  "version": "0.1.5",
+  "version": "0.1.6",
   "supportsFilters": false,
   "localizedDescriptions": {
-    "zh-Hans": "我爱漫画很适合找女主视角的韩式奇幻恋爱。有人穿成故事里的恶女，有人连自己在和皇帝秘密恋爱都不知道，喜欢宫廷误会和身份反转可以来这里挑。",
-    "zh-Hant": "我愛漫畫很適合找女主視角的韓式奇幻戀愛。有人穿成故事裡的惡女，有人連自己在和皇帝秘密戀愛都不知道，喜歡宮廷誤會和身分反轉可以來這裡挑。",
-    "en": "Wo Ai Manhua is a good pick for Korean fantasy romances told from the heroine’s point of view, with women who wake up as the villainess and secret romances with emperors that even the heroine hasn’t figured out.",
-    "ja": "我愛漫画には、ヒロイン視点の韓国ファンタジーロマンスが充実。悪女に転生したり、皇帝との秘密の恋に本人だけが気づいていなかったりと、宮廷のすれ違いを楽しめます。",
-    "ko": "워아이만화에서는 여주인공 시점의 한국 로맨스 판타지를 찾기 좋습니다. 악녀에 빙의하거나 황제와 비밀 연애 중인 사실을 자신만 모르는 등 궁중의 오해와 신분 반전이 펼쳐집니다."
+    "zh-Hans": "我爱漫画是中文网络漫画网站，主要收录韩国彩色条漫译作，书目包括奇幻爱情与宫廷题材连载。",
+    "zh-Hant": "我愛漫畫是中文網路漫畫網站，主要收錄韓國彩色條漫譯作，書目包括奇幻愛情與宮廷題材連載。",
+    "en": "Wo Ai Manhua is a Chinese-language site for translated Korean color webtoons, including fantasy romance and palace dramas.",
+    "ja": "我愛漫畫は韓国のカラー縦読み漫画を中国語訳で掲載するサイト。恋愛ファンタジーや宮廷ものの連載を扱う。",
+    "ko": "워아이만화는 한국 컬러 웹툰의 중국어 번역본을 주로 수록하며, 로맨스 판타지와 궁정물 등 연재작을 다룬다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hant",
     "texts": {
       "description": {
-        "zh-Hans": "我爱漫画很适合找女主视角的韩式奇幻恋爱。有人穿成故事里的恶女，有人连自己在和皇帝秘密恋爱都不知道，喜欢宫廷误会和身份反转可以来这里挑。",
-        "zh-Hant": "我愛漫畫很適合找女主視角的韓式奇幻戀愛。有人穿成故事裡的惡女，有人連自己在和皇帝秘密戀愛都不知道，喜歡宮廷誤會和身分反轉可以來這裡挑。",
-        "en": "Wo Ai Manhua is a good pick for Korean fantasy romances told from the heroine’s point of view, with women who wake up as the villainess and secret romances with emperors that even the heroine hasn’t figured out.",
-        "ja": "我愛漫画には、ヒロイン視点の韓国ファンタジーロマンスが充実。悪女に転生したり、皇帝との秘密の恋に本人だけが気づいていなかったりと、宮廷のすれ違いを楽しめます。",
-        "ko": "워아이만화에서는 여주인공 시점의 한국 로맨스 판타지를 찾기 좋습니다. 악녀에 빙의하거나 황제와 비밀 연애 중인 사실을 자신만 모르는 등 궁중의 오해와 신분 반전이 펼쳐집니다."
+        "zh-Hans": "我爱漫画是中文网络漫画网站，主要收录韩国彩色条漫译作，书目包括奇幻爱情与宫廷题材连载。",
+        "zh-Hant": "我愛漫畫是中文網路漫畫網站，主要收錄韓國彩色條漫譯作，書目包括奇幻愛情與宮廷題材連載。",
+        "en": "Wo Ai Manhua is a Chinese-language site for translated Korean color webtoons, including fantasy romance and palace dramas.",
+        "ja": "我愛漫畫は韓国のカラー縦読み漫画を中国語訳で掲載するサイト。恋愛ファンタジーや宮廷ものの連載を扱う。",
+        "ko": "워아이만화는 한국 컬러 웹툰의 중국어 번역본을 주로 수록하며, 로맨스 판타지와 궁정물 등 연재작을 다룬다."
       }
     }
   },
@@ -37,11 +37,11 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "我爱漫画很适合找女主视角的韩式奇幻恋爱。有人穿成故事里的恶女，有人连自己在和皇帝秘密恋爱都不知道，喜欢宫廷误会和身份反转可以来这里挑。",
-        "zh-Hant": "我愛漫畫很適合找女主視角的韓式奇幻戀愛。有人穿成故事裡的惡女，有人連自己在和皇帝秘密戀愛都不知道，喜歡宮廷誤會和身分反轉可以來這裡挑。",
-        "en": "Wo Ai Manhua is a good pick for Korean fantasy romances told from the heroine’s point of view, with women who wake up as the villainess and secret romances with emperors that even the heroine hasn’t figured out.",
-        "ja": "我愛漫画には、ヒロイン視点の韓国ファンタジーロマンスが充実。悪女に転生したり、皇帝との秘密の恋に本人だけが気づいていなかったりと、宮廷のすれ違いを楽しめます。",
-        "ko": "워아이만화에서는 여주인공 시점의 한국 로맨스 판타지를 찾기 좋습니다. 악녀에 빙의하거나 황제와 비밀 연애 중인 사실을 자신만 모르는 등 궁중의 오해와 신분 반전이 펼쳐집니다."
+        "zh-Hans": "我爱漫画是中文网络漫画网站，主要收录韩国彩色条漫译作，书目包括奇幻爱情与宫廷题材连载。",
+        "zh-Hant": "我愛漫畫是中文網路漫畫網站，主要收錄韓國彩色條漫譯作，書目包括奇幻愛情與宮廷題材連載。",
+        "en": "Wo Ai Manhua is a Chinese-language site for translated Korean color webtoons, including fantasy romance and palace dramas.",
+        "ja": "我愛漫畫は韓国のカラー縦読み漫画を中国語訳で掲載するサイト。恋愛ファンタジーや宮廷ものの連載を扱う。",
+        "ko": "워아이만화는 한국 컬러 웹툰의 중국어 번역본을 주로 수록하며, 로맨스 판타지와 궁정물 등 연재작을 다룬다."
       }
     }
   }

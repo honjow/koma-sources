@@ -14,33 +14,33 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "《隆少年》是台湾漫画作者 ULTIMATE 在创意漫画大乱斗发表的原创短篇，把少年的中二劲和非打不可的热血画成一场对决。",
-        "zh-Hant": "《隆少年》是臺灣漫畫作者 ULTIMATE 在創意漫畫大亂鬥發表的原創短篇，把少年的中二勁和非打不可的熱血畫成一場對決。",
-        "en": "Taiwanese cartoonist ULTIMATE’s one-shot Ron Shaonien turns teenage bravado and the itch for a fight into a spirited showdown on Weicomic.",
-        "ja": "台湾の漫画家ULTIMATEが創意漫画大乱鬥で発表したオリジナル読切『隆少年』。中二病全開の少年たちが、どうしても譲れないバトルに挑みます。",
-        "ko": "대만 만화가 ULTIMATE가 웨이코믹에 발표한 창작 단편 《륭소년》입니다. 중2병 기질을 마음껏 드러내는 소년들이 물러설 수 없는 한판 승부를 벌입니다."
+        "zh-Hans": "《隆少年》是台湾漫画作者 ULTIMATE 创作的繁体中文短篇，发表于创意漫画大乱斗平台。",
+        "zh-Hant": "《隆少年》是臺灣漫畫作者 ULTIMATE 創作的繁體中文短篇，發表於創意漫畫大亂鬥平台。",
+        "en": "Rong Shao Nien is a short Traditional Chinese comic by Taiwanese artist ULTIMATE, published on the WeiComic platform.",
+        "ja": "『隆少年』は台湾の漫画家ULTIMATEによる繁体字中国語の短編漫画。創意漫畫大亂鬥で発表された。",
+        "ko": "《隆少年》은 대만 만화가 ULTIMATE가 창의만화대난투에 발표한 번체 중국어 단편 만화다."
       }
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "《隆少年》是台湾漫画作者 ULTIMATE 在创意漫画大乱斗发表的原创短篇，把少年的中二劲和非打不可的热血画成一场对决。",
-    "zh-Hant": "《隆少年》是臺灣漫畫作者 ULTIMATE 在創意漫畫大亂鬥發表的原創短篇，把少年的中二勁和非打不可的熱血畫成一場對決。",
-    "en": "Taiwanese cartoonist ULTIMATE’s one-shot Ron Shaonien turns teenage bravado and the itch for a fight into a spirited showdown on Weicomic.",
-    "ja": "台湾の漫画家ULTIMATEが創意漫画大乱鬥で発表したオリジナル読切『隆少年』。中二病全開の少年たちが、どうしても譲れないバトルに挑みます。",
-    "ko": "대만 만화가 ULTIMATE가 웨이코믹에 발표한 창작 단편 《륭소년》입니다. 중2병 기질을 마음껏 드러내는 소년들이 물러설 수 없는 한판 승부를 벌입니다."
+    "zh-Hans": "《隆少年》是台湾漫画作者 ULTIMATE 创作的繁体中文短篇，发表于创意漫画大乱斗平台。",
+    "zh-Hant": "《隆少年》是臺灣漫畫作者 ULTIMATE 創作的繁體中文短篇，發表於創意漫畫大亂鬥平台。",
+    "en": "Rong Shao Nien is a short Traditional Chinese comic by Taiwanese artist ULTIMATE, published on the WeiComic platform.",
+    "ja": "『隆少年』は台湾の漫画家ULTIMATEによる繁体字中国語の短編漫画。創意漫畫大亂鬥で発表された。",
+    "ko": "《隆少年》은 대만 만화가 ULTIMATE가 창의만화대난투에 발표한 번체 중국어 단편 만화다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hant",
     "texts": {
       "description": {
-        "zh-Hans": "《隆少年》是台湾漫画作者 ULTIMATE 在创意漫画大乱斗发表的原创短篇，把少年的中二劲和非打不可的热血画成一场对决。",
-        "zh-Hant": "《隆少年》是臺灣漫畫作者 ULTIMATE 在創意漫畫大亂鬥發表的原創短篇，把少年的中二勁和非打不可的熱血畫成一場對決。",
-        "en": "Taiwanese cartoonist ULTIMATE’s one-shot Ron Shaonien turns teenage bravado and the itch for a fight into a spirited showdown on Weicomic.",
-        "ja": "台湾の漫画家ULTIMATEが創意漫画大乱鬥で発表したオリジナル読切『隆少年』。中二病全開の少年たちが、どうしても譲れないバトルに挑みます。",
-        "ko": "대만 만화가 ULTIMATE가 웨이코믹에 발표한 창작 단편 《륭소년》입니다. 중2병 기질을 마음껏 드러내는 소년들이 물러설 수 없는 한판 승부를 벌입니다."
+        "zh-Hans": "《隆少年》是台湾漫画作者 ULTIMATE 创作的繁体中文短篇，发表于创意漫画大乱斗平台。",
+        "zh-Hant": "《隆少年》是臺灣漫畫作者 ULTIMATE 創作的繁體中文短篇，發表於創意漫畫大亂鬥平台。",
+        "en": "Rong Shao Nien is a short Traditional Chinese comic by Taiwanese artist ULTIMATE, published on the WeiComic platform.",
+        "ja": "『隆少年』は台湾の漫画家ULTIMATEによる繁体字中国語の短編漫画。創意漫畫大亂鬥で発表された。",
+        "ko": "《隆少年》은 대만 만화가 ULTIMATE가 창의만화대난투에 발표한 번체 중국어 단편 만화다."
       }
     }
   },
-  "version": "0.1.6"
+  "version": "0.1.7"
 }

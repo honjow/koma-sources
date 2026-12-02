@@ -27,7 +27,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "動漫戲說為高清單行本留了專欄，也收錄畫集和四格。習慣繁中閱讀，可以一次翻完一整卷，也能挖到機戰或美食漫畫。",
+    description: "動漫戲說是繁體中文漫畫網站，設有高畫質單行本專欄，另收錄畫集與四格漫畫。",
     content_rating: "safe",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

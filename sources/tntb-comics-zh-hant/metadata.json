@@ -4,26 +4,26 @@
     "defaultLocale": "zh-Hant",
     "texts": {
       "description": {
-        "zh-Hans": "台南财税漫画竞赛的获奖短篇，让土地税与日常生活里的税务问题走进故事。繁体中文对白配上手绘笑点，读起来像邻里小剧场。",
-        "zh-Hant": "臺南財稅漫畫競賽的獲獎短篇，讓土地稅與日常生活裡的稅務問題走進故事。繁體中文對白配上手繪笑點，讀起來像鄰里小劇場。",
-        "en": "Prizewinning comics from Tainan turn land taxes and everyday tax questions into neighborhood stories with hand-drawn humor and Traditional Chinese dialogue.",
-        "ja": "台南の租税漫画コンクール受賞作。土地税や身近な税の疑問を、繁体字のせりふと手描きのユーモアで町の日常劇に仕立てる。",
-        "ko": "타이난 세금 만화 공모전 수상작은 토지세와 일상의 세금 문제를 동네 이야기로 풀어낸다. 번체 중국어 대사와 손그림에 웃음이 묻어난다."
+        "zh-Hans": "台南市政府财政税务局开设的繁体中文漫画展，收录以地方税务与生活教育为主题的竞赛获奖作品。",
+        "zh-Hant": "臺南市政府財政稅務局開設的繁體中文漫畫展，收錄以地方稅務與生活教育為主題的競賽得獎作品。",
+        "en": "Tainan's municipal tax bureau exhibits prize-winning Traditional Chinese comics about local taxation and everyday life.",
+        "ja": "台南市政府財政税務局による繁体字中国語の漫画展。地方税や暮らしを題材とした公募の受賞作を掲載する。",
+        "ko": "타이난시 재정세무국의 번체 중국어 만화 전시로, 지방세와 생활을 주제로 한 공모전 수상작을 수록한다."
       }
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "台南财税漫画竞赛的获奖短篇，让土地税与日常生活里的税务问题走进故事。繁体中文对白配上手绘笑点，读起来像邻里小剧场。",
-    "zh-Hant": "臺南財稅漫畫競賽的獲獎短篇，讓土地稅與日常生活裡的稅務問題走進故事。繁體中文對白配上手繪笑點，讀起來像鄰里小劇場。",
-    "en": "Prizewinning comics from Tainan turn land taxes and everyday tax questions into neighborhood stories with hand-drawn humor and Traditional Chinese dialogue.",
-    "ja": "台南の租税漫画コンクール受賞作。土地税や身近な税の疑問を、繁体字のせりふと手描きのユーモアで町の日常劇に仕立てる。",
-    "ko": "타이난 세금 만화 공모전 수상작은 토지세와 일상의 세금 문제를 동네 이야기로 풀어낸다. 번체 중국어 대사와 손그림에 웃음이 묻어난다."
+    "zh-Hans": "台南市政府财政税务局开设的繁体中文漫画展，收录以地方税务与生活教育为主题的竞赛获奖作品。",
+    "zh-Hant": "臺南市政府財政稅務局開設的繁體中文漫畫展，收錄以地方稅務與生活教育為主題的競賽得獎作品。",
+    "en": "Tainan's municipal tax bureau exhibits prize-winning Traditional Chinese comics about local taxation and everyday life.",
+    "ja": "台南市政府財政税務局による繁体字中国語の漫画展。地方税や暮らしを題材とした公募の受賞作を掲載する。",
+    "ko": "타이난시 재정세무국의 번체 중국어 만화 전시로, 지방세와 생활을 주제로 한 공모전 수상작을 수록한다."
   },
   "id": "com.tntbcomics.zh.hant.koma",
   "name": "臺南財稅漫畫展",
   "language": "zh-Hant",
   "homepage": "https://www.tntb.gov.tw/core/teenager/artwork_list.php?lmenuid=38&qkind=2",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "author": "Koma source contributors",
   "contentRating": "safe",
   "nsfw": false,
@@ -182,11 +182,11 @@
         "ko": "타이난 세무 만화전"
       },
       "source.description": {
-        "zh-Hans": "台南财税漫画竞赛的获奖短篇，让土地税与日常生活里的税务问题走进故事。繁体中文对白配上手绘笑点，读起来像邻里小剧场。",
-        "zh-Hant": "臺南財稅漫畫競賽的獲獎短篇，讓土地稅與日常生活裡的稅務問題走進故事。繁體中文對白配上手繪笑點，讀起來像鄰里小劇場。",
-        "en": "Prizewinning comics from Tainan turn land taxes and everyday tax questions into neighborhood stories with hand-drawn humor and Traditional Chinese dialogue.",
-        "ja": "台南の租税漫画コンクール受賞作。土地税や身近な税の疑問を、繁体字のせりふと手描きのユーモアで町の日常劇に仕立てる。",
-        "ko": "타이난 세금 만화 공모전 수상작은 토지세와 일상의 세금 문제를 동네 이야기로 풀어낸다. 번체 중국어 대사와 손그림에 웃음이 묻어난다."
+        "zh-Hans": "台南市政府财政税务局开设的繁体中文漫画展，收录以地方税务与生活教育为主题的竞赛获奖作品。",
+        "zh-Hant": "臺南市政府財政稅務局開設的繁體中文漫畫展，收錄以地方稅務與生活教育為主題的競賽得獎作品。",
+        "en": "Tainan's municipal tax bureau exhibits prize-winning Traditional Chinese comics about local taxation and everyday life.",
+        "ja": "台南市政府財政税務局による繁体字中国語の漫画展。地方税や暮らしを題材とした公募の受賞作を掲載する。",
+        "ko": "타이난시 재정세무국의 번체 중국어 만화 전시로, 지방세와 생활을 주제로 한 공모전 수상작을 수록한다."
       },
       "source.author": {
         "zh-Hans": "Koma source contributors",

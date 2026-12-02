@@ -29,7 +29,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "嗶哩漫畫的中文日漫既有輕小說改編，也有動畫化作品。週推薦、鮮花和新書各有榜單，能看到讀者在追哪些新作。",
+    description: "嗶哩漫畫是以日本漫畫中文譯本為主的網站，書目包括輕小說改編漫畫及已有動畫改編的作品。",
     content_rating: "suggestive",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

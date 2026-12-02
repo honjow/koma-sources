@@ -25,11 +25,11 @@
     "defaultLocale": "zh-Hans",
     "messages": {
       "source.description": {
-        "zh-Hans": "小女巫和橘猫在魔法世界里把咒语用出各种岔子。这部开源彩绘童话采用自由署名许可，由各地志愿者共同翻译。",
-        "zh-Hant": "小女巫和橘貓在魔法世界裡把咒語用出各種岔子。這部開源彩繪童話採用自由署名授權，由各地志工共同翻譯。",
-        "en": "A young witch and her orange cat get their spells spectacularly wrong in this open-source painted fairy tale, made available under a free attribution license and translated by volunteers worldwide.",
-        "ja": "見習い魔女と茶トラ猫が、魔法の世界で呪文を唱えては騒動を起こす彩色のおとぎ話。オープンソースで、自由な表示ライセンスのもと世界各地の有志が翻訳しています。",
-        "ko": "꼬마 마녀와 주황색 고양이가 마법 세계에서 주문을 쓰다 온갖 소동을 일으킵니다. 저작자 표시 자유 라이선스를 쓰는 오픈 소스 채색 동화로, 세계 곳곳의 자원봉사자가 번역합니다."
+        "zh-Hans": "《Pepper & Carrot》是以女巫与猫为主角的奇幻网络漫画，采用知识共享署名许可，由志愿者制作多语种译本。",
+        "zh-Hant": "《Pepper & Carrot》是以女巫與貓為主角的奇幻網路漫畫，採用創用 CC 姓名標示授權，由志工製作多語種譯本。",
+        "en": "Pepper & Carrot is a fantasy webcomic about a witch and her cat. It is published under a Creative Commons Attribution license and translated into multiple languages by volunteers.",
+        "ja": "『Pepper & Carrot』は魔女と猫を主人公とするファンタジーウェブ漫画で、クリエイティブ・コモンズの表示ライセンスで公開され、有志による多言語訳がある。",
+        "ko": "《Pepper & Carrot》은 마녀와 고양이를 주인공으로 한 판타지 웹만화다. 크리에이티브 커먼즈 저작자표시 라이선스로 공개되며 자원봉사자가 여러 언어로 번역한다."
       },
       "listing.comics": {
         "zh-Hans": "主线漫画",
@@ -98,24 +98,24 @@
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "小女巫和橘猫在魔法世界里把咒语用出各种岔子。这部开源彩绘童话采用自由署名许可，由各地志愿者共同翻译。",
-    "zh-Hant": "小女巫和橘貓在魔法世界裡把咒語用出各種岔子。這部開源彩繪童話採用自由署名授權，由各地志工共同翻譯。",
-    "en": "A young witch and her orange cat get their spells spectacularly wrong in this open-source painted fairy tale, made available under a free attribution license and translated by volunteers worldwide.",
-    "ja": "見習い魔女と茶トラ猫が、魔法の世界で呪文を唱えては騒動を起こす彩色のおとぎ話。オープンソースで、自由な表示ライセンスのもと世界各地の有志が翻訳しています。",
-    "ko": "꼬마 마녀와 주황색 고양이가 마법 세계에서 주문을 쓰다 온갖 소동을 일으킵니다. 저작자 표시 자유 라이선스를 쓰는 오픈 소스 채색 동화로, 세계 곳곳의 자원봉사자가 번역합니다."
+    "zh-Hans": "《Pepper & Carrot》是以女巫与猫为主角的奇幻网络漫画，采用知识共享署名许可，由志愿者制作多语种译本。",
+    "zh-Hant": "《Pepper & Carrot》是以女巫與貓為主角的奇幻網路漫畫，採用創用 CC 姓名標示授權，由志工製作多語種譯本。",
+    "en": "Pepper & Carrot is a fantasy webcomic about a witch and her cat. It is published under a Creative Commons Attribution license and translated into multiple languages by volunteers.",
+    "ja": "『Pepper & Carrot』は魔女と猫を主人公とするファンタジーウェブ漫画で、クリエイティブ・コモンズの表示ライセンスで公開され、有志による多言語訳がある。",
+    "ko": "《Pepper & Carrot》은 마녀와 고양이를 주인공으로 한 판타지 웹만화다. 크리에이티브 커먼즈 저작자표시 라이선스로 공개되며 자원봉사자가 여러 언어로 번역한다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hans",
     "texts": {
       "description": {
-        "zh-Hans": "小女巫和橘猫在魔法世界里把咒语用出各种岔子。这部开源彩绘童话采用自由署名许可，由各地志愿者共同翻译。",
-        "zh-Hant": "小女巫和橘貓在魔法世界裡把咒語用出各種岔子。這部開源彩繪童話採用自由署名授權，由各地志工共同翻譯。",
-        "en": "A young witch and her orange cat get their spells spectacularly wrong in this open-source painted fairy tale, made available under a free attribution license and translated by volunteers worldwide.",
-        "ja": "見習い魔女と茶トラ猫が、魔法の世界で呪文を唱えては騒動を起こす彩色のおとぎ話。オープンソースで、自由な表示ライセンスのもと世界各地の有志が翻訳しています。",
-        "ko": "꼬마 마녀와 주황색 고양이가 마법 세계에서 주문을 쓰다 온갖 소동을 일으킵니다. 저작자 표시 자유 라이선스를 쓰는 오픈 소스 채색 동화로, 세계 곳곳의 자원봉사자가 번역합니다."
+        "zh-Hans": "《Pepper & Carrot》是以女巫与猫为主角的奇幻网络漫画，采用知识共享署名许可，由志愿者制作多语种译本。",
+        "zh-Hant": "《Pepper & Carrot》是以女巫與貓為主角的奇幻網路漫畫，採用創用 CC 姓名標示授權，由志工製作多語種譯本。",
+        "en": "Pepper & Carrot is a fantasy webcomic about a witch and her cat. It is published under a Creative Commons Attribution license and translated into multiple languages by volunteers.",
+        "ja": "『Pepper & Carrot』は魔女と猫を主人公とするファンタジーウェブ漫画で、クリエイティブ・コモンズの表示ライセンスで公開され、有志による多言語訳がある。",
+        "ko": "《Pepper & Carrot》은 마녀와 고양이를 주인공으로 한 판타지 웹만화다. 크리에이티브 커먼즈 저작자표시 라이선스로 공개되며 자원봉사자가 여러 언어로 번역한다."
       }
     }
   },
-  "version": "0.1.2"
+  "version": "0.1.3"
 }

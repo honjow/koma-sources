@@ -2,7 +2,7 @@
   "id": "com.loadingartist.en.koma",
   "sourceId": "com.loadingartist.en.koma",
   "name": "Loading Artist",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "language": "en",
   "homepage": "https://loadingartist.com",
   "author": "Koma source contributors",
@@ -45,11 +45,11 @@
         "ko": "Loading Artist"
       },
       "description": {
-        "zh-Hans": "格雷戈尔把画画时的拖延、办公室的尴尬和猫的捣乱画成彩色短漫，前几格越像真实日常，最后一格的转折就越出人意料。",
-        "zh-Hant": "格雷戈爾把畫畫時的拖延、辦公室的尷尬和貓的搗亂畫成彩色短漫，前幾格越像真實日常，最後一格的轉折就越出人意料。",
-        "en": "Gregor Czaykowski draws procrastinating artists, awkward office moments and cats making trouble. The more familiar his colorful strips start out, the stranger the final panel gets.",
-        "ja": "グレゴル・チャイコフスキが、絵描きの先延ばしや職場の気まずさ、猫のいたずらをカラー短編に。身近な出だしから最後のコマで意外な方向へ転がります。",
-        "ko": "그레고르 차이코프스키는 그림을 미루는 버릇과 직장의 어색함, 고양이의 장난을 컬러 단편으로 그립니다. 익숙하게 시작할수록 마지막 칸의 반전이 엉뚱합니다."
+        "zh-Hans": "格雷戈尔·恰伊科夫斯基创作的英文网络漫画，以独立成篇的彩色短漫描写创作、职场与宠物生活。",
+        "zh-Hant": "格雷戈爾・恰伊科夫斯基創作的英文網路漫畫，以獨立成篇的彩色短漫描寫創作、職場與寵物生活。",
+        "en": "Loading Artist is an English-language webcomic by Gregor Czaykowski consisting of self-contained color strips about creative work, office life and pets.",
+        "ja": "グレゴル・チャイコフスキによる英語のウェブ漫画。創作活動や職場、ペットとの暮らしを題材に、一話完結のカラー短編を掲載する。",
+        "ko": "그레고르 차이코프스키의 영어 웹 만화로, 창작 활동과 직장 생활, 반려동물을 소재로 한 단편 컬러 만화로 구성된다."
       }
     }
   },
@@ -303,11 +303,11 @@
         "ko": "Loading Artist"
       },
       "source.description": {
-        "zh-Hans": "格雷戈尔把画画时的拖延、办公室的尴尬和猫的捣乱画成彩色短漫，前几格越像真实日常，最后一格的转折就越出人意料。",
-        "zh-Hant": "格雷戈爾把畫畫時的拖延、辦公室的尷尬和貓的搗亂畫成彩色短漫，前幾格越像真實日常，最後一格的轉折就越出人意料。",
-        "en": "Gregor Czaykowski draws procrastinating artists, awkward office moments and cats making trouble. The more familiar his colorful strips start out, the stranger the final panel gets.",
-        "ja": "グレゴル・チャイコフスキが、絵描きの先延ばしや職場の気まずさ、猫のいたずらをカラー短編に。身近な出だしから最後のコマで意外な方向へ転がります。",
-        "ko": "그레고르 차이코프스키는 그림을 미루는 버릇과 직장의 어색함, 고양이의 장난을 컬러 단편으로 그립니다. 익숙하게 시작할수록 마지막 칸의 반전이 엉뚱합니다."
+        "zh-Hans": "格雷戈尔·恰伊科夫斯基创作的英文网络漫画，以独立成篇的彩色短漫描写创作、职场与宠物生活。",
+        "zh-Hant": "格雷戈爾・恰伊科夫斯基創作的英文網路漫畫，以獨立成篇的彩色短漫描寫創作、職場與寵物生活。",
+        "en": "Loading Artist is an English-language webcomic by Gregor Czaykowski consisting of self-contained color strips about creative work, office life and pets.",
+        "ja": "グレゴル・チャイコフスキによる英語のウェブ漫画。創作活動や職場、ペットとの暮らしを題材に、一話完結のカラー短編を掲載する。",
+        "ko": "그레고르 차이코프스키의 영어 웹 만화로, 창작 활동과 직장 생활, 반려동물을 소재로 한 단편 컬러 만화로 구성된다."
       }
     }
   },
@@ -322,10 +322,10 @@
     }
   ],
   "localizedDescriptions": {
-    "zh-Hans": "格雷戈尔把画画时的拖延、办公室的尴尬和猫的捣乱画成彩色短漫，前几格越像真实日常，最后一格的转折就越出人意料。",
-    "zh-Hant": "格雷戈爾把畫畫時的拖延、辦公室的尷尬和貓的搗亂畫成彩色短漫，前幾格越像真實日常，最後一格的轉折就越出人意料。",
-    "en": "Gregor Czaykowski draws procrastinating artists, awkward office moments and cats making trouble. The more familiar his colorful strips start out, the stranger the final panel gets.",
-    "ja": "グレゴル・チャイコフスキが、絵描きの先延ばしや職場の気まずさ、猫のいたずらをカラー短編に。身近な出だしから最後のコマで意外な方向へ転がります。",
-    "ko": "그레고르 차이코프스키는 그림을 미루는 버릇과 직장의 어색함, 고양이의 장난을 컬러 단편으로 그립니다. 익숙하게 시작할수록 마지막 칸의 반전이 엉뚱합니다."
+    "zh-Hans": "格雷戈尔·恰伊科夫斯基创作的英文网络漫画，以独立成篇的彩色短漫描写创作、职场与宠物生活。",
+    "zh-Hant": "格雷戈爾・恰伊科夫斯基創作的英文網路漫畫，以獨立成篇的彩色短漫描寫創作、職場與寵物生活。",
+    "en": "Loading Artist is an English-language webcomic by Gregor Czaykowski consisting of self-contained color strips about creative work, office life and pets.",
+    "ja": "グレゴル・チャイコフスキによる英語のウェブ漫画。創作活動や職場、ペットとの暮らしを題材に、一話完結のカラー短編を掲載する。",
+    "ko": "그레고르 차이코프스키의 영어 웹 만화로, 창작 활동과 직장 생활, 반려동물을 소재로 한 단편 컬러 만화로 구성된다."
   }
 }

@@ -10,7 +10,7 @@ type E = &'static str;
 type R<T> = Result<T, E>;
 const MAX: usize = 1048576;
 const WEB: &[u8] = b"https://www.cartoon18.com";
-const SOURCE_INFO:SourceInfo=SourceInfo{id:"com.cartoon18.zh.koma",name:"Cartoon18",version:"0.1.6",api_version:"0.2",language:"zh",author:"Koma",description:"色漫网既有多话连读的成人韩漫，也有日系成人同人志。想找全彩作品或已经完结的长篇，可以认准作品旁的标签。",content_rating:"nsfw"};
+const SOURCE_INFO:SourceInfo=SourceInfo{id:"com.cartoon18.zh.koma",name:"Cartoon18",version:"0.1.7",api_version:"0.2",language:"zh",author:"Koma",description:"色漫网是中文成人漫画网站，书目主要包括韩国彩色连载条漫及日本成人向同人志。",content_rating:"nsfw"};
 #[allow(dead_code)]
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {
     search: true,

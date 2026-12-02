@@ -198,11 +198,11 @@
         "ko": "응답이 너무 커서 전체를 불러올 수 없습니다."
       },
       "source.description": {
-        "zh-Hans": "美式模特写真在镜头前换着讲故事，初次拍摄的青涩与厨房等日常布景的俏皮形成反差，每套都有自己的小情节。",
-        "zh-Hant": "美式模特兒寫真在鏡頭前換著講故事，初次拍攝的青澀與廚房等日常布景的俏皮形成反差，每套都有自己的小情節。",
-        "en": "FTV Girls photo sets move from tentative first shoots to playful scenes in everyday settings such as a kitchen, capturing different sides of American glamour photography.",
-        "ja": "FTV Girlsの写真には、初撮影の初々しさからキッチンのような身近な場所での遊び心まで、アメリカのグラマー写真のさまざまな表情が見られます。",
-        "ko": "FTV Girls 화보에는 첫 촬영의 어색함과 주방처럼 친숙한 공간에서의 장난스러움이 함께 담겨 있어 미국 글래머 사진의 여러 분위기를 볼 수 있습니다."
+        "zh-Hans": "美国成人摄影厂牌 FTV Girls 的写真档案，收录模特肖像及不同场景拍摄的成套作品。",
+        "zh-Hant": "美國成人攝影品牌 FTV Girls 的寫真檔案，收錄模特兒肖像及不同場景拍攝的成套作品。",
+        "en": "FTV Hunter is an archive of adult model portraits and photo sets from the American photography brand FTV Girls.",
+        "ja": "FTV Hunter は米国の成人向け写真レーベル FTV Girls の作品アーカイブで、モデルのポートレートやシチュエーション別の写真作品を収録する。",
+        "ko": "FTV 헌터는 미국 성인 사진 브랜드 FTV 걸스의 작품 아카이브로, 모델의 인물 사진과 다양한 배경에서 촬영한 화보를 수록한다."
       },
       "source.name": {
         "zh-Hans": "FTV Hunter",
@@ -240,20 +240,20 @@
         "ko": "FTV Hunter"
       },
       "description": {
-        "zh-Hans": "美式模特写真在镜头前换着讲故事，初次拍摄的青涩与厨房等日常布景的俏皮形成反差，每套都有自己的小情节。",
-        "zh-Hant": "美式模特兒寫真在鏡頭前換著講故事，初次拍攝的青澀與廚房等日常布景的俏皮形成反差，每套都有自己的小情節。",
-        "en": "FTV Girls photo sets move from tentative first shoots to playful scenes in everyday settings such as a kitchen, capturing different sides of American glamour photography.",
-        "ja": "FTV Girlsの写真には、初撮影の初々しさからキッチンのような身近な場所での遊び心まで、アメリカのグラマー写真のさまざまな表情が見られます。",
-        "ko": "FTV Girls 화보에는 첫 촬영의 어색함과 주방처럼 친숙한 공간에서의 장난스러움이 함께 담겨 있어 미국 글래머 사진의 여러 분위기를 볼 수 있습니다."
+        "zh-Hans": "美国成人摄影厂牌 FTV Girls 的写真档案，收录模特肖像及不同场景拍摄的成套作品。",
+        "zh-Hant": "美國成人攝影品牌 FTV Girls 的寫真檔案，收錄模特兒肖像及不同場景拍攝的成套作品。",
+        "en": "FTV Hunter is an archive of adult model portraits and photo sets from the American photography brand FTV Girls.",
+        "ja": "FTV Hunter は米国の成人向け写真レーベル FTV Girls の作品アーカイブで、モデルのポートレートやシチュエーション別の写真作品を収録する。",
+        "ko": "FTV 헌터는 미국 성인 사진 브랜드 FTV 걸스의 작품 아카이브로, 모델의 인물 사진과 다양한 배경에서 촬영한 화보를 수록한다."
       }
     }
   },
-  "version": "0.1.1",
+  "version": "0.1.2",
   "localizedDescriptions": {
-    "zh-Hans": "美式模特写真在镜头前换着讲故事，初次拍摄的青涩与厨房等日常布景的俏皮形成反差，每套都有自己的小情节。",
-    "zh-Hant": "美式模特兒寫真在鏡頭前換著講故事，初次拍攝的青澀與廚房等日常布景的俏皮形成反差，每套都有自己的小情節。",
-    "en": "FTV Girls photo sets move from tentative first shoots to playful scenes in everyday settings such as a kitchen, capturing different sides of American glamour photography.",
-    "ja": "FTV Girlsの写真には、初撮影の初々しさからキッチンのような身近な場所での遊び心まで、アメリカのグラマー写真のさまざまな表情が見られます。",
-    "ko": "FTV Girls 화보에는 첫 촬영의 어색함과 주방처럼 친숙한 공간에서의 장난스러움이 함께 담겨 있어 미국 글래머 사진의 여러 분위기를 볼 수 있습니다."
+    "zh-Hans": "美国成人摄影厂牌 FTV Girls 的写真档案，收录模特肖像及不同场景拍摄的成套作品。",
+    "zh-Hant": "美國成人攝影品牌 FTV Girls 的寫真檔案，收錄模特兒肖像及不同場景拍攝的成套作品。",
+    "en": "FTV Hunter is an archive of adult model portraits and photo sets from the American photography brand FTV Girls.",
+    "ja": "FTV Hunter は米国の成人向け写真レーベル FTV Girls の作品アーカイブで、モデルのポートレートやシチュエーション別の写真作品を収録する。",
+    "ko": "FTV 헌터는 미국 성인 사진 브랜드 FTV 걸스의 작품 아카이브로, 모델의 인물 사진과 다양한 배경에서 촬영한 화보를 수록한다."
   }
 }

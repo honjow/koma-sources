@@ -116,7 +116,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh-Hant",
     author: "Koma",
-    description: "包子漫畫的繁中書庫以數百話的中國長篇漫畫見長，也能追按季連載的韓漫條漫，或換一本日漫單行本慢慢看。",
+    description: "包子漫畫是繁體中文漫畫網站，書目包括中國長篇網路漫畫、韓國連載條漫與日本漫畫單行本。",
     content_rating: "unknown",
 };
 

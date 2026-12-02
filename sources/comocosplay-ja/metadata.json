@@ -1,5 +1,12 @@
 {
-  "version": "0.1.1",
+  "localizedDescriptions": {
+    "zh-Hans": "日本角色扮演者 Como 的个人摄影档案，收录服装与道具制作记录、试装照片及影棚肖像。",
+    "zh-Hant": "日本角色扮演者 Como 的個人攝影檔案，收錄服裝與道具製作紀錄、試裝照片及攝影棚肖像。",
+    "en": "Como Cosplay is the personal archive of Japanese cosplayer Como. It documents costume and prop making, costume tests and studio portraits.",
+    "ja": "Como Cosplayは日本のコスプレイヤーComoの個人アーカイブで、衣装や小道具の制作記録、試着写真、スタジオ撮影の写真を掲載する。",
+    "ko": "코모 코스프레는 일본 코스플레이어 코모의 개인 기록 사이트로, 의상과 소품의 제작 과정, 착용 시험 사진, 스튜디오 인물 사진을 수록한다."
+  },
+  "version": "0.1.2",
   "author": "Koma source contributors",
   "nsfw": false,
   "contentRating": "safe",
@@ -200,11 +207,11 @@
         "ko": "최신순"
       },
       "source.description": {
-        "zh-Hans": "日本 Cosplayer こも 的个人摄影档案。こも 自制衣装和道具，从在家试装到棚拍演绎，也常在照片旁记下场地和摄影者。",
-        "zh-Hant": "日本 Cosplayer こも 的個人攝影檔案。こも 自製服裝和道具，從在家試裝到棚拍演繹，也常在照片旁記下場地和攝影者。",
-        "en": "Japanese cosplayer Como makes costumes and props and documents them in a personal photo archive. The sets range from at-home costume tests to studio shoots, often with notes on the location and photographer.",
-        "ja": "コスプレイヤー・こもが、衣装や小道具を自作して残してきた個人写真アーカイブ。自宅での試着からスタジオ撮影まで、撮影場所やカメラマンのメモとともに楽しめます。",
-        "ko": "일본 코스어 코모가 직접 만든 의상과 소품을 사진으로 남긴 개인 아카이브입니다. 집에서 의상을 시험 삼아 입어 본 사진부터 스튜디오 촬영까지, 촬영 장소와 사진가에 대한 기록도 함께 볼 수 있습니다."
+        "zh-Hans": "日本角色扮演者 Como 的个人摄影档案，收录服装与道具制作记录、试装照片及影棚肖像。",
+        "zh-Hant": "日本角色扮演者 Como 的個人攝影檔案，收錄服裝與道具製作紀錄、試裝照片及攝影棚肖像。",
+        "en": "Como Cosplay is the personal archive of Japanese cosplayer Como. It documents costume and prop making, costume tests and studio portraits.",
+        "ja": "Como Cosplayは日本のコスプレイヤーComoの個人アーカイブで、衣装や小道具の制作記録、試着写真、スタジオ撮影の写真を掲載する。",
+        "ko": "코모 코스프레는 일본 코스플레이어 코모의 개인 기록 사이트로, 의상과 소품의 제작 과정, 착용 시험 사진, 스튜디오 인물 사진을 수록한다."
       },
       "status.ongoing": {
         "zh-Hans": "连载中",
@@ -319,11 +326,11 @@
         "ko": "ComoCosplay"
       },
       "description": {
-        "zh-Hans": "日本 Cosplayer こも 的个人摄影档案。こも 自制衣装和道具，从在家试装到棚拍演绎，也常在照片旁记下场地和摄影者。",
-        "zh-Hant": "日本 Cosplayer こも 的個人攝影檔案。こも 自製服裝和道具，從在家試裝到棚拍演繹，也常在照片旁記下場地和攝影者。",
-        "en": "Japanese cosplayer Como makes costumes and props and documents them in a personal photo archive. The sets range from at-home costume tests to studio shoots, often with notes on the location and photographer.",
-        "ja": "コスプレイヤー・こもが、衣装や小道具を自作して残してきた個人写真アーカイブ。自宅での試着からスタジオ撮影まで、撮影場所やカメラマンのメモとともに楽しめます。",
-        "ko": "일본 코스어 코모가 직접 만든 의상과 소품을 사진으로 남긴 개인 아카이브입니다. 집에서 의상을 시험 삼아 입어 본 사진부터 스튜디오 촬영까지, 촬영 장소와 사진가에 대한 기록도 함께 볼 수 있습니다."
+        "zh-Hans": "日本角色扮演者 Como 的个人摄影档案，收录服装与道具制作记录、试装照片及影棚肖像。",
+        "zh-Hant": "日本角色扮演者 Como 的個人攝影檔案，收錄服裝與道具製作紀錄、試裝照片及攝影棚肖像。",
+        "en": "Como Cosplay is the personal archive of Japanese cosplayer Como. It documents costume and prop making, costume tests and studio portraits.",
+        "ja": "Como Cosplayは日本のコスプレイヤーComoの個人アーカイブで、衣装や小道具の制作記録、試着写真、スタジオ撮影の写真を掲載する。",
+        "ko": "코모 코스프레는 일본 코스플레이어 코모의 개인 기록 사이트로, 의상과 소품의 제작 과정, 착용 시험 사진, 스튜디오 인물 사진을 수록한다."
       }
     }
   }

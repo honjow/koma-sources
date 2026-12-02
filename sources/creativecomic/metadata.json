@@ -43,32 +43,32 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "CCC 追漫台从台湾的数字典藏和《CCC 创作集》起步，把本地历史、民俗和社会故事交给台湾漫画家重新讲述。除了平台孵育的原创连载，也能读到本地出版社带来的纸本漫画数字版。",
-        "zh-Hant": "CCC 追漫台從台灣的數位典藏和《CCC 創作集》起步，把在地歷史、民俗與社會故事交給台灣漫畫家重新講述。除了平台孵育的原創連載，也能讀到本地出版社帶來的紙本漫畫電子版。",
-        "en": "Rooted in Taiwan’s digital archives and the CCC anthology, CCC brings Taiwanese history, folklore and society to life through local cartoonists. Its homegrown serials sit alongside digital editions of print comics from Taiwanese publishers.",
-        "ja": "台湾のデジタルアーカイブと漫画誌『CCC創作集』から生まれた配信サイトです。台湾の漫画家が土地の歴史や民俗、社会を描き、ここで育ったオリジナル連載と地元出版社の紙の漫画の電子版を読めます。",
-        "ko": "대만의 디지털 아카이브와 만화 앤솔러지 《CCC 창작집》에서 출발한 플랫폼입니다. 대만 작가들이 현지의 역사와 민속, 사회 이야기를 다시 들려주며, 플랫폼에서 키운 오리지널 연재작과 대만 출판사의 종이 만화 전자판을 함께 만날 수 있습니다."
+        "zh-Hans": "源自台湾数字典藏计划与《CCC 创作集》的繁体中文漫画平台，刊载台湾原创连载及本地出版社的漫画电子版。",
+        "zh-Hant": "源自臺灣數位典藏計畫與《CCC 創作集》的繁體中文漫畫平台，刊載臺灣原創連載及本地出版社的漫畫電子版。",
+        "en": "CCC is a Traditional Chinese comics platform that grew out of Taiwan’s digital archives program and the CCC anthology. It publishes Taiwanese originals and digital editions from local publishers.",
+        "ja": "CCC追漫台は台湾のデジタルアーカイブ事業と『CCC創作集』を母体とする繁体字中国語の漫画サイトで、台湾のオリジナル連載や現地出版社の電子版を掲載する。",
+        "ko": "CCC는 대만의 디지털 아카이브 사업과 《CCC 창작집》에서 출발한 번체 중국어 만화 플랫폼으로, 대만 오리지널 연재작과 현지 출판사의 전자판을 싣는다."
       }
     }
   },
-  "version": "0.1.2",
+  "version": "0.1.3",
   "localizedDescriptions": {
-    "zh-Hans": "CCC 追漫台从台湾的数字典藏和《CCC 创作集》起步，把本地历史、民俗和社会故事交给台湾漫画家重新讲述。除了平台孵育的原创连载，也能读到本地出版社带来的纸本漫画数字版。",
-    "zh-Hant": "CCC 追漫台從台灣的數位典藏和《CCC 創作集》起步，把在地歷史、民俗與社會故事交給台灣漫畫家重新講述。除了平台孵育的原創連載，也能讀到本地出版社帶來的紙本漫畫電子版。",
-    "en": "Rooted in Taiwan’s digital archives and the CCC anthology, CCC brings Taiwanese history, folklore and society to life through local cartoonists. Its homegrown serials sit alongside digital editions of print comics from Taiwanese publishers.",
-    "ja": "台湾のデジタルアーカイブと漫画誌『CCC創作集』から生まれた配信サイトです。台湾の漫画家が土地の歴史や民俗、社会を描き、ここで育ったオリジナル連載と地元出版社の紙の漫画の電子版を読めます。",
-    "ko": "대만의 디지털 아카이브와 만화 앤솔러지 《CCC 창작집》에서 출발한 플랫폼입니다. 대만 작가들이 현지의 역사와 민속, 사회 이야기를 다시 들려주며, 플랫폼에서 키운 오리지널 연재작과 대만 출판사의 종이 만화 전자판을 함께 만날 수 있습니다."
+    "zh-Hans": "源自台湾数字典藏计划与《CCC 创作集》的繁体中文漫画平台，刊载台湾原创连载及本地出版社的漫画电子版。",
+    "zh-Hant": "源自臺灣數位典藏計畫與《CCC 創作集》的繁體中文漫畫平台，刊載臺灣原創連載及本地出版社的漫畫電子版。",
+    "en": "CCC is a Traditional Chinese comics platform that grew out of Taiwan’s digital archives program and the CCC anthology. It publishes Taiwanese originals and digital editions from local publishers.",
+    "ja": "CCC追漫台は台湾のデジタルアーカイブ事業と『CCC創作集』を母体とする繁体字中国語の漫画サイトで、台湾のオリジナル連載や現地出版社の電子版を掲載する。",
+    "ko": "CCC는 대만의 디지털 아카이브 사업과 《CCC 창작집》에서 출발한 번체 중국어 만화 플랫폼으로, 대만 오리지널 연재작과 현지 출판사의 전자판을 싣는다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hant",
     "texts": {
       "description": {
-        "zh-Hans": "CCC 追漫台从台湾的数字典藏和《CCC 创作集》起步，把本地历史、民俗和社会故事交给台湾漫画家重新讲述。除了平台孵育的原创连载，也能读到本地出版社带来的纸本漫画数字版。",
-        "zh-Hant": "CCC 追漫台從台灣的數位典藏和《CCC 創作集》起步，把在地歷史、民俗與社會故事交給台灣漫畫家重新講述。除了平台孵育的原創連載，也能讀到本地出版社帶來的紙本漫畫電子版。",
-        "en": "Rooted in Taiwan’s digital archives and the CCC anthology, CCC brings Taiwanese history, folklore and society to life through local cartoonists. Its homegrown serials sit alongside digital editions of print comics from Taiwanese publishers.",
-        "ja": "台湾のデジタルアーカイブと漫画誌『CCC創作集』から生まれた配信サイトです。台湾の漫画家が土地の歴史や民俗、社会を描き、ここで育ったオリジナル連載と地元出版社の紙の漫画の電子版を読めます。",
-        "ko": "대만의 디지털 아카이브와 만화 앤솔러지 《CCC 창작집》에서 출발한 플랫폼입니다. 대만 작가들이 현지의 역사와 민속, 사회 이야기를 다시 들려주며, 플랫폼에서 키운 오리지널 연재작과 대만 출판사의 종이 만화 전자판을 함께 만날 수 있습니다."
+        "zh-Hans": "源自台湾数字典藏计划与《CCC 创作集》的繁体中文漫画平台，刊载台湾原创连载及本地出版社的漫画电子版。",
+        "zh-Hant": "源自臺灣數位典藏計畫與《CCC 創作集》的繁體中文漫畫平台，刊載臺灣原創連載及本地出版社的漫畫電子版。",
+        "en": "CCC is a Traditional Chinese comics platform that grew out of Taiwan’s digital archives program and the CCC anthology. It publishes Taiwanese originals and digital editions from local publishers.",
+        "ja": "CCC追漫台は台湾のデジタルアーカイブ事業と『CCC創作集』を母体とする繁体字中国語の漫画サイトで、台湾のオリジナル連載や現地出版社の電子版を掲載する。",
+        "ko": "CCC는 대만의 디지털 아카이브 사업과 《CCC 창작집》에서 출발한 번체 중국어 만화 플랫폼으로, 대만 오리지널 연재작과 현지 출판사의 전자판을 싣는다."
       }
     }
   }

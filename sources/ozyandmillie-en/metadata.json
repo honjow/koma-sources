@@ -2,7 +2,7 @@
   "id": "com.ozyandmillie.en.koma",
   "sourceId": "com.ozyandmillie.en.koma",
   "name": "Ozy and Millie",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "language": "en",
   "homepage": "https://ozyandmillie.org/1998/index.html",
   "author": "Koma source contributors",
@@ -39,11 +39,11 @@
         "ko": "Ozy and Millie"
       },
       "description": {
-        "zh-Hans": "爱闯祸的米莉和爱思考的奥兹是两只小狐狸，校园里的机灵对话和龙家长的古怪哲理，把成长写成带刺又温柔的短漫。",
-        "zh-Hant": "愛闖禍的米莉和愛思考的奧茲是兩隻小狐狸，校園裡的機靈對話和龍家長的古怪哲理，把成長寫成帶刺又溫柔的短漫。",
-        "en": "Mischievous Millie and thoughtful Ozy are two young foxes whose sharp schoolyard banter and a dragon parent’s odd wisdom make for a tender, prickly coming-of-age strip.",
-        "ja": "お騒がせなミリーと考え深いオジーは子ギツネのふたり。学校での機転の利いた会話と、ドラゴンの親の妙な哲学が、成長を描く短編に温かさと毒を添えます。",
-        "ko": "말썽꾸러기 밀리와 생각 많은 오지는 어린 여우입니다. 학교에서 오가는 재치 있는 말과 용 부모의 엉뚱한 철학이 다정하면서도 따끔한 성장 만화를 만듭니다."
+        "zh-Hans": "《Ozy and Millie》是以两只拟人狐狸为主角的英文网络漫画，题材包括校园生活、家庭关系和社会讽刺。",
+        "zh-Hant": "《Ozy and Millie》是以兩隻擬人狐狸為主角的英文網路漫畫，題材包括校園生活、家庭關係和社會諷刺。",
+        "en": "Ozy and Millie is an English-language webcomic about two anthropomorphic foxes. Its strips cover school life, family relationships, and social satire.",
+        "ja": "『Ozy and Millie』は擬人化された二匹のキツネを主人公とする英語のウェブ漫画で、学校生活や家族関係、社会風刺を扱う。",
+        "ko": "《Ozy and Millie》는 의인화된 여우 두 마리가 주인공인 영어 웹만화로, 학교생활과 가족 관계, 사회 풍자를 다룬다."
       }
     }
   },
@@ -241,11 +241,11 @@
         "ko": "최신순"
       },
       "source.description": {
-        "zh-Hans": "爱闯祸的米莉和爱思考的奥兹是两只小狐狸，校园里的机灵对话和龙家长的古怪哲理，把成长写成带刺又温柔的短漫。",
-        "zh-Hant": "愛闖禍的米莉和愛思考的奧茲是兩隻小狐狸，校園裡的機靈對話和龍家長的古怪哲理，把成長寫成帶刺又溫柔的短漫。",
-        "en": "Mischievous Millie and thoughtful Ozy are two young foxes whose sharp schoolyard banter and a dragon parent’s odd wisdom make for a tender, prickly coming-of-age strip.",
-        "ja": "お騒がせなミリーと考え深いオジーは子ギツネのふたり。学校での機転の利いた会話と、ドラゴンの親の妙な哲学が、成長を描く短編に温かさと毒を添えます。",
-        "ko": "말썽꾸러기 밀리와 생각 많은 오지는 어린 여우입니다. 학교에서 오가는 재치 있는 말과 용 부모의 엉뚱한 철학이 다정하면서도 따끔한 성장 만화를 만듭니다."
+        "zh-Hans": "《Ozy and Millie》是以两只拟人狐狸为主角的英文网络漫画，题材包括校园生活、家庭关系和社会讽刺。",
+        "zh-Hant": "《Ozy and Millie》是以兩隻擬人狐狸為主角的英文網路漫畫，題材包括校園生活、家庭關係和社會諷刺。",
+        "en": "Ozy and Millie is an English-language webcomic about two anthropomorphic foxes. Its strips cover school life, family relationships, and social satire.",
+        "ja": "『Ozy and Millie』は擬人化された二匹のキツネを主人公とする英語のウェブ漫画で、学校生活や家族関係、社会風刺を扱う。",
+        "ko": "《Ozy and Millie》는 의인화된 여우 두 마리가 주인공인 영어 웹만화로, 학교생활과 가족 관계, 사회 풍자를 다룬다."
       },
       "status.unknown": {
         "zh-Hans": "未标明",
@@ -273,10 +273,10 @@
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "爱闯祸的米莉和爱思考的奥兹是两只小狐狸，校园里的机灵对话和龙家长的古怪哲理，把成长写成带刺又温柔的短漫。",
-    "zh-Hant": "愛闖禍的米莉和愛思考的奧茲是兩隻小狐狸，校園裡的機靈對話和龍家長的古怪哲理，把成長寫成帶刺又溫柔的短漫。",
-    "en": "Mischievous Millie and thoughtful Ozy are two young foxes whose sharp schoolyard banter and a dragon parent’s odd wisdom make for a tender, prickly coming-of-age strip.",
-    "ja": "お騒がせなミリーと考え深いオジーは子ギツネのふたり。学校での機転の利いた会話と、ドラゴンの親の妙な哲学が、成長を描く短編に温かさと毒を添えます。",
-    "ko": "말썽꾸러기 밀리와 생각 많은 오지는 어린 여우입니다. 학교에서 오가는 재치 있는 말과 용 부모의 엉뚱한 철학이 다정하면서도 따끔한 성장 만화를 만듭니다."
+    "zh-Hans": "《Ozy and Millie》是以两只拟人狐狸为主角的英文网络漫画，题材包括校园生活、家庭关系和社会讽刺。",
+    "zh-Hant": "《Ozy and Millie》是以兩隻擬人狐狸為主角的英文網路漫畫，題材包括校園生活、家庭關係和社會諷刺。",
+    "en": "Ozy and Millie is an English-language webcomic about two anthropomorphic foxes. Its strips cover school life, family relationships, and social satire.",
+    "ja": "『Ozy and Millie』は擬人化された二匹のキツネを主人公とする英語のウェブ漫画で、学校生活や家族関係、社会風刺を扱う。",
+    "ko": "《Ozy and Millie》는 의인화된 여우 두 마리가 주인공인 영어 웹만화로, 학교생활과 가족 관계, 사회 풍자를 다룬다."
   }
 }

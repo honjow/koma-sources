@@ -21,32 +21,32 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "中文漫画按完全版和单行本整卷编排，适合一口气补完长篇连载，也能挑选全彩重制版本，换个画面重温旧作。",
-        "zh-Hant": "中文漫畫按完全版和單行本整卷編排，適合一口氣補完長篇連載，也能挑選全彩重製版，換個畫面重溫舊作。",
-        "en": "Browse Chinese-language manga by volume, with complete editions and standard collected volumes. Catch up on long series or revisit old favorites in remastered full color.",
-        "ja": "中国語の漫画を、完全版や単行本の巻ごとに読める書庫です。長期連載をまとめ読みしたり、フルカラーでリマスターされた版で旧作を読み返したりできます。",
-        "ko": "중국어 만화를 완전판과 일반 단행본으로 나누어 권별로 읽을 수 있습니다. 장편 연재를 몰아보거나 풀컬러 리마스터판으로 옛 작품을 다시 즐겨 보세요."
+        "zh-Hans": "以卷为单位编排作品的中文漫画网站，收录漫画单行本、完全版及部分作品的全彩版本。",
+        "zh-Hant": "以卷為單位編排作品的中文漫畫網站，收錄漫畫單行本、完全版及部分作品的全彩版本。",
+        "en": "Utifa is a Chinese-language comics site organized by volume, with collected editions, complete editions and selected full-color editions.",
+        "ja": "Utifaは中国語の漫画サイト。作品を巻単位で収録し、単行本、完全版、一部作品のフルカラー版を掲載する。",
+        "ko": "Utifa는 만화를 권 단위로 정리한 중국어 사이트로, 단행본과 완전판, 일부 작품의 컬러판을 수록한다."
       }
     }
   },
-  "version": "0.1.3",
+  "version": "0.1.4",
   "localizedDescriptions": {
-    "zh-Hans": "中文漫画按完全版和单行本整卷编排，适合一口气补完长篇连载，也能挑选全彩重制版本，换个画面重温旧作。",
-    "zh-Hant": "中文漫畫按完全版和單行本整卷編排，適合一口氣補完長篇連載，也能挑選全彩重製版，換個畫面重溫舊作。",
-    "en": "Browse Chinese-language manga by volume, with complete editions and standard collected volumes. Catch up on long series or revisit old favorites in remastered full color.",
-    "ja": "中国語の漫画を、完全版や単行本の巻ごとに読める書庫です。長期連載をまとめ読みしたり、フルカラーでリマスターされた版で旧作を読み返したりできます。",
-    "ko": "중국어 만화를 완전판과 일반 단행본으로 나누어 권별로 읽을 수 있습니다. 장편 연재를 몰아보거나 풀컬러 리마스터판으로 옛 작품을 다시 즐겨 보세요."
+    "zh-Hans": "以卷为单位编排作品的中文漫画网站，收录漫画单行本、完全版及部分作品的全彩版本。",
+    "zh-Hant": "以卷為單位編排作品的中文漫畫網站，收錄漫畫單行本、完全版及部分作品的全彩版本。",
+    "en": "Utifa is a Chinese-language comics site organized by volume, with collected editions, complete editions and selected full-color editions.",
+    "ja": "Utifaは中国語の漫画サイト。作品を巻単位で収録し、単行本、完全版、一部作品のフルカラー版を掲載する。",
+    "ko": "Utifa는 만화를 권 단위로 정리한 중국어 사이트로, 단행본과 완전판, 일부 작품의 컬러판을 수록한다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hant",
     "texts": {
       "description": {
-        "zh-Hans": "中文漫画按完全版和单行本整卷编排，适合一口气补完长篇连载，也能挑选全彩重制版本，换个画面重温旧作。",
-        "zh-Hant": "中文漫畫按完全版和單行本整卷編排，適合一口氣補完長篇連載，也能挑選全彩重製版，換個畫面重溫舊作。",
-        "en": "Browse Chinese-language manga by volume, with complete editions and standard collected volumes. Catch up on long series or revisit old favorites in remastered full color.",
-        "ja": "中国語の漫画を、完全版や単行本の巻ごとに読める書庫です。長期連載をまとめ読みしたり、フルカラーでリマスターされた版で旧作を読み返したりできます。",
-        "ko": "중국어 만화를 완전판과 일반 단행본으로 나누어 권별로 읽을 수 있습니다. 장편 연재를 몰아보거나 풀컬러 리마스터판으로 옛 작품을 다시 즐겨 보세요."
+        "zh-Hans": "以卷为单位编排作品的中文漫画网站，收录漫画单行本、完全版及部分作品的全彩版本。",
+        "zh-Hant": "以卷為單位編排作品的中文漫畫網站，收錄漫畫單行本、完全版及部分作品的全彩版本。",
+        "en": "Utifa is a Chinese-language comics site organized by volume, with collected editions, complete editions and selected full-color editions.",
+        "ja": "Utifaは中国語の漫画サイト。作品を巻単位で収録し、単行本、完全版、一部作品のフルカラー版を掲載する。",
+        "ko": "Utifa는 만화를 권 단위로 정리한 중국어 사이트로, 단행본과 완전판, 일부 작품의 컬러판을 수록한다."
       }
     }
   }

@@ -26,32 +26,32 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "再漫画把国产网络连载和日漫、韩漫放在同一个中文书库，除了追更，还能从章节吐槽里看到读者对剧情反转的即时反应。",
-        "zh-Hant": "再漫畫把國產網路連載和日漫、韓漫放在同一個中文書庫，除了追更，還能從章節吐槽裡看到讀者對劇情反轉的即時反應。",
-        "en": "Zaimanhua brings Chinese web serials, Japanese manga, and Korean comics into one Chinese-language library. Chapter comments let you see how other readers reacted to each twist.",
-        "ja": "中国のウェブ連載と日本・韓国の漫画が揃う中国語の書庫。各話のコメントをのぞけば、意外な展開にほかの読者がどう反応したかも楽しめます。",
-        "ko": "중국 웹 연재작과 일본·한국 만화를 한곳에서 읽는 중국어 서재입니다. 회차 댓글을 보면 반전에 다른 독자들이 어떻게 반응했는지도 알 수 있습니다."
+        "zh-Hans": "再漫画是中文网络漫画网站，收录国产网络连载与日语、韩语漫画的中文译作，并设有章节评论。",
+        "zh-Hant": "再漫畫是中文網路漫畫網站，收錄中國原創網路連載與日語、韓語漫畫的中文譯作，並設有章節留言。",
+        "en": "Zai Manhua is a Chinese-language comics site with Chinese web serials, translated Japanese and Korean comics, and chapter comments.",
+        "ja": "再漫畫は中国語のウェブ漫画サイト。中国の連載漫画や日本・韓国漫画の中国語訳を掲載し、話ごとにコメント欄を設けている。",
+        "ko": "자이만화는 중국 창작 연재작과 일본 및 한국 만화의 중국어 번역본을 수록하고 회차별 댓글을 운영하는 중국어 만화 사이트다."
       }
     }
   },
-  "version": "0.1.16",
+  "version": "0.1.17",
   "localizedDescriptions": {
-    "zh-Hans": "再漫画把国产网络连载和日漫、韩漫放在同一个中文书库，除了追更，还能从章节吐槽里看到读者对剧情反转的即时反应。",
-    "zh-Hant": "再漫畫把國產網路連載和日漫、韓漫放在同一個中文書庫，除了追更，還能從章節吐槽裡看到讀者對劇情反轉的即時反應。",
-    "en": "Zaimanhua brings Chinese web serials, Japanese manga, and Korean comics into one Chinese-language library. Chapter comments let you see how other readers reacted to each twist.",
-    "ja": "中国のウェブ連載と日本・韓国の漫画が揃う中国語の書庫。各話のコメントをのぞけば、意外な展開にほかの読者がどう反応したかも楽しめます。",
-    "ko": "중국 웹 연재작과 일본·한국 만화를 한곳에서 읽는 중국어 서재입니다. 회차 댓글을 보면 반전에 다른 독자들이 어떻게 반응했는지도 알 수 있습니다."
+    "zh-Hans": "再漫画是中文网络漫画网站，收录国产网络连载与日语、韩语漫画的中文译作，并设有章节评论。",
+    "zh-Hant": "再漫畫是中文網路漫畫網站，收錄中國原創網路連載與日語、韓語漫畫的中文譯作，並設有章節留言。",
+    "en": "Zai Manhua is a Chinese-language comics site with Chinese web serials, translated Japanese and Korean comics, and chapter comments.",
+    "ja": "再漫畫は中国語のウェブ漫画サイト。中国の連載漫画や日本・韓国漫画の中国語訳を掲載し、話ごとにコメント欄を設けている。",
+    "ko": "자이만화는 중국 창작 연재작과 일본 및 한국 만화의 중국어 번역본을 수록하고 회차별 댓글을 운영하는 중국어 만화 사이트다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hant",
     "texts": {
       "description": {
-        "zh-Hans": "再漫画把国产网络连载和日漫、韩漫放在同一个中文书库，除了追更，还能从章节吐槽里看到读者对剧情反转的即时反应。",
-        "zh-Hant": "再漫畫把國產網路連載和日漫、韓漫放在同一個中文書庫，除了追更，還能從章節吐槽裡看到讀者對劇情反轉的即時反應。",
-        "en": "Zaimanhua brings Chinese web serials, Japanese manga, and Korean comics into one Chinese-language library. Chapter comments let you see how other readers reacted to each twist.",
-        "ja": "中国のウェブ連載と日本・韓国の漫画が揃う中国語の書庫。各話のコメントをのぞけば、意外な展開にほかの読者がどう反応したかも楽しめます。",
-        "ko": "중국 웹 연재작과 일본·한국 만화를 한곳에서 읽는 중국어 서재입니다. 회차 댓글을 보면 반전에 다른 독자들이 어떻게 반응했는지도 알 수 있습니다."
+        "zh-Hans": "再漫画是中文网络漫画网站，收录国产网络连载与日语、韩语漫画的中文译作，并设有章节评论。",
+        "zh-Hant": "再漫畫是中文網路漫畫網站，收錄中國原創網路連載與日語、韓語漫畫的中文譯作，並設有章節留言。",
+        "en": "Zai Manhua is a Chinese-language comics site with Chinese web serials, translated Japanese and Korean comics, and chapter comments.",
+        "ja": "再漫畫は中国語のウェブ漫画サイト。中国の連載漫画や日本・韓国漫画の中国語訳を掲載し、話ごとにコメント欄を設けている。",
+        "ko": "자이만화는 중국 창작 연재작과 일본 및 한국 만화의 중국어 번역본을 수록하고 회차별 댓글을 운영하는 중국어 만화 사이트다."
       }
     }
   }

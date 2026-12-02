@@ -8,7 +8,7 @@ const CLIENT: &str = "Koma-Source-riceboy/0.1.0";
 const HAS_SETTINGS: bool = true;
 const HAS_FILTERS: bool = true;
 const ORDER_KEY: &str = "chapterOrder_riceboy";
-const DESCRIPTION: &str = "A tiny Rice Boy sets out on a prophetic quest, while lost kingdoms and unfamiliar cultures unfold in other long-form comics. Evan Dahm paints each invented world in vivid color.";
+const DESCRIPTION: &str = "Rice Boy is Evan Dahm’s English-language comics site, home to long-form fantasy webcomics including his original series Rice Boy.";
 const METADATA: &[u8] = include_bytes!("../metadata.json");
 const SOURCE_INFO: SourceInfo = SourceInfo {
     id: ID,

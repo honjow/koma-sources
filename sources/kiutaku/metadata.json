@@ -4,32 +4,32 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "聚焦把热门游戏和动漫角色搬进镜头的真人 Cosplay 写真，同一角色常能看到不同扮演者的演绎，含成人向图集。",
-        "zh-Hant": "聚焦把熱門遊戲和動漫角色搬進鏡頭的真人 Cosplay 寫真，同一角色常能看到不同扮演者的詮釋，也有成人向圖集。",
-        "en": "Live-action cosplay photo sets bring popular game and anime characters to life. You’ll often see different cosplayers’ takes on the same character. Some sets are for adults.",
-        "ja": "人気ゲームやアニメのキャラクターを実写で再現したコスプレ写真集が中心です。同じキャラクターでも、コスプレイヤーごとの表現を楽しめます。成人向けの写真集もあります。",
-        "ko": "인기 게임과 애니메이션 캐릭터를 실사로 담은 코스프레 화보가 중심입니다. 같은 캐릭터를 여러 코스어가 다르게 표현한 화보도 자주 볼 수 있으며, 성인 대상 화보도 있습니다."
+        "zh-Hans": "Kiutaku 是角色扮演摄影网站，收录以动画和游戏角色为主题的真人扮装图集，包含成人向作品。",
+        "zh-Hant": "Kiutaku 是角色扮演攝影網站，收錄以動畫和遊戲角色為主題的真人扮裝圖集，包含成人向作品。",
+        "en": "Kiutaku is a cosplay photography site featuring photo sets based on anime and video game characters, including adult works.",
+        "ja": "Kiutakuはアニメやゲームのキャラクターを題材とするコスプレ写真サイトで、成人向けの写真集も扱う。",
+        "ko": "Kiutaku는 애니메이션과 게임 캐릭터를 소재로 한 코스프레 사진 사이트로, 성인 대상 화보도 수록한다."
       }
     }
   },
-  "version": "0.1.4",
+  "version": "0.1.5",
   "localizedDescriptions": {
-    "zh-Hans": "聚焦把热门游戏和动漫角色搬进镜头的真人 Cosplay 写真，同一角色常能看到不同扮演者的演绎，含成人向图集。",
-    "zh-Hant": "聚焦把熱門遊戲和動漫角色搬進鏡頭的真人 Cosplay 寫真，同一角色常能看到不同扮演者的詮釋，也有成人向圖集。",
-    "en": "Live-action cosplay photo sets bring popular game and anime characters to life. You’ll often see different cosplayers’ takes on the same character. Some sets are for adults.",
-    "ja": "人気ゲームやアニメのキャラクターを実写で再現したコスプレ写真集が中心です。同じキャラクターでも、コスプレイヤーごとの表現を楽しめます。成人向けの写真集もあります。",
-    "ko": "인기 게임과 애니메이션 캐릭터를 실사로 담은 코스프레 화보가 중심입니다. 같은 캐릭터를 여러 코스어가 다르게 표현한 화보도 자주 볼 수 있으며, 성인 대상 화보도 있습니다."
+    "zh-Hans": "Kiutaku 是角色扮演摄影网站，收录以动画和游戏角色为主题的真人扮装图集，包含成人向作品。",
+    "zh-Hant": "Kiutaku 是角色扮演攝影網站，收錄以動畫和遊戲角色為主題的真人扮裝圖集，包含成人向作品。",
+    "en": "Kiutaku is a cosplay photography site featuring photo sets based on anime and video game characters, including adult works.",
+    "ja": "Kiutakuはアニメやゲームのキャラクターを題材とするコスプレ写真サイトで、成人向けの写真集も扱う。",
+    "ko": "Kiutaku는 애니메이션과 게임 캐릭터를 소재로 한 코스프레 사진 사이트로, 성인 대상 화보도 수록한다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hant",
     "texts": {
       "description": {
-        "zh-Hans": "聚焦把热门游戏和动漫角色搬进镜头的真人 Cosplay 写真，同一角色常能看到不同扮演者的演绎，含成人向图集。",
-        "zh-Hant": "聚焦把熱門遊戲和動漫角色搬進鏡頭的真人 Cosplay 寫真，同一角色常能看到不同扮演者的詮釋，也有成人向圖集。",
-        "en": "Live-action cosplay photo sets bring popular game and anime characters to life. You’ll often see different cosplayers’ takes on the same character. Some sets are for adults.",
-        "ja": "人気ゲームやアニメのキャラクターを実写で再現したコスプレ写真集が中心です。同じキャラクターでも、コスプレイヤーごとの表現を楽しめます。成人向けの写真集もあります。",
-        "ko": "인기 게임과 애니메이션 캐릭터를 실사로 담은 코스프레 화보가 중심입니다. 같은 캐릭터를 여러 코스어가 다르게 표현한 화보도 자주 볼 수 있으며, 성인 대상 화보도 있습니다."
+        "zh-Hans": "Kiutaku 是角色扮演摄影网站，收录以动画和游戏角色为主题的真人扮装图集，包含成人向作品。",
+        "zh-Hant": "Kiutaku 是角色扮演攝影網站，收錄以動畫和遊戲角色為主題的真人扮裝圖集，包含成人向作品。",
+        "en": "Kiutaku is a cosplay photography site featuring photo sets based on anime and video game characters, including adult works.",
+        "ja": "Kiutakuはアニメやゲームのキャラクターを題材とするコスプレ写真サイトで、成人向けの写真集も扱う。",
+        "ko": "Kiutaku는 애니메이션과 게임 캐릭터를 소재로 한 코스프레 사진 사이트로, 성인 대상 화보도 수록한다."
       }
     }
   }

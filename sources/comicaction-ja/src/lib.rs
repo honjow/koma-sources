@@ -37,7 +37,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     language: "ja",
     version: env!("CARGO_PKG_VERSION"),
     api_version: "0.2",
-    description: "双葉社の公式マンガサイト。「漫画アクション」作品とウェブ発のオリジナルが並び、『ダンジョンの中のひと』で迷宮の裏側をのぞいたり、新鋭作家の読切を楽しんだりできます。",
+    description: "webアクションは双葉社の公式ウェブ漫画サイト。『漫画アクション』の連載作品のほか、ウェブ発のオリジナル連載や読み切りを掲載する。",
     author: "Koma source contributors",
     content_rating: "mixed",
 };

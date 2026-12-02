@@ -36,7 +36,7 @@ const METADATA: &[u8] = include_bytes!("../metadata.json");
 const SOURCE_INFO: koma_source_sdk::source::SourceInfo = info(
     "com.misskon.koma",
     "MissKon",
-    "Daily-updated high-quality Asian glamour archive featuring Korean labels like MAXIM, SWEETBOX and ArtGravia, popular cosplayers and AI-enhanced sets. Contains adult content.",
+    "MissKon is a photo archive focused on Asian models. It includes sets from Korean magazines and photography brands, Japanese gravure and cosplay photography, with some adult material.",
 );
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {
     image_request: true,

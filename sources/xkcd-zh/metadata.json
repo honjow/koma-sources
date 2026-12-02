@@ -11,33 +11,33 @@
     "defaultLocale": "zh-Hans",
     "messages": {
       "source.description": {
-        "zh-Hans": "兰德尔·门罗的火柴人漫画中文译站，翻译也照顾原作的图注和双关，几格之间就能从数学冷笑话跳到对日常生活的吐槽。",
-        "zh-Hant": "蘭德爾・門羅的火柴人漫畫中文譯站，翻譯也照顧原作的圖說和雙關，幾格之間就能從數學冷笑話跳到對日常生活的吐槽。",
-        "en": "A Chinese translation of Randall Munroe’s stick-figure comics that pays attention to captions and wordplay. A few panels can take you from a dry math joke to a sharp observation about everyday life.",
-        "ja": "ランドール・マンローの棒人間漫画を中国語で。原文のキャプションや言葉遊びも訳され、数学のジョークから日常へのツッコミまで数コマで楽しめます。",
-        "ko": "랜들 먼로의 막대인간 만화를 중국어로 옮기는 곳입니다. 그림 설명과 말장난을 살린 번역으로 수학 개그부터 일상을 꼬집는 유머까지 즐길 수 있습니다."
+        "zh-Hans": "兰德尔·门罗英文网络漫画的民间中文翻译站，收录数学、科学与计算机题材漫画，并翻译原作补充图注。",
+        "zh-Hant": "蘭德爾·門羅英文網路漫畫的民間中文翻譯站，收錄數學、科學與電腦題材漫畫，並翻譯原作補充圖說。",
+        "en": "An unofficial Chinese translation site for Randall Munroe's xkcd, covering its mathematics, science and computing strips and their hover captions.",
+        "ja": "ランドール・マンローの英語ウェブ漫画xkcdの非公式中国語翻訳サイト。数学、科学、コンピューターを題材とした漫画と補足文を翻訳する。",
+        "ko": "랜들 먼로의 영어 웹코믹 xkcd의 비공식 중국어 번역 사이트로, 수학, 과학, 컴퓨팅을 다룬 만화와 원작의 부가 설명을 번역한다."
       }
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "兰德尔·门罗的火柴人漫画中文译站，翻译也照顾原作的图注和双关，几格之间就能从数学冷笑话跳到对日常生活的吐槽。",
-    "zh-Hant": "蘭德爾・門羅的火柴人漫畫中文譯站，翻譯也照顧原作的圖說和雙關，幾格之間就能從數學冷笑話跳到對日常生活的吐槽。",
-    "en": "A Chinese translation of Randall Munroe’s stick-figure comics that pays attention to captions and wordplay. A few panels can take you from a dry math joke to a sharp observation about everyday life.",
-    "ja": "ランドール・マンローの棒人間漫画を中国語で。原文のキャプションや言葉遊びも訳され、数学のジョークから日常へのツッコミまで数コマで楽しめます。",
-    "ko": "랜들 먼로의 막대인간 만화를 중국어로 옮기는 곳입니다. 그림 설명과 말장난을 살린 번역으로 수학 개그부터 일상을 꼬집는 유머까지 즐길 수 있습니다."
+    "zh-Hans": "兰德尔·门罗英文网络漫画的民间中文翻译站，收录数学、科学与计算机题材漫画，并翻译原作补充图注。",
+    "zh-Hant": "蘭德爾·門羅英文網路漫畫的民間中文翻譯站，收錄數學、科學與電腦題材漫畫，並翻譯原作補充圖說。",
+    "en": "An unofficial Chinese translation site for Randall Munroe's xkcd, covering its mathematics, science and computing strips and their hover captions.",
+    "ja": "ランドール・マンローの英語ウェブ漫画xkcdの非公式中国語翻訳サイト。数学、科学、コンピューターを題材とした漫画と補足文を翻訳する。",
+    "ko": "랜들 먼로의 영어 웹코믹 xkcd의 비공식 중국어 번역 사이트로, 수학, 과학, 컴퓨팅을 다룬 만화와 원작의 부가 설명을 번역한다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hans",
     "texts": {
       "description": {
-        "zh-Hans": "兰德尔·门罗的火柴人漫画中文译站，翻译也照顾原作的图注和双关，几格之间就能从数学冷笑话跳到对日常生活的吐槽。",
-        "zh-Hant": "蘭德爾・門羅的火柴人漫畫中文譯站，翻譯也照顧原作的圖說和雙關，幾格之間就能從數學冷笑話跳到對日常生活的吐槽。",
-        "en": "A Chinese translation of Randall Munroe’s stick-figure comics that pays attention to captions and wordplay. A few panels can take you from a dry math joke to a sharp observation about everyday life.",
-        "ja": "ランドール・マンローの棒人間漫画を中国語で。原文のキャプションや言葉遊びも訳され、数学のジョークから日常へのツッコミまで数コマで楽しめます。",
-        "ko": "랜들 먼로의 막대인간 만화를 중국어로 옮기는 곳입니다. 그림 설명과 말장난을 살린 번역으로 수학 개그부터 일상을 꼬집는 유머까지 즐길 수 있습니다."
+        "zh-Hans": "兰德尔·门罗英文网络漫画的民间中文翻译站，收录数学、科学与计算机题材漫画，并翻译原作补充图注。",
+        "zh-Hant": "蘭德爾·門羅英文網路漫畫的民間中文翻譯站，收錄數學、科學與電腦題材漫畫，並翻譯原作補充圖說。",
+        "en": "An unofficial Chinese translation site for Randall Munroe's xkcd, covering its mathematics, science and computing strips and their hover captions.",
+        "ja": "ランドール・マンローの英語ウェブ漫画xkcdの非公式中国語翻訳サイト。数学、科学、コンピューターを題材とした漫画と補足文を翻訳する。",
+        "ko": "랜들 먼로의 영어 웹코믹 xkcd의 비공식 중국어 번역 사이트로, 수학, 과학, 컴퓨팅을 다룬 만화와 원작의 부가 설명을 번역한다."
       }
     }
   },
-  "version": "0.1.11"
+  "version": "0.1.12"
 }

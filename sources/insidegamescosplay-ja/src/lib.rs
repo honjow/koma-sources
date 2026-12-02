@@ -9,7 +9,7 @@ const CLIENT: &str = concat!(
     env!("CARGO_PKG_VERSION")
 );
 const HAS_FILTERS: bool = true;
-const DESCRIPTION: &str = "Japanese gaming outlet Inside Games photographs cosplay from Comiket to Taiwan’s Petit Fancy. Its show-floor galleries and individual profiles capture how fans bring game characters to life.";
+const DESCRIPTION: &str = "The Japanese-language cosplay section of gaming outlet Inside Games publishes convention photography and profiles of cosplayers from events in Japan and abroad.";
 const RATING: &str = "suggestive";
 const METADATA: &[u8] = include_bytes!("../metadata.json");
 const SOURCE_INFO: SourceInfo = SourceInfo {

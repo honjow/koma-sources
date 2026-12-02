@@ -21,32 +21,32 @@
     "defaultLocale": "zh-Hans",
     "messages": {
       "source.description": {
-        "zh-Hans": "《龙珠多元宇宙》的创作者中文版。平行世界的战士齐聚比武大会，特别篇回到各个宇宙，讲同一段历史如何走向不同结局。",
-        "zh-Hant": "《龍珠多元宇宙》的創作者中文版。平行世界的戰士齊聚比武大會，特別篇回到各個宇宙，講同一段歷史如何走向不同結局。",
-        "en": "The creators’ Chinese edition of Dragon Ball Multiverse. Fighters from parallel worlds meet in a tournament, while special chapters revisit the choices that sent their histories down different paths.",
-        "ja": "ファン漫画『Dragon Ball Multiverse』の作者サイト中国語版。並行世界の戦士が武道大会に集い、特別編では各世界の歴史が分かれた経緯を描きます。",
-        "ko": "팬 만화 《드래곤볼 멀티버스》의 창작자 사이트 중국어판입니다. 평행 세계의 전사들이 무술 대회에 모이고, 특별편에서는 각 우주의 역사가 어떻게 달라졌는지 보여 줍니다."
+        "zh-Hans": "法国团队创作的《龙珠》同人漫画《龙珠多元宇宙》中文版，主线为平行宇宙间的武道大会。",
+        "zh-Hant": "法國團隊創作的《七龍珠》同人漫畫《七龍珠多元宇宙》中文版，主線為平行宇宙間的武道大會。",
+        "en": "The Chinese edition of Dragon Ball Multiverse, a Dragon Ball fan webcomic by a French team. Its main story centers on a martial arts tournament between parallel universes.",
+        "ja": "フランスのファンチームによる『ドラゴンボール』の二次創作漫画『ドラゴンボール マルチバース』の中国語版。並行宇宙の戦士が出場する武道大会を軸に描く。",
+        "ko": "프랑스 창작팀이 만든 《드래곤볼》 팬 만화 《드래곤볼 멀티버스》의 중국어판이다. 평행우주의 전사들이 참가하는 무술 대회가 본편의 중심이다."
       }
     }
   },
-  "version": "0.1.9",
+  "version": "0.1.10",
   "localizedDescriptions": {
-    "zh-Hans": "《龙珠多元宇宙》的创作者中文版。平行世界的战士齐聚比武大会，特别篇回到各个宇宙，讲同一段历史如何走向不同结局。",
-    "zh-Hant": "《龍珠多元宇宙》的創作者中文版。平行世界的戰士齊聚比武大會，特別篇回到各個宇宙，講同一段歷史如何走向不同結局。",
-    "en": "The creators’ Chinese edition of Dragon Ball Multiverse. Fighters from parallel worlds meet in a tournament, while special chapters revisit the choices that sent their histories down different paths.",
-    "ja": "ファン漫画『Dragon Ball Multiverse』の作者サイト中国語版。並行世界の戦士が武道大会に集い、特別編では各世界の歴史が分かれた経緯を描きます。",
-    "ko": "팬 만화 《드래곤볼 멀티버스》의 창작자 사이트 중국어판입니다. 평행 세계의 전사들이 무술 대회에 모이고, 특별편에서는 각 우주의 역사가 어떻게 달라졌는지 보여 줍니다."
+    "zh-Hans": "法国团队创作的《龙珠》同人漫画《龙珠多元宇宙》中文版，主线为平行宇宙间的武道大会。",
+    "zh-Hant": "法國團隊創作的《七龍珠》同人漫畫《七龍珠多元宇宙》中文版，主線為平行宇宙間的武道大會。",
+    "en": "The Chinese edition of Dragon Ball Multiverse, a Dragon Ball fan webcomic by a French team. Its main story centers on a martial arts tournament between parallel universes.",
+    "ja": "フランスのファンチームによる『ドラゴンボール』の二次創作漫画『ドラゴンボール マルチバース』の中国語版。並行宇宙の戦士が出場する武道大会を軸に描く。",
+    "ko": "프랑스 창작팀이 만든 《드래곤볼》 팬 만화 《드래곤볼 멀티버스》의 중국어판이다. 평행우주의 전사들이 참가하는 무술 대회가 본편의 중심이다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hans",
     "texts": {
       "description": {
-        "zh-Hans": "《龙珠多元宇宙》的创作者中文版。平行世界的战士齐聚比武大会，特别篇回到各个宇宙，讲同一段历史如何走向不同结局。",
-        "zh-Hant": "《龍珠多元宇宙》的創作者中文版。平行世界的戰士齊聚比武大會，特別篇回到各個宇宙，講同一段歷史如何走向不同結局。",
-        "en": "The creators’ Chinese edition of Dragon Ball Multiverse. Fighters from parallel worlds meet in a tournament, while special chapters revisit the choices that sent their histories down different paths.",
-        "ja": "ファン漫画『Dragon Ball Multiverse』の作者サイト中国語版。並行世界の戦士が武道大会に集い、特別編では各世界の歴史が分かれた経緯を描きます。",
-        "ko": "팬 만화 《드래곤볼 멀티버스》의 창작자 사이트 중국어판입니다. 평행 세계의 전사들이 무술 대회에 모이고, 특별편에서는 각 우주의 역사가 어떻게 달라졌는지 보여 줍니다."
+        "zh-Hans": "法国团队创作的《龙珠》同人漫画《龙珠多元宇宙》中文版，主线为平行宇宙间的武道大会。",
+        "zh-Hant": "法國團隊創作的《七龍珠》同人漫畫《七龍珠多元宇宙》中文版，主線為平行宇宙間的武道大會。",
+        "en": "The Chinese edition of Dragon Ball Multiverse, a Dragon Ball fan webcomic by a French team. Its main story centers on a martial arts tournament between parallel universes.",
+        "ja": "フランスのファンチームによる『ドラゴンボール』の二次創作漫画『ドラゴンボール マルチバース』の中国語版。並行宇宙の戦士が出場する武道大会を軸に描く。",
+        "ko": "프랑스 창작팀이 만든 《드래곤볼》 팬 만화 《드래곤볼 멀티버스》의 중국어판이다. 평행우주의 전사들이 참가하는 무술 대회가 본편의 중심이다."
       }
     }
   }

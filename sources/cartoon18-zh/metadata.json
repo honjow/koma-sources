@@ -1,23 +1,23 @@
 {
-  "version": "0.1.6",
+  "version": "0.1.7",
   "supportsFilters": false,
   "localizedDescriptions": {
-    "zh-Hans": "色漫网既有多话连读的成人韩漫，也有日系成人同人志。想找全彩作品或已经完结的长篇，可以认准作品旁的标签。",
-    "zh-Hant": "色漫網既有多話連讀的成人韓漫，也有日系成人同人誌。想找全彩作品或已經完結的長篇，可以認準作品旁的標籤。",
-    "en": "Cartoon18 has multi-chapter Korean adult comics and Japanese adult doujinshi. Look for color and completion tags if you’re after full-color art or a finished series.",
-    "ja": "色漫網には複数話の韓国成人向け漫画や、日本の成人向け同人誌があります。フルカラーや完結済みの長編は、作品タグを目印に探せます。",
-    "ko": "색만망에는 여러 회차로 이어지는 한국 성인 만화와 일본 성인 동인지가 있습니다. 풀컬러 작품이나 완결 장편을 찾을 때는 작품 태그를 참고하세요."
+    "zh-Hans": "色漫网是中文成人漫画网站，书目主要包括韩国彩色连载条漫及日本成人向同人志。",
+    "zh-Hant": "色漫網是中文成人漫畫網站，書目主要包括韓國彩色連載條漫及日本成人向同人誌。",
+    "en": "Cartoon18 is a Chinese-language adult comics site. Its catalog consists mainly of serialized Korean full-color webtoons and Japanese adult dōjinshi.",
+    "ja": "Cartoon18は中国語の成人向け漫画サイト。主に韓国のフルカラー連載ウェブトゥーンと日本の成人向け同人誌を収録する。",
+    "ko": "Cartoon18은 중국어 성인 만화 사이트로, 한국 컬러 연재 웹툰과 일본 성인 동인지를 주로 수록한다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hans",
     "texts": {
       "description": {
-        "zh-Hans": "色漫网既有多话连读的成人韩漫，也有日系成人同人志。想找全彩作品或已经完结的长篇，可以认准作品旁的标签。",
-        "zh-Hant": "色漫網既有多話連讀的成人韓漫，也有日系成人同人誌。想找全彩作品或已經完結的長篇，可以認準作品旁的標籤。",
-        "en": "Cartoon18 has multi-chapter Korean adult comics and Japanese adult doujinshi. Look for color and completion tags if you’re after full-color art or a finished series.",
-        "ja": "色漫網には複数話の韓国成人向け漫画や、日本の成人向け同人誌があります。フルカラーや完結済みの長編は、作品タグを目印に探せます。",
-        "ko": "색만망에는 여러 회차로 이어지는 한국 성인 만화와 일본 성인 동인지가 있습니다. 풀컬러 작품이나 완결 장편을 찾을 때는 작품 태그를 참고하세요."
+        "zh-Hans": "色漫网是中文成人漫画网站，书目主要包括韩国彩色连载条漫及日本成人向同人志。",
+        "zh-Hant": "色漫網是中文成人漫畫網站，書目主要包括韓國彩色連載條漫及日本成人向同人誌。",
+        "en": "Cartoon18 is a Chinese-language adult comics site. Its catalog consists mainly of serialized Korean full-color webtoons and Japanese adult dōjinshi.",
+        "ja": "Cartoon18は中国語の成人向け漫画サイト。主に韓国のフルカラー連載ウェブトゥーンと日本の成人向け同人誌を収録する。",
+        "ko": "Cartoon18은 중국어 성인 만화 사이트로, 한국 컬러 연재 웹툰과 일본 성인 동인지를 주로 수록한다."
       }
     }
   },
@@ -44,11 +44,11 @@
     "defaultLocale": "zh-Hans",
     "messages": {
       "source.description": {
-        "zh-Hans": "色漫网既有多话连读的成人韩漫，也有日系成人同人志。想找全彩作品或已经完结的长篇，可以认准作品旁的标签。",
-        "zh-Hant": "色漫網既有多話連讀的成人韓漫，也有日系成人同人誌。想找全彩作品或已經完結的長篇，可以認準作品旁的標籤。",
-        "en": "Cartoon18 has multi-chapter Korean adult comics and Japanese adult doujinshi. Look for color and completion tags if you’re after full-color art or a finished series.",
-        "ja": "色漫網には複数話の韓国成人向け漫画や、日本の成人向け同人誌があります。フルカラーや完結済みの長編は、作品タグを目印に探せます。",
-        "ko": "색만망에는 여러 회차로 이어지는 한국 성인 만화와 일본 성인 동인지가 있습니다. 풀컬러 작품이나 완결 장편을 찾을 때는 작품 태그를 참고하세요."
+        "zh-Hans": "色漫网是中文成人漫画网站，书目主要包括韩国彩色连载条漫及日本成人向同人志。",
+        "zh-Hant": "色漫網是中文成人漫畫網站，書目主要包括韓國彩色連載條漫及日本成人向同人誌。",
+        "en": "Cartoon18 is a Chinese-language adult comics site. Its catalog consists mainly of serialized Korean full-color webtoons and Japanese adult dōjinshi.",
+        "ja": "Cartoon18は中国語の成人向け漫画サイト。主に韓国のフルカラー連載ウェブトゥーンと日本の成人向け同人誌を収録する。",
+        "ko": "Cartoon18은 중국어 성인 만화 사이트로, 한국 컬러 연재 웹툰과 일본 성인 동인지를 주로 수록한다."
       }
     }
   }

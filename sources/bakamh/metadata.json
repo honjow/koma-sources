@@ -1,22 +1,22 @@
 {
-  "version": "0.1.5",
+  "version": "0.1.6",
   "localizedDescriptions": {
-    "zh-Hans": "以中文译本为主的韩国条漫站，男男恋爱从现代关系写到贵族宫廷，彩色长条分镜把人物之间的拉扯慢慢铺开。",
-    "zh-Hant": "以中文譯本為主的韓國條漫站，男男戀愛從現代關係寫到貴族宮廷，彩色長條分鏡把人物之間的拉扯慢慢鋪開。",
-    "en": "Korean webtoons in Chinese translation, with BL that ranges from contemporary relationships to courtly romance. Full-color vertical panels let the tension build slowly.",
-    "ja": "韓国の縦読み漫画を中国語訳で。現代の恋から貴族社会のロマンスまで、カラーの縦長コマがBLの二人の駆け引きをじっくり描きます。",
-    "ko": "한국 웹툰을 중국어 번역으로 만나는 곳입니다. 현대 연애부터 귀족 사회를 배경으로 한 로맨스까지, 컬러 세로 연출로 BL 인물들의 긴장과 설렘을 풀어냅니다."
+    "zh-Hans": "以韩国彩色条漫中文译本为主的网站，书目以男男恋爱漫画为主，涵盖现代与宫廷题材。",
+    "zh-Hant": "以韓國彩色條漫中文譯本為主的網站，書目以男男戀愛漫畫為主，涵蓋現代與宮廷題材。",
+    "en": "BakaMH is a site for full-color Korean webtoons in Chinese translation. Its catalog consists primarily of boys’ love comics in contemporary and court settings.",
+    "ja": "BakaMHは韓国のフルカラー縦読み漫画の中国語訳を扱うサイト。現代や宮廷を舞台とするボーイズラブ作品が中心である。",
+    "ko": "BakaMH는 한국 컬러 웹툰의 중국어 번역본을 모은 사이트로, 현대와 궁정을 배경으로 한 BL 만화를 주로 수록한다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hans",
     "texts": {
       "description": {
-        "zh-Hans": "以中文译本为主的韩国条漫站，男男恋爱从现代关系写到贵族宫廷，彩色长条分镜把人物之间的拉扯慢慢铺开。",
-        "zh-Hant": "以中文譯本為主的韓國條漫站，男男戀愛從現代關係寫到貴族宮廷，彩色長條分鏡把人物之間的拉扯慢慢鋪開。",
-        "en": "Korean webtoons in Chinese translation, with BL that ranges from contemporary relationships to courtly romance. Full-color vertical panels let the tension build slowly.",
-        "ja": "韓国の縦読み漫画を中国語訳で。現代の恋から貴族社会のロマンスまで、カラーの縦長コマがBLの二人の駆け引きをじっくり描きます。",
-        "ko": "한국 웹툰을 중국어 번역으로 만나는 곳입니다. 현대 연애부터 귀족 사회를 배경으로 한 로맨스까지, 컬러 세로 연출로 BL 인물들의 긴장과 설렘을 풀어냅니다."
+        "zh-Hans": "以韩国彩色条漫中文译本为主的网站，书目以男男恋爱漫画为主，涵盖现代与宫廷题材。",
+        "zh-Hant": "以韓國彩色條漫中文譯本為主的網站，書目以男男戀愛漫畫為主，涵蓋現代與宮廷題材。",
+        "en": "BakaMH is a site for full-color Korean webtoons in Chinese translation. Its catalog consists primarily of boys’ love comics in contemporary and court settings.",
+        "ja": "BakaMHは韓国のフルカラー縦読み漫画の中国語訳を扱うサイト。現代や宮廷を舞台とするボーイズラブ作品が中心である。",
+        "ko": "BakaMH는 한국 컬러 웹툰의 중국어 번역본을 모은 사이트로, 현대와 궁정을 배경으로 한 BL 만화를 주로 수록한다."
       }
     }
   },
@@ -68,11 +68,11 @@
     "defaultLocale": "zh-Hans",
     "messages": {
       "source.description": {
-        "zh-Hans": "以中文译本为主的韩国条漫站，男男恋爱从现代关系写到贵族宫廷，彩色长条分镜把人物之间的拉扯慢慢铺开。",
-        "zh-Hant": "以中文譯本為主的韓國條漫站，男男戀愛從現代關係寫到貴族宮廷，彩色長條分鏡把人物之間的拉扯慢慢鋪開。",
-        "en": "Korean webtoons in Chinese translation, with BL that ranges from contemporary relationships to courtly romance. Full-color vertical panels let the tension build slowly.",
-        "ja": "韓国の縦読み漫画を中国語訳で。現代の恋から貴族社会のロマンスまで、カラーの縦長コマがBLの二人の駆け引きをじっくり描きます。",
-        "ko": "한국 웹툰을 중국어 번역으로 만나는 곳입니다. 현대 연애부터 귀족 사회를 배경으로 한 로맨스까지, 컬러 세로 연출로 BL 인물들의 긴장과 설렘을 풀어냅니다."
+        "zh-Hans": "以韩国彩色条漫中文译本为主的网站，书目以男男恋爱漫画为主，涵盖现代与宫廷题材。",
+        "zh-Hant": "以韓國彩色條漫中文譯本為主的網站，書目以男男戀愛漫畫為主，涵蓋現代與宮廷題材。",
+        "en": "BakaMH is a site for full-color Korean webtoons in Chinese translation. Its catalog consists primarily of boys’ love comics in contemporary and court settings.",
+        "ja": "BakaMHは韓国のフルカラー縦読み漫画の中国語訳を扱うサイト。現代や宮廷を舞台とするボーイズラブ作品が中心である。",
+        "ko": "BakaMH는 한국 컬러 웹툰의 중국어 번역본을 모은 사이트로, 현대와 궁정을 배경으로 한 BL 만화를 주로 수록한다."
       }
     }
   }

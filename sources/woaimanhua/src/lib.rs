@@ -52,7 +52,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "我愛漫畫很適合找女主視角的韓式奇幻戀愛。有人穿成故事裡的惡女，有人連自己在和皇帝秘密戀愛都不知道，喜歡宮廷誤會和身分反轉可以來這裡挑。",
+    description: "我愛漫畫是中文網路漫畫網站，主要收錄韓國彩色條漫譯作，書目包括奇幻愛情與宮廷題材連載。",
     content_rating: "safe",
 };
 const SOURCE_CAPS: SourceCapabilities = book_site::CAPABILITIES;

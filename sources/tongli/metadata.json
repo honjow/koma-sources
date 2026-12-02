@@ -1,22 +1,22 @@
 {
-  "version": "0.1.17",
+  "version": "0.1.18",
   "localizedDescriptions": {
-    "zh-Hans": "东立出版社的繁体中文电子漫画书城，可以跟着《新少年快报》追连载，也能找东立出版的单行本，重温喜欢的作品。",
-    "zh-Hant": "東立出版社的繁體中文電子漫畫書城，可以跟著《新少年快報》追連載，也能找東立出版的單行本，重溫喜歡的作品。",
-    "en": "Tong Li’s Traditional Chinese digital comic bookstore brings together series from its New Shonen Express lineup and collected volumes from the publisher, handy for keeping up or revisiting a favorite.",
-    "ja": "東立出版社の繁体字中国語の電子コミック書店。『新少年快報』の連載を追ったり、東立の単行本で好きな作品を読み返したりできます。",
-    "ko": "둥리출판사의 번체 중국어 전자 만화 서점입니다. 《신소년쾌보》 연재작을 따라가거나 둥리에서 펴낸 단행본으로 좋아하는 작품을 다시 읽을 수 있습니다."
+    "zh-Hans": "台湾东立出版社的繁体中文电子书城，发行旗下漫画单行本及《新少年快报》等连载杂志。",
+    "zh-Hant": "臺灣東立出版社的繁體中文電子書城，發行旗下漫畫單行本及《新少年快報》等連載雜誌。",
+    "en": "Taiwanese publisher Tong Li's Traditional Chinese ebook store carries manga volumes and serial magazines such as New Youth Express.",
+    "ja": "台湾の東立出版社が運営する繁体字中国語の電子書店。漫画単行本や『新少年快報』などの連載誌を扱う。",
+    "ko": "대만 둥리출판사의 번체 중국어 전자책 서점으로, 만화 단행본과 《신소년쾌보》 등 연재 잡지를 취급한다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hans",
     "texts": {
       "description": {
-        "zh-Hans": "东立出版社的繁体中文电子漫画书城，可以跟着《新少年快报》追连载，也能找东立出版的单行本，重温喜欢的作品。",
-        "zh-Hant": "東立出版社的繁體中文電子漫畫書城，可以跟著《新少年快報》追連載，也能找東立出版的單行本，重溫喜歡的作品。",
-        "en": "Tong Li’s Traditional Chinese digital comic bookstore brings together series from its New Shonen Express lineup and collected volumes from the publisher, handy for keeping up or revisiting a favorite.",
-        "ja": "東立出版社の繁体字中国語の電子コミック書店。『新少年快報』の連載を追ったり、東立の単行本で好きな作品を読み返したりできます。",
-        "ko": "둥리출판사의 번체 중국어 전자 만화 서점입니다. 《신소년쾌보》 연재작을 따라가거나 둥리에서 펴낸 단행본으로 좋아하는 작품을 다시 읽을 수 있습니다."
+        "zh-Hans": "台湾东立出版社的繁体中文电子书城，发行旗下漫画单行本及《新少年快报》等连载杂志。",
+        "zh-Hant": "臺灣東立出版社的繁體中文電子書城，發行旗下漫畫單行本及《新少年快報》等連載雜誌。",
+        "en": "Taiwanese publisher Tong Li's Traditional Chinese ebook store carries manga volumes and serial magazines such as New Youth Express.",
+        "ja": "台湾の東立出版社が運営する繁体字中国語の電子書店。漫画単行本や『新少年快報』などの連載誌を扱う。",
+        "ko": "대만 둥리출판사의 번체 중국어 전자책 서점으로, 만화 단행본과 《신소년쾌보》 등 연재 잡지를 취급한다."
       }
     }
   },
@@ -47,11 +47,11 @@
     "defaultLocale": "zh-Hans",
     "messages": {
       "source.description": {
-        "zh-Hans": "东立出版社的繁体中文电子漫画书城，可以跟着《新少年快报》追连载，也能找东立出版的单行本，重温喜欢的作品。",
-        "zh-Hant": "東立出版社的繁體中文電子漫畫書城，可以跟著《新少年快報》追連載，也能找東立出版的單行本，重溫喜歡的作品。",
-        "en": "Tong Li’s Traditional Chinese digital comic bookstore brings together series from its New Shonen Express lineup and collected volumes from the publisher, handy for keeping up or revisiting a favorite.",
-        "ja": "東立出版社の繁体字中国語の電子コミック書店。『新少年快報』の連載を追ったり、東立の単行本で好きな作品を読み返したりできます。",
-        "ko": "둥리출판사의 번체 중국어 전자 만화 서점입니다. 《신소년쾌보》 연재작을 따라가거나 둥리에서 펴낸 단행본으로 좋아하는 작품을 다시 읽을 수 있습니다."
+        "zh-Hans": "台湾东立出版社的繁体中文电子书城，发行旗下漫画单行本及《新少年快报》等连载杂志。",
+        "zh-Hant": "臺灣東立出版社的繁體中文電子書城，發行旗下漫畫單行本及《新少年快報》等連載雜誌。",
+        "en": "Taiwanese publisher Tong Li's Traditional Chinese ebook store carries manga volumes and serial magazines such as New Youth Express.",
+        "ja": "台湾の東立出版社が運営する繁体字中国語の電子書店。漫画単行本や『新少年快報』などの連載誌を扱う。",
+        "ko": "대만 둥리출판사의 번체 중국어 전자책 서점으로, 만화 단행본과 《신소년쾌보》 등 연재 잡지를 취급한다."
       }
     }
   }

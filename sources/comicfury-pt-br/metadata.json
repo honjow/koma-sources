@@ -1,11 +1,11 @@
 {
-  "version": "0.1.1",
+  "version": "0.1.2",
   "localizedDescriptions": {
-    "zh-Hans": "巴西葡语网漫在创作者小站各有声色，有少女为自己的巴西打击乐梦想奔走，也有小猫在冰封森林里对抗预言。",
-    "zh-Hant": "巴西葡語網漫在創作者小站各有聲色，有少女為自己的巴西打擊樂夢想奔走，也有小貓在冰封森林裡對抗預言。",
-    "en": "Brazilian Portuguese indie webcomics follow a young percussionist fighting for her music and a young cat struggling with a prophecy in a frozen forest.",
-    "ja": "ブラジル・ポルトガル語の個人ウェブ漫画。ブラジルの打楽器に打ち込む少女の奮闘や、凍った森で予言に向き合う若いネコの冒険が読めます。",
-    "ko": "브라질 포르투갈어 인디 웹코믹입니다. 브라질 타악기 연주에 꿈을 건 소녀와 얼어붙은 숲에서 예언에 맞서는 어린 고양이의 이야기를 만날 수 있습니다."
+    "zh-Hans": "独立网络漫画托管社区 Comic Fury 的巴西葡萄牙语分区，收录创作者在自建站点发布的巴西葡萄牙语网络漫画。",
+    "zh-Hant": "獨立網路漫畫代管社群 Comic Fury 的巴西葡萄牙語分區，收錄創作者在自建站點發表的巴西葡萄牙語網路漫畫。",
+    "en": "The Brazilian Portuguese section of Comic Fury, an independent webcomic hosting community, lists comics published in Brazilian Portuguese on sites run by their creators.",
+    "ja": "独立系ウェブ漫画のホスティングコミュニティComic Furyのブラジルポルトガル語部門。作者が個別のサイトで公開するブラジルポルトガル語のウェブ漫画を収録する。",
+    "ko": "독립 웹 만화 호스팅 커뮤니티 코믹 퓨리의 브라질 포르투갈어 분류로, 창작자가 각자의 사이트에 공개한 브라질 포르투갈어 웹 만화를 수록한다."
   },
   "icon": "icon.png",
   "localizedNames": {
@@ -21,11 +21,11 @@
     "defaultLocale": "en",
     "messages": {
       "source.description": {
-        "zh-Hans": "巴西葡语网漫在创作者小站各有声色，有少女为自己的巴西打击乐梦想奔走，也有小猫在冰封森林里对抗预言。",
-        "zh-Hant": "巴西葡語網漫在創作者小站各有聲色，有少女為自己的巴西打擊樂夢想奔走，也有小貓在冰封森林裡對抗預言。",
-        "en": "Brazilian Portuguese indie webcomics follow a young percussionist fighting for her music and a young cat struggling with a prophecy in a frozen forest.",
-        "ja": "ブラジル・ポルトガル語の個人ウェブ漫画。ブラジルの打楽器に打ち込む少女の奮闘や、凍った森で予言に向き合う若いネコの冒険が読めます。",
-        "ko": "브라질 포르투갈어 인디 웹코믹입니다. 브라질 타악기 연주에 꿈을 건 소녀와 얼어붙은 숲에서 예언에 맞서는 어린 고양이의 이야기를 만날 수 있습니다."
+        "zh-Hans": "独立网络漫画托管社区 Comic Fury 的巴西葡萄牙语分区，收录创作者在自建站点发布的巴西葡萄牙语网络漫画。",
+        "zh-Hant": "獨立網路漫畫代管社群 Comic Fury 的巴西葡萄牙語分區，收錄創作者在自建站點發表的巴西葡萄牙語網路漫畫。",
+        "en": "The Brazilian Portuguese section of Comic Fury, an independent webcomic hosting community, lists comics published in Brazilian Portuguese on sites run by their creators.",
+        "ja": "独立系ウェブ漫画のホスティングコミュニティComic Furyのブラジルポルトガル語部門。作者が個別のサイトで公開するブラジルポルトガル語のウェブ漫画を収録する。",
+        "ko": "독립 웹 만화 호스팅 커뮤니티 코믹 퓨리의 브라질 포르투갈어 분류로, 창작자가 각자의 사이트에 공개한 브라질 포르투갈어 웹 만화를 수록한다."
       },
       "listing.popular": {
         "zh-Hans": "热门",
@@ -367,11 +367,11 @@
         "ko": "Comic Fury (브라질 포르투갈어)"
       },
       "description": {
-        "zh-Hans": "巴西葡语网漫在创作者小站各有声色，有少女为自己的巴西打击乐梦想奔走，也有小猫在冰封森林里对抗预言。",
-        "zh-Hant": "巴西葡語網漫在創作者小站各有聲色，有少女為自己的巴西打擊樂夢想奔走，也有小貓在冰封森林裡對抗預言。",
-        "en": "Brazilian Portuguese indie webcomics follow a young percussionist fighting for her music and a young cat struggling with a prophecy in a frozen forest.",
-        "ja": "ブラジル・ポルトガル語の個人ウェブ漫画。ブラジルの打楽器に打ち込む少女の奮闘や、凍った森で予言に向き合う若いネコの冒険が読めます。",
-        "ko": "브라질 포르투갈어 인디 웹코믹입니다. 브라질 타악기 연주에 꿈을 건 소녀와 얼어붙은 숲에서 예언에 맞서는 어린 고양이의 이야기를 만날 수 있습니다."
+        "zh-Hans": "独立网络漫画托管社区 Comic Fury 的巴西葡萄牙语分区，收录创作者在自建站点发布的巴西葡萄牙语网络漫画。",
+        "zh-Hant": "獨立網路漫畫代管社群 Comic Fury 的巴西葡萄牙語分區，收錄創作者在自建站點發表的巴西葡萄牙語網路漫畫。",
+        "en": "The Brazilian Portuguese section of Comic Fury, an independent webcomic hosting community, lists comics published in Brazilian Portuguese on sites run by their creators.",
+        "ja": "独立系ウェブ漫画のホスティングコミュニティComic Furyのブラジルポルトガル語部門。作者が個別のサイトで公開するブラジルポルトガル語のウェブ漫画を収録する。",
+        "ko": "독립 웹 만화 호스팅 커뮤니티 코믹 퓨리의 브라질 포르투갈어 분류로, 창작자가 각자의 사이트에 공개한 브라질 포르투갈어 웹 만화를 수록한다."
       }
     }
   }

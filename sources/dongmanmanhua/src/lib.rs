@@ -15,7 +15,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh-Hans",
     author: "Koma",
-    description: "咚漫把韩国网漫和中国原创连载带到简中条漫书架。彩色长画幅从校园恋爱滑到都市悬疑，还能按星期追更。",
+    description: "咚漫是面向中国大陆的简体中文网络漫画平台，刊载韩国网络漫画译本与中国原创彩色条漫。",
     content_rating: "safe",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

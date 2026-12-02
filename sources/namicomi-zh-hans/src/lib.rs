@@ -14,7 +14,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh-Hans",
     author: "Koma",
-    description: "在 NamiComi，用簡體中文發現漫畫創作者自己發表的故事。有些作品也發表了其他語言版本，讀完簡中版還能對照自己熟悉的另一種語言。",
+    description: "獨立漫畫自出版平台 NamiComi 的簡體中文書目，收錄創作者發表的作品，部分作品另有其他語言版本。",
     content_rating: "safe",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

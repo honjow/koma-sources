@@ -9,7 +9,7 @@ const CLIENT: &str = concat!(
     env!("CARGO_PKG_VERSION")
 );
 const HAS_FILTERS: bool = true;
-const DESCRIPTION: &str = "老牌游戏门户 17173 的 COS 专栏常把角色名和出镜者一起放在标题里。从国产网游到动画，喜欢的角色有了真人演绎，也能顺着名字发现更多同好作品。";
+const DESCRIPTION: &str = "中国游戏资讯门户17173的角色扮演栏目，刊载游戏和动画角色的扮装摄影图集。";
 const RATING: &str = "suggestive";
 const METADATA: &[u8] = include_bytes!("../metadata.json");
 const SOURCE_INFO: SourceInfo = SourceInfo {

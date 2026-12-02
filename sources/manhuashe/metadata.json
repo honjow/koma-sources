@@ -25,32 +25,32 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "漫画社的热榜常见网文改编的国漫长篇，从宗门修炼斗到末世求生。想一口气看完整个故事，也有专门的完结书架。",
-        "zh-Hant": "漫畫社的熱門榜常見網文改編的中國長篇漫畫，從宗門修煉鬥到末世求生。想一口氣看完整個故事，也有專門的完結書架。",
-        "en": "Manhuashe’s charts feature long Chinese adaptations of web novels, from martial sect cultivation to post-apocalyptic survival. Its completed shelf is handy if you want the whole story in one run.",
-        "ja": "漫画社の人気作には、門派での修行から終末世界のサバイバルまで、ウェブ小説原作の中国長編漫画が目立ちます。一気に読みたいときは完結作の棚へ。",
-        "ko": "만화사 인기 순위에는 문파 수련부터 종말 생존까지 웹소설을 원작으로 한 중국 장편이 많습니다. 결말까지 한 번에 읽고 싶다면 완결작 서가를 둘러볼 수 있습니다."
+        "zh-Hans": "漫画社是以中国长篇网漫为主的中文漫画网站，收录网络小说改编的修真、末世题材连载及完结作品。",
+        "zh-Hant": "漫畫社是以中國長篇網漫為主的中文漫畫網站，收錄網路小說改編的修真、末世題材連載及完結作品。",
+        "en": "Manhuashe is a Chinese-language site focused on long-form Chinese webcomics. Its catalog includes ongoing and completed adaptations of cultivation and post-apocalyptic web novels.",
+        "ja": "漫画社は中国の長編ウェブ漫画を中心とする中国語サイト。修真や終末世界を題材とするウェブ小説の漫画化作品を、連載作と完結作の両方で掲載する。",
+        "ko": "만화서는 중국 장편 웹 만화 중심의 중국어 사이트로, 수진과 종말 세계를 소재로 한 웹소설 각색작을 연재작과 완결작 모두 수록한다."
       }
     }
   },
-  "version": "0.1.19",
+  "version": "0.1.20",
   "localizedDescriptions": {
-    "zh-Hans": "漫画社的热榜常见网文改编的国漫长篇，从宗门修炼斗到末世求生。想一口气看完整个故事，也有专门的完结书架。",
-    "zh-Hant": "漫畫社的熱門榜常見網文改編的中國長篇漫畫，從宗門修煉鬥到末世求生。想一口氣看完整個故事，也有專門的完結書架。",
-    "en": "Manhuashe’s charts feature long Chinese adaptations of web novels, from martial sect cultivation to post-apocalyptic survival. Its completed shelf is handy if you want the whole story in one run.",
-    "ja": "漫画社の人気作には、門派での修行から終末世界のサバイバルまで、ウェブ小説原作の中国長編漫画が目立ちます。一気に読みたいときは完結作の棚へ。",
-    "ko": "만화사 인기 순위에는 문파 수련부터 종말 생존까지 웹소설을 원작으로 한 중국 장편이 많습니다. 결말까지 한 번에 읽고 싶다면 완결작 서가를 둘러볼 수 있습니다."
+    "zh-Hans": "漫画社是以中国长篇网漫为主的中文漫画网站，收录网络小说改编的修真、末世题材连载及完结作品。",
+    "zh-Hant": "漫畫社是以中國長篇網漫為主的中文漫畫網站，收錄網路小說改編的修真、末世題材連載及完結作品。",
+    "en": "Manhuashe is a Chinese-language site focused on long-form Chinese webcomics. Its catalog includes ongoing and completed adaptations of cultivation and post-apocalyptic web novels.",
+    "ja": "漫画社は中国の長編ウェブ漫画を中心とする中国語サイト。修真や終末世界を題材とするウェブ小説の漫画化作品を、連載作と完結作の両方で掲載する。",
+    "ko": "만화서는 중국 장편 웹 만화 중심의 중국어 사이트로, 수진과 종말 세계를 소재로 한 웹소설 각색작을 연재작과 완결작 모두 수록한다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hant",
     "texts": {
       "description": {
-        "zh-Hans": "漫画社的热榜常见网文改编的国漫长篇，从宗门修炼斗到末世求生。想一口气看完整个故事，也有专门的完结书架。",
-        "zh-Hant": "漫畫社的熱門榜常見網文改編的中國長篇漫畫，從宗門修煉鬥到末世求生。想一口氣看完整個故事，也有專門的完結書架。",
-        "en": "Manhuashe’s charts feature long Chinese adaptations of web novels, from martial sect cultivation to post-apocalyptic survival. Its completed shelf is handy if you want the whole story in one run.",
-        "ja": "漫画社の人気作には、門派での修行から終末世界のサバイバルまで、ウェブ小説原作の中国長編漫画が目立ちます。一気に読みたいときは完結作の棚へ。",
-        "ko": "만화사 인기 순위에는 문파 수련부터 종말 생존까지 웹소설을 원작으로 한 중국 장편이 많습니다. 결말까지 한 번에 읽고 싶다면 완결작 서가를 둘러볼 수 있습니다."
+        "zh-Hans": "漫画社是以中国长篇网漫为主的中文漫画网站，收录网络小说改编的修真、末世题材连载及完结作品。",
+        "zh-Hant": "漫畫社是以中國長篇網漫為主的中文漫畫網站，收錄網路小說改編的修真、末世題材連載及完結作品。",
+        "en": "Manhuashe is a Chinese-language site focused on long-form Chinese webcomics. Its catalog includes ongoing and completed adaptations of cultivation and post-apocalyptic web novels.",
+        "ja": "漫画社は中国の長編ウェブ漫画を中心とする中国語サイト。修真や終末世界を題材とするウェブ小説の漫画化作品を、連載作と完結作の両方で掲載する。",
+        "ko": "만화서는 중국 장편 웹 만화 중심의 중국어 사이트로, 수진과 종말 세계를 소재로 한 웹소설 각색작을 연재작과 완결작 모두 수록한다."
       }
     }
   }

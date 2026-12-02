@@ -21,7 +21,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "all",
     author: "Koma",
-    description: "Rapidly updated Asian glamour and private photo archive covering Chinese and Korean models, Taiwanese JVID, popular cosplayers and AI-enhanced sets. Contains adult content.",
+    description: "Buondua is an Asian portrait photography archive with model photo sets and cosplay galleries from mainland China, South Korea, and Taiwan. Some sets are intended for adults.",
     content_rating: "nsfw",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

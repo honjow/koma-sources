@@ -19,7 +19,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "pl",
     author: "Koma source contributors",
-    description: "NamiComi in Polish ranges from the reaper passing as human in I’m Mortal to a thief and a mysterious mage crossing magical kingdoms in Wayfarers: Enchanted Realms.",
+    description: "The Polish catalog of NamiComi, a platform for self-published comics. It lists works published by their creators, some of which also have editions in other languages.",
     content_rating: "safe",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

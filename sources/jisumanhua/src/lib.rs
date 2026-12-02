@@ -30,7 +30,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     language: "zh",
     author: "Koma",
     description:
-        "極速漫畫兼收日本長篇漫畫與經典香港武俠漫畫，從戰國歷史讀到港式功夫江湖，想換口味很方便。",
+        "極速漫畫是繁體中文漫畫網站，書目包括日本長篇漫畫譯本及香港出版的武俠和功夫漫畫。",
     content_rating: "nsfw",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

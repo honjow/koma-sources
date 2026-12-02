@@ -6,7 +6,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     version: env!("CARGO_PKG_VERSION"),
     api_version: "0.2",
     author: "Koma source contributors",
-    description: "Playmate Hunter groups adult Playboy photography by model, from classic magazine centerfolds to later themed shoots, so you can follow a model’s work across sets.",
+    description: "Playmate Hunter is an adult photography archive organized by model, with Playboy centerfolds and themed photo sets.",
     content_rating: "nsfw",
 };
 const BASE: &str = "https://pmatehunter.com";

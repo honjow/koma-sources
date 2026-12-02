@@ -2,7 +2,7 @@
   "id": "com.namicomi.hu.koma",
   "sourceId": "com.namicomi.hu.koma",
   "name": "NamiComi",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "language": "hu",
   "homepage": "https://namicomi.com/hu",
   "nsfw": false,
@@ -623,11 +623,11 @@
         "ko": "4컷 만화"
       },
       "source.description": {
-        "zh-Hans": "NamiComi 匈牙利语区有少女日常被扭曲的时间打乱，也有一只鼩鼱和它最好的火腿朋友，两个故事都出自独立作者。",
-        "zh-Hant": "NamiComi 匈牙利語區有少女日常被扭曲的時間打亂，也有一隻鼩鼱和牠最好的火腿朋友，兩個故事都出自獨立作者。",
-        "en": "On NamiComi in Hungarian, The Daughter of Time upends a teenager’s life with shifts in time, while A Cickány és a Sonka follows a shrew and its best friend, a ham.",
-        "ja": "ハンガリー語で楽しむNamiComi。『The Daughter of Time』では少女の日常が時のゆがみで一変し、『A Cickány és a Sonka』ではトガリネズミと親友のハムが登場します。",
-        "ko": "헝가리어로 읽는 NamiComi입니다. 《The Daughter of Time》에서는 시간이 뒤틀리며 소녀의 일상이 흔들리고, 《A Cickány és a Sonka》에서는 땃쥐와 단짝 햄을 만납니다."
+        "zh-Hans": "独立漫画自出版平台 NamiComi 的匈牙利语书目，收录创作者发布的作品，部分作品另有其他语种版本。",
+        "zh-Hant": "獨立漫畫自出版平台 NamiComi 的匈牙利語書目，收錄創作者發表的作品，部分作品另有其他語言版本。",
+        "en": "The Hungarian catalog of NamiComi, a platform for self-published comics. It lists works published by their creators, some of which also have editions in other languages.",
+        "ja": "漫画の自主出版プラットフォームNamiComiのハンガリー語作品一覧。作者が公開した漫画を収録し、一部の作品には他言語版もある。",
+        "ko": "만화 자가 출판 플랫폼 NamiComi의 헝가리어 작품 목록이다. 창작자가 직접 공개한 만화를 수록하며, 일부 작품은 다른 언어로도 발행된다."
       },
       "source.name": {
         "zh-Hans": "NamiComi",
@@ -796,11 +796,11 @@
         "ko": "NamiComi"
       },
       "description": {
-        "zh-Hans": "NamiComi 匈牙利语区有少女日常被扭曲的时间打乱，也有一只鼩鼱和它最好的火腿朋友，两个故事都出自独立作者。",
-        "zh-Hant": "NamiComi 匈牙利語區有少女日常被扭曲的時間打亂，也有一隻鼩鼱和牠最好的火腿朋友，兩個故事都出自獨立作者。",
-        "en": "On NamiComi in Hungarian, The Daughter of Time upends a teenager’s life with shifts in time, while A Cickány és a Sonka follows a shrew and its best friend, a ham.",
-        "ja": "ハンガリー語で楽しむNamiComi。『The Daughter of Time』では少女の日常が時のゆがみで一変し、『A Cickány és a Sonka』ではトガリネズミと親友のハムが登場します。",
-        "ko": "헝가리어로 읽는 NamiComi입니다. 《The Daughter of Time》에서는 시간이 뒤틀리며 소녀의 일상이 흔들리고, 《A Cickány és a Sonka》에서는 땃쥐와 단짝 햄을 만납니다."
+        "zh-Hans": "独立漫画自出版平台 NamiComi 的匈牙利语书目，收录创作者发布的作品，部分作品另有其他语种版本。",
+        "zh-Hant": "獨立漫畫自出版平台 NamiComi 的匈牙利語書目，收錄創作者發表的作品，部分作品另有其他語言版本。",
+        "en": "The Hungarian catalog of NamiComi, a platform for self-published comics. It lists works published by their creators, some of which also have editions in other languages.",
+        "ja": "漫画の自主出版プラットフォームNamiComiのハンガリー語作品一覧。作者が公開した漫画を収録し、一部の作品には他言語版もある。",
+        "ko": "만화 자가 출판 플랫폼 NamiComi의 헝가리어 작품 목록이다. 창작자가 직접 공개한 만화를 수록하며, 일부 작품은 다른 언어로도 발행된다."
       },
       "author": {
         "zh-Hans": "Koma 书源贡献者",
@@ -853,5 +853,12 @@
       "permits": 1,
       "periodMs": 500
     }
-  ]
+  ],
+  "localizedDescriptions": {
+    "zh-Hans": "独立漫画自出版平台 NamiComi 的匈牙利语书目，收录创作者发布的作品，部分作品另有其他语种版本。",
+    "zh-Hant": "獨立漫畫自出版平台 NamiComi 的匈牙利語書目，收錄創作者發表的作品，部分作品另有其他語言版本。",
+    "en": "The Hungarian catalog of NamiComi, a platform for self-published comics. It lists works published by their creators, some of which also have editions in other languages.",
+    "ja": "漫画の自主出版プラットフォームNamiComiのハンガリー語作品一覧。作者が公開した漫画を収録し、一部の作品には他言語版もある。",
+    "ko": "만화 자가 출판 플랫폼 NamiComi의 헝가리어 작품 목록이다. 창작자가 직접 공개한 만화를 수록하며, 일부 작품은 다른 언어로도 발행된다."
+  }
 }

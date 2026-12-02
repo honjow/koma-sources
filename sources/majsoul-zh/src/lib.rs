@@ -9,7 +9,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh-Hant",
     author: "Koma",
-    description: "一姬的零食妙招、二阶堂在牌桌上的疑神疑鬼，还有魂天神社的小动物。雀魂官方 150 话四格，把麻将桌内外的小事都画成了笑话。",
+    description: "《雀魂》官网发布的中文四格漫画，描绘一姬、二阶堂等游戏角色在魂天神社与麻将牌桌内外的日常。",
     content_rating: "unknown",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

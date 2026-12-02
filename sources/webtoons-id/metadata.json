@@ -1,5 +1,5 @@
 {
-  "version": "0.1.1",
+  "version": "0.1.2",
   "localizedNames": {
     "zh-Hans": "WEBTOON（印尼语）",
     "zh-Hant": "WEBTOON（印尼語）",
@@ -20,11 +20,11 @@
     "defaultLocale": "en",
     "messages": {
       "source.description": {
-        "zh-Hans": "印尼语 WEBTOON 收录译成印尼语的韩漫。当地创作者也把校园生活、青春恋爱和日常笑料画进条漫，读起来有鲜明的印尼生活气息。",
-        "zh-Hant": "印尼語 WEBTOON 收錄譯成印尼語的韓漫，也有本地創作者把校園生活、青春戀愛和日常笑料畫進條漫，讀得到鮮明的印尼生活氣息。",
-        "en": "Alongside Korean series translated into Indonesian, local WEBTOON creators bring Indonesian school life, first loves and everyday humor to the scrolling page.",
-        "ja": "韓国漫画のインドネシア語訳に加え、地元作家が学校生活や初恋、日常の笑いを縦読みで描くWEBTOON。インドネシアの日常が身近に感じられます。",
-        "ko": "인도네시아어로 번역된 한국 웹툰과 함께, 현지 작가들이 그린 학교생활과 첫사랑, 일상 속 웃음을 세로 스크롤로 만날 수 있습니다."
+        "zh-Hans": "WEBTOON 的印度尼西亚语网络漫画分区，刊载平台签约连载和翻译作品，并收录 CANVAS 的作者投稿。",
+        "zh-Hant": "WEBTOON 的印尼語網路漫畫分區，刊載平台簽約連載和翻譯作品，並收錄 CANVAS 的創作者投稿。",
+        "en": "WEBTOON's Indonesian edition carries contracted and translated webcomic series, alongside creator-published works on CANVAS.",
+        "ja": "WEBTOONのインドネシア語版。契約作家の連載や翻訳作品に加え、CANVASで作家が自主公開する作品を掲載する。",
+        "ko": "WEBTOON의 인도네시아어판으로, 계약 연재작과 번역 웹툰을 싣고 CANVAS에 창작자가 직접 공개한 작품도 수록한다."
       },
       "error.locked": {
         "zh-Hans": "该章节当前未公开。",
@@ -532,11 +532,11 @@
         "ko": "WEBTOON (인도네시아어)"
       },
       "description": {
-        "zh-Hans": "WEBTOON 印尼语分区，收录《The Boxer》等官方连载及 CANVAS 创作者漫画。阅读限原站匿名公开章节。",
-        "zh-Hant": "WEBTOON 印尼語分區，收錄《The Boxer》等官方連載及 CANVAS 創作者漫畫。閱讀限原站免登入公開章節。",
-        "en": "WEBTOON’s Indonesian catalogue brings together Originals such as The Boxer and creator-published CANVAS comics. Reading is limited to chapters available without signing in.",
-        "ja": "『The Boxer』などの公式連載と、作家が投稿する CANVAS 作品を掲載する WEBTOON のインドネシア語版。ログイン不要の公開話を読めます。",
-        "ko": "《The Boxer》 등 공식 연재작과 창작자의 CANVAS 만화를 제공하는 WEBTOON 인도네시아어판입니다. 로그인 없이 공개된 회차만 읽을 수 있습니다."
+        "zh-Hans": "WEBTOON 的印度尼西亚语网络漫画分区，刊载平台签约连载和翻译作品，并收录 CANVAS 的作者投稿。",
+        "zh-Hant": "WEBTOON 的印尼語網路漫畫分區，刊載平台簽約連載和翻譯作品，並收錄 CANVAS 的創作者投稿。",
+        "en": "WEBTOON's Indonesian edition carries contracted and translated webcomic series, alongside creator-published works on CANVAS.",
+        "ja": "WEBTOONのインドネシア語版。契約作家の連載や翻訳作品に加え、CANVASで作家が自主公開する作品を掲載する。",
+        "ko": "WEBTOON의 인도네시아어판으로, 계약 연재작과 번역 웹툰을 싣고 CANVAS에 창작자가 직접 공개한 작품도 수록한다."
       },
       "author": {
         "zh-Hans": "Koma 书源贡献者",
@@ -561,5 +561,12 @@
         "idPrefix": "chapter:webtoons:id:"
       }
     }
+  },
+  "localizedDescriptions": {
+    "zh-Hans": "WEBTOON 的印度尼西亚语网络漫画分区，刊载平台签约连载和翻译作品，并收录 CANVAS 的作者投稿。",
+    "zh-Hant": "WEBTOON 的印尼語網路漫畫分區，刊載平台簽約連載和翻譯作品，並收錄 CANVAS 的創作者投稿。",
+    "en": "WEBTOON's Indonesian edition carries contracted and translated webcomic series, alongside creator-published works on CANVAS.",
+    "ja": "WEBTOONのインドネシア語版。契約作家の連載や翻訳作品に加え、CANVASで作家が自主公開する作品を掲載する。",
+    "ko": "WEBTOON의 인도네시아어판으로, 계약 연재작과 번역 웹툰을 싣고 CANVAS에 창작자가 직접 공개한 작품도 수록한다."
   }
 }

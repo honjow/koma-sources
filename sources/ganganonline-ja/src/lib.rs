@@ -39,7 +39,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     language: LANGUAGE,
     version: env!("CARGO_PKG_VERSION"),
     api_version: "0.2",
-    description: "『月刊少女野崎くん』が連載を始めたスクウェア・エニックスのウェブ漫画誌。学園コメディならガンガンpixiv、ライトノベルのコミカライズならガンガンGAの連載を追うのもおすすめです。",
+    description: "ガンガンONLINEはスクウェア・エニックスのウェブ漫画誌。オリジナル連載や、ガンガンGAで展開するライトノベルの漫画化作品を掲載する。",
     author: "Koma source contributors",
     content_rating: "safe",
 };

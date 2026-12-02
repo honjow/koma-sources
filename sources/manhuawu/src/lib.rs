@@ -14,7 +14,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "以中文网漫为主，修仙、玄幻和穿越连载占了相当篇幅，新话卡片直接写出这一回的标题，方便接上上次读到的剧情。",
+    description: "漫画屋是以中国网络漫画为主的中文网站，收录修仙、玄幻和穿越等题材的连载作品。",
     content_rating: "safe",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

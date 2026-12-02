@@ -4,26 +4,26 @@
     "defaultLocale": "en",
     "texts": {
       "description": {
-        "zh-Hans": "从伦敦漫展到英国各地活动，摄影师把角色扮演者的妆造、结伴登场的群像和展馆里偶遇同好的热闹都留在镜头里。",
-        "zh-Hant": "從倫敦漫展到英國各地活動，攝影師把角色扮演者的妝造、結伴登場的群像和展館裡偶遇同好的熱鬧都留在鏡頭裡。",
-        "en": "Smoj follows the UK cosplay scene from London to other conventions, framing costume details, group poses and chance encounters on the floor.",
-        "ja": "ロンドンから英国各地のイベントへ。Smojの写真は、衣装やメイク、仲間同士の集合ポーズ、会場での出会いを生き生きと残す。",
-        "ko": "스모지는 런던과 영국 각지의 행사에서 코스프레 의상과 분장, 단체 포즈, 전시장에서 동료를 만나는 활기찬 순간을 담는다."
+        "zh-Hans": "Smoj 的英国角色扮演摄影作品集，收录伦敦及英国其他地区漫展的会场照片、肖像与团体合影。",
+        "zh-Hant": "Smoj 的英國角色扮演攝影作品集，收錄倫敦及英國其他地區動漫展的會場照片、肖像與團體合照。",
+        "en": "Smoj’s UK cosplay portfolio includes convention photography, portraits and group photos from London and elsewhere in the United Kingdom.",
+        "ja": "Smojによる英国のコスプレ写真作品集。ロンドンなど英国各地のコンベンションで撮影された会場写真、ポートレート、集合写真を収録する。",
+        "ko": "Smoj의 영국 코스프레 사진 포트폴리오다. 런던을 비롯한 영국 각지 컨벤션의 행사장 사진, 인물 사진, 단체 사진을 수록한다."
       }
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "从伦敦漫展到英国各地活动，摄影师把角色扮演者的妆造、结伴登场的群像和展馆里偶遇同好的热闹都留在镜头里。",
-    "zh-Hant": "從倫敦漫展到英國各地活動，攝影師把角色扮演者的妝造、結伴登場的群像和展館裡偶遇同好的熱鬧都留在鏡頭裡。",
-    "en": "Smoj follows the UK cosplay scene from London to other conventions, framing costume details, group poses and chance encounters on the floor.",
-    "ja": "ロンドンから英国各地のイベントへ。Smojの写真は、衣装やメイク、仲間同士の集合ポーズ、会場での出会いを生き生きと残す。",
-    "ko": "스모지는 런던과 영국 각지의 행사에서 코스프레 의상과 분장, 단체 포즈, 전시장에서 동료를 만나는 활기찬 순간을 담는다."
+    "zh-Hans": "Smoj 的英国角色扮演摄影作品集，收录伦敦及英国其他地区漫展的会场照片、肖像与团体合影。",
+    "zh-Hant": "Smoj 的英國角色扮演攝影作品集，收錄倫敦及英國其他地區動漫展的會場照片、肖像與團體合照。",
+    "en": "Smoj’s UK cosplay portfolio includes convention photography, portraits and group photos from London and elsewhere in the United Kingdom.",
+    "ja": "Smojによる英国のコスプレ写真作品集。ロンドンなど英国各地のコンベンションで撮影された会場写真、ポートレート、集合写真を収録する。",
+    "ko": "Smoj의 영국 코스프레 사진 포트폴리오다. 런던을 비롯한 영국 각지 컨벤션의 행사장 사진, 인물 사진, 단체 사진을 수록한다."
   },
   "id": "com.smojcosplay.en.koma",
   "name": "Smoj Cosplay",
   "language": "en",
   "homepage": "https://cosplay.tjc.me.uk/gallery/",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "author": "Koma source contributors",
   "contentRating": "suggestive",
   "nsfw": false,
@@ -182,11 +182,11 @@
         "ko": "Smoj 코스프레 사진"
       },
       "source.description": {
-        "zh-Hans": "从伦敦漫展到英国各地活动，摄影师把角色扮演者的妆造、结伴登场的群像和展馆里偶遇同好的热闹都留在镜头里。",
-        "zh-Hant": "從倫敦漫展到英國各地活動，攝影師把角色扮演者的妝造、結伴登場的群像和展館裡偶遇同好的熱鬧都留在鏡頭裡。",
-        "en": "Smoj follows the UK cosplay scene from London to other conventions, framing costume details, group poses and chance encounters on the floor.",
-        "ja": "ロンドンから英国各地のイベントへ。Smojの写真は、衣装やメイク、仲間同士の集合ポーズ、会場での出会いを生き生きと残す。",
-        "ko": "스모지는 런던과 영국 각지의 행사에서 코스프레 의상과 분장, 단체 포즈, 전시장에서 동료를 만나는 활기찬 순간을 담는다."
+        "zh-Hans": "Smoj 的英国角色扮演摄影作品集，收录伦敦及英国其他地区漫展的会场照片、肖像与团体合影。",
+        "zh-Hant": "Smoj 的英國角色扮演攝影作品集，收錄倫敦及英國其他地區動漫展的會場照片、肖像與團體合照。",
+        "en": "Smoj’s UK cosplay portfolio includes convention photography, portraits and group photos from London and elsewhere in the United Kingdom.",
+        "ja": "Smojによる英国のコスプレ写真作品集。ロンドンなど英国各地のコンベンションで撮影された会場写真、ポートレート、集合写真を収録する。",
+        "ko": "Smoj의 영국 코스프레 사진 포트폴리오다. 런던을 비롯한 영국 각지 컨벤션의 행사장 사진, 인물 사진, 단체 사진을 수록한다."
       },
       "source.author": {
         "zh-Hans": "Koma source contributors",

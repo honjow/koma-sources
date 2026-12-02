@@ -4,7 +4,7 @@
   "homepage": "https://gnn.gamer.com.tw/search_tag.php?q=cosplay",
   "language": "zh-Hant",
   "author": "Koma source contributors",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "nsfw": false,
   "contentRating": "suggestive",
   "minAppVersion": "1.5.5",
@@ -208,11 +208,11 @@
         "ko": "바하무트 GNN 코스프레 사진"
       },
       "source.description": {
-        "zh-Hans": "巴哈姆特记者走进开拓动漫祭和亚洲动漫创作展，拍下台湾角色扮演者的服装细节、道具与合影，留下展场里的人情味。",
-        "zh-Hant": "巴哈姆特記者走進開拓動漫祭和亞洲動漫創作展，拍下臺灣角色扮演者的服裝細節、道具與合影，留下展場裡的人情味。",
-        "en": "Bahamut’s photographers visit Fancy Frontier and Petit Fancy, capturing costume details, props and group portraits from Taiwan’s cosplay scene.",
-        "ja": "バハムートの記者が開拓動漫祭やPetit Fancyを取材。台湾のコスプレイヤーの衣装の細部や小道具、仲間との集合写真に会場の空気が伝わります。",
-        "ko": "바하무트 기자들이 팬시 프런티어와 쁘띠 팬시를 찾아 대만 코스플레이어의 의상 디테일과 소품, 함께 찍은 사진으로 현장의 정겨움을 전합니다."
+        "zh-Hans": "台湾巴哈姆特电玩资讯站的角色扮演报道栏目，收录开拓动漫祭及亚洲动漫创作展的现场摄影。",
+        "zh-Hant": "臺灣巴哈姆特電玩資訊站的角色扮演報導專欄，收錄開拓動漫祭及亞洲動漫創作展的現場攝影。",
+        "en": "Bahamut’s GNN cosplay coverage features photographs from Taiwanese conventions including Fancy Frontier and Petit Fancy.",
+        "ja": "台湾のゲーム情報サイト「巴哈姆特」の GNN が掲載するコスプレ報道。開拓動漫祭や亞洲動漫創作展の会場写真を収録する。",
+        "ko": "대만 게임 정보 사이트 바하무트 GNN의 코스프레 기사로, 팬시 프런티어와 아시아 애니메이션 창작전의 현장 사진을 수록한다."
       },
       "source.author": {
         "zh-Hans": "Koma source contributors",
@@ -224,22 +224,22 @@
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "巴哈姆特记者走进开拓动漫祭和亚洲动漫创作展，拍下台湾角色扮演者的服装细节、道具与合影，留下展场里的人情味。",
-    "zh-Hant": "巴哈姆特記者走進開拓動漫祭和亞洲動漫創作展，拍下臺灣角色扮演者的服裝細節、道具與合影，留下展場裡的人情味。",
-    "en": "Bahamut’s photographers visit Fancy Frontier and Petit Fancy, capturing costume details, props and group portraits from Taiwan’s cosplay scene.",
-    "ja": "バハムートの記者が開拓動漫祭やPetit Fancyを取材。台湾のコスプレイヤーの衣装の細部や小道具、仲間との集合写真に会場の空気が伝わります。",
-    "ko": "바하무트 기자들이 팬시 프런티어와 쁘띠 팬시를 찾아 대만 코스플레이어의 의상 디테일과 소품, 함께 찍은 사진으로 현장의 정겨움을 전합니다."
+    "zh-Hans": "台湾巴哈姆特电玩资讯站的角色扮演报道栏目，收录开拓动漫祭及亚洲动漫创作展的现场摄影。",
+    "zh-Hant": "臺灣巴哈姆特電玩資訊站的角色扮演報導專欄，收錄開拓動漫祭及亞洲動漫創作展的現場攝影。",
+    "en": "Bahamut’s GNN cosplay coverage features photographs from Taiwanese conventions including Fancy Frontier and Petit Fancy.",
+    "ja": "台湾のゲーム情報サイト「巴哈姆特」の GNN が掲載するコスプレ報道。開拓動漫祭や亞洲動漫創作展の会場写真を収録する。",
+    "ko": "대만 게임 정보 사이트 바하무트 GNN의 코스프레 기사로, 팬시 프런티어와 아시아 애니메이션 창작전의 현장 사진을 수록한다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hant",
     "texts": {
       "description": {
-        "zh-Hans": "巴哈姆特记者走进开拓动漫祭和亚洲动漫创作展，拍下台湾角色扮演者的服装细节、道具与合影，留下展场里的人情味。",
-        "zh-Hant": "巴哈姆特記者走進開拓動漫祭和亞洲動漫創作展，拍下臺灣角色扮演者的服裝細節、道具與合影，留下展場裡的人情味。",
-        "en": "Bahamut’s photographers visit Fancy Frontier and Petit Fancy, capturing costume details, props and group portraits from Taiwan’s cosplay scene.",
-        "ja": "バハムートの記者が開拓動漫祭やPetit Fancyを取材。台湾のコスプレイヤーの衣装の細部や小道具、仲間との集合写真に会場の空気が伝わります。",
-        "ko": "바하무트 기자들이 팬시 프런티어와 쁘띠 팬시를 찾아 대만 코스플레이어의 의상 디테일과 소품, 함께 찍은 사진으로 현장의 정겨움을 전합니다."
+        "zh-Hans": "台湾巴哈姆特电玩资讯站的角色扮演报道栏目，收录开拓动漫祭及亚洲动漫创作展的现场摄影。",
+        "zh-Hant": "臺灣巴哈姆特電玩資訊站的角色扮演報導專欄，收錄開拓動漫祭及亞洲動漫創作展的現場攝影。",
+        "en": "Bahamut’s GNN cosplay coverage features photographs from Taiwanese conventions including Fancy Frontier and Petit Fancy.",
+        "ja": "台湾のゲーム情報サイト「巴哈姆特」の GNN が掲載するコスプレ報道。開拓動漫祭や亞洲動漫創作展の会場写真を収録する。",
+        "ko": "대만 게임 정보 사이트 바하무트 GNN의 코스프레 기사로, 팬시 프런티어와 아시아 애니메이션 창작전의 현장 사진을 수록한다."
       }
     }
   }

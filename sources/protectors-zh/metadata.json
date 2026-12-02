@@ -4,11 +4,11 @@
     "defaultLocale": "zh-Hans",
     "texts": {
       "description": {
-        "zh-Hans": "《那些需要守护的》官方四格小剧场。到具现灵的课堂听一课，再跟着伽利略部长过一天，看看这群伙伴离开防线后的日常。",
-        "zh-Hant": "《那些需要守護的》官方四格小劇場。到具現靈的教室上一課，再跟著伽利略部長過一天，看看這群夥伴離開防線後的日常。",
-        "en": "Official four-panel shorts from 那些需要守护的. Drop in on a class for manifested spirits and spend a day with Minister Galileo to see what the cast gets up to away from the front lines.",
-        "ja": "『那些需要守護的』の公式4コマ。具現霊の授業をのぞいたり、ガリレオ部長の一日に付き合ったり。防衛戦の合間に繰り広げられる日常を描きます。",
-        "ko": "《那些需要守护的》 공식 네 컷 만화입니다. 구현령들의 교실을 들여다보고 갈릴레오 부장의 하루를 따라가며, 전선을 벗어난 동료들의 일상을 만나 보세요."
+        "zh-Hans": "《那些需要守护的》官方四格漫画栏目，刊于游戏的 TapTap 社区，以具现灵等角色的日常为题材。",
+        "zh-Hant": "《那些需要守護的》官方四格漫畫專欄，刊於遊戲的 TapTap 社群，以具現靈等角色的日常為題材。",
+        "en": "The official four-panel comic column for the Chinese game 那些需要守护的 runs in its TapTap community and depicts the characters’ daily lives.",
+        "ja": "中国のゲーム『那些需要守護的』の公式4コマ漫画。TapTapのゲームコミュニティで公開され、具現霊などの登場人物の日常を描く。",
+        "ko": "중국 게임 《那些需要守护的》의 공식 4컷 만화 코너다. 게임의 TapTap 커뮤니티에서 캐릭터들의 일상을 다룬다."
       }
     }
   },
@@ -17,21 +17,21 @@
     "defaultLocale": "zh-Hans",
     "messages": {
       "source.description": {
-        "zh-Hans": "《那些需要守护的》官方四格小剧场。到具现灵的课堂听一课，再跟着伽利略部长过一天，看看这群伙伴离开防线后的日常。",
-        "zh-Hant": "《那些需要守護的》官方四格小劇場。到具現靈的教室上一課，再跟著伽利略部長過一天，看看這群夥伴離開防線後的日常。",
-        "en": "Official four-panel shorts from 那些需要守护的. Drop in on a class for manifested spirits and spend a day with Minister Galileo to see what the cast gets up to away from the front lines.",
-        "ja": "『那些需要守護的』の公式4コマ。具現霊の授業をのぞいたり、ガリレオ部長の一日に付き合ったり。防衛戦の合間に繰り広げられる日常を描きます。",
-        "ko": "《那些需要守护的》 공식 네 컷 만화입니다. 구현령들의 교실을 들여다보고 갈릴레오 부장의 하루를 따라가며, 전선을 벗어난 동료들의 일상을 만나 보세요."
+        "zh-Hans": "《那些需要守护的》官方四格漫画栏目，刊于游戏的 TapTap 社区，以具现灵等角色的日常为题材。",
+        "zh-Hant": "《那些需要守護的》官方四格漫畫專欄，刊於遊戲的 TapTap 社群，以具現靈等角色的日常為題材。",
+        "en": "The official four-panel comic column for the Chinese game 那些需要守护的 runs in its TapTap community and depicts the characters’ daily lives.",
+        "ja": "中国のゲーム『那些需要守護的』の公式4コマ漫画。TapTapのゲームコミュニティで公開され、具現霊などの登場人物の日常を描く。",
+        "ko": "중국 게임 《那些需要守护的》의 공식 4컷 만화 코너다. 게임의 TapTap 커뮤니티에서 캐릭터들의 일상을 다룬다."
       }
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "《那些需要守护的》官方四格小剧场。到具现灵的课堂听一课，再跟着伽利略部长过一天，看看这群伙伴离开防线后的日常。",
-    "zh-Hant": "《那些需要守護的》官方四格小劇場。到具現靈的教室上一課，再跟著伽利略部長過一天，看看這群夥伴離開防線後的日常。",
-    "en": "Official four-panel shorts from 那些需要守护的. Drop in on a class for manifested spirits and spend a day with Minister Galileo to see what the cast gets up to away from the front lines.",
-    "ja": "『那些需要守護的』の公式4コマ。具現霊の授業をのぞいたり、ガリレオ部長の一日に付き合ったり。防衛戦の合間に繰り広げられる日常を描きます。",
-    "ko": "《那些需要守护的》 공식 네 컷 만화입니다. 구현령들의 교실을 들여다보고 갈릴레오 부장의 하루를 따라가며, 전선을 벗어난 동료들의 일상을 만나 보세요."
+    "zh-Hans": "《那些需要守护的》官方四格漫画栏目，刊于游戏的 TapTap 社区，以具现灵等角色的日常为题材。",
+    "zh-Hant": "《那些需要守護的》官方四格漫畫專欄，刊於遊戲的 TapTap 社群，以具現靈等角色的日常為題材。",
+    "en": "The official four-panel comic column for the Chinese game 那些需要守护的 runs in its TapTap community and depicts the characters’ daily lives.",
+    "ja": "中国のゲーム『那些需要守護的』の公式4コマ漫画。TapTapのゲームコミュニティで公開され、具現霊などの登場人物の日常を描く。",
+    "ko": "중국 게임 《那些需要守护的》의 공식 4컷 만화 코너다. 게임의 TapTap 커뮤니티에서 캐릭터들의 일상을 다룬다."
   },
-  "version": "0.1.2",
+  "version": "0.1.3",
   "homepage": "https://www.taptap.cn/app/167261/topic?group_label_id=476119&type=group_label"
 }

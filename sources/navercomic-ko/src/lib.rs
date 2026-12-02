@@ -35,7 +35,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "ko",
     author: "Koma",
-    description: "韩国正版条漫的连载阵地，每周七天都有各自的追更日程，也能看到新人从挑战漫画起步、一路走向正式连载的作品。",
+    description: "韩国网络漫画平台 NAVER Webtoon 的韩语站，刊载签约连载与挑战漫画栏目的投稿作品。",
     content_rating: "safe",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

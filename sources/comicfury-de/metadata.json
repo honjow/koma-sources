@@ -1,11 +1,11 @@
 {
-  "version": "0.1.1",
+  "version": "0.1.2",
   "localizedDescriptions": {
-    "zh-Hans": "独立作者在这里经营德语网漫小站，既有怪物伙伴踏上旅途的同人连载，也有公路冒险等独立漫画的德语译本。",
-    "zh-Hant": "獨立作者在這裡經營德語網漫小站，既有怪物夥伴踏上旅途的同人連載，也有公路冒險等獨立漫畫的德語譯本。",
-    "en": "Independent creators run their own German-language comic sites, with fan serials about monster companions and German editions of indie road adventures.",
-    "ja": "作家が運営するドイツ語のウェブ漫画が集まります。モンスターの仲間たちが旅するファン漫画や、ロードアドベンチャーのドイツ語版が読めます。",
-    "ko": "독립 창작자들이 운영하는 독일어 웹코믹 공간입니다. 몬스터 친구들이 여행을 떠나는 팬 연재와 길 위의 모험을 그린 인디 만화의 독일어판을 만날 수 있습니다."
+    "zh-Hans": "独立网络漫画托管社区 Comic Fury 的德语分区，收录创作者在自建站点发布的德语网络漫画。",
+    "zh-Hant": "獨立網路漫畫代管社群 Comic Fury 的德語分區，收錄創作者在自建站點發表的德語網路漫畫。",
+    "en": "The German section of Comic Fury, an independent webcomic hosting community, lists comics published in German on sites run by their creators.",
+    "ja": "独立系ウェブ漫画のホスティングコミュニティComic Furyのドイツ語部門。作者が個別のサイトで公開するドイツ語のウェブ漫画を収録する。",
+    "ko": "독립 웹 만화 호스팅 커뮤니티 코믹 퓨리의 독일어 분류로, 창작자가 각자의 사이트에 공개한 독일어 웹 만화를 수록한다."
   },
   "icon": "icon.png",
   "localizedNames": {
@@ -21,11 +21,11 @@
     "defaultLocale": "en",
     "messages": {
       "source.description": {
-        "zh-Hans": "独立作者在这里经营德语网漫小站，既有怪物伙伴踏上旅途的同人连载，也有公路冒险等独立漫画的德语译本。",
-        "zh-Hant": "獨立作者在這裡經營德語網漫小站，既有怪物夥伴踏上旅途的同人連載，也有公路冒險等獨立漫畫的德語譯本。",
-        "en": "Independent creators run their own German-language comic sites, with fan serials about monster companions and German editions of indie road adventures.",
-        "ja": "作家が運営するドイツ語のウェブ漫画が集まります。モンスターの仲間たちが旅するファン漫画や、ロードアドベンチャーのドイツ語版が読めます。",
-        "ko": "독립 창작자들이 운영하는 독일어 웹코믹 공간입니다. 몬스터 친구들이 여행을 떠나는 팬 연재와 길 위의 모험을 그린 인디 만화의 독일어판을 만날 수 있습니다."
+        "zh-Hans": "独立网络漫画托管社区 Comic Fury 的德语分区，收录创作者在自建站点发布的德语网络漫画。",
+        "zh-Hant": "獨立網路漫畫代管社群 Comic Fury 的德語分區，收錄創作者在自建站點發表的德語網路漫畫。",
+        "en": "The German section of Comic Fury, an independent webcomic hosting community, lists comics published in German on sites run by their creators.",
+        "ja": "独立系ウェブ漫画のホスティングコミュニティComic Furyのドイツ語部門。作者が個別のサイトで公開するドイツ語のウェブ漫画を収録する。",
+        "ko": "독립 웹 만화 호스팅 커뮤니티 코믹 퓨리의 독일어 분류로, 창작자가 각자의 사이트에 공개한 독일어 웹 만화를 수록한다."
       },
       "listing.popular": {
         "zh-Hans": "热门",
@@ -366,11 +366,11 @@
         "ko": "Comic Fury (독일어)"
       },
       "description": {
-        "zh-Hans": "独立作者在这里经营德语网漫小站，既有怪物伙伴踏上旅途的同人连载，也有公路冒险等独立漫画的德语译本。",
-        "zh-Hant": "獨立作者在這裡經營德語網漫小站，既有怪物夥伴踏上旅途的同人連載，也有公路冒險等獨立漫畫的德語譯本。",
-        "en": "Independent creators run their own German-language comic sites, with fan serials about monster companions and German editions of indie road adventures.",
-        "ja": "作家が運営するドイツ語のウェブ漫画が集まります。モンスターの仲間たちが旅するファン漫画や、ロードアドベンチャーのドイツ語版が読めます。",
-        "ko": "독립 창작자들이 운영하는 독일어 웹코믹 공간입니다. 몬스터 친구들이 여행을 떠나는 팬 연재와 길 위의 모험을 그린 인디 만화의 독일어판을 만날 수 있습니다."
+        "zh-Hans": "独立网络漫画托管社区 Comic Fury 的德语分区，收录创作者在自建站点发布的德语网络漫画。",
+        "zh-Hant": "獨立網路漫畫代管社群 Comic Fury 的德語分區，收錄創作者在自建站點發表的德語網路漫畫。",
+        "en": "The German section of Comic Fury, an independent webcomic hosting community, lists comics published in German on sites run by their creators.",
+        "ja": "独立系ウェブ漫画のホスティングコミュニティComic Furyのドイツ語部門。作者が個別のサイトで公開するドイツ語のウェブ漫画を収録する。",
+        "ko": "독립 웹 만화 호스팅 커뮤니티 코믹 퓨리의 독일어 분류로, 창작자가 각자의 사이트에 공개한 독일어 웹 만화를 수록한다."
       }
     }
   }

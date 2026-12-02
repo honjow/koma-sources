@@ -5,7 +5,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     language: "es",
     version: env!("CARGO_PKG_VERSION"),
     api_version: "0.2",
-    description: "Spanish-language indie webcomics range from sprawling adventures in invented kingdoms to island stories, alongside Spanish editions of other webcomics. Each comic has its own site.",
+    description: "The Spanish section of Comic Fury, an independent webcomic hosting community, lists comics published in Spanish on sites run by their creators.",
     author: "Koma source contributors",
     content_rating: "unknown",
 };

@@ -1,5 +1,5 @@
 {
-  "version": "0.1.1",
+  "version": "0.1.2",
   "localizedNames": {
     "zh-Hans": "WEBTOON（西班牙语）",
     "zh-Hant": "WEBTOON（西班牙語）",
@@ -20,11 +20,11 @@
     "defaultLocale": "en",
     "messages": {
       "source.description": {
-        "zh-Hans": "西语 WEBTOON 把韩国条漫译成西班牙语，也给西语创作者留了自己的舞台。从奇幻大战到拉美作者笔下的日常，两种故事都能追。",
-        "zh-Hant": "西語 WEBTOON 把韓國條漫譯成西班牙語，也給西語創作者留了自己的舞台。從奇幻大戰到拉美作者筆下的日常，兩種故事都能追。",
-        "en": "WEBTOON’s Spanish edition pairs translated Korean webtoons with stories by Spanish-speaking creators. Follow epic fantasy or discover everyday life through the eyes of Latin American artists.",
-        "ja": "韓国のウェブトゥーンをスペイン語で読めるほか、スペイン語圏の作家の作品も掲載。壮大なファンタジーから中南米の作家が描く日常まで楽しめます。",
-        "ko": "한국 웹툰의 스페인어 번역과 스페인어권 작가들의 작품을 함께 만날 수 있습니다. 웅장한 판타지부터 라틴아메리카 작가가 그린 일상까지 이어집니다."
+        "zh-Hans": "WEBTOON 的西班牙语网络漫画分区，刊载平台签约连载和翻译作品，并收录 CANVAS 的作者投稿。",
+        "zh-Hant": "WEBTOON 的西班牙語網路漫畫分區，刊載平台簽約連載和翻譯作品，並收錄 CANVAS 的創作者投稿。",
+        "en": "WEBTOON's Spanish edition carries contracted and translated webcomic series, alongside creator-published works on CANVAS.",
+        "ja": "WEBTOONのスペイン語版。契約作家の連載や翻訳作品に加え、CANVASで作家が自主公開する作品を掲載する。",
+        "ko": "WEBTOON의 스페인어판으로, 계약 연재작과 번역 웹툰을 싣고 CANVAS에 창작자가 직접 공개한 작품도 수록한다."
       },
       "error.locked": {
         "zh-Hans": "该章节当前未公开。",
@@ -525,11 +525,11 @@
         "ko": "WEBTOON (스페인어)"
       },
       "description": {
-        "zh-Hans": "WEBTOON 西班牙语分区，收录《Lector omnisciente》等韩漫译作及 CANVAS 创作者投稿。阅读限原站匿名开放的章节。",
-        "zh-Hant": "WEBTOON 西班牙語分區，收錄《Lector omnisciente》等韓漫譯作及 CANVAS 創作者投稿。閱讀限原站免登入開放的章節。",
-        "en": "WEBTOON’s Spanish catalogue combines translated Korean series such as Lector omnisciente with creator-published CANVAS comics. Reading is limited to chapters available without signing in.",
-        "ja": "『Lector omnisciente』など韓国作品の翻訳版と、作家が投稿する CANVAS 作品を掲載する WEBTOON のスペイン語版。ログイン不要の話を読めます。",
-        "ko": "《Lector omnisciente》 등 한국 만화 번역작과 창작자가 올린 CANVAS 작품을 제공하는 WEBTOON 스페인어 분류입니다. 로그인 없이 공개된 회차만 읽을 수 있습니다."
+        "zh-Hans": "WEBTOON 的西班牙语网络漫画分区，刊载平台签约连载和翻译作品，并收录 CANVAS 的作者投稿。",
+        "zh-Hant": "WEBTOON 的西班牙語網路漫畫分區，刊載平台簽約連載和翻譯作品，並收錄 CANVAS 的創作者投稿。",
+        "en": "WEBTOON's Spanish edition carries contracted and translated webcomic series, alongside creator-published works on CANVAS.",
+        "ja": "WEBTOONのスペイン語版。契約作家の連載や翻訳作品に加え、CANVASで作家が自主公開する作品を掲載する。",
+        "ko": "WEBTOON의 스페인어판으로, 계약 연재작과 번역 웹툰을 싣고 CANVAS에 창작자가 직접 공개한 작품도 수록한다."
       },
       "author": {
         "zh-Hans": "Koma 书源贡献者",
@@ -539,5 +539,12 @@
         "ko": "Koma 소스 기여자"
       }
     }
+  },
+  "localizedDescriptions": {
+    "zh-Hans": "WEBTOON 的西班牙语网络漫画分区，刊载平台签约连载和翻译作品，并收录 CANVAS 的作者投稿。",
+    "zh-Hant": "WEBTOON 的西班牙語網路漫畫分區，刊載平台簽約連載和翻譯作品，並收錄 CANVAS 的創作者投稿。",
+    "en": "WEBTOON's Spanish edition carries contracted and translated webcomic series, alongside creator-published works on CANVAS.",
+    "ja": "WEBTOONのスペイン語版。契約作家の連載や翻訳作品に加え、CANVASで作家が自主公開する作品を掲載する。",
+    "ko": "WEBTOON의 스페인어판으로, 계약 연재작과 번역 웹툰을 싣고 CANVAS에 창작자가 직접 공개한 작품도 수록한다."
   }
 }

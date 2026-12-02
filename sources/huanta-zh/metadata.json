@@ -4,11 +4,11 @@
     "defaultLocale": "zh-Hans",
     "texts": {
       "description": {
-        "zh-Hans": "奈美西斯的小插曲、踢足球和玩滑板闹出的笑话，都画在《幻塔》官网的短篇漫画里。想看看艾达星轻松的一面，随手点开一篇就是一个完整的小故事。",
-        "zh-Hant": "奈美西斯的小插曲、踢足球和玩滑板鬧出的笑話，都畫在《幻塔》官網的短篇漫畫裡。想看看艾達星輕鬆的一面，隨手點開一篇就是一個完整的小故事。",
-        "en": "The official Tower of Fantasy shorts show a playful side of planet Aida, from Nemesis to friends getting into scrapes with soccer balls and skateboards. Each comic tells a story of its own.",
-        "ja": "ネメシスの小話からサッカーやスケボーの珍騒動まで。『幻塔』公式の読み切り漫画で、惑星アイダの気軽な日常を一話ずつ楽しめます。",
-        "ko": "네메시스의 소소한 이야기부터 축구와 스케이트보드 소동까지, 《타워 오브 판타지》 공식 단편 만화로 아이다의 유쾌한 일상을 한 편씩 만나 보세요."
+        "zh-Hans": "《幻塔》官网漫画栏目由完美世界游戏发布，刊载以艾达星为背景、以游戏人物日常为主题的中文短篇。",
+        "zh-Hant": "《幻塔》官網漫畫欄目由完美世界遊戲發布，刊載以艾達星為背景、以遊戲人物日常為主題的中文短篇。",
+        "en": "The official Tower of Fantasy comics section, published by Perfect World Games, features Chinese-language shorts about the characters’ daily lives on the planet Aida.",
+        "ja": "パーフェクトワールドゲームズの『Tower of Fantasy（幻塔）』公式漫画欄は、惑星アイダでの登場人物の日常を描く中国語の短編を掲載する。",
+        "ko": "퍼펙트월드 게임즈의 《타워 오브 판타지》 공식 만화 코너는 아이다 행성을 배경으로 게임 속 인물들의 일상을 그린 중국어 단편을 게재한다."
       }
     }
   },
@@ -17,21 +17,21 @@
     "defaultLocale": "zh-Hans",
     "messages": {
       "source.description": {
-        "zh-Hans": "奈美西斯的小插曲、踢足球和玩滑板闹出的笑话，都画在《幻塔》官网的短篇漫画里。想看看艾达星轻松的一面，随手点开一篇就是一个完整的小故事。",
-        "zh-Hant": "奈美西斯的小插曲、踢足球和玩滑板鬧出的笑話，都畫在《幻塔》官網的短篇漫畫裡。想看看艾達星輕鬆的一面，隨手點開一篇就是一個完整的小故事。",
-        "en": "The official Tower of Fantasy shorts show a playful side of planet Aida, from Nemesis to friends getting into scrapes with soccer balls and skateboards. Each comic tells a story of its own.",
-        "ja": "ネメシスの小話からサッカーやスケボーの珍騒動まで。『幻塔』公式の読み切り漫画で、惑星アイダの気軽な日常を一話ずつ楽しめます。",
-        "ko": "네메시스의 소소한 이야기부터 축구와 스케이트보드 소동까지, 《타워 오브 판타지》 공식 단편 만화로 아이다의 유쾌한 일상을 한 편씩 만나 보세요."
+        "zh-Hans": "《幻塔》官网漫画栏目由完美世界游戏发布，刊载以艾达星为背景、以游戏人物日常为主题的中文短篇。",
+        "zh-Hant": "《幻塔》官網漫畫欄目由完美世界遊戲發布，刊載以艾達星為背景、以遊戲人物日常為主題的中文短篇。",
+        "en": "The official Tower of Fantasy comics section, published by Perfect World Games, features Chinese-language shorts about the characters’ daily lives on the planet Aida.",
+        "ja": "パーフェクトワールドゲームズの『Tower of Fantasy（幻塔）』公式漫画欄は、惑星アイダでの登場人物の日常を描く中国語の短編を掲載する。",
+        "ko": "퍼펙트월드 게임즈의 《타워 오브 판타지》 공식 만화 코너는 아이다 행성을 배경으로 게임 속 인물들의 일상을 그린 중국어 단편을 게재한다."
       }
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "奈美西斯的小插曲、踢足球和玩滑板闹出的笑话，都画在《幻塔》官网的短篇漫画里。想看看艾达星轻松的一面，随手点开一篇就是一个完整的小故事。",
-    "zh-Hant": "奈美西斯的小插曲、踢足球和玩滑板鬧出的笑話，都畫在《幻塔》官網的短篇漫畫裡。想看看艾達星輕鬆的一面，隨手點開一篇就是一個完整的小故事。",
-    "en": "The official Tower of Fantasy shorts show a playful side of planet Aida, from Nemesis to friends getting into scrapes with soccer balls and skateboards. Each comic tells a story of its own.",
-    "ja": "ネメシスの小話からサッカーやスケボーの珍騒動まで。『幻塔』公式の読み切り漫画で、惑星アイダの気軽な日常を一話ずつ楽しめます。",
-    "ko": "네메시스의 소소한 이야기부터 축구와 스케이트보드 소동까지, 《타워 오브 판타지》 공식 단편 만화로 아이다의 유쾌한 일상을 한 편씩 만나 보세요."
+    "zh-Hans": "《幻塔》官网漫画栏目由完美世界游戏发布，刊载以艾达星为背景、以游戏人物日常为主题的中文短篇。",
+    "zh-Hant": "《幻塔》官網漫畫欄目由完美世界遊戲發布，刊載以艾達星為背景、以遊戲人物日常為主題的中文短篇。",
+    "en": "The official Tower of Fantasy comics section, published by Perfect World Games, features Chinese-language shorts about the characters’ daily lives on the planet Aida.",
+    "ja": "パーフェクトワールドゲームズの『Tower of Fantasy（幻塔）』公式漫画欄は、惑星アイダでの登場人物の日常を描く中国語の短編を掲載する。",
+    "ko": "퍼펙트월드 게임즈의 《타워 오브 판타지》 공식 만화 코너는 아이다 행성을 배경으로 게임 속 인물들의 일상을 그린 중국어 단편을 게재한다."
   },
-  "version": "0.1.3",
+  "version": "0.1.4",
   "homepage": "https://ht.wanmei.com/videostation/cartoon/index.html"
 }

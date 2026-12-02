@@ -4,27 +4,27 @@
     "defaultLocale": "en",
     "texts": {
       "description": {
-        "zh-Hans": "摄影师穿梭于北美动漫展，将会场里偶遇的角色与精心安排的主题拍摄并置，美少女战士的群像也是镜头下的一幕。",
-        "zh-Hant": "攝影師穿梭於北美動漫展，將會場裡偶遇的角色與精心安排的主題拍攝並置，美少女戰士的群像也是鏡頭下的一幕。",
-        "en": "SpookyElectric pairs chance encounters at North American anime conventions with planned cosplay shoots, including Sailor Moon group portraits.",
-        "ja": "SpookyElectricが北米のアニメイベントで出会ったコスプレイヤーと、セーラームーンの集合写真などテーマ撮影の両方を届ける。",
-        "ko": "스푸키일렉트릭은 북미 애니메이션 행사에서 우연히 만난 코스플레이어부터 세일러 문 단체 사진처럼 공들여 기획한 촬영까지 담는다."
+        "zh-Hans": "SpookyElectric 的北美角色扮演摄影作品集，收录动漫展现场肖像及另行策划的主题摄影组照。",
+        "zh-Hant": "SpookyElectric 的北美角色扮演攝影作品集，收錄動漫展現場肖像及另行策劃的主題攝影組照。",
+        "en": "SpookyElectric’s North American cosplay portfolio includes portraits taken at anime conventions and separate themed photo shoots.",
+        "ja": "SpookyElectricによる北米のコスプレ写真作品集。アニメコンベンションの会場で撮影したポートレートと、テーマ別の撮影企画を収録する。",
+        "ko": "SpookyElectric의 북미 코스프레 사진 포트폴리오로, 애니메이션 컨벤션 현장 인물 사진과 별도로 기획한 주제별 사진 시리즈를 수록한다."
       }
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "摄影师穿梭于北美动漫展，将会场里偶遇的角色与精心安排的主题拍摄并置，美少女战士的群像也是镜头下的一幕。",
-    "zh-Hant": "攝影師穿梭於北美動漫展，將會場裡偶遇的角色與精心安排的主題拍攝並置，美少女戰士的群像也是鏡頭下的一幕。",
-    "en": "SpookyElectric pairs chance encounters at North American anime conventions with planned cosplay shoots, including Sailor Moon group portraits.",
-    "ja": "SpookyElectricが北米のアニメイベントで出会ったコスプレイヤーと、セーラームーンの集合写真などテーマ撮影の両方を届ける。",
-    "ko": "스푸키일렉트릭은 북미 애니메이션 행사에서 우연히 만난 코스플레이어부터 세일러 문 단체 사진처럼 공들여 기획한 촬영까지 담는다."
+    "zh-Hans": "SpookyElectric 的北美角色扮演摄影作品集，收录动漫展现场肖像及另行策划的主题摄影组照。",
+    "zh-Hant": "SpookyElectric 的北美角色扮演攝影作品集，收錄動漫展現場肖像及另行策劃的主題攝影組照。",
+    "en": "SpookyElectric’s North American cosplay portfolio includes portraits taken at anime conventions and separate themed photo shoots.",
+    "ja": "SpookyElectricによる北米のコスプレ写真作品集。アニメコンベンションの会場で撮影したポートレートと、テーマ別の撮影企画を収録する。",
+    "ko": "SpookyElectric의 북미 코스프레 사진 포트폴리오로, 애니메이션 컨벤션 현장 인물 사진과 별도로 기획한 주제별 사진 시리즈를 수록한다."
   },
   "id": "com.spookyelectric.en.koma",
   "name": "SpookyElectric",
   "homepage": "https://epii.info/anime/",
   "language": "en",
   "author": "Koma source contributors",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "nsfw": false,
   "contentRating": "suggestive",
   "minAppVersion": "1.5.5",
@@ -234,11 +234,11 @@
         "ko": "SpookyElectric"
       },
       "source.description": {
-        "zh-Hans": "摄影师穿梭于北美动漫展，将会场里偶遇的角色与精心安排的主题拍摄并置，美少女战士的群像也是镜头下的一幕。",
-        "zh-Hant": "攝影師穿梭於北美動漫展，將會場裡偶遇的角色與精心安排的主題拍攝並置，美少女戰士的群像也是鏡頭下的一幕。",
-        "en": "SpookyElectric pairs chance encounters at North American anime conventions with planned cosplay shoots, including Sailor Moon group portraits.",
-        "ja": "SpookyElectricが北米のアニメイベントで出会ったコスプレイヤーと、セーラームーンの集合写真などテーマ撮影の両方を届ける。",
-        "ko": "스푸키일렉트릭은 북미 애니메이션 행사에서 우연히 만난 코스플레이어부터 세일러 문 단체 사진처럼 공들여 기획한 촬영까지 담는다."
+        "zh-Hans": "SpookyElectric 的北美角色扮演摄影作品集，收录动漫展现场肖像及另行策划的主题摄影组照。",
+        "zh-Hant": "SpookyElectric 的北美角色扮演攝影作品集，收錄動漫展現場肖像及另行策劃的主題攝影組照。",
+        "en": "SpookyElectric’s North American cosplay portfolio includes portraits taken at anime conventions and separate themed photo shoots.",
+        "ja": "SpookyElectricによる北米のコスプレ写真作品集。アニメコンベンションの会場で撮影したポートレートと、テーマ別の撮影企画を収録する。",
+        "ko": "SpookyElectric의 북미 코스프레 사진 포트폴리오로, 애니메이션 컨벤션 현장 인물 사진과 별도로 기획한 주제별 사진 시리즈를 수록한다."
       }
     }
   },

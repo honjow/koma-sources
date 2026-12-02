@@ -30,7 +30,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "鹰角网络的《明日方舟》官方漫画站。既能从莱茵生命的故事深入泰拉，也能在《123罗德岛！？》里看到干员们的另一面。",
+    description: "泰拉记事社是鹰角网络旗下中文漫画平台，刊载《明日方舟》世界观衍生的官方连载与短篇漫画。",
     content_rating: "safe",
 };
 

@@ -4,11 +4,11 @@
     "defaultLocale": "zh-Hans",
     "texts": {
       "description": {
-        "zh-Hans": "汇集日漫、韩漫与华语长短篇，无论追更连载还是找完结好作都很顺手，也收录成人漫画和写真。",
-        "zh-Hant": "匯集日漫、韓漫與華語長短篇，無論追更連載還是找完結佳作都很順手，也收錄成人漫畫和寫真。",
-        "en": "Find Japanese, Korean and Chinese-language comics, from short reads to long series. Follow an ongoing story or pick a finished favorite. Includes adult comics and photo sets.",
-        "ja": "日・韓・中国語圏の漫画が、短編から長編までそろいます。連載を追うにも完結作を探すにもぴったりです。成人向け漫画や写真集もあります。",
-        "ko": "일본·한국·중화권의 장단편 만화를 모았습니다. 연재작을 따라가거나 완결작을 골라 읽기 좋습니다. 성인 만화와 화보도 있습니다."
+        "zh-Hans": "喜漫漫画是中文漫画网站，收录华语漫画及日韩漫画译本，并设成人漫画和写真栏目。",
+        "zh-Hant": "喜漫漫畫是中文漫畫網站，收錄華語漫畫及日韓漫畫譯本，並設有成人漫畫和寫真專區。",
+        "en": "FavComic is a Chinese-language comics site with Chinese comics, translations of Japanese and Korean works, and sections for adult comics and photography.",
+        "ja": "喜漫漫畫は中国語の漫画サイトで、中国語圏の漫画と日本・韓国漫画の翻訳を収録し、成人向け漫画や写真の部門も設ける。",
+        "ko": "시만 만화는 중화권 만화와 일본·한국 만화의 번역본을 수록하는 중국어 사이트로, 성인 만화와 화보도 다룬다."
       }
     }
   },
@@ -17,22 +17,22 @@
     "defaultLocale": "zh-Hans",
     "messages": {
       "source.description": {
-        "zh-Hans": "汇集日漫、韩漫与华语长短篇，无论追更连载还是找完结好作都很顺手，也收录成人漫画和写真。",
-        "zh-Hant": "匯集日漫、韓漫與華語長短篇，無論追更連載還是找完結佳作都很順手，也收錄成人漫畫和寫真。",
-        "en": "Find Japanese, Korean and Chinese-language comics, from short reads to long series. Follow an ongoing story or pick a finished favorite. Includes adult comics and photo sets.",
-        "ja": "日・韓・中国語圏の漫画が、短編から長編までそろいます。連載を追うにも完結作を探すにもぴったりです。成人向け漫画や写真集もあります。",
-        "ko": "일본·한국·중화권의 장단편 만화를 모았습니다. 연재작을 따라가거나 완결작을 골라 읽기 좋습니다. 성인 만화와 화보도 있습니다."
+        "zh-Hans": "喜漫漫画是中文漫画网站，收录华语漫画及日韩漫画译本，并设成人漫画和写真栏目。",
+        "zh-Hant": "喜漫漫畫是中文漫畫網站，收錄華語漫畫及日韓漫畫譯本，並設有成人漫畫和寫真專區。",
+        "en": "FavComic is a Chinese-language comics site with Chinese comics, translations of Japanese and Korean works, and sections for adult comics and photography.",
+        "ja": "喜漫漫畫は中国語の漫画サイトで、中国語圏の漫画と日本・韓国漫画の翻訳を収録し、成人向け漫画や写真の部門も設ける。",
+        "ko": "시만 만화는 중화권 만화와 일본·한국 만화의 번역본을 수록하는 중국어 사이트로, 성인 만화와 화보도 다룬다."
       }
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "汇集日漫、韩漫与华语长短篇，无论追更连载还是找完结好作都很顺手，也收录成人漫画和写真。",
-    "zh-Hant": "匯集日漫、韓漫與華語長短篇，無論追更連載還是找完結佳作都很順手，也收錄成人漫畫和寫真。",
-    "en": "Find Japanese, Korean and Chinese-language comics, from short reads to long series. Follow an ongoing story or pick a finished favorite. Includes adult comics and photo sets.",
-    "ja": "日・韓・中国語圏の漫画が、短編から長編までそろいます。連載を追うにも完結作を探すにもぴったりです。成人向け漫画や写真集もあります。",
-    "ko": "일본·한국·중화권의 장단편 만화를 모았습니다. 연재작을 따라가거나 완결작을 골라 읽기 좋습니다. 성인 만화와 화보도 있습니다."
+    "zh-Hans": "喜漫漫画是中文漫画网站，收录华语漫画及日韩漫画译本，并设成人漫画和写真栏目。",
+    "zh-Hant": "喜漫漫畫是中文漫畫網站，收錄華語漫畫及日韓漫畫譯本，並設有成人漫畫和寫真專區。",
+    "en": "FavComic is a Chinese-language comics site with Chinese comics, translations of Japanese and Korean works, and sections for adult comics and photography.",
+    "ja": "喜漫漫畫は中国語の漫画サイトで、中国語圏の漫画と日本・韓国漫画の翻訳を収録し、成人向け漫画や写真の部門も設ける。",
+    "ko": "시만 만화는 중화권 만화와 일본·한국 만화의 번역본을 수록하는 중국어 사이트로, 성인 만화와 화보도 다룬다."
   },
-  "version": "0.1.1",
+  "version": "0.1.2",
   "homepage": "https://www.favcomic.com",
   "chapterOrder": "newest_first",
   "requiredImageDecodes": [

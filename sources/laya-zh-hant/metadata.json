@@ -5,32 +5,32 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "精神科医生雷亚和漫画家两元把台湾医院里的看诊、值班和病人提问画成四格。金漫奖作品《医院也疯狂》用一个笑点讲明白一件健康小事。",
-        "zh-Hant": "精神科醫師雷亞和漫畫家兩元把台灣醫院裡的看診、值班和病人提問畫成四格。金漫獎作品《醫院也瘋狂》用一個笑點講明白一件健康小事。",
-        "en": "Psychiatrist Laya and cartoonist Liang Yuan turn consultations, shifts and patients’ questions into four-panel comics. The Golden Comic Award–winning series finds a punchline in Taiwanese hospital life and makes everyday health questions easier to understand.",
-        "ja": "精神科医の雷亞と漫画家の兩元が、台湾の病院での診察や当直、患者の疑問を四コマに。金漫奨受賞作『醫院也瘋狂』は、笑いを通じて身近な健康の話を伝えます。",
-        "ko": "정신건강의학과 의사 레이야와 만화가 량위안이 대만 병원의 진료와 당직, 환자의 질문을 네 컷으로 그립니다. 대만 금만상 수상작 《醫院也瘋狂》은 웃음과 함께 생활 속 건강 이야기를 전합니다."
+        "zh-Hans": "台湾精神科医生雷亚与漫画家两元合作的《医院也疯狂》漫画官网，刊载以医疗与医院日常为主题的四格漫画。",
+        "zh-Hant": "臺灣精神科醫師雷亞與漫畫家兩元合作的《醫院也瘋狂》漫畫官網，刊載以醫療與醫院日常為主題的四格漫畫。",
+        "en": "The official site of a Taiwanese four-panel comic by psychiatrist Laya and cartoonist Liang Yuan, covering health care and everyday hospital life.",
+        "ja": "台湾の精神科医・雷亞と漫画家・兩元による『醫院也瘋狂』の公式サイト。医療や病院の日常を題材にした4コマ漫画を掲載する。",
+        "ko": "대만의 정신과 의사 레이야와 만화가 량위안이 함께 만든 《醫院也瘋狂》의 공식 사이트로, 의료와 병원 일상을 소재로 한 네 컷 만화를 연재한다."
       }
     }
   },
-  "version": "0.1.5",
+  "version": "0.1.6",
   "localizedDescriptions": {
-    "zh-Hans": "精神科医生雷亚和漫画家两元把台湾医院里的看诊、值班和病人提问画成四格。金漫奖作品《医院也疯狂》用一个笑点讲明白一件健康小事。",
-    "zh-Hant": "精神科醫師雷亞和漫畫家兩元把台灣醫院裡的看診、值班和病人提問畫成四格。金漫獎作品《醫院也瘋狂》用一個笑點講明白一件健康小事。",
-    "en": "Psychiatrist Laya and cartoonist Liang Yuan turn consultations, shifts and patients’ questions into four-panel comics. The Golden Comic Award–winning series finds a punchline in Taiwanese hospital life and makes everyday health questions easier to understand.",
-    "ja": "精神科医の雷亞と漫画家の兩元が、台湾の病院での診察や当直、患者の疑問を四コマに。金漫奨受賞作『醫院也瘋狂』は、笑いを通じて身近な健康の話を伝えます。",
-    "ko": "정신건강의학과 의사 레이야와 만화가 량위안이 대만 병원의 진료와 당직, 환자의 질문을 네 컷으로 그립니다. 대만 금만상 수상작 《醫院也瘋狂》은 웃음과 함께 생활 속 건강 이야기를 전합니다."
+    "zh-Hans": "台湾精神科医生雷亚与漫画家两元合作的《医院也疯狂》漫画官网，刊载以医疗与医院日常为主题的四格漫画。",
+    "zh-Hant": "臺灣精神科醫師雷亞與漫畫家兩元合作的《醫院也瘋狂》漫畫官網，刊載以醫療與醫院日常為主題的四格漫畫。",
+    "en": "The official site of a Taiwanese four-panel comic by psychiatrist Laya and cartoonist Liang Yuan, covering health care and everyday hospital life.",
+    "ja": "台湾の精神科医・雷亞と漫画家・兩元による『醫院也瘋狂』の公式サイト。医療や病院の日常を題材にした4コマ漫画を掲載する。",
+    "ko": "대만의 정신과 의사 레이야와 만화가 량위안이 함께 만든 《醫院也瘋狂》의 공식 사이트로, 의료와 병원 일상을 소재로 한 네 컷 만화를 연재한다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hant",
     "texts": {
       "description": {
-        "zh-Hans": "精神科医生雷亚和漫画家两元把台湾医院里的看诊、值班和病人提问画成四格。金漫奖作品《医院也疯狂》用一个笑点讲明白一件健康小事。",
-        "zh-Hant": "精神科醫師雷亞和漫畫家兩元把台灣醫院裡的看診、值班和病人提問畫成四格。金漫獎作品《醫院也瘋狂》用一個笑點講明白一件健康小事。",
-        "en": "Psychiatrist Laya and cartoonist Liang Yuan turn consultations, shifts and patients’ questions into four-panel comics. The Golden Comic Award–winning series finds a punchline in Taiwanese hospital life and makes everyday health questions easier to understand.",
-        "ja": "精神科医の雷亞と漫画家の兩元が、台湾の病院での診察や当直、患者の疑問を四コマに。金漫奨受賞作『醫院也瘋狂』は、笑いを通じて身近な健康の話を伝えます。",
-        "ko": "정신건강의학과 의사 레이야와 만화가 량위안이 대만 병원의 진료와 당직, 환자의 질문을 네 컷으로 그립니다. 대만 금만상 수상작 《醫院也瘋狂》은 웃음과 함께 생활 속 건강 이야기를 전합니다."
+        "zh-Hans": "台湾精神科医生雷亚与漫画家两元合作的《医院也疯狂》漫画官网，刊载以医疗与医院日常为主题的四格漫画。",
+        "zh-Hant": "臺灣精神科醫師雷亞與漫畫家兩元合作的《醫院也瘋狂》漫畫官網，刊載以醫療與醫院日常為主題的四格漫畫。",
+        "en": "The official site of a Taiwanese four-panel comic by psychiatrist Laya and cartoonist Liang Yuan, covering health care and everyday hospital life.",
+        "ja": "台湾の精神科医・雷亞と漫画家・兩元による『醫院也瘋狂』の公式サイト。医療や病院の日常を題材にした4コマ漫画を掲載する。",
+        "ko": "대만의 정신과 의사 레이야와 만화가 량위안이 함께 만든 《醫院也瘋狂》의 공식 사이트로, 의료와 병원 일상을 소재로 한 네 컷 만화를 연재한다."
       }
     }
   }

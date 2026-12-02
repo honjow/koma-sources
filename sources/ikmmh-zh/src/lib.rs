@@ -18,7 +18,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     language: "zh",
     author: "Koma",
     description:
-        "爱看漫把国漫玄幻长篇与韩式奇幻条漫放在同一书库，主打主角逆袭成长题材，换画风追更很方便。",
+        "爱看漫是中文网络漫画网站，收录中国大陆的玄幻连载和韩国奇幻条漫译本，常见主角成长题材。",
     content_rating: "nsfw",
 };
 #[allow(dead_code)]

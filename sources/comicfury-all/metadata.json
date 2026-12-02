@@ -1,5 +1,5 @@
 {
-  "version": "0.1.1",
+  "version": "0.1.2",
   "icon": "icon.png",
   "localizedNames": {
     "zh-Hans": "Comic Fury（全部语言）",
@@ -14,11 +14,11 @@
     "defaultLocale": "en",
     "messages": {
       "source.description": {
-        "zh-Hans": "各地独立作者在这家网漫社区经营自己的连载小站，从鹿群踏上旅途的奇幻故事，到不同语言和无对白的漫画。",
-        "zh-Hant": "各地獨立作者在這家網漫社群經營自己的連載小站，從鹿群踏上旅途的奇幻故事，到不同語言和無對白的漫畫。",
-        "en": "Independent creators run their own comic sites on Comic Fury. Explore the deer on a journey in Golden Shrike alongside comics in many languages and stories told without words.",
-        "ja": "個人作家がそれぞれの連載サイトを持つコミック・フューリー。鹿たちの旅を描く『Golden Shrike』から、多言語の作品やセリフのないマンガまで。",
-        "ko": "독립 창작자가 자신의 연재 사이트를 꾸리는 코믹 퓨리입니다. 사슴들의 여정을 그린 《Golden Shrike》와 여러 언어의 작품, 대사 없는 만화를 두루 만날 수 있습니다."
+        "zh-Hans": "独立网络漫画托管社区的全语种目录，汇集作者自行运营的原创漫画站点，包含多语种及无文字作品。",
+        "zh-Hant": "獨立網路漫畫代管社群的全語種目錄，彙集作者自行經營的原創漫畫網站，包含多語種及無文字作品。",
+        "en": "The all-languages directory of Comic Fury, an independent webcomic hosting community, lists creator-run sites for original comics in multiple languages, including wordless works.",
+        "ja": "独立系ウェブコミックのホスティングコミュニティComic Furyの全言語ディレクトリ。作家が運営するオリジナル漫画サイトを、多言語作品や文字のない作品も含めて掲載する。",
+        "ko": "독립 웹만화 호스팅 커뮤니티 Comic Fury의 전체 언어 목록으로, 작가가 직접 운영하는 창작 만화 사이트를 모으며 여러 언어의 작품과 글 없는 만화를 포함한다."
       },
       "listing.popular": {
         "zh-Hans": "热门",
@@ -359,12 +359,19 @@
         "ko": "Comic Fury (모든 언어)"
       },
       "description": {
-        "zh-Hans": "各地独立作者在这家网漫社区经营自己的连载小站，从鹿群踏上旅途的奇幻故事，到不同语言和无对白的漫画。",
-        "zh-Hant": "各地獨立作者在這家網漫社群經營自己的連載小站，從鹿群踏上旅途的奇幻故事，到不同語言和無對白的漫畫。",
-        "en": "Independent creators run their own comic sites on Comic Fury. Explore the deer on a journey in Golden Shrike alongside comics in many languages and stories told without words.",
-        "ja": "個人作家がそれぞれの連載サイトを持つコミック・フューリー。鹿たちの旅を描く『Golden Shrike』から、多言語の作品やセリフのないマンガまで。",
-        "ko": "독립 창작자가 자신의 연재 사이트를 꾸리는 코믹 퓨리입니다. 사슴들의 여정을 그린 《Golden Shrike》와 여러 언어의 작품, 대사 없는 만화를 두루 만날 수 있습니다."
+        "zh-Hans": "独立网络漫画托管社区的全语种目录，汇集作者自行运营的原创漫画站点，包含多语种及无文字作品。",
+        "zh-Hant": "獨立網路漫畫代管社群的全語種目錄，彙集作者自行經營的原創漫畫網站，包含多語種及無文字作品。",
+        "en": "The all-languages directory of Comic Fury, an independent webcomic hosting community, lists creator-run sites for original comics in multiple languages, including wordless works.",
+        "ja": "独立系ウェブコミックのホスティングコミュニティComic Furyの全言語ディレクトリ。作家が運営するオリジナル漫画サイトを、多言語作品や文字のない作品も含めて掲載する。",
+        "ko": "독립 웹만화 호스팅 커뮤니티 Comic Fury의 전체 언어 목록으로, 작가가 직접 운영하는 창작 만화 사이트를 모으며 여러 언어의 작품과 글 없는 만화를 포함한다."
       }
     }
+  },
+  "localizedDescriptions": {
+    "zh-Hans": "独立网络漫画托管社区的全语种目录，汇集作者自行运营的原创漫画站点，包含多语种及无文字作品。",
+    "zh-Hant": "獨立網路漫畫代管社群的全語種目錄，彙集作者自行經營的原創漫畫網站，包含多語種及無文字作品。",
+    "en": "The all-languages directory of Comic Fury, an independent webcomic hosting community, lists creator-run sites for original comics in multiple languages, including wordless works.",
+    "ja": "独立系ウェブコミックのホスティングコミュニティComic Furyの全言語ディレクトリ。作家が運営するオリジナル漫画サイトを、多言語作品や文字のない作品も含めて掲載する。",
+    "ko": "독립 웹만화 호스팅 커뮤니티 Comic Fury의 전체 언어 목록으로, 작가가 직접 운영하는 창작 만화 사이트를 모으며 여러 언어의 작품과 글 없는 만화를 포함한다."
   }
 }

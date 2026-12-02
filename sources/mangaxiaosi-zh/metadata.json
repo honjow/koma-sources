@@ -48,32 +48,32 @@
     "defaultLocale": "zh-Hans",
     "messages": {
       "source.description": {
-        "zh-Hans": "漫小肆偏爱发生在现代都市里的成人韩漫，从居酒屋打工到公司办公室，熟悉的场景常是故事的起点。作品卡上有剧情梗概，挑新连载时就能先看看故事怎么开场。",
-        "zh-Hant": "漫小肆偏愛發生在現代都市裡的成人韓漫，從居酒屋打工到公司辦公室，熟悉的場景常是故事的起點。作品卡附有劇情簡介，挑新連載時就能先看看故事怎麼開場。",
-        "en": "Manga Xiao Si focuses on Korean adult comics set in modern city life, from part-time shifts at a pub to office drama. The story blurbs give you a sense of the setup before you start a new series.",
-        "ja": "漫小肆は現代の街を舞台にした韓国の成人向け漫画が中心。居酒屋のアルバイトや会社のオフィスなど、身近な場所から物語が始まります。あらすじを読んでから次の連載を選べます。",
-        "ko": "만샤오쓰는 현대 도시를 무대로 한 한국 성인 만화에 집중합니다. 선술집 아르바이트나 회사 사무실처럼 익숙한 곳에서 이야기가 시작되며, 작품 소개에서 새 연재의 줄거리를 먼저 살펴볼 수 있습니다."
+        "zh-Hans": "漫小肆是收录中文译本的成人漫画网站，主要刊载以现代都市生活与人际关系为题材的韩国条漫。",
+        "zh-Hant": "漫小肆是收錄中文譯本的成人漫畫網站，主要刊載以現代都會生活與人際關係為題材的韓國條漫。",
+        "en": "Manga Xiao Si is a Chinese-language adult comics site focused on translations of Korean webtoons about contemporary urban life and relationships.",
+        "ja": "漫小肆は中国語訳を掲載する成人向け漫画サイト。現代の都市生活や人間関係を題材とした韓国のウェブトゥーンを中心に扱う。",
+        "ko": "만샤오쓰는 중국어 번역본을 수록하는 성인 만화 사이트로, 현대 도시 생활과 인간관계를 소재로 한 한국 웹툰을 주로 게재한다."
       }
     }
   },
-  "version": "0.1.12",
+  "version": "0.1.13",
   "localizedDescriptions": {
-    "zh-Hans": "漫小肆偏爱发生在现代都市里的成人韩漫，从居酒屋打工到公司办公室，熟悉的场景常是故事的起点。作品卡上有剧情梗概，挑新连载时就能先看看故事怎么开场。",
-    "zh-Hant": "漫小肆偏愛發生在現代都市裡的成人韓漫，從居酒屋打工到公司辦公室，熟悉的場景常是故事的起點。作品卡附有劇情簡介，挑新連載時就能先看看故事怎麼開場。",
-    "en": "Manga Xiao Si focuses on Korean adult comics set in modern city life, from part-time shifts at a pub to office drama. The story blurbs give you a sense of the setup before you start a new series.",
-    "ja": "漫小肆は現代の街を舞台にした韓国の成人向け漫画が中心。居酒屋のアルバイトや会社のオフィスなど、身近な場所から物語が始まります。あらすじを読んでから次の連載を選べます。",
-    "ko": "만샤오쓰는 현대 도시를 무대로 한 한국 성인 만화에 집중합니다. 선술집 아르바이트나 회사 사무실처럼 익숙한 곳에서 이야기가 시작되며, 작품 소개에서 새 연재의 줄거리를 먼저 살펴볼 수 있습니다."
+    "zh-Hans": "漫小肆是收录中文译本的成人漫画网站，主要刊载以现代都市生活与人际关系为题材的韩国条漫。",
+    "zh-Hant": "漫小肆是收錄中文譯本的成人漫畫網站，主要刊載以現代都會生活與人際關係為題材的韓國條漫。",
+    "en": "Manga Xiao Si is a Chinese-language adult comics site focused on translations of Korean webtoons about contemporary urban life and relationships.",
+    "ja": "漫小肆は中国語訳を掲載する成人向け漫画サイト。現代の都市生活や人間関係を題材とした韓国のウェブトゥーンを中心に扱う。",
+    "ko": "만샤오쓰는 중국어 번역본을 수록하는 성인 만화 사이트로, 현대 도시 생활과 인간관계를 소재로 한 한국 웹툰을 주로 게재한다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hans",
     "texts": {
       "description": {
-        "zh-Hans": "漫小肆偏爱发生在现代都市里的成人韩漫，从居酒屋打工到公司办公室，熟悉的场景常是故事的起点。作品卡上有剧情梗概，挑新连载时就能先看看故事怎么开场。",
-        "zh-Hant": "漫小肆偏愛發生在現代都市裡的成人韓漫，從居酒屋打工到公司辦公室，熟悉的場景常是故事的起點。作品卡附有劇情簡介，挑新連載時就能先看看故事怎麼開場。",
-        "en": "Manga Xiao Si focuses on Korean adult comics set in modern city life, from part-time shifts at a pub to office drama. The story blurbs give you a sense of the setup before you start a new series.",
-        "ja": "漫小肆は現代の街を舞台にした韓国の成人向け漫画が中心。居酒屋のアルバイトや会社のオフィスなど、身近な場所から物語が始まります。あらすじを読んでから次の連載を選べます。",
-        "ko": "만샤오쓰는 현대 도시를 무대로 한 한국 성인 만화에 집중합니다. 선술집 아르바이트나 회사 사무실처럼 익숙한 곳에서 이야기가 시작되며, 작품 소개에서 새 연재의 줄거리를 먼저 살펴볼 수 있습니다."
+        "zh-Hans": "漫小肆是收录中文译本的成人漫画网站，主要刊载以现代都市生活与人际关系为题材的韩国条漫。",
+        "zh-Hant": "漫小肆是收錄中文譯本的成人漫畫網站，主要刊載以現代都會生活與人際關係為題材的韓國條漫。",
+        "en": "Manga Xiao Si is a Chinese-language adult comics site focused on translations of Korean webtoons about contemporary urban life and relationships.",
+        "ja": "漫小肆は中国語訳を掲載する成人向け漫画サイト。現代の都市生活や人間関係を題材とした韓国のウェブトゥーンを中心に扱う。",
+        "ko": "만샤오쓰는 중국어 번역본을 수록하는 성인 만화 사이트로, 현대 도시 생활과 인간관계를 소재로 한 한국 웹툰을 주로 게재한다."
       }
     }
   }

@@ -18,11 +18,11 @@
     "defaultLocale": "en",
     "messages": {
       "source.description": {
-        "zh-Hans": "印尼语目录有本地作者画的马塔兰王国历史与三宝垄博物馆冒险，也能读到海外独立漫画的赛博朋克故事。",
-        "zh-Hant": "印尼語目錄有在地作者畫的馬塔蘭王國歷史與三寶壟博物館冒險，也能讀到海外獨立漫畫的賽博龐克故事。",
-        "en": "GlobalComix in Indonesian features local creators’ comics about the Mataram Sultanate and museum adventures in Semarang, alongside Indonesian editions of indie cyberpunk stories from abroad.",
-        "ja": "インドネシア語版には、地元作家が描くマタラム王国の歴史やスマランの博物館を舞台にした冒険、海外インディーズ漫画のサイバーパンク作品が並びます。",
-        "ko": "인도네시아어 목록에는 현지 작가가 그린 마타람 왕국의 역사와 스마랑 박물관 모험담, 해외 인디 사이버펑크 만화의 번역판이 있습니다."
+        "zh-Hans": "数字漫画发行平台 GlobalComix 的印度尼西亚语目录，收录独立创作者以该语言发表的作品。",
+        "zh-Hant": "數位漫畫發行平台 GlobalComix 的印尼語目錄，收錄獨立創作者以該語言發表的作品。",
+        "en": "The Indonesian-language catalogue of the digital comics platform GlobalComix includes works published by independent creators.",
+        "ja": "デジタル漫画配信プラットフォーム GlobalComix のインドネシア語カタログ。独立系の作家が発表した漫画を収録する。",
+        "ko": "디지털 만화 출판 플랫폼 글로벌코믹스의 인도네시아어 카탈로그로, 독립 창작자가 발표한 만화를 수록한다."
       },
       "listing.popular": {
         "zh-Hans": "热门漫画",
@@ -190,11 +190,11 @@
         "ko": "GlobalComix"
       },
       "description": {
-        "zh-Hans": "印尼语目录有本地作者画的马塔兰王国历史与三宝垄博物馆冒险，也能读到海外独立漫画的赛博朋克故事。",
-        "zh-Hant": "印尼語目錄有在地作者畫的馬塔蘭王國歷史與三寶壟博物館冒險，也能讀到海外獨立漫畫的賽博龐克故事。",
-        "en": "GlobalComix in Indonesian features local creators’ comics about the Mataram Sultanate and museum adventures in Semarang, alongside Indonesian editions of indie cyberpunk stories from abroad.",
-        "ja": "インドネシア語版には、地元作家が描くマタラム王国の歴史やスマランの博物館を舞台にした冒険、海外インディーズ漫画のサイバーパンク作品が並びます。",
-        "ko": "인도네시아어 목록에는 현지 작가가 그린 마타람 왕국의 역사와 스마랑 박물관 모험담, 해외 인디 사이버펑크 만화의 번역판이 있습니다."
+        "zh-Hans": "数字漫画发行平台 GlobalComix 的印度尼西亚语目录，收录独立创作者以该语言发表的作品。",
+        "zh-Hant": "數位漫畫發行平台 GlobalComix 的印尼語目錄，收錄獨立創作者以該語言發表的作品。",
+        "en": "The Indonesian-language catalogue of the digital comics platform GlobalComix includes works published by independent creators.",
+        "ja": "デジタル漫画配信プラットフォーム GlobalComix のインドネシア語カタログ。独立系の作家が発表した漫画を収録する。",
+        "ko": "디지털 만화 출판 플랫폼 글로벌코믹스의 인도네시아어 카탈로그로, 독립 창작자가 발표한 만화를 수록한다."
       },
       "author": {
         "zh-Hans": "Koma 书源贡献者",
@@ -208,5 +208,12 @@
   "id": "com.globalcomix.id.koma",
   "nsfw": true,
   "contentRating": "nsfw",
-  "version": "0.1.1"
+  "version": "0.1.2",
+  "localizedDescriptions": {
+    "zh-Hans": "数字漫画发行平台 GlobalComix 的印度尼西亚语目录，收录独立创作者以该语言发表的作品。",
+    "zh-Hant": "數位漫畫發行平台 GlobalComix 的印尼語目錄，收錄獨立創作者以該語言發表的作品。",
+    "en": "The Indonesian-language catalogue of the digital comics platform GlobalComix includes works published by independent creators.",
+    "ja": "デジタル漫画配信プラットフォーム GlobalComix のインドネシア語カタログ。独立系の作家が発表した漫画を収録する。",
+    "ko": "디지털 만화 출판 플랫폼 글로벌코믹스의 인도네시아어 카탈로그로, 독립 창작자가 발표한 만화를 수록한다."
+  }
 }

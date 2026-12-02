@@ -1,23 +1,23 @@
 {
   "localizedDescriptions": {
-    "zh-Hans": "法国蔚蓝海岸摄影师用漫画封面构图拍角色扮演，把展会遇到的人物、亲手缝制的衣服和打磨过的道具定格成肖像。",
-    "zh-Hant": "法國蔚藍海岸攝影師用漫畫封面構圖拍角色扮演，把展會遇到的人物、親手縫製的衣服和打磨過的道具定格成肖像。",
-    "en": "French Riviera photographer Fabrice Fiorucci turns convention encounters into comic-cover portraits that show off hand-sewn costumes and carefully crafted props.",
-    "ja": "フランスのコートダジュールを拠点とするファブリス・フィオルッチが、イベントで出会ったコスプレイヤーを漫画の表紙のように撮影。手縫いの衣装や作り込んだ小道具が映える作品集です。",
-    "ko": "프랑스 코트다쥐르의 사진가 파브리스 피오루치가 행사에서 만난 코스플레이어를 만화 표지처럼 담습니다. 직접 지은 의상과 공들여 만든 소품이 돋보이는 초상 사진집입니다.",
-    "fr": "Sur la Côte d’Azur, Fabrice Fiorucci compose des portraits de cosplay comme des couvertures de BD. Ses rencontres en convention mettent en valeur les costumes cousus main et les accessoires travaillés."
+    "zh-Hans": "法国蔚蓝海岸独立摄影师法布里斯·菲奥鲁奇的作品集，收录漫展及外景拍摄的角色扮演肖像。",
+    "zh-Hant": "法國蔚藍海岸獨立攝影師法布里斯·菲奧魯奇的作品集，收錄漫展及外景拍攝的角色扮演肖像。",
+    "en": "The portfolio of French Riviera photographer Fabrice Fiorucci presents cosplay portraits taken at conventions and on location.",
+    "ja": "フランスのコート・ダジュールを拠点とする写真家ファブリス・フィオルッチの作品集で、イベント会場や屋外ロケで撮影したコスプレポートレートを掲載する。",
+    "ko": "프랑스 코트다쥐르를 기반으로 활동하는 사진가 파브리스 피오루치의 포트폴리오로, 행사장과 야외에서 촬영한 코스프레 인물 사진을 수록한다.",
+    "fr": "Portfolio du photographe indépendant Fabrice Fiorucci, établi sur la Côte d’Azur, consacré aux portraits de cosplay réalisés en convention et en extérieur."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "fr",
     "texts": {
       "description": {
-        "zh-Hans": "法国蔚蓝海岸摄影师用漫画封面构图拍角色扮演，把展会遇到的人物、亲手缝制的衣服和打磨过的道具定格成肖像。",
-        "zh-Hant": "法國蔚藍海岸攝影師用漫畫封面構圖拍角色扮演，把展會遇到的人物、親手縫製的衣服和打磨過的道具定格成肖像。",
-        "en": "French Riviera photographer Fabrice Fiorucci turns convention encounters into comic-cover portraits that show off hand-sewn costumes and carefully crafted props.",
-        "ja": "フランスのコートダジュールを拠点とするファブリス・フィオルッチが、イベントで出会ったコスプレイヤーを漫画の表紙のように撮影。手縫いの衣装や作り込んだ小道具が映える作品集です。",
-        "ko": "프랑스 코트다쥐르의 사진가 파브리스 피오루치가 행사에서 만난 코스플레이어를 만화 표지처럼 담습니다. 직접 지은 의상과 공들여 만든 소품이 돋보이는 초상 사진집입니다.",
-        "fr": "Sur la Côte d’Azur, Fabrice Fiorucci compose des portraits de cosplay comme des couvertures de BD. Ses rencontres en convention mettent en valeur les costumes cousus main et les accessoires travaillés."
+        "zh-Hans": "法国蔚蓝海岸独立摄影师法布里斯·菲奥鲁奇的作品集，收录漫展及外景拍摄的角色扮演肖像。",
+        "zh-Hant": "法國蔚藍海岸獨立攝影師法布里斯·菲奧魯奇的作品集，收錄漫展及外景拍攝的角色扮演肖像。",
+        "en": "The portfolio of French Riviera photographer Fabrice Fiorucci presents cosplay portraits taken at conventions and on location.",
+        "ja": "フランスのコート・ダジュールを拠点とする写真家ファブリス・フィオルッチの作品集で、イベント会場や屋外ロケで撮影したコスプレポートレートを掲載する。",
+        "ko": "프랑스 코트다쥐르를 기반으로 활동하는 사진가 파브리스 피오루치의 포트폴리오로, 행사장과 야외에서 촬영한 코스프레 인물 사진을 수록한다.",
+        "fr": "Portfolio du photographe indépendant Fabrice Fiorucci, établi sur la Côte d’Azur, consacré aux portraits de cosplay réalisés en convention et en extérieur."
       }
     }
   },
@@ -26,7 +26,7 @@
   "homepage": "https://cosplay.photo/portfolio",
   "language": "fr",
   "author": "Koma source contributors",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "nsfw": false,
   "contentRating": "suggestive",
   "minAppVersion": "1.5.5",
@@ -226,12 +226,12 @@
         "ko": "cosplay.photo"
       },
       "source.description": {
-        "zh-Hans": "法国蔚蓝海岸摄影师用漫画封面构图拍角色扮演，把展会遇到的人物、亲手缝制的衣服和打磨过的道具定格成肖像。",
-        "zh-Hant": "法國蔚藍海岸攝影師用漫畫封面構圖拍角色扮演，把展會遇到的人物、親手縫製的衣服和打磨過的道具定格成肖像。",
-        "en": "French Riviera photographer Fabrice Fiorucci turns convention encounters into comic-cover portraits that show off hand-sewn costumes and carefully crafted props.",
-        "ja": "フランスのコートダジュールを拠点とするファブリス・フィオルッチが、イベントで出会ったコスプレイヤーを漫画の表紙のように撮影。手縫いの衣装や作り込んだ小道具が映える作品集です。",
-        "ko": "프랑스 코트다쥐르의 사진가 파브리스 피오루치가 행사에서 만난 코스플레이어를 만화 표지처럼 담습니다. 직접 지은 의상과 공들여 만든 소품이 돋보이는 초상 사진집입니다.",
-        "fr": "Sur la Côte d’Azur, Fabrice Fiorucci compose des portraits de cosplay comme des couvertures de BD. Ses rencontres en convention mettent en valeur les costumes cousus main et les accessoires travaillés."
+        "zh-Hans": "法国蔚蓝海岸独立摄影师法布里斯·菲奥鲁奇的作品集，收录漫展及外景拍摄的角色扮演肖像。",
+        "zh-Hant": "法國蔚藍海岸獨立攝影師法布里斯·菲奧魯奇的作品集，收錄漫展及外景拍攝的角色扮演肖像。",
+        "en": "The portfolio of French Riviera photographer Fabrice Fiorucci presents cosplay portraits taken at conventions and on location.",
+        "ja": "フランスのコート・ダジュールを拠点とする写真家ファブリス・フィオルッチの作品集で、イベント会場や屋外ロケで撮影したコスプレポートレートを掲載する。",
+        "ko": "프랑스 코트다쥐르를 기반으로 활동하는 사진가 파브리스 피오루치의 포트폴리오로, 행사장과 야외에서 촬영한 코스프레 인물 사진을 수록한다.",
+        "fr": "Portfolio du photographe indépendant Fabrice Fiorucci, établi sur la Côte d’Azur, consacré aux portraits de cosplay réalisés en convention et en extérieur."
       },
       "source.author": {
         "zh-Hans": "Koma source contributors",

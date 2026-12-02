@@ -1,5 +1,5 @@
 {
-  "version": "0.1.1",
+  "version": "0.1.2",
   "icon": "icon.png",
   "homepage": "https://weebcentral.com",
   "requestLimits": [
@@ -25,11 +25,11 @@
         "ko": "Weeb Central (영어)"
       },
       "source.description": {
-        "zh-Hans": "Weeb Central 的英语书库兼收日漫单行本与中韩彩色条漫，看完动画想回头补原作漫画也很顺手。",
-        "zh-Hant": "Weeb Central 的英語書庫兼收日本漫畫單行本與中韓彩色條漫，看完動畫想回頭補原作漫畫也很方便。",
-        "en": "Weeb Central’s English-language library brings together Japanese manga volumes and full-color Chinese and Korean webtoons, making it easy to pick up the original manga after watching the anime.",
-        "ja": "Weeb Centralでは、日本の漫画の単行本と中国・韓国のフルカラー縦読み漫画を英語で楽しめます。アニメを見終えたあとに原作漫画を読みたいときにも便利です。",
-        "ko": "Weeb Central의 영어 서가에는 일본 만화 단행본과 중국·한국의 컬러 웹툰이 함께 있습니다. 애니메이션을 다 본 뒤 원작 만화를 찾아 읽기도 편합니다."
+        "zh-Hans": "英文漫画网站，以日本漫画英译本为主，也收录中国和韩国的全彩网络漫画译作。",
+        "zh-Hant": "英文漫畫網站，以日本漫畫英譯本為主，也收錄中國和韓國的全彩網路漫畫譯作。",
+        "en": "Weeb Central is an English-language comics site for translated Japanese manga and full-color Chinese and Korean webcomics.",
+        "ja": "Weeb Centralは英語の漫画サイト。日本漫画の英訳を中心に、中国や韓国のカラーウェブ漫画の翻訳も掲載する。",
+        "ko": "Weeb Central은 일본 만화의 영어 번역본을 중심으로 중국과 한국의 컬러 웹툰 번역본도 수록하는 영어 만화 사이트다."
       },
       "listing.popular": {
         "zh-Hans": "热门",
@@ -557,5 +557,25 @@
         "ko": "기타"
       }
     }
+  },
+  "presentation": {
+    "version": 1,
+    "defaultLocale": "en",
+    "texts": {
+      "description": {
+        "zh-Hans": "英文漫画网站，以日本漫画英译本为主，也收录中国和韩国的全彩网络漫画译作。",
+        "zh-Hant": "英文漫畫網站，以日本漫畫英譯本為主，也收錄中國和韓國的全彩網路漫畫譯作。",
+        "en": "Weeb Central is an English-language comics site for translated Japanese manga and full-color Chinese and Korean webcomics.",
+        "ja": "Weeb Centralは英語の漫画サイト。日本漫画の英訳を中心に、中国や韓国のカラーウェブ漫画の翻訳も掲載する。",
+        "ko": "Weeb Central은 일본 만화의 영어 번역본을 중심으로 중국과 한국의 컬러 웹툰 번역본도 수록하는 영어 만화 사이트다."
+      }
+    }
+  },
+  "localizedDescriptions": {
+    "zh-Hans": "英文漫画网站，以日本漫画英译本为主，也收录中国和韩国的全彩网络漫画译作。",
+    "zh-Hant": "英文漫畫網站，以日本漫畫英譯本為主，也收錄中國和韓國的全彩網路漫畫譯作。",
+    "en": "Weeb Central is an English-language comics site for translated Japanese manga and full-color Chinese and Korean webcomics.",
+    "ja": "Weeb Centralは英語の漫画サイト。日本漫画の英訳を中心に、中国や韓国のカラーウェブ漫画の翻訳も掲載する。",
+    "ko": "Weeb Central은 일본 만화의 영어 번역본을 중심으로 중국과 한국의 컬러 웹툰 번역본도 수록하는 영어 만화 사이트다."
   }
 }

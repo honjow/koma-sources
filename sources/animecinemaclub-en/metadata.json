@@ -4,7 +4,7 @@
   "homepage": "https://www.animecinemaclub.com/photographer",
   "language": "en",
   "author": "Koma source contributors",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "nsfw": false,
   "contentRating": "suggestive",
   "minAppVersion": "1.5.5",
@@ -200,11 +200,11 @@
         "ko": "Anime Cinema Club"
       },
       "source.description": {
-        "zh-Hans": "摄影师克里斯托弗·庞为动漫电影社拍下《未麻的部屋》放映夜，也把北加州樱花节的角色扮装游行收入镜头。",
-        "zh-Hant": "攝影師克里斯多福・龐為動漫電影社拍下《藍色恐懼》放映夜，也把北加州櫻花節的角色扮裝遊行收入鏡頭。",
-        "en": "Christopher Pang’s photographs for Anime Cinema Club capture a Perfect Blue screening night and the cosplay parade at Northern California’s Cherry Blossom Festival.",
-        "ja": "クリストファー・パンがAnime Cinema Clubのために撮影した『PERFECT BLUE』上映会や、北カリフォルニア桜祭りのコスプレパレードの写真。",
-        "ko": "크리스토퍼 팡이 애니메 시네마 클럽을 위해 촬영한 《퍼펙트 블루》 상영회와 북부 캘리포니아 벚꽃 축제 코스프레 퍼레이드 사진입니다."
+        "zh-Hans": "美国旧金山动画电影放映社团的摄影栏目，收录动画放映活动与北加州节庆的角色扮装摄影。",
+        "zh-Hant": "美國舊金山動畫電影放映社團的攝影專欄，收錄動畫放映活動與北加州節慶的角色扮裝攝影。",
+        "en": "The photography section of San Francisco’s Anime Cinema Club features Christopher Pang’s cosplay photography from anime screenings and Northern California festivals.",
+        "ja": "米国サンフランシスコのアニメ上映団体Anime Cinema Clubの写真欄。上映会や北カリフォルニアの祭りでクリストファー・パンが撮影したコスプレ写真を掲載する。",
+        "ko": "미국 샌프란시스코의 애니메이션 상영 단체 Anime Cinema Club의 사진 코너로, 크리스토퍼 팡이 상영 행사와 북캘리포니아 축제에서 촬영한 코스프레 사진을 수록한다."
       },
       "source.author": {
         "zh-Hans": "Koma source contributors",
@@ -212,6 +212,26 @@
         "en": "Koma source contributors",
         "ja": "Koma source contributors",
         "ko": "Koma source contributors"
+      }
+    }
+  },
+  "localizedDescriptions": {
+    "zh-Hans": "美国旧金山动画电影放映社团的摄影栏目，收录动画放映活动与北加州节庆的角色扮装摄影。",
+    "zh-Hant": "美國舊金山動畫電影放映社團的攝影專欄，收錄動畫放映活動與北加州節慶的角色扮裝攝影。",
+    "en": "The photography section of San Francisco’s Anime Cinema Club features Christopher Pang’s cosplay photography from anime screenings and Northern California festivals.",
+    "ja": "米国サンフランシスコのアニメ上映団体Anime Cinema Clubの写真欄。上映会や北カリフォルニアの祭りでクリストファー・パンが撮影したコスプレ写真を掲載する。",
+    "ko": "미국 샌프란시스코의 애니메이션 상영 단체 Anime Cinema Club의 사진 코너로, 크리스토퍼 팡이 상영 행사와 북캘리포니아 축제에서 촬영한 코스프레 사진을 수록한다."
+  },
+  "presentation": {
+    "version": 1,
+    "defaultLocale": "en",
+    "texts": {
+      "description": {
+        "zh-Hans": "美国旧金山动画电影放映社团的摄影栏目，收录动画放映活动与北加州节庆的角色扮装摄影。",
+        "zh-Hant": "美國舊金山動畫電影放映社團的攝影專欄，收錄動畫放映活動與北加州節慶的角色扮裝攝影。",
+        "en": "The photography section of San Francisco’s Anime Cinema Club features Christopher Pang’s cosplay photography from anime screenings and Northern California festivals.",
+        "ja": "米国サンフランシスコのアニメ上映団体Anime Cinema Clubの写真欄。上映会や北カリフォルニアの祭りでクリストファー・パンが撮影したコスプレ写真を掲載する。",
+        "ko": "미국 샌프란시스코의 애니메이션 상영 단체 Anime Cinema Club의 사진 코너로, 크리스토퍼 팡이 상영 행사와 북캘리포니아 축제에서 촬영한 코스프레 사진을 수록한다."
       }
     }
   }

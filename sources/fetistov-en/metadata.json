@@ -4,7 +4,7 @@
   "homepage": "https://fetistov.com/en/cosplay-art-photo/",
   "language": "en",
   "author": "Koma source contributors",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "nsfw": false,
   "contentRating": "suggestive",
   "minAppVersion": "1.5.5",
@@ -172,11 +172,11 @@
         "ko": "Ruslan Fetistov"
       },
       "source.description": {
-        "zh-Hans": "费季斯托夫把角色扮演拍成电影剧照，用戏剧化布光与后期特效延伸服装和道具，让游戏与奇幻角色仿佛走进自己的故事。",
-        "zh-Hant": "費季斯托夫把角色扮演拍成電影劇照，用戲劇化布光與後製特效延伸服裝和道具，讓遊戲與奇幻角色彷彿走進自己的故事。",
-        "en": "Ruslan Fetistov turns cosplay into cinematic stills. Dramatic lighting and digital effects build on costumes and props, putting game and fantasy characters back in their worlds.",
-        "ja": "ルスラン・フェチストフがコスプレを映画のワンシーンに。ドラマチックな照明とデジタル演出で衣装や小道具を生かし、ゲームやファンタジーの世界を描きます。",
-        "ko": "루슬란 페티스토프는 코스프레를 영화의 한 장면처럼 담습니다. 극적인 조명과 디지털 효과로 의상과 소품을 살려 게임과 판타지의 세계를 만듭니다."
+        "zh-Hans": "摄影师鲁斯兰·费季斯托夫的角色扮演摄影作品集，结合布光与数字后期呈现游戏及奇幻角色。",
+        "zh-Hant": "攝影師魯斯蘭・費季斯托夫的角色扮演攝影作品集，結合布光與數位後製呈現遊戲及奇幻角色。",
+        "en": "Ruslan Fetistov’s cosplay portfolio depicts game and fantasy characters using staged lighting and digital effects.",
+        "ja": "写真家ルスラン・フェティストフのコスプレ作品集。照明演出とデジタル加工を用いて、ゲームやファンタジーのキャラクターを撮影する。",
+        "ko": "사진가 루슬란 페티스토프의 코스프레 포트폴리오로, 조명 연출과 디지털 후반 작업을 활용해 게임과 판타지 캐릭터를 표현한다."
       },
       "source.author": {
         "zh-Hans": "Koma source contributors",
@@ -244,22 +244,22 @@
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "费季斯托夫把角色扮演拍成电影剧照，用戏剧化布光与后期特效延伸服装和道具，让游戏与奇幻角色仿佛走进自己的故事。",
-    "zh-Hant": "費季斯托夫把角色扮演拍成電影劇照，用戲劇化布光與後製特效延伸服裝和道具，讓遊戲與奇幻角色彷彿走進自己的故事。",
-    "en": "Ruslan Fetistov turns cosplay into cinematic stills. Dramatic lighting and digital effects build on costumes and props, putting game and fantasy characters back in their worlds.",
-    "ja": "ルスラン・フェチストフがコスプレを映画のワンシーンに。ドラマチックな照明とデジタル演出で衣装や小道具を生かし、ゲームやファンタジーの世界を描きます。",
-    "ko": "루슬란 페티스토프는 코스프레를 영화의 한 장면처럼 담습니다. 극적인 조명과 디지털 효과로 의상과 소품을 살려 게임과 판타지의 세계를 만듭니다."
+    "zh-Hans": "摄影师鲁斯兰·费季斯托夫的角色扮演摄影作品集，结合布光与数字后期呈现游戏及奇幻角色。",
+    "zh-Hant": "攝影師魯斯蘭・費季斯托夫的角色扮演攝影作品集，結合布光與數位後製呈現遊戲及奇幻角色。",
+    "en": "Ruslan Fetistov’s cosplay portfolio depicts game and fantasy characters using staged lighting and digital effects.",
+    "ja": "写真家ルスラン・フェティストフのコスプレ作品集。照明演出とデジタル加工を用いて、ゲームやファンタジーのキャラクターを撮影する。",
+    "ko": "사진가 루슬란 페티스토프의 코스프레 포트폴리오로, 조명 연출과 디지털 후반 작업을 활용해 게임과 판타지 캐릭터를 표현한다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "en",
     "texts": {
       "description": {
-        "zh-Hans": "费季斯托夫把角色扮演拍成电影剧照，用戏剧化布光与后期特效延伸服装和道具，让游戏与奇幻角色仿佛走进自己的故事。",
-        "zh-Hant": "費季斯托夫把角色扮演拍成電影劇照，用戲劇化布光與後製特效延伸服裝和道具，讓遊戲與奇幻角色彷彿走進自己的故事。",
-        "en": "Ruslan Fetistov turns cosplay into cinematic stills. Dramatic lighting and digital effects build on costumes and props, putting game and fantasy characters back in their worlds.",
-        "ja": "ルスラン・フェチストフがコスプレを映画のワンシーンに。ドラマチックな照明とデジタル演出で衣装や小道具を生かし、ゲームやファンタジーの世界を描きます。",
-        "ko": "루슬란 페티스토프는 코스프레를 영화의 한 장면처럼 담습니다. 극적인 조명과 디지털 효과로 의상과 소품을 살려 게임과 판타지의 세계를 만듭니다."
+        "zh-Hans": "摄影师鲁斯兰·费季斯托夫的角色扮演摄影作品集，结合布光与数字后期呈现游戏及奇幻角色。",
+        "zh-Hant": "攝影師魯斯蘭・費季斯托夫的角色扮演攝影作品集，結合布光與數位後製呈現遊戲及奇幻角色。",
+        "en": "Ruslan Fetistov’s cosplay portfolio depicts game and fantasy characters using staged lighting and digital effects.",
+        "ja": "写真家ルスラン・フェティストフのコスプレ作品集。照明演出とデジタル加工を用いて、ゲームやファンタジーのキャラクターを撮影する。",
+        "ko": "사진가 루슬란 페티스토프의 코스프레 포트폴리오로, 조명 연출과 디지털 후반 작업을 활용해 게임과 판타지 캐릭터를 표현한다."
       }
     }
   }

@@ -1,23 +1,23 @@
 {
-  "version": "0.1.11",
+  "version": "0.1.12",
   "supportsFilters": false,
   "localizedDescriptions": {
-    "zh-Hans": "在 NamiComi 读繁体中文漫画，可以发现作者自己发表的原创故事。有些作者会为同一部作品发多种语言版本，习惯读繁体的读者也能跟上。",
-    "zh-Hant": "在 NamiComi 讀繁體中文漫畫，可以發現作者自己發表的原創故事。有些作者會為同一部作品發表多種語言版本，習慣讀繁體的讀者也能跟上。",
-    "en": "Find original comics published by their creators on NamiComi and read them in Traditional Chinese. Some artists release the same series in several languages, giving Traditional Chinese readers a way to follow along.",
-    "ja": "NamiComiでは作家自身が発表するオリジナル漫画を繁体字中国語で読めます。複数の言語で連載する作家もいるので、繁体字で作品を追いかけられます。",
-    "ko": "NamiComi에서 작가가 직접 공개한 오리지널 만화를 번체 중국어로 읽을 수 있습니다. 같은 작품을 여러 언어로 연재하는 작가도 있어 번체판으로 이야기를 따라갈 수 있습니다."
+    "zh-Hans": "独立漫画自出版平台 NamiComi 的繁体中文书目，收录创作者发布的作品，部分作品另有其他语种版本。",
+    "zh-Hant": "獨立漫畫自出版平台 NamiComi 的繁體中文書目，收錄創作者發表的作品，部分作品另有其他語言版本。",
+    "en": "The Traditional Chinese catalog of NamiComi, a platform for self-published comics. It lists works published by their creators, some of which also have editions in other languages.",
+    "ja": "漫画の自主出版プラットフォームNamiComiの繁体字中国語作品一覧。作者が公開した漫画を収録し、一部の作品には他言語版もある。",
+    "ko": "만화 자가 출판 플랫폼 NamiComi의 번체 중국어 작품 목록이다. 창작자가 직접 공개한 만화를 수록하며, 일부 작품은 다른 언어로도 발행된다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hant",
     "texts": {
       "description": {
-        "zh-Hans": "在 NamiComi 读繁体中文漫画，可以发现作者自己发表的原创故事。有些作者会为同一部作品发多种语言版本，习惯读繁体的读者也能跟上。",
-        "zh-Hant": "在 NamiComi 讀繁體中文漫畫，可以發現作者自己發表的原創故事。有些作者會為同一部作品發表多種語言版本，習慣讀繁體的讀者也能跟上。",
-        "en": "Find original comics published by their creators on NamiComi and read them in Traditional Chinese. Some artists release the same series in several languages, giving Traditional Chinese readers a way to follow along.",
-        "ja": "NamiComiでは作家自身が発表するオリジナル漫画を繁体字中国語で読めます。複数の言語で連載する作家もいるので、繁体字で作品を追いかけられます。",
-        "ko": "NamiComi에서 작가가 직접 공개한 오리지널 만화를 번체 중국어로 읽을 수 있습니다. 같은 작품을 여러 언어로 연재하는 작가도 있어 번체판으로 이야기를 따라갈 수 있습니다."
+        "zh-Hans": "独立漫画自出版平台 NamiComi 的繁体中文书目，收录创作者发布的作品，部分作品另有其他语种版本。",
+        "zh-Hant": "獨立漫畫自出版平台 NamiComi 的繁體中文書目，收錄創作者發表的作品，部分作品另有其他語言版本。",
+        "en": "The Traditional Chinese catalog of NamiComi, a platform for self-published comics. It lists works published by their creators, some of which also have editions in other languages.",
+        "ja": "漫画の自主出版プラットフォームNamiComiの繁体字中国語作品一覧。作者が公開した漫画を収録し、一部の作品には他言語版もある。",
+        "ko": "만화 자가 출판 플랫폼 NamiComi의 번체 중국어 작품 목록이다. 창작자가 직접 공개한 만화를 수록하며, 일부 작품은 다른 언어로도 발행된다."
       }
     }
   },
@@ -49,11 +49,11 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "在 NamiComi 读繁体中文漫画，可以发现作者自己发表的原创故事。有些作者会为同一部作品发多种语言版本，习惯读繁体的读者也能跟上。",
-        "zh-Hant": "在 NamiComi 讀繁體中文漫畫，可以發現作者自己發表的原創故事。有些作者會為同一部作品發表多種語言版本，習慣讀繁體的讀者也能跟上。",
-        "en": "Find original comics published by their creators on NamiComi and read them in Traditional Chinese. Some artists release the same series in several languages, giving Traditional Chinese readers a way to follow along.",
-        "ja": "NamiComiでは作家自身が発表するオリジナル漫画を繁体字中国語で読めます。複数の言語で連載する作家もいるので、繁体字で作品を追いかけられます。",
-        "ko": "NamiComi에서 작가가 직접 공개한 오리지널 만화를 번체 중국어로 읽을 수 있습니다. 같은 작품을 여러 언어로 연재하는 작가도 있어 번체판으로 이야기를 따라갈 수 있습니다."
+        "zh-Hans": "独立漫画自出版平台 NamiComi 的繁体中文书目，收录创作者发布的作品，部分作品另有其他语种版本。",
+        "zh-Hant": "獨立漫畫自出版平台 NamiComi 的繁體中文書目，收錄創作者發表的作品，部分作品另有其他語言版本。",
+        "en": "The Traditional Chinese catalog of NamiComi, a platform for self-published comics. It lists works published by their creators, some of which also have editions in other languages.",
+        "ja": "漫画の自主出版プラットフォームNamiComiの繁体字中国語作品一覧。作者が公開した漫画を収録し、一部の作品には他言語版もある。",
+        "ko": "만화 자가 출판 플랫폼 NamiComi의 번체 중국어 작품 목록이다. 창작자가 직접 공개한 만화를 수록하며, 일부 작품은 다른 언어로도 발행된다."
       }
     }
   }

@@ -44,7 +44,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     language: "zh",
     author: "Koma",
     description:
-        "177 漫畫除了中日文成人漫畫，也收錄以全彩插畫為主的 CG 畫集。有些畫集全程無字，想單純看畫面時可以整冊翻完。",
+        "中文成人漫畫與插畫圖集網站，以中日文成人漫畫及全彩數位插畫集為主，亦收錄無對白作品。",
     content_rating: "nsfw",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

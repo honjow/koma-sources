@@ -19,7 +19,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "ar",
     author: "Koma source contributors",
-    description: "Arabic-speaking creators on NamiComi tell everyday comedies about twins and urban fantasy, alongside Arabic editions of indie webcomics inspired by ancient Egyptian myths.",
+    description: "The Arabic catalog of NamiComi, a platform for self-published comics. It lists works published by their creators, some of which also have editions in other languages.",
     content_rating: "safe",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

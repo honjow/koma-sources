@@ -1,5 +1,5 @@
 {
-  "version": "0.1.1",
+  "version": "0.1.2",
   "identity": {
     "mihon": {
       "sourceIds": [
@@ -31,22 +31,22 @@
   },
   "homepage": "https://namicomi.com/ko",
   "localizedDescriptions": {
-    "zh-Hans": "韩语区既有本土创作者的全彩条漫，也能读到海外独立漫画的韩译版，顺着熟悉的阅读节奏，发现不同地方的画风。",
-    "zh-Hant": "韓語區既有本土創作者的全彩條漫，也能讀到海外獨立漫畫的韓譯版，順著熟悉的閱讀節奏，發現不同地方的畫風。",
-    "en": "On NamiComi in Korean, browse full-color webtoons by local creators alongside Korean translations of international indie comics. Discover different art styles while reading in Korean.",
-    "ja": "NamiComiの韓国語圏では、韓国の作家によるフルカラー縦読み漫画と、海外のインディー漫画の韓国語訳を楽しめます。韓国語で読みながら、各地の絵柄に出会えます。",
-    "ko": "NamiComi 한국어권에서는 국내 창작자의 풀컬러 웹툰과 해외 독립 만화의 한국어 번역판을 함께 읽을 수 있습니다. 익숙한 언어로 여러 지역의 그림체를 만나 보세요."
+    "zh-Hans": "独立漫画自出版平台 NamiComi 的韩语书目，收录创作者发布的作品，部分作品另有其他语种版本。",
+    "zh-Hant": "獨立漫畫自出版平台 NamiComi 的韓語書目，收錄創作者發表的作品，部分作品另有其他語言版本。",
+    "en": "The Korean catalog of NamiComi, a platform for self-published comics. It lists works published by their creators, some of which also have editions in other languages.",
+    "ja": "漫画の自主出版プラットフォームNamiComiの韓国語作品一覧。作者が公開した漫画を収録し、一部の作品には他言語版もある。",
+    "ko": "만화 자가 출판 플랫폼 NamiComi의 한국어 작품 목록이다. 창작자가 직접 공개한 만화를 수록하며, 일부 작품은 다른 언어로도 발행된다."
   },
   "localization": {
     "version": 1,
     "defaultLocale": "en",
     "messages": {
       "source.description": {
-        "zh-Hans": "韩语区既有本土创作者的全彩条漫，也能读到海外独立漫画的韩译版，顺着熟悉的阅读节奏，发现不同地方的画风。",
-        "zh-Hant": "韓語區既有本土創作者的全彩條漫，也能讀到海外獨立漫畫的韓譯版，順著熟悉的閱讀節奏，發現不同地方的畫風。",
-        "en": "On NamiComi in Korean, browse full-color webtoons by local creators alongside Korean translations of international indie comics. Discover different art styles while reading in Korean.",
-        "ja": "NamiComiの韓国語圏では、韓国の作家によるフルカラー縦読み漫画と、海外のインディー漫画の韓国語訳を楽しめます。韓国語で読みながら、各地の絵柄に出会えます。",
-        "ko": "NamiComi 한국어권에서는 국내 창작자의 풀컬러 웹툰과 해외 독립 만화의 한국어 번역판을 함께 읽을 수 있습니다. 익숙한 언어로 여러 지역의 그림체를 만나 보세요."
+        "zh-Hans": "独立漫画自出版平台 NamiComi 的韩语书目，收录创作者发布的作品，部分作品另有其他语种版本。",
+        "zh-Hant": "獨立漫畫自出版平台 NamiComi 的韓語書目，收錄創作者發表的作品，部分作品另有其他語言版本。",
+        "en": "The Korean catalog of NamiComi, a platform for self-published comics. It lists works published by their creators, some of which also have editions in other languages.",
+        "ja": "漫画の自主出版プラットフォームNamiComiの韓国語作品一覧。作者が公開した漫画を収録し、一部の作品には他言語版もある。",
+        "ko": "만화 자가 출판 플랫폼 NamiComi의 한국어 작품 목록이다. 창작자가 직접 공개한 만화를 수록하며, 일부 작품은 다른 언어로도 발행된다."
       },
       "listing.popular": {
         "zh-Hans": "热门漫画",
@@ -505,11 +505,11 @@
         "ko": "NamiComi"
       },
       "description": {
-        "zh-Hans": "韩语区既有本土创作者的全彩条漫，也能读到海外独立漫画的韩译版，顺着熟悉的阅读节奏，发现不同地方的画风。",
-        "zh-Hant": "韓語區既有本土創作者的全彩條漫，也能讀到海外獨立漫畫的韓譯版，順著熟悉的閱讀節奏，發現不同地方的畫風。",
-        "en": "On NamiComi in Korean, browse full-color webtoons by local creators alongside Korean translations of international indie comics. Discover different art styles while reading in Korean.",
-        "ja": "NamiComiの韓国語圏では、韓国の作家によるフルカラー縦読み漫画と、海外のインディー漫画の韓国語訳を楽しめます。韓国語で読みながら、各地の絵柄に出会えます。",
-        "ko": "NamiComi 한국어권에서는 국내 창작자의 풀컬러 웹툰과 해외 독립 만화의 한국어 번역판을 함께 읽을 수 있습니다. 익숙한 언어로 여러 지역의 그림체를 만나 보세요."
+        "zh-Hans": "独立漫画自出版平台 NamiComi 的韩语书目，收录创作者发布的作品，部分作品另有其他语种版本。",
+        "zh-Hant": "獨立漫畫自出版平台 NamiComi 的韓語書目，收錄創作者發表的作品，部分作品另有其他語言版本。",
+        "en": "The Korean catalog of NamiComi, a platform for self-published comics. It lists works published by their creators, some of which also have editions in other languages.",
+        "ja": "漫画の自主出版プラットフォームNamiComiの韓国語作品一覧。作者が公開した漫画を収録し、一部の作品には他言語版もある。",
+        "ko": "만화 자가 출판 플랫폼 NamiComi의 한국어 작품 목록이다. 창작자가 직접 공개한 만화를 수록하며, 일부 작품은 다른 언어로도 발행된다."
       },
       "author": {
         "zh-Hans": "Koma 书源贡献者",

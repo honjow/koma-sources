@@ -4,7 +4,7 @@
   "homepage": "https://www.shunkan.org/superheroes.html",
   "language": "en",
   "author": "Koma source contributors",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "nsfw": false,
   "contentRating": "suggestive",
   "minAppVersion": "1.5.5",
@@ -172,11 +172,11 @@
         "ko": "Shunkan Photography"
       },
       "source.description": {
-        "zh-Hans": "摄影师 Frank Duenzl 的《Superheroes & Cosplay》三册作品集，记录圣迭戈漫展、东京街头与摄影棚里的角色扮演。",
-        "zh-Hant": "攝影師 Frank Duenzl 的《Superheroes & Cosplay》三冊作品集，記錄聖地牙哥動漫展、東京街頭與攝影棚的角色扮演。",
-        "en": "Frank Duenzl’s three-part Superheroes & Cosplay portfolio, from San Diego Comic-Con to street and studio portraits in Tokyo.",
-        "ja": "Frank Duenzl の全3冊の Superheroes & Cosplay 写真集。サンディエゴのコミコンと東京の街頭やスタジオで撮影。",
-        "ko": "Frank Duenzl의 3부작 Superheroes & Cosplay 사진집. 샌디에이고 코믹콘과 도쿄 거리, 스튜디오의 코스프레를 담았습니다."
+        "zh-Hans": "Shunkan 的角色扮演摄影栏目收录弗兰克·迪恩茨尔的三册摄影作品，拍摄于圣迭戈漫展及东京等地。",
+        "zh-Hant": "Shunkan 的角色扮演攝影專欄收錄法蘭克·迪恩茨爾的三冊攝影作品，拍攝於聖地牙哥動漫展及東京等地。",
+        "en": "Shunkan hosts Frank Duenzl’s three-volume Superheroes & Cosplay portfolio, featuring cosplay photography from San Diego Comic-Con and Tokyo.",
+        "ja": "Shunkanのコスプレ写真コーナーには、サンディエゴのコミコンと東京で撮影されたフランク・デュンツルの全3巻の写真集が掲載されている。",
+        "ko": "Shunkan의 코스프레 사진 코너는 샌디에이고 코믹콘과 도쿄에서 촬영한 프랭크 듀엔츨의 3권짜리 사진집을 수록한다."
       },
       "source.author": {
         "zh-Hans": "Koma source contributors",
@@ -184,6 +184,26 @@
         "en": "Koma source contributors",
         "ja": "Koma source contributors",
         "ko": "Koma source contributors"
+      }
+    }
+  },
+  "localizedDescriptions": {
+    "zh-Hans": "Shunkan 的角色扮演摄影栏目收录弗兰克·迪恩茨尔的三册摄影作品，拍摄于圣迭戈漫展及东京等地。",
+    "zh-Hant": "Shunkan 的角色扮演攝影專欄收錄法蘭克·迪恩茨爾的三冊攝影作品，拍攝於聖地牙哥動漫展及東京等地。",
+    "en": "Shunkan hosts Frank Duenzl’s three-volume Superheroes & Cosplay portfolio, featuring cosplay photography from San Diego Comic-Con and Tokyo.",
+    "ja": "Shunkanのコスプレ写真コーナーには、サンディエゴのコミコンと東京で撮影されたフランク・デュンツルの全3巻の写真集が掲載されている。",
+    "ko": "Shunkan의 코스프레 사진 코너는 샌디에이고 코믹콘과 도쿄에서 촬영한 프랭크 듀엔츨의 3권짜리 사진집을 수록한다."
+  },
+  "presentation": {
+    "version": 1,
+    "defaultLocale": "en",
+    "texts": {
+      "description": {
+        "zh-Hans": "Shunkan 的角色扮演摄影栏目收录弗兰克·迪恩茨尔的三册摄影作品，拍摄于圣迭戈漫展及东京等地。",
+        "zh-Hant": "Shunkan 的角色扮演攝影專欄收錄法蘭克·迪恩茨爾的三冊攝影作品，拍攝於聖地牙哥動漫展及東京等地。",
+        "en": "Shunkan hosts Frank Duenzl’s three-volume Superheroes & Cosplay portfolio, featuring cosplay photography from San Diego Comic-Con and Tokyo.",
+        "ja": "Shunkanのコスプレ写真コーナーには、サンディエゴのコミコンと東京で撮影されたフランク・デュンツルの全3巻の写真集が掲載されている。",
+        "ko": "Shunkan의 코스프레 사진 코너는 샌디에이고 코믹콘과 도쿄에서 촬영한 프랭크 듀엔츨의 3권짜리 사진집을 수록한다."
       }
     }
   }

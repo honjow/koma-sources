@@ -40,7 +40,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     language: "ja",
     version: env!("CARGO_PKG_VERSION"),
     api_version: "0.2",
-    description: "芳文社のまんがタイム系3誌の連載が集う公式サイト。同居生活の小さなすれ違いから、荒廃した地球で夜を食べる奇想まで楽しめます。",
+    description: "まんがタイムSquareは芳文社の公式漫画サイト。まんがタイム系の雑誌から、日常を題材にした4コマ漫画やストーリー漫画を掲載する。",
     author: "Koma source contributors",
     content_rating: "safe",
 };

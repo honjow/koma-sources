@@ -21,7 +21,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "瓜子漫画专注国产长篇网漫，从民俗奇幻到重生逆袭与修炼升级，适合挑一部慢慢追。",
+    description: "瓜子漫画是中文网络漫画网站，主要收录中国大陆的奇幻、修炼及重生题材长篇连载。",
     content_rating: "safe",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

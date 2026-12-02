@@ -1,22 +1,22 @@
 {
-  "version": "0.1.5",
+  "version": "0.1.6",
   "localizedDescriptions": {
-    "zh-Hans": "极速漫画兼收日漫长篇与经典港漫武侠，想从历史战国换到港风功夫江湖都很顺手。",
-    "zh-Hant": "極速漫畫兼收日本長篇漫畫與經典香港武俠漫畫，從戰國歷史讀到港式功夫江湖，想換口味很方便。",
-    "en": "Jisu Manga brings together long-running Japanese series and classic Hong Kong martial arts comics. Switch from Warring States history to Hong Kong kung fu whenever the mood strikes.",
-    "ja": "极速漫画では、日本の長編漫画と香港の名作武侠漫画がそろいます。戦国時代の歴史ものから香港らしいカンフーの世界へ、気分に合わせて読み替えられます。",
-    "ko": "지수만화에서는 일본 장편 만화와 고전 홍콩 무협 만화를 함께 볼 수 있습니다. 전국시대 역사물에서 홍콩식 무협으로 기분에 따라 바꿔 읽기 좋습니다."
+    "zh-Hans": "极速漫画是繁体中文漫画网站，书目包括日本长篇漫画译本及香港出版的武侠和功夫漫画。",
+    "zh-Hant": "極速漫畫是繁體中文漫畫網站，書目包括日本長篇漫畫譯本及香港出版的武俠和功夫漫畫。",
+    "en": "Jisu Manhua is a Traditional Chinese comics site featuring translated Japanese series and martial arts comics published in Hong Kong.",
+    "ja": "極速漫畫は繁体字中国語の漫画サイトで、日本の長編漫画の翻訳版と香港で出版された武侠・カンフー漫画を掲載する。",
+    "ko": "지수만화는 중국어 번체 만화 사이트로, 일본 장편 만화 번역판과 홍콩에서 출판된 무협·쿵후 만화를 수록한다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hant",
     "texts": {
       "description": {
-        "zh-Hans": "极速漫画兼收日漫长篇与经典港漫武侠，想从历史战国换到港风功夫江湖都很顺手。",
-        "zh-Hant": "極速漫畫兼收日本長篇漫畫與經典香港武俠漫畫，從戰國歷史讀到港式功夫江湖，想換口味很方便。",
-        "en": "Jisu Manga brings together long-running Japanese series and classic Hong Kong martial arts comics. Switch from Warring States history to Hong Kong kung fu whenever the mood strikes.",
-        "ja": "极速漫画では、日本の長編漫画と香港の名作武侠漫画がそろいます。戦国時代の歴史ものから香港らしいカンフーの世界へ、気分に合わせて読み替えられます。",
-        "ko": "지수만화에서는 일본 장편 만화와 고전 홍콩 무협 만화를 함께 볼 수 있습니다. 전국시대 역사물에서 홍콩식 무협으로 기분에 따라 바꿔 읽기 좋습니다."
+        "zh-Hans": "极速漫画是繁体中文漫画网站，书目包括日本长篇漫画译本及香港出版的武侠和功夫漫画。",
+        "zh-Hant": "極速漫畫是繁體中文漫畫網站，書目包括日本長篇漫畫譯本及香港出版的武俠和功夫漫畫。",
+        "en": "Jisu Manhua is a Traditional Chinese comics site featuring translated Japanese series and martial arts comics published in Hong Kong.",
+        "ja": "極速漫畫は繁体字中国語の漫画サイトで、日本の長編漫画の翻訳版と香港で出版された武侠・カンフー漫画を掲載する。",
+        "ko": "지수만화는 중국어 번체 만화 사이트로, 일본 장편 만화 번역판과 홍콩에서 출판된 무협·쿵후 만화를 수록한다."
       }
     }
   },
@@ -28,11 +28,11 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "极速漫画兼收日漫长篇与经典港漫武侠，想从历史战国换到港风功夫江湖都很顺手。",
-        "zh-Hant": "極速漫畫兼收日本長篇漫畫與經典香港武俠漫畫，從戰國歷史讀到港式功夫江湖，想換口味很方便。",
-        "en": "Jisu Manga brings together long-running Japanese series and classic Hong Kong martial arts comics. Switch from Warring States history to Hong Kong kung fu whenever the mood strikes.",
-        "ja": "极速漫画では、日本の長編漫画と香港の名作武侠漫画がそろいます。戦国時代の歴史ものから香港らしいカンフーの世界へ、気分に合わせて読み替えられます。",
-        "ko": "지수만화에서는 일본 장편 만화와 고전 홍콩 무협 만화를 함께 볼 수 있습니다. 전국시대 역사물에서 홍콩식 무협으로 기분에 따라 바꿔 읽기 좋습니다."
+        "zh-Hans": "极速漫画是繁体中文漫画网站，书目包括日本长篇漫画译本及香港出版的武侠和功夫漫画。",
+        "zh-Hant": "極速漫畫是繁體中文漫畫網站，書目包括日本長篇漫畫譯本及香港出版的武俠和功夫漫畫。",
+        "en": "Jisu Manhua is a Traditional Chinese comics site featuring translated Japanese series and martial arts comics published in Hong Kong.",
+        "ja": "極速漫畫は繁体字中国語の漫画サイトで、日本の長編漫画の翻訳版と香港で出版された武侠・カンフー漫画を掲載する。",
+        "ko": "지수만화는 중국어 번체 만화 사이트로, 일본 장편 만화 번역판과 홍콩에서 출판된 무협·쿵후 만화를 수록한다."
       }
     }
   }

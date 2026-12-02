@@ -174,11 +174,11 @@
         "ko": "코믹 가르도"
       },
       "source.description": {
-        "zh-Hans": "Overlap 把自家轻小说里的幻想世界搬进漫画。从《平凡职业造就世界最强》的深渊逆袭，到异世界奇幻里的冒险与恋情。",
-        "zh-Hant": "Overlap 把自家輕小說裡的幻想世界搬進漫畫。從《平凡職業造就世界最強》的深淵逆襲，到異世界奇幻裡的冒險與戀情。",
-        "en": "Overlap brings its light novels to comics, from the abyss-to-hero arc of Arifureta: From Commonplace to World’s Strongest to otherworldly adventures and romances.",
-        "ja": "オーバーラップのライトノベルを漫画で。『ありふれた職業で世界最強』の奈落からの逆転劇をはじめ、異世界の冒険や恋が楽しめます。",
-        "ko": "오버랩의 라이트 노벨 속 세계를 만화로 만납니다. 《흔해빠진 직업으로 세계최강》의 나락에서 시작되는 역전극부터 이세계의 모험과 로맨스까지 이어집니다."
+        "zh-Hans": "日本出版社 Overlap 旗下的网络漫画杂志，刊载轻小说改编漫画与日语原创连载。",
+        "zh-Hant": "日本出版社 Overlap 旗下的網路漫畫雜誌，刊載輕小說改編漫畫與日語原創連載。",
+        "en": "Comic Gardo is a Japanese web manga magazine published by Overlap. It publishes light novel adaptations and original serials.",
+        "ja": "コミックガルドはオーバーラップのウェブ漫画誌で、ライトノベルの漫画化作品やオリジナル連載を掲載する。",
+        "ko": "코믹 가르도는 일본 출판사 오버랩의 웹 만화 잡지로, 라이트노벨을 각색한 만화와 오리지널 연재작을 싣는다."
       }
     }
   },
@@ -193,24 +193,24 @@
     }
   ],
   "localizedDescriptions": {
-    "zh-Hans": "Overlap 把自家轻小说里的幻想世界搬进漫画。从《平凡职业造就世界最强》的深渊逆袭，到异世界奇幻里的冒险与恋情。",
-    "zh-Hant": "Overlap 把自家輕小說裡的幻想世界搬進漫畫。從《平凡職業造就世界最強》的深淵逆襲，到異世界奇幻裡的冒險與戀情。",
-    "en": "Overlap brings its light novels to comics, from the abyss-to-hero arc of Arifureta: From Commonplace to World’s Strongest to otherworldly adventures and romances.",
-    "ja": "オーバーラップのライトノベルを漫画で。『ありふれた職業で世界最強』の奈落からの逆転劇をはじめ、異世界の冒険や恋が楽しめます。",
-    "ko": "오버랩의 라이트 노벨 속 세계를 만화로 만납니다. 《흔해빠진 직업으로 세계최강》의 나락에서 시작되는 역전극부터 이세계의 모험과 로맨스까지 이어집니다."
+    "zh-Hans": "日本出版社 Overlap 旗下的网络漫画杂志，刊载轻小说改编漫画与日语原创连载。",
+    "zh-Hant": "日本出版社 Overlap 旗下的網路漫畫雜誌，刊載輕小說改編漫畫與日語原創連載。",
+    "en": "Comic Gardo is a Japanese web manga magazine published by Overlap. It publishes light novel adaptations and original serials.",
+    "ja": "コミックガルドはオーバーラップのウェブ漫画誌で、ライトノベルの漫画化作品やオリジナル連載を掲載する。",
+    "ko": "코믹 가르도는 일본 출판사 오버랩의 웹 만화 잡지로, 라이트노벨을 각색한 만화와 오리지널 연재작을 싣는다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "ja",
     "texts": {
       "description": {
-        "zh-Hans": "Overlap 把自家轻小说里的幻想世界搬进漫画。从《平凡职业造就世界最强》的深渊逆袭，到异世界奇幻里的冒险与恋情。",
-        "zh-Hant": "Overlap 把自家輕小說裡的幻想世界搬進漫畫。從《平凡職業造就世界最強》的深淵逆襲，到異世界奇幻裡的冒險與戀情。",
-        "en": "Overlap brings its light novels to comics, from the abyss-to-hero arc of Arifureta: From Commonplace to World’s Strongest to otherworldly adventures and romances.",
-        "ja": "オーバーラップのライトノベルを漫画で。『ありふれた職業で世界最強』の奈落からの逆転劇をはじめ、異世界の冒険や恋が楽しめます。",
-        "ko": "오버랩의 라이트 노벨 속 세계를 만화로 만납니다. 《흔해빠진 직업으로 세계최강》의 나락에서 시작되는 역전극부터 이세계의 모험과 로맨스까지 이어집니다."
+        "zh-Hans": "日本出版社 Overlap 旗下的网络漫画杂志，刊载轻小说改编漫画与日语原创连载。",
+        "zh-Hant": "日本出版社 Overlap 旗下的網路漫畫雜誌，刊載輕小說改編漫畫與日語原創連載。",
+        "en": "Comic Gardo is a Japanese web manga magazine published by Overlap. It publishes light novel adaptations and original serials.",
+        "ja": "コミックガルドはオーバーラップのウェブ漫画誌で、ライトノベルの漫画化作品やオリジナル連載を掲載する。",
+        "ko": "코믹 가르도는 일본 출판사 오버랩의 웹 만화 잡지로, 라이트노벨을 각색한 만화와 오리지널 연재작을 싣는다."
       }
     }
   },
-  "version": "0.1.1"
+  "version": "0.1.2"
 }

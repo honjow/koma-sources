@@ -27,12 +27,32 @@
     "defaultLocale": "zh-Hans",
     "messages": {
       "source.description": {
-        "zh-Hans": "vomic 漫适合挖中文同人和短篇：从动漫、游戏角色的日常脑洞，到原创四格和安科连载，常能看到作者对熟悉角色的不同演绎。",
-        "zh-Hant": "vomic 漫適合挖掘中文同人和短篇。從動漫、遊戲角色的日常想像，到原創四格和安科連載，常能看到作者對熟悉角色的不同演繹。",
-        "en": "Vomic is a place to dig for Chinese-language fan comics and shorts. Alongside original four-panel comics and dice-driven serials, you’ll find artists putting their own spin on familiar anime and game characters.",
-        "ja": "vomic 漫は中国語の二次創作や短編を掘り出すのにぴったり。アニメやゲームのキャラクターの日常を描いた漫画のほか、オリジナルの4コマやダイスで展開が決まる連載も見つかります。",
-        "ko": "vomic은 중국어 팬 만화와 단편을 발굴하기 좋은 곳입니다. 애니메이션과 게임 캐릭터의 일상을 새롭게 그린 작품부터 창작 네 컷 만화와 주사위로 전개를 정하는 연재물까지 만날 수 있습니다."
+        "zh-Hans": "中文漫画创作社区，以动漫和游戏同人短篇为主，也刊载原创四格漫画及由掷骰决定情节的安科连载。",
+        "zh-Hant": "中文漫畫創作社群，以動漫和遊戲同人短篇為主，也刊載原創四格漫畫及由擲骰決定情節的安科連載。",
+        "en": "Vomic is a Chinese-language comics community with anime and game fan comics, original four-panel strips and dice-driven serials.",
+        "ja": "vomic 漫は中国語の漫画投稿コミュニティ。アニメやゲームの二次創作短編、オリジナルの4コマ、ダイスで展開を決める連載を掲載する。",
+        "ko": "vomic은 중국어 만화 창작 커뮤니티로, 애니메이션과 게임의 팬 만화 단편, 창작 네 컷 만화, 주사위로 전개를 정하는 연재작을 싣는다."
       }
     }
+  },
+  "presentation": {
+    "version": 1,
+    "defaultLocale": "zh-Hans",
+    "texts": {
+      "description": {
+        "zh-Hans": "中文漫画创作社区，以动漫和游戏同人短篇为主，也刊载原创四格漫画及由掷骰决定情节的安科连载。",
+        "zh-Hant": "中文漫畫創作社群，以動漫和遊戲同人短篇為主，也刊載原創四格漫畫及由擲骰決定情節的安科連載。",
+        "en": "Vomic is a Chinese-language comics community with anime and game fan comics, original four-panel strips and dice-driven serials.",
+        "ja": "vomic 漫は中国語の漫画投稿コミュニティ。アニメやゲームの二次創作短編、オリジナルの4コマ、ダイスで展開を決める連載を掲載する。",
+        "ko": "vomic은 중국어 만화 창작 커뮤니티로, 애니메이션과 게임의 팬 만화 단편, 창작 네 컷 만화, 주사위로 전개를 정하는 연재작을 싣는다."
+      }
+    }
+  },
+  "localizedDescriptions": {
+    "zh-Hans": "中文漫画创作社区，以动漫和游戏同人短篇为主，也刊载原创四格漫画及由掷骰决定情节的安科连载。",
+    "zh-Hant": "中文漫畫創作社群，以動漫和遊戲同人短篇為主，也刊載原創四格漫畫及由擲骰決定情節的安科連載。",
+    "en": "Vomic is a Chinese-language comics community with anime and game fan comics, original four-panel strips and dice-driven serials.",
+    "ja": "vomic 漫は中国語の漫画投稿コミュニティ。アニメやゲームの二次創作短編、オリジナルの4コマ、ダイスで展開を決める連載を掲載する。",
+    "ko": "vomic은 중국어 만화 창작 커뮤니티로, 애니메이션과 게임의 팬 만화 단편, 창작 네 컷 만화, 주사위로 전개를 정하는 연재작을 싣는다."
   }
 }

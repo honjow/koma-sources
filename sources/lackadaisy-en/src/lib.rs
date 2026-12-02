@@ -8,7 +8,7 @@ const CLIENT: &str = "Koma-Source-lackadaisy-en/0.1.0";
 const HAS_SETTINGS: bool = true;
 const HAS_FILTERS: bool = true;
 const ORDER_KEY: &str = "chapterOrder_ld";
-const DESCRIPTION: &str = "In Prohibition-era St. Louis, a crew of cats runs liquor for a speakeasy. Vintage linework evokes Jazz Age streets and clothes, with dry humor amid the gangland trouble.";
+const DESCRIPTION: &str = "Lackadaisy is an English-language webcomic by Tracy Butler about anthropomorphic cats involved in the liquor trade in Prohibition-era St. Louis.";
 const METADATA: &[u8] = include_bytes!("../metadata.json");
 const SOURCE_INFO: SourceInfo = SourceInfo {
     id: ID,

@@ -132,11 +132,11 @@
         "ko": "이치진 플러스"
       },
       "source.description": {
-        "zh-Hans": "一迅社旗下多家漫画编辑部齐聚一站，有百合姬的女孩恋爱、REX 的冒险连载、HOWL 的怪谈和 POOL 的日常恋爱喜剧。",
-        "zh-Hant": "一迅社旗下多家漫畫編輯部齊聚一站，有百合姬的女孩戀愛、REX 的冒險連載、HOWL 的怪談和 POOL 的日常戀愛喜劇。",
-        "en": "Ichijinsha brings its imprints together on Ichijin Plus, from Comic Yuri Hime’s girls’ love and Comic REX’s adventures to comic HOWL’s horror and comic POOL’s everyday rom-coms.",
-        "ja": "一迅社のレーベルを一か所で。コミック百合姫の恋、Comic REXの冒険、comic HOWLの怪談、comic POOLの日常ラブコメが楽しめます。",
-        "ko": "이치진샤의 여러 레이블을 한곳에서 만납니다. 코믹 유리히메의 백합물부터 코믹 REX의 모험, 코믹 HOWL의 괴담, 코믹 POOL의 일상 로맨틱 코미디까지 읽을 수 있습니다."
+        "zh-Hans": "一迅Plus是一迅社的官方漫画平台，刊载《Comic百合姬》《Comic REX》及旗下网络漫画品牌的作品。",
+        "zh-Hant": "一迅Plus是一迅社的官方漫畫平台，刊載《Comic百合姬》《Comic REX》及旗下網路漫畫品牌的作品。",
+        "en": "Ichijin Plus is Ichijinsha’s official manga platform, publishing Japanese works from Comic Yuri Hime, Comic REX and the publisher’s web manga imprints.",
+        "ja": "一迅プラスは一迅社の公式漫画サイトで、『コミック百合姫』『月刊Comic REX』や同社のウェブ漫画レーベルの作品を掲載する。",
+        "ko": "이치진 플러스는 이치진샤의 공식 만화 플랫폼으로, 《코믹 유리히메》와 《코믹 REX》를 비롯해 자사 웹만화 레이블의 일본어 작품을 게재한다."
       },
       "collection.all": {
         "zh-Hans": "全部作品",
@@ -395,5 +395,25 @@
     "ja": "一迅プラス",
     "ko": "이치진 플러스"
   },
-  "version": "0.1.1"
+  "version": "0.1.2",
+  "localizedDescriptions": {
+    "zh-Hans": "一迅Plus是一迅社的官方漫画平台，刊载《Comic百合姬》《Comic REX》及旗下网络漫画品牌的作品。",
+    "zh-Hant": "一迅Plus是一迅社的官方漫畫平台，刊載《Comic百合姬》《Comic REX》及旗下網路漫畫品牌的作品。",
+    "en": "Ichijin Plus is Ichijinsha’s official manga platform, publishing Japanese works from Comic Yuri Hime, Comic REX and the publisher’s web manga imprints.",
+    "ja": "一迅プラスは一迅社の公式漫画サイトで、『コミック百合姫』『月刊Comic REX』や同社のウェブ漫画レーベルの作品を掲載する。",
+    "ko": "이치진 플러스는 이치진샤의 공식 만화 플랫폼으로, 《코믹 유리히메》와 《코믹 REX》를 비롯해 자사 웹만화 레이블의 일본어 작품을 게재한다."
+  },
+  "presentation": {
+    "version": 1,
+    "defaultLocale": "ja",
+    "texts": {
+      "description": {
+        "zh-Hans": "一迅Plus是一迅社的官方漫画平台，刊载《Comic百合姬》《Comic REX》及旗下网络漫画品牌的作品。",
+        "zh-Hant": "一迅Plus是一迅社的官方漫畫平台，刊載《Comic百合姬》《Comic REX》及旗下網路漫畫品牌的作品。",
+        "en": "Ichijin Plus is Ichijinsha’s official manga platform, publishing Japanese works from Comic Yuri Hime, Comic REX and the publisher’s web manga imprints.",
+        "ja": "一迅プラスは一迅社の公式漫画サイトで、『コミック百合姫』『月刊Comic REX』や同社のウェブ漫画レーベルの作品を掲載する。",
+        "ko": "이치진 플러스는 이치진샤의 공식 만화 플랫폼으로, 《코믹 유리히메》와 《코믹 REX》를 비롯해 자사 웹만화 레이블의 일본어 작품을 게재한다."
+      }
+    }
+  }
 }

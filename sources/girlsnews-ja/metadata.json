@@ -4,7 +4,7 @@
   "homepage": "https://www.girlsnews.tv/",
   "language": "ja",
   "author": "Koma source contributors",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "minAppVersion": "1.5.5",
   "icon": "icon.png",
   "nsfw": false,
@@ -221,31 +221,31 @@
         "ko": "GirlsNews"
       },
       "source.description": {
-        "zh-Hans": "从秋叶原小剧场的偶像演出到声优写真拍摄，照片留住新团体初次登台的紧张，也让人看到唱跳之外的个人表达。",
-        "zh-Hant": "從秋葉原小劇場的偶像演出到聲優寫真拍攝，照片留住新團體初次登臺的緊張，也讓人看到唱跳之外的個人表達。",
-        "en": "From small idol shows in Akihabara to voice actors’ photobook shoots, GirlsNews catches the nerves of a group’s first performance and the personalities beyond the choreography.",
-        "ja": "秋葉原の小劇場でのアイドルライブから声優の写真集撮影まで。初ステージの緊張も、歌やダンスとは違う素顔も写真に残します。",
-        "ko": "아키하바라 소극장의 아이돌 공연부터 성우 화보 촬영까지, 첫 무대의 긴장감과 노래와 춤 뒤에 숨은 개성을 사진으로 전합니다."
+        "zh-Hans": "日本娱乐新闻网站，以偶像团体和声优为主要报道对象，刊载演出现场照片及写真集资讯。",
+        "zh-Hant": "日本娛樂新聞網站，以偶像團體和聲優為主要報導對象，刊載演出現場照片及寫真集資訊。",
+        "en": "GirlsNews is a Japanese entertainment news site covering idol groups and voice actors through event photography and photobook reporting.",
+        "ja": "GirlsNews はアイドルグループや声優を主に扱う日本の芸能ニュースサイトで、公演写真や写真集に関する記事を掲載する。",
+        "ko": "걸스뉴스는 아이돌 그룹과 성우를 주로 다루는 일본 연예 뉴스 사이트로, 공연 현장 사진과 화보집 소식을 게재한다."
       }
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "从秋叶原小剧场的偶像演出到声优写真拍摄，照片留住新团体初次登台的紧张，也让人看到唱跳之外的个人表达。",
-    "zh-Hant": "從秋葉原小劇場的偶像演出到聲優寫真拍攝，照片留住新團體初次登臺的緊張，也讓人看到唱跳之外的個人表達。",
-    "en": "From small idol shows in Akihabara to voice actors’ photobook shoots, GirlsNews catches the nerves of a group’s first performance and the personalities beyond the choreography.",
-    "ja": "秋葉原の小劇場でのアイドルライブから声優の写真集撮影まで。初ステージの緊張も、歌やダンスとは違う素顔も写真に残します。",
-    "ko": "아키하바라 소극장의 아이돌 공연부터 성우 화보 촬영까지, 첫 무대의 긴장감과 노래와 춤 뒤에 숨은 개성을 사진으로 전합니다."
+    "zh-Hans": "日本娱乐新闻网站，以偶像团体和声优为主要报道对象，刊载演出现场照片及写真集资讯。",
+    "zh-Hant": "日本娛樂新聞網站，以偶像團體和聲優為主要報導對象，刊載演出現場照片及寫真集資訊。",
+    "en": "GirlsNews is a Japanese entertainment news site covering idol groups and voice actors through event photography and photobook reporting.",
+    "ja": "GirlsNews はアイドルグループや声優を主に扱う日本の芸能ニュースサイトで、公演写真や写真集に関する記事を掲載する。",
+    "ko": "걸스뉴스는 아이돌 그룹과 성우를 주로 다루는 일본 연예 뉴스 사이트로, 공연 현장 사진과 화보집 소식을 게재한다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "en",
     "texts": {
       "description": {
-        "zh-Hans": "从秋叶原小剧场的偶像演出到声优写真拍摄，照片留住新团体初次登台的紧张，也让人看到唱跳之外的个人表达。",
-        "zh-Hant": "從秋葉原小劇場的偶像演出到聲優寫真拍攝，照片留住新團體初次登臺的緊張，也讓人看到唱跳之外的個人表達。",
-        "en": "From small idol shows in Akihabara to voice actors’ photobook shoots, GirlsNews catches the nerves of a group’s first performance and the personalities beyond the choreography.",
-        "ja": "秋葉原の小劇場でのアイドルライブから声優の写真集撮影まで。初ステージの緊張も、歌やダンスとは違う素顔も写真に残します。",
-        "ko": "아키하바라 소극장의 아이돌 공연부터 성우 화보 촬영까지, 첫 무대의 긴장감과 노래와 춤 뒤에 숨은 개성을 사진으로 전합니다."
+        "zh-Hans": "日本娱乐新闻网站，以偶像团体和声优为主要报道对象，刊载演出现场照片及写真集资讯。",
+        "zh-Hant": "日本娛樂新聞網站，以偶像團體和聲優為主要報導對象，刊載演出現場照片及寫真集資訊。",
+        "en": "GirlsNews is a Japanese entertainment news site covering idol groups and voice actors through event photography and photobook reporting.",
+        "ja": "GirlsNews はアイドルグループや声優を主に扱う日本の芸能ニュースサイトで、公演写真や写真集に関する記事を掲載する。",
+        "ko": "걸스뉴스는 아이돌 그룹과 성우를 주로 다루는 일본 연예 뉴스 사이트로, 공연 현장 사진과 화보집 소식을 게재한다."
       }
     }
   }

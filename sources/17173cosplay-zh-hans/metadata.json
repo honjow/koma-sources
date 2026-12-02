@@ -4,7 +4,7 @@
   "homepage": "https://news.17173.com/list/cos/index.shtml",
   "language": "zh-Hans",
   "author": "Koma source contributors",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "nsfw": false,
   "contentRating": "suggestive",
   "minAppVersion": "1.5.5",
@@ -174,11 +174,11 @@
         "ko": "17173 Cosplay"
       },
       "source.description": {
-        "zh-Hans": "老牌游戏门户 17173 的 COS 专栏常把角色名和出镜者一起放在标题里。从国产网游到动画，喜欢的角色有了真人演绎，也能顺着名字发现更多同好作品。",
-        "zh-Hant": "老牌遊戲入口網站 17173 的 COS 專欄常把角色名和出鏡者一起放在標題裡。從中國網遊到動畫，喜歡的角色有了真人演繹，也能循著名字發現更多同好作品。",
-        "en": "Long-running Chinese gaming portal 17173 spotlights cosplay from Chinese online games and anime. Posts often name both the character and the cosplayer, so a familiar face can lead you to a new fan creator.",
-        "ja": "中国の老舗ゲーム情報サイト「17173」のコスプレ特集。中国のオンラインゲームやアニメのキャラクターが登場し、見出しからキャラ名とレイヤー名の両方を知ることもできます。",
-        "ko": "중국의 오래된 게임 포털 17173의 코스프레 코너입니다. 중국 온라인 게임부터 애니메이션까지, 게시물 제목에 캐릭터와 코스어 이름이 함께 실려 좋아하는 캐릭터를 통해 새로운 창작자를 만날 수 있습니다."
+        "zh-Hans": "中国游戏资讯门户17173的角色扮演栏目，刊载游戏和动画角色的扮装摄影图集。",
+        "zh-Hant": "中國遊戲資訊入口網站17173的角色扮演專欄，刊載遊戲與動畫角色的扮裝攝影圖集。",
+        "en": "The cosplay section of the Chinese games news portal 17173 publishes photo galleries of costumes based on video game and anime characters.",
+        "ja": "中国のゲーム情報ポータル17173のコスプレ欄。ゲームやアニメのキャラクターに扮した写真を掲載する。",
+        "ko": "중국 게임 정보 포털 17173의 코스프레 코너로, 게임과 애니메이션 캐릭터를 재현한 사진을 게재한다."
       },
       "source.author": {
         "zh-Hans": "Koma source contributors",
@@ -221,6 +221,26 @@
         "en": "No game link",
         "ja": "ゲーム関連なし",
         "ko": "게임 연결 없음"
+      }
+    }
+  },
+  "localizedDescriptions": {
+    "zh-Hans": "中国游戏资讯门户17173的角色扮演栏目，刊载游戏和动画角色的扮装摄影图集。",
+    "zh-Hant": "中國遊戲資訊入口網站17173的角色扮演專欄，刊載遊戲與動畫角色的扮裝攝影圖集。",
+    "en": "The cosplay section of the Chinese games news portal 17173 publishes photo galleries of costumes based on video game and anime characters.",
+    "ja": "中国のゲーム情報ポータル17173のコスプレ欄。ゲームやアニメのキャラクターに扮した写真を掲載する。",
+    "ko": "중국 게임 정보 포털 17173의 코스프레 코너로, 게임과 애니메이션 캐릭터를 재현한 사진을 게재한다."
+  },
+  "presentation": {
+    "version": 1,
+    "defaultLocale": "zh-Hans",
+    "texts": {
+      "description": {
+        "zh-Hans": "中国游戏资讯门户17173的角色扮演栏目，刊载游戏和动画角色的扮装摄影图集。",
+        "zh-Hant": "中國遊戲資訊入口網站17173的角色扮演專欄，刊載遊戲與動畫角色的扮裝攝影圖集。",
+        "en": "The cosplay section of the Chinese games news portal 17173 publishes photo galleries of costumes based on video game and anime characters.",
+        "ja": "中国のゲーム情報ポータル17173のコスプレ欄。ゲームやアニメのキャラクターに扮した写真を掲載する。",
+        "ko": "중국 게임 정보 포털 17173의 코스프레 코너로, 게임과 애니메이션 캐릭터를 재현한 사진을 게재한다."
       }
     }
   }

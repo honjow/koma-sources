@@ -19,7 +19,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "en",
     author: "Koma",
-    description: "English-language comics put major publishers’ superheroes alongside the small-scale stories of independent creators, with plenty of room to discover a different pace and art style.",
+    description: "The English-language catalogue of the digital comics platform GlobalComix includes works from commercial publishers and independent creators.",
     content_rating: "nsfw",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

@@ -1,22 +1,22 @@
 {
-  "version": "0.1.7",
+  "version": "0.1.8",
   "localizedDescriptions": {
-    "zh-Hans": "龙禁漫有中文成人连载，也有用 3D 画面讲故事的短篇。想长期追一部作品，或找一部已经完结的漫画一口气读完，都有得选。",
-    "zh-Hant": "龍禁漫有中文成人連載，也有用 3D 畫面說故事的短篇。想長期追一部作品，或找一部已經完結的漫畫一口氣讀完，都有得選。",
-    "en": "Longjm carries adult comics in Chinese, from ongoing series to short stories told with 3D artwork. Pick a serial to follow or a completed story to read in one sitting.",
-    "ja": "龍禁漫には中国語の成人向け連載や、3Dの絵で描かれた短編があります。連載を追いたいときも、完結作を一気に読みたいときも選べます。",
-    "ko": "룽진만에는 중국어 성인 연재 만화와 3D 그래픽으로 그린 단편이 있습니다. 연재작을 꾸준히 따라가거나 완결작을 한 번에 읽고 싶을 때 고를 수 있습니다."
+    "zh-Hans": "龙禁漫是中文成人漫画网站，收录连载与完结漫画，部分短篇采用三维渲染画面。",
+    "zh-Hant": "龍禁漫是中文成人漫畫網站，收錄連載與完結漫畫，部分短篇採用三維算圖。",
+    "en": "Longjm is a Chinese-language adult comics site with ongoing and completed series, including short works made with 3D rendering.",
+    "ja": "龍禁漫は中国語の成人向け漫画サイト。連載中の作品と完結作を掲載し、短編には3Dレンダリングを用いた作品もある。",
+    "ko": "룽진만은 중국어 성인 만화 사이트로, 연재작과 완결작을 수록하며 일부 단편은 3D 렌더링으로 제작됐다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hans",
     "texts": {
       "description": {
-        "zh-Hans": "龙禁漫有中文成人连载，也有用 3D 画面讲故事的短篇。想长期追一部作品，或找一部已经完结的漫画一口气读完，都有得选。",
-        "zh-Hant": "龍禁漫有中文成人連載，也有用 3D 畫面說故事的短篇。想長期追一部作品，或找一部已經完結的漫畫一口氣讀完，都有得選。",
-        "en": "Longjm carries adult comics in Chinese, from ongoing series to short stories told with 3D artwork. Pick a serial to follow or a completed story to read in one sitting.",
-        "ja": "龍禁漫には中国語の成人向け連載や、3Dの絵で描かれた短編があります。連載を追いたいときも、完結作を一気に読みたいときも選べます。",
-        "ko": "룽진만에는 중국어 성인 연재 만화와 3D 그래픽으로 그린 단편이 있습니다. 연재작을 꾸준히 따라가거나 완결작을 한 번에 읽고 싶을 때 고를 수 있습니다."
+        "zh-Hans": "龙禁漫是中文成人漫画网站，收录连载与完结漫画，部分短篇采用三维渲染画面。",
+        "zh-Hant": "龍禁漫是中文成人漫畫網站，收錄連載與完結漫畫，部分短篇採用三維算圖。",
+        "en": "Longjm is a Chinese-language adult comics site with ongoing and completed series, including short works made with 3D rendering.",
+        "ja": "龍禁漫は中国語の成人向け漫画サイト。連載中の作品と完結作を掲載し、短編には3Dレンダリングを用いた作品もある。",
+        "ko": "룽진만은 중국어 성인 만화 사이트로, 연재작과 완결작을 수록하며 일부 단편은 3D 렌더링으로 제작됐다."
       }
     }
   },
@@ -39,11 +39,11 @@
     "defaultLocale": "zh-Hans",
     "messages": {
       "source.description": {
-        "zh-Hans": "龙禁漫有中文成人连载，也有用 3D 画面讲故事的短篇。想长期追一部作品，或找一部已经完结的漫画一口气读完，都有得选。",
-        "zh-Hant": "龍禁漫有中文成人連載，也有用 3D 畫面說故事的短篇。想長期追一部作品，或找一部已經完結的漫畫一口氣讀完，都有得選。",
-        "en": "Longjm carries adult comics in Chinese, from ongoing series to short stories told with 3D artwork. Pick a serial to follow or a completed story to read in one sitting.",
-        "ja": "龍禁漫には中国語の成人向け連載や、3Dの絵で描かれた短編があります。連載を追いたいときも、完結作を一気に読みたいときも選べます。",
-        "ko": "룽진만에는 중국어 성인 연재 만화와 3D 그래픽으로 그린 단편이 있습니다. 연재작을 꾸준히 따라가거나 완결작을 한 번에 읽고 싶을 때 고를 수 있습니다."
+        "zh-Hans": "龙禁漫是中文成人漫画网站，收录连载与完结漫画，部分短篇采用三维渲染画面。",
+        "zh-Hant": "龍禁漫是中文成人漫畫網站，收錄連載與完結漫畫，部分短篇採用三維算圖。",
+        "en": "Longjm is a Chinese-language adult comics site with ongoing and completed series, including short works made with 3D rendering.",
+        "ja": "龍禁漫は中国語の成人向け漫画サイト。連載中の作品と完結作を掲載し、短編には3Dレンダリングを用いた作品もある。",
+        "ko": "룽진만은 중국어 성인 만화 사이트로, 연재작과 완결작을 수록하며 일부 단편은 3D 렌더링으로 제작됐다."
       }
     }
   }

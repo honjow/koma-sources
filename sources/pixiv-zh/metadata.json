@@ -1,23 +1,23 @@
 {
-  "version": "0.1.20",
+  "version": "0.1.21",
   "supportsFilters": false,
   "localizedDescriptions": {
-    "zh-Hans": "在 pixiv 读创作者自己发的全年龄漫画。可以先看一篇独立短作，喜欢这个画风或人物，再顺着作者和系列接着读。",
-    "zh-Hant": "在 pixiv 讀創作者自己發表的全年齡漫畫。可以先看一篇獨立短作，喜歡這個畫風或人物，再順著作者和系列接著讀。",
-    "en": "Read all-ages comics posted by their creators on pixiv. Start with a standalone short, then follow the artist or series if you want more of the same art or characters.",
-    "ja": "pixivに作家が投稿した全年齢向け漫画を楽しめます。まずは読み切りを一つ。絵柄や登場人物が気に入ったら、作家やシリーズをたどって続けて読めます。",
-    "ko": "pixiv에서 창작자가 직접 올린 전 연령 만화를 읽을 수 있습니다. 짧은 단편부터 읽어 보고, 그림체나 인물이 마음에 들면 작가나 시리즈를 따라가 보세요."
+    "zh-Hans": "pixiv 是日本插画与漫画投稿社区，此漫画目录收录创作者发布的全年龄单篇与原创系列。",
+    "zh-Hant": "pixiv 是日本插畫與漫畫投稿社群，此漫畫目錄收錄創作者發表的全年齡單篇與原創系列。",
+    "en": "pixiv is a Japanese illustration and manga community. This comics catalog includes all-ages one-shots and original series posted by creators.",
+    "ja": "pixivは日本のイラスト・漫画投稿コミュニティで、この漫画コーナーには投稿者による全年齢向けの読み切りやオリジナルシリーズが掲載されている。",
+    "ko": "pixiv는 일본의 일러스트·만화 투고 커뮤니티다. 이 만화 목록은 창작자가 올린 전 연령 단편과 오리지널 연재작을 수록한다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hant",
     "texts": {
       "description": {
-        "zh-Hans": "在 pixiv 读创作者自己发的全年龄漫画。可以先看一篇独立短作，喜欢这个画风或人物，再顺着作者和系列接着读。",
-        "zh-Hant": "在 pixiv 讀創作者自己發表的全年齡漫畫。可以先看一篇獨立短作，喜歡這個畫風或人物，再順著作者和系列接著讀。",
-        "en": "Read all-ages comics posted by their creators on pixiv. Start with a standalone short, then follow the artist or series if you want more of the same art or characters.",
-        "ja": "pixivに作家が投稿した全年齢向け漫画を楽しめます。まずは読み切りを一つ。絵柄や登場人物が気に入ったら、作家やシリーズをたどって続けて読めます。",
-        "ko": "pixiv에서 창작자가 직접 올린 전 연령 만화를 읽을 수 있습니다. 짧은 단편부터 읽어 보고, 그림체나 인물이 마음에 들면 작가나 시리즈를 따라가 보세요."
+        "zh-Hans": "pixiv 是日本插画与漫画投稿社区，此漫画目录收录创作者发布的全年龄单篇与原创系列。",
+        "zh-Hant": "pixiv 是日本插畫與漫畫投稿社群，此漫畫目錄收錄創作者發表的全年齡單篇與原創系列。",
+        "en": "pixiv is a Japanese illustration and manga community. This comics catalog includes all-ages one-shots and original series posted by creators.",
+        "ja": "pixivは日本のイラスト・漫画投稿コミュニティで、この漫画コーナーには投稿者による全年齢向けの読み切りやオリジナルシリーズが掲載されている。",
+        "ko": "pixiv는 일본의 일러스트·만화 투고 커뮤니티다. 이 만화 목록은 창작자가 올린 전 연령 단편과 오리지널 연재작을 수록한다."
       }
     }
   },
@@ -48,11 +48,11 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "在 pixiv 读创作者自己发的全年龄漫画。可以先看一篇独立短作，喜欢这个画风或人物，再顺着作者和系列接着读。",
-        "zh-Hant": "在 pixiv 讀創作者自己發表的全年齡漫畫。可以先看一篇獨立短作，喜歡這個畫風或人物，再順著作者和系列接著讀。",
-        "en": "Read all-ages comics posted by their creators on pixiv. Start with a standalone short, then follow the artist or series if you want more of the same art or characters.",
-        "ja": "pixivに作家が投稿した全年齢向け漫画を楽しめます。まずは読み切りを一つ。絵柄や登場人物が気に入ったら、作家やシリーズをたどって続けて読めます。",
-        "ko": "pixiv에서 창작자가 직접 올린 전 연령 만화를 읽을 수 있습니다. 짧은 단편부터 읽어 보고, 그림체나 인물이 마음에 들면 작가나 시리즈를 따라가 보세요."
+        "zh-Hans": "pixiv 是日本插画与漫画投稿社区，此漫画目录收录创作者发布的全年龄单篇与原创系列。",
+        "zh-Hant": "pixiv 是日本插畫與漫畫投稿社群，此漫畫目錄收錄創作者發表的全年齡單篇與原創系列。",
+        "en": "pixiv is a Japanese illustration and manga community. This comics catalog includes all-ages one-shots and original series posted by creators.",
+        "ja": "pixivは日本のイラスト・漫画投稿コミュニティで、この漫画コーナーには投稿者による全年齢向けの読み切りやオリジナルシリーズが掲載されている。",
+        "ko": "pixiv는 일본의 일러스트·만화 투고 커뮤니티다. 이 만화 목록은 창작자가 올린 전 연령 단편과 오리지널 연재작을 수록한다."
       }
     }
   }

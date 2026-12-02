@@ -15,7 +15,7 @@ fn selected_base(r: &[u8]) -> &'static [u8] {
         _ => BASE,
     }
 }
-const SOURCE_INFO: SourceInfo = SourceInfo { id:"com.manhuashe.koma", name:"漫画社 (Manhuashe)", version:env!("CARGO_PKG_VERSION"), api_version:"0.2",language:"zh",author:"Koma",description: "漫畫社的熱門榜常見網文改編的中國長篇漫畫，從宗門修煉鬥到末世求生。想一口氣看完整個故事，也有專門的完結書架。",content_rating:"nsfw" };
+const SOURCE_INFO: SourceInfo = SourceInfo { id:"com.manhuashe.koma", name:"漫画社 (Manhuashe)", version:env!("CARGO_PKG_VERSION"), api_version:"0.2",language:"zh",author:"Koma",description: "漫畫社是以中國長篇網漫為主的中文漫畫網站，收錄網路小說改編的修真、末世題材連載及完結作品。",content_rating:"nsfw" };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {
     search: true,
     manga_detail: true,

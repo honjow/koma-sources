@@ -46,7 +46,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "以中文译本为主的韩国条漫站，男男恋爱从现代关系写到贵族宫廷，彩色长条分镜把人物之间的拉扯慢慢铺开。",
+    description: "以韩国彩色条漫中文译本为主的网站，书目以男男恋爱漫画为主，涵盖现代与宫廷题材。",
     content_rating: "nsfw",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

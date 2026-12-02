@@ -4,7 +4,7 @@
   "homepage": "https://mavo.takekuma.jp/",
   "language": "ja",
   "author": "Koma source contributors",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "minAppVersion": "1.5.5",
   "icon": "icon.png",
   "nsfw": false,
@@ -186,11 +186,11 @@
         "ko": "주간 순위"
       },
       "source.description": {
-        "zh-Hans": "日本知名漫画编辑竹熊健太郎创办主编的先锋独立网漫杂志，跳脱商业条框，免费连载资深名家与地下新锐的实验性、异色与幽默漫画。",
-        "zh-Hant": "日本知名漫畫編輯竹熊健太郎創辦主編的先鋒獨立網漫雜誌，跳脫商業條框，免費連載資深名家與地下新銳的實驗性、異色與幽默漫畫。",
-        "en": "Alternative online manga magazine founded and edited by Kentaro Takekuma, featuring free experimental, offbeat and creator-driven serials and shorts outside mainstream commercial molds.",
-        "ja": "漫画編集者・竹熊健太郎が主宰するインディーズWeb漫画誌。商業枠にとらわれない実力派や新鋭の実験的・異色作からユーモア短編まで無料で読めます。",
-        "ko": "유명 만화 편집자 다케쿠마 겐타로가 창간·편집하는 독립 웹만화 잡지로, 상업 틀에서 벗어난 실험적이고 개성 넘치는 연재작과 단편을 무료로 감상할 수 있습니다."
+        "zh-Hans": "日本漫画编辑竹熊健太郎创办并主编的独立网络漫画杂志，刊载实验性漫画、原创连载与新人短篇。",
+        "zh-Hant": "日本漫畫編輯竹熊健太郎創辦並主編的獨立網路漫畫雜誌，刊載實驗性漫畫、原創連載與新人短篇。",
+        "en": "Denno Mavo is an independent Japanese web manga magazine founded and edited by Kentaro Takekuma. It publishes experimental comics, original serials and one-shots by emerging creators.",
+        "ja": "電脳マヴォは竹熊健太郎が創刊し、責任編集を務める日本の独立系ウェブ漫画誌。実験的な漫画やオリジナル連載、新人の読み切りを掲載する。",
+        "ko": "덴노 마보는 일본의 만화 편집자 다케쿠마 겐타로가 창간하고 편집하는 독립 웹 만화 잡지로, 실험 만화와 오리지널 연재작, 신인 작가의 단편을 싣는다."
       }
     }
   },
@@ -209,22 +209,22 @@
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "日本知名漫画编辑竹熊健太郎创办主编的先锋独立网漫杂志，跳脱商业条框，免费连载资深名家与地下新锐的实验性、异色与幽默漫画。",
-    "zh-Hant": "日本知名漫畫編輯竹熊健太郎創辦主編的先鋒獨立網漫雜誌，跳脫商業條框，免費連載資深名家與地下新銳的實驗性、異色與幽默漫畫。",
-    "en": "Alternative online manga magazine founded and edited by Kentaro Takekuma, featuring free experimental, offbeat and creator-driven serials and shorts outside mainstream commercial molds.",
-    "ja": "漫画編集者・竹熊健太郎が主宰するインディーズWeb漫画誌。商業枠にとらわれない実力派や新鋭の実験的・異色作からユーモア短編まで無料で読めます。",
-    "ko": "유명 만화 편집자 다케쿠마 겐타로가 창간·편집하는 독립 웹만화 잡지로, 상업 틀에서 벗어난 실험적이고 개성 넘치는 연재작과 단편을 무료로 감상할 수 있습니다."
+    "zh-Hans": "日本漫画编辑竹熊健太郎创办并主编的独立网络漫画杂志，刊载实验性漫画、原创连载与新人短篇。",
+    "zh-Hant": "日本漫畫編輯竹熊健太郎創辦並主編的獨立網路漫畫雜誌，刊載實驗性漫畫、原創連載與新人短篇。",
+    "en": "Denno Mavo is an independent Japanese web manga magazine founded and edited by Kentaro Takekuma. It publishes experimental comics, original serials and one-shots by emerging creators.",
+    "ja": "電脳マヴォは竹熊健太郎が創刊し、責任編集を務める日本の独立系ウェブ漫画誌。実験的な漫画やオリジナル連載、新人の読み切りを掲載する。",
+    "ko": "덴노 마보는 일본의 만화 편집자 다케쿠마 겐타로가 창간하고 편집하는 독립 웹 만화 잡지로, 실험 만화와 오리지널 연재작, 신인 작가의 단편을 싣는다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "en",
     "texts": {
       "description": {
-        "zh-Hans": "日本知名漫画编辑竹熊健太郎创办主编的先锋独立网漫杂志，跳脱商业条框，免费连载资深名家与地下新锐的实验性、异色与幽默漫画。",
-        "zh-Hant": "日本知名漫畫編輯竹熊健太郎創辦主編的先鋒獨立網漫雜誌，跳脫商業條框，免費連載資深名家與地下新銳的實驗性、異色與幽默漫畫。",
-        "en": "Alternative online manga magazine founded and edited by Kentaro Takekuma, featuring free experimental, offbeat and creator-driven serials and shorts outside mainstream commercial molds.",
-        "ja": "漫画編集者・竹熊健太郎が主宰するインディーズWeb漫画誌。商業枠にとらわれない実力派や新鋭の実験的・異色作からユーモア短編まで無料で読めます。",
-        "ko": "유명 만화 편집자 다케쿠마 겐타로가 창간·편집하는 독립 웹만화 잡지로, 상업 틀에서 벗어난 실험적이고 개성 넘치는 연재작과 단편을 무료로 감상할 수 있습니다."
+        "zh-Hans": "日本漫画编辑竹熊健太郎创办并主编的独立网络漫画杂志，刊载实验性漫画、原创连载与新人短篇。",
+        "zh-Hant": "日本漫畫編輯竹熊健太郎創辦並主編的獨立網路漫畫雜誌，刊載實驗性漫畫、原創連載與新人短篇。",
+        "en": "Denno Mavo is an independent Japanese web manga magazine founded and edited by Kentaro Takekuma. It publishes experimental comics, original serials and one-shots by emerging creators.",
+        "ja": "電脳マヴォは竹熊健太郎が創刊し、責任編集を務める日本の独立系ウェブ漫画誌。実験的な漫画やオリジナル連載、新人の読み切りを掲載する。",
+        "ko": "덴노 마보는 일본의 만화 편집자 다케쿠마 겐타로가 창간하고 편집하는 독립 웹 만화 잡지로, 실험 만화와 오리지널 연재작, 신인 작가의 단편을 싣는다."
       }
     }
   }

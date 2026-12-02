@@ -5,7 +5,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     language: "pt-BR",
     version: env!("CARGO_PKG_VERSION"),
     api_version: "0.2",
-    description: "Brazilian Portuguese indie webcomics follow a young percussionist fighting for her music and a young cat struggling with a prophecy in a frozen forest.",
+    description: "The Brazilian Portuguese section of Comic Fury, an independent webcomic hosting community, lists comics published in Brazilian Portuguese on sites run by their creators.",
     author: "Koma source contributors",
     content_rating: "unknown",
 };

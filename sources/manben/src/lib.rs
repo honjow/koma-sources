@@ -61,7 +61,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "漫本是中國原創漫畫發行平台。愛讀長篇的話，可以從本土工作室的武道玄幻一路讀到民國愛情，找到不少已連載數百回的作品。",
+    description: "漫本是中國原創網路漫畫發行平台，刊載本土漫畫工作室的長篇連載，題材包括武俠、玄幻與言情。",
     content_rating: "safe",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

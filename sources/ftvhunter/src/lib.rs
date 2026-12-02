@@ -1,6 +1,6 @@
 #![no_std]
 const SOURCE_INFO: SourceInfo = SourceInfo {
- id: "com.ftvhunter.koma", name: "FTV Hunter", language: "all", version: env!("CARGO_PKG_VERSION"), api_version: "0.2", author: "Koma source contributors", description: "FTV Girls photo sets move from tentative first shoots to playful scenes in everyday settings such as a kitchen, capturing different sides of American glamour photography.", content_rating: "nsfw",
+ id: "com.ftvhunter.koma", name: "FTV Hunter", language: "all", version: env!("CARGO_PKG_VERSION"), api_version: "0.2", author: "Koma source contributors", description: "FTV Hunter is an archive of adult model portraits and photo sets from the American photography brand FTV Girls.", content_rating: "nsfw",
 };
 const BASE: &str = "https://www.ftvhunter.com";
 const IMAGE_HOST: &str = "cdn.ftvhunter.com";

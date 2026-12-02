@@ -1,22 +1,22 @@
 {
-  "version": "0.1.7",
+  "version": "0.1.8",
   "localizedDescriptions": {
-    "zh-Hans": "菇菇方吉在游戏里等你来采，在官方繁中四格里也有自己的日常。看菇菇们一本正经地闹出小乌龙，几格就能读完一则。",
-    "zh-Hant": "菇菇在遊戲裡等你來採，在官方繁中四格裡也有自己的日常。看菇菇們一本正經地鬧出小烏龍，幾格就能讀完一則。",
-    "en": "The mushrooms from Mushroom Garden have an off-duty life in these official Traditional Chinese four-panel comics. Their little mishaps make for a quick, gentle laugh.",
-    "ja": "栽培ゲームでおなじみのなめこたちの日常を描く、公式4コマの繁体字中国語版。まじめな顔で巻き起こす小さな騒動を、すきま時間に楽しめます。",
-    "ko": "재배 게임 속 버섯들의 일상을 그린 공식 4컷 만화의 번체 중국어판입니다. 진지한 얼굴로 벌이는 작은 소동을 짧게 즐길 수 있습니다."
+    "zh-Hans": "菇菇方吉官方繁体中文漫画栏目收录以《菇菇栽培研究室》游戏角色为主角的四格漫画。",
+    "zh-Hant": "菇菇方吉官方繁體中文漫畫專欄收錄以《菇菇栽培研究室》遊戲角色為主角的四格漫畫。",
+    "en": "The official Traditional Chinese Namepara comics section collects four-panel strips starring characters from the Mushroom Garden games.",
+    "ja": "なめこぱらだいすの繁体字中国語版漫画コーナーで、『なめこ栽培キット』のキャラクターを描いた公式4コマ漫画を掲載する。",
+    "ko": "나메코 공식 사이트의 번체 중국어 만화 코너로, 《나메코 재배 키트》 게임의 캐릭터가 등장하는 네 컷 만화를 수록한다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hant",
     "texts": {
       "description": {
-        "zh-Hans": "菇菇方吉在游戏里等你来采，在官方繁中四格里也有自己的日常。看菇菇们一本正经地闹出小乌龙，几格就能读完一则。",
-        "zh-Hant": "菇菇在遊戲裡等你來採，在官方繁中四格裡也有自己的日常。看菇菇們一本正經地鬧出小烏龍，幾格就能讀完一則。",
-        "en": "The mushrooms from Mushroom Garden have an off-duty life in these official Traditional Chinese four-panel comics. Their little mishaps make for a quick, gentle laugh.",
-        "ja": "栽培ゲームでおなじみのなめこたちの日常を描く、公式4コマの繁体字中国語版。まじめな顔で巻き起こす小さな騒動を、すきま時間に楽しめます。",
-        "ko": "재배 게임 속 버섯들의 일상을 그린 공식 4컷 만화의 번체 중국어판입니다. 진지한 얼굴로 벌이는 작은 소동을 짧게 즐길 수 있습니다."
+        "zh-Hans": "菇菇方吉官方繁体中文漫画栏目收录以《菇菇栽培研究室》游戏角色为主角的四格漫画。",
+        "zh-Hant": "菇菇方吉官方繁體中文漫畫專欄收錄以《菇菇栽培研究室》遊戲角色為主角的四格漫畫。",
+        "en": "The official Traditional Chinese Namepara comics section collects four-panel strips starring characters from the Mushroom Garden games.",
+        "ja": "なめこぱらだいすの繁体字中国語版漫画コーナーで、『なめこ栽培キット』のキャラクターを描いた公式4コマ漫画を掲載する。",
+        "ko": "나메코 공식 사이트의 번체 중국어 만화 코너로, 《나메코 재배 키트》 게임의 캐릭터가 등장하는 네 컷 만화를 수록한다."
       }
     }
   },
@@ -26,11 +26,11 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "菇菇方吉在游戏里等你来采，在官方繁中四格里也有自己的日常。看菇菇们一本正经地闹出小乌龙，几格就能读完一则。",
-        "zh-Hant": "菇菇在遊戲裡等你來採，在官方繁中四格裡也有自己的日常。看菇菇們一本正經地鬧出小烏龍，幾格就能讀完一則。",
-        "en": "The mushrooms from Mushroom Garden have an off-duty life in these official Traditional Chinese four-panel comics. Their little mishaps make for a quick, gentle laugh.",
-        "ja": "栽培ゲームでおなじみのなめこたちの日常を描く、公式4コマの繁体字中国語版。まじめな顔で巻き起こす小さな騒動を、すきま時間に楽しめます。",
-        "ko": "재배 게임 속 버섯들의 일상을 그린 공식 4컷 만화의 번체 중국어판입니다. 진지한 얼굴로 벌이는 작은 소동을 짧게 즐길 수 있습니다."
+        "zh-Hans": "菇菇方吉官方繁体中文漫画栏目收录以《菇菇栽培研究室》游戏角色为主角的四格漫画。",
+        "zh-Hant": "菇菇方吉官方繁體中文漫畫專欄收錄以《菇菇栽培研究室》遊戲角色為主角的四格漫畫。",
+        "en": "The official Traditional Chinese Namepara comics section collects four-panel strips starring characters from the Mushroom Garden games.",
+        "ja": "なめこぱらだいすの繁体字中国語版漫画コーナーで、『なめこ栽培キット』のキャラクターを描いた公式4コマ漫画を掲載する。",
+        "ko": "나메코 공식 사이트의 번체 중국어 만화 코너로, 《나메코 재배 키트》 게임의 캐릭터가 등장하는 네 컷 만화를 수록한다."
       }
     }
   }

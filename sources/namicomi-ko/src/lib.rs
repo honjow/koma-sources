@@ -19,7 +19,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "ko",
     author: "Koma source contributors",
-    description: "On NamiComi in Korean, browse full-color webtoons by local creators alongside Korean translations of international indie comics. Discover different art styles while reading in Korean.",
+    description: "The Korean catalog of NamiComi, a platform for self-published comics. It lists works published by their creators, some of which also have editions in other languages.",
     content_rating: "safe",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

@@ -5,7 +5,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     language: "pl",
     version: env!("CARGO_PKG_VERSION"),
     api_version: "0.2",
-    description: "Polish indie comics from creators’ own sites include an absurd adventure about a goblin and a badger, and dark fantasy about an awakening vampire lord.",
+    description: "The Polish section of Comic Fury, an independent webcomic hosting community, lists comics published in Polish on sites run by their creators.",
     author: "Koma source contributors",
     content_rating: "unknown",
 };

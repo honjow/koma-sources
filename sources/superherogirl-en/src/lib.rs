@@ -8,7 +8,7 @@ const CLIENT: &str = "Koma-Source-superherogirl-en/0.1.0";
 const HAS_SETTINGS: bool = true;
 const HAS_FILTERS: bool = true;
 const ORDER_KEY: &str = "chapterOrder_shg";
-const DESCRIPTION: &str = "A hero in a secondhand cape can beat alien monsters but melts around kittens. This black-and-white Eisner winner finds humor in the everyday trials of hero life.";
+const DESCRIPTION: &str = "The Adventures of Superhero Girl is Faith Erin Hicks’s black-and-white English-language webcomic about a young superhero’s daily life. Its collected edition won an Eisner Award.";
 const METADATA: &[u8] = include_bytes!("../metadata.json");
 const SOURCE_INFO: SourceInfo = SourceInfo {
     id: ID,

@@ -20,32 +20,32 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "MYCOMIC 提供简繁中文书库，兼顾热门日漫与韩漫长篇，不少日漫还完整收录单行本与番外。",
-        "zh-Hant": "MYCOMIC 提供繁簡中文書庫，兼顧熱門日漫與韓漫長篇，不少日漫還完整收錄單行本與番外。",
-        "en": "MYCOMIC offers Simplified and Traditional Chinese catalogs with popular Japanese manga and long-running Korean comics. Many Japanese series also include complete volumes and side stories.",
-        "ja": "MYCOMICの簡体字・繁体字の書庫には、人気の日本漫画と韓国の長編漫画がそろっています。単行本を全巻読めて、番外編も楽しめる日本漫画が数多くあります。",
-        "ko": "MYCOMIC은 간체·번체 중국어 서고에서 인기 일본 만화와 한국 장편 만화를 함께 제공합니다. 단행본 전권과 번외편까지 모아 둔 일본 만화도 많습니다."
+        "zh-Hans": "MYCOMIC 是收录日本漫画与韩国条漫的中文漫画网站，书目包括简体及繁体中文译本。",
+        "zh-Hant": "MYCOMIC 是收錄日本漫畫與韓國條漫的中文漫畫網站，書目包括簡體及繁體中文譯本。",
+        "en": "MYCOMIC is a Chinese-language comics site that catalogs Japanese manga and Korean webtoons in Simplified and Traditional Chinese translations.",
+        "ja": "MYCOMICは、日本の漫画や韓国の縦読み漫画の簡体字・繁体字中国語訳を収録する漫画サイトである。",
+        "ko": "MYCOMIC은 일본 만화와 한국 웹툰의 간체 및 번체 중국어 번역본을 수록하는 만화 사이트다."
       }
     }
   },
-  "version": "0.1.37",
+  "version": "0.1.38",
   "localizedDescriptions": {
-    "zh-Hans": "MYCOMIC 提供简繁中文书库，兼顾热门日漫与韩漫长篇，不少日漫还完整收录单行本与番外。",
-    "zh-Hant": "MYCOMIC 提供繁簡中文書庫，兼顧熱門日漫與韓漫長篇，不少日漫還完整收錄單行本與番外。",
-    "en": "MYCOMIC offers Simplified and Traditional Chinese catalogs with popular Japanese manga and long-running Korean comics. Many Japanese series also include complete volumes and side stories.",
-    "ja": "MYCOMICの簡体字・繁体字の書庫には、人気の日本漫画と韓国の長編漫画がそろっています。単行本を全巻読めて、番外編も楽しめる日本漫画が数多くあります。",
-    "ko": "MYCOMIC은 간체·번체 중국어 서고에서 인기 일본 만화와 한국 장편 만화를 함께 제공합니다. 단행본 전권과 번외편까지 모아 둔 일본 만화도 많습니다."
+    "zh-Hans": "MYCOMIC 是收录日本漫画与韩国条漫的中文漫画网站，书目包括简体及繁体中文译本。",
+    "zh-Hant": "MYCOMIC 是收錄日本漫畫與韓國條漫的中文漫畫網站，書目包括簡體及繁體中文譯本。",
+    "en": "MYCOMIC is a Chinese-language comics site that catalogs Japanese manga and Korean webtoons in Simplified and Traditional Chinese translations.",
+    "ja": "MYCOMICは、日本の漫画や韓国の縦読み漫画の簡体字・繁体字中国語訳を収録する漫画サイトである。",
+    "ko": "MYCOMIC은 일본 만화와 한국 웹툰의 간체 및 번체 중국어 번역본을 수록하는 만화 사이트다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hant",
     "texts": {
       "description": {
-        "zh-Hans": "MYCOMIC 提供简繁中文书库，兼顾热门日漫与韩漫长篇，不少日漫还完整收录单行本与番外。",
-        "zh-Hant": "MYCOMIC 提供繁簡中文書庫，兼顧熱門日漫與韓漫長篇，不少日漫還完整收錄單行本與番外。",
-        "en": "MYCOMIC offers Simplified and Traditional Chinese catalogs with popular Japanese manga and long-running Korean comics. Many Japanese series also include complete volumes and side stories.",
-        "ja": "MYCOMICの簡体字・繁体字の書庫には、人気の日本漫画と韓国の長編漫画がそろっています。単行本を全巻読めて、番外編も楽しめる日本漫画が数多くあります。",
-        "ko": "MYCOMIC은 간체·번체 중국어 서고에서 인기 일본 만화와 한국 장편 만화를 함께 제공합니다. 단행본 전권과 번외편까지 모아 둔 일본 만화도 많습니다."
+        "zh-Hans": "MYCOMIC 是收录日本漫画与韩国条漫的中文漫画网站，书目包括简体及繁体中文译本。",
+        "zh-Hant": "MYCOMIC 是收錄日本漫畫與韓國條漫的中文漫畫網站，書目包括簡體及繁體中文譯本。",
+        "en": "MYCOMIC is a Chinese-language comics site that catalogs Japanese manga and Korean webtoons in Simplified and Traditional Chinese translations.",
+        "ja": "MYCOMICは、日本の漫画や韓国の縦読み漫画の簡体字・繁体字中国語訳を収録する漫画サイトである。",
+        "ko": "MYCOMIC은 일본 만화와 한국 웹툰의 간체 및 번체 중국어 번역본을 수록하는 만화 사이트다."
       }
     }
   }

@@ -4,7 +4,7 @@
   "homepage": "https://www.ghostgirlproductions.com/portfolio",
   "language": "en",
   "author": "Koma source contributors",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "nsfw": false,
   "contentRating": "suggestive",
   "minAppVersion": "1.5.5",
@@ -201,11 +201,11 @@
         "ko": "GhostGirl 코스프레 사진"
       },
       "source.description": {
-        "zh-Hans": "惠特妮库里既拍角色扮演者的近距离肖像，也在动漫展捕捉比赛登台的瞬间，服装细节与舞台气势各有看头。",
-        "zh-Hant": "惠特妮庫里既拍角色扮演者的近距離肖像，也在動漫展捕捉比賽登臺的瞬間，服裝細節與舞臺氣勢各有看頭。",
-        "en": "Whitney Curry photographs cosplay up close and on competition stages. Her portraits linger on costume details, while convention shots catch the energy of performing live.",
-        "ja": "ホイットニー・カリーが撮るコスプレのポートレートと大会ステージ。間近で見える衣装の細部と、本番の熱気をどちらも味わえます。",
-        "ko": "휘트니 커리는 코스프레 인물 사진과 대회 무대를 함께 찍습니다. 가까이에서 드러나는 의상의 디테일과 무대에 오르는 순간의 열기를 모두 느낄 수 있습니다."
+        "zh-Hans": "美国摄影师惠特妮·库里的角色扮演摄影作品集，收录人物肖像与动漫展的舞台竞赛照片。",
+        "zh-Hant": "美國攝影師惠特妮・庫里的角色扮演攝影作品集，收錄人物肖像與動漫展的舞臺競賽照片。",
+        "en": "GhostGirl Productions is American photographer Whitney Curry’s cosplay portfolio, comprising portraits and photographs of convention stage competitions.",
+        "ja": "米国の写真家ホイットニー・カリーによるコスプレ写真作品集。人物ポートレートとアニメイベントのステージコンテストを収録する。",
+        "ko": "고스트걸 프로덕션은 미국 사진가 휘트니 커리의 코스프레 포트폴리오로, 인물 사진과 애니메이션 행사 무대 경연의 기록을 수록한다."
       },
       "source.author": {
         "zh-Hans": "Koma source contributors",
@@ -217,22 +217,22 @@
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "惠特妮库里既拍角色扮演者的近距离肖像，也在动漫展捕捉比赛登台的瞬间，服装细节与舞台气势各有看头。",
-    "zh-Hant": "惠特妮庫里既拍角色扮演者的近距離肖像，也在動漫展捕捉比賽登臺的瞬間，服裝細節與舞臺氣勢各有看頭。",
-    "en": "Whitney Curry photographs cosplay up close and on competition stages. Her portraits linger on costume details, while convention shots catch the energy of performing live.",
-    "ja": "ホイットニー・カリーが撮るコスプレのポートレートと大会ステージ。間近で見える衣装の細部と、本番の熱気をどちらも味わえます。",
-    "ko": "휘트니 커리는 코스프레 인물 사진과 대회 무대를 함께 찍습니다. 가까이에서 드러나는 의상의 디테일과 무대에 오르는 순간의 열기를 모두 느낄 수 있습니다."
+    "zh-Hans": "美国摄影师惠特妮·库里的角色扮演摄影作品集，收录人物肖像与动漫展的舞台竞赛照片。",
+    "zh-Hant": "美國攝影師惠特妮・庫里的角色扮演攝影作品集，收錄人物肖像與動漫展的舞臺競賽照片。",
+    "en": "GhostGirl Productions is American photographer Whitney Curry’s cosplay portfolio, comprising portraits and photographs of convention stage competitions.",
+    "ja": "米国の写真家ホイットニー・カリーによるコスプレ写真作品集。人物ポートレートとアニメイベントのステージコンテストを収録する。",
+    "ko": "고스트걸 프로덕션은 미국 사진가 휘트니 커리의 코스프레 포트폴리오로, 인물 사진과 애니메이션 행사 무대 경연의 기록을 수록한다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "en",
     "texts": {
       "description": {
-        "zh-Hans": "惠特妮库里既拍角色扮演者的近距离肖像，也在动漫展捕捉比赛登台的瞬间，服装细节与舞台气势各有看头。",
-        "zh-Hant": "惠特妮庫里既拍角色扮演者的近距離肖像，也在動漫展捕捉比賽登臺的瞬間，服裝細節與舞臺氣勢各有看頭。",
-        "en": "Whitney Curry photographs cosplay up close and on competition stages. Her portraits linger on costume details, while convention shots catch the energy of performing live.",
-        "ja": "ホイットニー・カリーが撮るコスプレのポートレートと大会ステージ。間近で見える衣装の細部と、本番の熱気をどちらも味わえます。",
-        "ko": "휘트니 커리는 코스프레 인물 사진과 대회 무대를 함께 찍습니다. 가까이에서 드러나는 의상의 디테일과 무대에 오르는 순간의 열기를 모두 느낄 수 있습니다."
+        "zh-Hans": "美国摄影师惠特妮·库里的角色扮演摄影作品集，收录人物肖像与动漫展的舞台竞赛照片。",
+        "zh-Hant": "美國攝影師惠特妮・庫里的角色扮演攝影作品集，收錄人物肖像與動漫展的舞臺競賽照片。",
+        "en": "GhostGirl Productions is American photographer Whitney Curry’s cosplay portfolio, comprising portraits and photographs of convention stage competitions.",
+        "ja": "米国の写真家ホイットニー・カリーによるコスプレ写真作品集。人物ポートレートとアニメイベントのステージコンテストを収録する。",
+        "ko": "고스트걸 프로덕션은 미국 사진가 휘트니 커리의 코스프레 포트폴리오로, 인물 사진과 애니메이션 행사 무대 경연의 기록을 수록한다."
       }
     }
   }

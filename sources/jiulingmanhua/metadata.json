@@ -1,5 +1,5 @@
 {
-  "version": "0.1.2",
+  "version": "0.1.3",
   "homepage": "https://m.90mh.cc",
   "localizedNames": {
     "zh-Hans": "90漫画网",
@@ -13,11 +13,31 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "想翻找旧日漫单行本和短篇，或接着追新近译成中文的韩漫，都可以来 90 漫画网。既有成卷的旧作，也有近期逐话更新的新连载。",
-        "zh-Hant": "想翻找早期的日漫單行本與短篇，或接著追新近譯成中文的韓漫，都可以來 90 漫畫網。既有成冊的舊作，也有近期逐話更新的新連載。",
-        "en": "90 Manhua brings older Japanese volumes and stand-alone stories together with Korean series recently translated into Chinese. Browse past print-era titles or catch up with newer serials one chapter at a time.",
-        "ja": "昔の日本漫画の単行本や読み切りから、最近中国語に訳された韓国漫画まで。懐かしい作品を探したり、新しい連載を一話ずつ追ったりできます。",
-        "ko": "예전 일본 만화 단행본과 단편부터 최근 중국어로 번역된 한국 만화까지 모여 있습니다. 지난 작품을 찾아보거나 새 연재를 한 화씩 따라가기 좋습니다."
+        "zh-Hans": "90 漫画网是中文漫画网站，收录日本漫画的单行本和独立短篇，以及韩国漫画的中文连载译本。",
+        "zh-Hant": "90 漫畫網是中文漫畫網站，收錄日本漫畫的單行本和獨立短篇，以及韓國漫畫的中文連載譯本。",
+        "en": "90 Manhua is a Chinese-language comics site featuring Japanese manga volumes and one-shots alongside serialized translations of Korean comics.",
+        "ja": "90漫畫網は中国語の漫画サイトで、日本漫画の単行本や読み切り、韓国漫画の中国語翻訳連載を掲載する。",
+        "ko": "90만화망은 중국어 만화 사이트로, 일본 만화 단행본과 독립 단편, 한국 만화의 중국어 연재 번역판을 수록한다."
+      }
+    }
+  },
+  "localizedDescriptions": {
+    "zh-Hans": "90 漫画网是中文漫画网站，收录日本漫画的单行本和独立短篇，以及韩国漫画的中文连载译本。",
+    "zh-Hant": "90 漫畫網是中文漫畫網站，收錄日本漫畫的單行本和獨立短篇，以及韓國漫畫的中文連載譯本。",
+    "en": "90 Manhua is a Chinese-language comics site featuring Japanese manga volumes and one-shots alongside serialized translations of Korean comics.",
+    "ja": "90漫畫網は中国語の漫画サイトで、日本漫画の単行本や読み切り、韓国漫画の中国語翻訳連載を掲載する。",
+    "ko": "90만화망은 중국어 만화 사이트로, 일본 만화 단행본과 독립 단편, 한국 만화의 중국어 연재 번역판을 수록한다."
+  },
+  "presentation": {
+    "version": 1,
+    "defaultLocale": "zh-Hant",
+    "texts": {
+      "description": {
+        "zh-Hans": "90 漫画网是中文漫画网站，收录日本漫画的单行本和独立短篇，以及韩国漫画的中文连载译本。",
+        "zh-Hant": "90 漫畫網是中文漫畫網站，收錄日本漫畫的單行本和獨立短篇，以及韓國漫畫的中文連載譯本。",
+        "en": "90 Manhua is a Chinese-language comics site featuring Japanese manga volumes and one-shots alongside serialized translations of Korean comics.",
+        "ja": "90漫畫網は中国語の漫画サイトで、日本漫画の単行本や読み切り、韓国漫画の中国語翻訳連載を掲載する。",
+        "ko": "90만화망은 중국어 만화 사이트로, 일본 만화 단행본과 독립 단편, 한국 만화의 중국어 연재 번역판을 수록한다."
       }
     }
   }

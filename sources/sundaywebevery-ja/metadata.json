@@ -1,5 +1,5 @@
 {
-  "version": "0.1.1",
+  "version": "0.1.2",
   "icon": "icon.png",
   "homepage": "https://www.sunday-webry.com",
   "minAppVersion": "1.5.5",
@@ -91,11 +91,11 @@
         "ko": "콘텐츠를 불러오지 못했습니다."
       },
       "source.description": {
-        "zh-Hans": "小学馆《周刊少年 Sunday》的官方网漫站，既能重温《名侦探柯南》等少年漫画经典，也能追读从这里起步的原创作品。",
-        "zh-Hant": "小學館《週刊少年 Sunday》的官方網漫站，既能重溫《名偵探柯南》等少年漫畫經典，也能追讀從這裡起步的原創作品。",
-        "en": "Shogakukan’s official web manga site brings Detective Conan and other Shonen Sunday favorites together with new series born on Sunday Webry.",
-        "ja": "小学館の公式マンガサイト。『名探偵コナン』などの少年サンデー作品と、サンデーうぇぶりから生まれた新連載が並びます。",
-        "ko": "쇼가쿠칸 공식 웹만화 사이트입니다. 《명탐정 코난》을 비롯한 소년 선데이 작품과 선데이 웹리에서 시작한 신작을 함께 만날 수 있습니다."
+        "zh-Hans": "小学馆旗下日语漫画平台，刊载《周刊少年Sunday》《月刊少年Sunday》《Sunday GX》作品及原创连载。",
+        "zh-Hant": "小學館旗下日語漫畫平台，刊載《週刊少年 Sunday》《月刊少年 Sunday》《Sunday GX》作品及平台原創連載。",
+        "en": "Sunday Webry is Shogakukan’s Japanese manga platform for original serials and titles from Weekly Shōnen Sunday, Monthly Shōnen Sunday and Sunday GX.",
+        "ja": "サンデーうぇぶりは小学館の漫画配信サイトで、『週刊少年サンデー』『ゲッサン』『月刊サンデーGX』の作品やサイト独自の連載を掲載する。",
+        "ko": "선데이 웨브리는 쇼가쿠칸의 일본어 만화 플랫폼으로, 《주간 소년 선데이》, 《월간 소년 선데이》, 《선데이 GX》의 작품과 자체 연재작을 싣는다."
       },
       "listing.oneshot": {
         "zh-Hans": "短篇作品",
@@ -166,6 +166,26 @@
         "en": "Volume",
         "ja": "単行本",
         "ko": "단행본"
+      }
+    }
+  },
+  "localizedDescriptions": {
+    "zh-Hans": "小学馆旗下日语漫画平台，刊载《周刊少年Sunday》《月刊少年Sunday》《Sunday GX》作品及原创连载。",
+    "zh-Hant": "小學館旗下日語漫畫平台，刊載《週刊少年 Sunday》《月刊少年 Sunday》《Sunday GX》作品及平台原創連載。",
+    "en": "Sunday Webry is Shogakukan’s Japanese manga platform for original serials and titles from Weekly Shōnen Sunday, Monthly Shōnen Sunday and Sunday GX.",
+    "ja": "サンデーうぇぶりは小学館の漫画配信サイトで、『週刊少年サンデー』『ゲッサン』『月刊サンデーGX』の作品やサイト独自の連載を掲載する。",
+    "ko": "선데이 웨브리는 쇼가쿠칸의 일본어 만화 플랫폼으로, 《주간 소년 선데이》, 《월간 소년 선데이》, 《선데이 GX》의 작품과 자체 연재작을 싣는다."
+  },
+  "presentation": {
+    "version": 1,
+    "defaultLocale": "ja",
+    "texts": {
+      "description": {
+        "zh-Hans": "小学馆旗下日语漫画平台，刊载《周刊少年Sunday》《月刊少年Sunday》《Sunday GX》作品及原创连载。",
+        "zh-Hant": "小學館旗下日語漫畫平台，刊載《週刊少年 Sunday》《月刊少年 Sunday》《Sunday GX》作品及平台原創連載。",
+        "en": "Sunday Webry is Shogakukan’s Japanese manga platform for original serials and titles from Weekly Shōnen Sunday, Monthly Shōnen Sunday and Sunday GX.",
+        "ja": "サンデーうぇぶりは小学館の漫画配信サイトで、『週刊少年サンデー』『ゲッサン』『月刊サンデーGX』の作品やサイト独自の連載を掲載する。",
+        "ko": "선데이 웨브리는 쇼가쿠칸의 일본어 만화 플랫폼으로, 《주간 소년 선데이》, 《월간 소년 선데이》, 《선데이 GX》의 작품과 자체 연재작을 싣는다."
       }
     }
   }

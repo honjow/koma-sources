@@ -16,32 +16,32 @@
     "defaultLocale": "zh-Hans",
     "messages": {
       "source.description": {
-        "zh-Hans": "Hikarinagi 的日漫书目像一本漫画图鉴，每部作品标注日文原名、连载杂志与出版社，方便顺着刊物挖宝。",
-        "zh-Hant": "Hikarinagi 的日漫書目像一本漫畫圖鑑，每部作品標註日文原名、連載雜誌與出版社，方便沿著刊物挖寶。",
-        "en": "Hikarinagi’s Japanese manga catalog doubles as a reference guide. Entries list the original Japanese title, serialization magazine and publisher, making it easy to find other series from the same magazine.",
-        "ja": "Hikarinagiの日本漫画の書目は、漫画図鑑のように楽しめます。日本語の原題、掲載誌、出版社が記載されているので、同じ雑誌の別作品も探しやすいです。",
-        "ko": "Hikarinagi의 일본 만화 목록은 만화 도감처럼 살펴볼 수 있습니다. 작품마다 일본어 원제와 연재 잡지, 출판사가 표시되어 같은 잡지의 다른 작품도 찾기 쉽습니다."
+        "zh-Hans": "Hikarinagi 是日本漫画中文书目网站，作品条目记录日文原名、连载刊物和出版社等出版资料。",
+        "zh-Hant": "Hikarinagi 是日本漫畫中文書目網站，作品條目記錄日文原名、連載刊物和出版社等出版資料。",
+        "en": "Hikarinagi is a Chinese-language catalogue of Japanese manga. Its entries list publication details such as original Japanese titles, serialization magazines and publishers.",
+        "ja": "Hikarinagiは日本漫画を扱う中国語の書誌サイトで、各作品の日本語原題、連載誌、出版社などの出版情報を掲載する。",
+        "ko": "Hikarinagi는 일본 만화를 다루는 중국어 서지 사이트로, 작품별 일본어 원제와 연재지, 출판사 등의 출판 정보를 기록한다."
       }
     }
   },
-  "version": "0.1.5",
+  "version": "0.1.6",
   "localizedDescriptions": {
-    "zh-Hans": "Hikarinagi 的日漫书目像一本漫画图鉴，每部作品标注日文原名、连载杂志与出版社，方便顺着刊物挖宝。",
-    "zh-Hant": "Hikarinagi 的日漫書目像一本漫畫圖鑑，每部作品標註日文原名、連載雜誌與出版社，方便沿著刊物挖寶。",
-    "en": "Hikarinagi’s Japanese manga catalog doubles as a reference guide. Entries list the original Japanese title, serialization magazine and publisher, making it easy to find other series from the same magazine.",
-    "ja": "Hikarinagiの日本漫画の書目は、漫画図鑑のように楽しめます。日本語の原題、掲載誌、出版社が記載されているので、同じ雑誌の別作品も探しやすいです。",
-    "ko": "Hikarinagi의 일본 만화 목록은 만화 도감처럼 살펴볼 수 있습니다. 작품마다 일본어 원제와 연재 잡지, 출판사가 표시되어 같은 잡지의 다른 작품도 찾기 쉽습니다."
+    "zh-Hans": "Hikarinagi 是日本漫画中文书目网站，作品条目记录日文原名、连载刊物和出版社等出版资料。",
+    "zh-Hant": "Hikarinagi 是日本漫畫中文書目網站，作品條目記錄日文原名、連載刊物和出版社等出版資料。",
+    "en": "Hikarinagi is a Chinese-language catalogue of Japanese manga. Its entries list publication details such as original Japanese titles, serialization magazines and publishers.",
+    "ja": "Hikarinagiは日本漫画を扱う中国語の書誌サイトで、各作品の日本語原題、連載誌、出版社などの出版情報を掲載する。",
+    "ko": "Hikarinagi는 일본 만화를 다루는 중국어 서지 사이트로, 작품별 일본어 원제와 연재지, 출판사 등의 출판 정보를 기록한다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hans",
     "texts": {
       "description": {
-        "zh-Hans": "Hikarinagi 的日漫书目像一本漫画图鉴，每部作品标注日文原名、连载杂志与出版社，方便顺着刊物挖宝。",
-        "zh-Hant": "Hikarinagi 的日漫書目像一本漫畫圖鑑，每部作品標註日文原名、連載雜誌與出版社，方便沿著刊物挖寶。",
-        "en": "Hikarinagi’s Japanese manga catalog doubles as a reference guide. Entries list the original Japanese title, serialization magazine and publisher, making it easy to find other series from the same magazine.",
-        "ja": "Hikarinagiの日本漫画の書目は、漫画図鑑のように楽しめます。日本語の原題、掲載誌、出版社が記載されているので、同じ雑誌の別作品も探しやすいです。",
-        "ko": "Hikarinagi의 일본 만화 목록은 만화 도감처럼 살펴볼 수 있습니다. 작품마다 일본어 원제와 연재 잡지, 출판사가 표시되어 같은 잡지의 다른 작품도 찾기 쉽습니다."
+        "zh-Hans": "Hikarinagi 是日本漫画中文书目网站，作品条目记录日文原名、连载刊物和出版社等出版资料。",
+        "zh-Hant": "Hikarinagi 是日本漫畫中文書目網站，作品條目記錄日文原名、連載刊物和出版社等出版資料。",
+        "en": "Hikarinagi is a Chinese-language catalogue of Japanese manga. Its entries list publication details such as original Japanese titles, serialization magazines and publishers.",
+        "ja": "Hikarinagiは日本漫画を扱う中国語の書誌サイトで、各作品の日本語原題、連載誌、出版社などの出版情報を掲載する。",
+        "ko": "Hikarinagi는 일본 만화를 다루는 중국어 서지 사이트로, 작품별 일본어 원제와 연재지, 출판사 등의 출판 정보를 기록한다."
       }
     }
   }

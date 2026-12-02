@@ -4,7 +4,7 @@ use koma_source_sdk::source::{SourceCapabilities, SourceInfo};
 use koma_source_sdk::{build_get_request, decode_json_body_into, host};
 const SOURCE_INFO:SourceInfo=SourceInfo{
  id:"com.mixflavor.life.zh-hant.koma",name:"綜合口味・生活小漫畫",version:env!("CARGO_PKG_VERSION"),api_version:"0.2",language:"zh-Hant",author:"Koma",
- description:"小莓和大軒用「綜合口味」這個共同筆名，把兩個人一起過日子、養貓的雞毛蒜皮畫成小漫畫。常見的鬥嘴和誤會，到了他們筆下總帶著一點甜。",content_rating:"unknown",
+ description:"綜合口味是臺灣創作者小莓與大軒共用的筆名，其繁體中文漫畫以伴侶生活與養貓為題材。",content_rating:"unknown",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {
     search: true,

@@ -29,7 +29,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh-Hant",
     author: "Koma",
-    description: "頂通是 TOPTOON 的官方繁中韓漫平台。《美麗新世界》這類職場長篇有成人版，也有全年齡版，兩版的開頭都可以試閱。",
+    description: "韓國網路漫畫品牌頂通的官方繁體中文版，刊載韓國彩色條漫譯作，書目涵蓋一般向與成人向連載。",
     content_rating: "unknown",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

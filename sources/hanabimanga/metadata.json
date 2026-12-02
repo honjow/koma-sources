@@ -22,32 +22,32 @@
     "defaultLocale": "zh-Hans",
     "messages": {
       "source.description": {
-        "zh-Hans": "花火漫画主打高清日漫画页，适合放大看线稿。中文书目里既有轻小说改编，也有音乐、运动和校园日常连载。",
-        "zh-Hant": "花火漫畫主打高清日漫畫頁，適合放大看線稿。中文書目裡既有輕小說改編，也有音樂、運動和校園日常連載。",
-        "en": "Hanabi Manga emphasizes high-resolution Japanese manga pages that reward zooming in on the linework. Its Chinese library includes light-novel adaptations, music manga, sports series and school slice of life.",
-        "ja": "高画質の日本漫画が中心で、拡大して線画を楽しめます。中国語版の本棚にはライトノベル原作のほか、音楽やスポーツ、学園日常ものも並びます。",
-        "ko": "고화질 일본 만화를 중심으로 확대해 선화를 살펴보기 좋습니다. 중국어판에는 라이트노벨 원작뿐 아니라 음악, 스포츠, 학원 일상물도 있습니다."
+        "zh-Hans": "花火漫画是以日本漫画中文译本为主的网站，收录轻小说改编作品，以及校园、音乐和体育题材连载。",
+        "zh-Hant": "花火漫畫是以日本漫畫中文譯本為主的網站，收錄輕小說改編作品，以及校園、音樂和運動題材連載。",
+        "en": "Hanabi Manga is a site primarily cataloguing Chinese translations of Japanese manga, including light novel adaptations and series about school life, music and sports.",
+        "ja": "花火漫画は日本漫画の中国語版を中心に掲載するサイトで、ライトノベルの漫画化作品や学園・音楽・スポーツ漫画を扱う。",
+        "ko": "하나비망가는 일본 만화의 중국어 번역판을 주로 수록하는 사이트로, 라이트노벨 원작 만화와 학원·음악·스포츠 연재작을 다룬다."
       }
     }
   },
-  "version": "0.1.3",
+  "version": "0.1.4",
   "localizedDescriptions": {
-    "zh-Hans": "花火漫画主打高清日漫画页，适合放大看线稿。中文书目里既有轻小说改编，也有音乐、运动和校园日常连载。",
-    "zh-Hant": "花火漫畫主打高清日漫畫頁，適合放大看線稿。中文書目裡既有輕小說改編，也有音樂、運動和校園日常連載。",
-    "en": "Hanabi Manga emphasizes high-resolution Japanese manga pages that reward zooming in on the linework. Its Chinese library includes light-novel adaptations, music manga, sports series and school slice of life.",
-    "ja": "高画質の日本漫画が中心で、拡大して線画を楽しめます。中国語版の本棚にはライトノベル原作のほか、音楽やスポーツ、学園日常ものも並びます。",
-    "ko": "고화질 일본 만화를 중심으로 확대해 선화를 살펴보기 좋습니다. 중국어판에는 라이트노벨 원작뿐 아니라 음악, 스포츠, 학원 일상물도 있습니다."
+    "zh-Hans": "花火漫画是以日本漫画中文译本为主的网站，收录轻小说改编作品，以及校园、音乐和体育题材连载。",
+    "zh-Hant": "花火漫畫是以日本漫畫中文譯本為主的網站，收錄輕小說改編作品，以及校園、音樂和運動題材連載。",
+    "en": "Hanabi Manga is a site primarily cataloguing Chinese translations of Japanese manga, including light novel adaptations and series about school life, music and sports.",
+    "ja": "花火漫画は日本漫画の中国語版を中心に掲載するサイトで、ライトノベルの漫画化作品や学園・音楽・スポーツ漫画を扱う。",
+    "ko": "하나비망가는 일본 만화의 중국어 번역판을 주로 수록하는 사이트로, 라이트노벨 원작 만화와 학원·음악·스포츠 연재작을 다룬다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hans",
     "texts": {
       "description": {
-        "zh-Hans": "花火漫画主打高清日漫画页，适合放大看线稿。中文书目里既有轻小说改编，也有音乐、运动和校园日常连载。",
-        "zh-Hant": "花火漫畫主打高清日漫畫頁，適合放大看線稿。中文書目裡既有輕小說改編，也有音樂、運動和校園日常連載。",
-        "en": "Hanabi Manga emphasizes high-resolution Japanese manga pages that reward zooming in on the linework. Its Chinese library includes light-novel adaptations, music manga, sports series and school slice of life.",
-        "ja": "高画質の日本漫画が中心で、拡大して線画を楽しめます。中国語版の本棚にはライトノベル原作のほか、音楽やスポーツ、学園日常ものも並びます。",
-        "ko": "고화질 일본 만화를 중심으로 확대해 선화를 살펴보기 좋습니다. 중국어판에는 라이트노벨 원작뿐 아니라 음악, 스포츠, 학원 일상물도 있습니다."
+        "zh-Hans": "花火漫画是以日本漫画中文译本为主的网站，收录轻小说改编作品，以及校园、音乐和体育题材连载。",
+        "zh-Hant": "花火漫畫是以日本漫畫中文譯本為主的網站，收錄輕小說改編作品，以及校園、音樂和運動題材連載。",
+        "en": "Hanabi Manga is a site primarily cataloguing Chinese translations of Japanese manga, including light novel adaptations and series about school life, music and sports.",
+        "ja": "花火漫画は日本漫画の中国語版を中心に掲載するサイトで、ライトノベルの漫画化作品や学園・音楽・スポーツ漫画を扱う。",
+        "ko": "하나비망가는 일본 만화의 중국어 번역판을 주로 수록하는 사이트로, 라이트노벨 원작 만화와 학원·음악·스포츠 연재작을 다룬다."
       }
     }
   }

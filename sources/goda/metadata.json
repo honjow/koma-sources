@@ -1,23 +1,23 @@
 {
-  "version": "0.1.12",
+  "version": "0.1.13",
   "supportsFilters": false,
   "localizedDescriptions": {
-    "zh-Hans": "G站漫画更新覆盖校园喜剧、悬疑科幻与古风怪奇，想换口味时总能翻到风格截然不同的新作。",
-    "zh-Hant": "G站漫畫的更新有校園喜劇、懸疑科幻和古風怪奇，想換口味時，可以翻翻風格迥異的新作。",
-    "en": "Goda posts updates across school comedies, sci-fi mysteries, and eerie period stories. When you want a change of pace, there’s something with a completely different feel to try.",
-    "ja": "G站漫画では学園コメディー、SFミステリー、時代怪奇ものが更新されています。気分を変えたいときは、毛色の違う新作を探せます。",
-    "ko": "G스테이션 만화에는 학원 코미디, 미스터리 SF, 옛 시대를 배경으로 한 괴이한 이야기가 올라옵니다. 분위기를 바꾸고 싶을 때 색다른 신작을 찾아보기 좋습니다."
+    "zh-Hans": "G站漫画是中文连载漫画网站，收录国产网络漫画以及日韩作品的中文译本。",
+    "zh-Hant": "G站漫畫是中文連載漫畫網站，收錄中國網路漫畫以及日韓作品的中文譯本。",
+    "en": "Goda is a Chinese-language comics site publishing Chinese webcomics and Chinese translations of Japanese and Korean series.",
+    "ja": "G站漫畫は中国語の連載漫画サイトで、中国のウェブ漫画と日本・韓国作品の中国語訳を掲載する。",
+    "ko": "G스테이션 만화는 중국 웹 만화와 일본·한국 연재작의 중국어 번역본을 게재하는 중국어 만화 사이트다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hans",
     "texts": {
       "description": {
-        "zh-Hans": "G站漫画更新覆盖校园喜剧、悬疑科幻与古风怪奇，想换口味时总能翻到风格截然不同的新作。",
-        "zh-Hant": "G站漫畫的更新有校園喜劇、懸疑科幻和古風怪奇，想換口味時，可以翻翻風格迥異的新作。",
-        "en": "Goda posts updates across school comedies, sci-fi mysteries, and eerie period stories. When you want a change of pace, there’s something with a completely different feel to try.",
-        "ja": "G站漫画では学園コメディー、SFミステリー、時代怪奇ものが更新されています。気分を変えたいときは、毛色の違う新作を探せます。",
-        "ko": "G스테이션 만화에는 학원 코미디, 미스터리 SF, 옛 시대를 배경으로 한 괴이한 이야기가 올라옵니다. 분위기를 바꾸고 싶을 때 색다른 신작을 찾아보기 좋습니다."
+        "zh-Hans": "G站漫画是中文连载漫画网站，收录国产网络漫画以及日韩作品的中文译本。",
+        "zh-Hant": "G站漫畫是中文連載漫畫網站，收錄中國網路漫畫以及日韓作品的中文譯本。",
+        "en": "Goda is a Chinese-language comics site publishing Chinese webcomics and Chinese translations of Japanese and Korean series.",
+        "ja": "G站漫畫は中国語の連載漫画サイトで、中国のウェブ漫画と日本・韓国作品の中国語訳を掲載する。",
+        "ko": "G스테이션 만화는 중국 웹 만화와 일본·한국 연재작의 중국어 번역본을 게재하는 중국어 만화 사이트다."
       }
     }
   },
@@ -75,11 +75,11 @@
     "defaultLocale": "zh-Hans",
     "messages": {
       "source.description": {
-        "zh-Hans": "G站漫画更新覆盖校园喜剧、悬疑科幻与古风怪奇，想换口味时总能翻到风格截然不同的新作。",
-        "zh-Hant": "G站漫畫的更新有校園喜劇、懸疑科幻和古風怪奇，想換口味時，可以翻翻風格迥異的新作。",
-        "en": "Goda posts updates across school comedies, sci-fi mysteries, and eerie period stories. When you want a change of pace, there’s something with a completely different feel to try.",
-        "ja": "G站漫画では学園コメディー、SFミステリー、時代怪奇ものが更新されています。気分を変えたいときは、毛色の違う新作を探せます。",
-        "ko": "G스테이션 만화에는 학원 코미디, 미스터리 SF, 옛 시대를 배경으로 한 괴이한 이야기가 올라옵니다. 분위기를 바꾸고 싶을 때 색다른 신작을 찾아보기 좋습니다."
+        "zh-Hans": "G站漫画是中文连载漫画网站，收录国产网络漫画以及日韩作品的中文译本。",
+        "zh-Hant": "G站漫畫是中文連載漫畫網站，收錄中國網路漫畫以及日韓作品的中文譯本。",
+        "en": "Goda is a Chinese-language comics site publishing Chinese webcomics and Chinese translations of Japanese and Korean series.",
+        "ja": "G站漫畫は中国語の連載漫画サイトで、中国のウェブ漫画と日本・韓国作品の中国語訳を掲載する。",
+        "ko": "G스테이션 만화는 중국 웹 만화와 일본·한국 연재작의 중국어 번역본을 게재하는 중국어 만화 사이트다."
       }
     }
   }

@@ -59,11 +59,11 @@ static mut SELECT_BUF: [u8; SELECT_CAP] = [0; SELECT_CAP];
 const SOURCE_INFO: SourceInfo = SourceInfo {
     id: "com.zerobyw.koma",
     name: "Zerobyw",
-    version: "0.1.16",
+    version: "0.1.17",
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "Zero搬运网以日漫中文译作为主，既有汉化组完成的译本，也有追更时可先尝鲜的机翻本，适合找想补的单行本和连载。",
+    description: "以日本漫画中文译作为主的漫画网站，收录民间汉化组译本与机器翻译版本，涵盖单行本和连载。",
     content_rating: "nsfw",
 };
 

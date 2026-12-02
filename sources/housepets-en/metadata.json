@@ -2,7 +2,7 @@
   "id": "com.housepets.en.koma",
   "sourceId": "com.housepets.en.koma",
   "name": "Housepets!",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "language": "en",
   "homepage": "https://rickgriffinstudios.com/housepets/archive/",
   "author": "Koma source contributors",
@@ -39,11 +39,11 @@
         "ko": "Housepets!"
       },
       "description": {
-        "zh-Hans": "瑞克格里芬让猫格蕾普和狗花生像邻居一样串门斗嘴，原本只是宠物间的小事，经常闹成连人类都招架不住的喜剧。",
-        "zh-Hant": "瑞克格里芬讓貓葛蕾普和狗花生像鄰居一樣串門鬥嘴，原本只是寵物間的小事，經常鬧成連人類都招架不住的喜劇。",
-        "en": "Rick Griffin’s Grape the cat and Peanut the dog banter and visit their neighbors. Small pet problems regularly spiral into comedy that leaves the humans out of their depth.",
-        "ja": "リック・グリフィンが描く猫のグレープと犬のピーナッツは、ご近所づきあいに口げんか。ペットの小さな揉め事は、人間もお手上げの騒動に発展します。",
-        "ko": "릭 그리핀의 고양이 그레이프와 개 피넛은 이웃을 찾아다니며 티격태격합니다. 반려동물 사이의 사소한 일이 사람도 감당 못 할 소동으로 번집니다."
+        "zh-Hans": "《Housepets!》是里克·格里芬创作的英文网络漫画，以拟人化猫狗和其他家养动物的日常生活为题材。",
+        "zh-Hant": "《Housepets!》是里克·格里芬創作的英文網路漫畫，以擬人化貓狗和其他家養動物的日常生活為題材。",
+        "en": "Housepets! is an English-language webcomic by Rick Griffin about the daily lives of anthropomorphic cats, dogs and other pets.",
+        "ja": "『Housepets!』はリック・グリフィンによる英語のウェブ漫画で、擬人化した犬や猫などのペットの日常を描く。",
+        "ko": "《Housepets!》는 릭 그리핀이 창작한 영어 웹만화로, 의인화된 개와 고양이 등 반려동물의 일상을 그린다."
       }
     }
   },
@@ -241,11 +241,11 @@
         "ko": "최신순"
       },
       "source.description": {
-        "zh-Hans": "瑞克格里芬让猫格蕾普和狗花生像邻居一样串门斗嘴，原本只是宠物间的小事，经常闹成连人类都招架不住的喜剧。",
-        "zh-Hant": "瑞克格里芬讓貓葛蕾普和狗花生像鄰居一樣串門鬥嘴，原本只是寵物間的小事，經常鬧成連人類都招架不住的喜劇。",
-        "en": "Rick Griffin’s Grape the cat and Peanut the dog banter and visit their neighbors. Small pet problems regularly spiral into comedy that leaves the humans out of their depth.",
-        "ja": "リック・グリフィンが描く猫のグレープと犬のピーナッツは、ご近所づきあいに口げんか。ペットの小さな揉め事は、人間もお手上げの騒動に発展します。",
-        "ko": "릭 그리핀의 고양이 그레이프와 개 피넛은 이웃을 찾아다니며 티격태격합니다. 반려동물 사이의 사소한 일이 사람도 감당 못 할 소동으로 번집니다."
+        "zh-Hans": "《Housepets!》是里克·格里芬创作的英文网络漫画，以拟人化猫狗和其他家养动物的日常生活为题材。",
+        "zh-Hant": "《Housepets!》是里克·格里芬創作的英文網路漫畫，以擬人化貓狗和其他家養動物的日常生活為題材。",
+        "en": "Housepets! is an English-language webcomic by Rick Griffin about the daily lives of anthropomorphic cats, dogs and other pets.",
+        "ja": "『Housepets!』はリック・グリフィンによる英語のウェブ漫画で、擬人化した犬や猫などのペットの日常を描く。",
+        "ko": "《Housepets!》는 릭 그리핀이 창작한 영어 웹만화로, 의인화된 개와 고양이 등 반려동물의 일상을 그린다."
       },
       "status.ongoing": {
         "zh-Hans": "连载中",
@@ -280,10 +280,10 @@
     "sha256": "47b0672278dd1721220bea11ecbac1dede7e3bf0aa4128364ddced6622e78a8f"
   },
   "localizedDescriptions": {
-    "zh-Hans": "瑞克格里芬让猫格蕾普和狗花生像邻居一样串门斗嘴，原本只是宠物间的小事，经常闹成连人类都招架不住的喜剧。",
-    "zh-Hant": "瑞克格里芬讓貓葛蕾普和狗花生像鄰居一樣串門鬥嘴，原本只是寵物間的小事，經常鬧成連人類都招架不住的喜劇。",
-    "en": "Rick Griffin’s Grape the cat and Peanut the dog banter and visit their neighbors. Small pet problems regularly spiral into comedy that leaves the humans out of their depth.",
-    "ja": "リック・グリフィンが描く猫のグレープと犬のピーナッツは、ご近所づきあいに口げんか。ペットの小さな揉め事は、人間もお手上げの騒動に発展します。",
-    "ko": "릭 그리핀의 고양이 그레이프와 개 피넛은 이웃을 찾아다니며 티격태격합니다. 반려동물 사이의 사소한 일이 사람도 감당 못 할 소동으로 번집니다."
+    "zh-Hans": "《Housepets!》是里克·格里芬创作的英文网络漫画，以拟人化猫狗和其他家养动物的日常生活为题材。",
+    "zh-Hant": "《Housepets!》是里克·格里芬創作的英文網路漫畫，以擬人化貓狗和其他家養動物的日常生活為題材。",
+    "en": "Housepets! is an English-language webcomic by Rick Griffin about the daily lives of anthropomorphic cats, dogs and other pets.",
+    "ja": "『Housepets!』はリック・グリフィンによる英語のウェブ漫画で、擬人化した犬や猫などのペットの日常を描く。",
+    "ko": "《Housepets!》는 릭 그리핀이 창작한 영어 웹만화로, 의인화된 개와 고양이 등 반려동물의 일상을 그린다."
   }
 }

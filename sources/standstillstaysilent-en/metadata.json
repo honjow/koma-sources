@@ -1,15 +1,15 @@
 {
   "localizedDescriptions": {
-    "zh-Hans": "瘟疫过后，一支探险小队深入沉寂的北欧。细腻全彩画面将冰雪废墟、北欧传说与芬兰民间神话织成惊险的末世旅途。",
-    "zh-Hant": "瘟疫過後，一支探險小隊深入沉寂的北歐。細膩全彩畫面將冰雪廢墟、北歐傳說與芬蘭民間神話織成驚險的末世旅途。",
-    "en": "An expedition ventures into Scandinavia after a plague. Rich color brings snowy ruins, Norse legend and Finnish folklore to this perilous journey.",
-    "ja": "疫病後の静まり返った北欧へ探索隊が旅立つ。雪に覆われた廃墟、北欧の伝承、フィンランドの神話を繊細なフルカラーで描く。",
-    "ko": "전염병 뒤 고요해진 북유럽으로 탐험대가 향한다. 섬세한 채색으로 눈 덮인 폐허와 북유럽 전설, 핀란드 민담을 엮은 여정이다."
+    "zh-Hans": "明娜·松德贝里创作的英文全彩末世网络漫画，以疫病后的北欧为背景，取材于北欧和芬兰民间传说。",
+    "zh-Hant": "明娜·松德貝里創作的英語全彩末世網路漫畫，以疫病後的北歐為背景，取材於北歐和芬蘭民間傳說。",
+    "en": "Stand Still. Stay Silent is a full-color English-language webcomic by Minna Sundberg, set in post-pandemic Scandinavia and drawing on Norse and Finnish folklore.",
+    "ja": "『Stand Still. Stay Silent』はミンナ・スンドベリの英語フルカラーウェブ漫画。疫病後の北欧を舞台とし、北欧やフィンランドの伝承を題材とする。",
+    "ko": "《Stand Still. Stay Silent》는 미나 순드베리의 영어 컬러 웹코믹으로, 역병 이후의 북유럽을 배경으로 북유럽과 핀란드의 민간 설화를 소재로 삼는다."
   },
   "id": "com.standstillstaysilent.en.koma",
   "sourceId": "com.standstillstaysilent.en.koma",
   "name": "Stand Still. Stay Silent",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "language": "en",
   "homepage": "https://www.sssscomic.com/?id=archive",
   "author": "Koma source contributors",
@@ -46,11 +46,11 @@
         "ko": "Stand Still. Stay Silent"
       },
       "description": {
-        "zh-Hans": "瘟疫过后，一支探险小队深入沉寂的北欧。细腻全彩画面将冰雪废墟、北欧传说与芬兰民间神话织成惊险的末世旅途。",
-        "zh-Hant": "瘟疫過後，一支探險小隊深入沉寂的北歐。細膩全彩畫面將冰雪廢墟、北歐傳說與芬蘭民間神話織成驚險的末世旅途。",
-        "en": "An expedition ventures into Scandinavia after a plague. Rich color brings snowy ruins, Norse legend and Finnish folklore to this perilous journey.",
-        "ja": "疫病後の静まり返った北欧へ探索隊が旅立つ。雪に覆われた廃墟、北欧の伝承、フィンランドの神話を繊細なフルカラーで描く。",
-        "ko": "전염병 뒤 고요해진 북유럽으로 탐험대가 향한다. 섬세한 채색으로 눈 덮인 폐허와 북유럽 전설, 핀란드 민담을 엮은 여정이다."
+        "zh-Hans": "明娜·松德贝里创作的英文全彩末世网络漫画，以疫病后的北欧为背景，取材于北欧和芬兰民间传说。",
+        "zh-Hant": "明娜·松德貝里創作的英語全彩末世網路漫畫，以疫病後的北歐為背景，取材於北歐和芬蘭民間傳說。",
+        "en": "Stand Still. Stay Silent is a full-color English-language webcomic by Minna Sundberg, set in post-pandemic Scandinavia and drawing on Norse and Finnish folklore.",
+        "ja": "『Stand Still. Stay Silent』はミンナ・スンドベリの英語フルカラーウェブ漫画。疫病後の北欧を舞台とし、北欧やフィンランドの伝承を題材とする。",
+        "ko": "《Stand Still. Stay Silent》는 미나 순드베리의 영어 컬러 웹코믹으로, 역병 이후의 북유럽을 배경으로 북유럽과 핀란드의 민간 설화를 소재로 삼는다."
       }
     }
   },
@@ -248,11 +248,11 @@
         "ko": "최신순"
       },
       "source.description": {
-        "zh-Hans": "瘟疫过后，一支探险小队深入沉寂的北欧。细腻全彩画面将冰雪废墟、北欧传说与芬兰民间神话织成惊险的末世旅途。",
-        "zh-Hant": "瘟疫過後，一支探險小隊深入沉寂的北歐。細膩全彩畫面將冰雪廢墟、北歐傳說與芬蘭民間神話織成驚險的末世旅途。",
-        "en": "An expedition ventures into Scandinavia after a plague. Rich color brings snowy ruins, Norse legend and Finnish folklore to this perilous journey.",
-        "ja": "疫病後の静まり返った北欧へ探索隊が旅立つ。雪に覆われた廃墟、北欧の伝承、フィンランドの神話を繊細なフルカラーで描く。",
-        "ko": "전염병 뒤 고요해진 북유럽으로 탐험대가 향한다. 섬세한 채색으로 눈 덮인 폐허와 북유럽 전설, 핀란드 민담을 엮은 여정이다."
+        "zh-Hans": "明娜·松德贝里创作的英文全彩末世网络漫画，以疫病后的北欧为背景，取材于北欧和芬兰民间传说。",
+        "zh-Hant": "明娜·松德貝里創作的英語全彩末世網路漫畫，以疫病後的北歐為背景，取材於北歐和芬蘭民間傳說。",
+        "en": "Stand Still. Stay Silent is a full-color English-language webcomic by Minna Sundberg, set in post-pandemic Scandinavia and drawing on Norse and Finnish folklore.",
+        "ja": "『Stand Still. Stay Silent』はミンナ・スンドベリの英語フルカラーウェブ漫画。疫病後の北欧を舞台とし、北欧やフィンランドの伝承を題材とする。",
+        "ko": "《Stand Still. Stay Silent》는 미나 순드베리의 영어 컬러 웹코믹으로, 역병 이후의 북유럽을 배경으로 북유럽과 핀란드의 민간 설화를 소재로 삼는다."
       },
       "status.ongoing": {
         "zh-Hans": "连载中",

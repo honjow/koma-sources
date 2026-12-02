@@ -1,11 +1,11 @@
 {
-  "version": "0.1.1",
+  "version": "0.1.2",
   "localizedDescriptions": {
-    "zh-Hans": "西语独立网漫从架空王国的长篇冒险写到岛屿故事，也有其他语言网漫的西语版本，每部作品都有自己的小站。",
-    "zh-Hant": "西語獨立網漫從架空王國的長篇冒險寫到島嶼故事，也有其他語言網漫的西語版本，每部作品都有自己的小站。",
-    "en": "Spanish-language indie webcomics range from sprawling adventures in invented kingdoms to island stories, alongside Spanish editions of other webcomics. Each comic has its own site.",
-    "ja": "架空の王国を巡る長編冒険譚から島の物語、海外ウェブ漫画のスペイン語版まで。作品ごとのサイトでスペイン語圏のインディー漫画に出会えます。",
-    "ko": "가상의 왕국을 무대로 한 장편 모험부터 섬 이야기, 다른 언어로 쓰인 웹코믹의 스페인어판까지 만날 수 있습니다. 작품마다 독립된 사이트를 운영합니다."
+    "zh-Hans": "独立网络漫画托管社区 Comic Fury 的西班牙语分区，收录创作者在自建站点发布的西班牙语网络漫画。",
+    "zh-Hant": "獨立網路漫畫代管社群 Comic Fury 的西班牙語分區，收錄創作者在自建站點發表的西班牙語網路漫畫。",
+    "en": "The Spanish section of Comic Fury, an independent webcomic hosting community, lists comics published in Spanish on sites run by their creators.",
+    "ja": "独立系ウェブ漫画のホスティングコミュニティComic Furyのスペイン語部門。作者が個別のサイトで公開するスペイン語のウェブ漫画を収録する。",
+    "ko": "독립 웹 만화 호스팅 커뮤니티 코믹 퓨리의 스페인어 분류로, 창작자가 각자의 사이트에 공개한 스페인어 웹 만화를 수록한다."
   },
   "icon": "icon.png",
   "localizedNames": {
@@ -21,11 +21,11 @@
     "defaultLocale": "en",
     "messages": {
       "source.description": {
-        "zh-Hans": "西语独立网漫从架空王国的长篇冒险写到岛屿故事，也有其他语言网漫的西语版本，每部作品都有自己的小站。",
-        "zh-Hant": "西語獨立網漫從架空王國的長篇冒險寫到島嶼故事，也有其他語言網漫的西語版本，每部作品都有自己的小站。",
-        "en": "Spanish-language indie webcomics range from sprawling adventures in invented kingdoms to island stories, alongside Spanish editions of other webcomics. Each comic has its own site.",
-        "ja": "架空の王国を巡る長編冒険譚から島の物語、海外ウェブ漫画のスペイン語版まで。作品ごとのサイトでスペイン語圏のインディー漫画に出会えます。",
-        "ko": "가상의 왕국을 무대로 한 장편 모험부터 섬 이야기, 다른 언어로 쓰인 웹코믹의 스페인어판까지 만날 수 있습니다. 작품마다 독립된 사이트를 운영합니다."
+        "zh-Hans": "独立网络漫画托管社区 Comic Fury 的西班牙语分区，收录创作者在自建站点发布的西班牙语网络漫画。",
+        "zh-Hant": "獨立網路漫畫代管社群 Comic Fury 的西班牙語分區，收錄創作者在自建站點發表的西班牙語網路漫畫。",
+        "en": "The Spanish section of Comic Fury, an independent webcomic hosting community, lists comics published in Spanish on sites run by their creators.",
+        "ja": "独立系ウェブ漫画のホスティングコミュニティComic Furyのスペイン語部門。作者が個別のサイトで公開するスペイン語のウェブ漫画を収録する。",
+        "ko": "독립 웹 만화 호스팅 커뮤니티 코믹 퓨리의 스페인어 분류로, 창작자가 각자의 사이트에 공개한 스페인어 웹 만화를 수록한다."
       },
       "listing.popular": {
         "zh-Hans": "热门",
@@ -366,11 +366,11 @@
         "ko": "Comic Fury (스페인어)"
       },
       "description": {
-        "zh-Hans": "西语独立网漫从架空王国的长篇冒险写到岛屿故事，也有其他语言网漫的西语版本，每部作品都有自己的小站。",
-        "zh-Hant": "西語獨立網漫從架空王國的長篇冒險寫到島嶼故事，也有其他語言網漫的西語版本，每部作品都有自己的小站。",
-        "en": "Spanish-language indie webcomics range from sprawling adventures in invented kingdoms to island stories, alongside Spanish editions of other webcomics. Each comic has its own site.",
-        "ja": "架空の王国を巡る長編冒険譚から島の物語、海外ウェブ漫画のスペイン語版まで。作品ごとのサイトでスペイン語圏のインディー漫画に出会えます。",
-        "ko": "가상의 왕국을 무대로 한 장편 모험부터 섬 이야기, 다른 언어로 쓰인 웹코믹의 스페인어판까지 만날 수 있습니다. 작품마다 독립된 사이트를 운영합니다."
+        "zh-Hans": "独立网络漫画托管社区 Comic Fury 的西班牙语分区，收录创作者在自建站点发布的西班牙语网络漫画。",
+        "zh-Hant": "獨立網路漫畫代管社群 Comic Fury 的西班牙語分區，收錄創作者在自建站點發表的西班牙語網路漫畫。",
+        "en": "The Spanish section of Comic Fury, an independent webcomic hosting community, lists comics published in Spanish on sites run by their creators.",
+        "ja": "独立系ウェブ漫画のホスティングコミュニティComic Furyのスペイン語部門。作者が個別のサイトで公開するスペイン語のウェブ漫画を収録する。",
+        "ko": "독립 웹 만화 호스팅 커뮤니티 코믹 퓨리의 스페인어 분류로, 창작자가 각자의 사이트에 공개한 스페인어 웹 만화를 수록한다."
       }
     }
   }

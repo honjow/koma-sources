@@ -37,7 +37,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "TIBIU 以 BL 為主。想讀彩色韓漫裡的嚮導哨兵、演藝圈故事，或換一本中國原創耽美漫畫，這裡兩種都找得到。",
+    description: "TIBIU 是中文耽美漫畫網站，以韓國全彩耽美條漫的中文譯本及中國原創耽美連載為主。",
     content_rating: "nsfw",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

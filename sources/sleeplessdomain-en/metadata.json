@@ -1,15 +1,15 @@
 {
   "localizedDescriptions": {
-    "zh-Hans": "入夜后怪物围攻孤城，魔法少女们守护沉睡的居民。一场灾难打散了小队，幸存者在新的羁绊中追索城市的秘密。",
-    "zh-Hant": "入夜後怪物圍攻孤城，魔法少女們守護沉睡的居民。一場災難打散了小隊，倖存者在新的羈絆中追索城市的祕密。",
-    "en": "Magical girls defend an isolated city from nightly monsters. After disaster strikes their team, new bonds help them uncover the city's secrets.",
-    "ja": "夜ごと怪物に襲われる孤立都市を守る魔法少女たち。ある惨劇でチームが崩れ、生き残った少女は新たな絆を得て街の秘密を追う。",
-    "ko": "밤마다 괴물에게 포위되는 도시를 마법소녀들이 지킨다. 참사로 팀이 무너진 뒤, 살아남은 소녀는 새로운 인연을 맺고 도시의 비밀을 좇는다."
+    "zh-Hans": "玛丽·卡格尔创作的英文奇幻网络漫画，以一座夜间遭怪物袭击的城市及其魔法少女为中心。",
+    "zh-Hant": "瑪麗·卡格爾創作的英語奇幻網路漫畫，以一座夜間遭怪物襲擊的城市及其魔法少女為中心。",
+    "en": "Sleepless Domain is an English-language fantasy webcomic by Mary Cagle about magical girls who defend a city from nightly monster attacks.",
+    "ja": "『Sleepless Domain』はメアリー・ケーグルによる英語のファンタジーウェブ漫画で、夜ごと怪物に襲われる都市を守る魔法少女たちを描く。",
+    "ko": "《Sleepless Domain》은 메리 케이글의 영어 판타지 웹코믹으로, 밤마다 괴물의 습격을 받는 도시를 지키는 마법소녀들을 그린다."
   },
   "id": "com.sleeplessdomain.en.koma",
   "sourceId": "com.sleeplessdomain.en.koma",
   "name": "Sleepless Domain",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "language": "en",
   "homepage": "https://www.sleeplessdomain.com",
   "author": "Koma source contributors",
@@ -52,11 +52,11 @@
         "ko": "Sleepless Domain"
       },
       "description": {
-        "zh-Hans": "入夜后怪物围攻孤城，魔法少女们守护沉睡的居民。一场灾难打散了小队，幸存者在新的羁绊中追索城市的秘密。",
-        "zh-Hant": "入夜後怪物圍攻孤城，魔法少女們守護沉睡的居民。一場災難打散了小隊，倖存者在新的羈絆中追索城市的祕密。",
-        "en": "Magical girls defend an isolated city from nightly monsters. After disaster strikes their team, new bonds help them uncover the city's secrets.",
-        "ja": "夜ごと怪物に襲われる孤立都市を守る魔法少女たち。ある惨劇でチームが崩れ、生き残った少女は新たな絆を得て街の秘密を追う。",
-        "ko": "밤마다 괴물에게 포위되는 도시를 마법소녀들이 지킨다. 참사로 팀이 무너진 뒤, 살아남은 소녀는 새로운 인연을 맺고 도시의 비밀을 좇는다."
+        "zh-Hans": "玛丽·卡格尔创作的英文奇幻网络漫画，以一座夜间遭怪物袭击的城市及其魔法少女为中心。",
+        "zh-Hant": "瑪麗·卡格爾創作的英語奇幻網路漫畫，以一座夜間遭怪物襲擊的城市及其魔法少女為中心。",
+        "en": "Sleepless Domain is an English-language fantasy webcomic by Mary Cagle about magical girls who defend a city from nightly monster attacks.",
+        "ja": "『Sleepless Domain』はメアリー・ケーグルによる英語のファンタジーウェブ漫画で、夜ごと怪物に襲われる都市を守る魔法少女たちを描く。",
+        "ko": "《Sleepless Domain》은 메리 케이글의 영어 판타지 웹코믹으로, 밤마다 괴물의 습격을 받는 도시를 지키는 마법소녀들을 그린다."
       }
     }
   },
@@ -317,11 +317,11 @@
         "ko": "Sleepless Domain"
       },
       "source.description": {
-        "zh-Hans": "入夜后怪物围攻孤城，魔法少女们守护沉睡的居民。一场灾难打散了小队，幸存者在新的羁绊中追索城市的秘密。",
-        "zh-Hant": "入夜後怪物圍攻孤城，魔法少女們守護沉睡的居民。一場災難打散了小隊，倖存者在新的羈絆中追索城市的祕密。",
-        "en": "Magical girls defend an isolated city from nightly monsters. After disaster strikes their team, new bonds help them uncover the city's secrets.",
-        "ja": "夜ごと怪物に襲われる孤立都市を守る魔法少女たち。ある惨劇でチームが崩れ、生き残った少女は新たな絆を得て街の秘密を追う。",
-        "ko": "밤마다 괴물에게 포위되는 도시를 마법소녀들이 지킨다. 참사로 팀이 무너진 뒤, 살아남은 소녀는 새로운 인연을 맺고 도시의 비밀을 좇는다."
+        "zh-Hans": "玛丽·卡格尔创作的英文奇幻网络漫画，以一座夜间遭怪物袭击的城市及其魔法少女为中心。",
+        "zh-Hant": "瑪麗·卡格爾創作的英語奇幻網路漫畫，以一座夜間遭怪物襲擊的城市及其魔法少女為中心。",
+        "en": "Sleepless Domain is an English-language fantasy webcomic by Mary Cagle about magical girls who defend a city from nightly monster attacks.",
+        "ja": "『Sleepless Domain』はメアリー・ケーグルによる英語のファンタジーウェブ漫画で、夜ごと怪物に襲われる都市を守る魔法少女たちを描く。",
+        "ko": "《Sleepless Domain》은 메리 케이글의 영어 판타지 웹코믹으로, 밤마다 괴물의 습격을 받는 도시를 지키는 마법소녀들을 그린다."
       }
     }
   },

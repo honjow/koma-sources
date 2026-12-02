@@ -75,7 +75,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "喜欢用中文追韩漫的话，可以在这里找耽美和女性向恋爱，也能换口味翻翻百合或日漫短篇。这里既能找篇幅不长的完结故事，也能接着追分季连载。",
+    description: "漫蛙是以韩国漫画中文译本为主的网站，收录耽美、百合与女性向恋爱连载，也刊载日本短篇漫画。",
     content_rating: "unknown",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

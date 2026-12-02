@@ -39,7 +39,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     language: "ja",
     version: env!("CARGO_PKG_VERSION"),
     api_version: "0.2",
-    description: "小学館の公式マンガサイト。『名探偵コナン』などの少年サンデー作品と、サンデーうぇぶりから生まれた新連載が並びます。",
+    description: "サンデーうぇぶりは小学館の漫画配信サイトで、『週刊少年サンデー』『ゲッサン』『月刊サンデーGX』の作品やサイト独自の連載を掲載する。",
     author: "Koma source contributors",
     content_rating: "mixed",
 };

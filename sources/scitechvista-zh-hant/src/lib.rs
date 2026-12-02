@@ -9,7 +9,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh-Hant",
     author: "Koma",
-    description: "臺灣國科會科技大觀園的科普漫畫競賽作品，用小故事回答日常問題。蚊子叮了為什麼癢、農業廢料怎麼變成燃料，都能順著畫格看懂。",
+    description: "臺灣國科會科技大觀園的科普漫畫專欄，收錄繁體中文科普漫畫競賽作品，涵蓋自然科學與應用科技。",
     content_rating: "unknown",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

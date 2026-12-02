@@ -9,7 +9,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "在《王者荣耀》世界观体验站读英雄的前史与羁绊。跟李信走上长城，随镜踏进玄雍的军营，也能从英雄短篇接着读到多话连载。",
+    description: "《王者荣耀》世界观体验站是腾讯的官方中文设定网站，刊载以游戏角色及其背景为主题的漫画短篇与连载。",
     content_rating: "unknown",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

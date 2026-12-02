@@ -1,12 +1,12 @@
 {
   "localizedDescriptions": {
-    "zh-Hans": "菲律宾漫画创作者把本地漫画传统带进网络连载，英文与他加禄语并排出现，街头日常、校园对白和民间奇想都有乡土味。",
-    "zh-Hant": "菲律賓漫畫創作者把在地漫畫傳統帶進網路連載，英文與他加祿語並排出現，街頭日常、校園對白和民間奇想都有鄉土味。",
-    "en": "Filipino creators carry local komiks into web serials in English and Tagalog, giving street life, school banter and folklore a distinct local voice.",
-    "ja": "フィリピンの作家が地元のコミック文化をウェブ連載へ。英語とタガログ語で描かれる街の日常や学校の会話、民間伝承に土地の色がにじむ。",
-    "ko": "필리핀 창작자들이 현지 코믹스 전통을 웹 연재로 잇는다. 영어와 타갈로그어로 거리 풍경, 학교의 대화, 민간 설화에 지역의 색을 담는다."
+    "zh-Hans": "菲律宾独立网络漫画社区，刊载本地作者创作的英语和他加禄语漫画，涵盖原创连载与短篇。",
+    "zh-Hant": "菲律賓獨立網路漫畫社群，刊載本地作者創作的英語和他加祿語漫畫，涵蓋原創連載與短篇。",
+    "en": "WebKom PH is an independent Philippine webcomics community for original serials and short comics in English and Tagalog.",
+    "ja": "WebKom PHはフィリピンの独立系ウェブ漫画コミュニティ。現地作家による英語やタガログ語の連載と短編を掲載する。",
+    "ko": "WebKom PH는 필리핀의 독립 웹코믹 커뮤니티로, 현지 작가가 영어와 타갈로그어로 그린 창작 연재작과 단편을 싣는다."
   },
-  "version": "0.1.2",
+  "version": "0.1.3",
   "icon": "icon.png",
   "nsfw": false,
   "contentRating": "mixed",
@@ -326,11 +326,11 @@
         "ko": "표기 없음"
       },
       "source.description": {
-        "zh-Hans": "菲律宾漫画创作者把本地漫画传统带进网络连载，英文与他加禄语并排出现，街头日常、校园对白和民间奇想都有乡土味。",
-        "zh-Hant": "菲律賓漫畫創作者把在地漫畫傳統帶進網路連載，英文與他加祿語並排出現，街頭日常、校園對白和民間奇想都有鄉土味。",
-        "en": "Filipino creators carry local komiks into web serials in English and Tagalog, giving street life, school banter and folklore a distinct local voice.",
-        "ja": "フィリピンの作家が地元のコミック文化をウェブ連載へ。英語とタガログ語で描かれる街の日常や学校の会話、民間伝承に土地の色がにじむ。",
-        "ko": "필리핀 창작자들이 현지 코믹스 전통을 웹 연재로 잇는다. 영어와 타갈로그어로 거리 풍경, 학교의 대화, 민간 설화에 지역의 색을 담는다."
+        "zh-Hans": "菲律宾独立网络漫画社区，刊载本地作者创作的英语和他加禄语漫画，涵盖原创连载与短篇。",
+        "zh-Hant": "菲律賓獨立網路漫畫社群，刊載本地作者創作的英語和他加祿語漫畫，涵蓋原創連載與短篇。",
+        "en": "WebKom PH is an independent Philippine webcomics community for original serials and short comics in English and Tagalog.",
+        "ja": "WebKom PHはフィリピンの独立系ウェブ漫画コミュニティ。現地作家による英語やタガログ語の連載と短編を掲載する。",
+        "ko": "WebKom PH는 필리핀의 독립 웹코믹 커뮤니티로, 현지 작가가 영어와 타갈로그어로 그린 창작 연재작과 단편을 싣는다."
       },
       "genre.youth": {
         "zh-Hans": "青春友情",
@@ -415,11 +415,11 @@
         "ko": "WebKom (필리핀 만화)"
       },
       "description": {
-        "zh-Hans": "菲律宾漫画创作者把本地漫画传统带进网络连载，英文与他加禄语并排出现，街头日常、校园对白和民间奇想都有乡土味。",
-        "zh-Hant": "菲律賓漫畫創作者把在地漫畫傳統帶進網路連載，英文與他加祿語並排出現，街頭日常、校園對白和民間奇想都有鄉土味。",
-        "en": "Filipino creators carry local komiks into web serials in English and Tagalog, giving street life, school banter and folklore a distinct local voice.",
-        "ja": "フィリピンの作家が地元のコミック文化をウェブ連載へ。英語とタガログ語で描かれる街の日常や学校の会話、民間伝承に土地の色がにじむ。",
-        "ko": "필리핀 창작자들이 현지 코믹스 전통을 웹 연재로 잇는다. 영어와 타갈로그어로 거리 풍경, 학교의 대화, 민간 설화에 지역의 색을 담는다."
+        "zh-Hans": "菲律宾独立网络漫画社区，刊载本地作者创作的英语和他加禄语漫画，涵盖原创连载与短篇。",
+        "zh-Hant": "菲律賓獨立網路漫畫社群，刊載本地作者創作的英語和他加祿語漫畫，涵蓋原創連載與短篇。",
+        "en": "WebKom PH is an independent Philippine webcomics community for original serials and short comics in English and Tagalog.",
+        "ja": "WebKom PHはフィリピンの独立系ウェブ漫画コミュニティ。現地作家による英語やタガログ語の連載と短編を掲載する。",
+        "ko": "WebKom PH는 필리핀의 독립 웹코믹 커뮤니티로, 현지 작가가 영어와 타갈로그어로 그린 창작 연재작과 단편을 싣는다."
       }
     }
   },

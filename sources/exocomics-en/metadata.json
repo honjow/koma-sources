@@ -2,7 +2,7 @@
   "id": "com.exocomics.en.koma",
   "sourceId": "com.exocomics.en.koma",
   "name": "Extra Ordinary",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "language": "en",
   "homepage": "https://www.exocomics.com",
   "author": "Koma source contributors",
@@ -39,11 +39,11 @@
         "ko": "Extra Ordinary"
       },
       "description": {
-        "zh-Hans": "作者用轻柔的线条画自己和猫的日常，窗边一场雨或沙发上的小插曲，都可能拐进一个安静又古怪的幻想世界。",
-        "zh-Hant": "作者用輕柔的線條畫自己和貓的日常，窗邊一場雨或沙發上的小插曲，都可能拐進一個安靜又古怪的幻想世界。",
-        "en": "Li Chen draws life with her cat in gentle lines. Rain at the window or a small mishap on the sofa can slip into a quietly peculiar daydream.",
-        "ja": "リー・チェンがやわらかな線で描く、猫との暮らし。窓辺の雨やソファでの小さな出来事が、静かでちょっと不思議な空想につながります。",
-        "ko": "리 첸이 부드러운 선으로 그리는 고양이와의 일상. 창가에 내리는 비나 소파에서 생긴 작은 소동이 조용하고 엉뚱한 상상으로 이어집니다."
+        "zh-Hans": "新西兰漫画家 Li Chen 创作的英文网络漫画，以作者和家猫的日常为题材，包含幻想短篇。",
+        "zh-Hant": "紐西蘭漫畫家 Li Chen 創作的英文網路漫畫，以作者和家貓的日常為題材，包含幻想短篇。",
+        "en": "Extra Ordinary is an English-language webcomic by New Zealand cartoonist Li Chen, featuring everyday life with her cat and short fantasy pieces.",
+        "ja": "『Extra Ordinary』はニュージーランドの漫画家 Li Chen による英語のウェブ漫画で、作者と飼い猫の日常や空想を描いた短編からなる。",
+        "ko": "《엑스트라 오디너리》는 뉴질랜드 만화가 리 첸의 영어 웹 만화로, 작가와 반려묘의 일상과 판타지를 다룬 단편으로 구성된다."
       }
     }
   },
@@ -255,11 +255,11 @@
         "ko": "연재 상태"
       },
       "source.description": {
-        "zh-Hans": "作者用轻柔的线条画自己和猫的日常，窗边一场雨或沙发上的小插曲，都可能拐进一个安静又古怪的幻想世界。",
-        "zh-Hant": "作者用輕柔的線條畫自己和貓的日常，窗邊一場雨或沙發上的小插曲，都可能拐進一個安靜又古怪的幻想世界。",
-        "en": "Li Chen draws life with her cat in gentle lines. Rain at the window or a small mishap on the sofa can slip into a quietly peculiar daydream.",
-        "ja": "リー・チェンがやわらかな線で描く、猫との暮らし。窓辺の雨やソファでの小さな出来事が、静かでちょっと不思議な空想につながります。",
-        "ko": "리 첸이 부드러운 선으로 그리는 고양이와의 일상. 창가에 내리는 비나 소파에서 생긴 작은 소동이 조용하고 엉뚱한 상상으로 이어집니다."
+        "zh-Hans": "新西兰漫画家 Li Chen 创作的英文网络漫画，以作者和家猫的日常为题材，包含幻想短篇。",
+        "zh-Hant": "紐西蘭漫畫家 Li Chen 創作的英文網路漫畫，以作者和家貓的日常為題材，包含幻想短篇。",
+        "en": "Extra Ordinary is an English-language webcomic by New Zealand cartoonist Li Chen, featuring everyday life with her cat and short fantasy pieces.",
+        "ja": "『Extra Ordinary』はニュージーランドの漫画家 Li Chen による英語のウェブ漫画で、作者と飼い猫の日常や空想を描いた短編からなる。",
+        "ko": "《엑스트라 오디너리》는 뉴질랜드 만화가 리 첸의 영어 웹 만화로, 작가와 반려묘의 일상과 판타지를 다룬 단편으로 구성된다."
       }
     }
   },
@@ -280,10 +280,10 @@
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "作者用轻柔的线条画自己和猫的日常，窗边一场雨或沙发上的小插曲，都可能拐进一个安静又古怪的幻想世界。",
-    "zh-Hant": "作者用輕柔的線條畫自己和貓的日常，窗邊一場雨或沙發上的小插曲，都可能拐進一個安靜又古怪的幻想世界。",
-    "en": "Li Chen draws life with her cat in gentle lines. Rain at the window or a small mishap on the sofa can slip into a quietly peculiar daydream.",
-    "ja": "リー・チェンがやわらかな線で描く、猫との暮らし。窓辺の雨やソファでの小さな出来事が、静かでちょっと不思議な空想につながります。",
-    "ko": "리 첸이 부드러운 선으로 그리는 고양이와의 일상. 창가에 내리는 비나 소파에서 생긴 작은 소동이 조용하고 엉뚱한 상상으로 이어집니다."
+    "zh-Hans": "新西兰漫画家 Li Chen 创作的英文网络漫画，以作者和家猫的日常为题材，包含幻想短篇。",
+    "zh-Hant": "紐西蘭漫畫家 Li Chen 創作的英文網路漫畫，以作者和家貓的日常為題材，包含幻想短篇。",
+    "en": "Extra Ordinary is an English-language webcomic by New Zealand cartoonist Li Chen, featuring everyday life with her cat and short fantasy pieces.",
+    "ja": "『Extra Ordinary』はニュージーランドの漫画家 Li Chen による英語のウェブ漫画で、作者と飼い猫の日常や空想を描いた短編からなる。",
+    "ko": "《엑스트라 오디너리》는 뉴질랜드 만화가 리 첸의 영어 웹 만화로, 작가와 반려묘의 일상과 판타지를 다룬 단편으로 구성된다."
   }
 }

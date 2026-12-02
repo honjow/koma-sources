@@ -10,7 +10,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "库洛官方《战双帕弥什》漫画里，可以看灰鸦小队的作战间隙，也可以跟着赛利卡换个视角，或从《间章旧闻》和《多米尼克的孤儿》补读游戏之外的往事。",
+    description: "库洛游戏《战双帕弥什》的官方中文漫画栏目，刊载以灰鸦小队及游戏世界观为题材的衍生漫画。",
     content_rating: "unknown",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

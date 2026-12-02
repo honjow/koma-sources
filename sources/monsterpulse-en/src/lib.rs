@@ -8,7 +8,7 @@ const CLIENT: &str = "Koma-Source-monsterpulse-en/0.1.0";
 const HAS_SETTINGS: bool = true;
 const HAS_FILTERS: bool = true;
 const ORDER_KEY: &str = "chapterOrder_mp";
-const DESCRIPTION: &str = "When hearts, eyes and other body parts turn into superpowered companions, a group of kids on the run must learn to live with changes in their bodies and friendships.";
+const DESCRIPTION: &str = "Monster Pulse is an English-language fantasy webcomic about adolescence and friendship in a world where human organs can become independent creatures.";
 const METADATA: &[u8] = include_bytes!("../metadata.json");
 const SOURCE_INFO: SourceInfo = SourceInfo {
     id: ID,

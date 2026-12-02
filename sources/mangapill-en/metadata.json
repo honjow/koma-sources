@@ -11,11 +11,11 @@
     "ko": "Mangapill"
   },
   "localizedDescriptions": {
-    "zh-Hans": "版面清爽，方便追读日漫英译。连载新章与经典旧作都能翻到，还能发掘不少一话读完的短篇和同人漫画。",
-    "zh-Hant": "版面清爽，方便追讀日漫英譯。連載新章與經典舊作都能翻到，還能發掘不少一話讀完的短篇和同人漫畫。",
-    "en": "A clean reading layout for Japanese manga in English. Catch up on new chapters, revisit older classics, or dig into one-shots and fan comics.",
-    "ja": "すっきりした画面で日本の漫画の英訳を読めます。連載の新着話や往年の名作を楽しめるほか、読み切りや同人漫画も見つかります。",
-    "ko": "깔끔한 화면에서 일본 만화의 영어판을 읽을 수 있습니다. 연재 최신화와 고전 명작을 찾아보고, 한 화로 끝나는 단편이나 동인 만화도 발굴해 보세요."
+    "zh-Hans": "以日本漫画英文译本为主的漫画网站，收录连载新作、已完结系列、独立短篇与部分同人作品。",
+    "zh-Hant": "以日本漫畫英文譯本為主的漫畫網站，收錄連載新作、已完結系列、獨立短篇與部分同人作品。",
+    "en": "MangaPill is a comics site focused on English translations of Japanese manga, including ongoing and completed series, one-shots and some fan comics.",
+    "ja": "MangaPillは日本漫画の英訳を中心とする漫画サイト。連載中の作品、完結済みのシリーズ、読み切り、一部の同人作品を掲載する。",
+    "ko": "MangaPill은 일본 만화의 영어 번역본을 중심으로 연재작과 완결작, 단편 및 일부 팬 만화를 수록하는 사이트다."
   },
   "localization": {
     "version": 1,
@@ -540,11 +540,11 @@
         "ko": "Mangapill"
       },
       "source.description": {
-        "zh-Hans": "版面清爽，方便追读日漫英译。连载新章与经典旧作都能翻到，还能发掘不少一话读完的短篇和同人漫画。",
-        "zh-Hant": "版面清爽，方便追讀日漫英譯。連載新章與經典舊作都能翻到，還能發掘不少一話讀完的短篇和同人漫畫。",
-        "en": "A clean reading layout for Japanese manga in English. Catch up on new chapters, revisit older classics, or dig into one-shots and fan comics.",
-        "ja": "すっきりした画面で日本の漫画の英訳を読めます。連載の新着話や往年の名作を楽しめるほか、読み切りや同人漫画も見つかります。",
-        "ko": "깔끔한 화면에서 일본 만화의 영어판을 읽을 수 있습니다. 연재 최신화와 고전 명작을 찾아보고, 한 화로 끝나는 단편이나 동인 만화도 발굴해 보세요."
+        "zh-Hans": "以日本漫画英文译本为主的漫画网站，收录连载新作、已完结系列、独立短篇与部分同人作品。",
+        "zh-Hant": "以日本漫畫英文譯本為主的漫畫網站，收錄連載新作、已完結系列、獨立短篇與部分同人作品。",
+        "en": "MangaPill is a comics site focused on English translations of Japanese manga, including ongoing and completed series, one-shots and some fan comics.",
+        "ja": "MangaPillは日本漫画の英訳を中心とする漫画サイト。連載中の作品、完結済みのシリーズ、読み切り、一部の同人作品を掲載する。",
+        "ko": "MangaPill은 일본 만화의 영어 번역본을 중심으로 연재작과 완결작, 단편 및 일부 팬 만화를 수록하는 사이트다."
       }
     }
   },
@@ -561,13 +561,13 @@
   "presentation": {
     "texts": {
       "description": {
-        "zh-Hans": "版面清爽，方便追读日漫英译。连载新章与经典旧作都能翻到，还能发掘不少一话读完的短篇和同人漫画。",
-        "zh-Hant": "版面清爽，方便追讀日漫英譯。連載新章與經典舊作都能翻到，還能發掘不少一話讀完的短篇和同人漫畫。",
-        "en": "A clean reading layout for Japanese manga in English. Catch up on new chapters, revisit older classics, or dig into one-shots and fan comics.",
-        "ja": "すっきりした画面で日本の漫画の英訳を読めます。連載の新着話や往年の名作を楽しめるほか、読み切りや同人漫画も見つかります。",
-        "ko": "깔끔한 화면에서 일본 만화의 영어판을 읽을 수 있습니다. 연재 최신화와 고전 명작을 찾아보고, 한 화로 끝나는 단편이나 동인 만화도 발굴해 보세요."
+        "zh-Hans": "以日本漫画英文译本为主的漫画网站，收录连载新作、已完结系列、独立短篇与部分同人作品。",
+        "zh-Hant": "以日本漫畫英文譯本為主的漫畫網站，收錄連載新作、已完結系列、獨立短篇與部分同人作品。",
+        "en": "MangaPill is a comics site focused on English translations of Japanese manga, including ongoing and completed series, one-shots and some fan comics.",
+        "ja": "MangaPillは日本漫画の英訳を中心とする漫画サイト。連載中の作品、完結済みのシリーズ、読み切り、一部の同人作品を掲載する。",
+        "ko": "MangaPill은 일본 만화의 영어 번역본을 중심으로 연재작과 완결작, 단편 및 일부 팬 만화를 수록하는 사이트다."
       }
     }
   },
-  "version": "0.1.1"
+  "version": "0.1.2"
 }

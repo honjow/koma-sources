@@ -8,7 +8,7 @@ const CLIENT: &str = "Koma-Source-monkeyuser-en/0.1.0";
 const HAS_SETTINGS: bool = false;
 const HAS_FILTERS: bool = true;
 const ORDER_KEY: &str = "chapterOrder_mu";
-const DESCRIPTION: &str = "Deadpan developer humor in a few panels, where botched backups, product requests and AI nonsense turn everyday technical mishaps into punch lines.";
+const DESCRIPTION: &str = "MonkeyUser is an English-language webcomic that satirizes programming, software teams, and the technology industry in short strips.";
 const METADATA: &[u8] = include_bytes!("../metadata.json");
 const SOURCE_INFO: SourceInfo = SourceInfo {
     id: ID,

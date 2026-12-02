@@ -43,7 +43,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "這家嗶咔同名網站把中國漫畫的修真、戰鬥和小說改編，與日韓的戀愛、純愛和西式奇幻放在同一個中文書庫。想從熱血長篇換到輕鬆日常，有不少選擇。",
+    description: "嗶咔漫畫是中文漫畫網站，收錄中國原創及日韓漫畫譯本，題材包括修真、奇幻與戀愛。",
     content_rating: "safe",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

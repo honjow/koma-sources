@@ -4,7 +4,7 @@ use koma_source_sdk::source::{SourceCapabilities, SourceInfo};
 use koma_source_sdk::{build_get_request, decode_json_body_into, host};
 const SOURCE_INFO: SourceInfo = SourceInfo {
  id:"com.people2.pixnet.marked.zh-hant.koma", name:"人2 漫畫標記圖文", version:env!("CARGO_PKG_VERSION"), api_version:"0.2", language:"zh-Hant", author:"Koma",
-    description:"人2把台灣節日和生活瑣事畫成輕鬆的圖文短篇。連過年生肖換班都能變成交接工作的笑話，畫完還會寫幾句自己的感想。", content_rating:"unknown",
+    description:"人2是臺灣插畫創作者，其繁體中文部落格刊載以節慶和日常生活為題材的圖文短篇。", content_rating:"unknown",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {
     search: true,

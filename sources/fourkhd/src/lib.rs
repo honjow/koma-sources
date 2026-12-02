@@ -36,7 +36,7 @@ const METADATA: &[u8] = include_bytes!("../metadata.json");
 const SOURCE_INFO: SourceInfo = info(
     "com.fourkhd.koma",
     "4KHD",
-    "4K ultra-HD Asian photo archive focused on full-size original releases, featuring Korean model subscription sets, gravure magazines, Chinese portraits and cosplay. Contains adult content.",
+    "4KHD is an Asian photography archive focused on Korean magazine editorials and model sets, with portraits from Chinese-speaking regions and cosplay photography.",
 );
 const SOURCE_CAPS: SourceCapabilities = CAPS;
 const LISTINGS: &[(&str, bool, bool)] = &[

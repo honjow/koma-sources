@@ -1,11 +1,11 @@
 {
-  "version": "0.1.1",
+  "version": "0.1.2",
   "localizedDescriptions": {
-    "zh-Hans": "俄语独立网漫里有野猫部族间的冲突和学徒的命运，也有作者用同人连载续写熟悉角色，拓开原故事留下的空间。",
-    "zh-Hant": "俄語獨立網漫裡有野貓部族間的衝突和學徒的命運，也有作者用同人連載續寫熟悉角色，拓開原故事留下的空間。",
-    "en": "Russian-language indie webcomics follow rival wild-cat clans and an apprentice facing destiny. Fan serials give familiar characters new stories of their own.",
-    "ja": "野生の猫の部族の対立と、運命に向き合う見習いの物語。ロシア語のインディー漫画には、おなじみのキャラクターのその先を描くファン連載も並びます。",
-    "ko": "야생 고양이 부족의 갈등과 운명에 맞서는 수습 고양이를 그린 러시아어 독립 웹코믹입니다. 익숙한 캐릭터에게 새로운 이야기를 열어 주는 팬 연재도 만날 수 있습니다."
+    "zh-Hans": "独立网络漫画托管社区 Comic Fury 的俄语分区，收录创作者在自建站点发布的俄语网络漫画。",
+    "zh-Hant": "獨立網路漫畫代管社群 Comic Fury 的俄語分區，收錄創作者在自建站點發表的俄語網路漫畫。",
+    "en": "The Russian section of Comic Fury, an independent webcomic hosting community, lists comics published in Russian on sites run by their creators.",
+    "ja": "独立系ウェブ漫画のホスティングコミュニティComic Furyのロシア語部門。作者が個別のサイトで公開するロシア語のウェブ漫画を収録する。",
+    "ko": "독립 웹 만화 호스팅 커뮤니티 코믹 퓨리의 러시아어 분류로, 창작자가 각자의 사이트에 공개한 러시아어 웹 만화를 수록한다."
   },
   "icon": "icon.png",
   "localizedNames": {
@@ -21,11 +21,11 @@
     "defaultLocale": "en",
     "messages": {
       "source.description": {
-        "zh-Hans": "俄语独立网漫里有野猫部族间的冲突和学徒的命运，也有作者用同人连载续写熟悉角色，拓开原故事留下的空间。",
-        "zh-Hant": "俄語獨立網漫裡有野貓部族間的衝突和學徒的命運，也有作者用同人連載續寫熟悉角色，拓開原故事留下的空間。",
-        "en": "Russian-language indie webcomics follow rival wild-cat clans and an apprentice facing destiny. Fan serials give familiar characters new stories of their own.",
-        "ja": "野生の猫の部族の対立と、運命に向き合う見習いの物語。ロシア語のインディー漫画には、おなじみのキャラクターのその先を描くファン連載も並びます。",
-        "ko": "야생 고양이 부족의 갈등과 운명에 맞서는 수습 고양이를 그린 러시아어 독립 웹코믹입니다. 익숙한 캐릭터에게 새로운 이야기를 열어 주는 팬 연재도 만날 수 있습니다."
+        "zh-Hans": "独立网络漫画托管社区 Comic Fury 的俄语分区，收录创作者在自建站点发布的俄语网络漫画。",
+        "zh-Hant": "獨立網路漫畫代管社群 Comic Fury 的俄語分區，收錄創作者在自建站點發表的俄語網路漫畫。",
+        "en": "The Russian section of Comic Fury, an independent webcomic hosting community, lists comics published in Russian on sites run by their creators.",
+        "ja": "独立系ウェブ漫画のホスティングコミュニティComic Furyのロシア語部門。作者が個別のサイトで公開するロシア語のウェブ漫画を収録する。",
+        "ko": "독립 웹 만화 호스팅 커뮤니티 코믹 퓨리의 러시아어 분류로, 창작자가 각자의 사이트에 공개한 러시아어 웹 만화를 수록한다."
       },
       "listing.popular": {
         "zh-Hans": "热门",
@@ -366,11 +366,11 @@
         "ko": "Comic Fury (러시아어)"
       },
       "description": {
-        "zh-Hans": "俄语独立网漫里有野猫部族间的冲突和学徒的命运，也有作者用同人连载续写熟悉角色，拓开原故事留下的空间。",
-        "zh-Hant": "俄語獨立網漫裡有野貓部族間的衝突和學徒的命運，也有作者用同人連載續寫熟悉角色，拓開原故事留下的空間。",
-        "en": "Russian-language indie webcomics follow rival wild-cat clans and an apprentice facing destiny. Fan serials give familiar characters new stories of their own.",
-        "ja": "野生の猫の部族の対立と、運命に向き合う見習いの物語。ロシア語のインディー漫画には、おなじみのキャラクターのその先を描くファン連載も並びます。",
-        "ko": "야생 고양이 부족의 갈등과 운명에 맞서는 수습 고양이를 그린 러시아어 독립 웹코믹입니다. 익숙한 캐릭터에게 새로운 이야기를 열어 주는 팬 연재도 만날 수 있습니다."
+        "zh-Hans": "独立网络漫画托管社区 Comic Fury 的俄语分区，收录创作者在自建站点发布的俄语网络漫画。",
+        "zh-Hant": "獨立網路漫畫代管社群 Comic Fury 的俄語分區，收錄創作者在自建站點發表的俄語網路漫畫。",
+        "en": "The Russian section of Comic Fury, an independent webcomic hosting community, lists comics published in Russian on sites run by their creators.",
+        "ja": "独立系ウェブ漫画のホスティングコミュニティComic Furyのロシア語部門。作者が個別のサイトで公開するロシア語のウェブ漫画を収録する。",
+        "ko": "독립 웹 만화 호스팅 커뮤니티 코믹 퓨리의 러시아어 분류로, 창작자가 각자의 사이트에 공개한 러시아어 웹 만화를 수록한다."
       }
     }
   }

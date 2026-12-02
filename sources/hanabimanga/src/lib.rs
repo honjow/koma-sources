@@ -83,7 +83,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "花火漫画主打高清日漫画页，适合放大看线稿。中文书目里既有轻小说改编，也有音乐、运动和校园日常连载。",
+    description: "花火漫画是以日本漫画中文译本为主的网站，收录轻小说改编作品，以及校园、音乐和体育题材连载。",
     content_rating: "mixed",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

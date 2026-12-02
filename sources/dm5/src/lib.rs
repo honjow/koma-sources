@@ -30,7 +30,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "动漫屋把国产仙侠和网文改编长连载放在显眼位置，也能逛到香港武侠漫画与日漫，几代华语读者的追更口味在此交会。",
+    description: "动漫屋是中文漫画网站，收录中国原创网络漫画、香港武侠漫画及日本漫画译本，包括连载与完结作品。",
     content_rating: "nsfw",
 };
 

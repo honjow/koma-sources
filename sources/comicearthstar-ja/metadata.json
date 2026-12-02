@@ -146,11 +146,11 @@
         "ko": "코믹 어스 스타"
       },
       "source.description": {
-        "zh-Hans": "从《向山进发》的少女登山到《战国小町苦劳谭》的穿越种田，地球之星把户外兴趣和轻小说式的异世界冒险都画成了连载。",
-        "zh-Hant": "從《向山進發》的少女登山到《戰國小町苦勞譚》的穿越種田，地球之星把戶外興趣和輕小說式的異世界冒險都畫成了連載。",
-        "en": "Earth Star’s serials range from the girls’ hiking adventures of Encouragement of Climb to the time-travel farming of Sengoku Komachi Kuroutan, with plenty of light-novel fantasy in between.",
-        "ja": "少女たちが山に登る『ヤマノススメ』から、戦国時代へ飛んで農業に挑む『戦国小町苦労譚』まで。アウトドアもライトノベル原作の異世界冒険も楽しめます。",
-        "ko": "소녀들의 등산을 그린 《야마노스스메》부터 전국시대로 건너가 농사를 짓는 《전국 코마치 고생담》까지, 야외 활동과 라이트 노벨 원작의 이세계 모험을 함께 만날 수 있습니다."
+        "zh-Hans": "日本地球之星娱乐发行的网络漫画杂志，刊载原创漫画及旗下轻小说改编作品，涵盖异世界与户外题材。",
+        "zh-Hant": "日本地球之星娛樂發行的網路漫畫雜誌，刊載原創漫畫及旗下輕小說改編作品，涵蓋異世界與戶外題材。",
+        "en": "Comic Earth Star is a Japanese online manga magazine published by Earth Star Entertainment. Its serials include original manga and adaptations of the publisher’s light novels, covering topics from other worlds to outdoor activities.",
+        "ja": "コミック アース・スターはアース・スター エンターテイメントのウェブ漫画誌。異世界やアウトドアを題材とするオリジナル漫画や、自社レーベルのライトノベルの漫画化作品などを連載する。",
+        "ko": "코믹 어스 스타는 일본 어스 스타 엔터테인먼트의 온라인 만화 잡지다. 이세계와 야외 활동 등을 다룬 창작 만화 및 자체 라이트 노벨을 각색한 만화를 연재한다."
       },
       "collection.all": {
         "zh-Hans": "全部作品",
@@ -312,24 +312,24 @@
     "ko": "코믹 어스 스타"
   },
   "localizedDescriptions": {
-    "zh-Hans": "从《向山进发》的少女登山到《战国小町苦劳谭》的穿越种田，地球之星把户外兴趣和轻小说式的异世界冒险都画成了连载。",
-    "zh-Hant": "從《向山進發》的少女登山到《戰國小町苦勞譚》的穿越種田，地球之星把戶外興趣和輕小說式的異世界冒險都畫成了連載。",
-    "en": "Earth Star’s serials range from the girls’ hiking adventures of Encouragement of Climb to the time-travel farming of Sengoku Komachi Kuroutan, with plenty of light-novel fantasy in between.",
-    "ja": "少女たちが山に登る『ヤマノススメ』から、戦国時代へ飛んで農業に挑む『戦国小町苦労譚』まで。アウトドアもライトノベル原作の異世界冒険も楽しめます。",
-    "ko": "소녀들의 등산을 그린 《야마노스스메》부터 전국시대로 건너가 농사를 짓는 《전국 코마치 고생담》까지, 야외 활동과 라이트 노벨 원작의 이세계 모험을 함께 만날 수 있습니다."
+    "zh-Hans": "日本地球之星娱乐发行的网络漫画杂志，刊载原创漫画及旗下轻小说改编作品，涵盖异世界与户外题材。",
+    "zh-Hant": "日本地球之星娛樂發行的網路漫畫雜誌，刊載原創漫畫及旗下輕小說改編作品，涵蓋異世界與戶外題材。",
+    "en": "Comic Earth Star is a Japanese online manga magazine published by Earth Star Entertainment. Its serials include original manga and adaptations of the publisher’s light novels, covering topics from other worlds to outdoor activities.",
+    "ja": "コミック アース・スターはアース・スター エンターテイメントのウェブ漫画誌。異世界やアウトドアを題材とするオリジナル漫画や、自社レーベルのライトノベルの漫画化作品などを連載する。",
+    "ko": "코믹 어스 스타는 일본 어스 스타 엔터테인먼트의 온라인 만화 잡지다. 이세계와 야외 활동 등을 다룬 창작 만화 및 자체 라이트 노벨을 각색한 만화를 연재한다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "ja",
     "texts": {
       "description": {
-        "zh-Hans": "从《向山进发》的少女登山到《战国小町苦劳谭》的穿越种田，地球之星把户外兴趣和轻小说式的异世界冒险都画成了连载。",
-        "zh-Hant": "從《向山進發》的少女登山到《戰國小町苦勞譚》的穿越種田，地球之星把戶外興趣和輕小說式的異世界冒險都畫成了連載。",
-        "en": "Earth Star’s serials range from the girls’ hiking adventures of Encouragement of Climb to the time-travel farming of Sengoku Komachi Kuroutan, with plenty of light-novel fantasy in between.",
-        "ja": "少女たちが山に登る『ヤマノススメ』から、戦国時代へ飛んで農業に挑む『戦国小町苦労譚』まで。アウトドアもライトノベル原作の異世界冒険も楽しめます。",
-        "ko": "소녀들의 등산을 그린 《야마노스스메》부터 전국시대로 건너가 농사를 짓는 《전국 코마치 고생담》까지, 야외 활동과 라이트 노벨 원작의 이세계 모험을 함께 만날 수 있습니다."
+        "zh-Hans": "日本地球之星娱乐发行的网络漫画杂志，刊载原创漫画及旗下轻小说改编作品，涵盖异世界与户外题材。",
+        "zh-Hant": "日本地球之星娛樂發行的網路漫畫雜誌，刊載原創漫畫及旗下輕小說改編作品，涵蓋異世界與戶外題材。",
+        "en": "Comic Earth Star is a Japanese online manga magazine published by Earth Star Entertainment. Its serials include original manga and adaptations of the publisher’s light novels, covering topics from other worlds to outdoor activities.",
+        "ja": "コミック アース・スターはアース・スター エンターテイメントのウェブ漫画誌。異世界やアウトドアを題材とするオリジナル漫画や、自社レーベルのライトノベルの漫画化作品などを連載する。",
+        "ko": "코믹 어스 스타는 일본 어스 스타 엔터테인먼트의 온라인 만화 잡지다. 이세계와 야외 활동 등을 다룬 창작 만화 및 자체 라이트 노벨을 각색한 만화를 연재한다."
       }
     }
   },
-  "version": "0.1.1"
+  "version": "0.1.2"
 }

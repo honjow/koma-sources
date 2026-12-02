@@ -31,7 +31,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     language: "zh-Hant",
     author: "Koma",
     description:
-        "XCOMIC.ME 把日本漫畫和韓國條漫放在同一個書架上。看慣了分頁漫畫，想換一部直式長篇時，可以來這裡找。",
+        "XCOMIC 的繁體中文漫畫目錄，收錄日本漫畫及韓國條漫譯作，涵蓋分頁漫畫與全彩直式連載。",
     content_rating: "nsfw",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

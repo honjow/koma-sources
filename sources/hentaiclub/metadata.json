@@ -35,32 +35,32 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "绅士会所收录游戏和动漫角色的真人扮装写真，同一角色常有不同服装版本。每组按整册编排，可以顺着拍摄主题翻看。",
-        "zh-Hant": "紳士會所收錄遊戲和動漫角色的真人角色扮演寫真，同一角色常有不同服裝版本。每組按整冊編排，可以順著拍攝主題翻看。",
-        "en": "HentaiClub collects cosplay photo shoots of game and anime characters. You will often find the same character in different outfits, with each themed shoot collected in one album.",
-        "ja": "ゲームやアニメのキャラクターの実写コスプレ写真集。同じキャラクターでも衣装違いの撮影があり、テーマごとに一冊のアルバムにまとまっています。",
-        "ko": "게임과 애니메이션 캐릭터의 실사 코스프레 사진을 모았습니다. 같은 캐릭터도 여러 의상으로 만날 수 있으며, 촬영 주제마다 앨범 한 권에 담았습니다."
+        "zh-Hans": "绅士会所是中文写真网站，收录以动画和游戏角色为题材的真人角色扮演图集，包含成人向内容。",
+        "zh-Hant": "紳士會所是中文寫真網站，收錄以動畫和遊戲角色為題材的真人角色扮演圖集，包含成人向內容。",
+        "en": "Hentai Club is a Chinese-language photography site featuring cosplay sets based on anime and video game characters, including adult material.",
+        "ja": "紳士會所は中国語の写真サイトで、アニメやゲームのキャラクターを題材としたコスプレ写真集を掲載し、成人向け作品も扱う。",
+        "ko": "Hentai Club은 중국어 사진 사이트로, 애니메이션과 게임 캐릭터를 소재로 한 코스프레 화보를 수록하며 성인 대상 작품도 다룬다."
       }
     }
   },
-  "version": "0.1.9",
+  "version": "0.1.10",
   "localizedDescriptions": {
-    "zh-Hans": "绅士会所收录游戏和动漫角色的真人扮装写真，同一角色常有不同服装版本。每组按整册编排，可以顺着拍摄主题翻看。",
-    "zh-Hant": "紳士會所收錄遊戲和動漫角色的真人角色扮演寫真，同一角色常有不同服裝版本。每組按整冊編排，可以順著拍攝主題翻看。",
-    "en": "HentaiClub collects cosplay photo shoots of game and anime characters. You will often find the same character in different outfits, with each themed shoot collected in one album.",
-    "ja": "ゲームやアニメのキャラクターの実写コスプレ写真集。同じキャラクターでも衣装違いの撮影があり、テーマごとに一冊のアルバムにまとまっています。",
-    "ko": "게임과 애니메이션 캐릭터의 실사 코스프레 사진을 모았습니다. 같은 캐릭터도 여러 의상으로 만날 수 있으며, 촬영 주제마다 앨범 한 권에 담았습니다."
+    "zh-Hans": "绅士会所是中文写真网站，收录以动画和游戏角色为题材的真人角色扮演图集，包含成人向内容。",
+    "zh-Hant": "紳士會所是中文寫真網站，收錄以動畫和遊戲角色為題材的真人角色扮演圖集，包含成人向內容。",
+    "en": "Hentai Club is a Chinese-language photography site featuring cosplay sets based on anime and video game characters, including adult material.",
+    "ja": "紳士會所は中国語の写真サイトで、アニメやゲームのキャラクターを題材としたコスプレ写真集を掲載し、成人向け作品も扱う。",
+    "ko": "Hentai Club은 중국어 사진 사이트로, 애니메이션과 게임 캐릭터를 소재로 한 코스프레 화보를 수록하며 성인 대상 작품도 다룬다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hant",
     "texts": {
       "description": {
-        "zh-Hans": "绅士会所收录游戏和动漫角色的真人扮装写真，同一角色常有不同服装版本。每组按整册编排，可以顺着拍摄主题翻看。",
-        "zh-Hant": "紳士會所收錄遊戲和動漫角色的真人角色扮演寫真，同一角色常有不同服裝版本。每組按整冊編排，可以順著拍攝主題翻看。",
-        "en": "HentaiClub collects cosplay photo shoots of game and anime characters. You will often find the same character in different outfits, with each themed shoot collected in one album.",
-        "ja": "ゲームやアニメのキャラクターの実写コスプレ写真集。同じキャラクターでも衣装違いの撮影があり、テーマごとに一冊のアルバムにまとまっています。",
-        "ko": "게임과 애니메이션 캐릭터의 실사 코스프레 사진을 모았습니다. 같은 캐릭터도 여러 의상으로 만날 수 있으며, 촬영 주제마다 앨범 한 권에 담았습니다."
+        "zh-Hans": "绅士会所是中文写真网站，收录以动画和游戏角色为题材的真人角色扮演图集，包含成人向内容。",
+        "zh-Hant": "紳士會所是中文寫真網站，收錄以動畫和遊戲角色為題材的真人角色扮演圖集，包含成人向內容。",
+        "en": "Hentai Club is a Chinese-language photography site featuring cosplay sets based on anime and video game characters, including adult material.",
+        "ja": "紳士會所は中国語の写真サイトで、アニメやゲームのキャラクターを題材としたコスプレ写真集を掲載し、成人向け作品も扱う。",
+        "ko": "Hentai Club은 중국어 사진 사이트로, 애니메이션과 게임 캐릭터를 소재로 한 코스프레 화보를 수록하며 성인 대상 작품도 다룬다."
       }
     }
   }

@@ -4,7 +4,7 @@
   "homepage": "https://to-ti.in/",
   "language": "ja",
   "author": "Koma source contributors",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "nsfw": false,
   "contentRating": "safe",
   "minAppVersion": "1.5.5",
@@ -172,11 +172,11 @@
         "ko": "업데이트 작품"
       },
       "source.description": {
-        "zh-Hans": "リイド社的トーチweb给不常见的漫画表达留了位置。这里的日语连载和短篇既写普通人的生活，也有作者用画面和叙事做的大胆实验。",
-        "zh-Hant": "リイド社的トーチweb為少見的漫畫表現留了位置。這裡的日語連載和短篇既寫普通人的生活，也有作者在畫面與敘事上的大膽實驗。",
-        "en": "LEED Publishing’s Torch Web makes room for alternative Japanese manga. Its serials and one-shots range from close observations of daily life to bold experiments in art and storytelling.",
-        "ja": "リイド社のトーチwebはオルタナティブな表現を照らすウェブ漫画誌。何気ない日常を描く連載から、絵や語り口に大胆な試みを取り入れた読み切りまで出会えます。",
-        "ko": "리이드 출판사의 토치웹은 대안적인 일본 만화 표현에 주목합니다. 평범한 일상을 세밀하게 그린 연재와 그림과 서사를 대담하게 실험한 단편을 함께 만날 수 있습니다."
+        "zh-Hans": "日本里德社创办的网络漫画杂志，刊载日语原创连载与短篇，以独立创作和实验性漫画为特色。",
+        "zh-Hant": "日本里德社創辦的網路漫畫雜誌，刊載日語原創連載與短篇，以獨立創作和實驗性漫畫為特色。",
+        "en": "Torch Web is a Japanese online manga magazine from LEED Publishing that features independent and experimental serials and one-shots.",
+        "ja": "トーチwebはリイド社のウェブ漫画誌。独立性の高い作品や実験的な漫画を中心に、オリジナルの連載と読み切りを掲載する。",
+        "ko": "토치 웹은 일본 리이드사의 온라인 만화 잡지로, 독립 창작과 실험적 성격의 연재 만화 및 단편을 싣는다."
       },
       "source.name": {
         "zh-Hans": "トーチweb",
@@ -209,5 +209,25 @@
         "idPrefix": "torch-story:"
       }
     }
+  },
+  "presentation": {
+    "version": 1,
+    "defaultLocale": "en",
+    "texts": {
+      "description": {
+        "zh-Hans": "日本里德社创办的网络漫画杂志，刊载日语原创连载与短篇，以独立创作和实验性漫画为特色。",
+        "zh-Hant": "日本里德社創辦的網路漫畫雜誌，刊載日語原創連載與短篇，以獨立創作和實驗性漫畫為特色。",
+        "en": "Torch Web is a Japanese online manga magazine from LEED Publishing that features independent and experimental serials and one-shots.",
+        "ja": "トーチwebはリイド社のウェブ漫画誌。独立性の高い作品や実験的な漫画を中心に、オリジナルの連載と読み切りを掲載する。",
+        "ko": "토치 웹은 일본 리이드사의 온라인 만화 잡지로, 독립 창작과 실험적 성격의 연재 만화 및 단편을 싣는다."
+      }
+    }
+  },
+  "localizedDescriptions": {
+    "zh-Hans": "日本里德社创办的网络漫画杂志，刊载日语原创连载与短篇，以独立创作和实验性漫画为特色。",
+    "zh-Hant": "日本里德社創辦的網路漫畫雜誌，刊載日語原創連載與短篇，以獨立創作和實驗性漫畫為特色。",
+    "en": "Torch Web is a Japanese online manga magazine from LEED Publishing that features independent and experimental serials and one-shots.",
+    "ja": "トーチwebはリイド社のウェブ漫画誌。独立性の高い作品や実験的な漫画を中心に、オリジナルの連載と読み切りを掲載する。",
+    "ko": "토치 웹은 일본 리이드사의 온라인 만화 잡지로, 독립 창작과 실험적 성격의 연재 만화 및 단편을 싣는다."
   }
 }

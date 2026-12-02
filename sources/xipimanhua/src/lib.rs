@@ -51,7 +51,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "嬉皮漫畫把中國玄幻與韓式武林條漫放在同一個書庫。想追重生逆襲、門派恩怨與闖關升級的長篇，兩邊都有得選。",
+    description: "嬉皮漫畫是中文網路漫畫網站，主要收錄中國原創玄幻連載和韓國武俠條漫的中文譯作。",
     content_rating: "nsfw",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

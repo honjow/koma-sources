@@ -1,11 +1,11 @@
 {
-  "version": "0.1.1",
+  "version": "0.1.2",
   "localizedDescriptions": {
-    "zh-Hans": "集英社集团旗下的漫画站，从女高中生滔滔不绝聊日本电影，到少女友谊与犯罪故事，连载常从意外的地方起笔。",
-    "zh-Hant": "集英社集團旗下的漫畫站，從女高中生滔滔不絕聊日本電影，到少女友誼與犯罪故事，連載常從意外的地方起筆。",
-    "en": "Home-sha’s manga site has offbeat stories, from a schoolgirl pitching her favorite Japanese movies to comics about friendship and crime among teenage girls.",
-    "ja": "ホーム社の漫画サイト。邦画に夢中な女子高生のクセのある映画紹介から、少女たちの友情や犯罪を描く物語まで、日常から少しはみ出した連載が並びます。",
-    "ko": "홈샤의 만화 사이트입니다. 일본 영화에 푹 빠진 여고생의 별난 영화 소개부터 소녀들의 우정과 범죄를 그린 이야기까지, 일상에서 한 발 비켜선 연재를 만날 수 있습니다."
+    "zh-Hans": "日本集英社集团旗下 Home社开设的日语漫画平台，刊载原创连载与独立短篇。",
+    "zh-Hant": "日本集英社集團旗下 Home社開設的日語漫畫平台，刊載原創連載與單篇漫畫。",
+    "en": "COMIC OGYAAA!! is a Japanese web manga platform run by Home-sha, part of the Shueisha group. It publishes original serials and one-shots.",
+    "ja": "COMIC OGYAAA!!は集英社グループのホーム社が運営するウェブ漫画サイトで、オリジナル連載や読み切りを掲載する。",
+    "ko": "코믹 오갸아!!는 슈에이샤 그룹의 홈샤가 운영하는 일본 웹 만화 사이트로, 오리지널 연재작과 단편을 싣는다."
   },
   "icon": "icon.png",
   "homepage": "https://comic-ogyaaa.com",
@@ -140,11 +140,11 @@
         "ko": "COMIC OGYAAA!!"
       },
       "source.description": {
-        "zh-Hans": "集英社集团旗下的漫画站，从女高中生滔滔不绝聊日本电影，到少女友谊与犯罪故事，连载常从意外的地方起笔。",
-        "zh-Hant": "集英社集團旗下的漫畫站，從女高中生滔滔不絕聊日本電影，到少女友誼與犯罪故事，連載常從意外的地方起筆。",
-        "en": "Home-sha’s manga site has offbeat stories, from a schoolgirl pitching her favorite Japanese movies to comics about friendship and crime among teenage girls.",
-        "ja": "ホーム社の漫画サイト。邦画に夢中な女子高生のクセのある映画紹介から、少女たちの友情や犯罪を描く物語まで、日常から少しはみ出した連載が並びます。",
-        "ko": "홈샤의 만화 사이트입니다. 일본 영화에 푹 빠진 여고생의 별난 영화 소개부터 소녀들의 우정과 범죄를 그린 이야기까지, 일상에서 한 발 비켜선 연재를 만날 수 있습니다."
+        "zh-Hans": "日本集英社集团旗下 Home社开设的日语漫画平台，刊载原创连载与独立短篇。",
+        "zh-Hant": "日本集英社集團旗下 Home社開設的日語漫畫平台，刊載原創連載與單篇漫畫。",
+        "en": "COMIC OGYAAA!! is a Japanese web manga platform run by Home-sha, part of the Shueisha group. It publishes original serials and one-shots.",
+        "ja": "COMIC OGYAAA!!は集英社グループのホーム社が運営するウェブ漫画サイトで、オリジナル連載や読み切りを掲載する。",
+        "ko": "코믹 오갸아!!는 슈에이샤 그룹의 홈샤가 운영하는 일본 웹 만화 사이트로, 오리지널 연재작과 단편을 싣는다."
       },
       "collection.all": {
         "zh-Hans": "全部作品",
@@ -233,11 +233,11 @@
         "ko": "COMIC OGYAAA!!"
       },
       "description": {
-        "zh-Hans": "集英社集团旗下的漫画站，从女高中生滔滔不绝聊日本电影，到少女友谊与犯罪故事，连载常从意外的地方起笔。",
-        "zh-Hant": "集英社集團旗下的漫畫站，從女高中生滔滔不絕聊日本電影，到少女友誼與犯罪故事，連載常從意外的地方起筆。",
-        "en": "Home-sha’s manga site has offbeat stories, from a schoolgirl pitching her favorite Japanese movies to comics about friendship and crime among teenage girls.",
-        "ja": "ホーム社の漫画サイト。邦画に夢中な女子高生のクセのある映画紹介から、少女たちの友情や犯罪を描く物語まで、日常から少しはみ出した連載が並びます。",
-        "ko": "홈샤의 만화 사이트입니다. 일본 영화에 푹 빠진 여고생의 별난 영화 소개부터 소녀들의 우정과 범죄를 그린 이야기까지, 일상에서 한 발 비켜선 연재를 만날 수 있습니다."
+        "zh-Hans": "日本集英社集团旗下 Home社开设的日语漫画平台，刊载原创连载与独立短篇。",
+        "zh-Hant": "日本集英社集團旗下 Home社開設的日語漫畫平台，刊載原創連載與單篇漫畫。",
+        "en": "COMIC OGYAAA!! is a Japanese web manga platform run by Home-sha, part of the Shueisha group. It publishes original serials and one-shots.",
+        "ja": "COMIC OGYAAA!!は集英社グループのホーム社が運営するウェブ漫画サイトで、オリジナル連載や読み切りを掲載する。",
+        "ko": "코믹 오갸아!!는 슈에이샤 그룹의 홈샤가 운영하는 일본 웹 만화 사이트로, 오리지널 연재작과 단편을 싣는다."
       },
       "author": {
         "zh-Hans": "Koma 书源贡献者",

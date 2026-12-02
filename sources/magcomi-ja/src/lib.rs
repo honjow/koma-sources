@@ -38,7 +38,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     language: "ja",
     version: env!("CARGO_PKG_VERSION"),
     api_version: "0.2",
-    description: "マッグガーデン発の漫画サイト。『リィンカーネーションの花弁』の前世の才能を借りる戦いと、『転生貴族の異世界冒険録』の旅では、同じファンタジーでも世界のルールが違います。",
+    description: "マグコミは日本の出版社マッグガーデンが運営するウェブ漫画サイト。オリジナル連載、ライトノベルの漫画化作品、読み切りを掲載する。",
     author: "Koma source contributors",
     content_rating: "mixed",
 };

@@ -1,15 +1,15 @@
 {
   "localizedDescriptions": {
-    "zh-Hans": "一只扎红头巾的黑猫比谁都爱打游戏，和伙伴捡起手柄就一头扎进冒险。现实和关卡互相串门，猫奴也能看懂玩家的笑点。",
-    "zh-Hant": "一隻紮紅頭巾的黑貓比誰都愛打電動，和夥伴拿起手把就一頭栽進冒險。現實和關卡互相串門，貓奴也能看懂玩家的笑點。",
-    "en": "A black cat in a red bandanna and his friends dive into video games. Real life and game worlds collide in jokes for players and cat people alike.",
-    "ja": "赤いバンダナの黒猫は大のゲーム好き。仲間とコントローラーを手に冒険へ。現実とゲームの境目が溶ける、猫好きにも楽しい短編コミック。",
-    "ko": "빨간 두건을 맨 검은 고양이와 친구들이 게임 속 모험에 뛰어든다. 현실과 게임 세계가 뒤섞여 게이머와 집사 모두 웃게 하는 만화다."
+    "zh-Hans": "萨曼莎·惠滕创作的英文短篇网络漫画，以一只玩电子游戏的黑猫及其同伴为主角，题材涵盖游戏文化。",
+    "zh-Hant": "莎曼珊·惠滕創作的英語短篇網路漫畫，以一隻玩電子遊戲的黑貓及其同伴為主角，題材涵蓋遊戲文化。",
+    "en": "The GaMERCaT is an English-language webcomic by Samantha Whitten about video game culture, featuring a black cat and his companions.",
+    "ja": "『The GaMERCaT』はサマンサ・ウィッテンによる英語の短編ウェブ漫画で、ゲームで遊ぶ黒猫とその仲間を主人公に、ゲーム文化を題材とする。",
+    "ko": "《The GaMERCaT》는 서맨사 휘튼의 영어 단편 웹코믹으로, 비디오 게임을 하는 검은 고양이와 그 친구들을 주인공으로 게임 문화를 다룬다."
   },
   "id": "com.thegamercat.en.koma",
   "sourceId": "com.thegamercat.en.koma",
   "name": "The GaMERCaT",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "language": "en",
   "homepage": "https://thegamercat.com/archives/",
   "author": "Koma source contributors",
@@ -46,11 +46,11 @@
         "ko": "The GaMERCaT"
       },
       "description": {
-        "zh-Hans": "一只扎红头巾的黑猫比谁都爱打游戏，和伙伴捡起手柄就一头扎进冒险。现实和关卡互相串门，猫奴也能看懂玩家的笑点。",
-        "zh-Hant": "一隻紮紅頭巾的黑貓比誰都愛打電動，和夥伴拿起手把就一頭栽進冒險。現實和關卡互相串門，貓奴也能看懂玩家的笑點。",
-        "en": "A black cat in a red bandanna and his friends dive into video games. Real life and game worlds collide in jokes for players and cat people alike.",
-        "ja": "赤いバンダナの黒猫は大のゲーム好き。仲間とコントローラーを手に冒険へ。現実とゲームの境目が溶ける、猫好きにも楽しい短編コミック。",
-        "ko": "빨간 두건을 맨 검은 고양이와 친구들이 게임 속 모험에 뛰어든다. 현실과 게임 세계가 뒤섞여 게이머와 집사 모두 웃게 하는 만화다."
+        "zh-Hans": "萨曼莎·惠滕创作的英文短篇网络漫画，以一只玩电子游戏的黑猫及其同伴为主角，题材涵盖游戏文化。",
+        "zh-Hant": "莎曼珊·惠滕創作的英語短篇網路漫畫，以一隻玩電子遊戲的黑貓及其同伴為主角，題材涵蓋遊戲文化。",
+        "en": "The GaMERCaT is an English-language webcomic by Samantha Whitten about video game culture, featuring a black cat and his companions.",
+        "ja": "『The GaMERCaT』はサマンサ・ウィッテンによる英語の短編ウェブ漫画で、ゲームで遊ぶ黒猫とその仲間を主人公に、ゲーム文化を題材とする。",
+        "ko": "《The GaMERCaT》는 서맨사 휘튼의 영어 단편 웹코믹으로, 비디오 게임을 하는 검은 고양이와 그 친구들을 주인공으로 게임 문화를 다룬다."
       }
     }
   },
@@ -248,11 +248,11 @@
         "ko": "최신순"
       },
       "source.description": {
-        "zh-Hans": "一只扎红头巾的黑猫比谁都爱打游戏，和伙伴捡起手柄就一头扎进冒险。现实和关卡互相串门，猫奴也能看懂玩家的笑点。",
-        "zh-Hant": "一隻紮紅頭巾的黑貓比誰都愛打電動，和夥伴拿起手把就一頭栽進冒險。現實和關卡互相串門，貓奴也能看懂玩家的笑點。",
-        "en": "A black cat in a red bandanna and his friends dive into video games. Real life and game worlds collide in jokes for players and cat people alike.",
-        "ja": "赤いバンダナの黒猫は大のゲーム好き。仲間とコントローラーを手に冒険へ。現実とゲームの境目が溶ける、猫好きにも楽しい短編コミック。",
-        "ko": "빨간 두건을 맨 검은 고양이와 친구들이 게임 속 모험에 뛰어든다. 현실과 게임 세계가 뒤섞여 게이머와 집사 모두 웃게 하는 만화다."
+        "zh-Hans": "萨曼莎·惠滕创作的英文短篇网络漫画，以一只玩电子游戏的黑猫及其同伴为主角，题材涵盖游戏文化。",
+        "zh-Hant": "莎曼珊·惠滕創作的英語短篇網路漫畫，以一隻玩電子遊戲的黑貓及其同伴為主角，題材涵蓋遊戲文化。",
+        "en": "The GaMERCaT is an English-language webcomic by Samantha Whitten about video game culture, featuring a black cat and his companions.",
+        "ja": "『The GaMERCaT』はサマンサ・ウィッテンによる英語の短編ウェブ漫画で、ゲームで遊ぶ黒猫とその仲間を主人公に、ゲーム文化を題材とする。",
+        "ko": "《The GaMERCaT》는 서맨사 휘튼의 영어 단편 웹코믹으로, 비디오 게임을 하는 검은 고양이와 그 친구들을 주인공으로 게임 문화를 다룬다."
       },
       "status.ongoing": {
         "zh-Hans": "连载中",

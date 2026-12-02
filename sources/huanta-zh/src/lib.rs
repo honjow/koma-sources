@@ -9,7 +9,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "奈美西斯的小插曲、踢足球和玩滑板闹出的笑话，都画在《幻塔》官网的短篇漫画里。想看看艾达星轻松的一面，随手点开一篇就是一个完整的小故事。",
+    description: "《幻塔》官网漫画栏目由完美世界游戏发布，刊载以艾达星为背景、以游戏人物日常为主题的中文短篇。",
     content_rating: "unknown",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

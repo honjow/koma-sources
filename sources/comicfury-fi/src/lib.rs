@@ -5,7 +5,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     language: "fi",
     version: env!("CARGO_PKG_VERSION"),
     api_version: "0.2",
-    description: "Finnish indie webcomics give wild-cat clans and foxes worlds of their own, alongside fantasy serials and fan comics inspired by animal legends.",
+    description: "The Finnish section of Comic Fury, an independent webcomic hosting community, lists comics published in Finnish on sites run by their creators.",
     author: "Koma source contributors",
     content_rating: "unknown",
 };

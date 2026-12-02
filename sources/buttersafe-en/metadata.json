@@ -2,7 +2,7 @@
   "id": "com.buttersafe.en.koma",
   "sourceId": "com.buttersafe.en.koma",
   "name": "Buttersafe",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "language": "en",
   "homepage": "https://www.buttersafe.com",
   "nsfw": false,
@@ -27,11 +27,11 @@
         "ko": "Buttersafe"
       },
       "description": {
-        "zh-Hans": "库兰与卡斯特罗的英语短篇漫画，画面简单，点子却常常越走越荒唐，连独自睡觉这样的小事也能突然拐向意想不到的结局。",
-        "zh-Hant": "庫蘭與卡斯特羅的英語短篇漫畫，畫面簡單，點子卻常常越走越荒唐，連獨自睡覺這樣的小事也能突然拐向意想不到的結局。",
-        "en": "Alex Culang and Raynato Castro draw simple-looking English shorts that get increasingly absurd. Even something as ordinary as sleeping alone can lead to a wonderfully unexpected punch line.",
-        "ja": "アレックス・クーランとレイナト・カストロの英語短編。飾らない絵で奇想を膨らませ、ひとりで眠るだけの話も思いがけないオチへ転がっていきます。",
-        "ko": "앨릭스 쿨랭과 레이나토 카스트로의 영어 단편 만화입니다. 단순한 그림에 황당한 상상이 더해져 혼자 잠드는 일조차 예상 밖의 결말로 이어집니다。"
+        "zh-Hans": "亚历克斯·库兰与雷纳托·卡斯特罗创作的英语网络漫画，以独立成篇的短篇荒诞喜剧为主。",
+        "zh-Hant": "亞歷克斯・庫蘭與雷納托・卡斯特羅創作的英語網路漫畫，以獨立成篇的短篇荒誕喜劇為主。",
+        "en": "Buttersafe is an English-language webcomic by Alex Culang and Raynato Castro, made up mainly of standalone short comics in the absurdist comedy tradition.",
+        "ja": "『Buttersafe』はアレックス・クランとレイナト・カストロによる英語のウェブコミック。シュールなコメディを一話完結の短編で描く。",
+        "ko": "《버터세이프》는 알렉스 쿨랑과 레이나토 카스트로의 영어 웹만화로, 부조리 코미디를 중심으로 한 단편이 주를 이룬다."
       }
     }
   },
@@ -264,11 +264,11 @@
         "ko": "Buttersafe"
       },
       "source.description": {
-        "zh-Hans": "库兰与卡斯特罗的英语短篇漫画，画面简单，点子却常常越走越荒唐，连独自睡觉这样的小事也能突然拐向意想不到的结局。",
-        "zh-Hant": "庫蘭與卡斯特羅的英語短篇漫畫，畫面簡單，點子卻常常越走越荒唐，連獨自睡覺這樣的小事也能突然拐向意想不到的結局。",
-        "en": "Alex Culang and Raynato Castro draw simple-looking English shorts that get increasingly absurd. Even something as ordinary as sleeping alone can lead to a wonderfully unexpected punch line.",
-        "ja": "アレックス・クーランとレイナト・カストロの英語短編。飾らない絵で奇想を膨らませ、ひとりで眠るだけの話も思いがけないオチへ転がっていきます。",
-        "ko": "앨릭스 쿨랭과 레이나토 카스트로의 영어 단편 만화입니다. 단순한 그림에 황당한 상상이 더해져 혼자 잠드는 일조차 예상 밖의 결말로 이어집니다。"
+        "zh-Hans": "亚历克斯·库兰与雷纳托·卡斯特罗创作的英语网络漫画，以独立成篇的短篇荒诞喜剧为主。",
+        "zh-Hant": "亞歷克斯・庫蘭與雷納托・卡斯特羅創作的英語網路漫畫，以獨立成篇的短篇荒誕喜劇為主。",
+        "en": "Buttersafe is an English-language webcomic by Alex Culang and Raynato Castro, made up mainly of standalone short comics in the absurdist comedy tradition.",
+        "ja": "『Buttersafe』はアレックス・クランとレイナト・カストロによる英語のウェブコミック。シュールなコメディを一話完結の短編で描く。",
+        "ko": "《버터세이프》는 알렉스 쿨랑과 레이나토 카스트로의 영어 웹만화로, 부조리 코미디를 중심으로 한 단편이 주를 이룬다."
       }
     }
   },
@@ -302,10 +302,10 @@
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "库兰与卡斯特罗的英语短篇漫画，画面简单，点子却常常越走越荒唐，连独自睡觉这样的小事也能突然拐向意想不到的结局。",
-    "zh-Hant": "庫蘭與卡斯特羅的英語短篇漫畫，畫面簡單，點子卻常常越走越荒唐，連獨自睡覺這樣的小事也能突然拐向意想不到的結局。",
-    "en": "Alex Culang and Raynato Castro draw simple-looking English shorts that get increasingly absurd. Even something as ordinary as sleeping alone can lead to a wonderfully unexpected punch line.",
-    "ja": "アレックス・クーランとレイナト・カストロの英語短編。飾らない絵で奇想を膨らませ、ひとりで眠るだけの話も思いがけないオチへ転がっていきます。",
-    "ko": "앨릭스 쿨랭과 레이나토 카스트로의 영어 단편 만화입니다. 단순한 그림에 황당한 상상이 더해져 혼자 잠드는 일조차 예상 밖의 결말로 이어집니다。"
+    "zh-Hans": "亚历克斯·库兰与雷纳托·卡斯特罗创作的英语网络漫画，以独立成篇的短篇荒诞喜剧为主。",
+    "zh-Hant": "亞歷克斯・庫蘭與雷納托・卡斯特羅創作的英語網路漫畫，以獨立成篇的短篇荒誕喜劇為主。",
+    "en": "Buttersafe is an English-language webcomic by Alex Culang and Raynato Castro, made up mainly of standalone short comics in the absurdist comedy tradition.",
+    "ja": "『Buttersafe』はアレックス・クランとレイナト・カストロによる英語のウェブコミック。シュールなコメディを一話完結の短編で描く。",
+    "ko": "《버터세이프》는 알렉스 쿨랑과 레이나토 카스트로의 영어 웹만화로, 부조리 코미디를 중심으로 한 단편이 주를 이룬다."
   }
 }

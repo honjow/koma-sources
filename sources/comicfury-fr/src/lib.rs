@@ -5,7 +5,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     language: "fr",
     version: env!("CARGO_PKG_VERSION"),
     api_version: "0.2",
-    description: "French-language indie creators turn everyday moments into absurd little comics and follow necromancers through fantasy serials, with distinctive styles from quick gags to long stories.",
+    description: "The French section of Comic Fury, an independent webcomic hosting community, lists comics published in French on sites run by their creators.",
     author: "Koma source contributors",
     content_rating: "unknown",
 };

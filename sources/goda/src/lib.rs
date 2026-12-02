@@ -17,12 +17,12 @@ fn selected_base(r: &[u8]) -> &'static [u8] {
 const SOURCE_INFO: SourceInfo = SourceInfo {
     id: "org.goda.koma",
     name: "GoDa漫画",
-    version: "0.1.12",
+    version: "0.1.13",
     api_version: "0.2",
     language: "zh",
     author: "Koma",
     description:
-        "G站漫画更新覆盖校园喜剧、悬疑科幻与古风怪奇，想换口味时总能翻到风格截然不同的新作。",
+        "G站漫画是中文连载漫画网站，收录国产网络漫画以及日韩作品的中文译本。",
     content_rating: "safe",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

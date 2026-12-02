@@ -9,7 +9,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "莉优的官方四格中文版，从御主和从者的日常讲到召唤，把游戏玩法画成荒诞吐槽，连新手教程也成了笑料。",
+    description: "哔哩哔哩《FGO》国服官网刊载的莉优四格漫画第一系列中文版，以御主、从者和召唤机制为题材。",
     content_rating: "unknown",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

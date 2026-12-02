@@ -10,11 +10,11 @@
     "ko": "MissKon"
   },
   "localizedDescriptions": {
-    "zh-Hans": "日更高质量亚洲网红与杂志写真站，覆盖韩国 MAXIM、SWEETBOX、ArtGravia 等热门厂牌、人气 Coser 与 AI 超分高清套图，含成人向内容。",
-    "zh-Hant": "日更高品質亞洲網紅與雜誌寫真站，覆蓋韓國 MAXIM、SWEETBOX、ArtGravia 等熱門廠牌、人氣 Coser 與 AI 超分高畫質套圖，含成人向內容。",
-    "en": "Daily-updated high-quality Asian glamour archive featuring Korean labels like MAXIM, SWEETBOX and ArtGravia, popular cosplayers and AI-enhanced sets. Contains adult content.",
-    "ja": "毎日更新される高画質アジア写真集サイト。韓国のMAXIM・SWEETBOX・ArtGraviaなどの人気レーベルやコスプレイヤー、AI高画質化セットも収録（成人向け含む）。",
-    "ko": "매일 고화질 화보가 올라오는 아시아 사진집 사이트로, 한국 MAXIM·SWEETBOX·ArtGravia 등 인기 레이블과 코스플레이어, AI 고화질 보정 화보를 제공합니다(성인용 포함)."
+    "zh-Hans": "以亚洲模特为主的写真图库，收录韩国杂志与摄影厂牌的套图，以及日本写真和角色扮演摄影，含成人内容。",
+    "zh-Hant": "以亞洲模特兒為主的寫真圖庫，收錄韓國雜誌與攝影品牌的組照，以及日本寫真和角色扮演攝影，含成人內容。",
+    "en": "MissKon is a photo archive focused on Asian models. It includes sets from Korean magazines and photography brands, Japanese gravure and cosplay photography, with some adult material.",
+    "ja": "MissKonはアジアのモデルを中心とした写真アーカイブ。韓国の雑誌や写真ブランドの作品、日本のグラビア、コスプレ写真を収録し、成人向け作品も含む。",
+    "ko": "MissKon은 아시아 모델 중심의 사진 아카이브로, 한국 잡지와 사진 브랜드의 화보, 일본 그라비아, 코스프레 사진을 수록하며 성인 콘텐츠를 포함한다."
   },
   "requestLimits": [
     {
@@ -38,11 +38,11 @@
         "ko": "MissKon"
       },
       "source.description": {
-        "zh-Hans": "日更高质量亚洲网红与杂志写真站，覆盖韩国 MAXIM、SWEETBOX、ArtGravia 等热门厂牌、人气 Coser 与 AI 超分高清套图，含成人向内容。",
-        "zh-Hant": "日更高品質亞洲網紅與雜誌寫真站，覆蓋韓國 MAXIM、SWEETBOX、ArtGravia 等熱門廠牌、人氣 Coser 與 AI 超分高畫質套圖，含成人向內容。",
-        "en": "Daily-updated high-quality Asian glamour archive featuring Korean labels like MAXIM, SWEETBOX and ArtGravia, popular cosplayers and AI-enhanced sets. Contains adult content.",
-        "ja": "毎日更新される高画質アジア写真集サイト。韓国のMAXIM・SWEETBOX・ArtGraviaなどの人気レーベルやコスプレイヤー、AI高画質化セットも収録（成人向け含む）。",
-        "ko": "매일 고화질 화보가 올라오는 아시아 사진집 사이트로, 한국 MAXIM·SWEETBOX·ArtGravia 등 인기 레이블과 코스플레이어, AI 고화질 보정 화보를 제공합니다(성인용 포함)."
+        "zh-Hans": "以亚洲模特为主的写真图库，收录韩国杂志与摄影厂牌的套图，以及日本写真和角色扮演摄影，含成人内容。",
+        "zh-Hant": "以亞洲模特兒為主的寫真圖庫，收錄韓國雜誌與攝影品牌的組照，以及日本寫真和角色扮演攝影，含成人內容。",
+        "en": "MissKon is a photo archive focused on Asian models. It includes sets from Korean magazines and photography brands, Japanese gravure and cosplay photography, with some adult material.",
+        "ja": "MissKonはアジアのモデルを中心とした写真アーカイブ。韓国の雑誌や写真ブランドの作品、日本のグラビア、コスプレ写真を収録し、成人向け作品も含む。",
+        "ko": "MissKon은 아시아 모델 중심의 사진 아카이브로, 한국 잡지와 사진 브랜드의 화보, 일본 그라비아, 코스프레 사진을 수록하며 성인 콘텐츠를 포함한다."
       },
       "listing.popular": {
         "zh-Hans": "热门写真",
@@ -204,6 +204,19 @@
         "en": "Unable to read the website content.",
         "ja": "配信元のコンテンツを読み込めません。",
         "ko": "사이트 콘텐츠를 읽을 수 없습니다."
+      }
+    }
+  },
+  "presentation": {
+    "version": 1,
+    "defaultLocale": "en",
+    "texts": {
+      "description": {
+        "zh-Hans": "以亚洲模特为主的写真图库，收录韩国杂志与摄影厂牌的套图，以及日本写真和角色扮演摄影，含成人内容。",
+        "zh-Hant": "以亞洲模特兒為主的寫真圖庫，收錄韓國雜誌與攝影品牌的組照，以及日本寫真和角色扮演攝影，含成人內容。",
+        "en": "MissKon is a photo archive focused on Asian models. It includes sets from Korean magazines and photography brands, Japanese gravure and cosplay photography, with some adult material.",
+        "ja": "MissKonはアジアのモデルを中心とした写真アーカイブ。韓国の雑誌や写真ブランドの作品、日本のグラビア、コスプレ写真を収録し、成人向け作品も含む。",
+        "ko": "MissKon은 아시아 모델 중심의 사진 아카이브로, 한국 잡지와 사진 브랜드의 화보, 일본 그라비아, 코스프레 사진을 수록하며 성인 콘텐츠를 포함한다."
       }
     }
   }

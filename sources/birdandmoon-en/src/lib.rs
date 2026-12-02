@@ -8,7 +8,7 @@ const CLIENT: &str = "Koma-Source-birdandmoon-en/0.1.0";
 const HAS_SETTINGS: bool = false;
 const HAS_FILTERS: bool = true;
 const ORDER_KEY: &str = "chapterOrder_bm";
-const DESCRIPTION: &str = "Naturalist Rosemary Mosco makes the oddities of wildlife stick, turning duck courtship and the way pigeons feed their chicks into funny, observant comics.";
+const DESCRIPTION: &str = "Bird and Moon is an English-language science comic by naturalist Rosemary Mosco about birds, other wildlife, and ecology.";
 const METADATA: &[u8] = include_bytes!("../metadata.json");
 const SOURCE_INFO: SourceInfo = SourceInfo {
     id: ID,

@@ -1,15 +1,15 @@
 {
   "localizedDescriptions": {
-    "zh-Hans": "在魔力由头发长度决定的国度，少女得在加入卫队与抗拒它之间作选择。剪发这件小事，牵出亲情和反抗的代价。",
-    "zh-Hant": "在魔力由頭髮長度決定的國度，少女得在加入衛隊與抗拒它之間作選擇。剪髮這件小事，牽出親情和反抗的代價。",
-    "en": "In a kingdom where hair length decides magical power, a girl must choose whether to join the Witch Guard. A haircut brings family and the cost of defiance into focus.",
-    "ja": "髪の長さが魔力を決める国で、少女は魔女の衛兵隊に入るか、抵抗するかを迫られる。髪を切る行為に家族への思いと反抗の代償が重なる。",
-    "ko": "머리카락 길이가 마력을 결정하는 나라에서 소녀는 마녀 경비대에 들어갈지 맞설지 선택해야 한다. 머리를 자르는 일에 가족과 저항의 대가가 얽힌다."
+    "zh-Hans": "澳大利亚漫画家阿里尔·里斯创作的英文奇幻网络漫画，描绘魔力由头发长度决定的女巫王国。",
+    "zh-Hant": "澳洲漫畫家阿里爾·里斯創作的英文奇幻網路漫畫，描繪魔力由頭髮長度決定的女巫王國。",
+    "en": "Witchy is an English-language fantasy webcomic by Australian cartoonist Ariel Ries, set in a kingdom where hair length determines magical power.",
+    "ja": "『Witchy』はオーストラリアの漫画家アリエル・リースによる英語のファンタジー漫画。髪の長さで魔力が決まる魔女の王国を舞台とする。",
+    "ko": "《Witchy》는 호주 만화가 에리얼 리스의 영어 판타지 웹코믹으로, 머리카락의 길이가 마력을 결정하는 마녀 왕국을 배경으로 한다."
   },
   "id": "com.witchy.en.koma",
   "sourceId": "com.witchy.en.koma",
   "name": "Witchy",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "language": "en",
   "homepage": "https://www.witchycomic.com/comic/archive",
   "author": "Koma source contributors",
@@ -46,11 +46,11 @@
         "ko": "Witchy"
       },
       "description": {
-        "zh-Hans": "在魔力由头发长度决定的国度，少女得在加入卫队与抗拒它之间作选择。剪发这件小事，牵出亲情和反抗的代价。",
-        "zh-Hant": "在魔力由頭髮長度決定的國度，少女得在加入衛隊與抗拒它之間作選擇。剪髮這件小事，牽出親情和反抗的代價。",
-        "en": "In a kingdom where hair length decides magical power, a girl must choose whether to join the Witch Guard. A haircut brings family and the cost of defiance into focus.",
-        "ja": "髪の長さが魔力を決める国で、少女は魔女の衛兵隊に入るか、抵抗するかを迫られる。髪を切る行為に家族への思いと反抗の代償が重なる。",
-        "ko": "머리카락 길이가 마력을 결정하는 나라에서 소녀는 마녀 경비대에 들어갈지 맞설지 선택해야 한다. 머리를 자르는 일에 가족과 저항의 대가가 얽힌다."
+        "zh-Hans": "澳大利亚漫画家阿里尔·里斯创作的英文奇幻网络漫画，描绘魔力由头发长度决定的女巫王国。",
+        "zh-Hant": "澳洲漫畫家阿里爾·里斯創作的英文奇幻網路漫畫，描繪魔力由頭髮長度決定的女巫王國。",
+        "en": "Witchy is an English-language fantasy webcomic by Australian cartoonist Ariel Ries, set in a kingdom where hair length determines magical power.",
+        "ja": "『Witchy』はオーストラリアの漫画家アリエル・リースによる英語のファンタジー漫画。髪の長さで魔力が決まる魔女の王国を舞台とする。",
+        "ko": "《Witchy》는 호주 만화가 에리얼 리스의 영어 판타지 웹코믹으로, 머리카락의 길이가 마력을 결정하는 마녀 왕국을 배경으로 한다."
       }
     }
   },
@@ -248,11 +248,11 @@
         "ko": "최신순"
       },
       "source.description": {
-        "zh-Hans": "在魔力由头发长度决定的国度，少女得在加入卫队与抗拒它之间作选择。剪发这件小事，牵出亲情和反抗的代价。",
-        "zh-Hant": "在魔力由頭髮長度決定的國度，少女得在加入衛隊與抗拒它之間作選擇。剪髮這件小事，牽出親情和反抗的代價。",
-        "en": "In a kingdom where hair length decides magical power, a girl must choose whether to join the Witch Guard. A haircut brings family and the cost of defiance into focus.",
-        "ja": "髪の長さが魔力を決める国で、少女は魔女の衛兵隊に入るか、抵抗するかを迫られる。髪を切る行為に家族への思いと反抗の代償が重なる。",
-        "ko": "머리카락 길이가 마력을 결정하는 나라에서 소녀는 마녀 경비대에 들어갈지 맞설지 선택해야 한다. 머리를 자르는 일에 가족과 저항의 대가가 얽힌다."
+        "zh-Hans": "澳大利亚漫画家阿里尔·里斯创作的英文奇幻网络漫画，描绘魔力由头发长度决定的女巫王国。",
+        "zh-Hant": "澳洲漫畫家阿里爾·里斯創作的英文奇幻網路漫畫，描繪魔力由頭髮長度決定的女巫王國。",
+        "en": "Witchy is an English-language fantasy webcomic by Australian cartoonist Ariel Ries, set in a kingdom where hair length determines magical power.",
+        "ja": "『Witchy』はオーストラリアの漫画家アリエル・リースによる英語のファンタジー漫画。髪の長さで魔力が決まる魔女の王国を舞台とする。",
+        "ko": "《Witchy》는 호주 만화가 에리얼 리스의 영어 판타지 웹코믹으로, 머리카락의 길이가 마력을 결정하는 마녀 왕국을 배경으로 한다."
       },
       "status.ongoing": {
         "zh-Hans": "连载中",

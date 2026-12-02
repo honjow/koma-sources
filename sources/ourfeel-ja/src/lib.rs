@@ -37,7 +37,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     language: "ja",
     version: env!("CARGO_PKG_VERSION"),
     api_version: "0.2",
-    description: "シュークリームの女性マンガレーベル。蒼井まもる『ふつうの女の子』の青春の揺れや、人との関係と日々の暮らしを描くコミックエッセイがそろいます。",
+    description: "OUR FEELは日本の漫画出版社シュークリームの女性向け電子漫画レーベルで、オリジナル連載、読み切り、コミックエッセイを掲載する。",
     author: "Koma source contributors",
     content_rating: "safe",
 };

@@ -57,7 +57,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     language: "zh",
     author: "Koma",
     description:
-        "汇集日漫、韩漫与华语长短篇，无论追更连载还是找完结好作都很顺手，也收录成人漫画和写真。",
+        "喜漫漫画是中文漫画网站，收录华语漫画及日韩漫画译本，并设成人漫画和写真栏目。",
     content_rating: "mixed",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

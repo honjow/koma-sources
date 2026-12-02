@@ -2,7 +2,7 @@
   "id": "com.birdandmoon.en.koma",
   "sourceId": "com.birdandmoon.en.koma",
   "name": "Bird and Moon",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "language": "en",
   "homepage": "https://rosemarymosco.com",
   "author": "Koma source contributors",
@@ -45,11 +45,11 @@
         "ko": "Bird and Moon"
       },
       "description": {
-        "zh-Hans": "博物学家罗斯玛丽·莫斯科把鸭子的求偶舞、鸽子怎样用嗉囊乳喂雏鸟等怪知识，画成笑过以后还记得住的自然漫画。",
-        "zh-Hant": "博物學家蘿絲瑪莉・莫斯科把鴨子的求偶舞、鴿子如何用嗉囊乳餵雛鳥等奇妙知識，畫成笑過以後還記得住的自然漫畫。",
-        "en": "Naturalist Rosemary Mosco makes the oddities of wildlife stick, turning duck courtship and the way pigeons feed their chicks into funny, observant comics.",
-        "ja": "ナチュラリストのローズマリー・モスコが、カモの求愛ダンスやハトが雛に与えるピジョンミルクを、笑って覚えられる自然科学マンガに。",
-        "ko": "자연학자 로즈메리 모스코가 오리의 구애 춤과 비둘기가 새끼에게 먹이는 모이주머니 젖을 웃고 나서도 기억에 남는 자연 만화로 그립니다."
+        "zh-Hans": "博物学家罗斯玛丽·莫斯科创作的英语科普漫画，以鸟类、其他野生动物和生态学为主题。",
+        "zh-Hant": "博物學家羅斯瑪麗・莫斯科創作的英語科普漫畫，以鳥類、其他野生動物和生態學為主題。",
+        "en": "Bird and Moon is an English-language science comic by naturalist Rosemary Mosco about birds, other wildlife, and ecology.",
+        "ja": "『Bird and Moon』はナチュラリストのローズマリー・モスコによる英語の科学漫画で、鳥類をはじめとする野生動物や生態学を題材とする。",
+        "ko": "《버드 앤 문》은 박물학자 로즈메리 모스코가 그리는 영어 과학 만화로, 조류를 비롯한 야생동물과 생태학을 다룬다."
       }
     }
   },
@@ -303,11 +303,11 @@
         "ko": "Bird and Moon"
       },
       "source.description": {
-        "zh-Hans": "博物学家罗斯玛丽·莫斯科把鸭子的求偶舞、鸽子怎样用嗉囊乳喂雏鸟等怪知识，画成笑过以后还记得住的自然漫画。",
-        "zh-Hant": "博物學家蘿絲瑪莉・莫斯科把鴨子的求偶舞、鴿子如何用嗉囊乳餵雛鳥等奇妙知識，畫成笑過以後還記得住的自然漫畫。",
-        "en": "Naturalist Rosemary Mosco makes the oddities of wildlife stick, turning duck courtship and the way pigeons feed their chicks into funny, observant comics.",
-        "ja": "ナチュラリストのローズマリー・モスコが、カモの求愛ダンスやハトが雛に与えるピジョンミルクを、笑って覚えられる自然科学マンガに。",
-        "ko": "자연학자 로즈메리 모스코가 오리의 구애 춤과 비둘기가 새끼에게 먹이는 모이주머니 젖을 웃고 나서도 기억에 남는 자연 만화로 그립니다."
+        "zh-Hans": "博物学家罗斯玛丽·莫斯科创作的英语科普漫画，以鸟类、其他野生动物和生态学为主题。",
+        "zh-Hant": "博物學家羅斯瑪麗・莫斯科創作的英語科普漫畫，以鳥類、其他野生動物和生態學為主題。",
+        "en": "Bird and Moon is an English-language science comic by naturalist Rosemary Mosco about birds, other wildlife, and ecology.",
+        "ja": "『Bird and Moon』はナチュラリストのローズマリー・モスコによる英語の科学漫画で、鳥類をはじめとする野生動物や生態学を題材とする。",
+        "ko": "《버드 앤 문》은 박물학자 로즈메리 모스코가 그리는 영어 과학 만화로, 조류를 비롯한 야생동물과 생태학을 다룬다."
       }
     }
   },
@@ -320,5 +320,12 @@
       "permits": 4,
       "periodMs": 500
     }
-  ]
+  ],
+  "localizedDescriptions": {
+    "zh-Hans": "博物学家罗斯玛丽·莫斯科创作的英语科普漫画，以鸟类、其他野生动物和生态学为主题。",
+    "zh-Hant": "博物學家羅斯瑪麗・莫斯科創作的英語科普漫畫，以鳥類、其他野生動物和生態學為主題。",
+    "en": "Bird and Moon is an English-language science comic by naturalist Rosemary Mosco about birds, other wildlife, and ecology.",
+    "ja": "『Bird and Moon』はナチュラリストのローズマリー・モスコによる英語の科学漫画で、鳥類をはじめとする野生動物や生態学を題材とする。",
+    "ko": "《버드 앤 문》은 박물학자 로즈메리 모스코가 그리는 영어 과학 만화로, 조류를 비롯한 야생동물과 생태학을 다룬다."
+  }
 }

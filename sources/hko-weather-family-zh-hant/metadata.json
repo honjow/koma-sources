@@ -1,22 +1,22 @@
 {
-  "version": "0.1.5",
+  "version": "0.1.6",
   "localizedDescriptions": {
-    "zh-Hans": "香港天文台把天气画成了会说话的角色。《天气家族》的几格小故事，从香港日常聊到气象现象，也让天气安全知识更好记。",
-    "zh-Hant": "香港天文台把天氣畫成了會說話的角色。《天氣家族》的幾格小故事，從香港日常聊到氣象現象，也讓天氣安全知識更好記。",
-    "en": "The Hong Kong Observatory turns the weather into a cast of talking characters. The Weather Family strips use everyday Hong Kong scenes to explain weather and make safety tips easier to remember.",
-    "ja": "香港天文台が天気をおしゃべりするキャラクターに。『天氣家族』の短い漫画で、香港の日常を通して気象のしくみや身を守る知識が身につきます。",
-    "ko": "홍콩 천문대는 날씨를 말하는 캐릭터로 그렸습니다. 《날씨 가족》의 짧은 만화로 홍콩의 일상 속 기상 현상과 안전 수칙을 쉽게 익힐 수 있습니다."
+    "zh-Hans": "《天气家族》是香港天文台发布的繁体中文气象科普漫画，以拟人角色介绍天气现象和防灾知识。",
+    "zh-Hant": "《天氣家族》是香港天文台發布的繁體中文氣象科普漫畫，以擬人角色介紹天氣現象和防災知識。",
+    "en": "Weather Family is a Traditional Chinese educational comic from the Hong Kong Observatory. Its personified characters explain weather phenomena and safety precautions.",
+    "ja": "『天氣家族』は香港天文台が公開する繁体字中国語の気象啓発漫画で、擬人化したキャラクターを通じて気象現象や防災を解説する。",
+    "ko": "《날씨 가족》은 홍콩 천문대가 공개한 중국어 번체 기상 교육 만화로, 의인화한 캐릭터를 통해 기상 현상과 재해 예방을 설명한다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hant",
     "texts": {
       "description": {
-        "zh-Hans": "香港天文台把天气画成了会说话的角色。《天气家族》的几格小故事，从香港日常聊到气象现象，也让天气安全知识更好记。",
-        "zh-Hant": "香港天文台把天氣畫成了會說話的角色。《天氣家族》的幾格小故事，從香港日常聊到氣象現象，也讓天氣安全知識更好記。",
-        "en": "The Hong Kong Observatory turns the weather into a cast of talking characters. The Weather Family strips use everyday Hong Kong scenes to explain weather and make safety tips easier to remember.",
-        "ja": "香港天文台が天気をおしゃべりするキャラクターに。『天氣家族』の短い漫画で、香港の日常を通して気象のしくみや身を守る知識が身につきます。",
-        "ko": "홍콩 천문대는 날씨를 말하는 캐릭터로 그렸습니다. 《날씨 가족》의 짧은 만화로 홍콩의 일상 속 기상 현상과 안전 수칙을 쉽게 익힐 수 있습니다."
+        "zh-Hans": "《天气家族》是香港天文台发布的繁体中文气象科普漫画，以拟人角色介绍天气现象和防灾知识。",
+        "zh-Hant": "《天氣家族》是香港天文台發布的繁體中文氣象科普漫畫，以擬人角色介紹天氣現象和防災知識。",
+        "en": "Weather Family is a Traditional Chinese educational comic from the Hong Kong Observatory. Its personified characters explain weather phenomena and safety precautions.",
+        "ja": "『天氣家族』は香港天文台が公開する繁体字中国語の気象啓発漫画で、擬人化したキャラクターを通じて気象現象や防災を解説する。",
+        "ko": "《날씨 가족》은 홍콩 천문대가 공개한 중국어 번체 기상 교육 만화로, 의인화한 캐릭터를 통해 기상 현상과 재해 예방을 설명한다."
       }
     }
   },
@@ -26,11 +26,11 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "香港天文台把天气画成了会说话的角色。《天气家族》的几格小故事，从香港日常聊到气象现象，也让天气安全知识更好记。",
-        "zh-Hant": "香港天文台把天氣畫成了會說話的角色。《天氣家族》的幾格小故事，從香港日常聊到氣象現象，也讓天氣安全知識更好記。",
-        "en": "The Hong Kong Observatory turns the weather into a cast of talking characters. The Weather Family strips use everyday Hong Kong scenes to explain weather and make safety tips easier to remember.",
-        "ja": "香港天文台が天気をおしゃべりするキャラクターに。『天氣家族』の短い漫画で、香港の日常を通して気象のしくみや身を守る知識が身につきます。",
-        "ko": "홍콩 천문대는 날씨를 말하는 캐릭터로 그렸습니다. 《날씨 가족》의 짧은 만화로 홍콩의 일상 속 기상 현상과 안전 수칙을 쉽게 익힐 수 있습니다."
+        "zh-Hans": "《天气家族》是香港天文台发布的繁体中文气象科普漫画，以拟人角色介绍天气现象和防灾知识。",
+        "zh-Hant": "《天氣家族》是香港天文台發布的繁體中文氣象科普漫畫，以擬人角色介紹天氣現象和防災知識。",
+        "en": "Weather Family is a Traditional Chinese educational comic from the Hong Kong Observatory. Its personified characters explain weather phenomena and safety precautions.",
+        "ja": "『天氣家族』は香港天文台が公開する繁体字中国語の気象啓発漫画で、擬人化したキャラクターを通じて気象現象や防災を解説する。",
+        "ko": "《날씨 가족》은 홍콩 천문대가 공개한 중국어 번체 기상 교육 만화로, 의인화한 캐릭터를 통해 기상 현상과 재해 예방을 설명한다."
       }
     }
   }

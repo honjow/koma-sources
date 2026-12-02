@@ -58,7 +58,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "熱辣漫畫的中文書庫裡，除了異世界冒險和校園戀愛，還有豐富的耽美、百合與 TL 作品。",
+    description: "熱辣漫畫是中文漫畫網站，收錄奇幻、校園戀愛及耽美、百合與女性向愛情漫畫。",
     content_rating: "nsfw",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

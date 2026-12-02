@@ -27,7 +27,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "嗨皮漫画的中文书库里，旧国漫杂志和网文改编长篇可以一起补，旁边还有日漫新话与韩漫条漫，适合找回搁下的旧连载。",
+    description: "嗨皮漫画是中文漫画网站，收录中国大陆早期杂志漫画与网络小说改编连载，以及日本漫画和韩国条漫译本。",
     content_rating: "safe",
 };
 

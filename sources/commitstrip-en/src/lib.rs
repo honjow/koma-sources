@@ -36,7 +36,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "en",
     description:
-        "Web developers and an illustrator turn shifting client requests, broken code and tech headlines into quick English-language comic strips any coder can relate to.",
+        "CommitStrip is a webcomic created by French web developers and an illustrator. The English edition covers programming, life at a web agency and the tech industry.",
     author: "Koma source contributors",
     content_rating: "sfw",
 };

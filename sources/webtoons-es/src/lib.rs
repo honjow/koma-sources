@@ -19,7 +19,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "es",
     author: "Koma source contributors",
-    description: "WEBTOON’s Spanish edition pairs translated Korean webtoons with stories by Spanish-speaking creators. Follow epic fantasy or discover everyday life through the eyes of Latin American artists.",
+    description: "WEBTOON's Spanish edition carries contracted and translated webcomic series, alongside creator-published works on CANVAS.",
     content_rating: "safe",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

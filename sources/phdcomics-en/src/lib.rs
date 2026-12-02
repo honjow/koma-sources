@@ -8,7 +8,7 @@ const CLIENT: &str = "Koma-Source-phdcomics-en/0.1.0";
 const HAS_SETTINGS: bool = true;
 const HAS_FILTERS: bool = true;
 const ORDER_KEY: &str = "chapterOrder_phd";
-const DESCRIPTION: &str = "Advisor meetings, lab coffee and the thesis that never gets finished become strips graduate students recognize immediately. Even procrastination gets a punch line.";
+const DESCRIPTION: &str = "PHD Comics is an English-language comic strip by Jorge Cham that satirizes graduate student life, research, and academic institutions.";
 const METADATA: &[u8] = include_bytes!("../metadata.json");
 const SOURCE_INFO: SourceInfo = SourceInfo {
     id: ID,

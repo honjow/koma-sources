@@ -9,7 +9,7 @@ const CLIENT: &str = concat!(
     env!("CARGO_PKG_VERSION")
 );
 const HAS_FILTERS: bool = true;
-const DESCRIPTION: &str = "游民星空娱乐版追踪各地 Cosplayer 发布的新图，把游戏角色的还原、反串和风格改编放在一起看。每组照片还常带着原作者和造型来历。";
+const DESCRIPTION: &str = "中国游戏媒体游民星空的角色扮演栏目，刊载游戏与动漫造型的棚拍及漫展现场照片。";
 const RATING: &str = "suggestive";
 const METADATA: &[u8] = include_bytes!("../metadata.json");
 const SOURCE_INFO: SourceInfo = SourceInfo {

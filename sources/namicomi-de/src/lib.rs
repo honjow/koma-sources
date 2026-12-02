@@ -19,7 +19,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "de",
     author: "Koma source contributors",
-    description: "Read offbeat romance and supernatural slice-of-life comics in German, from a lady whose love life changes after a possession to a Grim Reaper posing as a mortal to see a friend.",
+    description: "The German catalog of NamiComi, a platform for self-published comics. It lists works published by their creators, some of which also have editions in other languages.",
     content_rating: "safe",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

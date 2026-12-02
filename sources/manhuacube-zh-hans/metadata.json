@@ -4,7 +4,7 @@
   "homepage": "https://lehuo.art/",
   "language": "zh-Hans",
   "author": "Koma source contributors",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "nsfw": false,
   "contentRating": "suggestive",
   "minAppVersion": "1.5.5",
@@ -172,11 +172,11 @@
         "ko": "MANHUACUBE"
       },
       "source.description": {
-        "zh-Hans": "随安乐活的原创漫画小站。可以追《异种族相亲档》里不同种族的相亲趣事，也可以翻翻纸书《框里框外》收录的奇想短篇。",
-        "zh-Hant": "隨安樂活的原創漫畫小站。可以追《異種族相親檔》裡不同種族的相親趣事，也可以翻翻紙本《框裡框外》收錄的奇想短篇。",
-        "en": "Independent cartoonist Sui’an Lehuo’s own comics site. Follow the interspecies matchmaking mishaps in 異種族相親檔 or dip into the offbeat shorts collected in the print anthology 框里框外.",
-        "ja": "漫画家・随安楽活の個人サイト。異種族同士のお見合い騒動を描く連載『異種族相親檔』や、紙の短編集『框里框外』に収録された奇想あふれる短編が読めます。",
-        "ko": "만화가 쑤이안러훠의 오리지널 만화 사이트입니다. 서로 다른 종족의 맞선 소동을 그린 연재작 《異種族相親檔》과 종이책 《框里框外》에 실린 기발한 단편을 읽을 수 있습니다."
+        "zh-Hans": "漫画作者随安乐活的简体中文作品网站，刊载原创奇幻连载与收入纸本漫画集的独立短篇。",
+        "zh-Hant": "漫畫作者隨安樂活的簡體中文作品網站，刊載原創奇幻連載與收入紙本漫畫集的獨立短篇。",
+        "en": "ManhuaCube is the Simplified Chinese site of comics creator Sui’an Lehuo. It publishes original fantasy serials and one-shots collected in print.",
+        "ja": "漫画家・随安楽活の簡体字中国語による作品サイト。オリジナルのファンタジー連載と、紙の作品集に収録された読み切りを掲載する。",
+        "ko": "만화가 쑤이안러훠의 중국어 간체 작품 사이트로, 오리지널 판타지 연재작과 종이책에 수록된 단편을 게재한다."
       },
       "source.author": {
         "zh-Hans": "Koma source contributors",
@@ -240,6 +240,26 @@
         "en": "Reverse order",
         "ja": "逆順",
         "ko": "역순"
+      }
+    }
+  },
+  "localizedDescriptions": {
+    "zh-Hans": "漫画作者随安乐活的简体中文作品网站，刊载原创奇幻连载与收入纸本漫画集的独立短篇。",
+    "zh-Hant": "漫畫作者隨安樂活的簡體中文作品網站，刊載原創奇幻連載與收入紙本漫畫集的獨立短篇。",
+    "en": "ManhuaCube is the Simplified Chinese site of comics creator Sui’an Lehuo. It publishes original fantasy serials and one-shots collected in print.",
+    "ja": "漫画家・随安楽活の簡体字中国語による作品サイト。オリジナルのファンタジー連載と、紙の作品集に収録された読み切りを掲載する。",
+    "ko": "만화가 쑤이안러훠의 중국어 간체 작품 사이트로, 오리지널 판타지 연재작과 종이책에 수록된 단편을 게재한다."
+  },
+  "presentation": {
+    "version": 1,
+    "defaultLocale": "zh-Hans",
+    "texts": {
+      "description": {
+        "zh-Hans": "漫画作者随安乐活的简体中文作品网站，刊载原创奇幻连载与收入纸本漫画集的独立短篇。",
+        "zh-Hant": "漫畫作者隨安樂活的簡體中文作品網站，刊載原創奇幻連載與收入紙本漫畫集的獨立短篇。",
+        "en": "ManhuaCube is the Simplified Chinese site of comics creator Sui’an Lehuo. It publishes original fantasy serials and one-shots collected in print.",
+        "ja": "漫画家・随安楽活の簡体字中国語による作品サイト。オリジナルのファンタジー連載と、紙の作品集に収録された読み切りを掲載する。",
+        "ko": "만화가 쑤이안러훠의 중국어 간체 작품 사이트로, 오리지널 판타지 연재작과 종이책에 수록된 단편을 게재한다."
       }
     }
   }

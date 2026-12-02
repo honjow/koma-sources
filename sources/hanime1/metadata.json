@@ -1,23 +1,23 @@
 {
-  "version": "0.1.2",
+  "version": "0.1.3",
   "supportsFilters": false,
   "localizedDescriptions": {
-    "zh-Hans": "Hanime1 的成人漫画区有日文原作和带汉化署名的版本。看到喜欢的画风，可以顺着作品旁的作者或社团名找同一批创作者的其他漫画。",
-    "zh-Hant": "Hanime1 的成人漫畫區有日文原作和附漢化署名的版本。看到喜歡的畫風，可以順著作品旁的作者或社團名找同一批創作者的其他漫畫。",
-    "en": "Hanime1’s adult comics section has Japanese originals and credited Chinese translations. If you like the art, the artist or circle credit gives you a lead on more of their work.",
-    "ja": "Hanime1の成人向け漫画コーナーでは、日本語の原作や翻訳者名の付いた中国語版が見つかります。絵柄が気に入ったら、作家名やサークル名を手がかりに別の作品も探せます。",
-    "ko": "Hanime1의 성인 만화 코너에는 일본어 원작과 번역자 이름이 표시된 중국어판이 있습니다. 그림체가 마음에 들면 작가나 동인 서클 이름으로 다른 작품도 찾아볼 수 있습니다."
+    "zh-Hans": "Hanime1 的成人漫画专区收录日文原作及中文译本，作品页面可见作者、创作团体和汉化署名。",
+    "zh-Hant": "Hanime1 的成人漫畫專區收錄日文原作及中文譯本，作品頁面可見作者、創作團體和漢化署名。",
+    "en": "Hanime1’s adult manga section catalogues Japanese originals and Chinese translations, with credits for creators, circles and translation groups on work pages.",
+    "ja": "Hanime1の成人向け漫画部門は日本語原版と中国語訳を収録し、作品ページに作者、同人サークル、翻訳グループの情報を掲載する。",
+    "ko": "Hanime1의 성인 만화 부문은 일본어 원작과 중국어 번역판을 수록하며, 작품 페이지에 작가·창작 서클·번역팀 정보를 표기한다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hans",
     "texts": {
       "description": {
-        "zh-Hans": "Hanime1 的成人漫画区有日文原作和带汉化署名的版本。看到喜欢的画风，可以顺着作品旁的作者或社团名找同一批创作者的其他漫画。",
-        "zh-Hant": "Hanime1 的成人漫畫區有日文原作和附漢化署名的版本。看到喜歡的畫風，可以順著作品旁的作者或社團名找同一批創作者的其他漫畫。",
-        "en": "Hanime1’s adult comics section has Japanese originals and credited Chinese translations. If you like the art, the artist or circle credit gives you a lead on more of their work.",
-        "ja": "Hanime1の成人向け漫画コーナーでは、日本語の原作や翻訳者名の付いた中国語版が見つかります。絵柄が気に入ったら、作家名やサークル名を手がかりに別の作品も探せます。",
-        "ko": "Hanime1의 성인 만화 코너에는 일본어 원작과 번역자 이름이 표시된 중국어판이 있습니다. 그림체가 마음에 들면 작가나 동인 서클 이름으로 다른 작품도 찾아볼 수 있습니다."
+        "zh-Hans": "Hanime1 的成人漫画专区收录日文原作及中文译本，作品页面可见作者、创作团体和汉化署名。",
+        "zh-Hant": "Hanime1 的成人漫畫專區收錄日文原作及中文譯本，作品頁面可見作者、創作團體和漢化署名。",
+        "en": "Hanime1’s adult manga section catalogues Japanese originals and Chinese translations, with credits for creators, circles and translation groups on work pages.",
+        "ja": "Hanime1の成人向け漫画部門は日本語原版と中国語訳を収録し、作品ページに作者、同人サークル、翻訳グループの情報を掲載する。",
+        "ko": "Hanime1의 성인 만화 부문은 일본어 원작과 중국어 번역판을 수록하며, 작품 페이지에 작가·창작 서클·번역팀 정보를 표기한다."
       }
     }
   },
@@ -28,11 +28,11 @@
     "defaultLocale": "zh-Hans",
     "messages": {
       "source.description": {
-        "zh-Hans": "Hanime1 的成人漫画区有日文原作和带汉化署名的版本。看到喜欢的画风，可以顺着作品旁的作者或社团名找同一批创作者的其他漫画。",
-        "zh-Hant": "Hanime1 的成人漫畫區有日文原作和附漢化署名的版本。看到喜歡的畫風，可以順著作品旁的作者或社團名找同一批創作者的其他漫畫。",
-        "en": "Hanime1’s adult comics section has Japanese originals and credited Chinese translations. If you like the art, the artist or circle credit gives you a lead on more of their work.",
-        "ja": "Hanime1の成人向け漫画コーナーでは、日本語の原作や翻訳者名の付いた中国語版が見つかります。絵柄が気に入ったら、作家名やサークル名を手がかりに別の作品も探せます。",
-        "ko": "Hanime1의 성인 만화 코너에는 일본어 원작과 번역자 이름이 표시된 중국어판이 있습니다. 그림체가 마음에 들면 작가나 동인 서클 이름으로 다른 작품도 찾아볼 수 있습니다."
+        "zh-Hans": "Hanime1 的成人漫画专区收录日文原作及中文译本，作品页面可见作者、创作团体和汉化署名。",
+        "zh-Hant": "Hanime1 的成人漫畫專區收錄日文原作及中文譯本，作品頁面可見作者、創作團體和漢化署名。",
+        "en": "Hanime1’s adult manga section catalogues Japanese originals and Chinese translations, with credits for creators, circles and translation groups on work pages.",
+        "ja": "Hanime1の成人向け漫画部門は日本語原版と中国語訳を収録し、作品ページに作者、同人サークル、翻訳グループの情報を掲載する。",
+        "ko": "Hanime1의 성인 만화 부문은 일본어 원작과 중국어 번역판을 수록하며, 작품 페이지에 작가·창작 서클·번역팀 정보를 표기한다."
       }
     }
   }

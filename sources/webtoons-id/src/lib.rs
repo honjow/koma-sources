@@ -19,7 +19,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "id",
     author: "Koma source contributors",
-    description: "Alongside Korean series translated into Indonesian, local WEBTOON creators bring Indonesian school life, first loves and everyday humor to the scrolling page.",
+    description: "WEBTOON's Indonesian edition carries contracted and translated webcomic series, alongside creator-published works on CANVAS.",
     content_rating: "safe",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

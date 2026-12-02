@@ -36,7 +36,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "en",
     author: "Koma",
-    description: "獨立作者的英文彩色條漫與平台出品同台。小說改編是招牌，例如轉世成魔法少年的故事就在這裡從文字長篇變成條漫。",
+    description: "Tapas 是以英語為主的數位漫畫與小說平台，刊載獨立創作者投稿、平台原創及小說改編條漫。",
     content_rating: "unknown",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

@@ -1,21 +1,21 @@
 {
   "localizedDescriptions": {
-    "zh-Hans": "亚特兰大本地活动媒体用镜头追踪龙展，从市中心街道上的角色扮演大游行，到会场里各路爱好者相遇的热闹场面。",
-    "zh-Hant": "亞特蘭大在地活動媒體用鏡頭追蹤龍展，從市中心街道上的角色扮演大遊行，到會場裡各路愛好者相遇的熱鬧場面。",
-    "en": "Atlanta’s local events publication follows Dragon Con with its camera, from the big downtown cosplay parade to the bustle of fans meeting inside the convention.",
-    "ja": "アトランタの地元イベントメディアがドラゴン・コンを撮影。中心街を歩くコスプレパレードから、さまざまなファンが集まる会場のにぎわいまで伝えます。",
-    "ko": "애틀랜타 현지 행사 매체가 카메라로 드래곤 콘을 따라갑니다. 도심을 가로지르는 코스프레 퍼레이드부터 행사장 안에서 팬들이 어울리는 활기찬 순간까지 담았습니다."
+    "zh-Hans": "美国亚特兰大活动媒体的龙展摄影档案，收录市中心巡游和会场角色扮演照片。",
+    "zh-Hant": "美國亞特蘭大活動媒體的龍展攝影檔案，收錄市中心巡遊和會場角色扮演照片。",
+    "en": "Atlanta events publication Adventures in Atlanta documents Dragon Con through photographs of the downtown parade and cosplay at the convention.",
+    "ja": "米国アトランタのイベントメディア Adventures in Atlanta によるドラゴンコンの写真アーカイブ。市街地のパレードや会場のコスプレを収録する。",
+    "ko": "미국 애틀랜타의 행사 매체 어드벤처스 인 애틀랜타가 운영하는 드래곤콘 사진 아카이브로, 도심 퍼레이드와 행사장 코스프레를 기록한다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "en",
     "texts": {
       "description": {
-        "zh-Hans": "亚特兰大本地活动媒体用镜头追踪龙展，从市中心街道上的角色扮演大游行，到会场里各路爱好者相遇的热闹场面。",
-        "zh-Hant": "亞特蘭大在地活動媒體用鏡頭追蹤龍展，從市中心街道上的角色扮演大遊行，到會場裡各路愛好者相遇的熱鬧場面。",
-        "en": "Atlanta’s local events publication follows Dragon Con with its camera, from the big downtown cosplay parade to the bustle of fans meeting inside the convention.",
-        "ja": "アトランタの地元イベントメディアがドラゴン・コンを撮影。中心街を歩くコスプレパレードから、さまざまなファンが集まる会場のにぎわいまで伝えます。",
-        "ko": "애틀랜타 현지 행사 매체가 카메라로 드래곤 콘을 따라갑니다. 도심을 가로지르는 코스프레 퍼레이드부터 행사장 안에서 팬들이 어울리는 활기찬 순간까지 담았습니다."
+        "zh-Hans": "美国亚特兰大活动媒体的龙展摄影档案，收录市中心巡游和会场角色扮演照片。",
+        "zh-Hant": "美國亞特蘭大活動媒體的龍展攝影檔案，收錄市中心巡遊和會場角色扮演照片。",
+        "en": "Atlanta events publication Adventures in Atlanta documents Dragon Con through photographs of the downtown parade and cosplay at the convention.",
+        "ja": "米国アトランタのイベントメディア Adventures in Atlanta によるドラゴンコンの写真アーカイブ。市街地のパレードや会場のコスプレを収録する。",
+        "ko": "미국 애틀랜타의 행사 매체 어드벤처스 인 애틀랜타가 운영하는 드래곤콘 사진 아카이브로, 도심 퍼레이드와 행사장 코스프레를 기록한다."
       }
     }
   },
@@ -23,7 +23,7 @@
   "name": "Dragon Con Photos · Adventures in Atlanta",
   "language": "en",
   "homepage": "https://adventuresinatlanta.com/detours/",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "author": "Koma source contributors",
   "contentRating": "safe",
   "nsfw": false,
@@ -182,11 +182,11 @@
         "ko": "Dragon Con 사진 · Adventures in Atlanta"
       },
       "source.description": {
-        "zh-Hans": "亚特兰大本地活动媒体用镜头追踪龙展，从市中心街道上的角色扮演大游行，到会场里各路爱好者相遇的热闹场面。",
-        "zh-Hant": "亞特蘭大在地活動媒體用鏡頭追蹤龍展，從市中心街道上的角色扮演大遊行，到會場裡各路愛好者相遇的熱鬧場面。",
-        "en": "Atlanta’s local events publication follows Dragon Con with its camera, from the big downtown cosplay parade to the bustle of fans meeting inside the convention.",
-        "ja": "アトランタの地元イベントメディアがドラゴン・コンを撮影。中心街を歩くコスプレパレードから、さまざまなファンが集まる会場のにぎわいまで伝えます。",
-        "ko": "애틀랜타 현지 행사 매체가 카메라로 드래곤 콘을 따라갑니다. 도심을 가로지르는 코스프레 퍼레이드부터 행사장 안에서 팬들이 어울리는 활기찬 순간까지 담았습니다."
+        "zh-Hans": "美国亚特兰大活动媒体的龙展摄影档案，收录市中心巡游和会场角色扮演照片。",
+        "zh-Hant": "美國亞特蘭大活動媒體的龍展攝影檔案，收錄市中心巡遊和會場角色扮演照片。",
+        "en": "Atlanta events publication Adventures in Atlanta documents Dragon Con through photographs of the downtown parade and cosplay at the convention.",
+        "ja": "米国アトランタのイベントメディア Adventures in Atlanta によるドラゴンコンの写真アーカイブ。市街地のパレードや会場のコスプレを収録する。",
+        "ko": "미국 애틀랜타의 행사 매체 어드벤처스 인 애틀랜타가 운영하는 드래곤콘 사진 아카이브로, 도심 퍼레이드와 행사장 코스프레를 기록한다."
       },
       "source.author": {
         "zh-Hans": "Koma source contributors",

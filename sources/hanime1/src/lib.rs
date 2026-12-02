@@ -35,7 +35,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "Hanime1 的成人漫画区有日文原作和带汉化署名的版本。看到喜欢的画风，可以顺着作品旁的作者或社团名找同一批创作者的其他漫画。",
+    description: "Hanime1 的成人漫画专区收录日文原作及中文译本，作品页面可见作者、创作团体和汉化署名。",
     content_rating: "nsfw",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

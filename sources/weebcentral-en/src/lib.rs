@@ -35,7 +35,7 @@ const LIST_SIZE: usize = 32;
 const SOURCE_INFO: SourceInfo = SourceInfo {
     id: "com.weebcentral.en.koma", name: "Weeb Central", language: "en",
     version: env!("CARGO_PKG_VERSION"), api_version: "0.2",
-    description: "Weeb Central’s English-language library brings together Japanese manga volumes and full-color Chinese and Korean webtoons, making it easy to pick up the original manga after watching the anime.",
+    description: "Weeb Central is an English-language comics site for translated Japanese manga and full-color Chinese and Korean webcomics.",
     author: "Koma source contributors", content_rating: "mixed",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

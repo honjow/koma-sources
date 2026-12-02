@@ -2,7 +2,7 @@
   "id": "com.comicessay.ja.koma",
   "sourceId": "com.comicessay.ja.koma",
   "name": "コミックエッセイ劇場",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "language": "ja",
   "homepage": "https://www.comic-essay.com",
   "nsfw": false,
@@ -203,11 +203,11 @@
         "ko": "코믹 에세이 극장"
       },
       "source.description": {
-        "zh-Hans": "角川的漫画随笔剧场，把真实生活的细节画成故事。有人重回老家照顾九十岁的父亲，也有人把家常饭菜画得有滋有味。",
-        "zh-Hant": "角川的漫畫隨筆劇場，把真實生活的細節畫成故事。有人重回老家照顧九十歲的父親，也有人把家常飯菜畫得有滋有味。",
-        "en": "KADOKAWA’s Comic Essay Theater turns real life into comics. One artist returns home to care for his ninety-year-old father, while others capture the pleasures of cooking and eating at home.",
-        "ja": "KADOKAWAのコミックエッセイ劇場。故郷に帰って九十歳の父を介護する話や、食卓の楽しみを綴る話など、実生活のひとこまを漫画で描きます。",
-        "ko": "가도카와의 코믹 에세이 극장입니다. 고향으로 돌아가 아흔 살 아버지를 돌보는 이야기부터 집밥의 즐거움까지, 실제 일상의 한 장면을 만화로 옮깁니다."
+        "zh-Hans": "日本角川旗下的漫画随笔网站，刊载以作者亲身经历为基础的日语漫画，涵盖家庭、照护和饮食。",
+        "zh-Hant": "日本角川旗下的漫畫隨筆網站，刊載以作者親身經歷為基礎的日語漫畫，涵蓋家庭、照護和飲食。",
+        "en": "KADOKAWA’s Comic Essay Theater publishes Japanese-language autobiographical comics on subjects such as family life, caregiving, and food.",
+        "ja": "コミックエッセイ劇場はKADOKAWAの漫画サイト。家族、介護、食などを題材に、作者自身の体験をもとにしたコミックエッセイを掲載する。",
+        "ko": "코믹 에세이 극장은 일본 가도카와의 만화 사이트로, 가족과 돌봄, 음식 등을 소재로 작가의 실제 경험을 그린 일본어 만화 에세이를 게재한다."
       },
       "listing.popular": {
         "zh-Hans": "作品目录",
@@ -376,11 +376,11 @@
         "ko": "코믹 에세이 극장"
       },
       "description": {
-        "zh-Hans": "角川的漫画随笔剧场，把真实生活的细节画成故事。有人重回老家照顾九十岁的父亲，也有人把家常饭菜画得有滋有味。",
-        "zh-Hant": "角川的漫畫隨筆劇場，把真實生活的細節畫成故事。有人重回老家照顧九十歲的父親，也有人把家常飯菜畫得有滋有味。",
-        "en": "KADOKAWA’s Comic Essay Theater turns real life into comics. One artist returns home to care for his ninety-year-old father, while others capture the pleasures of cooking and eating at home.",
-        "ja": "KADOKAWAのコミックエッセイ劇場。故郷に帰って九十歳の父を介護する話や、食卓の楽しみを綴る話など、実生活のひとこまを漫画で描きます。",
-        "ko": "가도카와의 코믹 에세이 극장입니다. 고향으로 돌아가 아흔 살 아버지를 돌보는 이야기부터 집밥의 즐거움까지, 실제 일상의 한 장면을 만화로 옮깁니다."
+        "zh-Hans": "日本角川旗下的漫画随笔网站，刊载以作者亲身经历为基础的日语漫画，涵盖家庭、照护和饮食。",
+        "zh-Hant": "日本角川旗下的漫畫隨筆網站，刊載以作者親身經歷為基礎的日語漫畫，涵蓋家庭、照護和飲食。",
+        "en": "KADOKAWA’s Comic Essay Theater publishes Japanese-language autobiographical comics on subjects such as family life, caregiving, and food.",
+        "ja": "コミックエッセイ劇場はKADOKAWAの漫画サイト。家族、介護、食などを題材に、作者自身の体験をもとにしたコミックエッセイを掲載する。",
+        "ko": "코믹 에세이 극장은 일본 가도카와의 만화 사이트로, 가족과 돌봄, 음식 등을 소재로 작가의 실제 경험을 그린 일본어 만화 에세이를 게재한다."
       },
       "author": {
         "zh-Hans": "Koma 书源贡献者",
@@ -419,10 +419,10 @@
     }
   ],
   "localizedDescriptions": {
-    "zh-Hans": "角川的漫画随笔剧场，把真实生活的细节画成故事。有人重回老家照顾九十岁的父亲，也有人把家常饭菜画得有滋有味。",
-    "zh-Hant": "角川的漫畫隨筆劇場，把真實生活的細節畫成故事。有人重回老家照顧九十歲的父親，也有人把家常飯菜畫得有滋有味。",
-    "en": "KADOKAWA’s Comic Essay Theater turns real life into comics. One artist returns home to care for his ninety-year-old father, while others capture the pleasures of cooking and eating at home.",
-    "ja": "KADOKAWAのコミックエッセイ劇場。故郷に帰って九十歳の父を介護する話や、食卓の楽しみを綴る話など、実生活のひとこまを漫画で描きます。",
-    "ko": "가도카와의 코믹 에세이 극장입니다. 고향으로 돌아가 아흔 살 아버지를 돌보는 이야기부터 집밥의 즐거움까지, 실제 일상의 한 장면을 만화로 옮깁니다."
+    "zh-Hans": "日本角川旗下的漫画随笔网站，刊载以作者亲身经历为基础的日语漫画，涵盖家庭、照护和饮食。",
+    "zh-Hant": "日本角川旗下的漫畫隨筆網站，刊載以作者親身經歷為基礎的日語漫畫，涵蓋家庭、照護和飲食。",
+    "en": "KADOKAWA’s Comic Essay Theater publishes Japanese-language autobiographical comics on subjects such as family life, caregiving, and food.",
+    "ja": "コミックエッセイ劇場はKADOKAWAの漫画サイト。家族、介護、食などを題材に、作者自身の体験をもとにしたコミックエッセイを掲載する。",
+    "ko": "코믹 에세이 극장은 일본 가도카와의 만화 사이트로, 가족과 돌봄, 음식 등을 소재로 작가의 실제 경험을 그린 일본어 만화 에세이를 게재한다."
   }
 }

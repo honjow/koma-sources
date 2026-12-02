@@ -1,15 +1,15 @@
 {
   "localizedDescriptions": {
-    "zh-Hans": "《龙珠多元宇宙》把不同世界线的战士请上同一座擂台。同人团队让熟悉的人物走向新的命运，也绘制了彩色版。",
-    "zh-Hant": "《龍珠多元宇宙》把不同世界線的戰士請上同一座擂台。同人團隊讓熟悉的人物走向新的命運，也繪製了彩色版。",
-    "en": "Dragon Ball Multiverse brings fighters from divergent timelines into one tournament. Its fan creators give familiar characters new destinies and revisit the action in a color edition.",
-    "ja": "『ドラゴンボール・マルチバース』では、別々の世界線の戦士が同じ武舞台へ。ファン制作の漫画が、おなじみの人物の別の運命を描き、カラー版も展開します。",
-    "ko": "『드래곤볼 멀티버스』에서는 다른 세계선의 전사들이 한 대회에서 겨룹니다. 팬 제작진이 익숙한 인물에게 새로운 운명을 그리고 컬러판도 선보입니다."
+    "zh-Hans": "法国同人团队创作的《龙珠多元宇宙》英文版，以平行宇宙间的武道大会为主线。",
+    "zh-Hant": "法國同人團隊創作的《七龍珠多元宇宙》英文版，以平行宇宙間的武道大會為主線。",
+    "en": "The English edition of Dragon Ball Multiverse, a fan webcomic created by a French team. Its main story centers on a martial arts tournament between parallel universes.",
+    "ja": "フランスのファンチームによる二次創作ウェブ漫画『ドラゴンボール マルチバース』の英語版。並行宇宙の戦士が出場する武道大会を軸に描く。",
+    "ko": "프랑스 팬 창작팀이 만든 웹 만화 《드래곤볼 멀티버스》의 영어판이다. 평행우주의 전사들이 참가하는 무술 대회가 본편의 중심이다."
   },
   "id": "com.dragonballmultiverse.en.koma",
   "sourceId": "com.dragonballmultiverse.en.koma",
   "name": "Dragon Ball Multiverse (English)",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "language": "en",
   "homepage": "https://www.dragonball-multiverse.com/en/read.html",
   "nsfw": false,
@@ -34,11 +34,11 @@
         "ko": "Dragon Ball Multiverse (영어)"
       },
       "description": {
-        "zh-Hans": "《龙珠多元宇宙》把不同世界线的战士请上同一座擂台。同人团队让熟悉的人物走向新的命运，也绘制了彩色版。",
-        "zh-Hant": "《龍珠多元宇宙》把不同世界線的戰士請上同一座擂台。同人團隊讓熟悉的人物走向新的命運，也繪製了彩色版。",
-        "en": "Dragon Ball Multiverse brings fighters from divergent timelines into one tournament. Its fan creators give familiar characters new destinies and revisit the action in a color edition.",
-        "ja": "『ドラゴンボール・マルチバース』では、別々の世界線の戦士が同じ武舞台へ。ファン制作の漫画が、おなじみの人物の別の運命を描き、カラー版も展開します。",
-        "ko": "『드래곤볼 멀티버스』에서는 다른 세계선의 전사들이 한 대회에서 겨룹니다. 팬 제작진이 익숙한 인물에게 새로운 운명을 그리고 컬러판도 선보입니다."
+        "zh-Hans": "法国同人团队创作的《龙珠多元宇宙》英文版，以平行宇宙间的武道大会为主线。",
+        "zh-Hant": "法國同人團隊創作的《七龍珠多元宇宙》英文版，以平行宇宙間的武道大會為主線。",
+        "en": "The English edition of Dragon Ball Multiverse, a fan webcomic created by a French team. Its main story centers on a martial arts tournament between parallel universes.",
+        "ja": "フランスのファンチームによる二次創作ウェブ漫画『ドラゴンボール マルチバース』の英語版。並行宇宙の戦士が出場する武道大会を軸に描く。",
+        "ko": "프랑스 팬 창작팀이 만든 웹 만화 《드래곤볼 멀티버스》의 영어판이다. 평행우주의 전사들이 참가하는 무술 대회가 본편의 중심이다."
       }
     }
   },
@@ -278,11 +278,11 @@
         "ko": "Dragon Ball Multiverse (영어)"
       },
       "source.description": {
-        "zh-Hans": "《龙珠多元宇宙》把不同世界线的战士请上同一座擂台。同人团队让熟悉的人物走向新的命运，也绘制了彩色版。",
-        "zh-Hant": "《龍珠多元宇宙》把不同世界線的戰士請上同一座擂台。同人團隊讓熟悉的人物走向新的命運，也繪製了彩色版。",
-        "en": "Dragon Ball Multiverse brings fighters from divergent timelines into one tournament. Its fan creators give familiar characters new destinies and revisit the action in a color edition.",
-        "ja": "『ドラゴンボール・マルチバース』では、別々の世界線の戦士が同じ武舞台へ。ファン制作の漫画が、おなじみの人物の別の運命を描き、カラー版も展開します。",
-        "ko": "『드래곤볼 멀티버스』에서는 다른 세계선의 전사들이 한 대회에서 겨룹니다. 팬 제작진이 익숙한 인물에게 새로운 운명을 그리고 컬러판도 선보입니다."
+        "zh-Hans": "法国同人团队创作的《龙珠多元宇宙》英文版，以平行宇宙间的武道大会为主线。",
+        "zh-Hant": "法國同人團隊創作的《七龍珠多元宇宙》英文版，以平行宇宙間的武道大會為主線。",
+        "en": "The English edition of Dragon Ball Multiverse, a fan webcomic created by a French team. Its main story centers on a martial arts tournament between parallel universes.",
+        "ja": "フランスのファンチームによる二次創作ウェブ漫画『ドラゴンボール マルチバース』の英語版。並行宇宙の戦士が出場する武道大会を軸に描く。",
+        "ko": "프랑스 팬 창작팀이 만든 웹 만화 《드래곤볼 멀티버스》의 영어판이다. 평행우주의 전사들이 참가하는 무술 대회가 본편의 중심이다."
       },
       "filter.version": {
         "zh-Hans": "漫画版本",

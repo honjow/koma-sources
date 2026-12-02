@@ -1,15 +1,15 @@
 {
   "localizedDescriptions": {
-    "zh-Hans": "男孩穿过祖母阁楼的一幅画，跌进林木与奇兽交织的世界。细密的数字绘画向下无缝铺开，像卷轴一样带人走进异界。",
-    "zh-Hant": "男孩穿過祖母閣樓的一幅畫，跌進林木與奇獸交織的世界。細密的數位繪畫向下無縫鋪開，像卷軸一樣帶人走進異界。",
-    "en": "A boy steps through a painting in his grandmother's attic into a world of forests and strange creatures. Detailed digital art unrolls in one continuous scroll.",
-    "ja": "少年が祖母の屋根裏の絵を抜け、森と不思議な生き物の世界に迷い込む。精緻なデジタル絵が切れ目のない縦の巻物となって広がる。",
-    "ko": "소년이 할머니의 다락방에 걸린 그림을 통과해 숲과 기이한 생물의 세계에 들어선다. 세밀한 디지털 그림이 끊김 없는 세로 두루마리로 펼쳐진다."
+    "zh-Hans": "德国漫画家丹尼尔·利斯克创作的长篇奇幻漫画英文版，采用连续纵向画幅，讲述少年进入异世界的经历。",
+    "zh-Hant": "德國漫畫家丹尼爾·利斯克創作的長篇奇幻漫畫英文版，採用連續直式畫幅，講述少年進入異世界的經歷。",
+    "en": "The English edition of German cartoonist Daniel Lieske's fantasy graphic novel follows a boy in another world in a continuous vertical format.",
+    "ja": "ドイツの漫画家ダニエル・リースケによる長編ファンタジー漫画の英語版。異世界に入った少年の物語を連続した縦長の画面で描く。",
+    "ko": "독일 만화가 다니엘 리스케의 장편 판타지 만화 영어판으로, 이세계에 들어간 소년의 이야기를 연속된 세로 화면으로 그린다."
   },
   "id": "com.wormworldsaga.en.koma",
   "sourceId": "com.wormworldsaga.en.koma",
   "name": "The Wormworld Saga",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "language": "en",
   "homepage": "https://www.wormworldsaga.com",
   "author": "Koma source contributors",
@@ -46,11 +46,11 @@
         "ko": "The Wormworld Saga"
       },
       "description": {
-        "zh-Hans": "男孩穿过祖母阁楼的一幅画，跌进林木与奇兽交织的世界。细密的数字绘画向下无缝铺开，像卷轴一样带人走进异界。",
-        "zh-Hant": "男孩穿過祖母閣樓的一幅畫，跌進林木與奇獸交織的世界。細密的數位繪畫向下無縫鋪開，像卷軸一樣帶人走進異界。",
-        "en": "A boy steps through a painting in his grandmother's attic into a world of forests and strange creatures. Detailed digital art unrolls in one continuous scroll.",
-        "ja": "少年が祖母の屋根裏の絵を抜け、森と不思議な生き物の世界に迷い込む。精緻なデジタル絵が切れ目のない縦の巻物となって広がる。",
-        "ko": "소년이 할머니의 다락방에 걸린 그림을 통과해 숲과 기이한 생물의 세계에 들어선다. 세밀한 디지털 그림이 끊김 없는 세로 두루마리로 펼쳐진다."
+        "zh-Hans": "德国漫画家丹尼尔·利斯克创作的长篇奇幻漫画英文版，采用连续纵向画幅，讲述少年进入异世界的经历。",
+        "zh-Hant": "德國漫畫家丹尼爾·利斯克創作的長篇奇幻漫畫英文版，採用連續直式畫幅，講述少年進入異世界的經歷。",
+        "en": "The English edition of German cartoonist Daniel Lieske's fantasy graphic novel follows a boy in another world in a continuous vertical format.",
+        "ja": "ドイツの漫画家ダニエル・リースケによる長編ファンタジー漫画の英語版。異世界に入った少年の物語を連続した縦長の画面で描く。",
+        "ko": "독일 만화가 다니엘 리스케의 장편 판타지 만화 영어판으로, 이세계에 들어간 소년의 이야기를 연속된 세로 화면으로 그린다."
       }
     }
   },
@@ -248,11 +248,11 @@
         "ko": "최신순"
       },
       "source.description": {
-        "zh-Hans": "男孩穿过祖母阁楼的一幅画，跌进林木与奇兽交织的世界。细密的数字绘画向下无缝铺开，像卷轴一样带人走进异界。",
-        "zh-Hant": "男孩穿過祖母閣樓的一幅畫，跌進林木與奇獸交織的世界。細密的數位繪畫向下無縫鋪開，像卷軸一樣帶人走進異界。",
-        "en": "A boy steps through a painting in his grandmother's attic into a world of forests and strange creatures. Detailed digital art unrolls in one continuous scroll.",
-        "ja": "少年が祖母の屋根裏の絵を抜け、森と不思議な生き物の世界に迷い込む。精緻なデジタル絵が切れ目のない縦の巻物となって広がる。",
-        "ko": "소년이 할머니의 다락방에 걸린 그림을 통과해 숲과 기이한 생물의 세계에 들어선다. 세밀한 디지털 그림이 끊김 없는 세로 두루마리로 펼쳐진다."
+        "zh-Hans": "德国漫画家丹尼尔·利斯克创作的长篇奇幻漫画英文版，采用连续纵向画幅，讲述少年进入异世界的经历。",
+        "zh-Hant": "德國漫畫家丹尼爾·利斯克創作的長篇奇幻漫畫英文版，採用連續直式畫幅，講述少年進入異世界的經歷。",
+        "en": "The English edition of German cartoonist Daniel Lieske's fantasy graphic novel follows a boy in another world in a continuous vertical format.",
+        "ja": "ドイツの漫画家ダニエル・リースケによる長編ファンタジー漫画の英語版。異世界に入った少年の物語を連続した縦長の画面で描く。",
+        "ko": "독일 만화가 다니엘 리스케의 장편 판타지 만화 영어판으로, 이세계에 들어간 소년의 이야기를 연속된 세로 화면으로 그린다."
       },
       "status.unknown": {
         "zh-Hans": "未标明",

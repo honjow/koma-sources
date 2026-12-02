@@ -1,5 +1,5 @@
 {
-  "version": "0.1.1",
+  "version": "0.1.2",
   "icon": "icon.png",
   "homepage": "https://comic-action.com",
   "minAppVersion": "1.5.5",
@@ -175,11 +175,11 @@
         "ko": "webアクション"
       },
       "source.description": {
-        "zh-Hans": "双叶社官方网漫站，《漫画行动》的作品与网站原创同台，从《地下城里的人们》的迷宫幕后，到新人漫画家的读切。",
-        "zh-Hant": "雙葉社官方網漫站，《漫畫行動》的作品與網站原創同台，從《地下城裡的人們》的迷宮幕後，到新人漫畫家的短篇。",
-        "en": "Futabasha’s official web manga site pairs Manga Action titles with web originals, from Dungeon People’s look behind the scenes of a dungeon to one-shots by emerging creators.",
-        "ja": "双葉社の公式マンガサイト。「漫画アクション」作品とウェブ発のオリジナルが並び、『ダンジョンの中のひと』で迷宮の裏側をのぞいたり、新鋭作家の読切を楽しんだりできます。",
-        "ko": "후타바샤 공식 웹만화 사이트입니다. 《만화 액션》 작품과 웹 오리지널이 함께하며, 《던전 관리인》의 미궁 뒷이야기부터 신인 작가의 단편까지 만날 수 있습니다."
+        "zh-Hans": "日本双叶社的官方网络漫画平台，刊载《漫画行动》连载、网站原创漫画及独立短篇。",
+        "zh-Hant": "日本雙葉社的官方網路漫畫平台，刊載《漫畫行動》連載、網站原創漫畫及獨立短篇。",
+        "en": "Web Action is the official webcomics platform of Japanese publisher Futabasha. It publishes Manga Action serials, original web serials, and one-shots.",
+        "ja": "webアクションは双葉社の公式ウェブ漫画サイト。『漫画アクション』の連載作品のほか、ウェブ発のオリジナル連載や読み切りを掲載する。",
+        "ko": "웹 액션은 일본 후타바샤의 공식 웹만화 플랫폼으로, 《만화 액션》 연재작과 웹 오리지널 만화, 단편을 게재한다."
       },
       "source.author": {
         "zh-Hans": "Koma 书源贡献者",
@@ -198,11 +198,11 @@
     "ko": "webアクション"
   },
   "localizedDescriptions": {
-    "zh-Hans": "双叶社官方漫画站，刊载 webアクション 与《漫画アクション》的连载、短篇及限时免费活动。",
-    "zh-Hant": "雙葉社官方漫畫站，刊載 webアクション 與《漫畫アクション》的連載、短篇及限時免費活動。",
-    "en": "Futabasha’s official manga site features web Action and Manga Action series, one-shots and limited-time free campaigns.",
-    "ja": "双葉社の公式マンガサイト。webアクションと「漫画アクション」の連載、読切、期間限定の無料公開作品を掲載しています。",
-    "ko": "후타바샤 공식 만화 사이트로, web액션과 만화 액션의 연재작, 단편, 기간 한정 무료 공개작을 제공합니다."
+    "zh-Hans": "日本双叶社的官方网络漫画平台，刊载《漫画行动》连载、网站原创漫画及独立短篇。",
+    "zh-Hant": "日本雙葉社的官方網路漫畫平台，刊載《漫畫行動》連載、網站原創漫畫及獨立短篇。",
+    "en": "Web Action is the official webcomics platform of Japanese publisher Futabasha. It publishes Manga Action serials, original web serials, and one-shots.",
+    "ja": "webアクションは双葉社の公式ウェブ漫画サイト。『漫画アクション』の連載作品のほか、ウェブ発のオリジナル連載や読み切りを掲載する。",
+    "ko": "웹 액션은 일본 후타바샤의 공식 웹만화 플랫폼으로, 《만화 액션》 연재작과 웹 오리지널 만화, 단편을 게재한다."
   },
   "requestLimits": [
     {
@@ -213,5 +213,18 @@
         "comic-action.com"
       ]
     }
-  ]
+  ],
+  "presentation": {
+    "version": 1,
+    "defaultLocale": "ja",
+    "texts": {
+      "description": {
+        "zh-Hans": "日本双叶社的官方网络漫画平台，刊载《漫画行动》连载、网站原创漫画及独立短篇。",
+        "zh-Hant": "日本雙葉社的官方網路漫畫平台，刊載《漫畫行動》連載、網站原創漫畫及獨立短篇。",
+        "en": "Web Action is the official webcomics platform of Japanese publisher Futabasha. It publishes Manga Action serials, original web serials, and one-shots.",
+        "ja": "webアクションは双葉社の公式ウェブ漫画サイト。『漫画アクション』の連載作品のほか、ウェブ発のオリジナル連載や読み切りを掲載する。",
+        "ko": "웹 액션은 일본 후타바샤의 공식 웹만화 플랫폼으로, 《만화 액션》 연재작과 웹 오리지널 만화, 단편을 게재한다."
+      }
+    }
+  }
 }

@@ -61,33 +61,33 @@
     "defaultLocale": "zh-Hans",
     "messages": {
       "source.description": {
-        "zh-Hans": "从早年的国产连载到近年的日韩与欧美漫画，中文读者可以补看旧作，也能对照热门连载的最新话与下一话预告。",
-        "zh-Hant": "從早年的國產連載到近年的日韓與歐美漫畫，中文讀者可以補看舊作，也能對照熱門連載的最新話與下一話預告。",
-        "en": "From older Chinese serials to recent Japanese, Korean and Western comics, this Chinese-language site pairs a back catalog with the latest chapters and release previews for popular series.",
-        "ja": "かつての中国連載から近年の日韓・欧米漫画まで、中国語で読めます。旧作を振り返りながら、人気連載の最新話や次回の更新予告も確認できます。",
-        "ko": "오래된 중국 연재작부터 최근 일본·한국과 서구 만화까지 중국어로 만날 수 있습니다. 지난 작품을 다시 읽고 인기 연재작의 최신 회차와 다음 회차 예고를 확인할 수 있습니다."
+        "zh-Hans": "漫画柜是中文漫画网站，收录中国原创漫画及日本、韩国和欧美漫画的中文译本，涵盖连载与完结作品。",
+        "zh-Hant": "漫畫櫃是中文漫畫網站，收錄中國原創漫畫及日本、韓國和歐美漫畫的中文譯本，涵蓋連載與完結作品。",
+        "en": "Manhuagui catalogs ongoing and completed series, including original Chinese comics and Chinese translations of Japanese, Korean, European and American comics.",
+        "ja": "漫画櫃は、中国のオリジナル漫画と、日本・韓国・欧米の漫画の中国語訳を掲載するサイト。連載中の作品と完結作を収録する。",
+        "ko": "만화구이는 중국 창작 만화와 일본, 한국, 유럽, 미국 만화의 중국어 번역본을 수록하며, 연재작과 완결작을 함께 다룬다."
       }
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "从早年的国产连载到近年的日韩与欧美漫画，中文读者可以补看旧作，也能对照热门连载的最新话与下一话预告。",
-    "zh-Hant": "從早年的國產連載到近年的日韓與歐美漫畫，中文讀者可以補看舊作，也能對照熱門連載的最新話與下一話預告。",
-    "en": "From older Chinese serials to recent Japanese, Korean and Western comics, this Chinese-language site pairs a back catalog with the latest chapters and release previews for popular series.",
-    "ja": "かつての中国連載から近年の日韓・欧米漫画まで、中国語で読めます。旧作を振り返りながら、人気連載の最新話や次回の更新予告も確認できます。",
-    "ko": "오래된 중국 연재작부터 최근 일본·한국과 서구 만화까지 중국어로 만날 수 있습니다. 지난 작품을 다시 읽고 인기 연재작의 최신 회차와 다음 회차 예고를 확인할 수 있습니다."
+    "zh-Hans": "漫画柜是中文漫画网站，收录中国原创漫画及日本、韩国和欧美漫画的中文译本，涵盖连载与完结作品。",
+    "zh-Hant": "漫畫櫃是中文漫畫網站，收錄中國原創漫畫及日本、韓國和歐美漫畫的中文譯本，涵蓋連載與完結作品。",
+    "en": "Manhuagui catalogs ongoing and completed series, including original Chinese comics and Chinese translations of Japanese, Korean, European and American comics.",
+    "ja": "漫画櫃は、中国のオリジナル漫画と、日本・韓国・欧米の漫画の中国語訳を掲載するサイト。連載中の作品と完結作を収録する。",
+    "ko": "만화구이는 중국 창작 만화와 일본, 한국, 유럽, 미국 만화의 중국어 번역본을 수록하며, 연재작과 완결작을 함께 다룬다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hans",
     "texts": {
       "description": {
-        "zh-Hans": "从早年的国产连载到近年的日韩与欧美漫画，中文读者可以补看旧作，也能对照热门连载的最新话与下一话预告。",
-        "zh-Hant": "從早年的國產連載到近年的日韓與歐美漫畫，中文讀者可以補看舊作，也能對照熱門連載的最新話與下一話預告。",
-        "en": "From older Chinese serials to recent Japanese, Korean and Western comics, this Chinese-language site pairs a back catalog with the latest chapters and release previews for popular series.",
-        "ja": "かつての中国連載から近年の日韓・欧米漫画まで、中国語で読めます。旧作を振り返りながら、人気連載の最新話や次回の更新予告も確認できます。",
-        "ko": "오래된 중국 연재작부터 최근 일본·한국과 서구 만화까지 중국어로 만날 수 있습니다. 지난 작품을 다시 읽고 인기 연재작의 최신 회차와 다음 회차 예고를 확인할 수 있습니다."
+        "zh-Hans": "漫画柜是中文漫画网站，收录中国原创漫画及日本、韩国和欧美漫画的中文译本，涵盖连载与完结作品。",
+        "zh-Hant": "漫畫櫃是中文漫畫網站，收錄中國原創漫畫及日本、韓國和歐美漫畫的中文譯本，涵蓋連載與完結作品。",
+        "en": "Manhuagui catalogs ongoing and completed series, including original Chinese comics and Chinese translations of Japanese, Korean, European and American comics.",
+        "ja": "漫画櫃は、中国のオリジナル漫画と、日本・韓国・欧米の漫画の中国語訳を掲載するサイト。連載中の作品と完結作を収録する。",
+        "ko": "만화구이는 중국 창작 만화와 일본, 한국, 유럽, 미국 만화의 중국어 번역본을 수록하며, 연재작과 완결작을 함께 다룬다."
       }
     }
   },
-  "version": "0.1.18"
+  "version": "0.1.19"
 }

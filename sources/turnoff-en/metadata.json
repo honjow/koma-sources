@@ -1,15 +1,15 @@
 {
   "localizedDescriptions": {
-    "zh-Hans": "命令行管道会闹脾气，蓝屏也能抢戏。丹尼尔·斯托里用寥寥几格把系统故障和办公室开发日常变成极客才懂的吐槽。",
-    "zh-Hant": "命令列管線會鬧脾氣，藍畫面也能搶戲。丹尼爾·斯托利用寥寥幾格把系統故障和辦公室開發日常變成極客才懂的吐槽。",
-    "en": "Command-line pipes throw tantrums and blue screens steal the show. Daniel Stori makes geek jokes out of system failures and life as a developer.",
-    "ja": "コマンドのパイプはへそを曲げ、ブルースクリーンは主役を奪う。ダニエル・ストーリが障害や開発現場あるあるを数コマで描く。",
-    "ko": "명령줄 파이프가 성질을 내고 블루스크린이 주인공이 된다. 다니엘 스토리가 시스템 장애와 개발자의 일상을 몇 컷짜리 너드 유머로 풀어낸다."
+    "zh-Hans": "丹尼尔·斯托里创作的英文网络漫画，以程序开发、操作系统和信息技术从业者的工作日常为题材。",
+    "zh-Hant": "丹尼爾·斯托里創作的英文網路漫畫，以程式開發、作業系統和資訊科技從業者的工作日常為題材。",
+    "en": "turnoff.us is an English-language webcomic by Daniel Stori about software development, operating systems and working in IT.",
+    "ja": "turnoff.usはダニエル・ストーリによる英語のウェブ漫画。ソフトウェア開発やOS、IT業界の日常を題材とする。",
+    "ko": "turnoff.us는 대니얼 스토리가 창작한 영어 웹코믹으로, 소프트웨어 개발과 운영체제, IT 업계의 일상을 소재로 삼는다."
   },
   "id": "com.turnoff.en.koma",
   "sourceId": "com.turnoff.en.koma",
   "name": "turnoff.us",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "language": "en",
   "homepage": "https://turnoff.us",
   "author": "Koma source contributors",
@@ -52,11 +52,11 @@
         "ko": "turnoff.us"
       },
       "description": {
-        "zh-Hans": "命令行管道会闹脾气，蓝屏也能抢戏。丹尼尔·斯托里用寥寥几格把系统故障和办公室开发日常变成极客才懂的吐槽。",
-        "zh-Hant": "命令列管線會鬧脾氣，藍畫面也能搶戲。丹尼爾·斯托利用寥寥幾格把系統故障和辦公室開發日常變成極客才懂的吐槽。",
-        "en": "Command-line pipes throw tantrums and blue screens steal the show. Daniel Stori makes geek jokes out of system failures and life as a developer.",
-        "ja": "コマンドのパイプはへそを曲げ、ブルースクリーンは主役を奪う。ダニエル・ストーリが障害や開発現場あるあるを数コマで描く。",
-        "ko": "명령줄 파이프가 성질을 내고 블루스크린이 주인공이 된다. 다니엘 스토리가 시스템 장애와 개발자의 일상을 몇 컷짜리 너드 유머로 풀어낸다."
+        "zh-Hans": "丹尼尔·斯托里创作的英文网络漫画，以程序开发、操作系统和信息技术从业者的工作日常为题材。",
+        "zh-Hant": "丹尼爾·斯托里創作的英文網路漫畫，以程式開發、作業系統和資訊科技從業者的工作日常為題材。",
+        "en": "turnoff.us is an English-language webcomic by Daniel Stori about software development, operating systems and working in IT.",
+        "ja": "turnoff.usはダニエル・ストーリによる英語のウェブ漫画。ソフトウェア開発やOS、IT業界の日常を題材とする。",
+        "ko": "turnoff.us는 대니얼 스토리가 창작한 영어 웹코믹으로, 소프트웨어 개발과 운영체제, IT 업계의 일상을 소재로 삼는다."
       }
     }
   },
@@ -317,11 +317,11 @@
         "ko": "turnoff.us"
       },
       "source.description": {
-        "zh-Hans": "命令行管道会闹脾气，蓝屏也能抢戏。丹尼尔·斯托里用寥寥几格把系统故障和办公室开发日常变成极客才懂的吐槽。",
-        "zh-Hant": "命令列管線會鬧脾氣，藍畫面也能搶戲。丹尼爾·斯托利用寥寥幾格把系統故障和辦公室開發日常變成極客才懂的吐槽。",
-        "en": "Command-line pipes throw tantrums and blue screens steal the show. Daniel Stori makes geek jokes out of system failures and life as a developer.",
-        "ja": "コマンドのパイプはへそを曲げ、ブルースクリーンは主役を奪う。ダニエル・ストーリが障害や開発現場あるあるを数コマで描く。",
-        "ko": "명령줄 파이프가 성질을 내고 블루스크린이 주인공이 된다. 다니엘 스토리가 시스템 장애와 개발자의 일상을 몇 컷짜리 너드 유머로 풀어낸다."
+        "zh-Hans": "丹尼尔·斯托里创作的英文网络漫画，以程序开发、操作系统和信息技术从业者的工作日常为题材。",
+        "zh-Hant": "丹尼爾·斯托里創作的英文網路漫畫，以程式開發、作業系統和資訊科技從業者的工作日常為題材。",
+        "en": "turnoff.us is an English-language webcomic by Daniel Stori about software development, operating systems and working in IT.",
+        "ja": "turnoff.usはダニエル・ストーリによる英語のウェブ漫画。ソフトウェア開発やOS、IT業界の日常を題材とする。",
+        "ko": "turnoff.us는 대니얼 스토리가 창작한 영어 웹코믹으로, 소프트웨어 개발과 운영체제, IT 업계의 일상을 소재로 삼는다."
       }
     }
   },

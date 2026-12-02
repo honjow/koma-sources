@@ -22,7 +22,7 @@ const SITE: &str = "https://www.junmeitu.com/";
 const MAX_GALLERY_PARTS: usize = 1000;
 const LANGUAGE: &str = "zh-Hans";
 const METADATA: &[u8] = include_bytes!("../metadata.json");
-const SOURCE_INFO:koma_source_sdk::source::SourceInfo=info("com.junmeitu.koma","俊美图","从街头穿搭抓拍到古风男士写真，再到日系杂志人像、韩系写真和 Cosplay 套图，俊美图让你在影棚造型之外也能看到街头的光线和衣着细节。含成人内容。");
+const SOURCE_INFO:koma_source_sdk::source::SourceInfo=info("com.junmeitu.koma","俊美图","俊美图是中文摄影图集网站，收录街拍、古风人像、日韩杂志写真和角色扮装摄影，含成人内容。");
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {
     filters: false,
     image_request: true,

@@ -1,21 +1,21 @@
 {
   "localizedDescriptions": {
-    "zh-Hans": "塞浦路斯漫展主办方的历年相册，从地中海角色扮演锦标赛的舞台，到照相亭合影和社区聚会，留下展会内外的面孔。",
-    "zh-Hant": "塞浦路斯漫展主辦方的歷年相簿，從地中海角色扮演錦標賽的舞台，到照相亭合影和社群聚會，留下展會內外的面孔。",
-    "en": "Cyprus Comic Con’s photo archive spans years of conventions, from the Mediterranean Cosplay Championship stage to photobooth portraits and community gatherings.",
-    "ja": "キプロス・コミコン主催者が残した歴代の写真集。地中海コスプレ選手権のステージからフォトブースの記念写真、地域のファンの集まりまで写しています。",
-    "ko": "키프로스 코믹콘 주최 측의 사진 아카이브입니다. 지중해 코스프레 챔피언십 무대부터 포토부스 기념사진과 팬 모임까지 여러 해에 걸친 행사 안팎의 얼굴을 담았습니다."
+    "zh-Hans": "塞浦路斯漫展主办方设立的摄影档案，收录历届展会现场、地中海角色扮演锦标赛及社区活动照片。",
+    "zh-Hant": "賽普勒斯漫展主辦方設立的攝影檔案，收錄歷屆展會現場、地中海角色扮演錦標賽及社群活動照片。",
+    "en": "The Cyprus Comic Con organizers maintain a photo archive of past conventions, the Mediterranean Cosplay Championship and community events.",
+    "ja": "キプロス・コミコンの主催者が運営する写真アーカイブで、歴代の会場風景や地中海コスプレ選手権、地域の交流イベントを記録する。",
+    "ko": "키프로스 코믹콘 주최 측이 운영하는 사진 아카이브로, 역대 행사 현장과 지중해 코스프레 선수권 대회, 커뮤니티 행사를 기록한다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "en",
     "texts": {
       "description": {
-        "zh-Hans": "塞浦路斯漫展主办方的历年相册，从地中海角色扮演锦标赛的舞台，到照相亭合影和社区聚会，留下展会内外的面孔。",
-        "zh-Hant": "塞浦路斯漫展主辦方的歷年相簿，從地中海角色扮演錦標賽的舞台，到照相亭合影和社群聚會，留下展會內外的面孔。",
-        "en": "Cyprus Comic Con’s photo archive spans years of conventions, from the Mediterranean Cosplay Championship stage to photobooth portraits and community gatherings.",
-        "ja": "キプロス・コミコン主催者が残した歴代の写真集。地中海コスプレ選手権のステージからフォトブースの記念写真、地域のファンの集まりまで写しています。",
-        "ko": "키프로스 코믹콘 주최 측의 사진 아카이브입니다. 지중해 코스프레 챔피언십 무대부터 포토부스 기념사진과 팬 모임까지 여러 해에 걸친 행사 안팎의 얼굴을 담았습니다."
+        "zh-Hans": "塞浦路斯漫展主办方设立的摄影档案，收录历届展会现场、地中海角色扮演锦标赛及社区活动照片。",
+        "zh-Hant": "賽普勒斯漫展主辦方設立的攝影檔案，收錄歷屆展會現場、地中海角色扮演錦標賽及社群活動照片。",
+        "en": "The Cyprus Comic Con organizers maintain a photo archive of past conventions, the Mediterranean Cosplay Championship and community events.",
+        "ja": "キプロス・コミコンの主催者が運営する写真アーカイブで、歴代の会場風景や地中海コスプレ選手権、地域の交流イベントを記録する。",
+        "ko": "키프로스 코믹콘 주최 측이 운영하는 사진 아카이브로, 역대 행사 현장과 지중해 코스프레 선수권 대회, 커뮤니티 행사를 기록한다."
       }
     }
   },
@@ -23,7 +23,7 @@
   "name": "Cyprus Comic Con Photos",
   "language": "en",
   "homepage": "https://new.cypruscomiccon.org/gallery",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "author": "Koma source contributors",
   "contentRating": "suggestive",
   "nsfw": false,
@@ -182,11 +182,11 @@
         "ko": "키프로스 코믹콘 사진"
       },
       "source.description": {
-        "zh-Hans": "塞浦路斯漫展主办方的历年相册，从地中海角色扮演锦标赛的舞台，到照相亭合影和社区聚会，留下展会内外的面孔。",
-        "zh-Hant": "塞浦路斯漫展主辦方的歷年相簿，從地中海角色扮演錦標賽的舞台，到照相亭合影和社群聚會，留下展會內外的面孔。",
-        "en": "Cyprus Comic Con’s photo archive spans years of conventions, from the Mediterranean Cosplay Championship stage to photobooth portraits and community gatherings.",
-        "ja": "キプロス・コミコン主催者が残した歴代の写真集。地中海コスプレ選手権のステージからフォトブースの記念写真、地域のファンの集まりまで写しています。",
-        "ko": "키프로스 코믹콘 주최 측의 사진 아카이브입니다. 지중해 코스프레 챔피언십 무대부터 포토부스 기념사진과 팬 모임까지 여러 해에 걸친 행사 안팎의 얼굴을 담았습니다."
+        "zh-Hans": "塞浦路斯漫展主办方设立的摄影档案，收录历届展会现场、地中海角色扮演锦标赛及社区活动照片。",
+        "zh-Hant": "賽普勒斯漫展主辦方設立的攝影檔案，收錄歷屆展會現場、地中海角色扮演錦標賽及社群活動照片。",
+        "en": "The Cyprus Comic Con organizers maintain a photo archive of past conventions, the Mediterranean Cosplay Championship and community events.",
+        "ja": "キプロス・コミコンの主催者が運営する写真アーカイブで、歴代の会場風景や地中海コスプレ選手権、地域の交流イベントを記録する。",
+        "ko": "키프로스 코믹콘 주최 측이 운영하는 사진 아카이브로, 역대 행사 현장과 지중해 코스프레 선수권 대회, 커뮤니티 행사를 기록한다."
       },
       "source.author": {
         "zh-Hans": "Koma source contributors",

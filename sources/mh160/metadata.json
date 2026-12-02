@@ -34,32 +34,32 @@
     "defaultLocale": "zh-Hans",
     "messages": {
       "source.description": {
-        "zh-Hans": "漫画160 兼收国产网文改编长篇与日本少年漫画，想在热血修真和王道日漫之间换着追都很顺手。",
-        "zh-Hant": "漫畫160 兼收中國網文改編長篇與日本少年漫畫，想在熱血修真和王道日漫之間換著追都很順手。",
-        "en": "Manga160 brings long-running Chinese web novel adaptations and Japanese shonen manga together. It’s easy to switch between action-packed cultivation stories and classic shonen adventures.",
-        "ja": "漫画160では、中国のウェブ小説を原作とする長編と日本の少年漫画を読めます。熱い修仙ものと王道の少年漫画を気分に合わせて楽しめます。",
-        "ko": "만화160에는 중국 웹소설을 각색한 장편과 일본 소년 만화가 함께 있습니다. 열혈 수련물과 정통 소년 만화를 번갈아 읽기 좋습니다."
+        "zh-Hans": "漫画160是中文漫画网站，收录中国网络小说改编的长篇漫画及日本少年漫画的中文译本。",
+        "zh-Hant": "漫畫160是中文漫畫網站，收錄中國網路小說改編的長篇漫畫及日本少年漫畫的中文譯本。",
+        "en": "Manhua 160 is a Chinese-language comics site with long-form adaptations of Chinese web novels and Chinese translations of Japanese shōnen manga.",
+        "ja": "漫画160は、中国のウェブ小説を原作とする長編漫画と、日本の少年漫画の中国語訳を収録するサイト。",
+        "ko": "만화160은 중국 웹소설을 각색한 장편 만화와 일본 소년 만화의 중국어 번역본을 수록하는 사이트다."
       }
     }
   },
-  "version": "0.1.16",
+  "version": "0.1.17",
   "localizedDescriptions": {
-    "zh-Hans": "漫画160 兼收国产网文改编长篇与日本少年漫画，想在热血修真和王道日漫之间换着追都很顺手。",
-    "zh-Hant": "漫畫160 兼收中國網文改編長篇與日本少年漫畫，想在熱血修真和王道日漫之間換著追都很順手。",
-    "en": "Manga160 brings long-running Chinese web novel adaptations and Japanese shonen manga together. It’s easy to switch between action-packed cultivation stories and classic shonen adventures.",
-    "ja": "漫画160では、中国のウェブ小説を原作とする長編と日本の少年漫画を読めます。熱い修仙ものと王道の少年漫画を気分に合わせて楽しめます。",
-    "ko": "만화160에는 중국 웹소설을 각색한 장편과 일본 소년 만화가 함께 있습니다. 열혈 수련물과 정통 소년 만화를 번갈아 읽기 좋습니다."
+    "zh-Hans": "漫画160是中文漫画网站，收录中国网络小说改编的长篇漫画及日本少年漫画的中文译本。",
+    "zh-Hant": "漫畫160是中文漫畫網站，收錄中國網路小說改編的長篇漫畫及日本少年漫畫的中文譯本。",
+    "en": "Manhua 160 is a Chinese-language comics site with long-form adaptations of Chinese web novels and Chinese translations of Japanese shōnen manga.",
+    "ja": "漫画160は、中国のウェブ小説を原作とする長編漫画と、日本の少年漫画の中国語訳を収録するサイト。",
+    "ko": "만화160은 중국 웹소설을 각색한 장편 만화와 일본 소년 만화의 중국어 번역본을 수록하는 사이트다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hans",
     "texts": {
       "description": {
-        "zh-Hans": "漫画160 兼收国产网文改编长篇与日本少年漫画，想在热血修真和王道日漫之间换着追都很顺手。",
-        "zh-Hant": "漫畫160 兼收中國網文改編長篇與日本少年漫畫，想在熱血修真和王道日漫之間換著追都很順手。",
-        "en": "Manga160 brings long-running Chinese web novel adaptations and Japanese shonen manga together. It’s easy to switch between action-packed cultivation stories and classic shonen adventures.",
-        "ja": "漫画160では、中国のウェブ小説を原作とする長編と日本の少年漫画を読めます。熱い修仙ものと王道の少年漫画を気分に合わせて楽しめます。",
-        "ko": "만화160에는 중국 웹소설을 각색한 장편과 일본 소년 만화가 함께 있습니다. 열혈 수련물과 정통 소년 만화를 번갈아 읽기 좋습니다."
+        "zh-Hans": "漫画160是中文漫画网站，收录中国网络小说改编的长篇漫画及日本少年漫画的中文译本。",
+        "zh-Hant": "漫畫160是中文漫畫網站，收錄中國網路小說改編的長篇漫畫及日本少年漫畫的中文譯本。",
+        "en": "Manhua 160 is a Chinese-language comics site with long-form adaptations of Chinese web novels and Chinese translations of Japanese shōnen manga.",
+        "ja": "漫画160は、中国のウェブ小説を原作とする長編漫画と、日本の少年漫画の中国語訳を収録するサイト。",
+        "ko": "만화160은 중국 웹소설을 각색한 장편 만화와 일본 소년 만화의 중국어 번역본을 수록하는 사이트다."
       }
     }
   }

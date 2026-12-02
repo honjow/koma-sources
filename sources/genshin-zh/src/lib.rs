@@ -9,7 +9,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "《原神》官方漫画从风神与旧蒙德的传说讲起，接着写安柏与柯莱的相遇，以及愚人众在旅行者抵达前留下的阴影。",
+    description: "米哈游在《原神》官网发布的中文漫画，以游戏主线前的蒙德为背景，讲述安柏与柯莱的故事。",
     content_rating: "unknown",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

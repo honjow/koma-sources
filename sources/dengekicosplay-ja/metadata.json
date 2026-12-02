@@ -1,21 +1,21 @@
 {
   "localizedDescriptions": {
-    "zh-Hans": "电击的编辑镜头按展会场次记录日本角色扮演现场，从夏冬漫展的人群到模型展上的角色造型，能看到服装和武器道具。",
-    "zh-Hant": "電擊的編輯鏡頭按展會場次記錄日本角色扮演現場，從夏冬漫展的人群到模型展上的角色造型，能看到服裝和武器道具。",
-    "en": "Dengeki Hobby’s editorial photo reports document Japan’s cosplay scene event by event, from summer and winter Comiket crowds to costumes and replica weapons at figure shows.",
-    "ja": "電撃ホビーウェブの編集部がイベントごとに撮影したコスプレ写真レポート。夏冬のコミケから造形イベントまで、衣装や武器の小道具にも目が届きます。",
-    "ko": "전격 하비웹 편집부가 행사별로 기록한 일본 코스프레 사진 기사입니다. 여름과 겨울 코미케의 인파부터 피규어 행사장의 의상과 무기 소품까지 담았습니다."
+    "zh-Hans": "日本模型媒体《电击 Hobby Web》的角色扮演摄影栏目，刊载漫画市场与模型展等活动的摄影报道。",
+    "zh-Hant": "日本模型媒體《電擊 Hobby Web》的角色扮演攝影專欄，刊載漫畫市場與模型展等活動的攝影報導。",
+    "en": "The cosplay section of Japanese hobby news outlet Dengeki Hobby Web publishes photo reports from events such as Comic Market and figure conventions.",
+    "ja": "日本のホビー情報サイト「電撃ホビーウェブ」のコスプレコーナーで、コミックマーケットや模型イベントなどの写真レポートを掲載する。",
+    "ko": "일본 취미 전문 매체 덴게키 하비 웹의 코스프레 코너로, 코믹 마켓과 모형 전시회 등 행사의 사진 기사를 싣는다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "en",
     "texts": {
       "description": {
-        "zh-Hans": "电击的编辑镜头按展会场次记录日本角色扮演现场，从夏冬漫展的人群到模型展上的角色造型，能看到服装和武器道具。",
-        "zh-Hant": "電擊的編輯鏡頭按展會場次記錄日本角色扮演現場，從夏冬漫展的人群到模型展上的角色造型，能看到服裝和武器道具。",
-        "en": "Dengeki Hobby’s editorial photo reports document Japan’s cosplay scene event by event, from summer and winter Comiket crowds to costumes and replica weapons at figure shows.",
-        "ja": "電撃ホビーウェブの編集部がイベントごとに撮影したコスプレ写真レポート。夏冬のコミケから造形イベントまで、衣装や武器の小道具にも目が届きます。",
-        "ko": "전격 하비웹 편집부가 행사별로 기록한 일본 코스프레 사진 기사입니다. 여름과 겨울 코미케의 인파부터 피규어 행사장의 의상과 무기 소품까지 담았습니다."
+        "zh-Hans": "日本模型媒体《电击 Hobby Web》的角色扮演摄影栏目，刊载漫画市场与模型展等活动的摄影报道。",
+        "zh-Hant": "日本模型媒體《電擊 Hobby Web》的角色扮演攝影專欄，刊載漫畫市場與模型展等活動的攝影報導。",
+        "en": "The cosplay section of Japanese hobby news outlet Dengeki Hobby Web publishes photo reports from events such as Comic Market and figure conventions.",
+        "ja": "日本のホビー情報サイト「電撃ホビーウェブ」のコスプレコーナーで、コミックマーケットや模型イベントなどの写真レポートを掲載する。",
+        "ko": "일본 취미 전문 매체 덴게키 하비 웹의 코스프레 코너로, 코믹 마켓과 모형 전시회 등 행사의 사진 기사를 싣는다."
       }
     }
   },
@@ -24,7 +24,7 @@
   "homepage": "https://hobby.dengeki.com/cosplay/",
   "language": "ja",
   "author": "Koma source contributors",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "minAppVersion": "1.5.5",
   "icon": "icon.png",
   "nsfw": false,
@@ -192,11 +192,11 @@
         "ko": "덴게키 하비 코스프레"
       },
       "source.description": {
-        "zh-Hans": "电击的编辑镜头按展会场次记录日本角色扮演现场，从夏冬漫展的人群到模型展上的角色造型，能看到服装和武器道具。",
-        "zh-Hant": "電擊的編輯鏡頭按展會場次記錄日本角色扮演現場，從夏冬漫展的人群到模型展上的角色造型，能看到服裝和武器道具。",
-        "en": "Dengeki Hobby’s editorial photo reports document Japan’s cosplay scene event by event, from summer and winter Comiket crowds to costumes and replica weapons at figure shows.",
-        "ja": "電撃ホビーウェブの編集部がイベントごとに撮影したコスプレ写真レポート。夏冬のコミケから造形イベントまで、衣装や武器の小道具にも目が届きます。",
-        "ko": "전격 하비웹 편집부가 행사별로 기록한 일본 코스프레 사진 기사입니다. 여름과 겨울 코미케의 인파부터 피규어 행사장의 의상과 무기 소품까지 담았습니다."
+        "zh-Hans": "日本模型媒体《电击 Hobby Web》的角色扮演摄影栏目，刊载漫画市场与模型展等活动的摄影报道。",
+        "zh-Hant": "日本模型媒體《電擊 Hobby Web》的角色扮演攝影專欄，刊載漫畫市場與模型展等活動的攝影報導。",
+        "en": "The cosplay section of Japanese hobby news outlet Dengeki Hobby Web publishes photo reports from events such as Comic Market and figure conventions.",
+        "ja": "日本のホビー情報サイト「電撃ホビーウェブ」のコスプレコーナーで、コミックマーケットや模型イベントなどの写真レポートを掲載する。",
+        "ko": "일본 취미 전문 매체 덴게키 하비 웹의 코스프레 코너로, 코믹 마켓과 모형 전시회 등 행사의 사진 기사를 싣는다."
       },
       "listing.latest": {
         "zh-Hans": "最近更新",

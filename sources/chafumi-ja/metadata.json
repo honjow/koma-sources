@@ -4,7 +4,7 @@
   "homepage": "https://chafumi.com/",
   "language": "ja",
   "author": "Koma source contributors",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "minAppVersion": "1.5.5",
   "icon": "icon.png",
   "nsfw": false,
@@ -165,11 +165,11 @@
         "ko": "공개 접근이 허용되지 않은 콘텐츠입니다."
       },
       "source.description": {
-        "zh-Hans": "独立漫画家兼程序员茶文汤治的个人漫画官网，独家免费公开《椎の木物語》等全年龄原创温情奇幻长短篇。",
-        "zh-Hant": "獨立漫畫家兼程式設計師茶文湯治的個人漫畫官網，獨家免費公開《椎の木物語》等全年齡原創溫情奇幻長短篇。",
-        "en": "Personal manga studio of indie creator-programmer Touji Chafumi, offering free full-length and short original fantasy and slice-of-life manga including Shiinoki Monogatari.",
-        "ja": "漫画家・プログラマー茶文湯治の個人サイト。『椎の木物語』をはじめ、温かみのある全年齢向けオリジナル長編・短編漫画を無料で全話公開しています。",
-        "ko": "만화가 겸 프로그래머 차후미 도지의 개인 공식 사이트로, 〈시이노키 이야기〉 등 따뜻한 판타지·일상 오리지널 장·단편을 무료로 전편 공개합니다."
+        "zh-Hans": "日本独立漫画家茶文汤治的个人官网，刊载《椎の木物語》等全年龄日语原创奇幻漫画。",
+        "zh-Hant": "日本獨立漫畫家茶文湯治的個人官網，刊載《椎の木物語》等全年齡日語原創奇幻漫畫。",
+        "en": "The official site of independent Japanese cartoonist Chafumi Tōji publishes original Japanese-language fantasy comics for all ages, including Shii no Ki Monogatari.",
+        "ja": "日本のインディーズ漫画家・茶文湯治の公式サイト。『椎の木物語』など、全年齢向けのオリジナルファンタジー漫画を日本語で公開する。",
+        "ko": "일본 독립 만화가 차후미 도지의 공식 사이트로, 《椎の木物語》 등 전 연령 대상의 일본어 창작 판타지 만화를 게재한다."
       },
       "listing.works": {
         "zh-Hans": "漫画作品",
@@ -195,22 +195,22 @@
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "独立漫画家兼程序员茶文汤治的个人漫画官网，独家免费公开《椎の木物語》等全年龄原创温情奇幻长短篇。",
-    "zh-Hant": "獨立漫畫家兼程式設計師茶文湯治的個人漫畫官網，獨家免費公開《椎の木物語》等全年齡原創溫情奇幻長短篇。",
-    "en": "Personal manga studio of indie creator-programmer Touji Chafumi, offering free full-length and short original fantasy and slice-of-life manga including Shiinoki Monogatari.",
-    "ja": "漫画家・プログラマー茶文湯治の個人サイト。『椎の木物語』をはじめ、温かみのある全年齢向けオリジナル長編・短編漫画を無料で全話公開しています。",
-    "ko": "만화가 겸 프로그래머 차후미 도지의 개인 공식 사이트로, 〈시이노키 이야기〉 등 따뜻한 판타지·일상 오리지널 장·단편을 무료로 전편 공개합니다."
+    "zh-Hans": "日本独立漫画家茶文汤治的个人官网，刊载《椎の木物語》等全年龄日语原创奇幻漫画。",
+    "zh-Hant": "日本獨立漫畫家茶文湯治的個人官網，刊載《椎の木物語》等全年齡日語原創奇幻漫畫。",
+    "en": "The official site of independent Japanese cartoonist Chafumi Tōji publishes original Japanese-language fantasy comics for all ages, including Shii no Ki Monogatari.",
+    "ja": "日本のインディーズ漫画家・茶文湯治の公式サイト。『椎の木物語』など、全年齢向けのオリジナルファンタジー漫画を日本語で公開する。",
+    "ko": "일본 독립 만화가 차후미 도지의 공식 사이트로, 《椎の木物語》 등 전 연령 대상의 일본어 창작 판타지 만화를 게재한다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "en",
     "texts": {
       "description": {
-        "zh-Hans": "独立漫画家兼程序员茶文汤治的个人漫画官网，独家免费公开《椎の木物語》等全年龄原创温情奇幻长短篇。",
-        "zh-Hant": "獨立漫畫家兼程式設計師茶文湯治的個人漫畫官網，獨家免費公開《椎の木物語》等全年齡原創溫情奇幻長短篇。",
-        "en": "Personal manga studio of indie creator-programmer Touji Chafumi, offering free full-length and short original fantasy and slice-of-life manga including Shiinoki Monogatari.",
-        "ja": "漫画家・プログラマー茶文湯治の個人サイト。『椎の木物語』をはじめ、温かみのある全年齢向けオリジナル長編・短編漫画を無料で全話公開しています。",
-        "ko": "만화가 겸 프로그래머 차후미 도지의 개인 공식 사이트로, 〈시이노키 이야기〉 등 따뜻한 판타지·일상 오리지널 장·단편을 무료로 전편 공개합니다."
+        "zh-Hans": "日本独立漫画家茶文汤治的个人官网，刊载《椎の木物語》等全年龄日语原创奇幻漫画。",
+        "zh-Hant": "日本獨立漫畫家茶文湯治的個人官網，刊載《椎の木物語》等全年齡日語原創奇幻漫畫。",
+        "en": "The official site of independent Japanese cartoonist Chafumi Tōji publishes original Japanese-language fantasy comics for all ages, including Shii no Ki Monogatari.",
+        "ja": "日本のインディーズ漫画家・茶文湯治の公式サイト。『椎の木物語』など、全年齢向けのオリジナルファンタジー漫画を日本語で公開する。",
+        "ko": "일본 독립 만화가 차후미 도지의 공식 사이트로, 《椎の木物語》 등 전 연령 대상의 일본어 창작 판타지 만화를 게재한다."
       }
     }
   }

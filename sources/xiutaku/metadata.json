@@ -28,32 +28,32 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "想成套看秀人网的棚拍写真，可以从连续编号的期数一路看下去。这里也收录画语界、尤蜜荟等旗下品牌的成人向摄影。",
-        "zh-Hant": "想成套看秀人網的棚拍寫真，可以沿著連續編號一期一期看。這裡也收錄畫語界、尤蜜薈等旗下品牌的成人向攝影。",
-        "en": "Browse consecutive issues of XiuRen’s studio photo sets alongside adult-oriented photography from its sister brands, including XiaoYu and YouMi.",
-        "ja": "秀人網のスタジオ撮影写真集を、通し番号をたどって楽しめます。画語界や尤蜜薈など、系列ブランドの成人向け写真も収録しています。",
-        "ko": "슈런의 스튜디오 화보를 연속된 호수 순서로 감상할 수 있습니다. 샤오위와 유미 등 계열 브랜드의 성인 대상 사진도 만날 수 있습니다."
+        "zh-Hans": "秀人网成人向摄影图集目录，收录旗下画语界、尤蜜荟等品牌的编号写真及成套模特人像摄影。",
+        "zh-Hant": "秀人網成人向攝影圖集目錄，收錄旗下畫語界、尤蜜薈等品牌的編號寫真及成套模特兒人像攝影。",
+        "en": "Xiutaku catalogs numbered adult-oriented portrait sets from the Chinese XiuRen photography network and its labels, including HuaYuJie and YouMi.",
+        "ja": "Xiutakuは中国の秀人網系列の成人向け写真カタログ。畫語界や尤蜜薈などのブランドのポートレート写真集を号数ごとに収録する。",
+        "ko": "Xiutaku는 중국 슈런망 계열의 성인 사진 목록으로, 화위제와 유미 등 산하 브랜드의 모델 화보를 호수별로 수록한다."
       }
     }
   },
-  "version": "0.1.8",
+  "version": "0.1.9",
   "localizedDescriptions": {
-    "zh-Hans": "想成套看秀人网的棚拍写真，可以从连续编号的期数一路看下去。这里也收录画语界、尤蜜荟等旗下品牌的成人向摄影。",
-    "zh-Hant": "想成套看秀人網的棚拍寫真，可以沿著連續編號一期一期看。這裡也收錄畫語界、尤蜜薈等旗下品牌的成人向攝影。",
-    "en": "Browse consecutive issues of XiuRen’s studio photo sets alongside adult-oriented photography from its sister brands, including XiaoYu and YouMi.",
-    "ja": "秀人網のスタジオ撮影写真集を、通し番号をたどって楽しめます。画語界や尤蜜薈など、系列ブランドの成人向け写真も収録しています。",
-    "ko": "슈런의 스튜디오 화보를 연속된 호수 순서로 감상할 수 있습니다. 샤오위와 유미 등 계열 브랜드의 성인 대상 사진도 만날 수 있습니다."
+    "zh-Hans": "秀人网成人向摄影图集目录，收录旗下画语界、尤蜜荟等品牌的编号写真及成套模特人像摄影。",
+    "zh-Hant": "秀人網成人向攝影圖集目錄，收錄旗下畫語界、尤蜜薈等品牌的編號寫真及成套模特兒人像攝影。",
+    "en": "Xiutaku catalogs numbered adult-oriented portrait sets from the Chinese XiuRen photography network and its labels, including HuaYuJie and YouMi.",
+    "ja": "Xiutakuは中国の秀人網系列の成人向け写真カタログ。畫語界や尤蜜薈などのブランドのポートレート写真集を号数ごとに収録する。",
+    "ko": "Xiutaku는 중국 슈런망 계열의 성인 사진 목록으로, 화위제와 유미 등 산하 브랜드의 모델 화보를 호수별로 수록한다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hant",
     "texts": {
       "description": {
-        "zh-Hans": "想成套看秀人网的棚拍写真，可以从连续编号的期数一路看下去。这里也收录画语界、尤蜜荟等旗下品牌的成人向摄影。",
-        "zh-Hant": "想成套看秀人網的棚拍寫真，可以沿著連續編號一期一期看。這裡也收錄畫語界、尤蜜薈等旗下品牌的成人向攝影。",
-        "en": "Browse consecutive issues of XiuRen’s studio photo sets alongside adult-oriented photography from its sister brands, including XiaoYu and YouMi.",
-        "ja": "秀人網のスタジオ撮影写真集を、通し番号をたどって楽しめます。画語界や尤蜜薈など、系列ブランドの成人向け写真も収録しています。",
-        "ko": "슈런의 스튜디오 화보를 연속된 호수 순서로 감상할 수 있습니다. 샤오위와 유미 등 계열 브랜드의 성인 대상 사진도 만날 수 있습니다."
+        "zh-Hans": "秀人网成人向摄影图集目录，收录旗下画语界、尤蜜荟等品牌的编号写真及成套模特人像摄影。",
+        "zh-Hant": "秀人網成人向攝影圖集目錄，收錄旗下畫語界、尤蜜薈等品牌的編號寫真及成套模特兒人像攝影。",
+        "en": "Xiutaku catalogs numbered adult-oriented portrait sets from the Chinese XiuRen photography network and its labels, including HuaYuJie and YouMi.",
+        "ja": "Xiutakuは中国の秀人網系列の成人向け写真カタログ。畫語界や尤蜜薈などのブランドのポートレート写真集を号数ごとに収録する。",
+        "ko": "Xiutaku는 중국 슈런망 계열의 성인 사진 목록으로, 화위제와 유미 등 산하 브랜드의 모델 화보를 호수별로 수록한다."
       }
     }
   }

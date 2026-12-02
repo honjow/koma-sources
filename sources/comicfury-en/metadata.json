@@ -1,5 +1,24 @@
 {
-  "version": "0.1.1",
+  "localizedDescriptions": {
+    "zh-Hans": "独立网络漫画托管社区 Comic Fury 的英语分区，收录创作者在自建站点发布的英语网络漫画。",
+    "zh-Hant": "獨立網路漫畫代管社群 Comic Fury 的英語分區，收錄創作者在自建站點發表的英語網路漫畫。",
+    "en": "The English section of Comic Fury, an independent webcomic hosting community, lists comics published in English on sites run by their creators.",
+    "ja": "独立系ウェブ漫画のホスティングコミュニティComic Furyの英語部門。作者が個別のサイトで公開する英語のウェブ漫画を収録する。",
+    "ko": "독립 웹 만화 호스팅 커뮤니티 코믹 퓨리의 영어 분류로, 창작자가 각자의 사이트에 공개한 영어 웹 만화를 수록한다."
+  },
+  "presentation": {
+    "version": 1,
+    "texts": {
+      "description": {
+        "zh-Hans": "独立网络漫画托管社区 Comic Fury 的英语分区，收录创作者在自建站点发布的英语网络漫画。",
+        "zh-Hant": "獨立網路漫畫代管社群 Comic Fury 的英語分區，收錄創作者在自建站點發表的英語網路漫畫。",
+        "en": "The English section of Comic Fury, an independent webcomic hosting community, lists comics published in English on sites run by their creators.",
+        "ja": "独立系ウェブ漫画のホスティングコミュニティComic Furyの英語部門。作者が個別のサイトで公開する英語のウェブ漫画を収録する。",
+        "ko": "독립 웹 만화 호스팅 커뮤니티 코믹 퓨리의 영어 분류로, 창작자가 각자의 사이트에 공개한 영어 웹 만화를 수록한다."
+      }
+    }
+  },
+  "version": "0.1.2",
   "icon": "icon.png",
   "localizedNames": {
     "zh-Hans": "Comic Fury（英文）",
@@ -14,11 +33,11 @@
     "defaultLocale": "en",
     "messages": {
       "source.description": {
-        "zh-Hans": "Comic Fury 让英语独立漫画作者把连载放在自己设计的网站上。顺着连载读下去，还常能看到作者写给读者的创作后记。",
-        "zh-Hant": "Comic Fury 讓英語獨立漫畫作者把連載放在自己設計的網站上。跟著連載讀下去，還常能看到作者寫給讀者的創作後記。",
-        "en": "On Comic Fury, independent creators publish English-language webcomics on sites they design themselves. Follow a serial and you’ll often find the artist’s own notes alongside the pages.",
-        "ja": "英語圏のインディー作家が、自分でデザインしたサイトでウェブ漫画を連載。ページに添えられた作者のコメントから、制作の裏話に出会うこともあります。",
-        "ko": "영어권 독립 작가들이 직접 꾸민 사이트에서 웹만화를 연재합니다. 작품을 따라 읽다 보면 페이지마다 작가가 독자에게 남긴 이야기도 만날 수 있습니다."
+        "zh-Hans": "独立网络漫画托管社区 Comic Fury 的英语分区，收录创作者在自建站点发布的英语网络漫画。",
+        "zh-Hant": "獨立網路漫畫代管社群 Comic Fury 的英語分區，收錄創作者在自建站點發表的英語網路漫畫。",
+        "en": "The English section of Comic Fury, an independent webcomic hosting community, lists comics published in English on sites run by their creators.",
+        "ja": "独立系ウェブ漫画のホスティングコミュニティComic Furyの英語部門。作者が個別のサイトで公開する英語のウェブ漫画を収録する。",
+        "ko": "독립 웹 만화 호스팅 커뮤니티 코믹 퓨리의 영어 분류로, 창작자가 각자의 사이트에 공개한 영어 웹 만화를 수록한다."
       },
       "listing.popular": {
         "zh-Hans": "热门",

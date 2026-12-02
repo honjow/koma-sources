@@ -2,7 +2,7 @@
   "id": "com.phdcomics.en.koma",
   "sourceId": "com.phdcomics.en.koma",
   "name": "PHD Comics",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "language": "en",
   "homepage": "https://phdcomics.com",
   "author": "Koma source contributors",
@@ -39,11 +39,11 @@
         "ko": "PHD Comics"
       },
       "description": {
-        "zh-Hans": "导师会议、实验室咖啡和永远写不完的论文，被画成研究生一看就懂的吐槽短漫，连拖延都能成为科研生活的笑料。",
-        "zh-Hant": "指導教授開會、實驗室咖啡和永遠寫不完的論文，被畫成研究生一看就懂的吐槽短漫，連拖延都能成為科研生活的笑料。",
-        "en": "Advisor meetings, lab coffee and the thesis that never gets finished become strips graduate students recognize immediately. Even procrastination gets a punch line.",
-        "ja": "指導教員との面談、研究室のコーヒー、いつまでも終わらない論文。院生ならひと目で分かる研究生活の風刺で、先延ばしさえ笑いの種になります。",
-        "ko": "지도 교수 면담, 연구실 커피, 끝나지 않는 논문을 대학원생이라면 단번에 알아볼 만화로 그립니다. 미루는 습관마저 연구 생활의 웃음거리가 됩니다."
+        "zh-Hans": "PHD Comics 是豪尔赫·陈创作的英文讽刺漫画，以研究生生活、科研工作和学术机构为题材。",
+        "zh-Hant": "PHD Comics 是豪爾赫・陳創作的英文諷刺漫畫，以研究生生活、科研工作和學術機構為題材。",
+        "en": "PHD Comics is an English-language comic strip by Jorge Cham that satirizes graduate student life, research, and academic institutions.",
+        "ja": "PHD Comicsはホルヘ・チャンによる英語の風刺漫画で、大学院生活や研究活動、学術機関を題材とする。",
+        "ko": "PHD Comics는 호르헤 챔이 그린 영어 풍자 만화로, 대학원생의 생활과 연구 활동, 학술 기관을 소재로 한다."
       }
     }
   },
@@ -255,11 +255,11 @@
         "ko": "연재 상태 미표기"
       },
       "source.description": {
-        "zh-Hans": "导师会议、实验室咖啡和永远写不完的论文，被画成研究生一看就懂的吐槽短漫，连拖延都能成为科研生活的笑料。",
-        "zh-Hant": "指導教授開會、實驗室咖啡和永遠寫不完的論文，被畫成研究生一看就懂的吐槽短漫，連拖延都能成為科研生活的笑料。",
-        "en": "Advisor meetings, lab coffee and the thesis that never gets finished become strips graduate students recognize immediately. Even procrastination gets a punch line.",
-        "ja": "指導教員との面談、研究室のコーヒー、いつまでも終わらない論文。院生ならひと目で分かる研究生活の風刺で、先延ばしさえ笑いの種になります。",
-        "ko": "지도 교수 면담, 연구실 커피, 끝나지 않는 논문을 대학원생이라면 단번에 알아볼 만화로 그립니다. 미루는 습관마저 연구 생활의 웃음거리가 됩니다."
+        "zh-Hans": "PHD Comics 是豪尔赫·陈创作的英文讽刺漫画，以研究生生活、科研工作和学术机构为题材。",
+        "zh-Hant": "PHD Comics 是豪爾赫・陳創作的英文諷刺漫畫，以研究生生活、科研工作和學術機構為題材。",
+        "en": "PHD Comics is an English-language comic strip by Jorge Cham that satirizes graduate student life, research, and academic institutions.",
+        "ja": "PHD Comicsはホルヘ・チャンによる英語の風刺漫画で、大学院生活や研究活動、学術機関を題材とする。",
+        "ko": "PHD Comics는 호르헤 챔이 그린 영어 풍자 만화로, 대학원생의 생활과 연구 활동, 학술 기관을 소재로 한다."
       }
     }
   },
@@ -280,10 +280,10 @@
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "导师会议、实验室咖啡和永远写不完的论文，被画成研究生一看就懂的吐槽短漫，连拖延都能成为科研生活的笑料。",
-    "zh-Hant": "指導教授開會、實驗室咖啡和永遠寫不完的論文，被畫成研究生一看就懂的吐槽短漫，連拖延都能成為科研生活的笑料。",
-    "en": "Advisor meetings, lab coffee and the thesis that never gets finished become strips graduate students recognize immediately. Even procrastination gets a punch line.",
-    "ja": "指導教員との面談、研究室のコーヒー、いつまでも終わらない論文。院生ならひと目で分かる研究生活の風刺で、先延ばしさえ笑いの種になります。",
-    "ko": "지도 교수 면담, 연구실 커피, 끝나지 않는 논문을 대학원생이라면 단번에 알아볼 만화로 그립니다. 미루는 습관마저 연구 생활의 웃음거리가 됩니다."
+    "zh-Hans": "PHD Comics 是豪尔赫·陈创作的英文讽刺漫画，以研究生生活、科研工作和学术机构为题材。",
+    "zh-Hant": "PHD Comics 是豪爾赫・陳創作的英文諷刺漫畫，以研究生生活、科研工作和學術機構為題材。",
+    "en": "PHD Comics is an English-language comic strip by Jorge Cham that satirizes graduate student life, research, and academic institutions.",
+    "ja": "PHD Comicsはホルヘ・チャンによる英語の風刺漫画で、大学院生活や研究活動、学術機関を題材とする。",
+    "ko": "PHD Comics는 호르헤 챔이 그린 영어 풍자 만화로, 대학원생의 생활과 연구 활동, 학술 기관을 소재로 한다."
   }
 }

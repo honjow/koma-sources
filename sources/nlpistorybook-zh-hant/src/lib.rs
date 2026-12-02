@@ -9,7 +9,7 @@ const CLIENT: &str = concat!(
     env!("CARGO_PKG_VERSION")
 );
 const HAS_FILTERS: bool = true;
-const DESCRIPTION: &str = "臺灣國立公共資訊圖書館的圓夢繪本，既有臺灣學生自己寫畫的故事，也有斗六繪本館收藏的獲獎作品。圖文並茂的中文繪本，很適合親子共讀。";
+const DESCRIPTION: &str = "圓夢繪本是臺灣國立公共資訊圖書館的繪本資料庫，收錄學生創作、地方題材及評選獲獎作品。";
 const RATING: &str = "safe";
 const METADATA: &[u8] = include_bytes!("../metadata.json");
 const SOURCE_INFO: SourceInfo = SourceInfo {

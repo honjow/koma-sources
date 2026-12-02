@@ -4,7 +4,7 @@
   "homepage": "https://www.manga-audition.com/awards/",
   "language": "all",
   "author": "Koma source contributors",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "minAppVersion": "1.5.5",
   "icon": "icon.png",
   "nsfw": false,
@@ -210,11 +210,31 @@
         "ko": "SILENT MANGA AUDITION"
       },
       "source.description": {
-        "zh-Hans": "日本无对白漫画大赛的获奖作品来自世界各地，几页纸就用表情、动作和分镜讲完一个故事，跨过语言也能读懂。",
-        "zh-Hant": "日本無對白漫畫大賽的獲獎作品來自世界各地，幾頁紙就用表情、動作和分鏡講完一個故事，跨過語言也能讀懂。",
-        "en": "Award winners from Japan’s international Silent Manga Audition tell whole stories in a few pages through expressions, movement, and paneling that need no translation.",
-        "ja": "世界各地の作家が参加する日本の「サイレントマンガオーディション」の受賞作。表情と動き、コマ割りだけで、数ページに物語を描き切ります。",
-        "ko": "일본에서 열리는 국제 사일런트 만화 오디션의 수상작입니다. 표정과 움직임, 칸 연출만으로 몇 페이지 안에 번역이 필요 없는 이야기를 전합니다."
+        "zh-Hans": "日本无对白漫画大赛的官方获奖作品档案，收录历届各国及地区创作者的无对白短篇漫画。",
+        "zh-Hant": "日本無對白漫畫大賽的官方獲獎作品檔案，收錄歷屆各國及地區創作者的無對白短篇漫畫。",
+        "en": "The official Silent Manga Audition awards archive presents prizewinning dialogue-free short comics by creators from around the world.",
+        "ja": "日本の国際漫画コンテスト「サイレントマンガオーディション」の公式受賞作アーカイブ。各国・地域の作家による台詞のない短編漫画を収録する。",
+        "ko": "일본의 국제 만화 공모전 사일런트 만화 오디션의 공식 수상작 아카이브다. 세계 각지 창작자들의 대사 없는 단편 만화를 수록한다."
+      }
+    }
+  },
+  "localizedDescriptions": {
+    "zh-Hans": "日本无对白漫画大赛的官方获奖作品档案，收录历届各国及地区创作者的无对白短篇漫画。",
+    "zh-Hant": "日本無對白漫畫大賽的官方獲獎作品檔案，收錄歷屆各國及地區創作者的無對白短篇漫畫。",
+    "en": "The official Silent Manga Audition awards archive presents prizewinning dialogue-free short comics by creators from around the world.",
+    "ja": "日本の国際漫画コンテスト「サイレントマンガオーディション」の公式受賞作アーカイブ。各国・地域の作家による台詞のない短編漫画を収録する。",
+    "ko": "일본의 국제 만화 공모전 사일런트 만화 오디션의 공식 수상작 아카이브다. 세계 각지 창작자들의 대사 없는 단편 만화를 수록한다."
+  },
+  "presentation": {
+    "version": 1,
+    "defaultLocale": "en",
+    "texts": {
+      "description": {
+        "zh-Hans": "日本无对白漫画大赛的官方获奖作品档案，收录历届各国及地区创作者的无对白短篇漫画。",
+        "zh-Hant": "日本無對白漫畫大賽的官方獲獎作品檔案，收錄歷屆各國及地區創作者的無對白短篇漫畫。",
+        "en": "The official Silent Manga Audition awards archive presents prizewinning dialogue-free short comics by creators from around the world.",
+        "ja": "日本の国際漫画コンテスト「サイレントマンガオーディション」の公式受賞作アーカイブ。各国・地域の作家による台詞のない短編漫画を収録する。",
+        "ko": "일본의 국제 만화 공모전 사일런트 만화 오디션의 공식 수상작 아카이브다. 세계 각지 창작자들의 대사 없는 단편 만화를 수록한다."
       }
     }
   }

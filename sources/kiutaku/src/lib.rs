@@ -14,7 +14,7 @@ mod source_metadata {
 
     // Only this source's display copy overrides the shared metadata template.
     const SOURCE_INFO: SourceInfo = SourceInfo {
-        description: "聚焦把熱門遊戲和動漫角色搬進鏡頭的真人 Cosplay 寫真，同一角色常能看到不同扮演者的詮釋，也有成人向圖集。",
+        description: "Kiutaku 是角色扮演攝影網站，收錄以動畫和遊戲角色為主題的真人扮裝圖集，包含成人向作品。",
         ..super::SOURCE_INFO
     };
 

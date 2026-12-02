@@ -62,11 +62,11 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "拷贝漫画的繁中书库里，日系轻小说改编和国漫长篇都不少。作品若有连载、单行本和番外，可以顺着各自的篇目读。",
-        "zh-Hant": "拷貝漫畫的繁中書庫裡，日系輕小說改編和中國長篇漫畫都不少。作品若有連載、單行本和番外，可以順著各自的篇目讀。",
-        "en": "CopyManga’s Traditional Chinese library has Japanese light-novel adaptations and long-running Chinese comics. Where available, serialized chapters, collected volumes and extras each have their own sequence.",
-        "ja": "繁体字中国語の拷貝漫画では、日本のライトノベル原作や中国の長編漫画が充実。連載版、単行本、番外編がある作品は、それぞれの順番で読めます。",
-        "ko": "번체 중국어로 일본 라이트노벨 원작 만화와 중국 장편 만화를 읽을 수 있습니다. 연재분, 단행본, 외전이 있는 작품은 각각의 순서대로 볼 수 있습니다."
+        "zh-Hans": "以繁体中文为主的漫画网站，收录日本漫画译本和中国原创连载，部分作品另有单行本与番外篇。",
+        "zh-Hant": "以繁體中文為主的漫畫網站，收錄日本漫畫譯本和中國原創連載，部分作品另有單行本與番外篇。",
+        "en": "CopyManga is a predominantly Traditional Chinese comics site with Japanese manga in translation and original Chinese serials. Some titles also have collected volumes and side stories.",
+        "ja": "拷貝漫畫は繁体字中国語を中心とした漫画サイトで、日本漫画の翻訳版と中国のオリジナル連載を収録する。一部の作品には単行本版や番外編もある。",
+        "ko": "카피망가는 번체 중국어를 주로 사용하는 만화 사이트로, 일본 만화 번역본과 중국 오리지널 연재작을 수록한다. 일부 작품은 단행본과 외전도 포함한다."
       }
     }
   },
@@ -77,24 +77,24 @@
       "chapter"
     ]
   },
-  "version": "0.1.12",
+  "version": "0.1.13",
   "localizedDescriptions": {
-    "zh-Hans": "拷贝漫画的繁中书库里，日系轻小说改编和国漫长篇都不少。作品若有连载、单行本和番外，可以顺着各自的篇目读。",
-    "zh-Hant": "拷貝漫畫的繁中書庫裡，日系輕小說改編和中國長篇漫畫都不少。作品若有連載、單行本和番外，可以順著各自的篇目讀。",
-    "en": "CopyManga’s Traditional Chinese library has Japanese light-novel adaptations and long-running Chinese comics. Where available, serialized chapters, collected volumes and extras each have their own sequence.",
-    "ja": "繁体字中国語の拷貝漫画では、日本のライトノベル原作や中国の長編漫画が充実。連載版、単行本、番外編がある作品は、それぞれの順番で読めます。",
-    "ko": "번체 중국어로 일본 라이트노벨 원작 만화와 중국 장편 만화를 읽을 수 있습니다. 연재분, 단행본, 외전이 있는 작품은 각각의 순서대로 볼 수 있습니다."
+    "zh-Hans": "以繁体中文为主的漫画网站，收录日本漫画译本和中国原创连载，部分作品另有单行本与番外篇。",
+    "zh-Hant": "以繁體中文為主的漫畫網站，收錄日本漫畫譯本和中國原創連載，部分作品另有單行本與番外篇。",
+    "en": "CopyManga is a predominantly Traditional Chinese comics site with Japanese manga in translation and original Chinese serials. Some titles also have collected volumes and side stories.",
+    "ja": "拷貝漫畫は繁体字中国語を中心とした漫画サイトで、日本漫画の翻訳版と中国のオリジナル連載を収録する。一部の作品には単行本版や番外編もある。",
+    "ko": "카피망가는 번체 중국어를 주로 사용하는 만화 사이트로, 일본 만화 번역본과 중국 오리지널 연재작을 수록한다. 일부 작품은 단행본과 외전도 포함한다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hant",
     "texts": {
       "description": {
-        "zh-Hans": "拷贝漫画的繁中书库里，日系轻小说改编和国漫长篇都不少。作品若有连载、单行本和番外，可以顺着各自的篇目读。",
-        "zh-Hant": "拷貝漫畫的繁中書庫裡，日系輕小說改編和中國長篇漫畫都不少。作品若有連載、單行本和番外，可以順著各自的篇目讀。",
-        "en": "CopyManga’s Traditional Chinese library has Japanese light-novel adaptations and long-running Chinese comics. Where available, serialized chapters, collected volumes and extras each have their own sequence.",
-        "ja": "繁体字中国語の拷貝漫画では、日本のライトノベル原作や中国の長編漫画が充実。連載版、単行本、番外編がある作品は、それぞれの順番で読めます。",
-        "ko": "번체 중국어로 일본 라이트노벨 원작 만화와 중국 장편 만화를 읽을 수 있습니다. 연재분, 단행본, 외전이 있는 작품은 각각의 순서대로 볼 수 있습니다."
+        "zh-Hans": "以繁体中文为主的漫画网站，收录日本漫画译本和中国原创连载，部分作品另有单行本与番外篇。",
+        "zh-Hant": "以繁體中文為主的漫畫網站，收錄日本漫畫譯本和中國原創連載，部分作品另有單行本與番外篇。",
+        "en": "CopyManga is a predominantly Traditional Chinese comics site with Japanese manga in translation and original Chinese serials. Some titles also have collected volumes and side stories.",
+        "ja": "拷貝漫畫は繁体字中国語を中心とした漫画サイトで、日本漫画の翻訳版と中国のオリジナル連載を収録する。一部の作品には単行本版や番外編もある。",
+        "ko": "카피망가는 번체 중국어를 주로 사용하는 만화 사이트로, 일본 만화 번역본과 중국 오리지널 연재작을 수록한다. 일부 작품은 단행본과 외전도 포함한다."
       }
     }
   }

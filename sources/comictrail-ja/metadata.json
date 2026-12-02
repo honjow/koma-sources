@@ -181,11 +181,11 @@
         "ko": "코믹 트레일"
       },
       "source.description": {
-        "zh-Hans": "芳文社的漫画网刊擅长从日常里挖出不寻常的家庭故事，比如离世的妻子以小学生模样归来，一家人只好重新学着相处。",
-        "zh-Hant": "芳文社的漫畫網刊擅長從日常裡挖出不尋常的家庭故事，比如離世的妻子以小學生模樣歸來，一家人只好重新學著相處。",
-        "en": "Houbunsha’s Comic Trail finds unusual family stories in ordinary life. In one, a wife who died comes back as a grade-schooler and her family has to learn how to be together again.",
-        "ja": "芳文社のウェブ漫画誌。亡くなった妻が小学生の姿で帰り、家族がもう一度関係を築いていく物語など、ありふれた日常にひと味違う家族ドラマが潜みます。",
-        "ko": "호분샤의 웹 만화 잡지입니다. 세상을 떠난 아내가 초등학생 모습으로 돌아오고 가족이 다시 관계를 맺어 가는 이야기처럼 일상 속 뜻밖의 가족사를 그립니다."
+        "zh-Hans": "日本芳文社旗下的网络漫画杂志，刊载家庭与社会题材连载，包括《妻子变成小学生。》。",
+        "zh-Hant": "日本芳文社旗下的網路漫畫雜誌，刊載家庭與社會題材連載，包括《妻子變成小學生。》。",
+        "en": "Comic Trail is a Japanese web manga magazine from Houbunsha. Its serials about family and society include If My Wife Becomes an Elementary School Student.",
+        "ja": "コミックトレイルは芳文社のウェブ漫画誌で、『妻、小学生になる。』など、家族や社会を題材にした作品を掲載する。",
+        "ko": "코믹 트레일은 일본 호분샤의 웹 만화 잡지로, 《아내, 초등학생이 되다.》 등 가족과 사회를 소재로 한 연재작을 싣는다."
       }
     }
   },
@@ -200,24 +200,24 @@
     }
   ],
   "localizedDescriptions": {
-    "zh-Hans": "芳文社的漫画网刊擅长从日常里挖出不寻常的家庭故事，比如离世的妻子以小学生模样归来，一家人只好重新学着相处。",
-    "zh-Hant": "芳文社的漫畫網刊擅長從日常裡挖出不尋常的家庭故事，比如離世的妻子以小學生模樣歸來，一家人只好重新學著相處。",
-    "en": "Houbunsha’s Comic Trail finds unusual family stories in ordinary life. In one, a wife who died comes back as a grade-schooler and her family has to learn how to be together again.",
-    "ja": "芳文社のウェブ漫画誌。亡くなった妻が小学生の姿で帰り、家族がもう一度関係を築いていく物語など、ありふれた日常にひと味違う家族ドラマが潜みます。",
-    "ko": "호분샤의 웹 만화 잡지입니다. 세상을 떠난 아내가 초등학생 모습으로 돌아오고 가족이 다시 관계를 맺어 가는 이야기처럼 일상 속 뜻밖의 가족사를 그립니다."
+    "zh-Hans": "日本芳文社旗下的网络漫画杂志，刊载家庭与社会题材连载，包括《妻子变成小学生。》。",
+    "zh-Hant": "日本芳文社旗下的網路漫畫雜誌，刊載家庭與社會題材連載，包括《妻子變成小學生。》。",
+    "en": "Comic Trail is a Japanese web manga magazine from Houbunsha. Its serials about family and society include If My Wife Becomes an Elementary School Student.",
+    "ja": "コミックトレイルは芳文社のウェブ漫画誌で、『妻、小学生になる。』など、家族や社会を題材にした作品を掲載する。",
+    "ko": "코믹 트레일은 일본 호분샤의 웹 만화 잡지로, 《아내, 초등학생이 되다.》 등 가족과 사회를 소재로 한 연재작을 싣는다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "ja",
     "texts": {
       "description": {
-        "zh-Hans": "芳文社的漫画网刊擅长从日常里挖出不寻常的家庭故事，比如离世的妻子以小学生模样归来，一家人只好重新学着相处。",
-        "zh-Hant": "芳文社的漫畫網刊擅長從日常裡挖出不尋常的家庭故事，比如離世的妻子以小學生模樣歸來，一家人只好重新學著相處。",
-        "en": "Houbunsha’s Comic Trail finds unusual family stories in ordinary life. In one, a wife who died comes back as a grade-schooler and her family has to learn how to be together again.",
-        "ja": "芳文社のウェブ漫画誌。亡くなった妻が小学生の姿で帰り、家族がもう一度関係を築いていく物語など、ありふれた日常にひと味違う家族ドラマが潜みます。",
-        "ko": "호분샤의 웹 만화 잡지입니다. 세상을 떠난 아내가 초등학생 모습으로 돌아오고 가족이 다시 관계를 맺어 가는 이야기처럼 일상 속 뜻밖의 가족사를 그립니다."
+        "zh-Hans": "日本芳文社旗下的网络漫画杂志，刊载家庭与社会题材连载，包括《妻子变成小学生。》。",
+        "zh-Hant": "日本芳文社旗下的網路漫畫雜誌，刊載家庭與社會題材連載，包括《妻子變成小學生。》。",
+        "en": "Comic Trail is a Japanese web manga magazine from Houbunsha. Its serials about family and society include If My Wife Becomes an Elementary School Student.",
+        "ja": "コミックトレイルは芳文社のウェブ漫画誌で、『妻、小学生になる。』など、家族や社会を題材にした作品を掲載する。",
+        "ko": "코믹 트레일은 일본 호분샤의 웹 만화 잡지로, 《아내, 초등학생이 되다.》 등 가족과 사회를 소재로 한 연재작을 싣는다."
       }
     }
   },
-  "version": "0.1.1"
+  "version": "0.1.2"
 }

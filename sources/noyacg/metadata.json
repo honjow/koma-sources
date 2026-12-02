@@ -16,32 +16,32 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "繁中漫画与同人志社区，既有独立创作者的本子，也有围绕动漫游戏角色衍生的作品。记得作者名字就能接着找同一位的其他本。",
-        "zh-Hant": "繁中漫畫與同人誌社群，既有獨立創作者的本子，也有圍繞動漫遊戲角色衍生的作品。記得作者名字就能接著找同一位的其他本。",
-        "en": "A Traditional Chinese comics and doujinshi community with independent books and fan works based on anime and games. Follow a creator’s name to find more of their work.",
-        "ja": "繁体字中国語の漫画・同人誌コミュニティ。個人作家の本やアニメ・ゲームの二次創作があり、気になった作者の別の本も探せます。",
-        "ko": "번체 중국어 만화·동인지 커뮤니티입니다. 독립 창작자의 책과 애니메이션·게임 팬 작품이 있으며, 마음에 드는 작가의 다른 책도 찾아볼 수 있습니다."
+        "zh-Hans": "NOYACG 是繁体中文漫画与同人志社区，收录独立原创作品和以动漫、游戏为题材的二次创作。",
+        "zh-Hant": "NOYACG 是繁體中文漫畫與同人誌社群，收錄獨立原創作品和以動漫、遊戲為題材的二次創作。",
+        "en": "NOYACG is a Traditional Chinese comics and dōjinshi community that catalogs independent original works and fan comics based on anime, manga, and games.",
+        "ja": "NOYACGは繁体字中国語の漫画・同人誌コミュニティで、独立系の創作漫画と、アニメ・漫画・ゲームを題材とする二次創作を収録する。",
+        "ko": "NOYACG는 번체 중국어 만화 및 동인지 커뮤니티로, 독립 창작물과 애니메이션·만화·게임을 소재로 한 2차 창작물을 수록한다."
       }
     }
   },
-  "version": "0.1.16",
+  "version": "0.1.17",
   "localizedDescriptions": {
-    "zh-Hans": "繁中漫画与同人志社区，既有独立创作者的本子，也有围绕动漫游戏角色衍生的作品。记得作者名字就能接着找同一位的其他本。",
-    "zh-Hant": "繁中漫畫與同人誌社群，既有獨立創作者的本子，也有圍繞動漫遊戲角色衍生的作品。記得作者名字就能接著找同一位的其他本。",
-    "en": "A Traditional Chinese comics and doujinshi community with independent books and fan works based on anime and games. Follow a creator’s name to find more of their work.",
-    "ja": "繁体字中国語の漫画・同人誌コミュニティ。個人作家の本やアニメ・ゲームの二次創作があり、気になった作者の別の本も探せます。",
-    "ko": "번체 중국어 만화·동인지 커뮤니티입니다. 독립 창작자의 책과 애니메이션·게임 팬 작품이 있으며, 마음에 드는 작가의 다른 책도 찾아볼 수 있습니다."
+    "zh-Hans": "NOYACG 是繁体中文漫画与同人志社区，收录独立原创作品和以动漫、游戏为题材的二次创作。",
+    "zh-Hant": "NOYACG 是繁體中文漫畫與同人誌社群，收錄獨立原創作品和以動漫、遊戲為題材的二次創作。",
+    "en": "NOYACG is a Traditional Chinese comics and dōjinshi community that catalogs independent original works and fan comics based on anime, manga, and games.",
+    "ja": "NOYACGは繁体字中国語の漫画・同人誌コミュニティで、独立系の創作漫画と、アニメ・漫画・ゲームを題材とする二次創作を収録する。",
+    "ko": "NOYACG는 번체 중국어 만화 및 동인지 커뮤니티로, 독립 창작물과 애니메이션·만화·게임을 소재로 한 2차 창작물을 수록한다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hant",
     "texts": {
       "description": {
-        "zh-Hans": "繁中漫画与同人志社区，既有独立创作者的本子，也有围绕动漫游戏角色衍生的作品。记得作者名字就能接着找同一位的其他本。",
-        "zh-Hant": "繁中漫畫與同人誌社群，既有獨立創作者的本子，也有圍繞動漫遊戲角色衍生的作品。記得作者名字就能接著找同一位的其他本。",
-        "en": "A Traditional Chinese comics and doujinshi community with independent books and fan works based on anime and games. Follow a creator’s name to find more of their work.",
-        "ja": "繁体字中国語の漫画・同人誌コミュニティ。個人作家の本やアニメ・ゲームの二次創作があり、気になった作者の別の本も探せます。",
-        "ko": "번체 중국어 만화·동인지 커뮤니티입니다. 독립 창작자의 책과 애니메이션·게임 팬 작품이 있으며, 마음에 드는 작가의 다른 책도 찾아볼 수 있습니다."
+        "zh-Hans": "NOYACG 是繁体中文漫画与同人志社区，收录独立原创作品和以动漫、游戏为题材的二次创作。",
+        "zh-Hant": "NOYACG 是繁體中文漫畫與同人誌社群，收錄獨立原創作品和以動漫、遊戲為題材的二次創作。",
+        "en": "NOYACG is a Traditional Chinese comics and dōjinshi community that catalogs independent original works and fan comics based on anime, manga, and games.",
+        "ja": "NOYACGは繁体字中国語の漫画・同人誌コミュニティで、独立系の創作漫画と、アニメ・漫画・ゲームを題材とする二次創作を収録する。",
+        "ko": "NOYACG는 번체 중국어 만화 및 동인지 커뮤니티로, 독립 창작물과 애니메이션·만화·게임을 소재로 한 2차 창작물을 수록한다."
       }
     }
   }

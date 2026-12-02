@@ -34,11 +34,11 @@
     "defaultLocale": "en",
     "messages": {
       "source.description": {
-        "zh-Hans": "用德语读独立作者画的反套路恋爱和日常怪谈，从被附身后意外动心的大小姐，到假装凡人和朋友相处的死神。",
-        "zh-Hant": "用德語讀獨立作者畫的反套路戀愛和日常怪談，從被附身後意外動心的大小姐，到假裝凡人和朋友相處的死神。",
-        "en": "Read offbeat romance and supernatural slice-of-life comics in German, from a lady whose love life changes after a possession to a Grim Reaper posing as a mortal to see a friend.",
-        "ja": "ドイツ語で読む一風変わった恋愛と怪異の日常。異世界の女性に乗り移られて思わぬ恋をする令嬢や、友人の前で人間のふりをする死神が登場します。",
-        "ko": "독일어로 읽는 색다른 로맨스와 일상 속 괴담입니다. 빙의로 뜻밖의 사랑을 만난 영애부터 친구와 지내려고 인간인 척하는 사신까지 등장합니다."
+        "zh-Hans": "独立漫画自出版平台 NamiComi 的德语书目，收录创作者发布的作品，部分作品另有其他语种版本。",
+        "zh-Hant": "獨立漫畫自出版平台 NamiComi 的德語書目，收錄創作者發表的作品，部分作品另有其他語言版本。",
+        "en": "The German catalog of NamiComi, a platform for self-published comics. It lists works published by their creators, some of which also have editions in other languages.",
+        "ja": "漫画の自主出版プラットフォームNamiComiのドイツ語作品一覧。作者が公開した漫画を収録し、一部の作品には他言語版もある。",
+        "ko": "만화 자가 출판 플랫폼 NamiComi의 독일어 작품 목록이다. 창작자가 직접 공개한 만화를 수록하며, 일부 작품은 다른 언어로도 발행된다."
       },
       "listing.popular": {
         "zh-Hans": "热门漫画",
@@ -497,11 +497,11 @@
         "ko": "NamiComi"
       },
       "description": {
-        "zh-Hans": "用德语读独立作者画的反套路恋爱和日常怪谈，从被附身后意外动心的大小姐，到假装凡人和朋友相处的死神。",
-        "zh-Hant": "用德語讀獨立作者畫的反套路戀愛和日常怪談，從被附身後意外動心的大小姐，到假裝凡人和朋友相處的死神。",
-        "en": "Read offbeat romance and supernatural slice-of-life comics in German, from a lady whose love life changes after a possession to a Grim Reaper posing as a mortal to see a friend.",
-        "ja": "ドイツ語で読む一風変わった恋愛と怪異の日常。異世界の女性に乗り移られて思わぬ恋をする令嬢や、友人の前で人間のふりをする死神が登場します。",
-        "ko": "독일어로 읽는 색다른 로맨스와 일상 속 괴담입니다. 빙의로 뜻밖의 사랑을 만난 영애부터 친구와 지내려고 인간인 척하는 사신까지 등장합니다."
+        "zh-Hans": "独立漫画自出版平台 NamiComi 的德语书目，收录创作者发布的作品，部分作品另有其他语种版本。",
+        "zh-Hant": "獨立漫畫自出版平台 NamiComi 的德語書目，收錄創作者發表的作品，部分作品另有其他語言版本。",
+        "en": "The German catalog of NamiComi, a platform for self-published comics. It lists works published by their creators, some of which also have editions in other languages.",
+        "ja": "漫画の自主出版プラットフォームNamiComiのドイツ語作品一覧。作者が公開した漫画を収録し、一部の作品には他言語版もある。",
+        "ko": "만화 자가 출판 플랫폼 NamiComi의 독일어 작품 목록이다. 창작자가 직접 공개한 만화를 수록하며, 일부 작품은 다른 언어로도 발행된다."
       },
       "author": {
         "zh-Hans": "Koma 书源贡献者",
@@ -512,5 +512,12 @@
       }
     }
   },
-  "version": "0.1.1"
+  "version": "0.1.2",
+  "localizedDescriptions": {
+    "zh-Hans": "独立漫画自出版平台 NamiComi 的德语书目，收录创作者发布的作品，部分作品另有其他语种版本。",
+    "zh-Hant": "獨立漫畫自出版平台 NamiComi 的德語書目，收錄創作者發表的作品，部分作品另有其他語言版本。",
+    "en": "The German catalog of NamiComi, a platform for self-published comics. It lists works published by their creators, some of which also have editions in other languages.",
+    "ja": "漫画の自主出版プラットフォームNamiComiのドイツ語作品一覧。作者が公開した漫画を収録し、一部の作品には他言語版もある。",
+    "ko": "만화 자가 출판 플랫폼 NamiComi의 독일어 작품 목록이다. 창작자가 직접 공개한 만화를 수록하며, 일부 작품은 다른 언어로도 발행된다."
+  }
 }

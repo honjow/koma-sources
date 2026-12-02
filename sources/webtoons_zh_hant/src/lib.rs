@@ -15,7 +15,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh-Hant",
     author: "Koma source contributors",
-    description: "繁體中文條漫平台，能讀到《看臉時代》《全知讀者視角》等韓漫譯作，也有台灣原創和 CANVAS 創作者投稿。",
+    description: "WEBTOON 的繁體中文網路漫畫分區，刊載平台簽約連載和翻譯作品，並收錄 CANVAS 的創作者投稿。",
     content_rating: "safe",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

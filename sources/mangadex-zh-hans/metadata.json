@@ -1,23 +1,23 @@
 {
-  "version": "0.1.20",
+  "version": "0.1.21",
   "supportsFilters": false,
   "localizedDescriptions": {
-    "zh-Hans": "在 MangaDex 找简体中文汉化。从日漫到独立短篇，可以用熟悉的译名找作品；遇到同一话有多个译本，也能按汉化组选择。",
-    "zh-Hant": "在 MangaDex 找簡體中文漢化。從日漫到獨立短篇，可以用熟悉的譯名找作品。遇到同一話有多個譯本，也能按漢化組選擇。",
-    "en": "Find Simplified Chinese fan translations on MangaDex, from Japanese manga to independent shorts. Search by a familiar translated title and choose a group when a chapter has multiple versions.",
-    "ja": "MangaDexの簡体字中国語版。日本の漫画から自主制作の短編まで、見慣れた翻訳タイトルで探せます。同じ話に複数の版があれば翻訳グループを選べます。",
-    "ko": "MangaDex에서 일본 만화부터 독립 단편까지 간체 중국어 번역판을 찾아보세요. 익숙한 번역 제목으로 검색하고, 같은 회차의 판본이 여럿이면 번역 팀을 고를 수 있습니다."
+    "zh-Hans": "多语言漫画平台 MangaDex 的简体中文分区，收录社区上传的简体中文译本，并标注各章节的译组。",
+    "zh-Hant": "多語言漫畫平台 MangaDex 的簡體中文分區，收錄社群上傳的簡體中文譯本，並標註各章節的譯組。",
+    "en": "The Simplified Chinese section of MangaDex lists community-uploaded translations and credits their translation groups by chapter.",
+    "ja": "多言語漫画プラットフォーム MangaDex の簡体字中国語部門。コミュニティが投稿した翻訳版を掲載し、各話に翻訳グループを記載する。",
+    "ko": "다국어 만화 플랫폼 MangaDex의 중국어 간체 섹션으로, 커뮤니티가 올린 간체 번역본을 수록하고 회차별 번역팀을 표기한다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hans",
     "texts": {
       "description": {
-        "zh-Hans": "在 MangaDex 找简体中文汉化。从日漫到独立短篇，可以用熟悉的译名找作品；遇到同一话有多个译本，也能按汉化组选择。",
-        "zh-Hant": "在 MangaDex 找簡體中文漢化。從日漫到獨立短篇，可以用熟悉的譯名找作品。遇到同一話有多個譯本，也能按漢化組選擇。",
-        "en": "Find Simplified Chinese fan translations on MangaDex, from Japanese manga to independent shorts. Search by a familiar translated title and choose a group when a chapter has multiple versions.",
-        "ja": "MangaDexの簡体字中国語版。日本の漫画から自主制作の短編まで、見慣れた翻訳タイトルで探せます。同じ話に複数の版があれば翻訳グループを選べます。",
-        "ko": "MangaDex에서 일본 만화부터 독립 단편까지 간체 중국어 번역판을 찾아보세요. 익숙한 번역 제목으로 검색하고, 같은 회차의 판본이 여럿이면 번역 팀을 고를 수 있습니다."
+        "zh-Hans": "多语言漫画平台 MangaDex 的简体中文分区，收录社区上传的简体中文译本，并标注各章节的译组。",
+        "zh-Hant": "多語言漫畫平台 MangaDex 的簡體中文分區，收錄社群上傳的簡體中文譯本，並標註各章節的譯組。",
+        "en": "The Simplified Chinese section of MangaDex lists community-uploaded translations and credits their translation groups by chapter.",
+        "ja": "多言語漫画プラットフォーム MangaDex の簡体字中国語部門。コミュニティが投稿した翻訳版を掲載し、各話に翻訳グループを記載する。",
+        "ko": "다국어 만화 플랫폼 MangaDex의 중국어 간체 섹션으로, 커뮤니티가 올린 간체 번역본을 수록하고 회차별 번역팀을 표기한다."
       }
     }
   },
@@ -49,11 +49,11 @@
     "defaultLocale": "zh-Hans",
     "messages": {
       "source.description": {
-        "zh-Hans": "在 MangaDex 找简体中文汉化。从日漫到独立短篇，可以用熟悉的译名找作品；遇到同一话有多个译本，也能按汉化组选择。",
-        "zh-Hant": "在 MangaDex 找簡體中文漢化。從日漫到獨立短篇，可以用熟悉的譯名找作品。遇到同一話有多個譯本，也能按漢化組選擇。",
-        "en": "Find Simplified Chinese fan translations on MangaDex, from Japanese manga to independent shorts. Search by a familiar translated title and choose a group when a chapter has multiple versions.",
-        "ja": "MangaDexの簡体字中国語版。日本の漫画から自主制作の短編まで、見慣れた翻訳タイトルで探せます。同じ話に複数の版があれば翻訳グループを選べます。",
-        "ko": "MangaDex에서 일본 만화부터 독립 단편까지 간체 중국어 번역판을 찾아보세요. 익숙한 번역 제목으로 검색하고, 같은 회차의 판본이 여럿이면 번역 팀을 고를 수 있습니다."
+        "zh-Hans": "多语言漫画平台 MangaDex 的简体中文分区，收录社区上传的简体中文译本，并标注各章节的译组。",
+        "zh-Hant": "多語言漫畫平台 MangaDex 的簡體中文分區，收錄社群上傳的簡體中文譯本，並標註各章節的譯組。",
+        "en": "The Simplified Chinese section of MangaDex lists community-uploaded translations and credits their translation groups by chapter.",
+        "ja": "多言語漫画プラットフォーム MangaDex の簡体字中国語部門。コミュニティが投稿した翻訳版を掲載し、各話に翻訳グループを記載する。",
+        "ko": "다국어 만화 플랫폼 MangaDex의 중국어 간체 섹션으로, 커뮤니티가 올린 간체 번역본을 수록하고 회차별 번역팀을 표기한다."
       }
     }
   }

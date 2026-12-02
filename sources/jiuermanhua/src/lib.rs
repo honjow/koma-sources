@@ -63,7 +63,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "九二漫畫保留不少日漫的高清單行本，同一部作品也可能有連載分話和番外。想補舊作時，可以按卷慢慢讀完整篇故事。",
+    description: "九二漫畫是中文漫畫網站，主要收錄日本漫畫譯本，書目涵蓋單行本、連載分話和番外篇。",
     content_rating: "nsfw",
 };
 

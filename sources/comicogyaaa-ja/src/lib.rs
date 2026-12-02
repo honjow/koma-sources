@@ -62,7 +62,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     language: "ja",
     version: env!("CARGO_PKG_VERSION"),
     api_version: "0.2",
-    description: "ホーム社の漫画サイト。邦画に夢中な女子高生のクセのある映画紹介から、少女たちの友情や犯罪を描く物語まで、日常から少しはみ出した連載が並びます。",
+    description: "COMIC OGYAAA!!は集英社グループのホーム社が運営するウェブ漫画サイトで、オリジナル連載や読み切りを掲載する。",
     author: "Koma source contributors",
     content_rating: "safe",
 };

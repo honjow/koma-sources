@@ -48,7 +48,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "讀漫屋主打人氣網路小說改編的長篇中國漫畫，修練升級、搞笑吐槽和熱血打鬥，一話接一話看得過癮。",
+    description: "讀漫屋是中文漫畫網站，收錄連載及完結的中國漫畫，包括網路小說改編的玄幻與修仙長篇。",
     content_rating: "safe",
 };
 

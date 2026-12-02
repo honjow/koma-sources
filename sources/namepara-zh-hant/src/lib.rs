@@ -6,11 +6,11 @@ use koma_source_sdk::{build_get_request, decode_json_body_into, host};
 const SOURCE_INFO: SourceInfo = SourceInfo {
     id: "com.beeworks.namepara.zh-hant.koma",
     name: "菇菇官方四格漫畫",
-    version: "0.1.7",
+    version: "0.1.8",
     api_version: "0.2",
     language: "zh-Hant",
     author: "Koma",
-    description: "菇菇在遊戲裡等你來採，在官方繁中四格裡也有自己的日常。看菇菇們一本正經地鬧出小烏龍，幾格就能讀完一則。",
+    description: "菇菇方吉官方繁體中文漫畫專欄收錄以《菇菇栽培研究室》遊戲角色為主角的四格漫畫。",
     content_rating: "unknown",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

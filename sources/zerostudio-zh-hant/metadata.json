@@ -4,23 +4,23 @@
     "defaultLocale": "zh-Hant",
     "texts": {
       "description": {
-        "zh-Hans": "香港独立漫画创作把三国人物和聊斋奇谈重新画进繁体漫画，也在星座神话里另起天地，让古典故事与原创奇幻互相映照。",
-        "zh-Hant": "香港獨立漫畫創作把三國人物和聊齋奇談重新畫進繁體漫畫，也在星座神話裡另起天地，讓古典故事與原創奇幻互相映照。",
-        "en": "An independent Hong Kong studio retells Three Kingdoms and Liaozhai tales in Traditional Chinese comics, alongside an original fantasy about the zodiac.",
-        "ja": "香港の独立制作スタジオが三国志や聊斎志異を繁体字の漫画に描き直し、星座神話を題材にしたオリジナルの幻想世界も描く。",
-        "ko": "홍콩의 독립 만화 스튜디오가 삼국지와 요재지이 이야기를 번체 만화로 다시 그리고, 별자리 신화를 소재로 독자적인 판타지 세계도 펼친다."
+        "zh-Hans": "香港独立漫画工作室的繁体中文作品目录，刊载三国与聊斋题材改编漫画及原创奇幻连载。",
+        "zh-Hant": "香港獨立漫畫工作室的繁體中文作品目錄，刊載三國與聊齋題材改編漫畫及原創奇幻連載。",
+        "en": "Hong Kong's independent 0% Studio publishes Traditional Chinese fantasy comics and adaptations of Three Kingdoms and Liaozhai stories.",
+        "ja": "香港の独立系漫画制作スタジオ0% Studioの作品サイト。三国志や聊斎志異を題材にした翻案漫画とオリジナルのファンタジー連載を繁体字中国語で掲載する。",
+        "ko": "홍콩 독립 만화 스튜디오 0% Studio의 번체 중국어 작품 목록으로, 삼국지와 요재지이 소재의 각색 만화와 창작 판타지 연재작을 싣는다."
       }
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "香港独立漫画创作把三国人物和聊斋奇谈重新画进繁体漫画，也在星座神话里另起天地，让古典故事与原创奇幻互相映照。",
-    "zh-Hant": "香港獨立漫畫創作把三國人物和聊齋奇談重新畫進繁體漫畫，也在星座神話裡另起天地，讓古典故事與原創奇幻互相映照。",
-    "en": "An independent Hong Kong studio retells Three Kingdoms and Liaozhai tales in Traditional Chinese comics, alongside an original fantasy about the zodiac.",
-    "ja": "香港の独立制作スタジオが三国志や聊斎志異を繁体字の漫画に描き直し、星座神話を題材にしたオリジナルの幻想世界も描く。",
-    "ko": "홍콩의 독립 만화 스튜디오가 삼국지와 요재지이 이야기를 번체 만화로 다시 그리고, 별자리 신화를 소재로 독자적인 판타지 세계도 펼친다."
+    "zh-Hans": "香港独立漫画工作室的繁体中文作品目录，刊载三国与聊斋题材改编漫画及原创奇幻连载。",
+    "zh-Hant": "香港獨立漫畫工作室的繁體中文作品目錄，刊載三國與聊齋題材改編漫畫及原創奇幻連載。",
+    "en": "Hong Kong's independent 0% Studio publishes Traditional Chinese fantasy comics and adaptations of Three Kingdoms and Liaozhai stories.",
+    "ja": "香港の独立系漫画制作スタジオ0% Studioの作品サイト。三国志や聊斎志異を題材にした翻案漫画とオリジナルのファンタジー連載を繁体字中国語で掲載する。",
+    "ko": "홍콩 독립 만화 스튜디오 0% Studio의 번체 중국어 작품 목록으로, 삼국지와 요재지이 소재의 각색 만화와 창작 판타지 연재작을 싣는다."
   },
   "id": "com.zerostudio.zh.hant.koma",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "author": "Koma source contributors",
   "name": "0% Studio 漫畫書架",
   "language": "zh-Hant",
@@ -224,11 +224,11 @@
         "ko": "0% Studio 만화 서가"
       },
       "source.description": {
-        "zh-Hans": "香港独立漫画创作把三国人物和聊斋奇谈重新画进繁体漫画，也在星座神话里另起天地，让古典故事与原创奇幻互相映照。",
-        "zh-Hant": "香港獨立漫畫創作把三國人物和聊齋奇談重新畫進繁體漫畫，也在星座神話裡另起天地，讓古典故事與原創奇幻互相映照。",
-        "en": "An independent Hong Kong studio retells Three Kingdoms and Liaozhai tales in Traditional Chinese comics, alongside an original fantasy about the zodiac.",
-        "ja": "香港の独立制作スタジオが三国志や聊斎志異を繁体字の漫画に描き直し、星座神話を題材にしたオリジナルの幻想世界も描く。",
-        "ko": "홍콩의 독립 만화 스튜디오가 삼국지와 요재지이 이야기를 번체 만화로 다시 그리고, 별자리 신화를 소재로 독자적인 판타지 세계도 펼친다."
+        "zh-Hans": "香港独立漫画工作室的繁体中文作品目录，刊载三国与聊斋题材改编漫画及原创奇幻连载。",
+        "zh-Hant": "香港獨立漫畫工作室的繁體中文作品目錄，刊載三國與聊齋題材改編漫畫及原創奇幻連載。",
+        "en": "Hong Kong's independent 0% Studio publishes Traditional Chinese fantasy comics and adaptations of Three Kingdoms and Liaozhai stories.",
+        "ja": "香港の独立系漫画制作スタジオ0% Studioの作品サイト。三国志や聊斎志異を題材にした翻案漫画とオリジナルのファンタジー連載を繁体字中国語で掲載する。",
+        "ko": "홍콩 독립 만화 스튜디오 0% Studio의 번체 중국어 작품 목록으로, 삼국지와 요재지이 소재의 각색 만화와 창작 판타지 연재작을 싣는다."
       },
       "source.author": {
         "zh-Hans": "Koma source contributors",

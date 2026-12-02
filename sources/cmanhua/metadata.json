@@ -1,23 +1,23 @@
 {
-  "version": "0.1.13",
+  "version": "0.1.14",
   "supportsFilters": false,
   "localizedDescriptions": {
-    "zh-Hans": "CManhua 有读者翻译的海外漫画，想从熟悉的日漫读到欧美漫画时，可以在同一处找中文版本。",
-    "zh-Hant": "CManhua 有讀者翻譯的海外漫畫，想從熟悉的日漫讀到歐美漫畫時，可以在同一處找中文版本。",
-    "en": "CManhua brings together fan-translated comics from abroad. You can look for Chinese editions of both Japanese manga and Western comics in one place.",
-    "ja": "CManhuaには読者が中国語に翻訳した海外作品があり、日本の漫画から欧米のコミックまで探せます。",
-    "ko": "CManhua에서는 독자가 중국어로 번역한 해외 만화를 만날 수 있습니다. 일본 만화부터 서구권 코믹스까지 한곳에서 중국어판을 찾아볼 수 있습니다."
+    "zh-Hans": "CManhua是中文漫画网站，书目包括日本及欧美漫画，部分中文译本由读者翻译。",
+    "zh-Hant": "CManhua是中文漫畫網站，書目包括日本及歐美漫畫，部分中文譯本由讀者翻譯。",
+    "en": "CManhua is a Chinese-language comics site with translations of Japanese, European, and North American comics. Some translations are produced by readers.",
+    "ja": "CManhuaは日本や欧米の漫画の中国語訳を収録するサイト。一部の作品には読者による翻訳が掲載されている。",
+    "ko": "CManhua는 일본과 유럽, 북미 만화의 중국어 번역본을 수록하는 사이트로, 일부 번역은 독자가 제작했다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hant",
     "texts": {
       "description": {
-        "zh-Hans": "CManhua 有读者翻译的海外漫画，想从熟悉的日漫读到欧美漫画时，可以在同一处找中文版本。",
-        "zh-Hant": "CManhua 有讀者翻譯的海外漫畫，想從熟悉的日漫讀到歐美漫畫時，可以在同一處找中文版本。",
-        "en": "CManhua brings together fan-translated comics from abroad. You can look for Chinese editions of both Japanese manga and Western comics in one place.",
-        "ja": "CManhuaには読者が中国語に翻訳した海外作品があり、日本の漫画から欧米のコミックまで探せます。",
-        "ko": "CManhua에서는 독자가 중국어로 번역한 해외 만화를 만날 수 있습니다. 일본 만화부터 서구권 코믹스까지 한곳에서 중국어판을 찾아볼 수 있습니다."
+        "zh-Hans": "CManhua是中文漫画网站，书目包括日本及欧美漫画，部分中文译本由读者翻译。",
+        "zh-Hant": "CManhua是中文漫畫網站，書目包括日本及歐美漫畫，部分中文譯本由讀者翻譯。",
+        "en": "CManhua is a Chinese-language comics site with translations of Japanese, European, and North American comics. Some translations are produced by readers.",
+        "ja": "CManhuaは日本や欧米の漫画の中国語訳を収録するサイト。一部の作品には読者による翻訳が掲載されている。",
+        "ko": "CManhua는 일본과 유럽, 북미 만화의 중국어 번역본을 수록하는 사이트로, 일부 번역은 독자가 제작했다."
       }
     }
   },
@@ -39,11 +39,11 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "CManhua 有读者翻译的海外漫画，想从熟悉的日漫读到欧美漫画时，可以在同一处找中文版本。",
-        "zh-Hant": "CManhua 有讀者翻譯的海外漫畫，想從熟悉的日漫讀到歐美漫畫時，可以在同一處找中文版本。",
-        "en": "CManhua brings together fan-translated comics from abroad. You can look for Chinese editions of both Japanese manga and Western comics in one place.",
-        "ja": "CManhuaには読者が中国語に翻訳した海外作品があり、日本の漫画から欧米のコミックまで探せます。",
-        "ko": "CManhua에서는 독자가 중국어로 번역한 해외 만화를 만날 수 있습니다. 일본 만화부터 서구권 코믹스까지 한곳에서 중국어판을 찾아볼 수 있습니다."
+        "zh-Hans": "CManhua是中文漫画网站，书目包括日本及欧美漫画，部分中文译本由读者翻译。",
+        "zh-Hant": "CManhua是中文漫畫網站，書目包括日本及歐美漫畫，部分中文譯本由讀者翻譯。",
+        "en": "CManhua is a Chinese-language comics site with translations of Japanese, European, and North American comics. Some translations are produced by readers.",
+        "ja": "CManhuaは日本や欧米の漫画の中国語訳を収録するサイト。一部の作品には読者による翻訳が掲載されている。",
+        "ko": "CManhua는 일본과 유럽, 북미 만화의 중국어 번역본을 수록하는 사이트로, 일부 번역은 독자가 제작했다."
       }
     }
   }

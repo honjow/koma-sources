@@ -1,22 +1,22 @@
 {
-  "version": "0.1.5",
+  "version": "0.1.6",
   "localizedDescriptions": {
-    "zh-Hans": "《老夫子》官网的精选短篇。老夫子、大番薯和秦先生把街头巷尾的小事闹成笑话，几格就能读完一个港式冷幽默。",
-    "zh-Hant": "《老夫子》官網的精選短篇。老夫子、大番薯和秦先生把街頭巷尾的小事鬧成笑話，幾格就能讀完一個港式冷幽默。",
-    "en": "Selected strips from the official Old Master Q site. Old Master Q, Big Potato and Mr. Chin turn everyday Hong Kong mishaps into a punchline in just a few panels.",
-    "ja": "『老夫子』公式サイトの傑作短編。老夫子、大番薯、秦先生が街角の日常を騒動に変える、数コマで味わえる香港のユーモアです。",
-    "ko": "《노부자》 공식 사이트의 단편 모음입니다. 노부자와 친구들이 동네의 사소한 일을 소동으로 바꾸는 홍콩식 유머를 몇 컷 만에 즐길 수 있습니다."
+    "zh-Hans": "香港漫画《老夫子》的官方繁体中文网站，收录以老夫子、大番薯和秦先生为主角的幽默短篇。",
+    "zh-Hant": "香港漫畫《老夫子》的官方繁體中文網站，收錄以老夫子、大番薯和秦先生為主角的幽默短篇。",
+    "en": "The official Traditional Chinese site for the Hong Kong comic Old Master Q collects short humor strips featuring Old Master Q, Big Potato, and Mr. Chin.",
+    "ja": "香港の漫画『老夫子』の繁体字中国語公式サイトで、老夫子、大番薯、秦先生を中心とする短編ギャグ漫画を掲載する。",
+    "ko": "홍콩 만화 《노부자》의 번체 중국어 공식 사이트로, 노부자와 대번서, 진 선생이 등장하는 단편 유머 만화를 수록한다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hant",
     "texts": {
       "description": {
-        "zh-Hans": "《老夫子》官网的精选短篇。老夫子、大番薯和秦先生把街头巷尾的小事闹成笑话，几格就能读完一个港式冷幽默。",
-        "zh-Hant": "《老夫子》官網的精選短篇。老夫子、大番薯和秦先生把街頭巷尾的小事鬧成笑話，幾格就能讀完一個港式冷幽默。",
-        "en": "Selected strips from the official Old Master Q site. Old Master Q, Big Potato and Mr. Chin turn everyday Hong Kong mishaps into a punchline in just a few panels.",
-        "ja": "『老夫子』公式サイトの傑作短編。老夫子、大番薯、秦先生が街角の日常を騒動に変える、数コマで味わえる香港のユーモアです。",
-        "ko": "《노부자》 공식 사이트의 단편 모음입니다. 노부자와 친구들이 동네의 사소한 일을 소동으로 바꾸는 홍콩식 유머를 몇 컷 만에 즐길 수 있습니다."
+        "zh-Hans": "香港漫画《老夫子》的官方繁体中文网站，收录以老夫子、大番薯和秦先生为主角的幽默短篇。",
+        "zh-Hant": "香港漫畫《老夫子》的官方繁體中文網站，收錄以老夫子、大番薯和秦先生為主角的幽默短篇。",
+        "en": "The official Traditional Chinese site for the Hong Kong comic Old Master Q collects short humor strips featuring Old Master Q, Big Potato, and Mr. Chin.",
+        "ja": "香港の漫画『老夫子』の繁体字中国語公式サイトで、老夫子、大番薯、秦先生を中心とする短編ギャグ漫画を掲載する。",
+        "ko": "홍콩 만화 《노부자》의 번체 중국어 공식 사이트로, 노부자와 대번서, 진 선생이 등장하는 단편 유머 만화를 수록한다."
       }
     }
   },
@@ -26,11 +26,11 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "《老夫子》官网的精选短篇。老夫子、大番薯和秦先生把街头巷尾的小事闹成笑话，几格就能读完一个港式冷幽默。",
-        "zh-Hant": "《老夫子》官網的精選短篇。老夫子、大番薯和秦先生把街頭巷尾的小事鬧成笑話，幾格就能讀完一個港式冷幽默。",
-        "en": "Selected strips from the official Old Master Q site. Old Master Q, Big Potato and Mr. Chin turn everyday Hong Kong mishaps into a punchline in just a few panels.",
-        "ja": "『老夫子』公式サイトの傑作短編。老夫子、大番薯、秦先生が街角の日常を騒動に変える、数コマで味わえる香港のユーモアです。",
-        "ko": "《노부자》 공식 사이트의 단편 모음입니다. 노부자와 친구들이 동네의 사소한 일을 소동으로 바꾸는 홍콩식 유머를 몇 컷 만에 즐길 수 있습니다."
+        "zh-Hans": "香港漫画《老夫子》的官方繁体中文网站，收录以老夫子、大番薯和秦先生为主角的幽默短篇。",
+        "zh-Hant": "香港漫畫《老夫子》的官方繁體中文網站，收錄以老夫子、大番薯和秦先生為主角的幽默短篇。",
+        "en": "The official Traditional Chinese site for the Hong Kong comic Old Master Q collects short humor strips featuring Old Master Q, Big Potato, and Mr. Chin.",
+        "ja": "香港の漫画『老夫子』の繁体字中国語公式サイトで、老夫子、大番薯、秦先生を中心とする短編ギャグ漫画を掲載する。",
+        "ko": "홍콩 만화 《노부자》의 번체 중국어 공식 사이트로, 노부자와 대번서, 진 선생이 등장하는 단편 유머 만화를 수록한다."
       }
     }
   }

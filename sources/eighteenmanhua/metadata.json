@@ -17,12 +17,32 @@
     "defaultLocale": "zh-Hans",
     "messages": {
       "source.description": {
-        "zh-Hans": "18漫画主打繁体中文版成人韩漫，尤其多见都市情感题材和分季长篇。部分作品还收录番外和作者后记。",
-        "zh-Hant": "18漫畫主打繁體中文版成人韓漫，尤其多見都市情感題材和分季長篇。部分作品還收錄外傳和作者後記。",
-        "en": "18Manhua specializes in adult Korean webcomics in Traditional Chinese, with a focus on urban relationship dramas and long, multi-season series. Some titles also include side stories and creator afterwords.",
-        "ja": "18漫畫は成人向け韓国ウェブ漫画の繁体字中国語版が中心です。都会の人間関係を描く作品やシーズン制の長編が多く、番外編や作者あとがきまで読める作品もあります。",
-        "ko": "18만화는 번체 중국어로 읽는 성인용 한국 웹툰이 중심입니다. 도시를 배경으로 한 관계극과 시즌제 장편이 많으며, 일부 작품에는 외전과 작가 후기도 실려 있습니다."
+        "zh-Hans": "18漫画是韩国成人漫画的繁体中文译本网站，收录都市情感题材及分季连载。",
+        "zh-Hant": "18漫畫是韓國成人漫畫的繁體中文譯本網站，收錄都市情感題材及分季連載。",
+        "en": "18Manhua publishes Traditional Chinese editions of adult Korean comics, including urban romance and series divided into seasons.",
+        "ja": "18漫画は韓国の成人向け漫画の繁体字中国語版を掲載するサイトで、都会を舞台にした恋愛ものやシーズン制の連載を収録する。",
+        "ko": "18만화는 한국 성인 만화의 번체 중국어 번역본을 싣는 사이트로, 도시 로맨스와 시즌제 연재작을 수록한다."
       }
     }
+  },
+  "presentation": {
+    "version": 1,
+    "defaultLocale": "zh-Hans",
+    "texts": {
+      "description": {
+        "zh-Hans": "18漫画是韩国成人漫画的繁体中文译本网站，收录都市情感题材及分季连载。",
+        "zh-Hant": "18漫畫是韓國成人漫畫的繁體中文譯本網站，收錄都市情感題材及分季連載。",
+        "en": "18Manhua publishes Traditional Chinese editions of adult Korean comics, including urban romance and series divided into seasons.",
+        "ja": "18漫画は韓国の成人向け漫画の繁体字中国語版を掲載するサイトで、都会を舞台にした恋愛ものやシーズン制の連載を収録する。",
+        "ko": "18만화는 한국 성인 만화의 번체 중국어 번역본을 싣는 사이트로, 도시 로맨스와 시즌제 연재작을 수록한다."
+      }
+    }
+  },
+  "localizedDescriptions": {
+    "zh-Hans": "18漫画是韩国成人漫画的繁体中文译本网站，收录都市情感题材及分季连载。",
+    "zh-Hant": "18漫畫是韓國成人漫畫的繁體中文譯本網站，收錄都市情感題材及分季連載。",
+    "en": "18Manhua publishes Traditional Chinese editions of adult Korean comics, including urban romance and series divided into seasons.",
+    "ja": "18漫画は韓国の成人向け漫画の繁体字中国語版を掲載するサイトで、都会を舞台にした恋愛ものやシーズン制の連載を収録する。",
+    "ko": "18만화는 한국 성인 만화의 번체 중국어 번역본을 싣는 사이트로, 도시 로맨스와 시즌제 연재작을 수록한다."
   }
 }

@@ -1,5 +1,5 @@
 {
-  "version": "0.1.1",
+  "version": "0.1.2",
   "identity": {
     "mihon": {
       "sourceIds": [
@@ -35,11 +35,11 @@
     "defaultLocale": "en",
     "messages": {
       "source.description": {
-        "zh-Hans": "NamiComi 俄语区有少女误入猫帮出没之城的都市奇谭，也有落魄战士与流浪少年在怪物横行的草原结伴求生。",
-        "zh-Hant": "NamiComi 俄語區有少女誤入貓幫出沒之城的都市奇譚，也有落魄戰士與流浪少年在怪物橫行的草原結伴求生。",
-        "en": "NamiComi in Russian takes you from the Cat Mafia’s city in A Party Cure to the monster-haunted steppe of BRAXX, where a disgraced warrior and a runaway boy team up.",
-        "ja": "NamiComiのロシア語版では、『Это Пати Кюр』の猫マフィアがいる街から、『БРАКС』の訳あり戦士と少年が怪物から逃れる草原まで楽しめます。",
-        "ko": "NamiComi 러시아어판에서는 《Это Пати Кюр》 속 고양이 마피아의 도시부터 몰락한 전사와 떠돌이 소년이 괴물을 피해 함께 살아남는 《БРАКС》의 초원까지 만날 수 있습니다."
+        "zh-Hans": "独立漫画自出版平台 NamiComi 的俄语书目，收录创作者发布的作品，部分作品另有其他语种版本。",
+        "zh-Hant": "獨立漫畫自出版平台 NamiComi 的俄語書目，收錄創作者發表的作品，部分作品另有其他語言版本。",
+        "en": "The Russian catalog of NamiComi, a platform for self-published comics. It lists works published by their creators, some of which also have editions in other languages.",
+        "ja": "漫画の自主出版プラットフォームNamiComiのロシア語作品一覧。作者が公開した漫画を収録し、一部の作品には他言語版もある。",
+        "ko": "만화 자가 출판 플랫폼 NamiComi의 러시아어 작품 목록이다. 창작자가 직접 공개한 만화를 수록하며, 일부 작품은 다른 언어로도 발행된다."
       },
       "listing.popular": {
         "zh-Hans": "热门漫画",
@@ -498,11 +498,11 @@
         "ko": "NamiComi"
       },
       "description": {
-        "zh-Hans": "NamiComi 俄语区有少女误入猫帮出没之城的都市奇谭，也有落魄战士与流浪少年在怪物横行的草原结伴求生。",
-        "zh-Hant": "NamiComi 俄語區有少女誤入貓幫出沒之城的都市奇譚，也有落魄戰士與流浪少年在怪物橫行的草原結伴求生。",
-        "en": "NamiComi in Russian takes you from the Cat Mafia’s city in A Party Cure to the monster-haunted steppe of BRAXX, where a disgraced warrior and a runaway boy team up.",
-        "ja": "NamiComiのロシア語版では、『Это Пати Кюр』の猫マフィアがいる街から、『БРАКС』の訳あり戦士と少年が怪物から逃れる草原まで楽しめます。",
-        "ko": "NamiComi 러시아어판에서는 《Это Пати Кюр》 속 고양이 마피아의 도시부터 몰락한 전사와 떠돌이 소년이 괴물을 피해 함께 살아남는 《БРАКС》의 초원까지 만날 수 있습니다."
+        "zh-Hans": "独立漫画自出版平台 NamiComi 的俄语书目，收录创作者发布的作品，部分作品另有其他语种版本。",
+        "zh-Hant": "獨立漫畫自出版平台 NamiComi 的俄語書目，收錄創作者發表的作品，部分作品另有其他語言版本。",
+        "en": "The Russian catalog of NamiComi, a platform for self-published comics. It lists works published by their creators, some of which also have editions in other languages.",
+        "ja": "漫画の自主出版プラットフォームNamiComiのロシア語作品一覧。作者が公開した漫画を収録し、一部の作品には他言語版もある。",
+        "ko": "만화 자가 출판 플랫폼 NamiComi의 러시아어 작품 목록이다. 창작자가 직접 공개한 만화를 수록하며, 일부 작품은 다른 언어로도 발행된다."
       },
       "author": {
         "zh-Hans": "Koma 书源贡献者",
@@ -512,5 +512,12 @@
         "ko": "Koma 소스 기여자"
       }
     }
+  },
+  "localizedDescriptions": {
+    "zh-Hans": "独立漫画自出版平台 NamiComi 的俄语书目，收录创作者发布的作品，部分作品另有其他语种版本。",
+    "zh-Hant": "獨立漫畫自出版平台 NamiComi 的俄語書目，收錄創作者發表的作品，部分作品另有其他語言版本。",
+    "en": "The Russian catalog of NamiComi, a platform for self-published comics. It lists works published by their creators, some of which also have editions in other languages.",
+    "ja": "漫画の自主出版プラットフォームNamiComiのロシア語作品一覧。作者が公開した漫画を収録し、一部の作品には他言語版もある。",
+    "ko": "만화 자가 출판 플랫폼 NamiComi의 러시아어 작품 목록이다. 창작자가 직접 공개한 만화를 수록하며, 일부 작품은 다른 언어로도 발행된다."
   }
 }

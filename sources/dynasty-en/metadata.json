@@ -1,15 +1,15 @@
 {
-  "version": "0.1.4",
+  "version": "0.1.5",
   "presentation": {
     "version": 1,
     "defaultLocale": "en",
     "texts": {
       "description": {
-        "zh-Hans": "英文译介以女性之间的感情故事为重心，百合长篇旁边还有杂志短篇、主题选集和同人志，能看见不同作者的笔触。",
-        "zh-Hant": "英文譯介以女性之間的感情故事為重心，百合長篇旁邊還有雜誌短篇、主題選集和同人誌，能看見不同作者的筆觸。",
-        "en": "A manga archive in English centered on relationships between women. Long-form yuri sits alongside magazine shorts, themed anthologies and doujinshi in a range of artists’ styles.",
-        "ja": "女性同士の関係を描く漫画が中心の英語アーカイブ。百合の長編に加えて、雑誌の短編やテーマ別アンソロジー、同人誌でさまざまな作家の筆致に触れられます。",
-        "ko": "여성 간의 관계를 그린 만화를 중심으로 한 영어 아카이브입니다. 백합 장편과 잡지 단편, 테마 앤솔러지, 동인지에서 다양한 작가의 개성을 만날 수 있습니다."
+        "zh-Hans": "英文漫画翻译档案，以百合漫画为主，收录民间译组发布的连载、杂志短篇与同人志。",
+        "zh-Hant": "英文漫畫翻譯檔案，以百合漫畫為主，收錄民間譯組發布的連載、雜誌短篇與同人誌。",
+        "en": "Dynasty Reader is an English-language manga archive focused on yuri. It collects fan translations of serials, magazine shorts and doujinshi.",
+        "ja": "Dynasty Reader は百合漫画を中心とする英語の漫画アーカイブで、連載作品、雑誌短編、同人誌のファン翻訳を収録する。",
+        "ko": "다이너스티 리더는 백합 만화 중심의 영어 만화 아카이브로, 연재작과 잡지 단편, 동인지의 팬 번역본을 수록한다."
       }
     }
   },
@@ -24,11 +24,11 @@
     "ko": "Dynasty Scans"
   },
   "localizedDescriptions": {
-    "zh-Hans": "英文译介以女性之间的感情故事为重心，百合长篇旁边还有杂志短篇、主题选集和同人志，能看见不同作者的笔触。",
-    "zh-Hant": "英文譯介以女性之間的感情故事為重心，百合長篇旁邊還有雜誌短篇、主題選集和同人誌，能看見不同作者的筆觸。",
-    "en": "A manga archive in English centered on relationships between women. Long-form yuri sits alongside magazine shorts, themed anthologies and doujinshi in a range of artists’ styles.",
-    "ja": "女性同士の関係を描く漫画が中心の英語アーカイブ。百合の長編に加えて、雑誌の短編やテーマ別アンソロジー、同人誌でさまざまな作家の筆致に触れられます。",
-    "ko": "여성 간의 관계를 그린 만화를 중심으로 한 영어 아카이브입니다. 백합 장편과 잡지 단편, 테마 앤솔러지, 동인지에서 다양한 작가의 개성을 만날 수 있습니다."
+    "zh-Hans": "英文漫画翻译档案，以百合漫画为主，收录民间译组发布的连载、杂志短篇与同人志。",
+    "zh-Hant": "英文漫畫翻譯檔案，以百合漫畫為主，收錄民間譯組發布的連載、雜誌短篇與同人誌。",
+    "en": "Dynasty Reader is an English-language manga archive focused on yuri. It collects fan translations of serials, magazine shorts and doujinshi.",
+    "ja": "Dynasty Reader は百合漫画を中心とする英語の漫画アーカイブで、連載作品、雑誌短編、同人誌のファン翻訳を収録する。",
+    "ko": "다이너스티 리더는 백합 만화 중심의 영어 만화 아카이브로, 연재작과 잡지 단편, 동인지의 팬 번역본을 수록한다."
   },
   "requestLimits": [
     {
@@ -108,11 +108,11 @@
         "ko": "Dynasty Scans"
       },
       "source.description": {
-        "zh-Hans": "英文译介以女性之间的感情故事为重心，百合长篇旁边还有杂志短篇、主题选集和同人志，能看见不同作者的笔触。",
-        "zh-Hant": "英文譯介以女性之間的感情故事為重心，百合長篇旁邊還有雜誌短篇、主題選集和同人誌，能看見不同作者的筆觸。",
-        "en": "A manga archive in English centered on relationships between women. Long-form yuri sits alongside magazine shorts, themed anthologies and doujinshi in a range of artists’ styles.",
-        "ja": "女性同士の関係を描く漫画が中心の英語アーカイブ。百合の長編に加えて、雑誌の短編やテーマ別アンソロジー、同人誌でさまざまな作家の筆致に触れられます。",
-        "ko": "여성 간의 관계를 그린 만화를 중심으로 한 영어 아카이브입니다. 백합 장편과 잡지 단편, 테마 앤솔러지, 동인지에서 다양한 작가의 개성을 만날 수 있습니다."
+        "zh-Hans": "英文漫画翻译档案，以百合漫画为主，收录民间译组发布的连载、杂志短篇与同人志。",
+        "zh-Hant": "英文漫畫翻譯檔案，以百合漫畫為主，收錄民間譯組發布的連載、雜誌短篇與同人誌。",
+        "en": "Dynasty Reader is an English-language manga archive focused on yuri. It collects fan translations of serials, magazine shorts and doujinshi.",
+        "ja": "Dynasty Reader は百合漫画を中心とする英語の漫画アーカイブで、連載作品、雑誌短編、同人誌のファン翻訳を収録する。",
+        "ko": "다이너스티 리더는 백합 만화 중심의 영어 만화 아카이브로, 연재작과 잡지 단편, 동인지의 팬 번역본을 수록한다."
       },
       "listing.popular": {
         "zh-Hans": "七日热门",

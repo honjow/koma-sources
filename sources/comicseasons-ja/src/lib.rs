@@ -37,7 +37,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     language: "ja",
     version: env!("CARGO_PKG_VERSION"),
     api_version: "0.2",
-    description: "文藝春秋の恋愛漫画サイト。悪役令嬢と少女のファンタジーロマンスから、『ぼくは青くて透明で』の瑞々しい初恋まで、さまざまなときめきに出会えます。",
+    description: "Seasonsは文藝春秋のウェブ漫画誌で、現代やファンタジーの世界を舞台に、恋愛や親密な関係を描いた作品を掲載する。",
     author: "Koma source contributors",
     content_rating: "safe",
 };

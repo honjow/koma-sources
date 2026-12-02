@@ -41,7 +41,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh-Hant",
     author: "Koma",
-    description: "CCC 追漫台從台灣的數位典藏和《CCC 創作集》起步，把在地歷史、民俗與社會故事交給台灣漫畫家重新講述。除了平台孵育的原創連載，也能讀到本地出版社帶來的紙本漫畫電子版。",
+    description: "源自臺灣數位典藏計畫與《CCC 創作集》的繁體中文漫畫平台，刊載臺灣原創連載及本地出版社的漫畫電子版。",
     content_rating: "safe",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

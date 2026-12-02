@@ -8,7 +8,7 @@ const CLIENT: &str = "Koma-Source-housepets-en/0.1.0";
 const HAS_SETTINGS: bool = true;
 const HAS_FILTERS: bool = true;
 const ORDER_KEY: &str = "chapterOrder_housepets";
-const DESCRIPTION: &str = "Rick Griffin’s Grape the cat and Peanut the dog banter and visit their neighbors. Small pet problems regularly spiral into comedy that leaves the humans out of their depth.";
+const DESCRIPTION: &str = "Housepets! is an English-language webcomic by Rick Griffin about the daily lives of anthropomorphic cats, dogs and other pets.";
 const METADATA: &[u8] = include_bytes!("../metadata.json");
 const SOURCE_INFO: SourceInfo = SourceInfo {
     id: ID,

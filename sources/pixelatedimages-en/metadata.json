@@ -4,7 +4,7 @@
   "homepage": "https://www.pixelatedimages.com/gallery/dragon-con",
   "language": "en",
   "author": "Koma source contributors",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "nsfw": false,
   "contentRating": "suggestive",
   "minAppVersion": "1.5.5",
@@ -201,11 +201,11 @@
         "ko": "PixelatedImages"
       },
       "source.description": {
-        "zh-Hans": "亚特兰大龙之漫展的多年摄影记录，镜头在场内的角色合影和音乐会之间穿梭，留住同一场盛会不同日子的面貌。",
-        "zh-Hant": "亞特蘭大龍之漫展的多年攝影紀錄，鏡頭在場內的角色合照和音樂會之間穿梭，留住同一場盛會不同日子的面貌。",
-        "en": "Years of Dragon Con photography in Atlanta move between cosplay portraits and live concerts, capturing how the same convention looks on different days.",
-        "ja": "アトランタのDragon Conを長年追った写真集。会場のコスプレ写真からライブのステージまで、同じイベントでも日ごとに違う表情を残しています。",
-        "ko": "애틀랜타 드래곤콘을 여러 해에 걸쳐 담았습니다. 행사장 코스프레 사진과 라이브 공연을 오가며 같은 축제의 날마다 다른 모습을 기록했습니다."
+        "zh-Hans": "Pixelated Images 的英文摄影档案记录美国亚特兰大历届龙之漫展，收录角色扮演肖像与演出照片。",
+        "zh-Hant": "Pixelated Images 的英文攝影檔案記錄美國亞特蘭大歷屆龍之漫展，收錄角色扮演肖像與演出照片。",
+        "en": "The Pixelated Images photography archive documents multiple years of Dragon Con in Atlanta, Georgia, with cosplay portraits and performance photography.",
+        "ja": "Pixelated Imagesの英語版写真アーカイブで、米国アトランタのドラゴン・コンを複数年にわたり記録し、コスプレのポートレートや公演写真を収録する。",
+        "ko": "Pixelated Images의 영어 사진 자료실은 미국 애틀랜타에서 열린 여러 해의 드래곤콘을 기록하며 코스프레 인물 사진과 공연 사진을 수록한다."
       },
       "source.author": {
         "zh-Hans": "Koma source contributors",
@@ -217,22 +217,22 @@
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "亚特兰大龙之漫展的多年摄影记录，镜头在场内的角色合影和音乐会之间穿梭，留住同一场盛会不同日子的面貌。",
-    "zh-Hant": "亞特蘭大龍之漫展的多年攝影紀錄，鏡頭在場內的角色合照和音樂會之間穿梭，留住同一場盛會不同日子的面貌。",
-    "en": "Years of Dragon Con photography in Atlanta move between cosplay portraits and live concerts, capturing how the same convention looks on different days.",
-    "ja": "アトランタのDragon Conを長年追った写真集。会場のコスプレ写真からライブのステージまで、同じイベントでも日ごとに違う表情を残しています。",
-    "ko": "애틀랜타 드래곤콘을 여러 해에 걸쳐 담았습니다. 행사장 코스프레 사진과 라이브 공연을 오가며 같은 축제의 날마다 다른 모습을 기록했습니다."
+    "zh-Hans": "Pixelated Images 的英文摄影档案记录美国亚特兰大历届龙之漫展，收录角色扮演肖像与演出照片。",
+    "zh-Hant": "Pixelated Images 的英文攝影檔案記錄美國亞特蘭大歷屆龍之漫展，收錄角色扮演肖像與演出照片。",
+    "en": "The Pixelated Images photography archive documents multiple years of Dragon Con in Atlanta, Georgia, with cosplay portraits and performance photography.",
+    "ja": "Pixelated Imagesの英語版写真アーカイブで、米国アトランタのドラゴン・コンを複数年にわたり記録し、コスプレのポートレートや公演写真を収録する。",
+    "ko": "Pixelated Images의 영어 사진 자료실은 미국 애틀랜타에서 열린 여러 해의 드래곤콘을 기록하며 코스프레 인물 사진과 공연 사진을 수록한다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "en",
     "texts": {
       "description": {
-        "zh-Hans": "亚特兰大龙之漫展的多年摄影记录，镜头在场内的角色合影和音乐会之间穿梭，留住同一场盛会不同日子的面貌。",
-        "zh-Hant": "亞特蘭大龍之漫展的多年攝影紀錄，鏡頭在場內的角色合照和音樂會之間穿梭，留住同一場盛會不同日子的面貌。",
-        "en": "Years of Dragon Con photography in Atlanta move between cosplay portraits and live concerts, capturing how the same convention looks on different days.",
-        "ja": "アトランタのDragon Conを長年追った写真集。会場のコスプレ写真からライブのステージまで、同じイベントでも日ごとに違う表情を残しています。",
-        "ko": "애틀랜타 드래곤콘을 여러 해에 걸쳐 담았습니다. 행사장 코스프레 사진과 라이브 공연을 오가며 같은 축제의 날마다 다른 모습을 기록했습니다."
+        "zh-Hans": "Pixelated Images 的英文摄影档案记录美国亚特兰大历届龙之漫展，收录角色扮演肖像与演出照片。",
+        "zh-Hant": "Pixelated Images 的英文攝影檔案記錄美國亞特蘭大歷屆龍之漫展，收錄角色扮演肖像與演出照片。",
+        "en": "The Pixelated Images photography archive documents multiple years of Dragon Con in Atlanta, Georgia, with cosplay portraits and performance photography.",
+        "ja": "Pixelated Imagesの英語版写真アーカイブで、米国アトランタのドラゴン・コンを複数年にわたり記録し、コスプレのポートレートや公演写真を収録する。",
+        "ko": "Pixelated Images의 영어 사진 자료실은 미국 애틀랜타에서 열린 여러 해의 드래곤콘을 기록하며 코스프레 인물 사진과 공연 사진을 수록한다."
       }
     }
   }

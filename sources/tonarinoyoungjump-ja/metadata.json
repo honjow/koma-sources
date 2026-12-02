@@ -1,5 +1,5 @@
 {
-  "version": "0.1.1",
+  "version": "0.1.2",
   "icon": "icon.png",
   "homepage": "https://tonarinoyj.jp",
   "minAppVersion": "1.5.5",
@@ -140,11 +140,11 @@
         "ko": "옆자리 영 점프"
       },
       "source.description": {
-        "zh-Hans": "集英社青年漫画站，《一拳超人》村田雄介重制版从这里开始连载，也能发现新锐作者的读切与风格各异的青年新作。",
-        "zh-Hant": "集英社青年漫畫站，《一拳超人》村田雄介重製版從這裡開始連載，也能發現新銳作者的短篇與風格各異的青年新作。",
-        "en": "Shueisha’s seinen manga site launched the One-Punch Man remake drawn by Yusuke Murata and showcases one-shots and new series by up-and-coming creators.",
-        "ja": "村田雄介作画の『ワンパンマン』が連載を始めた集英社の青年マンガサイト。新鋭作家の読切や個性豊かな新連載も見つかります。",
-        "ko": "무라타 유스케가 그린 《원펀맨》 리메이크가 연재를 시작한 슈에이샤 청년 만화 사이트입니다. 신인 작가의 단편과 개성 있는 신작도 만날 수 있습니다."
+        "zh-Hans": "集英社运营的日本青年网络漫画平台，刊载原创连载与短篇，也是村田雄介重制版《一拳超人》的首发网站。",
+        "zh-Hant": "集英社營運的日本青年網路漫畫平台，刊載原創連載與短篇，也是村田雄介重製版《一拳超人》的首發網站。",
+        "en": "Shueisha's Japanese web manga platform for seinen series and one-shots, where Yusuke Murata's remake of One-Punch Man debuted.",
+        "ja": "集英社が運営する青年向けウェブ漫画サイト。オリジナル連載と読み切りを掲載し、村田雄介による『ワンパンマン』の連載が始まった。",
+        "ko": "슈에이샤가 운영하는 일본 청년 만화 사이트로, 창작 연재작과 단편을 싣는다. 무라타 유스케가 그린 《원펀맨》 리메이크의 연재가 시작된 곳이다."
       },
       "listing.popular": {
         "zh-Hans": "热门连载",
@@ -231,5 +231,25 @@
         "ko": "열혈 스포츠"
       }
     }
+  },
+  "presentation": {
+    "version": 1,
+    "defaultLocale": "ja",
+    "texts": {
+      "description": {
+        "zh-Hans": "集英社运营的日本青年网络漫画平台，刊载原创连载与短篇，也是村田雄介重制版《一拳超人》的首发网站。",
+        "zh-Hant": "集英社營運的日本青年網路漫畫平台，刊載原創連載與短篇，也是村田雄介重製版《一拳超人》的首發網站。",
+        "en": "Shueisha's Japanese web manga platform for seinen series and one-shots, where Yusuke Murata's remake of One-Punch Man debuted.",
+        "ja": "集英社が運営する青年向けウェブ漫画サイト。オリジナル連載と読み切りを掲載し、村田雄介による『ワンパンマン』の連載が始まった。",
+        "ko": "슈에이샤가 운영하는 일본 청년 만화 사이트로, 창작 연재작과 단편을 싣는다. 무라타 유스케가 그린 《원펀맨》 리메이크의 연재가 시작된 곳이다."
+      }
+    }
+  },
+  "localizedDescriptions": {
+    "zh-Hans": "集英社运营的日本青年网络漫画平台，刊载原创连载与短篇，也是村田雄介重制版《一拳超人》的首发网站。",
+    "zh-Hant": "集英社營運的日本青年網路漫畫平台，刊載原創連載與短篇，也是村田雄介重製版《一拳超人》的首發網站。",
+    "en": "Shueisha's Japanese web manga platform for seinen series and one-shots, where Yusuke Murata's remake of One-Punch Man debuted.",
+    "ja": "集英社が運営する青年向けウェブ漫画サイト。オリジナル連載と読み切りを掲載し、村田雄介による『ワンパンマン』の連載が始まった。",
+    "ko": "슈에이샤가 운영하는 일본 청년 만화 사이트로, 창작 연재작과 단편을 싣는다. 무라타 유스케가 그린 《원펀맨》 리메이크의 연재가 시작된 곳이다."
   }
 }

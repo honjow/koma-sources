@@ -4,7 +4,7 @@
   "homepage": "https://animeanime.jp/category/news/cosplay/latest/",
   "language": "ja",
   "author": "Koma source contributors",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "minAppVersion": "1.5.5",
   "icon": "icon.png",
   "nsfw": false,
@@ -214,11 +214,31 @@
         "ko": "アニメ！アニメ！ コスプレ"
       },
       "source.description": {
-        "zh-Hans": "日本动漫媒体 Anime! Anime! 的 Cosplay 现场报道，从 Comic Market、池袋万圣节到东京电玩展。既有聚焦一位 Coser 的近照，也有把同场角色和服装放在一起看的多图合辑。",
-        "zh-Hant": "日本動漫媒體 Anime! Anime! 的 Cosplay 現場報導，從 Comic Market、池袋萬聖節到東京電玩展。既有聚焦一位 Coser 的近照，也有把同場角色和服裝放在一起看的多圖合輯。",
-        "en": "Japanese anime outlet Anime! Anime! covers cosplay on the ground at Comiket, Ikebukuro Halloween, and Tokyo Game Show. Its photo features range from close-ups of individual cosplayers to roundups of characters and costumes from the same event.",
-        "ja": "コミケや池ハロ、東京ゲームショウのコスプレをアニメ！アニメ！が現地取材。ひとりのレイヤーに密着した写真から、同じ会場のキャラクターや衣装を見比べられる特集まで楽しめます。",
-        "ko": "일본 애니메이션 매체 아니메! 아니메!가 코미케, 이케부쿠로 핼러윈, 도쿄 게임쇼의 코스프레 현장을 취재합니다. 코스어 한 명의 클로즈업부터 같은 행사에 등장한 여러 캐릭터와 의상을 모은 사진 특집까지 볼 수 있습니다."
+        "zh-Hans": "日本动画资讯媒体的角色扮演栏目，刊载同人展、电玩展和池袋万圣节等活动的现场摄影报道。",
+        "zh-Hant": "日本動畫資訊媒體的角色扮演專欄，刊載同人展、電玩展與池袋萬聖節等活動的現場攝影報導。",
+        "en": "The cosplay section of Japanese anime outlet Anime! Anime! publishes photo coverage of fan conventions, game shows, and events such as Ikebukuro Halloween.",
+        "ja": "日本のアニメ情報メディア「アニメ！アニメ！」のコスプレ欄。同人誌即売会、ゲーム展示会、池袋ハロウィンなどの写真レポートを掲載する。",
+        "ko": "일본 애니메이션 정보 매체 애니메! 애니메!의 코스프레 코너로, 동인 행사와 게임 전시회, 이케부쿠로 핼러윈 등의 현장 사진 기사를 게재한다."
+      }
+    }
+  },
+  "localizedDescriptions": {
+    "zh-Hans": "日本动画资讯媒体的角色扮演栏目，刊载同人展、电玩展和池袋万圣节等活动的现场摄影报道。",
+    "zh-Hant": "日本動畫資訊媒體的角色扮演專欄，刊載同人展、電玩展與池袋萬聖節等活動的現場攝影報導。",
+    "en": "The cosplay section of Japanese anime outlet Anime! Anime! publishes photo coverage of fan conventions, game shows, and events such as Ikebukuro Halloween.",
+    "ja": "日本のアニメ情報メディア「アニメ！アニメ！」のコスプレ欄。同人誌即売会、ゲーム展示会、池袋ハロウィンなどの写真レポートを掲載する。",
+    "ko": "일본 애니메이션 정보 매체 애니메! 애니메!의 코스프레 코너로, 동인 행사와 게임 전시회, 이케부쿠로 핼러윈 등의 현장 사진 기사를 게재한다."
+  },
+  "presentation": {
+    "version": 1,
+    "defaultLocale": "en",
+    "texts": {
+      "description": {
+        "zh-Hans": "日本动画资讯媒体的角色扮演栏目，刊载同人展、电玩展和池袋万圣节等活动的现场摄影报道。",
+        "zh-Hant": "日本動畫資訊媒體的角色扮演專欄，刊載同人展、電玩展與池袋萬聖節等活動的現場攝影報導。",
+        "en": "The cosplay section of Japanese anime outlet Anime! Anime! publishes photo coverage of fan conventions, game shows, and events such as Ikebukuro Halloween.",
+        "ja": "日本のアニメ情報メディア「アニメ！アニメ！」のコスプレ欄。同人誌即売会、ゲーム展示会、池袋ハロウィンなどの写真レポートを掲載する。",
+        "ko": "일본 애니메이션 정보 매체 애니메! 애니메!의 코스프레 코너로, 동인 행사와 게임 전시회, 이케부쿠로 핼러윈 등의 현장 사진 기사를 게재한다."
       }
     }
   }

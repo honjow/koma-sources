@@ -1,15 +1,15 @@
 {
   "localizedDescriptions": {
-    "zh-Hans": "电视脑袋的怪人邀请女孩当英雄，两人走进由情绪和观念构成的世界。鲜艳的色彩和会说话的意象，让这趟寓言旅程亦真亦幻。",
-    "zh-Hant": "電視腦袋的怪人邀請女孩當英雄，兩人走進由情緒和觀念構成的世界。鮮豔的色彩和會說話的意象，讓這趟寓言旅程亦真亦幻。",
-    "en": "A TV-headed stranger invites a girl to be a hero in a world made of ideas and feelings, where vivid colors and talking metaphors turn the quest into a fable.",
-    "ja": "テレビ頭の怪人に英雄へと誘われた少女が、感情や観念でできた世界へ。鮮やかな色彩と口をきく比喩が、旅を不思議な寓話に変える。",
-    "ko": "텔레비전 머리의 괴인이 소녀에게 영웅이 되어 달라며 감정과 관념으로 이루어진 세계로 이끈다. 선명한 색과 말하는 비유가 여행을 우화로 만든다."
+    "zh-Hans": "莎拉·乔利创作的英文奇幻网络漫画，描写一名女孩与电视机头角色在情感和观念具象化的世界旅行。",
+    "zh-Hant": "莎拉·喬利創作的英語奇幻網路漫畫，描寫一名女孩與電視機頭角色在情感和觀念具象化的世界旅行。",
+    "en": "The Property of Hate is an English-language fantasy webcomic by Sarah Jolley about a girl and a television-headed character traveling through a world where emotions and ideas take physical form.",
+    "ja": "『The Property of Hate』はサラ・ジョリーの英語ファンタジーウェブ漫画で、少女とテレビを頭に持つ人物が、感情や観念が形を持つ世界を旅する物語である。",
+    "ko": "《The Property of Hate》는 세라 졸리의 영어 판타지 웹코믹으로, 소녀와 텔레비전 머리를 한 인물이 감정과 관념이 실체를 갖는 세계를 여행하는 이야기다."
   },
   "id": "com.thepropertyofhate.en.koma",
   "sourceId": "com.thepropertyofhate.en.koma",
   "name": "The Property of Hate",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "language": "en",
   "homepage": "https://jolleycomics.com/TPoH/",
   "author": "Koma source contributors",
@@ -46,11 +46,11 @@
         "ko": "The Property of Hate"
       },
       "description": {
-        "zh-Hans": "电视脑袋的怪人邀请女孩当英雄，两人走进由情绪和观念构成的世界。鲜艳的色彩和会说话的意象，让这趟寓言旅程亦真亦幻。",
-        "zh-Hant": "電視腦袋的怪人邀請女孩當英雄，兩人走進由情緒和觀念構成的世界。鮮豔的色彩和會說話的意象，讓這趟寓言旅程亦真亦幻。",
-        "en": "A TV-headed stranger invites a girl to be a hero in a world made of ideas and feelings, where vivid colors and talking metaphors turn the quest into a fable.",
-        "ja": "テレビ頭の怪人に英雄へと誘われた少女が、感情や観念でできた世界へ。鮮やかな色彩と口をきく比喩が、旅を不思議な寓話に変える。",
-        "ko": "텔레비전 머리의 괴인이 소녀에게 영웅이 되어 달라며 감정과 관념으로 이루어진 세계로 이끈다. 선명한 색과 말하는 비유가 여행을 우화로 만든다."
+        "zh-Hans": "莎拉·乔利创作的英文奇幻网络漫画，描写一名女孩与电视机头角色在情感和观念具象化的世界旅行。",
+        "zh-Hant": "莎拉·喬利創作的英語奇幻網路漫畫，描寫一名女孩與電視機頭角色在情感和觀念具象化的世界旅行。",
+        "en": "The Property of Hate is an English-language fantasy webcomic by Sarah Jolley about a girl and a television-headed character traveling through a world where emotions and ideas take physical form.",
+        "ja": "『The Property of Hate』はサラ・ジョリーの英語ファンタジーウェブ漫画で、少女とテレビを頭に持つ人物が、感情や観念が形を持つ世界を旅する物語である。",
+        "ko": "《The Property of Hate》는 세라 졸리의 영어 판타지 웹코믹으로, 소녀와 텔레비전 머리를 한 인물이 감정과 관념이 실체를 갖는 세계를 여행하는 이야기다."
       }
     }
   },
@@ -248,11 +248,11 @@
         "ko": "최신순"
       },
       "source.description": {
-        "zh-Hans": "电视脑袋的怪人邀请女孩当英雄，两人走进由情绪和观念构成的世界。鲜艳的色彩和会说话的意象，让这趟寓言旅程亦真亦幻。",
-        "zh-Hant": "電視腦袋的怪人邀請女孩當英雄，兩人走進由情緒和觀念構成的世界。鮮豔的色彩和會說話的意象，讓這趟寓言旅程亦真亦幻。",
-        "en": "A TV-headed stranger invites a girl to be a hero in a world made of ideas and feelings, where vivid colors and talking metaphors turn the quest into a fable.",
-        "ja": "テレビ頭の怪人に英雄へと誘われた少女が、感情や観念でできた世界へ。鮮やかな色彩と口をきく比喩が、旅を不思議な寓話に変える。",
-        "ko": "텔레비전 머리의 괴인이 소녀에게 영웅이 되어 달라며 감정과 관념으로 이루어진 세계로 이끈다. 선명한 색과 말하는 비유가 여행을 우화로 만든다."
+        "zh-Hans": "莎拉·乔利创作的英文奇幻网络漫画，描写一名女孩与电视机头角色在情感和观念具象化的世界旅行。",
+        "zh-Hant": "莎拉·喬利創作的英語奇幻網路漫畫，描寫一名女孩與電視機頭角色在情感和觀念具象化的世界旅行。",
+        "en": "The Property of Hate is an English-language fantasy webcomic by Sarah Jolley about a girl and a television-headed character traveling through a world where emotions and ideas take physical form.",
+        "ja": "『The Property of Hate』はサラ・ジョリーの英語ファンタジーウェブ漫画で、少女とテレビを頭に持つ人物が、感情や観念が形を持つ世界を旅する物語である。",
+        "ko": "《The Property of Hate》는 세라 졸리의 영어 판타지 웹코믹으로, 소녀와 텔레비전 머리를 한 인물이 감정과 관념이 실체를 갖는 세계를 여행하는 이야기다."
       },
       "status.ongoing": {
         "zh-Hans": "连载中",

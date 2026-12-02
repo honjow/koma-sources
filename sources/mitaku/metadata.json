@@ -198,11 +198,11 @@
         "ko": "응답이 너무 커서 전체를 불러올 수 없습니다."
       },
       "source.description": {
-        "zh-Hans": "专攻欧美与国际人气 Coser 付费订阅向大尺度 Ero Cosplay 与私房全套写真的成人站。",
-        "zh-Hant": "專攻歐美與國際人氣 Coser 付費訂閱向大尺度 Ero Cosplay 與私房全套寫真的成人站。",
-        "en": "Adult gallery dedicated to bold subscription-style ero-cosplay, glamour and nude full sets from Western and international cosplayers.",
-        "ja": "欧米や海外人気コスプレイヤーによる過激なセクシーコスプレ・ヌード写真集のフルセットに特化した成人向けサイトです。",
-        "ko": "서구권 및 해외 인기 코스플레이어의 수위 높은 에로 코스프레와 누드 풀세트 화보에 특화된 성인 사이트입니다."
+        "zh-Hans": "以欧美等地角色扮演创作者为主的成人摄影图库，收录角色扮演写真、个人写真与人体摄影套图。",
+        "zh-Hant": "以歐美等地角色扮演創作者為主的成人攝影圖庫，收錄角色扮演寫真、個人寫真與人體攝影組照。",
+        "en": "Mitaku is an adult photography archive featuring cosplay, glamour and nude photo sets by creators from Europe, North America and other regions.",
+        "ja": "Mitakuは欧米などのコスプレクリエイターを中心とした成人向け写真アーカイブ。コスプレ、グラマー、ヌードの写真集を収録する。",
+        "ko": "Mitaku는 유럽과 북미 등 여러 지역의 코스프레 창작자를 중심으로 코스프레, 글래머, 누드 화보를 수록하는 성인 사진 아카이브다."
       }
     }
   },
@@ -233,12 +233,19 @@
         "ko": "Mitaku"
       },
       "description": {
-        "zh-Hans": "专攻欧美与国际人气 Coser 付费订阅向大尺度 Ero Cosplay 与私房全套写真的成人站。",
-        "zh-Hant": "專攻歐美與國際人氣 Coser 付費訂閱向大尺度 Ero Cosplay 與私房全套寫真的成人站。",
-        "en": "Adult gallery dedicated to bold subscription-style ero-cosplay, glamour and nude full sets from Western and international cosplayers.",
-        "ja": "欧米や海外人気コスプレイヤーによる過激なセクシーコスプレ・ヌード写真集のフルセットに特化した成人向けサイトです。",
-        "ko": "서구권 및 해외 인기 코스플레이어의 수위 높은 에로 코스프레와 누드 풀세트 화보에 특화된 성인 사이트입니다."
+        "zh-Hans": "以欧美等地角色扮演创作者为主的成人摄影图库，收录角色扮演写真、个人写真与人体摄影套图。",
+        "zh-Hant": "以歐美等地角色扮演創作者為主的成人攝影圖庫，收錄角色扮演寫真、個人寫真與人體攝影組照。",
+        "en": "Mitaku is an adult photography archive featuring cosplay, glamour and nude photo sets by creators from Europe, North America and other regions.",
+        "ja": "Mitakuは欧米などのコスプレクリエイターを中心とした成人向け写真アーカイブ。コスプレ、グラマー、ヌードの写真集を収録する。",
+        "ko": "Mitaku는 유럽과 북미 등 여러 지역의 코스프레 창작자를 중심으로 코스프레, 글래머, 누드 화보를 수록하는 성인 사진 아카이브다."
       }
     }
+  },
+  "localizedDescriptions": {
+    "zh-Hans": "以欧美等地角色扮演创作者为主的成人摄影图库，收录角色扮演写真、个人写真与人体摄影套图。",
+    "zh-Hant": "以歐美等地角色扮演創作者為主的成人攝影圖庫，收錄角色扮演寫真、個人寫真與人體攝影組照。",
+    "en": "Mitaku is an adult photography archive featuring cosplay, glamour and nude photo sets by creators from Europe, North America and other regions.",
+    "ja": "Mitakuは欧米などのコスプレクリエイターを中心とした成人向け写真アーカイブ。コスプレ、グラマー、ヌードの写真集を収録する。",
+    "ko": "Mitaku는 유럽과 북미 등 여러 지역의 코스프레 창작자를 중심으로 코스프레, 글래머, 누드 화보를 수록하는 성인 사진 아카이브다."
   }
 }

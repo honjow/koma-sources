@@ -8,7 +8,7 @@ const CLIENT: &str = "Koma-Source-scurry-en/0.1.0";
 const HAS_SETTINGS: bool = true;
 const HAS_FILTERS: bool = true;
 const ORDER_KEY: &str = "chapterOrder_sc";
-const DESCRIPTION: &str = "After humans vanish, a starving mouse colony sends a young scout for food, and he loses his way in a dangerous forest. Detailed painted art makes small-scale survival feel harrowing.";
+const DESCRIPTION: &str = "Scurry is a full-color English-language webcomic by Mac Smith about a colony of mice facing a food shortage after humans disappear.";
 const METADATA: &[u8] = include_bytes!("../metadata.json");
 const SOURCE_INFO: SourceInfo = SourceInfo {
     id: ID,

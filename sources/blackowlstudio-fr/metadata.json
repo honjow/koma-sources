@@ -4,7 +4,7 @@
   "homepage": "https://www.blackowlstudio.com/portfolio-cosplays/",
   "language": "fr",
   "author": "Koma source contributors",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "nsfw": false,
   "contentRating": "suggestive",
   "minAppVersion": "1.5.5",
@@ -212,12 +212,12 @@
         "ko": "Black Owl Studio"
       },
       "source.description": {
-        "zh-Hans": "法国创作搭档玛丽和马埃尔把魔兽世界的铠甲与塞尔达里的骷髅小子做成戏服，照片和制作记录都看得见手艺。",
-        "zh-Hant": "法國創作搭檔瑪麗和馬埃爾把魔獸世界的鎧甲與薩爾達裡的骷髏小子做成戲服，照片和製作紀錄都看得見手藝。",
-        "en": "French makers Marie and Maël bring Warcraft armor and Zelda’s Skull Kid to life. Their costume portraits and build records show the craft behind the characters.",
-        "ja": "フランスのマリーとマエルが『Warcraft』の鎧や『ゼルダ』のスタルキッドを衣装に。キャラクター写真と制作記録から手仕事が伝わります。",
-        "ko": "프랑스의 마리와 마엘이 《워크래프트》 갑옷과 《젤다》의 스컬 키드를 의상으로 구현합니다. 인물 사진과 제작 기록에서 손작업의 디테일을 볼 수 있습니다.",
-        "fr": "Marie et Maël donnent vie aux armures de Warcraft et à Skull Kid de Zelda. Les portraits en costume et les étapes de fabrication révèlent leur savoir-faire."
+        "zh-Hans": "法国角色扮演工作室的法语作品集，收录游戏角色的扮装摄影及服装、铠甲和道具的制作记录。",
+        "zh-Hant": "法國角色扮演工作室的法語作品集，收錄遊戲角色的扮裝攝影及服裝、鎧甲與道具的製作紀錄。",
+        "en": "Black Owl Studio is a French cosplay studio whose French-language portfolio documents video game cosplay and the making of costumes, armor, and props.",
+        "ja": "フランスのコスプレ工房Black Owl Studioのフランス語作品集。ゲームキャラクターのコスプレ写真や、衣装、甲冑、小道具の制作記録を掲載する。",
+        "ko": "프랑스 코스프레 스튜디오 Black Owl Studio의 프랑스어 작품집으로, 게임 캐릭터 코스프레 사진과 의상, 갑옷, 소품의 제작 기록을 수록한다.",
+        "fr": "Black Owl Studio est un atelier français de cosplay. Son portfolio présente des photographies de personnages de jeux vidéo en costume et documente la fabrication des costumes, armures et accessoires."
       },
       "source.author": {
         "zh-Hans": "Koma source contributors",
@@ -233,6 +233,28 @@
         "ja": "公開日順",
         "ko": "게시일 순",
         "fr": "Par date de publication"
+      }
+    }
+  },
+  "localizedDescriptions": {
+    "zh-Hans": "法国角色扮演工作室的法语作品集，收录游戏角色的扮装摄影及服装、铠甲和道具的制作记录。",
+    "zh-Hant": "法國角色扮演工作室的法語作品集，收錄遊戲角色的扮裝攝影及服裝、鎧甲與道具的製作紀錄。",
+    "en": "Black Owl Studio is a French cosplay studio whose French-language portfolio documents video game cosplay and the making of costumes, armor, and props.",
+    "ja": "フランスのコスプレ工房Black Owl Studioのフランス語作品集。ゲームキャラクターのコスプレ写真や、衣装、甲冑、小道具の制作記録を掲載する。",
+    "ko": "프랑스 코스프레 스튜디오 Black Owl Studio의 프랑스어 작품집으로, 게임 캐릭터 코스프레 사진과 의상, 갑옷, 소품의 제작 기록을 수록한다.",
+    "fr": "Black Owl Studio est un atelier français de cosplay. Son portfolio présente des photographies de personnages de jeux vidéo en costume et documente la fabrication des costumes, armures et accessoires."
+  },
+  "presentation": {
+    "version": 1,
+    "defaultLocale": "fr",
+    "texts": {
+      "description": {
+        "zh-Hans": "法国角色扮演工作室的法语作品集，收录游戏角色的扮装摄影及服装、铠甲和道具的制作记录。",
+        "zh-Hant": "法國角色扮演工作室的法語作品集，收錄遊戲角色的扮裝攝影及服裝、鎧甲與道具的製作紀錄。",
+        "en": "Black Owl Studio is a French cosplay studio whose French-language portfolio documents video game cosplay and the making of costumes, armor, and props.",
+        "ja": "フランスのコスプレ工房Black Owl Studioのフランス語作品集。ゲームキャラクターのコスプレ写真や、衣装、甲冑、小道具の制作記録を掲載する。",
+        "ko": "프랑스 코스프레 스튜디오 Black Owl Studio의 프랑스어 작품집으로, 게임 캐릭터 코스프레 사진과 의상, 갑옷, 소품의 제작 기록을 수록한다.",
+        "fr": "Black Owl Studio est un atelier français de cosplay. Son portfolio présente des photographies de personnages de jeux vidéo en costume et documente la fabrication des costumes, armures et accessoires."
       }
     }
   }

@@ -18,7 +18,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     language: "zh",
     author: "Koma",
     description:
-        "漫画160 兼收国产网文改编长篇与日本少年漫画，想在热血修真和王道日漫之间换着追都很顺手。",
+        "漫画160是中文漫画网站，收录中国网络小说改编的长篇漫画及日本少年漫画的中文译本。",
     content_rating: "unknown",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

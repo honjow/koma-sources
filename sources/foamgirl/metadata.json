@@ -10,11 +10,11 @@
     "ko": "FoamGirl"
   },
   "localizedDescriptions": {
-    "zh-Hans": "以国内各大老牌写真机构（秀人网、推女郎、波萝社、尤果网、美媛馆、模范学院等）完整套图见长，同时涵盖日韩泰人像与 Cosplay。",
-    "zh-Hant": "以國內各大老牌寫真機構（秀人網、推女郎、波蘿社、尤果網、美媛館、模範學院等）完整套圖見長，同時涵蓋日韓泰人像與 Cosplay。",
-    "en": "Known for extensive Chinese studio collections (XiuRen, TuiGirl, Bololi, UGirls, MyGirl, MFStar) alongside Japanese, Korean, Thai glamour and cosplay sets.",
-    "ja": "秀人網・推女郎・波蘿社・尤果網など中華圏の定番フォトスタジオ作品が充実した写真集サイト。日韓タイのグラビアやコスプレも揃っています。",
-    "ko": "슈런왕(XiuRen)·투이걸·볼롤리·유걸 등 중화권 대표 스튜디오 화보가 방대하며, 일본·한국·태국 화보와 코스프레도 함께 볼 수 있습니다."
+    "zh-Hans": "亚洲写真图库，以中国摄影工作室的人像套图为主，兼收日韩泰写真和角色扮演摄影。",
+    "zh-Hant": "亞洲寫真圖庫，以中國攝影工作室的人像套圖為主，兼收日韓泰寫真和角色扮演攝影。",
+    "en": "FoamGirl is an Asian photography archive centered on portrait sets by Chinese studios, with additional Japanese, Korean and Thai sets and cosplay photography.",
+    "ja": "FoamGirl は中国の撮影スタジオによるポートレートを中心に、日本・韓国・タイの写真作品やコスプレ写真も収録するアジアの写真アーカイブ。",
+    "ko": "폼걸은 중국 촬영 스튜디오의 인물 화보를 중심으로 일본·한국·태국 화보와 코스프레 사진도 수록하는 아시아 사진 아카이브다."
   },
   "requestLimits": [
     {
@@ -66,11 +66,11 @@
         "ko": "FoamGirl"
       },
       "source.description": {
-        "zh-Hans": "以国内各大老牌写真机构（秀人网、推女郎、波萝社、尤果网、美媛馆、模范学院等）完整套图见长，同时涵盖日韩泰人像与 Cosplay。",
-        "zh-Hant": "以國內各大老牌寫真機構（秀人網、推女郎、波蘿社、尤果網、美媛館、模範學院等）完整套圖見長，同時涵蓋日韓泰人像與 Cosplay。",
-        "en": "Known for extensive Chinese studio collections (XiuRen, TuiGirl, Bololi, UGirls, MyGirl, MFStar) alongside Japanese, Korean, Thai glamour and cosplay sets.",
-        "ja": "秀人網・推女郎・波蘿社・尤果網など中華圏の定番フォトスタジオ作品が充実した写真集サイト。日韓タイのグラビアやコスプレも揃っています。",
-        "ko": "슈런왕(XiuRen)·투이걸·볼롤리·유걸 등 중화권 대표 스튜디오 화보가 방대하며, 일본·한국·태국 화보와 코스프레도 함께 볼 수 있습니다."
+        "zh-Hans": "亚洲写真图库，以中国摄影工作室的人像套图为主，兼收日韩泰写真和角色扮演摄影。",
+        "zh-Hant": "亞洲寫真圖庫，以中國攝影工作室的人像套圖為主，兼收日韓泰寫真和角色扮演攝影。",
+        "en": "FoamGirl is an Asian photography archive centered on portrait sets by Chinese studios, with additional Japanese, Korean and Thai sets and cosplay photography.",
+        "ja": "FoamGirl は中国の撮影スタジオによるポートレートを中心に、日本・韓国・タイの写真作品やコスプレ写真も収録するアジアの写真アーカイブ。",
+        "ko": "폼걸은 중국 촬영 스튜디오의 인물 화보를 중심으로 일본·한국·태국 화보와 코스프레 사진도 수록하는 아시아 사진 아카이브다."
       },
       "listing.latest": {
         "zh-Hans": "最新相册",
@@ -162,6 +162,19 @@
         "en": "Invalid request. Use a category, tag, or keyword on its own.",
         "ja": "リクエストが無効です。カテゴリー、タグ、キーワードは一つだけ指定してください。",
         "ko": "잘못된 요청입니다. 카테고리, 태그 또는 검색어 중 하나만 사용하세요."
+      }
+    }
+  },
+  "presentation": {
+    "version": 1,
+    "defaultLocale": "en",
+    "texts": {
+      "description": {
+        "zh-Hans": "亚洲写真图库，以中国摄影工作室的人像套图为主，兼收日韩泰写真和角色扮演摄影。",
+        "zh-Hant": "亞洲寫真圖庫，以中國攝影工作室的人像套圖為主，兼收日韓泰寫真和角色扮演攝影。",
+        "en": "FoamGirl is an Asian photography archive centered on portrait sets by Chinese studios, with additional Japanese, Korean and Thai sets and cosplay photography.",
+        "ja": "FoamGirl は中国の撮影スタジオによるポートレートを中心に、日本・韓国・タイの写真作品やコスプレ写真も収録するアジアの写真アーカイブ。",
+        "ko": "폼걸은 중국 촬영 스튜디오의 인물 화보를 중심으로 일본·한국·태국 화보와 코스프레 사진도 수록하는 아시아 사진 아카이브다."
       }
     }
   }

@@ -339,11 +339,11 @@
         "ko": "현재 호스트에서 필요한 이미지 복원을 지원하지 않습니다."
       },
       "source.description": {
-        "zh-Hans": "街头群架、校园身份反转，还有拳拳到肉的江湖武斗。这里的英文韩漫连载适合喜欢硬派动作和灰色人物的读者。",
-        "zh-Hant": "街頭群架、校园身分反转，還有拳拳到肉的江湖武鬥。這裡的英文韩漫連載適合喜歡硬派动作和灰色人物的讀者。",
-        "en": "Hive Toon’s English manhwa lineup goes from street brawls and high-school identity switches to brutal martial-arts feuds, with plenty of morally gray characters.",
-        "ja": "街の乱闘、学園での立場の逆転、武林の激しい抗争。ハードなアクションや一筋縄ではいかない人物が好きな読者向けの英語ウェブ漫画がそろいます。",
-        "ko": "길거리 난투, 학교에서 뒤집히는 정체, 거친 무림의 싸움까지. 강렬한 액션과 선악이 뚜렷하지 않은 인물을 좋아하는 독자에게 어울리는 영어 웹툰 연재입니다."
+        "zh-Hans": "Hive Toon 是英文网络漫画网站，主要收录韩国条漫译本，题材包括校园动作、武侠和奇幻。",
+        "zh-Hant": "Hive Toon 是英文網路漫畫網站，主要收錄韓國條漫譯本，題材包括校園動作、武俠和奇幻。",
+        "en": "Hive Toon is an English-language webcomics site focused on translations of Korean webtoons, including school action, martial arts and fantasy series.",
+        "ja": "Hive Toonは韓国ウェブトゥーンの英訳を中心に掲載するサイトで、学園アクション、武侠、ファンタジーなどを扱う。",
+        "ko": "Hive Toon은 한국 웹툰의 영어 번역판을 주로 수록하는 웹만화 사이트로, 학원 액션·무협·판타지 등을 다룬다."
       },
       "filter.provider": {
         "zh-Hans": "原站顺序",
@@ -365,11 +365,11 @@
         "ko": "Hive Toon"
       },
       "description": {
-        "zh-Hans": "街头群架、校园身份反转，还有拳拳到肉的江湖武斗。这里的英文韩漫连载适合喜欢硬派动作和灰色人物的读者。",
-        "zh-Hant": "街頭群架、校园身分反转，還有拳拳到肉的江湖武鬥。這裡的英文韩漫連載適合喜歡硬派动作和灰色人物的讀者。",
-        "en": "Hive Toon’s English manhwa lineup goes from street brawls and high-school identity switches to brutal martial-arts feuds, with plenty of morally gray characters.",
-        "ja": "街の乱闘、学園での立場の逆転、武林の激しい抗争。ハードなアクションや一筋縄ではいかない人物が好きな読者向けの英語ウェブ漫画がそろいます。",
-        "ko": "길거리 난투, 학교에서 뒤집히는 정체, 거친 무림의 싸움까지. 강렬한 액션과 선악이 뚜렷하지 않은 인물을 좋아하는 독자에게 어울리는 영어 웹툰 연재입니다."
+        "zh-Hans": "Hive Toon 是英文网络漫画网站，主要收录韩国条漫译本，题材包括校园动作、武侠和奇幻。",
+        "zh-Hant": "Hive Toon 是英文網路漫畫網站，主要收錄韓國條漫譯本，題材包括校園動作、武俠和奇幻。",
+        "en": "Hive Toon is an English-language webcomics site focused on translations of Korean webtoons, including school action, martial arts and fantasy series.",
+        "ja": "Hive Toonは韓国ウェブトゥーンの英訳を中心に掲載するサイトで、学園アクション、武侠、ファンタジーなどを扱う。",
+        "ko": "Hive Toon은 한국 웹툰의 영어 번역판을 주로 수록하는 웹만화 사이트로, 학원 액션·무협·판타지 등을 다룬다."
       }
     }
   },
@@ -411,5 +411,12 @@
       "processing": "Use the official native 512x527 header mark, not the blurred 180px/PWA derivatives. Flood-fill only background connected to the outer image border, stopping at the complete original red ring; remove outside matte/shadow, retain inner black/red artwork. Crop transparent exterior and center at native resolution, no upscaling or redraw."
     }
   },
-  "version": "0.1.1"
+  "version": "0.1.2",
+  "localizedDescriptions": {
+    "zh-Hans": "Hive Toon 是英文网络漫画网站，主要收录韩国条漫译本，题材包括校园动作、武侠和奇幻。",
+    "zh-Hant": "Hive Toon 是英文網路漫畫網站，主要收錄韓國條漫譯本，題材包括校園動作、武俠和奇幻。",
+    "en": "Hive Toon is an English-language webcomics site focused on translations of Korean webtoons, including school action, martial arts and fantasy series.",
+    "ja": "Hive Toonは韓国ウェブトゥーンの英訳を中心に掲載するサイトで、学園アクション、武侠、ファンタジーなどを扱う。",
+    "ko": "Hive Toon은 한국 웹툰의 영어 번역판을 주로 수록하는 웹만화 사이트로, 학원 액션·무협·판타지 등을 다룬다."
+  }
 }

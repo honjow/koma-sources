@@ -1,22 +1,22 @@
 {
-  "version": "0.1.3",
+  "version": "0.1.4",
   "localizedDescriptions": {
-    "zh-Hans": "薮野展也绘制的官方漫画《DIGIMON DREAMERS》中文版。爱打游戏的鼓堂律被召进数码世界，和自己养大的脉冲兽一起寻找打破进化诅咒的办法。",
-    "zh-Hant": "藪野展也繪製的官方漫畫《DIGIMON DREAMERS》中文版。愛打電動的鼓堂律被召進數碼世界，和自己培育的脈衝獸一起尋找打破進化詛咒的方法。",
-    "en": "The official Chinese edition of Tenya Yabuno’s DIGIMON DREAMERS. A boy who loves video games is summoned into the Digital World, where he helps the Pulsemon he raised break a curse that keeps it from evolving.",
-    "ja": "やぶのてんやが描く公式漫画『DIGIMON DREAMERS』の中国語版。ゲーム好きの鼓堂リツがデジタルワールドに呼び出され、育てていたパルスモンと進化を封じる呪いに挑みます。",
-    "ko": "야부노 텐야의 공식 만화 《DIGIMON DREAMERS》 중국어판입니다. 게임을 좋아하는 소년이 디지털 월드로 소환되어 자신이 키운 펄스몬과 함께 진화를 막는 저주를 풀 방법을 찾습니다."
+    "zh-Hans": "数码宝贝官网发布的《DIGIMON DREAMERS》中文版，由薮野展也绘制，以少年鼓堂律与脉冲兽为主角。",
+    "zh-Hant": "數碼寶貝官網發布的《DIGIMON DREAMERS》中文版，由藪野展也繪製，以少年鼓堂律與脈衝獸為主角。",
+    "en": "The official Digimon website publishes the Chinese edition of DIGIMON DREAMERS, a manga illustrated by Tenya Yabuno and starring Ritsu Kodo and Pulsemon.",
+    "ja": "デジモン公式サイトが公開する、やぶのてんや作画の漫画『DIGIMON DREAMERS』の中国語版。鼓堂リツとパルスモンを主人公とする。",
+    "ko": "디지몬 공식 사이트가 공개한 《디지몬 드리머즈》 중국어판이다. 야부노 덴야가 그림을 맡았으며 소년 코도 리츠와 펄스몬이 주인공이다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hans",
     "texts": {
       "description": {
-        "zh-Hans": "薮野展也绘制的官方漫画《DIGIMON DREAMERS》中文版。爱打游戏的鼓堂律被召进数码世界，和自己养大的脉冲兽一起寻找打破进化诅咒的办法。",
-        "zh-Hant": "藪野展也繪製的官方漫畫《DIGIMON DREAMERS》中文版。愛打電動的鼓堂律被召進數碼世界，和自己培育的脈衝獸一起尋找打破進化詛咒的方法。",
-        "en": "The official Chinese edition of Tenya Yabuno’s DIGIMON DREAMERS. A boy who loves video games is summoned into the Digital World, where he helps the Pulsemon he raised break a curse that keeps it from evolving.",
-        "ja": "やぶのてんやが描く公式漫画『DIGIMON DREAMERS』の中国語版。ゲーム好きの鼓堂リツがデジタルワールドに呼び出され、育てていたパルスモンと進化を封じる呪いに挑みます。",
-        "ko": "야부노 텐야의 공식 만화 《DIGIMON DREAMERS》 중국어판입니다. 게임을 좋아하는 소년이 디지털 월드로 소환되어 자신이 키운 펄스몬과 함께 진화를 막는 저주를 풀 방법을 찾습니다."
+        "zh-Hans": "数码宝贝官网发布的《DIGIMON DREAMERS》中文版，由薮野展也绘制，以少年鼓堂律与脉冲兽为主角。",
+        "zh-Hant": "數碼寶貝官網發布的《DIGIMON DREAMERS》中文版，由藪野展也繪製，以少年鼓堂律與脈衝獸為主角。",
+        "en": "The official Digimon website publishes the Chinese edition of DIGIMON DREAMERS, a manga illustrated by Tenya Yabuno and starring Ritsu Kodo and Pulsemon.",
+        "ja": "デジモン公式サイトが公開する、やぶのてんや作画の漫画『DIGIMON DREAMERS』の中国語版。鼓堂リツとパルスモンを主人公とする。",
+        "ko": "디지몬 공식 사이트가 공개한 《디지몬 드리머즈》 중국어판이다. 야부노 덴야가 그림을 맡았으며 소년 코도 리츠와 펄스몬이 주인공이다."
       }
     }
   },
@@ -31,11 +31,11 @@
     "defaultLocale": "zh-Hans",
     "messages": {
       "source.description": {
-        "zh-Hans": "薮野展也绘制的官方漫画《DIGIMON DREAMERS》中文版。爱打游戏的鼓堂律被召进数码世界，和自己养大的脉冲兽一起寻找打破进化诅咒的办法。",
-        "zh-Hant": "藪野展也繪製的官方漫畫《DIGIMON DREAMERS》中文版。愛打電動的鼓堂律被召進數碼世界，和自己培育的脈衝獸一起尋找打破進化詛咒的方法。",
-        "en": "The official Chinese edition of Tenya Yabuno’s DIGIMON DREAMERS. A boy who loves video games is summoned into the Digital World, where he helps the Pulsemon he raised break a curse that keeps it from evolving.",
-        "ja": "やぶのてんやが描く公式漫画『DIGIMON DREAMERS』の中国語版。ゲーム好きの鼓堂リツがデジタルワールドに呼び出され、育てていたパルスモンと進化を封じる呪いに挑みます。",
-        "ko": "야부노 텐야의 공식 만화 《DIGIMON DREAMERS》 중국어판입니다. 게임을 좋아하는 소년이 디지털 월드로 소환되어 자신이 키운 펄스몬과 함께 진화를 막는 저주를 풀 방법을 찾습니다."
+        "zh-Hans": "数码宝贝官网发布的《DIGIMON DREAMERS》中文版，由薮野展也绘制，以少年鼓堂律与脉冲兽为主角。",
+        "zh-Hant": "數碼寶貝官網發布的《DIGIMON DREAMERS》中文版，由藪野展也繪製，以少年鼓堂律與脈衝獸為主角。",
+        "en": "The official Digimon website publishes the Chinese edition of DIGIMON DREAMERS, a manga illustrated by Tenya Yabuno and starring Ritsu Kodo and Pulsemon.",
+        "ja": "デジモン公式サイトが公開する、やぶのてんや作画の漫画『DIGIMON DREAMERS』の中国語版。鼓堂リツとパルスモンを主人公とする。",
+        "ko": "디지몬 공식 사이트가 공개한 《디지몬 드리머즈》 중국어판이다. 야부노 덴야가 그림을 맡았으며 소년 코도 리츠와 펄스몬이 주인공이다."
       }
     }
   }

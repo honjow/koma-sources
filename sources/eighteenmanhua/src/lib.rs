@@ -23,7 +23,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "18漫画主打繁体中文版成人韩漫，尤其多见都市情感题材和分季长篇。部分作品还收录番外和作者后记。",
+    description: "18漫画是韩国成人漫画的繁体中文译本网站，收录都市情感题材及分季连载。",
     content_rating: "unknown",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

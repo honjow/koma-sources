@@ -51,32 +51,32 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "BOOK☆WALKER 台版把日漫的繁中单行本、台湾原创漫画和独家的「店长创作祭」作品集放进同一家电子书店。很多卷可以先翻几页，看看台版翻译和排版合不合口味。",
-        "zh-Hant": "BOOK☆WALKER 台版把日漫的繁中單行本、台灣原創漫畫和獨家的「店長創作祭」作品集放進同一家電子書店。許多卷冊可以先試閱幾頁，看看台版翻譯和排版合不合口味。",
-        "en": "BOOK☆WALKER Taiwan brings Traditional Chinese volumes of Japanese manga, original Taiwanese comics, and exclusive Store Manager Creation Festival anthologies into one bookstore. Many volumes offer a preview so you can sample the translation and layout.",
-        "ja": "BOOK☆WALKER台湾版は、日本漫画の繁体字版単行本と台湾オリジナル漫画、独占配信の「店長創作祭」作品集をそろえる電子書店です。試し読みできる巻も多く、台湾版の訳やレイアウトを購入前に確かめられます。",
-        "ko": "BOOK☆WALKER 대만판은 일본 만화의 번체 중국어 단행본, 대만 오리지널 만화, 독점 ‘점장 창작제’ 작품집을 한데 모은 전자책 서점입니다. 미리보기를 제공하는 권이 많아 대만판 번역과 편집을 살펴볼 수 있습니다."
+        "zh-Hans": "台湾电子书店BOOK☆WALKER的漫画书目，涵盖日本漫画的繁体中文版及台湾原创漫画，并刊载部分试读章节。",
+        "zh-Hant": "臺灣電子書店BOOK☆WALKER的漫畫書目，涵蓋日本漫畫的繁體中文版及臺灣原創漫畫，並刊載部分試閱章節。",
+        "en": "The comics catalog of BOOK☆WALKER Taiwan includes Traditional Chinese editions of Japanese manga and original Taiwanese comics. Selected titles have preview chapters.",
+        "ja": "台湾の電子書籍ストアBOOK☆WALKERの漫画部門。日本の漫画の繁体字中国語版や台湾のオリジナル漫画を扱い、一部の作品に試し読みを掲載する。",
+        "ko": "대만 전자책 서점 BOOK☆WALKER의 만화 부문으로, 일본 만화의 번체 중국어판과 대만 창작 만화를 취급하며 일부 작품의 미리보기를 게재한다."
       }
     }
   },
-  "version": "0.1.5",
+  "version": "0.1.6",
   "localizedDescriptions": {
-    "zh-Hans": "BOOK☆WALKER 台版把日漫的繁中单行本、台湾原创漫画和独家的「店长创作祭」作品集放进同一家电子书店。很多卷可以先翻几页，看看台版翻译和排版合不合口味。",
-    "zh-Hant": "BOOK☆WALKER 台版把日漫的繁中單行本、台灣原創漫畫和獨家的「店長創作祭」作品集放進同一家電子書店。許多卷冊可以先試閱幾頁，看看台版翻譯和排版合不合口味。",
-    "en": "BOOK☆WALKER Taiwan brings Traditional Chinese volumes of Japanese manga, original Taiwanese comics, and exclusive Store Manager Creation Festival anthologies into one bookstore. Many volumes offer a preview so you can sample the translation and layout.",
-    "ja": "BOOK☆WALKER台湾版は、日本漫画の繁体字版単行本と台湾オリジナル漫画、独占配信の「店長創作祭」作品集をそろえる電子書店です。試し読みできる巻も多く、台湾版の訳やレイアウトを購入前に確かめられます。",
-    "ko": "BOOK☆WALKER 대만판은 일본 만화의 번체 중국어 단행본, 대만 오리지널 만화, 독점 ‘점장 창작제’ 작품집을 한데 모은 전자책 서점입니다. 미리보기를 제공하는 권이 많아 대만판 번역과 편집을 살펴볼 수 있습니다."
+    "zh-Hans": "台湾电子书店BOOK☆WALKER的漫画书目，涵盖日本漫画的繁体中文版及台湾原创漫画，并刊载部分试读章节。",
+    "zh-Hant": "臺灣電子書店BOOK☆WALKER的漫畫書目，涵蓋日本漫畫的繁體中文版及臺灣原創漫畫，並刊載部分試閱章節。",
+    "en": "The comics catalog of BOOK☆WALKER Taiwan includes Traditional Chinese editions of Japanese manga and original Taiwanese comics. Selected titles have preview chapters.",
+    "ja": "台湾の電子書籍ストアBOOK☆WALKERの漫画部門。日本の漫画の繁体字中国語版や台湾のオリジナル漫画を扱い、一部の作品に試し読みを掲載する。",
+    "ko": "대만 전자책 서점 BOOK☆WALKER의 만화 부문으로, 일본 만화의 번체 중국어판과 대만 창작 만화를 취급하며 일부 작품의 미리보기를 게재한다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hant",
     "texts": {
       "description": {
-        "zh-Hans": "BOOK☆WALKER 台版把日漫的繁中单行本、台湾原创漫画和独家的「店长创作祭」作品集放进同一家电子书店。很多卷可以先翻几页，看看台版翻译和排版合不合口味。",
-        "zh-Hant": "BOOK☆WALKER 台版把日漫的繁中單行本、台灣原創漫畫和獨家的「店長創作祭」作品集放進同一家電子書店。許多卷冊可以先試閱幾頁，看看台版翻譯和排版合不合口味。",
-        "en": "BOOK☆WALKER Taiwan brings Traditional Chinese volumes of Japanese manga, original Taiwanese comics, and exclusive Store Manager Creation Festival anthologies into one bookstore. Many volumes offer a preview so you can sample the translation and layout.",
-        "ja": "BOOK☆WALKER台湾版は、日本漫画の繁体字版単行本と台湾オリジナル漫画、独占配信の「店長創作祭」作品集をそろえる電子書店です。試し読みできる巻も多く、台湾版の訳やレイアウトを購入前に確かめられます。",
-        "ko": "BOOK☆WALKER 대만판은 일본 만화의 번체 중국어 단행본, 대만 오리지널 만화, 독점 ‘점장 창작제’ 작품집을 한데 모은 전자책 서점입니다. 미리보기를 제공하는 권이 많아 대만판 번역과 편집을 살펴볼 수 있습니다."
+        "zh-Hans": "台湾电子书店BOOK☆WALKER的漫画书目，涵盖日本漫画的繁体中文版及台湾原创漫画，并刊载部分试读章节。",
+        "zh-Hant": "臺灣電子書店BOOK☆WALKER的漫畫書目，涵蓋日本漫畫的繁體中文版及臺灣原創漫畫，並刊載部分試閱章節。",
+        "en": "The comics catalog of BOOK☆WALKER Taiwan includes Traditional Chinese editions of Japanese manga and original Taiwanese comics. Selected titles have preview chapters.",
+        "ja": "台湾の電子書籍ストアBOOK☆WALKERの漫画部門。日本の漫画の繁体字中国語版や台湾のオリジナル漫画を扱い、一部の作品に試し読みを掲載する。",
+        "ko": "대만 전자책 서점 BOOK☆WALKER의 만화 부문으로, 일본 만화의 번체 중국어판과 대만 창작 만화를 취급하며 일부 작품의 미리보기를 게재한다."
       }
     }
   }

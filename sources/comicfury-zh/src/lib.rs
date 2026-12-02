@@ -15,7 +15,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     language: "zh",
     author: "Koma",
     description:
-        "从中文短篇到长线连载，漫画家在各自的作品站更新，也常在画页下写创作手记。读完一页还能看看作者当时怎么想。",
+        "独立网络漫画托管社区 Comic Fury 的中文分区，收录创作者在自建站点发布的中文网络漫画。",
     content_rating: "nsfw",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

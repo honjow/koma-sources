@@ -9,7 +9,7 @@ const CLIENT: &str = concat!(
     env!("CARGO_PKG_VERSION")
 );
 const HAS_FILTERS: bool = true;
-const DESCRIPTION: &str = "香港知识产权署为青少年推出的简体中文漫画。从课堂复印、网上下载谈到商标和专利，还有一组把《孙子兵法》用来讲知识产权保护的漫画。";
+const DESCRIPTION: &str = "香港知识产权署发布的简体中文青少年漫画，以校园和网络生活为例，介绍版权、商标及专利知识。";
 const RATING: &str = "safe";
 const METADATA: &[u8] = include_bytes!("../metadata.json");
 const SOURCE_INFO: SourceInfo = SourceInfo {

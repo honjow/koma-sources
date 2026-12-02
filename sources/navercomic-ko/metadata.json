@@ -30,11 +30,11 @@
     "defaultLocale": "zh-Hans",
     "messages": {
       "source.description": {
-        "zh-Hans": "韩国正版条漫的连载阵地，每周七天都有各自的追更日程，也能看到新人从挑战漫画起步、一路走向正式连载的作品。",
-        "zh-Hant": "韓國正版條漫的連載陣地，每週七天都有各自的追更日程，也能看到新人從挑戰漫畫起步、一路走向正式連載的作品。",
-        "en": "An official Korean webtoon hub with a different lineup for each day of the week. Its Challenge section lets readers see emerging creators on their way toward official serialization.",
-        "ja": "韓国の公式縦読み漫画が曜日ごとに連載されるサイト。「チャレンジ漫画」では、新人作家が正式連載を目指して発表する作品にも出会えます。",
-        "ko": "요일마다 다른 작품이 연재되는 한국 정식 웹툰 플랫폼입니다. 도전만화에서 시작해 정식 연재에 도전하는 신인 작가의 작품도 만날 수 있습니다."
+        "zh-Hans": "韩国网络漫画平台 NAVER Webtoon 的韩语站，刊载签约连载与挑战漫画栏目的投稿作品。",
+        "zh-Hant": "韓國網路漫畫平台 NAVER Webtoon 的韓語站，刊載簽約連載與挑戰漫畫專區的投稿作品。",
+        "en": "The Korean-language site of NAVER Webtoon publishes contracted series and user submissions through its Challenge Comics section.",
+        "ja": "韓国のウェブ漫画サービスNAVER WEBTOONの韓国語版で、契約連載と「挑戦漫画」コーナーへの投稿作品を掲載する。",
+        "ko": "네이버웹툰의 한국어 서비스로, 정식 연재작과 도전만화 코너에 투고된 작품을 함께 싣는다."
       },
       "listing.popular": {
         "zh-Hans": "热门",
@@ -74,24 +74,24 @@
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "韩国正版条漫的连载阵地，每周七天都有各自的追更日程，也能看到新人从挑战漫画起步、一路走向正式连载的作品。",
-    "zh-Hant": "韓國正版條漫的連載陣地，每週七天都有各自的追更日程，也能看到新人從挑戰漫畫起步、一路走向正式連載的作品。",
-    "en": "An official Korean webtoon hub with a different lineup for each day of the week. Its Challenge section lets readers see emerging creators on their way toward official serialization.",
-    "ja": "韓国の公式縦読み漫画が曜日ごとに連載されるサイト。「チャレンジ漫画」では、新人作家が正式連載を目指して発表する作品にも出会えます。",
-    "ko": "요일마다 다른 작품이 연재되는 한국 정식 웹툰 플랫폼입니다. 도전만화에서 시작해 정식 연재에 도전하는 신인 작가의 작품도 만날 수 있습니다."
+    "zh-Hans": "韩国网络漫画平台 NAVER Webtoon 的韩语站，刊载签约连载与挑战漫画栏目的投稿作品。",
+    "zh-Hant": "韓國網路漫畫平台 NAVER Webtoon 的韓語站，刊載簽約連載與挑戰漫畫專區的投稿作品。",
+    "en": "The Korean-language site of NAVER Webtoon publishes contracted series and user submissions through its Challenge Comics section.",
+    "ja": "韓国のウェブ漫画サービスNAVER WEBTOONの韓国語版で、契約連載と「挑戦漫画」コーナーへの投稿作品を掲載する。",
+    "ko": "네이버웹툰의 한국어 서비스로, 정식 연재작과 도전만화 코너에 투고된 작품을 함께 싣는다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hans",
     "texts": {
       "description": {
-        "zh-Hans": "韩国正版条漫的连载阵地，每周七天都有各自的追更日程，也能看到新人从挑战漫画起步、一路走向正式连载的作品。",
-        "zh-Hant": "韓國正版條漫的連載陣地，每週七天都有各自的追更日程，也能看到新人從挑戰漫畫起步、一路走向正式連載的作品。",
-        "en": "An official Korean webtoon hub with a different lineup for each day of the week. Its Challenge section lets readers see emerging creators on their way toward official serialization.",
-        "ja": "韓国の公式縦読み漫画が曜日ごとに連載されるサイト。「チャレンジ漫画」では、新人作家が正式連載を目指して発表する作品にも出会えます。",
-        "ko": "요일마다 다른 작품이 연재되는 한국 정식 웹툰 플랫폼입니다. 도전만화에서 시작해 정식 연재에 도전하는 신인 작가의 작품도 만날 수 있습니다."
+        "zh-Hans": "韩国网络漫画平台 NAVER Webtoon 的韩语站，刊载签约连载与挑战漫画栏目的投稿作品。",
+        "zh-Hant": "韓國網路漫畫平台 NAVER Webtoon 的韓語站，刊載簽約連載與挑戰漫畫專區的投稿作品。",
+        "en": "The Korean-language site of NAVER Webtoon publishes contracted series and user submissions through its Challenge Comics section.",
+        "ja": "韓国のウェブ漫画サービスNAVER WEBTOONの韓国語版で、契約連載と「挑戦漫画」コーナーへの投稿作品を掲載する。",
+        "ko": "네이버웹툰의 한국어 서비스로, 정식 연재작과 도전만화 코너에 투고된 작품을 함께 싣는다."
       }
     }
   },
-  "version": "0.1.2"
+  "version": "0.1.3"
 }

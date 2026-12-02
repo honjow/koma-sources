@@ -22,32 +22,32 @@
     "defaultLocale": "zh-Hans",
     "messages": {
       "source.description": {
-        "zh-Hans": "鸟鸟韩漫主打中文成人韩漫长篇，新开的校园和职场故事，与已经连载数季的作品都能读到。许多话有自己的标题，隔一阵回来续看也容易接上剧情。",
-        "zh-Hant": "鳥鳥韓漫主打中文成人韓漫長篇，新開的校園與職場故事，以及已連載數季的作品都能讀到。不少話各有標題，隔一陣子回來也容易接上劇情。",
-        "en": "NNHanman focuses on long-form Korean adult comics in Chinese, from new campus and workplace stories to series several seasons in. Many episodes have their own titles, making it easier to pick up the story after a break.",
-        "ja": "鳥鳥韓漫は中国語で読める韓国の成人向け長編が中心です。学園や職場を舞台にした新作も、数シーズン続くシリーズもあり、各話の題名が続きを思い出す手がかりになります。",
-        "ko": "냐오냐오한만은 중국어로 읽는 한국 성인 장편 만화가 중심입니다. 캠퍼스와 직장을 배경으로 한 신작부터 여러 시즌 이어진 작품까지 있으며, 회차별 제목이 있어 쉬었다 돌아와도 줄거리를 이어가기 쉽습니다."
+        "zh-Hans": "鸟鸟韩漫是收录韩国成人网络漫画中文译本的网站，书目以分话发行的长篇连载为主。",
+        "zh-Hant": "鳥鳥韓漫是收錄韓國成人網路漫畫中文譯本的網站，書目以分話發行的長篇連載為主。",
+        "en": "NNHanman catalogs Chinese translations of Korean adult webcomics, primarily long-form series published in episodes.",
+        "ja": "鳥鳥韓漫は韓国の成人向けウェブ漫画の中国語訳を収録するサイトで、各話に分けて刊行される長編連載を中心とする。",
+        "ko": "냐오냐오한만은 한국 성인 웹만화의 중국어 번역본을 수록하는 사이트로, 회차별로 발행되는 장편 연재물이 중심이다."
       }
     }
   },
-  "version": "0.1.8",
+  "version": "0.1.9",
   "localizedDescriptions": {
-    "zh-Hans": "鸟鸟韩漫主打中文成人韩漫长篇，新开的校园和职场故事，与已经连载数季的作品都能读到。许多话有自己的标题，隔一阵回来续看也容易接上剧情。",
-    "zh-Hant": "鳥鳥韓漫主打中文成人韓漫長篇，新開的校園與職場故事，以及已連載數季的作品都能讀到。不少話各有標題，隔一陣子回來也容易接上劇情。",
-    "en": "NNHanman focuses on long-form Korean adult comics in Chinese, from new campus and workplace stories to series several seasons in. Many episodes have their own titles, making it easier to pick up the story after a break.",
-    "ja": "鳥鳥韓漫は中国語で読める韓国の成人向け長編が中心です。学園や職場を舞台にした新作も、数シーズン続くシリーズもあり、各話の題名が続きを思い出す手がかりになります。",
-    "ko": "냐오냐오한만은 중국어로 읽는 한국 성인 장편 만화가 중심입니다. 캠퍼스와 직장을 배경으로 한 신작부터 여러 시즌 이어진 작품까지 있으며, 회차별 제목이 있어 쉬었다 돌아와도 줄거리를 이어가기 쉽습니다."
+    "zh-Hans": "鸟鸟韩漫是收录韩国成人网络漫画中文译本的网站，书目以分话发行的长篇连载为主。",
+    "zh-Hant": "鳥鳥韓漫是收錄韓國成人網路漫畫中文譯本的網站，書目以分話發行的長篇連載為主。",
+    "en": "NNHanman catalogs Chinese translations of Korean adult webcomics, primarily long-form series published in episodes.",
+    "ja": "鳥鳥韓漫は韓国の成人向けウェブ漫画の中国語訳を収録するサイトで、各話に分けて刊行される長編連載を中心とする。",
+    "ko": "냐오냐오한만은 한국 성인 웹만화의 중국어 번역본을 수록하는 사이트로, 회차별로 발행되는 장편 연재물이 중심이다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hans",
     "texts": {
       "description": {
-        "zh-Hans": "鸟鸟韩漫主打中文成人韩漫长篇，新开的校园和职场故事，与已经连载数季的作品都能读到。许多话有自己的标题，隔一阵回来续看也容易接上剧情。",
-        "zh-Hant": "鳥鳥韓漫主打中文成人韓漫長篇，新開的校園與職場故事，以及已連載數季的作品都能讀到。不少話各有標題，隔一陣子回來也容易接上劇情。",
-        "en": "NNHanman focuses on long-form Korean adult comics in Chinese, from new campus and workplace stories to series several seasons in. Many episodes have their own titles, making it easier to pick up the story after a break.",
-        "ja": "鳥鳥韓漫は中国語で読める韓国の成人向け長編が中心です。学園や職場を舞台にした新作も、数シーズン続くシリーズもあり、各話の題名が続きを思い出す手がかりになります。",
-        "ko": "냐오냐오한만은 중국어로 읽는 한국 성인 장편 만화가 중심입니다. 캠퍼스와 직장을 배경으로 한 신작부터 여러 시즌 이어진 작품까지 있으며, 회차별 제목이 있어 쉬었다 돌아와도 줄거리를 이어가기 쉽습니다."
+        "zh-Hans": "鸟鸟韩漫是收录韩国成人网络漫画中文译本的网站，书目以分话发行的长篇连载为主。",
+        "zh-Hant": "鳥鳥韓漫是收錄韓國成人網路漫畫中文譯本的網站，書目以分話發行的長篇連載為主。",
+        "en": "NNHanman catalogs Chinese translations of Korean adult webcomics, primarily long-form series published in episodes.",
+        "ja": "鳥鳥韓漫は韓国の成人向けウェブ漫画の中国語訳を収録するサイトで、各話に分けて刊行される長編連載を中心とする。",
+        "ko": "냐오냐오한만은 한국 성인 웹만화의 중국어 번역본을 수록하는 사이트로, 회차별로 발행되는 장편 연재물이 중심이다."
       }
     }
   }

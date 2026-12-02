@@ -27,33 +27,33 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "面向成年读者的中文同人志与成人漫画图集，作者、社团和原作出处会随本子标注，译本也保留原有的画集脉络。",
-        "zh-Hant": "面向成年讀者的中文同人誌與成人漫畫圖集，作者、社團和原作出處會隨本子標註，譯本也保留原有的畫集脈絡。",
-        "en": "A Chinese-language collection of adult manga and doujinshi for adults, with creator, circle and source-series credits that help place translated books in context.",
-        "ja": "成人向け同人誌や漫画の中国語アーカイブ。作者・サークル・原作の情報が添えられ、翻訳版でも作品の背景をたどれます。",
-        "ko": "성인 독자를 위한 중국어 성인 만화와 동인지 모음입니다. 작가, 서클, 원작 정보가 함께 표시되어 번역본의 출처와 맥락도 살펴볼 수 있습니다."
+        "zh-Hans": "NHentai.to 的中文书目收录成人同人志与漫画译本，并标注作者、创作社团及原作来源。",
+        "zh-Hant": "NHentai.to 的中文書目收錄成人同人誌與漫畫譯本，並標註作者、創作社團及原作來源。",
+        "en": "The Chinese-language catalog of NHentai.to collects adult dōjinshi and translated comics, with credits for creators, circles, and source works.",
+        "ja": "NHentai.toの中国語作品一覧は、成人向け同人誌や漫画の翻訳版を収録し、作者、サークル、原作を表記する。",
+        "ko": "NHentai.to의 중국어 목록은 성인 동인지와 만화 번역본을 수록하며 작가, 창작 서클, 원작을 표기한다."
       }
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "面向成年读者的中文同人志与成人漫画图集，作者、社团和原作出处会随本子标注，译本也保留原有的画集脉络。",
-    "zh-Hant": "面向成年讀者的中文同人誌與成人漫畫圖集，作者、社團和原作出處會隨本子標註，譯本也保留原有的畫集脈絡。",
-    "en": "A Chinese-language collection of adult manga and doujinshi for adults, with creator, circle and source-series credits that help place translated books in context.",
-    "ja": "成人向け同人誌や漫画の中国語アーカイブ。作者・サークル・原作の情報が添えられ、翻訳版でも作品の背景をたどれます。",
-    "ko": "성인 독자를 위한 중국어 성인 만화와 동인지 모음입니다. 작가, 서클, 원작 정보가 함께 표시되어 번역본의 출처와 맥락도 살펴볼 수 있습니다."
+    "zh-Hans": "NHentai.to 的中文书目收录成人同人志与漫画译本，并标注作者、创作社团及原作来源。",
+    "zh-Hant": "NHentai.to 的中文書目收錄成人同人誌與漫畫譯本，並標註作者、創作社團及原作來源。",
+    "en": "The Chinese-language catalog of NHentai.to collects adult dōjinshi and translated comics, with credits for creators, circles, and source works.",
+    "ja": "NHentai.toの中国語作品一覧は、成人向け同人誌や漫画の翻訳版を収録し、作者、サークル、原作を表記する。",
+    "ko": "NHentai.to의 중국어 목록은 성인 동인지와 만화 번역본을 수록하며 작가, 창작 서클, 원작을 표기한다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hant",
     "texts": {
       "description": {
-        "zh-Hans": "面向成年读者的中文同人志与成人漫画图集，作者、社团和原作出处会随本子标注，译本也保留原有的画集脉络。",
-        "zh-Hant": "面向成年讀者的中文同人誌與成人漫畫圖集，作者、社團和原作出處會隨本子標註，譯本也保留原有的畫集脈絡。",
-        "en": "A Chinese-language collection of adult manga and doujinshi for adults, with creator, circle and source-series credits that help place translated books in context.",
-        "ja": "成人向け同人誌や漫画の中国語アーカイブ。作者・サークル・原作の情報が添えられ、翻訳版でも作品の背景をたどれます。",
-        "ko": "성인 독자를 위한 중국어 성인 만화와 동인지 모음입니다. 작가, 서클, 원작 정보가 함께 표시되어 번역본의 출처와 맥락도 살펴볼 수 있습니다."
+        "zh-Hans": "NHentai.to 的中文书目收录成人同人志与漫画译本，并标注作者、创作社团及原作来源。",
+        "zh-Hant": "NHentai.to 的中文書目收錄成人同人誌與漫畫譯本，並標註作者、創作社團及原作來源。",
+        "en": "The Chinese-language catalog of NHentai.to collects adult dōjinshi and translated comics, with credits for creators, circles, and source works.",
+        "ja": "NHentai.toの中国語作品一覧は、成人向け同人誌や漫画の翻訳版を収録し、作者、サークル、原作を表記する。",
+        "ko": "NHentai.to의 중국어 목록은 성인 동인지와 만화 번역본을 수록하며 작가, 창작 서클, 원작을 표기한다."
       }
     }
   },
-  "version": "0.1.12"
+  "version": "0.1.13"
 }

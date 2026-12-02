@@ -15,7 +15,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "在 GlobalComix 找簡體中文數位漫畫，可以讀到獨立作者自己發表的作品。從逐頁翻閱的漫畫到手機上往下滑的條漫，兩種畫法都能探索。",
+    description: "數位漫畫平台 GlobalComix 的簡體中文目錄，收錄獨立創作者發布的分頁漫畫和直式條漫。",
     content_rating: "nsfw",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

@@ -43,7 +43,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "再漫畫把國產網路連載和日漫、韓漫放在同一個中文書庫，除了追更，還能從章節吐槽裡看到讀者對劇情反轉的即時反應。",
+    description: "再漫畫是中文網路漫畫網站，收錄中國原創網路連載與日語、韓語漫畫的中文譯作，並設有章節留言。",
     content_rating: "unknown",
 };
 

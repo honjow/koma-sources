@@ -23,7 +23,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "腾讯动漫以原创国漫连载见长，从《一人之下》的民间异人江湖到《狐妖小红娘》的前世情缘，也能找到引进的日本漫画。",
+    description: "腾讯旗下中文数字漫画发行平台，刊载《一人之下》《狐妖小红娘》等国产原创连载及引进的日本漫画。",
     content_rating: "safe",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

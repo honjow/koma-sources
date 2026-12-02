@@ -10,11 +10,11 @@
     "ko": "매거진 포켓"
   },
   "localizedDescriptions": {
-    "zh-Hans": "讲谈社的日语漫画平台，《防风少年》在这里首发。除了擅长用打斗写友情的自家原创，也能同步追《蓝色监狱》这类 Magazine 杂志热门连载。",
-    "zh-Hant": "講談社的日語漫畫平台，《WIND BREAKER—防風少年—》在這裡首發。除了透過打鬥描寫友情的平台原創，也能同步追《BLUE LOCK 藍色監獄》等 Magazine 雜誌熱門連載。",
-    "en": "Kodansha’s Magazine Pocket is where WIND BREAKER debuted. Its in-house originals sit alongside hit Magazine serials such as BLUE LOCK, making it a good stop for both street-fighting drama and competitive sports manga.",
-    "ja": "講談社のマガポケは『WIND BREAKER』が連載を始めた場所。仲間との絆を描くアクションなどのマガポケオリジナルに加え、『ブルーロック』のようなマガジンの人気連載も追いかけられます。",
-    "ko": "《윈드 브레이커》가 첫 연재를 시작한 고단샤의 일본어 만화 플랫폼입니다. 우정과 싸움을 그린 오리지널 만화부터 《블루 록》 같은 매거진의 인기 연재작도 함께 볼 수 있습니다."
+    "zh-Hans": "讲谈社旗下日语漫画平台，刊载平台原创连载及《周刊少年 Magazine》《别册少年 Magazine》等杂志作品。",
+    "zh-Hant": "講談社旗下日語漫畫平台，刊載平台原創連載及《週刊少年 Magazine》《別冊少年 Magazine》等雜誌作品。",
+    "en": "Magazine Pocket is Kodansha’s Japanese digital comics platform for original series and titles from magazines including Weekly Shōnen Magazine and Bessatsu Shōnen Magazine.",
+    "ja": "マガポケは講談社の漫画配信サービス。オリジナル連載のほか、『週刊少年マガジン』『別冊少年マガジン』などの掲載作品を配信する。",
+    "ko": "매거진 포켓은 고단샤의 일본어 만화 플랫폼으로, 자체 연재작과 《주간 소년 매거진》, 《별책 소년 매거진》 등의 잡지 연재작을 게재한다."
   },
   "requiredImageDecodes": [
     "wasm_image_v1"
@@ -72,11 +72,11 @@
         "ko": "매거진 포켓"
       },
       "source.description": {
-        "zh-Hans": "讲谈社的日语漫画平台，《防风少年》在这里首发。除了擅长用打斗写友情的自家原创，也能同步追《蓝色监狱》这类 Magazine 杂志热门连载。",
-        "zh-Hant": "講談社的日語漫畫平台，《WIND BREAKER—防風少年—》在這裡首發。除了透過打鬥描寫友情的平台原創，也能同步追《BLUE LOCK 藍色監獄》等 Magazine 雜誌熱門連載。",
-        "en": "Kodansha’s Magazine Pocket is where WIND BREAKER debuted. Its in-house originals sit alongside hit Magazine serials such as BLUE LOCK, making it a good stop for both street-fighting drama and competitive sports manga.",
-        "ja": "講談社のマガポケは『WIND BREAKER』が連載を始めた場所。仲間との絆を描くアクションなどのマガポケオリジナルに加え、『ブルーロック』のようなマガジンの人気連載も追いかけられます。",
-        "ko": "《윈드 브레이커》가 첫 연재를 시작한 고단샤의 일본어 만화 플랫폼입니다. 우정과 싸움을 그린 오리지널 만화부터 《블루 록》 같은 매거진의 인기 연재작도 함께 볼 수 있습니다."
+        "zh-Hans": "讲谈社旗下日语漫画平台，刊载平台原创连载及《周刊少年 Magazine》《别册少年 Magazine》等杂志作品。",
+        "zh-Hant": "講談社旗下日語漫畫平台，刊載平台原創連載及《週刊少年 Magazine》《別冊少年 Magazine》等雜誌作品。",
+        "en": "Magazine Pocket is Kodansha’s Japanese digital comics platform for original series and titles from magazines including Weekly Shōnen Magazine and Bessatsu Shōnen Magazine.",
+        "ja": "マガポケは講談社の漫画配信サービス。オリジナル連載のほか、『週刊少年マガジン』『別冊少年マガジン』などの掲載作品を配信する。",
+        "ko": "매거진 포켓은 고단샤의 일본어 만화 플랫폼으로, 자체 연재작과 《주간 소년 매거진》, 《별책 소년 매거진》 등의 잡지 연재작을 게재한다."
       },
       "listing.popular": {
         "zh-Hans": "热门排行",
@@ -700,11 +700,11 @@
     "version": 1,
     "texts": {
       "description": {
-        "zh-Hans": "讲谈社的日语漫画平台，《防风少年》在这里首发。除了擅长用打斗写友情的自家原创，也能同步追《蓝色监狱》这类 Magazine 杂志热门连载。",
-        "zh-Hant": "講談社的日語漫畫平台，《WIND BREAKER—防風少年—》在這裡首發。除了透過打鬥描寫友情的平台原創，也能同步追《BLUE LOCK 藍色監獄》等 Magazine 雜誌熱門連載。",
-        "en": "Kodansha’s Magazine Pocket is where WIND BREAKER debuted. Its in-house originals sit alongside hit Magazine serials such as BLUE LOCK, making it a good stop for both street-fighting drama and competitive sports manga.",
-        "ja": "講談社のマガポケは『WIND BREAKER』が連載を始めた場所。仲間との絆を描くアクションなどのマガポケオリジナルに加え、『ブルーロック』のようなマガジンの人気連載も追いかけられます。",
-        "ko": "《윈드 브레이커》가 첫 연재를 시작한 고단샤의 일본어 만화 플랫폼입니다. 우정과 싸움을 그린 오리지널 만화부터 《블루 록》 같은 매거진의 인기 연재작도 함께 볼 수 있습니다."
+        "zh-Hans": "讲谈社旗下日语漫画平台，刊载平台原创连载及《周刊少年 Magazine》《别册少年 Magazine》等杂志作品。",
+        "zh-Hant": "講談社旗下日語漫畫平台，刊載平台原創連載及《週刊少年 Magazine》《別冊少年 Magazine》等雜誌作品。",
+        "en": "Magazine Pocket is Kodansha’s Japanese digital comics platform for original series and titles from magazines including Weekly Shōnen Magazine and Bessatsu Shōnen Magazine.",
+        "ja": "マガポケは講談社の漫画配信サービス。オリジナル連載のほか、『週刊少年マガジン』『別冊少年マガジン』などの掲載作品を配信する。",
+        "ko": "매거진 포켓은 고단샤의 일본어 만화 플랫폼으로, 자체 연재작과 《주간 소년 매거진》, 《별책 소년 매거진》 등의 잡지 연재작을 게재한다."
       }
     }
   }

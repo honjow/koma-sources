@@ -11,11 +11,31 @@
     "defaultLocale": "zh-Hans",
     "messages": {
       "source.description": {
-        "zh-Hans": "想在一个中文书库里追国漫玄幻、日漫少年长篇和韩漫网漫，可以逛如漫画同名站。日榜、周榜和月榜也适合用来找新坑或翻回人气老作。",
-        "zh-Hant": "想在同一個中文書庫追中國玄幻漫畫、日本少年長篇和韓國網漫，可以逛如漫畫同名站。日榜、週榜和月榜也適合挖掘新作或回頭找人氣舊作。",
-        "en": "The rumanhua.org namesake site is a place to follow Chinese fantasy, long-running Japanese shōnen manga, and Korean webtoons in Chinese. Its daily, weekly, and monthly charts make it easy to discover something new or revisit an old favorite.",
-        "ja": "同名サイト「如漫画」では、中国の玄幻漫画、日本の少年漫画の長期連載、韓国のウェブトゥーンを中国語で楽しめます。日間・週間・月間ランキングは、新しい作品や根強い人気作を探すのに便利です。",
-        "ko": "동명의 루만화 사이트에서는 중국 현환 만화, 일본 소년 만화 장편, 한국 웹툰을 중국어로 읽을 수 있습니다. 일간·주간·월간 순위를 둘러보며 새 작품이나 꾸준히 인기 있는 옛 작품을 찾을 수 있습니다."
+        "zh-Hans": "如漫画同名站为中文漫画网站，收录国产网络连载、日本少年漫画及韩国网络漫画的中文译本。",
+        "zh-Hant": "如漫畫同名站為中文漫畫網站，收錄中國網路連載、日本少年漫畫及韓國網路漫畫的中文譯本。",
+        "en": "This separate site bearing the Rumanhua name catalogs Chinese web serials and Chinese translations of Japanese shōnen manga and Korean webcomics.",
+        "ja": "同名の如漫畫は、中国のウェブ連載、日本の少年漫画や韓国ウェブ漫画の中国語訳を収録する漫画サイトである。",
+        "ko": "동명의 여만화(如漫畫)는 중국 연재 만화와 일본 소년 만화 및 한국 웹툰의 중국어 번역본을 수록하는 만화 사이트다."
+      }
+    }
+  },
+  "localizedDescriptions": {
+    "zh-Hans": "如漫画同名站为中文漫画网站，收录国产网络连载、日本少年漫画及韩国网络漫画的中文译本。",
+    "zh-Hant": "如漫畫同名站為中文漫畫網站，收錄中國網路連載、日本少年漫畫及韓國網路漫畫的中文譯本。",
+    "en": "This separate site bearing the Rumanhua name catalogs Chinese web serials and Chinese translations of Japanese shōnen manga and Korean webcomics.",
+    "ja": "同名の如漫畫は、中国のウェブ連載、日本の少年漫画や韓国ウェブ漫画の中国語訳を収録する漫画サイトである。",
+    "ko": "동명의 여만화(如漫畫)는 중국 연재 만화와 일본 소년 만화 및 한국 웹툰의 중국어 번역본을 수록하는 만화 사이트다."
+  },
+  "presentation": {
+    "version": 1,
+    "defaultLocale": "zh-Hans",
+    "texts": {
+      "description": {
+        "zh-Hans": "如漫画同名站为中文漫画网站，收录国产网络连载、日本少年漫画及韩国网络漫画的中文译本。",
+        "zh-Hant": "如漫畫同名站為中文漫畫網站，收錄中國網路連載、日本少年漫畫及韓國網路漫畫的中文譯本。",
+        "en": "This separate site bearing the Rumanhua name catalogs Chinese web serials and Chinese translations of Japanese shōnen manga and Korean webcomics.",
+        "ja": "同名の如漫畫は、中国のウェブ連載、日本の少年漫画や韓国ウェブ漫画の中国語訳を収録する漫画サイトである。",
+        "ko": "동명의 여만화(如漫畫)는 중국 연재 만화와 일본 소년 만화 및 한국 웹툰의 중국어 번역본을 수록하는 만화 사이트다."
       }
     }
   }

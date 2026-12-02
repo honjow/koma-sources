@@ -13,11 +13,11 @@
         "ko": "인터넷 아카이브"
       },
       "source.description": {
-        "zh-Hans": "扫描的旧漫画、插图书和历史杂志保留了原纸张的色泽与排版，翻看画格、封面与老广告，就像在旧书堆里寻找时代的痕迹。",
-        "zh-Hant": "掃描的舊漫畫、插圖書和歷史雜誌保留了原紙張的色澤與排版，翻看畫格、封面與老廣告，就像在舊書堆裡尋找時代的痕跡。",
-        "en": "Scans of vintage comics, illustrated books and old magazines preserve the look and layout of the printed pages. Panels, covers and period ads make for a rummage through print history.",
-        "ja": "昔の漫画や挿絵本、雑誌をスキャンで読むと、紙の色や当時のレイアウトまで見えてきます。コマや表紙、古い広告から時代を感じられます。",
-        "ko": "오래된 만화와 삽화집, 잡지 스캔에 종이의 색감과 편집이 남아 있습니다. 칸과 표지, 옛 광고를 넘기다 보면 당대 인쇄물의 분위기가 전해집니다."
+        "zh-Hans": "互联网档案馆是美国非营利数字图书馆，其印刷品馆藏包括公开的历史漫画、插图书和杂志扫描件。",
+        "zh-Hant": "網際網路檔案館是美國非營利數位圖書館，其印刷品館藏包括公開的歷史漫畫、插圖書和雜誌掃描檔。",
+        "en": "The Internet Archive is a U.S. nonprofit digital library whose print collections include publicly accessible scans of historical comics, illustrated books and magazines.",
+        "ja": "インターネット・アーカイブは米国の非営利電子図書館で、印刷物のコレクションには漫画、挿絵入り書籍、雑誌の公開スキャン資料が含まれる。",
+        "ko": "인터넷 아카이브는 미국의 비영리 디지털 도서관이다. 인쇄물 소장 자료에는 옛 만화와 삽화 도서, 잡지의 공개 스캔본이 포함된다."
       },
       "listing.picture_books": {
         "zh-Hans": "公版绘本",
@@ -63,24 +63,24 @@
       }
     }
   },
-  "version": "0.1.1",
+  "version": "0.1.2",
   "localizedDescriptions": {
-    "zh-Hans": "扫描的旧漫画、插图书和历史杂志保留了原纸张的色泽与排版，翻看画格、封面与老广告，就像在旧书堆里寻找时代的痕迹。",
-    "zh-Hant": "掃描的舊漫畫、插圖書和歷史雜誌保留了原紙張的色澤與排版，翻看畫格、封面與老廣告，就像在舊書堆裡尋找時代的痕跡。",
-    "en": "Scans of vintage comics, illustrated books and old magazines preserve the look and layout of the printed pages. Panels, covers and period ads make for a rummage through print history.",
-    "ja": "昔の漫画や挿絵本、雑誌をスキャンで読むと、紙の色や当時のレイアウトまで見えてきます。コマや表紙、古い広告から時代を感じられます。",
-    "ko": "오래된 만화와 삽화집, 잡지 스캔에 종이의 색감과 편집이 남아 있습니다. 칸과 표지, 옛 광고를 넘기다 보면 당대 인쇄물의 분위기가 전해집니다."
+    "zh-Hans": "互联网档案馆是美国非营利数字图书馆，其印刷品馆藏包括公开的历史漫画、插图书和杂志扫描件。",
+    "zh-Hant": "網際網路檔案館是美國非營利數位圖書館，其印刷品館藏包括公開的歷史漫畫、插圖書和雜誌掃描檔。",
+    "en": "The Internet Archive is a U.S. nonprofit digital library whose print collections include publicly accessible scans of historical comics, illustrated books and magazines.",
+    "ja": "インターネット・アーカイブは米国の非営利電子図書館で、印刷物のコレクションには漫画、挿絵入り書籍、雑誌の公開スキャン資料が含まれる。",
+    "ko": "인터넷 아카이브는 미국의 비영리 디지털 도서관이다. 인쇄물 소장 자료에는 옛 만화와 삽화 도서, 잡지의 공개 스캔본이 포함된다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "en",
     "texts": {
       "description": {
-        "zh-Hans": "扫描的旧漫画、插图书和历史杂志保留了原纸张的色泽与排版，翻看画格、封面与老广告，就像在旧书堆里寻找时代的痕迹。",
-        "zh-Hant": "掃描的舊漫畫、插圖書和歷史雜誌保留了原紙張的色澤與排版，翻看畫格、封面與老廣告，就像在舊書堆裡尋找時代的痕跡。",
-        "en": "Scans of vintage comics, illustrated books and old magazines preserve the look and layout of the printed pages. Panels, covers and period ads make for a rummage through print history.",
-        "ja": "昔の漫画や挿絵本、雑誌をスキャンで読むと、紙の色や当時のレイアウトまで見えてきます。コマや表紙、古い広告から時代を感じられます。",
-        "ko": "오래된 만화와 삽화집, 잡지 스캔에 종이의 색감과 편집이 남아 있습니다. 칸과 표지, 옛 광고를 넘기다 보면 당대 인쇄물의 분위기가 전해집니다."
+        "zh-Hans": "互联网档案馆是美国非营利数字图书馆，其印刷品馆藏包括公开的历史漫画、插图书和杂志扫描件。",
+        "zh-Hant": "網際網路檔案館是美國非營利數位圖書館，其印刷品館藏包括公開的歷史漫畫、插圖書和雜誌掃描檔。",
+        "en": "The Internet Archive is a U.S. nonprofit digital library whose print collections include publicly accessible scans of historical comics, illustrated books and magazines.",
+        "ja": "インターネット・アーカイブは米国の非営利電子図書館で、印刷物のコレクションには漫画、挿絵入り書籍、雑誌の公開スキャン資料が含まれる。",
+        "ko": "인터넷 아카이브는 미국의 비영리 디지털 도서관이다. 인쇄물 소장 자료에는 옛 만화와 삽화 도서, 잡지의 공개 스캔본이 포함된다."
       }
     }
   }

@@ -2,7 +2,7 @@
   "id": "com.daysneo.ja.koma",
   "sourceId": "com.daysneo.ja.koma",
   "name": "DAYS NEO",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "language": "ja",
   "homepage": "https://daysneo.com",
   "nsfw": false,
@@ -623,11 +623,11 @@
         "ko": "4컷 만화"
       },
       "source.description": {
-        "zh-Hans": "日本漫画作者和杂志编辑在这里因投稿结缘。读者能提前发现还没出道的作者，也能看到编辑读完作品后真正被什么打动。",
-        "zh-Hant": "日本漫畫作者和雜誌編輯在這裡因投稿結緣。讀者能提前發現還沒出道的作者，也能看到編輯讀完作品後真正被什麼打動。",
-        "en": "DAYS NEO pairs Japanese manga creators with magazine editors through submissions. Readers can discover artists before their debut and see what caught an editor’s eye.",
-        "ja": "漫画の投稿をきっかけに、作家と雑誌編集者が出会う場。デビュー前の才能を見つけたり、編集者が作品のどこに惹かれたのかを知ったりできます。",
-        "ko": "만화 투고를 통해 일본 만화가와 잡지 편집자를 이어 주는 곳입니다. 데뷔 전 작가를 먼저 발견하고 편집자가 작품의 어떤 점에 마음이 움직였는지 읽어 볼 수 있습니다."
+        "zh-Hans": "日本讲谈社发起的漫画投稿平台，作者公开发表原创作品，参与平台的漫画编辑可留言或申请担任责编。",
+        "zh-Hant": "日本講談社發起的漫畫投稿平台，作者公開發表原創作品，參與平台的漫畫編輯可留言或申請擔任責任編輯。",
+        "en": "DAYS NEO is a Japanese manga submission platform launched by Kodansha. Creators post original work, and participating editors can comment or request to work with them.",
+        "ja": "DAYS NEOは講談社が立ち上げた漫画投稿サイトで、作者がオリジナル作品を公開し、参加する漫画編集者がコメントや担当希望を送る仕組みを採る。",
+        "ko": "데이즈 네오는 일본 고단샤가 시작한 만화 투고 플랫폼이다. 작가는 오리지널 작품을 공개하고 참여 편집자는 의견을 남기거나 담당을 제안할 수 있다."
       },
       "source.name": {
         "zh-Hans": "DAYS NEO",
@@ -663,11 +663,11 @@
         "ko": "DAYS NEO"
       },
       "description": {
-        "zh-Hans": "日本漫画作者和杂志编辑在这里因投稿结缘。读者能提前发现还没出道的作者，也能看到编辑读完作品后真正被什么打动。",
-        "zh-Hant": "日本漫畫作者和雜誌編輯在這裡因投稿結緣。讀者能提前發現還沒出道的作者，也能看到編輯讀完作品後真正被什麼打動。",
-        "en": "DAYS NEO pairs Japanese manga creators with magazine editors through submissions. Readers can discover artists before their debut and see what caught an editor’s eye.",
-        "ja": "漫画の投稿をきっかけに、作家と雑誌編集者が出会う場。デビュー前の才能を見つけたり、編集者が作品のどこに惹かれたのかを知ったりできます。",
-        "ko": "만화 투고를 통해 일본 만화가와 잡지 편집자를 이어 주는 곳입니다. 데뷔 전 작가를 먼저 발견하고 편집자가 작품의 어떤 점에 마음이 움직였는지 읽어 볼 수 있습니다."
+        "zh-Hans": "日本讲谈社发起的漫画投稿平台，作者公开发表原创作品，参与平台的漫画编辑可留言或申请担任责编。",
+        "zh-Hant": "日本講談社發起的漫畫投稿平台，作者公開發表原創作品，參與平台的漫畫編輯可留言或申請擔任責任編輯。",
+        "en": "DAYS NEO is a Japanese manga submission platform launched by Kodansha. Creators post original work, and participating editors can comment or request to work with them.",
+        "ja": "DAYS NEOは講談社が立ち上げた漫画投稿サイトで、作者がオリジナル作品を公開し、参加する漫画編集者がコメントや担当希望を送る仕組みを採る。",
+        "ko": "데이즈 네오는 일본 고단샤가 시작한 만화 투고 플랫폼이다. 작가는 오리지널 작품을 공개하고 참여 편집자는 의견을 남기거나 담당을 제안할 수 있다."
       },
       "author": {
         "zh-Hans": "Koma 书源贡献者",
@@ -724,10 +724,10 @@
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "日本漫画作者和杂志编辑在这里因投稿结缘。读者能提前发现还没出道的作者，也能看到编辑读完作品后真正被什么打动。",
-    "zh-Hant": "日本漫畫作者和雜誌編輯在這裡因投稿結緣。讀者能提前發現還沒出道的作者，也能看到編輯讀完作品後真正被什麼打動。",
-    "en": "DAYS NEO pairs Japanese manga creators with magazine editors through submissions. Readers can discover artists before their debut and see what caught an editor’s eye.",
-    "ja": "漫画の投稿をきっかけに、作家と雑誌編集者が出会う場。デビュー前の才能を見つけたり、編集者が作品のどこに惹かれたのかを知ったりできます。",
-    "ko": "만화 투고를 통해 일본 만화가와 잡지 편집자를 이어 주는 곳입니다. 데뷔 전 작가를 먼저 발견하고 편집자가 작품의 어떤 점에 마음이 움직였는지 읽어 볼 수 있습니다."
+    "zh-Hans": "日本讲谈社发起的漫画投稿平台，作者公开发表原创作品，参与平台的漫画编辑可留言或申请担任责编。",
+    "zh-Hant": "日本講談社發起的漫畫投稿平台，作者公開發表原創作品，參與平台的漫畫編輯可留言或申請擔任責任編輯。",
+    "en": "DAYS NEO is a Japanese manga submission platform launched by Kodansha. Creators post original work, and participating editors can comment or request to work with them.",
+    "ja": "DAYS NEOは講談社が立ち上げた漫画投稿サイトで、作者がオリジナル作品を公開し、参加する漫画編集者がコメントや担当希望を送る仕組みを採る。",
+    "ko": "데이즈 네오는 일본 고단샤가 시작한 만화 투고 플랫폼이다. 작가는 오리지널 작품을 공개하고 참여 편집자는 의견을 남기거나 담당을 제안할 수 있다."
   }
 }

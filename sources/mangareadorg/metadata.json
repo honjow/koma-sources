@@ -339,11 +339,11 @@
         "ko": "현재 호스트에서 필요한 이미지 복원을 지원하지 않습니다."
       },
       "source.description": {
-        "zh-Hans": "同一个英文书库里，既有适合回头补完的日本长篇，也有武侠修炼与异世界经营的更新，能在日漫、韩漫和国漫之间切换。",
-        "zh-Hant": "同一個英文書庫裡，既有適合回頭補完的日本長篇，也有武俠修煉與異世界經營的新章，能在日漫、韓漫和中國漫畫之間切換。",
-        "en": "MangaRead.org puts Japanese series you can binge alongside ongoing martial-arts, cultivation and otherworldly management stories in an English library spanning manga, manhwa and manhua.",
-        "ja": "まとめ読みしたい日本の長編から、武侠や修行、異世界経営ものの新着話まで。日本・韓国・中国の漫画を同じ英語の書庫で楽しめます。",
-        "ko": "몰아서 읽기 좋은 일본 장편부터 무협과 수련, 이세계 경영물의 새 회차까지, 한 영어 서고에서 일본·한국·중국 만화를 오가며 읽을 수 있습니다."
+        "zh-Hans": "英语漫画网站，收录日本漫画、韩国条漫及中国网络漫画的英文译本，题材包括武侠、奇幻与异世界。",
+        "zh-Hant": "英語漫畫網站，收錄日本漫畫、韓國條漫及中國網路漫畫的英文譯本，題材包括武俠、奇幻與異世界。",
+        "en": "MangaRead.org hosts English translations of Japanese manga, Korean webtoons and Chinese webcomics, including martial arts, fantasy and otherworld stories.",
+        "ja": "MangaRead.orgは、日本の漫画、韓国のウェブトゥーン、中国のウェブ漫画の英訳を掲載するサイト。武侠、ファンタジー、異世界などの作品を扱う。",
+        "ko": "MangaRead.org는 일본 만화, 한국 웹툰, 중국 웹 만화의 영어 번역본을 수록하며 무협, 판타지, 이세계 등의 장르를 다루는 사이트다."
       },
       "filter.provider": {
         "zh-Hans": "原站顺序",
@@ -372,11 +372,11 @@
         "ko": "MangaRead.org"
       },
       "description": {
-        "zh-Hans": "同一个英文书库里，既有适合回头补完的日本长篇，也有武侠修炼与异世界经营的更新，能在日漫、韩漫和国漫之间切换。",
-        "zh-Hant": "同一個英文書庫裡，既有適合回頭補完的日本長篇，也有武俠修煉與異世界經營的新章，能在日漫、韓漫和中國漫畫之間切換。",
-        "en": "MangaRead.org puts Japanese series you can binge alongside ongoing martial-arts, cultivation and otherworldly management stories in an English library spanning manga, manhwa and manhua.",
-        "ja": "まとめ読みしたい日本の長編から、武侠や修行、異世界経営ものの新着話まで。日本・韓国・中国の漫画を同じ英語の書庫で楽しめます。",
-        "ko": "몰아서 읽기 좋은 일본 장편부터 무협과 수련, 이세계 경영물의 새 회차까지, 한 영어 서고에서 일본·한국·중국 만화를 오가며 읽을 수 있습니다."
+        "zh-Hans": "英语漫画网站，收录日本漫画、韩国条漫及中国网络漫画的英文译本，题材包括武侠、奇幻与异世界。",
+        "zh-Hant": "英語漫畫網站，收錄日本漫畫、韓國條漫及中國網路漫畫的英文譯本，題材包括武俠、奇幻與異世界。",
+        "en": "MangaRead.org hosts English translations of Japanese manga, Korean webtoons and Chinese webcomics, including martial arts, fantasy and otherworld stories.",
+        "ja": "MangaRead.orgは、日本の漫画、韓国のウェブトゥーン、中国のウェブ漫画の英訳を掲載するサイト。武侠、ファンタジー、異世界などの作品を扱う。",
+        "ko": "MangaRead.org는 일본 만화, 한국 웹툰, 중국 웹 만화의 영어 번역본을 수록하며 무협, 판타지, 이세계 등의 장르를 다루는 사이트다."
       }
     }
   },
@@ -419,5 +419,12 @@
       "processing": "Extract the complete independent 197x197 M emblem from the official 1039x197 header logo without resampling; matches the official favicon identity. No redraw, upscaling, white removal or added mask."
     }
   },
-  "version": "0.1.1"
+  "version": "0.1.2",
+  "localizedDescriptions": {
+    "zh-Hans": "英语漫画网站，收录日本漫画、韩国条漫及中国网络漫画的英文译本，题材包括武侠、奇幻与异世界。",
+    "zh-Hant": "英語漫畫網站，收錄日本漫畫、韓國條漫及中國網路漫畫的英文譯本，題材包括武俠、奇幻與異世界。",
+    "en": "MangaRead.org hosts English translations of Japanese manga, Korean webtoons and Chinese webcomics, including martial arts, fantasy and otherworld stories.",
+    "ja": "MangaRead.orgは、日本の漫画、韓国のウェブトゥーン、中国のウェブ漫画の英訳を掲載するサイト。武侠、ファンタジー、異世界などの作品を扱う。",
+    "ko": "MangaRead.org는 일본 만화, 한국 웹툰, 중국 웹 만화의 영어 번역본을 수록하며 무협, 판타지, 이세계 등의 장르를 다루는 사이트다."
+  }
 }

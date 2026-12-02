@@ -32,7 +32,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "嗶咔的中文成人漫畫既有單冊同人誌，也有多集原創連載。讀者會給作品送愛心和指名，閱讀時可以選原圖看細節。",
+    description: "嗶咔漫畫是中文成人漫畫社群，書目涵蓋單冊同人誌、原創連載與海外漫畫的中文譯本。",
     content_rating: "nsfw",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

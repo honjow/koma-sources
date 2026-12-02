@@ -4,7 +4,7 @@
   "homepage": "https://justadamscott.me/dragoncon/",
   "language": "en",
   "author": "Koma source contributors",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "nsfw": false,
   "contentRating": "suggestive",
   "minAppVersion": "1.5.5",
@@ -201,11 +201,11 @@
         "ko": "Adam Scott 행사 사진"
       },
       "source.description": {
-        "zh-Hans": "摄影师亚当·斯科特用三十五毫米胶片记录美国亚特兰大漫展，把漫展角色装扮和参展者的神情留在带颗粒感的人像里。",
-        "zh-Hant": "攝影師亞當・史考特用三十五毫米底片記錄多屆 DragonCon，把角色扮裝與參展者的神情留在帶有顆粒感的人像裡。",
-        "en": "Adam Scott shoots DragonCon on 35mm film. His galleries span several conventions, preserving the costumes and expressions of cosplayers in grain-rich portraits.",
-        "ja": "写真家アダム・スコットが35mmフィルムで撮り続けるDragonCon。衣装も参加者の表情も、粒子感のあるポートレートに残ります。",
-        "ko": "사진가 애덤 스콧은 여러 해의 드래곤콘을 35mm 필름에 담았습니다. 코스프레 의상과 참가자들의 표정이 필름 특유의 입자감 속에 살아 있습니다."
+        "zh-Hans": "美国摄影师亚当·斯科特的个人作品集，收录亚特兰大历届龙展的现场扮装摄影。",
+        "zh-Hant": "美國攝影師亞當・史考特的個人作品集，收錄亞特蘭大歷屆龍展的現場扮裝攝影。",
+        "en": "Photographer Adam Scott’s portfolio includes cosplay photographs from multiple editions of Dragon Con in Atlanta, Georgia.",
+        "ja": "米国の写真家アダム・スコットの作品集。アトランタで開催されるドラゴン・コンの各年のコスプレ写真を収録する。",
+        "ko": "미국 사진가 애덤 스콧의 작품집으로, 애틀랜타에서 여러 해에 걸쳐 열린 드래곤콘의 코스프레 현장 사진을 수록한다."
       }
     }
   },
@@ -215,5 +215,25 @@
     "en": "Adam Scott Photography",
     "ja": "Adam Scott イベント写真",
     "ko": "Adam Scott 행사 사진"
+  },
+  "localizedDescriptions": {
+    "zh-Hans": "美国摄影师亚当·斯科特的个人作品集，收录亚特兰大历届龙展的现场扮装摄影。",
+    "zh-Hant": "美國攝影師亞當・史考特的個人作品集，收錄亞特蘭大歷屆龍展的現場扮裝攝影。",
+    "en": "Photographer Adam Scott’s portfolio includes cosplay photographs from multiple editions of Dragon Con in Atlanta, Georgia.",
+    "ja": "米国の写真家アダム・スコットの作品集。アトランタで開催されるドラゴン・コンの各年のコスプレ写真を収録する。",
+    "ko": "미국 사진가 애덤 스콧의 작품집으로, 애틀랜타에서 여러 해에 걸쳐 열린 드래곤콘의 코스프레 현장 사진을 수록한다."
+  },
+  "presentation": {
+    "version": 1,
+    "defaultLocale": "en",
+    "texts": {
+      "description": {
+        "zh-Hans": "美国摄影师亚当·斯科特的个人作品集，收录亚特兰大历届龙展的现场扮装摄影。",
+        "zh-Hant": "美國攝影師亞當・史考特的個人作品集，收錄亞特蘭大歷屆龍展的現場扮裝攝影。",
+        "en": "Photographer Adam Scott’s portfolio includes cosplay photographs from multiple editions of Dragon Con in Atlanta, Georgia.",
+        "ja": "米国の写真家アダム・スコットの作品集。アトランタで開催されるドラゴン・コンの各年のコスプレ写真を収録する。",
+        "ko": "미국 사진가 애덤 스콧의 작품집으로, 애틀랜타에서 여러 해에 걸쳐 열린 드래곤콘의 코스프레 현장 사진을 수록한다."
+      }
+    }
   }
 }

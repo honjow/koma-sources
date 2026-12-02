@@ -37,7 +37,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh-Hans",
     author: "Koma",
-    description: "vomic 漫适合挖中文同人和短篇：从动漫、游戏角色的日常脑洞，到原创四格和安科连载，常能看到作者对熟悉角色的不同演绎。",
+    description: "中文漫画创作社区，以动漫和游戏同人短篇为主，也刊载原创四格漫画及由掷骰决定情节的安科连载。",
     content_rating: "safe",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

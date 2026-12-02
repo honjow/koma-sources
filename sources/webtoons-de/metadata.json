@@ -1,5 +1,5 @@
 {
-  "version": "0.1.1",
+  "version": "0.1.2",
   "localizedNames": {
     "zh-Hans": "WEBTOON（德语）",
     "zh-Hant": "WEBTOON（德語）",
@@ -20,11 +20,11 @@
     "defaultLocale": "en",
     "messages": {
       "source.description": {
-        "zh-Hans": "德语 WEBTOON 把韩漫恋爱和宫廷奇幻译成德语，官方连载之外，CANVAS 还能读到独立作者用德语讲的故事。",
-        "zh-Hant": "德語 WEBTOON 把韓漫戀愛與宮廷奇幻譯成德語，官方連載之外，CANVAS 還能讀到獨立作者用德語說的故事。",
-        "en": "WEBTOON’s German edition brings Korean romance and palace fantasy to German readers, with German-language stories from independent creators on CANVAS alongside the official serials.",
-        "ja": "韓国の恋愛や宮廷ファンタジーをドイツ語で楽しめるWEBTOON。公式連載とともに、CANVASではインディー作家がドイツ語で描く物語にも出会えます。",
-        "ko": "한국 로맨스와 궁정 판타지를 독일어로 읽는 WEBTOON입니다. 공식 연재와 함께 CANVAS에서 독립 작가들의 독일어 작품도 만날 수 있습니다."
+        "zh-Hans": "WEBTOON 的德语网络漫画分区，刊载平台签约连载和翻译作品，并收录 CANVAS 的作者投稿。",
+        "zh-Hant": "WEBTOON 的德語網路漫畫分區，刊載平台簽約連載和翻譯作品，並收錄 CANVAS 的創作者投稿。",
+        "en": "WEBTOON's German edition carries contracted and translated webcomic series, alongside creator-published works on CANVAS.",
+        "ja": "WEBTOONのドイツ語版。契約作家の連載や翻訳作品に加え、CANVASで作家が自主公開する作品を掲載する。",
+        "ko": "WEBTOON의 독일어판으로, 계약 연재작과 번역 웹툰을 싣고 CANVAS에 창작자가 직접 공개한 작품도 수록한다."
       },
       "error.locked": {
         "zh-Hans": "该章节当前未公开。",
@@ -525,11 +525,11 @@
         "ko": "WEBTOON (독일어)"
       },
       "description": {
-        "zh-Hans": "WEBTOON 德语分区，收录《Operation: True Love》等官方连载及 CANVAS 创作者漫画。阅读限原站匿名公开章节。",
-        "zh-Hant": "WEBTOON 德語分區，收錄《Operation: True Love》等官方連載及 CANVAS 創作者漫畫。閱讀限原站免登入公開章節。",
-        "en": "WEBTOON’s German catalogue brings together Originals such as Operation: True Love and creator-published CANVAS comics. Reading is limited to chapters available without signing in.",
-        "ja": "『Operation: True Love』などの公式連載と、作家が投稿する CANVAS 作品を掲載する WEBTOON のドイツ語版。ログイン不要の公開話を読めます。",
-        "ko": "《Operation: True Love》 등 공식 연재작과 창작자의 CANVAS 만화를 제공하는 WEBTOON 독일어판입니다. 로그인 없이 공개된 회차만 읽을 수 있습니다."
+        "zh-Hans": "WEBTOON 的德语网络漫画分区，刊载平台签约连载和翻译作品，并收录 CANVAS 的作者投稿。",
+        "zh-Hant": "WEBTOON 的德語網路漫畫分區，刊載平台簽約連載和翻譯作品，並收錄 CANVAS 的創作者投稿。",
+        "en": "WEBTOON's German edition carries contracted and translated webcomic series, alongside creator-published works on CANVAS.",
+        "ja": "WEBTOONのドイツ語版。契約作家の連載や翻訳作品に加え、CANVASで作家が自主公開する作品を掲載する。",
+        "ko": "WEBTOON의 독일어판으로, 계약 연재작과 번역 웹툰을 싣고 CANVAS에 창작자가 직접 공개한 작품도 수록한다."
       },
       "author": {
         "zh-Hans": "Koma 书源贡献者",
@@ -554,5 +554,12 @@
         "idPrefix": "chapter:webtoons:de:"
       }
     }
+  },
+  "localizedDescriptions": {
+    "zh-Hans": "WEBTOON 的德语网络漫画分区，刊载平台签约连载和翻译作品，并收录 CANVAS 的作者投稿。",
+    "zh-Hant": "WEBTOON 的德語網路漫畫分區，刊載平台簽約連載和翻譯作品，並收錄 CANVAS 的創作者投稿。",
+    "en": "WEBTOON's German edition carries contracted and translated webcomic series, alongside creator-published works on CANVAS.",
+    "ja": "WEBTOONのドイツ語版。契約作家の連載や翻訳作品に加え、CANVASで作家が自主公開する作品を掲載する。",
+    "ko": "WEBTOON의 독일어판으로, 계약 연재작과 번역 웹툰을 싣고 CANVAS에 창작자가 직접 공개한 작품도 수록한다."
   }
 }

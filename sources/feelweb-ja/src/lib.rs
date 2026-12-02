@@ -62,7 +62,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     language: "ja",
     version: env!("CARGO_PKG_VERSION"),
     api_version: "0.2",
-    description: "祥伝社の漫画サイト。『女の園の星』のとぼけた笑い、女性たちの暮らしや人間関係を描く作品、onBLUEのBLなど、作風の違いを楽しめます。",
+    description: "FEEL web は祥伝社の漫画サイトで、女性向け漫画誌『FEEL YOUNG』や onBLUE、マンガJam などの作品を掲載する。",
     author: "Koma source contributors",
     content_rating: "safe",
 };

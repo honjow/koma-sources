@@ -4,23 +4,23 @@
     "defaultLocale": "zh-Hans",
     "texts": {
       "description": {
-        "zh-Hans": "星海社把原创四格带到推特每日连载，几格之内就从校园误会跳到日常奇想，让一转眼的小插曲变成想继续追的故事。",
-        "zh-Hant": "星海社把原創四格帶到推特每日連載，幾格之內就從校園誤會跳到日常奇想，讓一轉眼的小插曲變成想繼續追的故事。",
-        "en": "Seikaisha brought a daily dose of original four-panel comics to Twitter, turning school mix-ups and everyday flights of fancy into stories worth following.",
-        "ja": "星海社がTwitterで届けてきた、毎日読めるオリジナル４コマ。学園のすれ違いや日常の奇想が、ほんの数コマで続きの気になる物語になる。",
-        "ko": "세이카이샤가 트위터에서 매일 선보인 창작 네 컷 만화. 학교에서 생긴 오해부터 엉뚱한 일상까지, 작은 소동이 다음 편이 궁금한 이야기로 이어진다."
+        "zh-Hans": "日本星海社运营的网络漫画栏目，连载日语原创四格漫画，并在社交媒体与出版社网站刊载。",
+        "zh-Hant": "日本星海社營運的網路漫畫欄目，連載日語原創四格漫畫，並在社群媒體與出版社網站刊載。",
+        "en": "Twi4 is a four-panel manga service from Japanese publisher Seikaisha, which runs original series on its website and social media.",
+        "ja": "ツイ4は星海社のウェブ漫画レーベル。オリジナルの4コマ漫画をSNSと出版社のウェブサイトで連載する。",
+        "ko": "트위4는 일본 세이카이샤의 웹 만화 코너로, 창작 네 컷 만화를 소셜 미디어와 출판사 웹사이트에서 연재한다."
       }
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "星海社把原创四格带到推特每日连载，几格之内就从校园误会跳到日常奇想，让一转眼的小插曲变成想继续追的故事。",
-    "zh-Hant": "星海社把原創四格帶到推特每日連載，幾格之內就從校園誤會跳到日常奇想，讓一轉眼的小插曲變成想繼續追的故事。",
-    "en": "Seikaisha brought a daily dose of original four-panel comics to Twitter, turning school mix-ups and everyday flights of fancy into stories worth following.",
-    "ja": "星海社がTwitterで届けてきた、毎日読めるオリジナル４コマ。学園のすれ違いや日常の奇想が、ほんの数コマで続きの気になる物語になる。",
-    "ko": "세이카이샤가 트위터에서 매일 선보인 창작 네 컷 만화. 학교에서 생긴 오해부터 엉뚱한 일상까지, 작은 소동이 다음 편이 궁금한 이야기로 이어진다."
+    "zh-Hans": "日本星海社运营的网络漫画栏目，连载日语原创四格漫画，并在社交媒体与出版社网站刊载。",
+    "zh-Hant": "日本星海社營運的網路漫畫欄目，連載日語原創四格漫畫，並在社群媒體與出版社網站刊載。",
+    "en": "Twi4 is a four-panel manga service from Japanese publisher Seikaisha, which runs original series on its website and social media.",
+    "ja": "ツイ4は星海社のウェブ漫画レーベル。オリジナルの4コマ漫画をSNSと出版社のウェブサイトで連載する。",
+    "ko": "트위4는 일본 세이카이샤의 웹 만화 코너로, 창작 네 컷 만화를 소셜 미디어와 출판사 웹사이트에서 연재한다."
   },
   "useSearchForFilters": false,
-  "version": "0.1.2",
+  "version": "0.1.3",
   "homepage": "https://sai-zen-sen.jp/comics/twi4/",
   "localizedNames": {
     "zh-Hans": "Twi4（星海社四格）",
@@ -51,11 +51,11 @@
     "defaultLocale": "zh-Hans",
     "messages": {
       "source.description": {
-        "zh-Hans": "星海社把原创四格带到推特每日连载，几格之内就从校园误会跳到日常奇想，让一转眼的小插曲变成想继续追的故事。",
-        "zh-Hant": "星海社把原創四格帶到推特每日連載，幾格之內就從校園誤會跳到日常奇想，讓一轉眼的小插曲變成想繼續追的故事。",
-        "en": "Seikaisha brought a daily dose of original four-panel comics to Twitter, turning school mix-ups and everyday flights of fancy into stories worth following.",
-        "ja": "星海社がTwitterで届けてきた、毎日読めるオリジナル４コマ。学園のすれ違いや日常の奇想が、ほんの数コマで続きの気になる物語になる。",
-        "ko": "세이카이샤가 트위터에서 매일 선보인 창작 네 컷 만화. 학교에서 생긴 오해부터 엉뚱한 일상까지, 작은 소동이 다음 편이 궁금한 이야기로 이어진다."
+        "zh-Hans": "日本星海社运营的网络漫画栏目，连载日语原创四格漫画，并在社交媒体与出版社网站刊载。",
+        "zh-Hant": "日本星海社營運的網路漫畫欄目，連載日語原創四格漫畫，並在社群媒體與出版社網站刊載。",
+        "en": "Twi4 is a four-panel manga service from Japanese publisher Seikaisha, which runs original series on its website and social media.",
+        "ja": "ツイ4は星海社のウェブ漫画レーベル。オリジナルの4コマ漫画をSNSと出版社のウェブサイトで連載する。",
+        "ko": "트위4는 일본 세이카이샤의 웹 만화 코너로, 창작 네 컷 만화를 소셜 미디어와 출판사 웹사이트에서 연재한다."
       },
       "listing.popular": {
         "zh-Hans": "作品目录",

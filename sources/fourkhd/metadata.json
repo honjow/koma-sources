@@ -10,11 +10,11 @@
     "ko": "4KHD"
   },
   "localizedDescriptions": {
-    "zh-Hans": "主打 4K 原画级超清大图的亚洲写真站，重点收录韩国人气模特订阅套图、韩国杂志与写真厂牌，以及华语人像与 Cosplay，含成人向内容。",
-    "zh-Hant": "主打 4K 原畫級超高畫質大圖的亞洲寫真站，重點收錄韓國人氣模特兒訂閱套圖、韓國雜誌與寫真廠牌，以及華語人像與 Cosplay，含成人向內容。",
-    "en": "4K ultra-HD Asian photo archive focused on full-size original releases, featuring Korean model subscription sets, gravure magazines, Chinese portraits and cosplay. Contains adult content.",
-    "ja": "4K級の超高画質オリジナル写真にこだわるアジア写真集サイト。韓国人気モデルの限定セットやグラビア誌、中華圏ポートレート・コスプレを収録（成人向け含む）。",
-    "ko": "4K급 초고화질 원본 사진에 특화된 아시아 화보 사이트로, 한국 인기 모델 구독 화보와 잡지, 중화권 인물 사진과 코스프레를 제공합니다(성인용 포함)."
+    "zh-Hans": "亚洲写真图库，以韩国杂志写真及模特图集为主，另收录华语地区人像与角色扮演摄影。",
+    "zh-Hant": "亞洲寫真圖庫，以韓國雜誌寫真及模特兒圖集為主，另收錄華語地區人像與角色扮演攝影。",
+    "en": "4KHD is an Asian photography archive focused on Korean magazine editorials and model sets, with portraits from Chinese-speaking regions and cosplay photography.",
+    "ja": "4KHD は韓国の雑誌グラビアとモデル写真を中心に、中国語圏のポートレートやコスプレ写真も収録するアジアの写真アーカイブ。",
+    "ko": "4KHD는 한국 잡지와 모델 화보를 중심으로 중화권 인물 사진과 코스프레 사진도 수록하는 아시아 사진 아카이브다."
   },
   "requestLimits": [
     {
@@ -39,11 +39,11 @@
         "ko": "4KHD"
       },
       "source.description": {
-        "zh-Hans": "主打 4K 原画级超清大图的亚洲写真站，重点收录韩国人气模特订阅套图、韩国杂志与写真厂牌，以及华语人像与 Cosplay，含成人向内容。",
-        "zh-Hant": "主打 4K 原畫級超高畫質大圖的亞洲寫真站，重點收錄韓國人氣模特兒訂閱套圖、韓國雜誌與寫真廠牌，以及華語人像與 Cosplay，含成人向內容。",
-        "en": "4K ultra-HD Asian photo archive focused on full-size original releases, featuring Korean model subscription sets, gravure magazines, Chinese portraits and cosplay. Contains adult content.",
-        "ja": "4K級の超高画質オリジナル写真にこだわるアジア写真集サイト。韓国人気モデルの限定セットやグラビア誌、中華圏ポートレート・コスプレを収録（成人向け含む）。",
-        "ko": "4K급 초고화질 원본 사진에 특화된 아시아 화보 사이트로, 한국 인기 모델 구독 화보와 잡지, 중화권 인물 사진과 코스프레를 제공합니다(성인용 포함)."
+        "zh-Hans": "亚洲写真图库，以韩国杂志写真及模特图集为主，另收录华语地区人像与角色扮演摄影。",
+        "zh-Hant": "亞洲寫真圖庫，以韓國雜誌寫真及模特兒圖集為主，另收錄華語地區人像與角色扮演攝影。",
+        "en": "4KHD is an Asian photography archive focused on Korean magazine editorials and model sets, with portraits from Chinese-speaking regions and cosplay photography.",
+        "ja": "4KHD は韓国の雑誌グラビアとモデル写真を中心に、中国語圏のポートレートやコスプレ写真も収録するアジアの写真アーカイブ。",
+        "ko": "4KHD는 한국 잡지와 모델 화보를 중심으로 중화권 인물 사진과 코스프레 사진도 수록하는 아시아 사진 아카이브다."
       },
       "listing.latest": {
         "zh-Hans": "最新发布",
@@ -149,6 +149,19 @@
         "en": "Nudes",
         "ja": "ヌード",
         "ko": "누드"
+      }
+    }
+  },
+  "presentation": {
+    "version": 1,
+    "defaultLocale": "en",
+    "texts": {
+      "description": {
+        "zh-Hans": "亚洲写真图库，以韩国杂志写真及模特图集为主，另收录华语地区人像与角色扮演摄影。",
+        "zh-Hant": "亞洲寫真圖庫，以韓國雜誌寫真及模特兒圖集為主，另收錄華語地區人像與角色扮演攝影。",
+        "en": "4KHD is an Asian photography archive focused on Korean magazine editorials and model sets, with portraits from Chinese-speaking regions and cosplay photography.",
+        "ja": "4KHD は韓国の雑誌グラビアとモデル写真を中心に、中国語圏のポートレートやコスプレ写真も収録するアジアの写真アーカイブ。",
+        "ko": "4KHD는 한국 잡지와 모델 화보를 중심으로 중화권 인물 사진과 코스프레 사진도 수록하는 아시아 사진 아카이브다."
       }
     }
   }

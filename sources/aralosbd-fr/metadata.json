@@ -1,5 +1,5 @@
 {
-  "version": "0.1.1",
+  "version": "0.1.2",
   "icon": "icon.png",
   "homepage": "https://aralosbd.fr/",
   "minAppVersion": "1.5.5",
@@ -11,11 +11,11 @@
     "ko": "AralosBD"
   },
   "localizedDescriptions": {
-    "zh-Hans": "法国独立作者的漫画和海外作品的法语译本在这里相遇。喜欢全彩奇幻、赛博朋克或竖屏条漫，都能找到免费、无广告的作品。",
-    "zh-Hant": "法國獨立作者的漫畫和海外作品的法語譯本在這裡相遇。喜歡全彩奇幻、賽博龐克或直式條漫，都能找到免費、無廣告的作品。",
-    "en": "Independent French comics meet French translations of international work. Explore full-color fantasy and cyberpunk alongside vertical-scroll comics, with no charge or ads.",
-    "ja": "フランスのインディー作家の漫画と海外作品のフランス語訳が集まるサイト。フルカラーのファンタジーやサイバーパンク、縦読み漫画を広告なしで無料で楽しめます。",
-    "ko": "프랑스 독립 작가의 만화와 프랑스어로 번역된 해외 작품을 만나는 곳입니다. 풀컬러 판타지와 사이버펑크, 세로 스크롤 만화를 광고 없이 무료로 읽을 수 있습니다."
+    "zh-Hans": "法国独立网络漫画平台，刊载法国作者的原创漫画及海外作品的法语译本，并接受作者投稿。",
+    "zh-Hant": "法國獨立網路漫畫平台，刊載法國作者的原創漫畫與海外作品的法語譯本，並接受作者投稿。",
+    "en": "Aralos BD is an independent French webcomics platform that publishes original comics by French creators and French translations of international works. It accepts submissions from creators.",
+    "ja": "Aralos BDはフランスの独立系ウェブ漫画プラットフォーム。フランスの作家によるオリジナル作品と海外漫画のフランス語訳を掲載し、作家からの投稿を受け付ける。",
+    "ko": "Aralos BD는 프랑스의 독립 웹만화 플랫폼으로, 프랑스 작가의 창작 만화와 해외 작품의 프랑스어 번역본을 게재하며 작가의 투고를 받는다."
   },
   "requestLimits": [
     {
@@ -81,11 +81,11 @@
         "ko": "AralosBD"
       },
       "source.description": {
-        "zh-Hans": "法国独立作者的漫画和海外作品的法语译本在这里相遇。喜欢全彩奇幻、赛博朋克或竖屏条漫，都能找到免费、无广告的作品。",
-        "zh-Hant": "法國獨立作者的漫畫和海外作品的法語譯本在這裡相遇。喜歡全彩奇幻、賽博龐克或直式條漫，都能找到免費、無廣告的作品。",
-        "en": "Independent French comics meet French translations of international work. Explore full-color fantasy and cyberpunk alongside vertical-scroll comics, with no charge or ads.",
-        "ja": "フランスのインディー作家の漫画と海外作品のフランス語訳が集まるサイト。フルカラーのファンタジーやサイバーパンク、縦読み漫画を広告なしで無料で楽しめます。",
-        "ko": "프랑스 독립 작가의 만화와 프랑스어로 번역된 해외 작품을 만나는 곳입니다. 풀컬러 판타지와 사이버펑크, 세로 스크롤 만화를 광고 없이 무료로 읽을 수 있습니다."
+        "zh-Hans": "法国独立网络漫画平台，刊载法国作者的原创漫画及海外作品的法语译本，并接受作者投稿。",
+        "zh-Hant": "法國獨立網路漫畫平台，刊載法國作者的原創漫畫與海外作品的法語譯本，並接受作者投稿。",
+        "en": "Aralos BD is an independent French webcomics platform that publishes original comics by French creators and French translations of international works. It accepts submissions from creators.",
+        "ja": "Aralos BDはフランスの独立系ウェブ漫画プラットフォーム。フランスの作家によるオリジナル作品と海外漫画のフランス語訳を掲載し、作家からの投稿を受け付ける。",
+        "ko": "Aralos BD는 프랑스의 독립 웹만화 플랫폼으로, 프랑스 작가의 창작 만화와 해외 작품의 프랑스어 번역본을 게재하며 작가의 투고를 받는다."
       },
       "listing.popular": {
         "zh-Hans": "热门",
@@ -145,5 +145,18 @@
       }
     }
   },
-  "chapterOrder": "newest_first"
+  "chapterOrder": "newest_first",
+  "presentation": {
+    "version": 1,
+    "defaultLocale": "en",
+    "texts": {
+      "description": {
+        "zh-Hans": "法国独立网络漫画平台，刊载法国作者的原创漫画及海外作品的法语译本，并接受作者投稿。",
+        "zh-Hant": "法國獨立網路漫畫平台，刊載法國作者的原創漫畫與海外作品的法語譯本，並接受作者投稿。",
+        "en": "Aralos BD is an independent French webcomics platform that publishes original comics by French creators and French translations of international works. It accepts submissions from creators.",
+        "ja": "Aralos BDはフランスの独立系ウェブ漫画プラットフォーム。フランスの作家によるオリジナル作品と海外漫画のフランス語訳を掲載し、作家からの投稿を受け付ける。",
+        "ko": "Aralos BD는 프랑스의 독립 웹만화 플랫폼으로, 프랑스 작가의 창작 만화와 해외 작품의 프랑스어 번역본을 게재하며 작가의 투고를 받는다."
+      }
+    }
+  }
 }

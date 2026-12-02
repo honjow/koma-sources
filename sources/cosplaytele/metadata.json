@@ -21,11 +21,11 @@
   "homepage": "https://cosplaytele.com",
   "chapterOrder": "newest_first",
   "localizedDescriptions": {
-    "zh-Hans": "专注 ACG 二次元角色扮演的高产 Cosplay 写真站，紧跟热门动漫与游戏新作角色，涵盖常规、性感与全裸三大尺度，含成人向内容。",
-    "zh-Hant": "專注 ACG 二次元角色扮演的高產 Cosplay 寫真站，緊跟熱門動漫與遊戲新作角色，涵蓋常規、性感與全裸三大尺度，含成人向內容。",
-    "en": "Prolific ACG cosplay photo archive keeping pace with trending anime and game characters across regular, ero and nude styles. Contains adult content.",
-    "ja": "話題のアニメ・ゲームキャラクターをいち早く網羅する高更新コスプレ写真集サイト。通常からセクシー・ヌードまで幅広く収録（成人向け含む）。",
-    "ko": "인기 애니메이션과 게임 캐릭터를 발 빠르게 다루는 코스프레 전문 화보 사이트로, 일반·섹시·누드 스타일까지 폭넓게 제공합니다(성인용 포함)."
+    "zh-Hans": "以动画、漫画及游戏角色为题材的角色扮演摄影网站，收录常规角色写真及成人向图集。",
+    "zh-Hant": "以動畫、漫畫及遊戲角色為題材的角色扮演攝影網站，收錄一般角色寫真及成人向圖集。",
+    "en": "CosplayTele is a cosplay photography site featuring characters from anime, comics and games. Its galleries include both general and adult photography.",
+    "ja": "CosplayTeleはアニメ、漫画、ゲームのキャラクターを題材とするコスプレ写真サイトで、一般向けと成人向けの写真集を掲載する。",
+    "ko": "코스플레이텔레는 애니메이션, 만화, 게임 캐릭터를 소재로 한 코스프레 사진 사이트로, 일반 및 성인 대상 화보를 모두 수록한다."
   },
   "localizedNames": {
     "zh-Hans": "CosplayTele",
@@ -43,11 +43,11 @@
     "defaultLocale": "en",
     "messages": {
       "source.description": {
-        "zh-Hans": "专注 ACG 二次元角色扮演的高产 Cosplay 写真站，紧跟热门动漫与游戏新作角色，涵盖常规、性感与全裸三大尺度，含成人向内容。",
-        "zh-Hant": "專注 ACG 二次元角色扮演的高產 Cosplay 寫真站，緊跟熱門動漫與遊戲新作角色，涵蓋常規、性感與全裸三大尺度，含成人向內容。",
-        "en": "Prolific ACG cosplay photo archive keeping pace with trending anime and game characters across regular, ero and nude styles. Contains adult content.",
-        "ja": "話題のアニメ・ゲームキャラクターをいち早く網羅する高更新コスプレ写真集サイト。通常からセクシー・ヌードまで幅広く収録（成人向け含む）。",
-        "ko": "인기 애니메이션과 게임 캐릭터를 발 빠르게 다루는 코스프레 전문 화보 사이트로, 일반·섹시·누드 스타일까지 폭넓게 제공합니다(성인용 포함)."
+        "zh-Hans": "以动画、漫画及游戏角色为题材的角色扮演摄影网站，收录常规角色写真及成人向图集。",
+        "zh-Hant": "以動畫、漫畫及遊戲角色為題材的角色扮演攝影網站，收錄一般角色寫真及成人向圖集。",
+        "en": "CosplayTele is a cosplay photography site featuring characters from anime, comics and games. Its galleries include both general and adult photography.",
+        "ja": "CosplayTeleはアニメ、漫画、ゲームのキャラクターを題材とするコスプレ写真サイトで、一般向けと成人向けの写真集を掲載する。",
+        "ko": "코스플레이텔레는 애니메이션, 만화, 게임 캐릭터를 소재로 한 코스프레 사진 사이트로, 일반 및 성인 대상 화보를 모두 수록한다."
       },
       "source.name": {
         "zh-Hans": "CosplayTele",
@@ -118,11 +118,11 @@
         "ko": "CosplayTele"
       },
       "description": {
-        "zh-Hans": "专注 ACG 二次元角色扮演的高产 Cosplay 写真站，紧跟热门动漫与游戏新作角色，涵盖常规、性感与全裸三大尺度，含成人向内容。",
-        "zh-Hant": "專注 ACG 二次元角色扮演的高產 Cosplay 寫真站，緊跟熱門動漫與遊戲新作角色，涵蓋常規、性感與全裸三大尺度，含成人向內容。",
-        "en": "Prolific ACG cosplay photo archive keeping pace with trending anime and game characters across regular, ero and nude styles. Contains adult content.",
-        "ja": "話題のアニメ・ゲームキャラクターをいち早く網羅する高更新コスプレ写真集サイト。通常からセクシー・ヌードまで幅広く収録（成人向け含む）。",
-        "ko": "인기 애니메이션과 게임 캐릭터를 발 빠르게 다루는 코스프레 전문 화보 사이트로, 일반·섹시·누드 스타일까지 폭넓게 제공합니다(성인용 포함)."
+        "zh-Hans": "以动画、漫画及游戏角色为题材的角色扮演摄影网站，收录常规角色写真及成人向图集。",
+        "zh-Hant": "以動畫、漫畫及遊戲角色為題材的角色扮演攝影網站，收錄一般角色寫真及成人向圖集。",
+        "en": "CosplayTele is a cosplay photography site featuring characters from anime, comics and games. Its galleries include both general and adult photography.",
+        "ja": "CosplayTeleはアニメ、漫画、ゲームのキャラクターを題材とするコスプレ写真サイトで、一般向けと成人向けの写真集を掲載する。",
+        "ko": "코스플레이텔레는 애니메이션, 만화, 게임 캐릭터를 소재로 한 코스프레 사진 사이트로, 일반 및 성인 대상 화보를 모두 수록한다."
       }
     }
   }

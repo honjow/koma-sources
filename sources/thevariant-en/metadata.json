@@ -4,27 +4,27 @@
     "defaultLocale": "en",
     "texts": {
       "description": {
-        "zh-Hans": "每期镜头聚焦不同的角色扮演者，从角色服装到神情和布景，摄影团队用一组组专题肖像呈现扮演者对角色的理解。",
-        "zh-Hant": "每期鏡頭聚焦不同的角色扮演者，從角色服裝到神情和布景，攝影團隊用一組組專題肖像呈現扮演者對角色的理解。",
-        "en": "The Variant puts a different cosplayer in the spotlight each month, using costume, expression and setting to show their take on a character.",
-        "ja": "The Variantの月替わり特集では、コスプレイヤーごとに衣装、表情、背景を通してキャラクターの解釈を写し出す。",
-        "ko": "더 배리언트는 매달 다른 코스플레이어에 주목한다. 의상과 표정, 배경을 살린 인물 사진으로 각자의 캐릭터 해석을 보여 준다."
+        "zh-Hans": "The Variant 的英语角色扮演摄影专栏，按月发布扮演者肖像特辑，收录不同角色的主题组照。",
+        "zh-Hant": "The Variant 的英語角色扮演攝影專欄，按月發表扮演者肖像專題，收錄不同角色的主題組照。",
+        "en": "The Variant’s English-language cosplay photography column publishes monthly portrait features and character-themed photo sets.",
+        "ja": "The Variantの英語コスプレ写真コラム。コスプレイヤーのポートレート特集を毎月掲載し、キャラクターを題材にした写真シリーズを収録する。",
+        "ko": "The Variant의 영어 코스프레 사진 코너로, 매월 코스플레이어 인물 특집과 캐릭터를 주제로 한 사진 시리즈를 싣는다."
       }
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "每期镜头聚焦不同的角色扮演者，从角色服装到神情和布景，摄影团队用一组组专题肖像呈现扮演者对角色的理解。",
-    "zh-Hant": "每期鏡頭聚焦不同的角色扮演者，從角色服裝到神情和布景，攝影團隊用一組組專題肖像呈現扮演者對角色的理解。",
-    "en": "The Variant puts a different cosplayer in the spotlight each month, using costume, expression and setting to show their take on a character.",
-    "ja": "The Variantの月替わり特集では、コスプレイヤーごとに衣装、表情、背景を通してキャラクターの解釈を写し出す。",
-    "ko": "더 배리언트는 매달 다른 코스플레이어에 주목한다. 의상과 표정, 배경을 살린 인물 사진으로 각자의 캐릭터 해석을 보여 준다."
+    "zh-Hans": "The Variant 的英语角色扮演摄影专栏，按月发布扮演者肖像特辑，收录不同角色的主题组照。",
+    "zh-Hant": "The Variant 的英語角色扮演攝影專欄，按月發表扮演者肖像專題，收錄不同角色的主題組照。",
+    "en": "The Variant’s English-language cosplay photography column publishes monthly portrait features and character-themed photo sets.",
+    "ja": "The Variantの英語コスプレ写真コラム。コスプレイヤーのポートレート特集を毎月掲載し、キャラクターを題材にした写真シリーズを収録する。",
+    "ko": "The Variant의 영어 코스프레 사진 코너로, 매월 코스플레이어 인물 특집과 캐릭터를 주제로 한 사진 시리즈를 싣는다."
   },
   "id": "com.thevariant.en.koma",
   "name": "The Variant",
   "homepage": "https://www.the-variant.com/previous-spotlights/",
   "language": "en",
   "author": "Koma source contributors",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "nsfw": false,
   "contentRating": "suggestive",
   "minAppVersion": "1.5.5",
@@ -214,11 +214,11 @@
         "ko": "The Variant 코스프레 사진"
       },
       "source.description": {
-        "zh-Hans": "每期镜头聚焦不同的角色扮演者，从角色服装到神情和布景，摄影团队用一组组专题肖像呈现扮演者对角色的理解。",
-        "zh-Hant": "每期鏡頭聚焦不同的角色扮演者，從角色服裝到神情和布景，攝影團隊用一組組專題肖像呈現扮演者對角色的理解。",
-        "en": "The Variant puts a different cosplayer in the spotlight each month, using costume, expression and setting to show their take on a character.",
-        "ja": "The Variantの月替わり特集では、コスプレイヤーごとに衣装、表情、背景を通してキャラクターの解釈を写し出す。",
-        "ko": "더 배리언트는 매달 다른 코스플레이어에 주목한다. 의상과 표정, 배경을 살린 인물 사진으로 각자의 캐릭터 해석을 보여 준다."
+        "zh-Hans": "The Variant 的英语角色扮演摄影专栏，按月发布扮演者肖像特辑，收录不同角色的主题组照。",
+        "zh-Hant": "The Variant 的英語角色扮演攝影專欄，按月發表扮演者肖像專題，收錄不同角色的主題組照。",
+        "en": "The Variant’s English-language cosplay photography column publishes monthly portrait features and character-themed photo sets.",
+        "ja": "The Variantの英語コスプレ写真コラム。コスプレイヤーのポートレート特集を毎月掲載し、キャラクターを題材にした写真シリーズを収録する。",
+        "ko": "The Variant의 영어 코스프레 사진 코너로, 매월 코스플레이어 인물 특집과 캐릭터를 주제로 한 사진 시리즈를 싣는다."
       }
     }
   },

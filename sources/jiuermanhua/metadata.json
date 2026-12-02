@@ -29,32 +29,32 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "九二漫画保留不少日漫的高清单行本，同一部作品也可能有连载分话和番外。想补旧作时，可以按卷慢慢读完整篇故事。",
-        "zh-Hant": "九二漫畫保留不少日漫的高清單行本，同一部作品也可能有連載分話和番外。想補舊作時，可以按卷慢慢讀完整篇故事。",
-        "en": "92 Manga carries high-resolution Japanese collected volumes, sometimes alongside serialized chapters and extras for the same title. Older stories can be revisited volume by volume.",
-        "ja": "九二漫画には日本漫画の高画質な単行本が豊富で、作品によっては連載版や番外編もあります。昔の作品を一巻ずつ読み返すのに向いています。",
-        "ko": "92만화에는 일본 만화 고화질 단행본이 많고, 같은 작품의 연재분이나 외전도 함께 실릴 때가 있습니다. 오래된 작품을 권별로 다시 읽기 좋습니다."
+        "zh-Hans": "九二漫画是中文漫画网站，主要收录日本漫画译本，书目涵盖单行本、连载分话和番外篇。",
+        "zh-Hant": "九二漫畫是中文漫畫網站，主要收錄日本漫畫譯本，書目涵蓋單行本、連載分話和番外篇。",
+        "en": "92 Manhua is a Chinese-language comics site focused on translations of Japanese manga, including collected volumes, serialized chapters and side stories.",
+        "ja": "九二漫畫は日本漫画の中国語訳を中心とする漫画サイトで、単行本、連載の各話、番外編を掲載する。",
+        "ko": "92만화는 일본 만화의 중국어 번역판을 주로 다루는 사이트로, 단행본·연재 회차·번외편을 수록한다."
       }
     }
   },
-  "version": "0.1.15",
+  "version": "0.1.16",
   "localizedDescriptions": {
-    "zh-Hans": "九二漫画保留不少日漫的高清单行本，同一部作品也可能有连载分话和番外。想补旧作时，可以按卷慢慢读完整篇故事。",
-    "zh-Hant": "九二漫畫保留不少日漫的高清單行本，同一部作品也可能有連載分話和番外。想補舊作時，可以按卷慢慢讀完整篇故事。",
-    "en": "92 Manga carries high-resolution Japanese collected volumes, sometimes alongside serialized chapters and extras for the same title. Older stories can be revisited volume by volume.",
-    "ja": "九二漫画には日本漫画の高画質な単行本が豊富で、作品によっては連載版や番外編もあります。昔の作品を一巻ずつ読み返すのに向いています。",
-    "ko": "92만화에는 일본 만화 고화질 단행본이 많고, 같은 작품의 연재분이나 외전도 함께 실릴 때가 있습니다. 오래된 작품을 권별로 다시 읽기 좋습니다."
+    "zh-Hans": "九二漫画是中文漫画网站，主要收录日本漫画译本，书目涵盖单行本、连载分话和番外篇。",
+    "zh-Hant": "九二漫畫是中文漫畫網站，主要收錄日本漫畫譯本，書目涵蓋單行本、連載分話和番外篇。",
+    "en": "92 Manhua is a Chinese-language comics site focused on translations of Japanese manga, including collected volumes, serialized chapters and side stories.",
+    "ja": "九二漫畫は日本漫画の中国語訳を中心とする漫画サイトで、単行本、連載の各話、番外編を掲載する。",
+    "ko": "92만화는 일본 만화의 중국어 번역판을 주로 다루는 사이트로, 단행본·연재 회차·번외편을 수록한다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hant",
     "texts": {
       "description": {
-        "zh-Hans": "九二漫画保留不少日漫的高清单行本，同一部作品也可能有连载分话和番外。想补旧作时，可以按卷慢慢读完整篇故事。",
-        "zh-Hant": "九二漫畫保留不少日漫的高清單行本，同一部作品也可能有連載分話和番外。想補舊作時，可以按卷慢慢讀完整篇故事。",
-        "en": "92 Manga carries high-resolution Japanese collected volumes, sometimes alongside serialized chapters and extras for the same title. Older stories can be revisited volume by volume.",
-        "ja": "九二漫画には日本漫画の高画質な単行本が豊富で、作品によっては連載版や番外編もあります。昔の作品を一巻ずつ読み返すのに向いています。",
-        "ko": "92만화에는 일본 만화 고화질 단행본이 많고, 같은 작품의 연재분이나 외전도 함께 실릴 때가 있습니다. 오래된 작품을 권별로 다시 읽기 좋습니다."
+        "zh-Hans": "九二漫画是中文漫画网站，主要收录日本漫画译本，书目涵盖单行本、连载分话和番外篇。",
+        "zh-Hant": "九二漫畫是中文漫畫網站，主要收錄日本漫畫譯本，書目涵蓋單行本、連載分話和番外篇。",
+        "en": "92 Manhua is a Chinese-language comics site focused on translations of Japanese manga, including collected volumes, serialized chapters and side stories.",
+        "ja": "九二漫畫は日本漫画の中国語訳を中心とする漫画サイトで、単行本、連載の各話、番外編を掲載する。",
+        "ko": "92만화는 일본 만화의 중국어 번역판을 주로 다루는 사이트로, 단행본·연재 회차·번외편을 수록한다."
       }
     }
   }

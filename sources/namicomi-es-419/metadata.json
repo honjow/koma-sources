@@ -2,7 +2,7 @@
   "id": "com.namicomi.es-419.koma",
   "sourceId": "com.namicomi.es-419.koma",
   "name": "NamiComi",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "language": "es-419",
   "homepage": "https://namicomi.com/es-419",
   "nsfw": false,
@@ -623,11 +623,11 @@
         "ko": "4컷 만화"
       },
       "source.description": {
-        "zh-Hans": "拉美西语目录有情绪低落的超级英雄和酸甜的日常爱情，也有当地创作者把大学生活写成带悬疑色彩的独立漫画。",
-        "zh-Hant": "拉美西語目錄有情緒低落的超級英雄和酸甜的日常愛情，也有在地創作者把大學生活寫成帶懸疑色彩的獨立漫畫。",
-        "en": "Read Latin American Spanish editions about a depressed superhero and bittersweet everyday romance, along with original indie comics that turn college life into a mystery.",
-        "ja": "ラテンアメリカのスペイン語で、落ち込んだスーパーヒーローや甘酸っぱい日常の恋を。大学生活がミステリーへ転じるオリジナルのインディーズ漫画も読めます。",
-        "ko": "라틴아메리카 스페인어판에서 우울한 슈퍼히어로와 달콤쌉쌀한 일상 연애를 만나 보세요. 대학 생활을 미스터리로 풀어낸 창작 인디 만화도 있습니다."
+        "zh-Hans": "独立漫画自出版平台 NamiComi 的拉丁美洲西班牙语书目，收录创作者发布的作品，部分作品另有其他语种版本。",
+        "zh-Hant": "獨立漫畫自出版平台 NamiComi 的拉丁美洲西班牙語書目，收錄創作者發表的作品，部分作品另有其他語言版本。",
+        "en": "The Latin American Spanish catalog of NamiComi, a platform for self-published comics. It lists works published by their creators, some of which also have editions in other languages.",
+        "ja": "漫画の自主出版プラットフォームNamiComiの中南米スペイン語作品一覧。作者が公開した漫画を収録し、一部の作品には他言語版もある。",
+        "ko": "만화 자가 출판 플랫폼 NamiComi의 라틴아메리카 스페인어 작품 목록이다. 창작자가 직접 공개한 만화를 수록하며, 일부 작품은 다른 언어로도 발행된다."
       },
       "source.name": {
         "zh-Hans": "NamiComi",
@@ -796,11 +796,11 @@
         "ko": "NamiComi"
       },
       "description": {
-        "zh-Hans": "拉美西语目录有情绪低落的超级英雄和酸甜的日常爱情，也有当地创作者把大学生活写成带悬疑色彩的独立漫画。",
-        "zh-Hant": "拉美西語目錄有情緒低落的超級英雄和酸甜的日常愛情，也有在地創作者把大學生活寫成帶懸疑色彩的獨立漫畫。",
-        "en": "Read Latin American Spanish editions about a depressed superhero and bittersweet everyday romance, along with original indie comics that turn college life into a mystery.",
-        "ja": "ラテンアメリカのスペイン語で、落ち込んだスーパーヒーローや甘酸っぱい日常の恋を。大学生活がミステリーへ転じるオリジナルのインディーズ漫画も読めます。",
-        "ko": "라틴아메리카 스페인어판에서 우울한 슈퍼히어로와 달콤쌉쌀한 일상 연애를 만나 보세요. 대학 생활을 미스터리로 풀어낸 창작 인디 만화도 있습니다."
+        "zh-Hans": "独立漫画自出版平台 NamiComi 的拉丁美洲西班牙语书目，收录创作者发布的作品，部分作品另有其他语种版本。",
+        "zh-Hant": "獨立漫畫自出版平台 NamiComi 的拉丁美洲西班牙語書目，收錄創作者發表的作品，部分作品另有其他語言版本。",
+        "en": "The Latin American Spanish catalog of NamiComi, a platform for self-published comics. It lists works published by their creators, some of which also have editions in other languages.",
+        "ja": "漫画の自主出版プラットフォームNamiComiの中南米スペイン語作品一覧。作者が公開した漫画を収録し、一部の作品には他言語版もある。",
+        "ko": "만화 자가 출판 플랫폼 NamiComi의 라틴아메리카 스페인어 작품 목록이다. 창작자가 직접 공개한 만화를 수록하며, 일부 작품은 다른 언어로도 발행된다."
       }
     }
   },
@@ -847,5 +847,12 @@
       "permits": 1,
       "periodMs": 500
     }
-  ]
+  ],
+  "localizedDescriptions": {
+    "zh-Hans": "独立漫画自出版平台 NamiComi 的拉丁美洲西班牙语书目，收录创作者发布的作品，部分作品另有其他语种版本。",
+    "zh-Hant": "獨立漫畫自出版平台 NamiComi 的拉丁美洲西班牙語書目，收錄創作者發表的作品，部分作品另有其他語言版本。",
+    "en": "The Latin American Spanish catalog of NamiComi, a platform for self-published comics. It lists works published by their creators, some of which also have editions in other languages.",
+    "ja": "漫画の自主出版プラットフォームNamiComiの中南米スペイン語作品一覧。作者が公開した漫画を収録し、一部の作品には他言語版もある。",
+    "ko": "만화 자가 출판 플랫폼 NamiComi의 라틴아메리카 스페인어 작품 목록이다. 창작자가 직접 공개한 만화를 수록하며, 일부 작품은 다른 언어로도 발행된다."
+  }
 }

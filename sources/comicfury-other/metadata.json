@@ -1,11 +1,11 @@
 {
-  "version": "0.1.1",
+  "version": "0.1.2",
   "localizedDescriptions": {
-    "zh-Hans": "从丹麦语奇幻到印尼语网漫，还有两种生物相遇的无对白短篇。这里的独立小站让平常少见的语言和画风碰面。",
-    "zh-Hant": "從丹麥語奇幻到印尼語網漫，還有兩種生物相遇的無對白短篇。這裡的獨立小站讓平常少見的語言和畫風碰面。",
-    "en": "From Danish fantasy to Indonesian webcomics and a wordless tale about two creatures meeting, these indie sites put less commonly encountered languages and styles side by side.",
-    "ja": "デンマーク語のファンタジー、インドネシア語のウェブ漫画、異なる生き物が出会う無言の短編。個人サイトを巡ると、普段出会いにくい言語や画風に触れられます。",
-    "ko": "덴마크어 판타지, 인도네시아어 웹코믹, 서로 다른 두 생물이 만나는 무언 단편까지. 독립 창작 사이트에서 평소 접하기 어려운 언어와 그림체를 만날 수 있습니다."
+    "zh-Hans": "独立网络漫画托管社区 Comic Fury 的其他语言分区，作品由作者在各自的漫画站点发表。",
+    "zh-Hant": "獨立網路漫畫代管社群 Comic Fury 的其他語言分區，作品由作者在各自的漫畫站點發表。",
+    "en": "Comic Fury is an independent webcomic hosting community. Its Other Languages section lists comics published on sites managed by their creators.",
+    "ja": "独立系ウェブ漫画のホスティングコミュニティComic Furyの「その他の言語」部門。作者が個別のサイトで公開する作品を収録する。",
+    "ko": "독립 웹 만화 호스팅 커뮤니티 코믹 퓨리의 기타 언어 분류로, 창작자가 각자의 사이트에 공개한 만화를 수록한다."
   },
   "icon": "icon.png",
   "localizedNames": {
@@ -21,11 +21,11 @@
     "defaultLocale": "en",
     "messages": {
       "source.description": {
-        "zh-Hans": "从丹麦语奇幻到印尼语网漫，还有两种生物相遇的无对白短篇。这里的独立小站让平常少见的语言和画风碰面。",
-        "zh-Hant": "從丹麥語奇幻到印尼語網漫，還有兩種生物相遇的無對白短篇。這裡的獨立小站讓平常少見的語言和畫風碰面。",
-        "en": "From Danish fantasy to Indonesian webcomics and a wordless tale about two creatures meeting, these indie sites put less commonly encountered languages and styles side by side.",
-        "ja": "デンマーク語のファンタジー、インドネシア語のウェブ漫画、異なる生き物が出会う無言の短編。個人サイトを巡ると、普段出会いにくい言語や画風に触れられます。",
-        "ko": "덴마크어 판타지, 인도네시아어 웹코믹, 서로 다른 두 생물이 만나는 무언 단편까지. 독립 창작 사이트에서 평소 접하기 어려운 언어와 그림체를 만날 수 있습니다."
+        "zh-Hans": "独立网络漫画托管社区 Comic Fury 的其他语言分区，作品由作者在各自的漫画站点发表。",
+        "zh-Hant": "獨立網路漫畫代管社群 Comic Fury 的其他語言分區，作品由作者在各自的漫畫站點發表。",
+        "en": "Comic Fury is an independent webcomic hosting community. Its Other Languages section lists comics published on sites managed by their creators.",
+        "ja": "独立系ウェブ漫画のホスティングコミュニティComic Furyの「その他の言語」部門。作者が個別のサイトで公開する作品を収録する。",
+        "ko": "독립 웹 만화 호스팅 커뮤니티 코믹 퓨리의 기타 언어 분류로, 창작자가 각자의 사이트에 공개한 만화를 수록한다."
       },
       "listing.popular": {
         "zh-Hans": "热门",
@@ -366,11 +366,11 @@
         "ko": "Comic Fury (기타 언어)"
       },
       "description": {
-        "zh-Hans": "从丹麦语奇幻到印尼语网漫，还有两种生物相遇的无对白短篇。这里的独立小站让平常少见的语言和画风碰面。",
-        "zh-Hant": "從丹麥語奇幻到印尼語網漫，還有兩種生物相遇的無對白短篇。這裡的獨立小站讓平常少見的語言和畫風碰面。",
-        "en": "From Danish fantasy to Indonesian webcomics and a wordless tale about two creatures meeting, these indie sites put less commonly encountered languages and styles side by side.",
-        "ja": "デンマーク語のファンタジー、インドネシア語のウェブ漫画、異なる生き物が出会う無言の短編。個人サイトを巡ると、普段出会いにくい言語や画風に触れられます。",
-        "ko": "덴마크어 판타지, 인도네시아어 웹코믹, 서로 다른 두 생물이 만나는 무언 단편까지. 독립 창작 사이트에서 평소 접하기 어려운 언어와 그림체를 만날 수 있습니다."
+        "zh-Hans": "独立网络漫画托管社区 Comic Fury 的其他语言分区，作品由作者在各自的漫画站点发表。",
+        "zh-Hant": "獨立網路漫畫代管社群 Comic Fury 的其他語言分區，作品由作者在各自的漫畫站點發表。",
+        "en": "Comic Fury is an independent webcomic hosting community. Its Other Languages section lists comics published on sites managed by their creators.",
+        "ja": "独立系ウェブ漫画のホスティングコミュニティComic Furyの「その他の言語」部門。作者が個別のサイトで公開する作品を収録する。",
+        "ko": "독립 웹 만화 호스팅 커뮤니티 코믹 퓨리의 기타 언어 분류로, 창작자가 각자의 사이트에 공개한 만화를 수록한다."
       }
     }
   }

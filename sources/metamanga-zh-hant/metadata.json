@@ -1,5 +1,5 @@
 {
-  "version": "0.1.2",
+  "version": "0.1.3",
   "author": "Koma source contributors",
   "nsfw": false,
   "contentRating": "suggestive",
@@ -200,11 +200,11 @@
         "ko": "최신순"
       },
       "source.description": {
-        "zh-Hans": "台湾的漫界既有原创连载，也有 AI 辅助创作比赛里围绕同一题目写出的不同短篇。涵盖少年与青年向多种风格，能看到不少台漫创作者的新鲜脑洞。",
-        "zh-Hant": "臺灣的漫界既有原創連載，也有 AI 輔助創作競賽中圍繞同一題目寫出的不同短篇。涵蓋少年與青年向的多種風格，也能看到不少台漫創作者的新鮮點子。",
-        "en": "Taiwan’s MetaManga publishes original serials alongside shorts that show how different creators tackle the same prompt in AI-assisted comics contests. You’ll find a range of styles for teen and young-adult readers, with plenty of fresh ideas from Taiwanese comics creators.",
-        "ja": "台湾の漫画投稿サイト「漫界」では、オリジナル連載に加え、AIを活用した漫画コンテストで同じお題から生まれた短編を読み比べられます。少年向けから青年向けまで作風はさまざまで、台湾の漫画家たちの新鮮な発想に出会えます。",
-        "ko": "대만의 만화 창작 플랫폼 메타망가에서는 오리지널 연재작과 함께 AI 만화 공모전에서 여러 작가가 같은 주제를 다르게 풀어낸 단편을 만날 수 있습니다. 소년·청년 독자를 위한 작품의 스타일도 다양해 대만 만화 창작자들의 참신한 발상을 만날 수 있습니다."
+        "zh-Hans": "台湾繁体中文漫画平台，刊载本地创作者的原创连载与短篇，也收录人工智能辅助创作竞赛的投稿。",
+        "zh-Hant": "臺灣繁體中文漫畫平台，刊載本地創作者的原創連載與短篇，也收錄人工智慧輔助創作競賽的投稿。",
+        "en": "MetaManga is a Taiwanese comics platform in Traditional Chinese. It publishes local creators’ original series and short works, including entries in contests for AI-assisted comics.",
+        "ja": "漫界は台湾の繁体字中国語漫画プラットフォーム。現地の作者によるオリジナル連載や短編、AIを活用した漫画コンテストへの応募作を掲載する。",
+        "ko": "메타망가는 대만의 중국어 번체 만화 플랫폼으로, 현지 작가의 오리지널 연재작과 단편, 인공지능 보조 창작 공모전 출품작을 게재한다."
       },
       "status.ongoing": {
         "zh-Hans": "连载中",
@@ -341,12 +341,19 @@
         "ko": "MetaManga"
       },
       "description": {
-        "zh-Hans": "台湾的漫界既有原创连载，也有 AI 辅助创作比赛里围绕同一题目写出的不同短篇。涵盖少年与青年向多种风格，能看到不少台漫创作者的新鲜脑洞。",
-        "zh-Hant": "臺灣的漫界既有原創連載，也有 AI 輔助創作競賽中圍繞同一題目寫出的不同短篇。涵蓋少年與青年向的多種風格，也能看到不少台漫創作者的新鮮點子。",
-        "en": "Taiwan’s MetaManga publishes original serials alongside shorts that show how different creators tackle the same prompt in AI-assisted comics contests. You’ll find a range of styles for teen and young-adult readers, with plenty of fresh ideas from Taiwanese comics creators.",
-        "ja": "台湾の漫画投稿サイト「漫界」では、オリジナル連載に加え、AIを活用した漫画コンテストで同じお題から生まれた短編を読み比べられます。少年向けから青年向けまで作風はさまざまで、台湾の漫画家たちの新鮮な発想に出会えます。",
-        "ko": "대만의 만화 창작 플랫폼 메타망가에서는 오리지널 연재작과 함께 AI 만화 공모전에서 여러 작가가 같은 주제를 다르게 풀어낸 단편을 만날 수 있습니다. 소년·청년 독자를 위한 작품의 스타일도 다양해 대만 만화 창작자들의 참신한 발상을 만날 수 있습니다."
+        "zh-Hans": "台湾繁体中文漫画平台，刊载本地创作者的原创连载与短篇，也收录人工智能辅助创作竞赛的投稿。",
+        "zh-Hant": "臺灣繁體中文漫畫平台，刊載本地創作者的原創連載與短篇，也收錄人工智慧輔助創作競賽的投稿。",
+        "en": "MetaManga is a Taiwanese comics platform in Traditional Chinese. It publishes local creators’ original series and short works, including entries in contests for AI-assisted comics.",
+        "ja": "漫界は台湾の繁体字中国語漫画プラットフォーム。現地の作者によるオリジナル連載や短編、AIを活用した漫画コンテストへの応募作を掲載する。",
+        "ko": "메타망가는 대만의 중국어 번체 만화 플랫폼으로, 현지 작가의 오리지널 연재작과 단편, 인공지능 보조 창작 공모전 출품작을 게재한다."
       }
     }
+  },
+  "localizedDescriptions": {
+    "zh-Hans": "台湾繁体中文漫画平台，刊载本地创作者的原创连载与短篇，也收录人工智能辅助创作竞赛的投稿。",
+    "zh-Hant": "臺灣繁體中文漫畫平台，刊載本地創作者的原創連載與短篇，也收錄人工智慧輔助創作競賽的投稿。",
+    "en": "MetaManga is a Taiwanese comics platform in Traditional Chinese. It publishes local creators’ original series and short works, including entries in contests for AI-assisted comics.",
+    "ja": "漫界は台湾の繁体字中国語漫画プラットフォーム。現地の作者によるオリジナル連載や短編、AIを活用した漫画コンテストへの応募作を掲載する。",
+    "ko": "메타망가는 대만의 중국어 번체 만화 플랫폼으로, 현지 작가의 오리지널 연재작과 단편, 인공지능 보조 창작 공모전 출품작을 게재한다."
   }
 }

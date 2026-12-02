@@ -1,7 +1,7 @@
 #![no_std]
 const SOURCE_INFO: SourceInfo = SourceInfo {
  id:"com.globalcomix.th.koma",name:"GlobalComix",version:env!("CARGO_PKG_VERSION"),api_version:"0.2",
- language:"th",author:"Koma source contributors",description:"GlobalComix in Thai features comics based on the Thai epic Ramakien and a locked-room thriller adapted from a Thai horror novel, alongside Thai editions of international titles.",content_rating:"nsfw",
+ language:"th",author:"Koma source contributors",description:"The Thai-language catalogue of the digital comics platform GlobalComix includes works published by independent creators.",content_rating:"nsfw",
 };
 const METADATA: &[u8] = include_bytes!("../metadata.json");
 const LANG: &[u8] = b"th";

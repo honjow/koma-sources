@@ -1,12 +1,12 @@
 {
   "localizedDescriptions": {
-    "zh-Hans": "同一英文漫画平台汇聚中韩日等地的网络漫画，让不同地区的画风在彩色长条里相遇，纵向分镜带出连载的动作和笑点。",
-    "zh-Hant": "同一英文漫畫平台匯聚中韓日等地的網路漫畫，讓不同地區的畫風在彩色長條裡相遇，縱向分鏡帶出連載的動作和笑點。",
-    "en": "Manhua, manhwa and manga meet on one English-language platform. Full-color vertical layouts give each serial its own rhythm for action and comedy.",
-    "ja": "中国・韓国・日本などのウェブ漫画が英語のプラットフォームに集う。縦に広がるカラー画面が、アクションとギャグの間合いを生かす。",
-    "ko": "중국과 한국, 일본 등의 웹만화를 한 영어 플랫폼에서 만난다. 컬러 세로 연출이 작품마다 다른 액션과 코미디의 리듬을 살린다."
+    "zh-Hans": "以英文发行网络漫画的数字平台，收录中国、韩国和日本等地的漫画译作，以全彩条漫连载为主。",
+    "zh-Hant": "以英文發行網路漫畫的數位平台，收錄中國、韓國和日本等地的漫畫譯作，以全彩條漫連載為主。",
+    "en": "WebComics publishes comics from China, South Korea, Japan and elsewhere in English, primarily as full-color vertical serials.",
+    "ja": "WebComicsは中国、韓国、日本などの漫画を英訳で配信するプラットフォーム。フルカラーの縦読み連載を主に掲載する。",
+    "ko": "WebComics는 중국, 한국, 일본 등 여러 지역의 만화를 영어로 발행하며 컬러 세로 스크롤 연재작을 중심으로 수록한다."
   },
-  "version": "0.1.1",
+  "version": "0.1.2",
   "icon": "icon.png",
   "nsfw": false,
   "contentRating": "safe",
@@ -347,11 +347,11 @@
         "ko": "일요일"
       },
       "source.description": {
-        "zh-Hans": "同一英文漫画平台汇聚中韩日等地的网络漫画，让不同地区的画风在彩色长条里相遇，纵向分镜带出连载的动作和笑点。",
-        "zh-Hant": "同一英文漫畫平台匯聚中韓日等地的網路漫畫，讓不同地區的畫風在彩色長條裡相遇，縱向分鏡帶出連載的動作和笑點。",
-        "en": "Manhua, manhwa and manga meet on one English-language platform. Full-color vertical layouts give each serial its own rhythm for action and comedy.",
-        "ja": "中国・韓国・日本などのウェブ漫画が英語のプラットフォームに集う。縦に広がるカラー画面が、アクションとギャグの間合いを生かす。",
-        "ko": "중국과 한국, 일본 등의 웹만화를 한 영어 플랫폼에서 만난다. 컬러 세로 연출이 작품마다 다른 액션과 코미디의 리듬을 살린다."
+        "zh-Hans": "以英文发行网络漫画的数字平台，收录中国、韩国和日本等地的漫画译作，以全彩条漫连载为主。",
+        "zh-Hant": "以英文發行網路漫畫的數位平台，收錄中國、韓國和日本等地的漫畫譯作，以全彩條漫連載為主。",
+        "en": "WebComics publishes comics from China, South Korea, Japan and elsewhere in English, primarily as full-color vertical serials.",
+        "ja": "WebComicsは中国、韓国、日本などの漫画を英訳で配信するプラットフォーム。フルカラーの縦読み連載を主に掲載する。",
+        "ko": "WebComics는 중국, 한국, 일본 등 여러 지역의 만화를 영어로 발행하며 컬러 세로 스크롤 연재작을 중심으로 수록한다."
       },
       "chapter.limited": {
         "zh-Hans": "[访客范围外]",
@@ -401,11 +401,11 @@
         "ko": "WebComics (영어 엄선작)"
       },
       "description": {
-        "zh-Hans": "同一英文漫画平台汇聚中韩日等地的网络漫画，让不同地区的画风在彩色长条里相遇，纵向分镜带出连载的动作和笑点。",
-        "zh-Hant": "同一英文漫畫平台匯聚中韓日等地的網路漫畫，讓不同地區的畫風在彩色長條裡相遇，縱向分鏡帶出連載的動作和笑點。",
-        "en": "Manhua, manhwa and manga meet on one English-language platform. Full-color vertical layouts give each serial its own rhythm for action and comedy.",
-        "ja": "中国・韓国・日本などのウェブ漫画が英語のプラットフォームに集う。縦に広がるカラー画面が、アクションとギャグの間合いを生かす。",
-        "ko": "중국과 한국, 일본 등의 웹만화를 한 영어 플랫폼에서 만난다. 컬러 세로 연출이 작품마다 다른 액션과 코미디의 리듬을 살린다."
+        "zh-Hans": "以英文发行网络漫画的数字平台，收录中国、韩国和日本等地的漫画译作，以全彩条漫连载为主。",
+        "zh-Hant": "以英文發行網路漫畫的數位平台，收錄中國、韓國和日本等地的漫畫譯作，以全彩條漫連載為主。",
+        "en": "WebComics publishes comics from China, South Korea, Japan and elsewhere in English, primarily as full-color vertical serials.",
+        "ja": "WebComicsは中国、韓国、日本などの漫画を英訳で配信するプラットフォーム。フルカラーの縦読み連載を主に掲載する。",
+        "ko": "WebComics는 중국, 한국, 일본 등 여러 지역의 만화를 영어로 발행하며 컬러 세로 스크롤 연재작을 중심으로 수록한다."
       }
     }
   },

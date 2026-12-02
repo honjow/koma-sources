@@ -4,26 +4,26 @@
     "defaultLocale": "ja",
     "texts": {
       "description": {
-        "zh-Hans": "世界角色扮演峰会的官方代表队摄影，记录各国和地区代表队如何用手作服装、道具与双人造型，把纸面角色带到名古屋。",
-        "zh-Hant": "世界角色扮演高峰會的官方代表隊攝影，記錄各國和地區代表隊如何用手作服裝、道具與雙人造型，把紙面角色帶到名古屋。",
-        "en": "Official World Cosplay Summit photos show international teams bringing characters to life in Nagoya with handmade costumes, props and paired poses.",
-        "ja": "世界コスプレサミットの公式写真。各国・地域の代表ペアが手作りの衣装や小道具をまとい、名古屋でキャラクターに命を吹き込む。",
-        "ko": "세계 코스프레 서밋 공식 사진에서 각국과 지역의 대표 두 사람이 손수 만든 의상과 소품으로 나고야에 캐릭터를 불러낸다."
+        "zh-Hans": "日本名古屋世界角色扮演峰会的官方摄影档案，收录二〇一六至二〇一八年各国和地区的代表队照片。",
+        "zh-Hant": "日本名古屋世界角色扮演高峰會的官方攝影檔案，收錄二〇一六至二〇一八年各國和地區的代表隊照片。",
+        "en": "The World Cosplay Summit's official archive of national and regional team photographs from the 2016–2018 events in Nagoya, Japan.",
+        "ja": "名古屋で開催された世界コスプレサミットの公式写真アーカイブ。2016年から2018年までの各国・地域代表チームの写真を収録する。",
+        "ko": "일본 나고야 세계 코스프레 서밋의 공식 사진 자료실로, 2016년부터 2018년까지 참가한 각국 및 지역 대표팀의 사진을 수록한다."
       }
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "世界角色扮演峰会的官方代表队摄影，记录各国和地区代表队如何用手作服装、道具与双人造型，把纸面角色带到名古屋。",
-    "zh-Hant": "世界角色扮演高峰會的官方代表隊攝影，記錄各國和地區代表隊如何用手作服裝、道具與雙人造型，把紙面角色帶到名古屋。",
-    "en": "Official World Cosplay Summit photos show international teams bringing characters to life in Nagoya with handmade costumes, props and paired poses.",
-    "ja": "世界コスプレサミットの公式写真。各国・地域の代表ペアが手作りの衣装や小道具をまとい、名古屋でキャラクターに命を吹き込む。",
-    "ko": "세계 코스프레 서밋 공식 사진에서 각국과 지역의 대표 두 사람이 손수 만든 의상과 소품으로 나고야에 캐릭터를 불러낸다."
+    "zh-Hans": "日本名古屋世界角色扮演峰会的官方摄影档案，收录二〇一六至二〇一八年各国和地区的代表队照片。",
+    "zh-Hant": "日本名古屋世界角色扮演高峰會的官方攝影檔案，收錄二〇一六至二〇一八年各國和地區的代表隊照片。",
+    "en": "The World Cosplay Summit's official archive of national and regional team photographs from the 2016–2018 events in Nagoya, Japan.",
+    "ja": "名古屋で開催された世界コスプレサミットの公式写真アーカイブ。2016年から2018年までの各国・地域代表チームの写真を収録する。",
+    "ko": "일본 나고야 세계 코스프레 서밋의 공식 사진 자료실로, 2016년부터 2018년까지 참가한 각국 및 지역 대표팀의 사진을 수록한다."
   },
   "id": "com.worldcosplaysummit.ja.koma",
   "name": "世界コスプレサミット公式アーカイブ",
   "language": "ja",
   "homepage": "https://archive.worldcosplaysummit.jp/archive_event.html",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "author": "Koma source contributors",
   "contentRating": "safe",
   "nsfw": false,
@@ -182,11 +182,11 @@
         "ko": "세계 코스프레 서밋 공식 아카이브"
       },
       "source.description": {
-        "zh-Hans": "世界角色扮演峰会的官方代表队摄影，记录各国和地区代表队如何用手作服装、道具与双人造型，把纸面角色带到名古屋。",
-        "zh-Hant": "世界角色扮演高峰會的官方代表隊攝影，記錄各國和地區代表隊如何用手作服裝、道具與雙人造型，把紙面角色帶到名古屋。",
-        "en": "Official World Cosplay Summit photos show international teams bringing characters to life in Nagoya with handmade costumes, props and paired poses.",
-        "ja": "世界コスプレサミットの公式写真。各国・地域の代表ペアが手作りの衣装や小道具をまとい、名古屋でキャラクターに命を吹き込む。",
-        "ko": "세계 코스프레 서밋 공식 사진에서 각국과 지역의 대표 두 사람이 손수 만든 의상과 소품으로 나고야에 캐릭터를 불러낸다."
+        "zh-Hans": "日本名古屋世界角色扮演峰会的官方摄影档案，收录二〇一六至二〇一八年各国和地区的代表队照片。",
+        "zh-Hant": "日本名古屋世界角色扮演高峰會的官方攝影檔案，收錄二〇一六至二〇一八年各國和地區的代表隊照片。",
+        "en": "The World Cosplay Summit's official archive of national and regional team photographs from the 2016–2018 events in Nagoya, Japan.",
+        "ja": "名古屋で開催された世界コスプレサミットの公式写真アーカイブ。2016年から2018年までの各国・地域代表チームの写真を収録する。",
+        "ko": "일본 나고야 세계 코스프레 서밋의 공식 사진 자료실로, 2016년부터 2018년까지 참가한 각국 및 지역 대표팀의 사진을 수록한다."
       },
       "source.author": {
         "zh-Hans": "Koma source contributors",

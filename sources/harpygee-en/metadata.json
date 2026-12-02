@@ -2,7 +2,7 @@
   "id": "com.harpygee.en.koma",
   "sourceId": "com.harpygee.en.koma",
   "name": "Harpy Gee",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "language": "en",
   "homepage": "https://www.harpygee.com",
   "author": "Koma source contributors",
@@ -39,11 +39,11 @@
         "ko": "Harpy Gee"
       },
       "description": {
-        "zh-Hans": "不会魔法的精灵少女带着爱吃馅饼的猫，在小镇帮魔药店找材料。打怪和交朋友一样重要，旅程有股明亮又顽皮的味道。",
-        "zh-Hant": "不會魔法的精靈少女帶著愛吃餡餅的貓，在小鎮幫魔藥店找材料。打怪和交朋友一樣重要，旅程有股明亮又頑皮的味道。",
-        "en": "An elf who can’t use magic and her pie-loving cat gather ingredients for a small-town potion shop. Making friends matters as much as fighting monsters in this bright, playful adventure.",
-        "ja": "魔法が使えないエルフの少女とパイ好きの猫が、町の薬屋のために材料探しへ。魔物退治も友達づくりも大切な、明るくおちゃめな冒険です。",
-        "ko": "마법을 못 쓰는 엘프 소녀와 파이를 좋아하는 고양이가 마을의 물약 가게를 위해 재료를 찾습니다. 괴물과 싸우는 일만큼 친구 사귀기도 중요한 발랄한 모험입니다."
+        "zh-Hans": "《Harpy Gee》是布里安娜·德鲁哈德创作的英文奇幻网络漫画，讲述一名精灵少女在小镇的冒险。",
+        "zh-Hant": "《Harpy Gee》是布里安娜·德魯哈德創作的英文奇幻網路漫畫，講述一名精靈少女在小鎮的冒險。",
+        "en": "Harpy Gee is an English-language fantasy webcomic by Brianne Drouhard about a young elf and her adventures in a small town.",
+        "ja": "『Harpy Gee』はブリアン・ドルーハードによる英語のファンタジーウェブ漫画で、小さな町を舞台にエルフの少女の冒険を描く。",
+        "ko": "《Harpy Gee》는 브리앤 드루하드의 영어 판타지 웹만화로, 작은 마을을 배경으로 엘프 소녀의 모험을 그린다."
       }
     }
   },
@@ -248,11 +248,11 @@
         "ko": "휴재 중"
       },
       "source.description": {
-        "zh-Hans": "不会魔法的精灵少女带着爱吃馅饼的猫，在小镇帮魔药店找材料。打怪和交朋友一样重要，旅程有股明亮又顽皮的味道。",
-        "zh-Hant": "不會魔法的精靈少女帶著愛吃餡餅的貓，在小鎮幫魔藥店找材料。打怪和交朋友一樣重要，旅程有股明亮又頑皮的味道。",
-        "en": "An elf who can’t use magic and her pie-loving cat gather ingredients for a small-town potion shop. Making friends matters as much as fighting monsters in this bright, playful adventure.",
-        "ja": "魔法が使えないエルフの少女とパイ好きの猫が、町の薬屋のために材料探しへ。魔物退治も友達づくりも大切な、明るくおちゃめな冒険です。",
-        "ko": "마법을 못 쓰는 엘프 소녀와 파이를 좋아하는 고양이가 마을의 물약 가게를 위해 재료를 찾습니다. 괴물과 싸우는 일만큼 친구 사귀기도 중요한 발랄한 모험입니다."
+        "zh-Hans": "《Harpy Gee》是布里安娜·德鲁哈德创作的英文奇幻网络漫画，讲述一名精灵少女在小镇的冒险。",
+        "zh-Hant": "《Harpy Gee》是布里安娜·德魯哈德創作的英文奇幻網路漫畫，講述一名精靈少女在小鎮的冒險。",
+        "en": "Harpy Gee is an English-language fantasy webcomic by Brianne Drouhard about a young elf and her adventures in a small town.",
+        "ja": "『Harpy Gee』はブリアン・ドルーハードによる英語のファンタジーウェブ漫画で、小さな町を舞台にエルフの少女の冒険を描く。",
+        "ko": "《Harpy Gee》는 브리앤 드루하드의 영어 판타지 웹만화로, 작은 마을을 배경으로 엘프 소녀의 모험을 그린다."
       }
     }
   },
@@ -273,10 +273,10 @@
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "不会魔法的精灵少女带着爱吃馅饼的猫，在小镇帮魔药店找材料。打怪和交朋友一样重要，旅程有股明亮又顽皮的味道。",
-    "zh-Hant": "不會魔法的精靈少女帶著愛吃餡餅的貓，在小鎮幫魔藥店找材料。打怪和交朋友一樣重要，旅程有股明亮又頑皮的味道。",
-    "en": "An elf who can’t use magic and her pie-loving cat gather ingredients for a small-town potion shop. Making friends matters as much as fighting monsters in this bright, playful adventure.",
-    "ja": "魔法が使えないエルフの少女とパイ好きの猫が、町の薬屋のために材料探しへ。魔物退治も友達づくりも大切な、明るくおちゃめな冒険です。",
-    "ko": "마법을 못 쓰는 엘프 소녀와 파이를 좋아하는 고양이가 마을의 물약 가게를 위해 재료를 찾습니다. 괴물과 싸우는 일만큼 친구 사귀기도 중요한 발랄한 모험입니다."
+    "zh-Hans": "《Harpy Gee》是布里安娜·德鲁哈德创作的英文奇幻网络漫画，讲述一名精灵少女在小镇的冒险。",
+    "zh-Hant": "《Harpy Gee》是布里安娜·德魯哈德創作的英文奇幻網路漫畫，講述一名精靈少女在小鎮的冒險。",
+    "en": "Harpy Gee is an English-language fantasy webcomic by Brianne Drouhard about a young elf and her adventures in a small town.",
+    "ja": "『Harpy Gee』はブリアン・ドルーハードによる英語のファンタジーウェブ漫画で、小さな町を舞台にエルフの少女の冒険を描く。",
+    "ko": "《Harpy Gee》는 브리앤 드루하드의 영어 판타지 웹만화로, 작은 마을을 배경으로 엘프 소녀의 모험을 그린다."
   }
 }

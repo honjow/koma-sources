@@ -5,7 +5,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     language: "all",
     version: env!("CARGO_PKG_VERSION"),
     api_version: "0.2",
-    description: "Wordless comics use glances, gestures and panels to follow a child who treasures little finds and a curious cat who befriends a ghost. Their stories travel across languages.",
+    description: "The No Text section of Comic Fury, an independent webcomic hosting community, lists wordless comics published on sites managed by their creators.",
     author: "Koma source contributors",
     content_rating: "unknown",
 };

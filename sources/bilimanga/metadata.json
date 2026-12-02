@@ -55,32 +55,32 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "嗶哩漫画的中文日漫既有轻小说改编，也有动画化作品。周推荐、鲜花和新书各有榜单，能看到读者在追哪些新作。",
-        "zh-Hant": "嗶哩漫畫的中文日漫既有輕小說改編，也有動畫化作品。週推薦、鮮花和新書各有榜單，能看到讀者在追哪些新作。",
-        "en": "BiliManga features Chinese translations of Japanese manga, including light-novel adaptations and manga adapted into anime. Weekly recommendations, flower votes and new-title charts surface different reader favorites.",
-        "ja": "日本漫画の中国語版が中心で、ライトノベル原作やアニメ化作品も充実。週間おすすめ、花の投票、新刊のランキングから、読者が追う新作が見つかります。",
-        "ko": "일본 만화의 중국어판을 중심으로 라이트노벨 원작과 애니메이션화된 작품도 만날 수 있습니다. 주간 추천, 꽃 투표, 신작 순위가 따로 있어 독자들이 요즘 읽는 작품을 찾기 좋습니다."
+        "zh-Hans": "哔哩漫画是以日本漫画中文译本为主的网站，书目包括轻小说改编漫画及已有动画改编的作品。",
+        "zh-Hant": "嗶哩漫畫是以日本漫畫中文譯本為主的網站，書目包括輕小說改編漫畫及已有動畫改編的作品。",
+        "en": "Bili Manga is a site focused on Chinese translations of Japanese manga. Its catalog includes manga based on light novels and works that have been adapted into anime.",
+        "ja": "嗶哩漫畫は日本の漫画の中国語訳を中心とするサイト。ライトノベルの漫画化作品や、アニメ化された漫画を収録する。",
+        "ko": "비리 만화는 일본 만화의 중국어 번역본을 주로 다루는 사이트로, 라이트 노벨을 원작으로 한 만화와 애니메이션으로 각색된 만화를 수록한다."
       }
     }
   },
-  "version": "0.1.17",
+  "version": "0.1.18",
   "localizedDescriptions": {
-    "zh-Hans": "嗶哩漫画的中文日漫既有轻小说改编，也有动画化作品。周推荐、鲜花和新书各有榜单，能看到读者在追哪些新作。",
-    "zh-Hant": "嗶哩漫畫的中文日漫既有輕小說改編，也有動畫化作品。週推薦、鮮花和新書各有榜單，能看到讀者在追哪些新作。",
-    "en": "BiliManga features Chinese translations of Japanese manga, including light-novel adaptations and manga adapted into anime. Weekly recommendations, flower votes and new-title charts surface different reader favorites.",
-    "ja": "日本漫画の中国語版が中心で、ライトノベル原作やアニメ化作品も充実。週間おすすめ、花の投票、新刊のランキングから、読者が追う新作が見つかります。",
-    "ko": "일본 만화의 중국어판을 중심으로 라이트노벨 원작과 애니메이션화된 작품도 만날 수 있습니다. 주간 추천, 꽃 투표, 신작 순위가 따로 있어 독자들이 요즘 읽는 작품을 찾기 좋습니다."
+    "zh-Hans": "哔哩漫画是以日本漫画中文译本为主的网站，书目包括轻小说改编漫画及已有动画改编的作品。",
+    "zh-Hant": "嗶哩漫畫是以日本漫畫中文譯本為主的網站，書目包括輕小說改編漫畫及已有動畫改編的作品。",
+    "en": "Bili Manga is a site focused on Chinese translations of Japanese manga. Its catalog includes manga based on light novels and works that have been adapted into anime.",
+    "ja": "嗶哩漫畫は日本の漫画の中国語訳を中心とするサイト。ライトノベルの漫画化作品や、アニメ化された漫画を収録する。",
+    "ko": "비리 만화는 일본 만화의 중국어 번역본을 주로 다루는 사이트로, 라이트 노벨을 원작으로 한 만화와 애니메이션으로 각색된 만화를 수록한다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hant",
     "texts": {
       "description": {
-        "zh-Hans": "嗶哩漫画的中文日漫既有轻小说改编，也有动画化作品。周推荐、鲜花和新书各有榜单，能看到读者在追哪些新作。",
-        "zh-Hant": "嗶哩漫畫的中文日漫既有輕小說改編，也有動畫化作品。週推薦、鮮花和新書各有榜單，能看到讀者在追哪些新作。",
-        "en": "BiliManga features Chinese translations of Japanese manga, including light-novel adaptations and manga adapted into anime. Weekly recommendations, flower votes and new-title charts surface different reader favorites.",
-        "ja": "日本漫画の中国語版が中心で、ライトノベル原作やアニメ化作品も充実。週間おすすめ、花の投票、新刊のランキングから、読者が追う新作が見つかります。",
-        "ko": "일본 만화의 중국어판을 중심으로 라이트노벨 원작과 애니메이션화된 작품도 만날 수 있습니다. 주간 추천, 꽃 투표, 신작 순위가 따로 있어 독자들이 요즘 읽는 작품을 찾기 좋습니다."
+        "zh-Hans": "哔哩漫画是以日本漫画中文译本为主的网站，书目包括轻小说改编漫画及已有动画改编的作品。",
+        "zh-Hant": "嗶哩漫畫是以日本漫畫中文譯本為主的網站，書目包括輕小說改編漫畫及已有動畫改編的作品。",
+        "en": "Bili Manga is a site focused on Chinese translations of Japanese manga. Its catalog includes manga based on light novels and works that have been adapted into anime.",
+        "ja": "嗶哩漫畫は日本の漫画の中国語訳を中心とするサイト。ライトノベルの漫画化作品や、アニメ化された漫画を収録する。",
+        "ko": "비리 만화는 일본 만화의 중국어 번역본을 주로 다루는 사이트로, 라이트 노벨을 원작으로 한 만화와 애니메이션으로 각색된 만화를 수록한다."
       }
     }
   }

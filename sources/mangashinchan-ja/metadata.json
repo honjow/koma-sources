@@ -2,7 +2,7 @@
   "id": "com.mangashinchan.ja.koma",
   "sourceId": "com.mangashinchan.ja.koma",
   "name": "まんがクレヨンしんちゃん.com",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "language": "ja",
   "homepage": "https://manga-shinchan.com",
   "nsfw": false,
@@ -343,11 +343,11 @@
         "ko": "짱구는 못말려 만화 (공식)"
       },
       "source.description": {
-        "zh-Hans": "双叶社的蜡笔小新漫画官站，野原家的吵闹日常之外，还有广志认真琢磨上班族午饭的故事。大人小孩都有自己的笑点。",
-        "zh-Hant": "雙葉社的蠟筆小新漫畫官網，野原家的吵鬧日常之外，還有廣志認真琢磨上班族午餐的故事。大人小孩都有自己的笑點。",
-        "en": "Futabasha’s official Crayon Shin-chan comics take you from the Nohara family’s noisy days to Hiroshi taking his office-worker lunches very seriously. Both generations get their own jokes.",
-        "ja": "双葉社の『クレヨンしんちゃん』漫画公式サイト。野原家のにぎやかな日常に加え、会社員のひろしが昼メシにこだわる話も。子どもにも大人にもそれぞれの笑いがあります。",
-        "ko": "후타바샤의 《짱구는 못말려》 공식 만화 사이트. 짱구네의 왁자지껄한 일상부터 직장인 아빠의 진지한 점심 탐구까지, 아이와 어른의 웃음 포인트가 다릅니다."
+        "zh-Hans": "日本双叶社运营的《蜡笔小新》官方漫画网站，刊载野原一家相关的日语漫画及系列衍生作品。",
+        "zh-Hant": "日本雙葉社營運的《蠟筆小新》官方漫畫網站，刊載野原一家相關的日語漫畫及系列衍生作品。",
+        "en": "Futabasha’s official Crayon Shin-chan comics site publishes Japanese-language comics about the Nohara family and spin-offs from the series.",
+        "ja": "双葉社が運営する『クレヨンしんちゃん』の公式漫画サイト。野原一家を描く日本語の漫画やシリーズのスピンオフ作品を掲載する。",
+        "ko": "일본 후타바샤가 운영하는 《크레용 신짱》 공식 만화 사이트로, 노하라 가족을 다룬 일본어 만화와 시리즈의 파생작을 게재한다."
       },
       "listing.popular": {
         "zh-Hans": "作品目录",
@@ -369,11 +369,11 @@
         "ko": "짱구는 못말려 만화 (공식)"
       },
       "description": {
-        "zh-Hans": "双叶社的蜡笔小新漫画官站，野原家的吵闹日常之外，还有广志认真琢磨上班族午饭的故事。大人小孩都有自己的笑点。",
-        "zh-Hant": "雙葉社的蠟筆小新漫畫官網，野原家的吵鬧日常之外，還有廣志認真琢磨上班族午餐的故事。大人小孩都有自己的笑點。",
-        "en": "Futabasha’s official Crayon Shin-chan comics take you from the Nohara family’s noisy days to Hiroshi taking his office-worker lunches very seriously. Both generations get their own jokes.",
-        "ja": "双葉社の『クレヨンしんちゃん』漫画公式サイト。野原家のにぎやかな日常に加え、会社員のひろしが昼メシにこだわる話も。子どもにも大人にもそれぞれの笑いがあります。",
-        "ko": "후타바샤의 《짱구는 못말려》 공식 만화 사이트. 짱구네의 왁자지껄한 일상부터 직장인 아빠의 진지한 점심 탐구까지, 아이와 어른의 웃음 포인트가 다릅니다."
+        "zh-Hans": "日本双叶社运营的《蜡笔小新》官方漫画网站，刊载野原一家相关的日语漫画及系列衍生作品。",
+        "zh-Hant": "日本雙葉社營運的《蠟筆小新》官方漫畫網站，刊載野原一家相關的日語漫畫及系列衍生作品。",
+        "en": "Futabasha’s official Crayon Shin-chan comics site publishes Japanese-language comics about the Nohara family and spin-offs from the series.",
+        "ja": "双葉社が運営する『クレヨンしんちゃん』の公式漫画サイト。野原一家を描く日本語の漫画やシリーズのスピンオフ作品を掲載する。",
+        "ko": "일본 후타바샤가 운영하는 《크레용 신짱》 공식 만화 사이트로, 노하라 가족을 다룬 일본어 만화와 시리즈의 파생작을 게재한다."
       },
       "author": {
         "zh-Hans": "Koma 书源贡献者",
@@ -418,10 +418,10 @@
     "imageProcessorCrate": "koma_shinchan_speedbinb_processor"
   },
   "localizedDescriptions": {
-    "zh-Hans": "双叶社的蜡笔小新漫画官站，野原家的吵闹日常之外，还有广志认真琢磨上班族午饭的故事。大人小孩都有自己的笑点。",
-    "zh-Hant": "雙葉社的蠟筆小新漫畫官網，野原家的吵鬧日常之外，還有廣志認真琢磨上班族午餐的故事。大人小孩都有自己的笑點。",
-    "en": "Futabasha’s official Crayon Shin-chan comics take you from the Nohara family’s noisy days to Hiroshi taking his office-worker lunches very seriously. Both generations get their own jokes.",
-    "ja": "双葉社の『クレヨンしんちゃん』漫画公式サイト。野原家のにぎやかな日常に加え、会社員のひろしが昼メシにこだわる話も。子どもにも大人にもそれぞれの笑いがあります。",
-    "ko": "후타바샤의 《짱구는 못말려》 공식 만화 사이트. 짱구네의 왁자지껄한 일상부터 직장인 아빠의 진지한 점심 탐구까지, 아이와 어른의 웃음 포인트가 다릅니다."
+    "zh-Hans": "日本双叶社运营的《蜡笔小新》官方漫画网站，刊载野原一家相关的日语漫画及系列衍生作品。",
+    "zh-Hant": "日本雙葉社營運的《蠟筆小新》官方漫畫網站，刊載野原一家相關的日語漫畫及系列衍生作品。",
+    "en": "Futabasha’s official Crayon Shin-chan comics site publishes Japanese-language comics about the Nohara family and spin-offs from the series.",
+    "ja": "双葉社が運営する『クレヨンしんちゃん』の公式漫画サイト。野原一家を描く日本語の漫画やシリーズのスピンオフ作品を掲載する。",
+    "ko": "일본 후타바샤가 운영하는 《크레용 신짱》 공식 만화 사이트로, 노하라 가족을 다룬 일본어 만화와 시리즈의 파생작을 게재한다."
   }
 }

@@ -26,7 +26,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "漫畫狗適合找同一部漫畫的不同版本。有的作品既有逐話連載，也有整卷單行本，想接著追或一口氣讀一卷都能找到對應版本。",
+    description: "漫畫狗是以繁體中文為主的漫畫網站，收錄亞洲漫畫及其譯本，部分作品同時收錄連載章節和單行本。",
     content_rating: "nsfw",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

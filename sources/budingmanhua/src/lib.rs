@@ -56,7 +56,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "布丁漫畫裡，日式異世界冒險和韓式穿書戀愛常能在同一頁遇到。剛讀完刀光劍影的武士故事，下一本就能換成靠寫小說闖出名堂的穿越故事。",
+    description: "布丁漫畫是繁體中文漫畫網站，收錄日本漫畫和韓國條漫譯本，題材包括異世界冒險與穿越戀愛。",
     content_rating: "nsfw",
 };
 const SOURCE_CAPS: SourceCapabilities = book_site::CAPABILITIES;

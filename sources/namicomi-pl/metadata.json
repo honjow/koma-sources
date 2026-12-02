@@ -1,5 +1,5 @@
 {
-  "version": "0.1.1",
+  "version": "0.1.2",
   "identity": {
     "mihon": {
       "sourceIds": [
@@ -35,11 +35,11 @@
     "defaultLocale": "en",
     "messages": {
       "source.description": {
-        "zh-Hans": "NamiComi 波兰语区有死神假扮凡人过日子的超自然喜剧，也有盗贼跟着神秘魔法师踏进奇幻王国的独立漫画。",
-        "zh-Hant": "NamiComi 波蘭語區有死神假扮凡人過日子的超自然喜劇，也有盜賊跟著神祕魔法師踏進奇幻王國的獨立漫畫。",
-        "en": "NamiComi in Polish ranges from the reaper passing as human in I’m Mortal to a thief and a mysterious mage crossing magical kingdoms in Wayfarers: Enchanted Realms.",
-        "ja": "NamiComiのポーランド語版。死神が人間のふりをして暮らす『I’m Mortal』や、盗賊と謎の魔法使いが王国を巡る『Wayfarers: Enchanted Realms』を楽しめます。",
-        "ko": "NamiComi 폴란드어판입니다. 인간인 척 살아가는 사신의 《I’m Mortal》과 도둑이 수수께끼의 마법사와 왕국을 여행하는 《Wayfarers: Enchanted Realms》를 만날 수 있습니다."
+        "zh-Hans": "独立漫画自出版平台 NamiComi 的波兰语书目，收录创作者发布的作品，部分作品另有其他语种版本。",
+        "zh-Hant": "獨立漫畫自出版平台 NamiComi 的波蘭語書目，收錄創作者發表的作品，部分作品另有其他語言版本。",
+        "en": "The Polish catalog of NamiComi, a platform for self-published comics. It lists works published by their creators, some of which also have editions in other languages.",
+        "ja": "漫画の自主出版プラットフォームNamiComiのポーランド語作品一覧。作者が公開した漫画を収録し、一部の作品には他言語版もある。",
+        "ko": "만화 자가 출판 플랫폼 NamiComi의 폴란드어 작품 목록이다. 창작자가 직접 공개한 만화를 수록하며, 일부 작품은 다른 언어로도 발행된다."
       },
       "listing.popular": {
         "zh-Hans": "热门漫画",
@@ -498,11 +498,11 @@
         "ko": "NamiComi"
       },
       "description": {
-        "zh-Hans": "NamiComi 波兰语区有死神假扮凡人过日子的超自然喜剧，也有盗贼跟着神秘魔法师踏进奇幻王国的独立漫画。",
-        "zh-Hant": "NamiComi 波蘭語區有死神假扮凡人過日子的超自然喜劇，也有盜賊跟著神祕魔法師踏進奇幻王國的獨立漫畫。",
-        "en": "NamiComi in Polish ranges from the reaper passing as human in I’m Mortal to a thief and a mysterious mage crossing magical kingdoms in Wayfarers: Enchanted Realms.",
-        "ja": "NamiComiのポーランド語版。死神が人間のふりをして暮らす『I’m Mortal』や、盗賊と謎の魔法使いが王国を巡る『Wayfarers: Enchanted Realms』を楽しめます。",
-        "ko": "NamiComi 폴란드어판입니다. 인간인 척 살아가는 사신의 《I’m Mortal》과 도둑이 수수께끼의 마법사와 왕국을 여행하는 《Wayfarers: Enchanted Realms》를 만날 수 있습니다."
+        "zh-Hans": "独立漫画自出版平台 NamiComi 的波兰语书目，收录创作者发布的作品，部分作品另有其他语种版本。",
+        "zh-Hant": "獨立漫畫自出版平台 NamiComi 的波蘭語書目，收錄創作者發表的作品，部分作品另有其他語言版本。",
+        "en": "The Polish catalog of NamiComi, a platform for self-published comics. It lists works published by their creators, some of which also have editions in other languages.",
+        "ja": "漫画の自主出版プラットフォームNamiComiのポーランド語作品一覧。作者が公開した漫画を収録し、一部の作品には他言語版もある。",
+        "ko": "만화 자가 출판 플랫폼 NamiComi의 폴란드어 작품 목록이다. 창작자가 직접 공개한 만화를 수록하며, 일부 작품은 다른 언어로도 발행된다."
       },
       "author": {
         "zh-Hans": "Koma 书源贡献者",
@@ -512,5 +512,12 @@
         "ko": "Koma 소스 기여자"
       }
     }
+  },
+  "localizedDescriptions": {
+    "zh-Hans": "独立漫画自出版平台 NamiComi 的波兰语书目，收录创作者发布的作品，部分作品另有其他语种版本。",
+    "zh-Hant": "獨立漫畫自出版平台 NamiComi 的波蘭語書目，收錄創作者發表的作品，部分作品另有其他語言版本。",
+    "en": "The Polish catalog of NamiComi, a platform for self-published comics. It lists works published by their creators, some of which also have editions in other languages.",
+    "ja": "漫画の自主出版プラットフォームNamiComiのポーランド語作品一覧。作者が公開した漫画を収録し、一部の作品には他言語版もある。",
+    "ko": "만화 자가 출판 플랫폼 NamiComi의 폴란드어 작품 목록이다. 창작자가 직접 공개한 만화를 수록하며, 일부 작품은 다른 언어로도 발행된다."
   }
 }

@@ -57,7 +57,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "繁中日漫同一部作品若有單話和單行本，會分開列出。除了追新話、補整卷，也能沿著讀者推薦發現平時沒留意的作品。",
+    description: "Komiic 是以日本漫畫繁體中文譯本為主的網站，同一作品的連載分話和單行本分別編目。",
     content_rating: "nsfw",
 };
 

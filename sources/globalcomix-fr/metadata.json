@@ -18,11 +18,11 @@
     "defaultLocale": "en",
     "messages": {
       "source.description": {
-        "zh-Hans": "法语目录把独立漫画和各地创作者的法语版放在一起，可以在暗色奇幻、带寓言味的动物短篇和校园百合间换着读。",
-        "zh-Hant": "法語目錄把獨立漫畫和各地創作者的法語版放在一起，可以在黑暗奇幻、帶寓言味的動物短篇和校園百合間換著讀。",
-        "en": "French-language GlobalComix brings together indie comics and French editions from around the world, from dark fantasy and fable-like animal stories to schoolgirl romances.",
-        "ja": "フランス語版にはインディーズ漫画と各地の作家によるフランス語版が並びます。ダークファンタジーや動物寓話風の短編、学園百合を気分に合わせて選べます。",
-        "ko": "프랑스어 목록에는 인디 만화와 여러 나라 작가들의 프랑스어판이 함께 있습니다. 다크 판타지, 우화 같은 동물 단편, 학원 백합물 중에서 골라 읽을 수 있습니다."
+        "zh-Hans": "数字漫画发行平台 GlobalComix 的法语目录，收录独立创作者以该语言发表的作品。",
+        "zh-Hant": "數位漫畫發行平台 GlobalComix 的法語目錄，收錄獨立創作者以該語言發表的作品。",
+        "en": "The French-language catalogue of the digital comics platform GlobalComix includes works published by independent creators.",
+        "ja": "デジタル漫画配信プラットフォーム GlobalComix のフランス語カタログ。独立系の作家が発表した漫画を収録する。",
+        "ko": "디지털 만화 출판 플랫폼 글로벌코믹스의 프랑스어 카탈로그로, 독립 창작자가 발표한 만화를 수록한다."
       },
       "listing.popular": {
         "zh-Hans": "热门漫画",
@@ -189,11 +189,11 @@
         "ko": "GlobalComix"
       },
       "description": {
-        "zh-Hans": "法语目录把独立漫画和各地创作者的法语版放在一起，可以在暗色奇幻、带寓言味的动物短篇和校园百合间换着读。",
-        "zh-Hant": "法語目錄把獨立漫畫和各地創作者的法語版放在一起，可以在黑暗奇幻、帶寓言味的動物短篇和校園百合間換著讀。",
-        "en": "French-language GlobalComix brings together indie comics and French editions from around the world, from dark fantasy and fable-like animal stories to schoolgirl romances.",
-        "ja": "フランス語版にはインディーズ漫画と各地の作家によるフランス語版が並びます。ダークファンタジーや動物寓話風の短編、学園百合を気分に合わせて選べます。",
-        "ko": "프랑스어 목록에는 인디 만화와 여러 나라 작가들의 프랑스어판이 함께 있습니다. 다크 판타지, 우화 같은 동물 단편, 학원 백합물 중에서 골라 읽을 수 있습니다."
+        "zh-Hans": "数字漫画发行平台 GlobalComix 的法语目录，收录独立创作者以该语言发表的作品。",
+        "zh-Hant": "數位漫畫發行平台 GlobalComix 的法語目錄，收錄獨立創作者以該語言發表的作品。",
+        "en": "The French-language catalogue of the digital comics platform GlobalComix includes works published by independent creators.",
+        "ja": "デジタル漫画配信プラットフォーム GlobalComix のフランス語カタログ。独立系の作家が発表した漫画を収録する。",
+        "ko": "디지털 만화 출판 플랫폼 글로벌코믹스의 프랑스어 카탈로그로, 독립 창작자가 발표한 만화를 수록한다."
       },
       "author": {
         "zh-Hans": "Koma 书源贡献者",
@@ -204,5 +204,12 @@
       }
     }
   },
-  "version": "0.1.1"
+  "version": "0.1.2",
+  "localizedDescriptions": {
+    "zh-Hans": "数字漫画发行平台 GlobalComix 的法语目录，收录独立创作者以该语言发表的作品。",
+    "zh-Hant": "數位漫畫發行平台 GlobalComix 的法語目錄，收錄獨立創作者以該語言發表的作品。",
+    "en": "The French-language catalogue of the digital comics platform GlobalComix includes works published by independent creators.",
+    "ja": "デジタル漫画配信プラットフォーム GlobalComix のフランス語カタログ。独立系の作家が発表した漫画を収録する。",
+    "ko": "디지털 만화 출판 플랫폼 글로벌코믹스의 프랑스어 카탈로그로, 독립 창작자가 발표한 만화를 수록한다."
+  }
 }

@@ -49,7 +49,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "all",
     author: "Koma",
-    description: "小女巫和橘猫在魔法世界里把咒语用出各种岔子。这部开源彩绘童话采用自由署名许可，由各地志愿者共同翻译。",
+    description: "《Pepper & Carrot》是以女巫与猫为主角的奇幻网络漫画，采用知识共享署名许可，由志愿者制作多语种译本。",
     content_rating: "safe",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

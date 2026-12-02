@@ -16,7 +16,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "《龙珠多元宇宙》的创作者中文版。平行世界的战士齐聚比武大会，特别篇回到各个宇宙，讲同一段历史如何走向不同结局。",
+    description: "法国团队创作的《龙珠》同人漫画《龙珠多元宇宙》中文版，主线为平行宇宙间的武道大会。",
     content_rating: "safe",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

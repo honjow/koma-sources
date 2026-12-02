@@ -19,7 +19,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "fr",
     author: "Koma source contributors",
-    description: "French-language GlobalComix brings together indie comics and French editions from around the world, from dark fantasy and fable-like animal stories to schoolgirl romances.",
+    description: "The French-language catalogue of the digital comics platform GlobalComix includes works published by independent creators.",
     content_rating: "nsfw",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

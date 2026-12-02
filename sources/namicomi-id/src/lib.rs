@@ -19,7 +19,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "id",
     author: "Koma source contributors",
-    description: "On NamiComi in Indonesian, start with local creators’ coming-of-age webtoons about school and friendships, or settle into a long fantasy series and watch its world open up.",
+    description: "The Indonesian catalog of NamiComi, a platform for self-published comics. It lists works published by their creators, some of which also have editions in other languages.",
     content_rating: "safe",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

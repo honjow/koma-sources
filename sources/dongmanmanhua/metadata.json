@@ -16,32 +16,32 @@
     "defaultLocale": "zh-Hans",
     "messages": {
       "source.description": {
-        "zh-Hans": "咚漫把韩国网漫和中国原创连载带到简中条漫书架。彩色长画幅从校园恋爱滑到都市悬疑，还能按星期追更。",
-        "zh-Hant": "咚漫把韓國網漫和中國原創連載帶到簡中條漫書架。彩色長畫幅從校園戀愛滑到都市懸疑，還能按星期追更。",
-        "en": "Dongman brings Korean webtoons and original Chinese series to readers in Simplified Chinese. Scroll through full-color school romances and urban thrillers, with a weekly schedule for ongoing stories.",
-        "ja": "韓国ウェブトゥーンと中国オリジナルの連載を簡体字中国語で。学園恋愛から都会のサスペンスまで、カラーの縦読み漫画を曜日ごとに追えます。",
-        "ko": "한국 웹툰과 중국 오리지널 연재작을 간체 중국어로 읽을 수 있습니다. 학원 로맨스부터 도시 스릴러까지 컬러 세로 만화를 요일별로 따라갈 수 있습니다."
+        "zh-Hans": "咚漫是面向中国大陆的简体中文网络漫画平台，刊载韩国网络漫画译本与中国原创彩色条漫。",
+        "zh-Hant": "咚漫是面向中國大陸的簡體中文網路漫畫平台，刊載韓國網路漫畫譯本與中國原創彩色條漫。",
+        "en": "Dongman is a Simplified Chinese webcomics platform for mainland China. It publishes Korean webtoons in translation and original Chinese full-color vertical comics.",
+        "ja": "咚漫は中国大陸向けの簡体字中国語ウェブ漫画プラットフォームで、韓国ウェブトゥーンの翻訳版と中国のオリジナル縦読みカラー漫画を掲載する。",
+        "ko": "둥만은 중국 본토를 대상으로 하는 간체 중국어 웹툰 플랫폼으로, 한국 웹툰의 번역본과 중국 오리지널 컬러 웹툰을 연재한다."
       }
     }
   },
-  "version": "0.1.11",
+  "version": "0.1.12",
   "localizedDescriptions": {
-    "zh-Hans": "咚漫把韩国网漫和中国原创连载带到简中条漫书架。彩色长画幅从校园恋爱滑到都市悬疑，还能按星期追更。",
-    "zh-Hant": "咚漫把韓國網漫和中國原創連載帶到簡中條漫書架。彩色長畫幅從校園戀愛滑到都市懸疑，還能按星期追更。",
-    "en": "Dongman brings Korean webtoons and original Chinese series to readers in Simplified Chinese. Scroll through full-color school romances and urban thrillers, with a weekly schedule for ongoing stories.",
-    "ja": "韓国ウェブトゥーンと中国オリジナルの連載を簡体字中国語で。学園恋愛から都会のサスペンスまで、カラーの縦読み漫画を曜日ごとに追えます。",
-    "ko": "한국 웹툰과 중국 오리지널 연재작을 간체 중국어로 읽을 수 있습니다. 학원 로맨스부터 도시 스릴러까지 컬러 세로 만화를 요일별로 따라갈 수 있습니다."
+    "zh-Hans": "咚漫是面向中国大陆的简体中文网络漫画平台，刊载韩国网络漫画译本与中国原创彩色条漫。",
+    "zh-Hant": "咚漫是面向中國大陸的簡體中文網路漫畫平台，刊載韓國網路漫畫譯本與中國原創彩色條漫。",
+    "en": "Dongman is a Simplified Chinese webcomics platform for mainland China. It publishes Korean webtoons in translation and original Chinese full-color vertical comics.",
+    "ja": "咚漫は中国大陸向けの簡体字中国語ウェブ漫画プラットフォームで、韓国ウェブトゥーンの翻訳版と中国のオリジナル縦読みカラー漫画を掲載する。",
+    "ko": "둥만은 중국 본토를 대상으로 하는 간체 중국어 웹툰 플랫폼으로, 한국 웹툰의 번역본과 중국 오리지널 컬러 웹툰을 연재한다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hans",
     "texts": {
       "description": {
-        "zh-Hans": "咚漫把韩国网漫和中国原创连载带到简中条漫书架。彩色长画幅从校园恋爱滑到都市悬疑，还能按星期追更。",
-        "zh-Hant": "咚漫把韓國網漫和中國原創連載帶到簡中條漫書架。彩色長畫幅從校園戀愛滑到都市懸疑，還能按星期追更。",
-        "en": "Dongman brings Korean webtoons and original Chinese series to readers in Simplified Chinese. Scroll through full-color school romances and urban thrillers, with a weekly schedule for ongoing stories.",
-        "ja": "韓国ウェブトゥーンと中国オリジナルの連載を簡体字中国語で。学園恋愛から都会のサスペンスまで、カラーの縦読み漫画を曜日ごとに追えます。",
-        "ko": "한국 웹툰과 중국 오리지널 연재작을 간체 중국어로 읽을 수 있습니다. 학원 로맨스부터 도시 스릴러까지 컬러 세로 만화를 요일별로 따라갈 수 있습니다."
+        "zh-Hans": "咚漫是面向中国大陆的简体中文网络漫画平台，刊载韩国网络漫画译本与中国原创彩色条漫。",
+        "zh-Hant": "咚漫是面向中國大陸的簡體中文網路漫畫平台，刊載韓國網路漫畫譯本與中國原創彩色條漫。",
+        "en": "Dongman is a Simplified Chinese webcomics platform for mainland China. It publishes Korean webtoons in translation and original Chinese full-color vertical comics.",
+        "ja": "咚漫は中国大陸向けの簡体字中国語ウェブ漫画プラットフォームで、韓国ウェブトゥーンの翻訳版と中国のオリジナル縦読みカラー漫画を掲載する。",
+        "ko": "둥만은 중국 본토를 대상으로 하는 간체 중국어 웹툰 플랫폼으로, 한국 웹툰의 번역본과 중국 오리지널 컬러 웹툰을 연재한다."
       }
     }
   }

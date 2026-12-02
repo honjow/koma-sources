@@ -1,15 +1,15 @@
 {
   "localizedDescriptions": {
-    "zh-Hans": "澳洲医生把诊室见闻画成动物条漫，老鼠医生本用医学双关缓和尴尬，也陪病患与家人度过需要彼此照顾的日子。",
-    "zh-Hant": "澳洲醫生把診間見聞畫成動物條漫，老鼠醫生班用醫學雙關緩和尷尬，也陪病患與家人度過需要彼此照顧的日子。",
-    "en": "Australian doctor and cartoonist Jenner turns clinic life into animal comic strips. Ben the rat doctor eases awkward moments with medical puns and helps patients and families care for one another.",
-    "ja": "オーストラリアの医師ジェナーが診察室の日常を動物たちの漫画に。ネズミの医師ベンは医学のだじゃれで気まずさをほぐし、患者や家族が支え合う日々に寄り添います。",
-    "ko": "호주 의사 제너가 진료실의 일상을 동물 만화로 그립니다. 쥐 의사 벤은 의학 말장난으로 어색함을 풀고 환자와 가족이 서로 돌보는 날들을 함께합니다."
+    "zh-Hans": "澳大利亚医生兼漫画家詹纳创作的英文网络条漫，以拟人化的老鼠医生本及其诊所为中心，描写基层医疗。",
+    "zh-Hant": "澳洲醫師兼漫畫家詹納創作的英文網路條漫，以擬人化的老鼠醫師本及其診所為中心，描寫基層醫療。",
+    "en": "Doc Rat is an English-language webcomic by Jenner, an Australian doctor and cartoonist. It depicts primary care through Ben, an anthropomorphic rat doctor, and his clinic.",
+    "ja": "『Doc Rat』はオーストラリアの医師兼漫画家ジェナーによる英語のウェブ漫画で、擬人化されたネズミの医師ベンとその診療所を中心に、地域医療を描く。",
+    "ko": "《닥 랫》은 호주의 의사이자 만화가인 제너가 만든 영어 웹 만화로, 의인화된 쥐 의사 벤과 그의 진료소를 중심으로 일차 의료를 그린다."
   },
   "id": "com.docrat.en.koma",
   "sourceId": "com.docrat.en.koma",
   "name": "Doc Rat",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "language": "en",
   "homepage": "https://www.docrat.com.au",
   "author": "Koma source contributors",
@@ -273,11 +273,11 @@
         "ko": "만화"
       },
       "source.description": {
-        "zh-Hans": "澳洲医生把诊室见闻画成动物条漫，老鼠医生本用医学双关缓和尴尬，也陪病患与家人度过需要彼此照顾的日子。",
-        "zh-Hant": "澳洲醫生把診間見聞畫成動物條漫，老鼠醫生班用醫學雙關緩和尷尬，也陪病患與家人度過需要彼此照顧的日子。",
-        "en": "Australian doctor and cartoonist Jenner turns clinic life into animal comic strips. Ben the rat doctor eases awkward moments with medical puns and helps patients and families care for one another.",
-        "ja": "オーストラリアの医師ジェナーが診察室の日常を動物たちの漫画に。ネズミの医師ベンは医学のだじゃれで気まずさをほぐし、患者や家族が支え合う日々に寄り添います。",
-        "ko": "호주 의사 제너가 진료실의 일상을 동물 만화로 그립니다. 쥐 의사 벤은 의학 말장난으로 어색함을 풀고 환자와 가족이 서로 돌보는 날들을 함께합니다."
+        "zh-Hans": "澳大利亚医生兼漫画家詹纳创作的英文网络条漫，以拟人化的老鼠医生本及其诊所为中心，描写基层医疗。",
+        "zh-Hant": "澳洲醫師兼漫畫家詹納創作的英文網路條漫，以擬人化的老鼠醫師本及其診所為中心，描寫基層醫療。",
+        "en": "Doc Rat is an English-language webcomic by Jenner, an Australian doctor and cartoonist. It depicts primary care through Ben, an anthropomorphic rat doctor, and his clinic.",
+        "ja": "『Doc Rat』はオーストラリアの医師兼漫画家ジェナーによる英語のウェブ漫画で、擬人化されたネズミの医師ベンとその診療所を中心に、地域医療を描く。",
+        "ko": "《닥 랫》은 호주의 의사이자 만화가인 제너가 만든 영어 웹 만화로, 의인화된 쥐 의사 벤과 그의 진료소를 중심으로 일차 의료를 그린다."
       }
     },
     "version": 1
@@ -294,11 +294,11 @@
         "ko": "Doc Rat"
       },
       "description": {
-        "zh-Hans": "澳洲医生把诊室见闻画成动物条漫，老鼠医生本用医学双关缓和尴尬，也陪病患与家人度过需要彼此照顾的日子。",
-        "zh-Hant": "澳洲醫生把診間見聞畫成動物條漫，老鼠醫生班用醫學雙關緩和尷尬，也陪病患與家人度過需要彼此照顧的日子。",
-        "en": "Australian doctor and cartoonist Jenner turns clinic life into animal comic strips. Ben the rat doctor eases awkward moments with medical puns and helps patients and families care for one another.",
-        "ja": "オーストラリアの医師ジェナーが診察室の日常を動物たちの漫画に。ネズミの医師ベンは医学のだじゃれで気まずさをほぐし、患者や家族が支え合う日々に寄り添います。",
-        "ko": "호주 의사 제너가 진료실의 일상을 동물 만화로 그립니다. 쥐 의사 벤은 의학 말장난으로 어색함을 풀고 환자와 가족이 서로 돌보는 날들을 함께합니다."
+        "zh-Hans": "澳大利亚医生兼漫画家詹纳创作的英文网络条漫，以拟人化的老鼠医生本及其诊所为中心，描写基层医疗。",
+        "zh-Hant": "澳洲醫師兼漫畫家詹納創作的英文網路條漫，以擬人化的老鼠醫師本及其診所為中心，描寫基層醫療。",
+        "en": "Doc Rat is an English-language webcomic by Jenner, an Australian doctor and cartoonist. It depicts primary care through Ben, an anthropomorphic rat doctor, and his clinic.",
+        "ja": "『Doc Rat』はオーストラリアの医師兼漫画家ジェナーによる英語のウェブ漫画で、擬人化されたネズミの医師ベンとその診療所を中心に、地域医療を描く。",
+        "ko": "《닥 랫》은 호주의 의사이자 만화가인 제너가 만든 영어 웹 만화로, 의인화된 쥐 의사 벤과 그의 진료소를 중심으로 일차 의료를 그린다."
       }
     }
   },

@@ -21,7 +21,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "all",
     author: "Koma",
-    description: "Prolific ACG cosplay photo archive keeping pace with trending anime and game characters across regular, ero and nude styles. Contains adult content.",
+    description: "CosplayTele is a cosplay photography site featuring characters from anime, comics and games. Its galleries include both general and adult photography.",
     content_rating: "nsfw",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

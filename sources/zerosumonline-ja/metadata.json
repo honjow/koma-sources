@@ -2,7 +2,7 @@
   "id": "com.zerosumonline.ja.koma",
   "sourceId": "com.zerosumonline.ja.koma",
   "name": "ゼロサムオンライン",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "language": "ja",
   "homepage": "https://zerosumonline.com",
   "nsfw": false,
@@ -27,11 +27,11 @@
         "ko": "ゼロサムオンライン"
       },
       "description": {
-        "zh-Hans": "一迅社的女性向漫画站，书迷千金在《书虫公主》里误解王子的心意，转生贵族则忙着改写反派剧本里的命运。",
-        "zh-Hant": "一迅社的女性向漫畫站，書迷千金在《書蟲公主》裡誤解王子的心意，轉生貴族則忙著改寫反派劇本裡的命運。",
-        "en": "Ichijinsha’s women’s manga catalogue pairs the misunderstandings of Bibliophile Princess with reincarnation fantasies about nobles rewriting their villainous fates.",
-        "ja": "一迅社の女性向けマンガサイト。『虫かぶり姫』の本好き令嬢と王子のすれ違いや、悪役の運命を変えようとする転生ファンタジーが楽しめます。",
-        "ko": "이치진샤의 여성향 만화 사이트입니다. 《책벌레 공주》의 엇갈린 마음부터 악역으로 환생한 귀족이 운명을 바꾸려는 판타지까지 만날 수 있습니다."
+        "zh-Hans": "日本一迅社旗下的女性向网络漫画杂志，与《月刊 Comic ZERO-SUM》同属一个品牌，刊载日语原创与改编连载。",
+        "zh-Hant": "日本一迅社旗下的女性向網路漫畫雜誌，與《月刊 Comic ZERO-SUM》同屬一個品牌，刊載日語原創與改編連載。",
+        "en": "Ichijinsha's Japanese web manga magazine for women shares the Comic ZERO-SUM imprint and publishes original series and adaptations.",
+        "ja": "ゼロサムオンラインは一迅社の女性向けウェブ漫画誌。『月刊コミックZERO-SUM』と同じブランドで、オリジナル連載とコミカライズを掲載する。",
+        "ko": "제로섬 온라인은 일본 이치진샤의 여성향 웹 만화 잡지로, 《월간 코믹 제로섬》과 같은 브랜드에서 창작 및 각색 연재작을 싣는다."
       }
     }
   },
@@ -271,11 +271,11 @@
         "ko": "ゼロサムオンライン"
       },
       "source.description": {
-        "zh-Hans": "一迅社的女性向漫画站，书迷千金在《书虫公主》里误解王子的心意，转生贵族则忙着改写反派剧本里的命运。",
-        "zh-Hant": "一迅社的女性向漫畫站，書迷千金在《書蟲公主》裡誤解王子的心意，轉生貴族則忙著改寫反派劇本裡的命運。",
-        "en": "Ichijinsha’s women’s manga catalogue pairs the misunderstandings of Bibliophile Princess with reincarnation fantasies about nobles rewriting their villainous fates.",
-        "ja": "一迅社の女性向けマンガサイト。『虫かぶり姫』の本好き令嬢と王子のすれ違いや、悪役の運命を変えようとする転生ファンタジーが楽しめます。",
-        "ko": "이치진샤의 여성향 만화 사이트입니다. 《책벌레 공주》의 엇갈린 마음부터 악역으로 환생한 귀족이 운명을 바꾸려는 판타지까지 만날 수 있습니다."
+        "zh-Hans": "日本一迅社旗下的女性向网络漫画杂志，与《月刊 Comic ZERO-SUM》同属一个品牌，刊载日语原创与改编连载。",
+        "zh-Hant": "日本一迅社旗下的女性向網路漫畫雜誌，與《月刊 Comic ZERO-SUM》同屬一個品牌，刊載日語原創與改編連載。",
+        "en": "Ichijinsha's Japanese web manga magazine for women shares the Comic ZERO-SUM imprint and publishes original series and adaptations.",
+        "ja": "ゼロサムオンラインは一迅社の女性向けウェブ漫画誌。『月刊コミックZERO-SUM』と同じブランドで、オリジナル連載とコミカライズを掲載する。",
+        "ko": "제로섬 온라인은 일본 이치진샤의 여성향 웹 만화 잡지로, 《월간 코믹 제로섬》과 같은 브랜드에서 창작 및 각색 연재작을 싣는다."
       }
     }
   },
@@ -322,5 +322,12 @@
       "processing": "保留官方原生像素与图形填色，转存 RGBA PNG；不放大、不重绘、不加圆角或阴影。"
     }
   },
-  "useSearchForFilters": false
+  "useSearchForFilters": false,
+  "localizedDescriptions": {
+    "zh-Hans": "日本一迅社旗下的女性向网络漫画杂志，与《月刊 Comic ZERO-SUM》同属一个品牌，刊载日语原创与改编连载。",
+    "zh-Hant": "日本一迅社旗下的女性向網路漫畫雜誌，與《月刊 Comic ZERO-SUM》同屬一個品牌，刊載日語原創與改編連載。",
+    "en": "Ichijinsha's Japanese web manga magazine for women shares the Comic ZERO-SUM imprint and publishes original series and adaptations.",
+    "ja": "ゼロサムオンラインは一迅社の女性向けウェブ漫画誌。『月刊コミックZERO-SUM』と同じブランドで、オリジナル連載とコミカライズを掲載する。",
+    "ko": "제로섬 온라인은 일본 이치진샤의 여성향 웹 만화 잡지로, 《월간 코믹 제로섬》과 같은 브랜드에서 창작 및 각색 연재작을 싣는다."
+  }
 }

@@ -1,11 +1,11 @@
 {
-  "version": "0.1.1",
+  "version": "0.1.2",
   "localizedDescriptions": {
-    "zh-Hans": "日语独立网漫既有乡下家庭的轻松日常，也有游戏角色的新冒险，原创和同人作品在各自的小站上慢慢展开。",
-    "zh-Hant": "日語獨立網漫既有鄉下家庭的輕鬆日常，也有遊戲角色的新冒險，原創和同人作品在各自的小站上慢慢展開。",
-    "en": "Japanese-language indie webcomics follow the quiet everyday life of a rural family and send video-game characters on new adventures. Originals and fan comics unfold on their own sites.",
-    "ja": "田舎の家族ののんびりした日常から、ゲームのキャラクターの新たな冒険まで。日本語のオリジナル漫画やファン漫画が、それぞれのサイトで展開します。",
-    "ko": "시골 가족의 느긋한 일상과 게임 캐릭터의 새로운 모험을 그린 일본어 인디 웹코믹입니다. 창작 만화와 팬 만화가 각자의 사이트에서 이야기를 이어갑니다."
+    "zh-Hans": "独立网络漫画托管社区 Comic Fury 的日语分区，收录创作者在自建站点发布的日语网络漫画。",
+    "zh-Hant": "獨立網路漫畫代管社群 Comic Fury 的日語分區，收錄創作者在自建站點發表的日語網路漫畫。",
+    "en": "The Japanese section of Comic Fury, an independent webcomic hosting community, lists comics published in Japanese on sites run by their creators.",
+    "ja": "独立系ウェブ漫画のホスティングコミュニティComic Furyの日本語部門。作者が個別のサイトで公開する日本語のウェブ漫画を収録する。",
+    "ko": "독립 웹 만화 호스팅 커뮤니티 코믹 퓨리의 일본어 분류로, 창작자가 각자의 사이트에 공개한 일본어 웹 만화를 수록한다."
   },
   "icon": "icon.png",
   "localizedNames": {
@@ -21,11 +21,11 @@
     "defaultLocale": "en",
     "messages": {
       "source.description": {
-        "zh-Hans": "日语独立网漫既有乡下家庭的轻松日常，也有游戏角色的新冒险，原创和同人作品在各自的小站上慢慢展开。",
-        "zh-Hant": "日語獨立網漫既有鄉下家庭的輕鬆日常，也有遊戲角色的新冒險，原創和同人作品在各自的小站上慢慢展開。",
-        "en": "Japanese-language indie webcomics follow the quiet everyday life of a rural family and send video-game characters on new adventures. Originals and fan comics unfold on their own sites.",
-        "ja": "田舎の家族ののんびりした日常から、ゲームのキャラクターの新たな冒険まで。日本語のオリジナル漫画やファン漫画が、それぞれのサイトで展開します。",
-        "ko": "시골 가족의 느긋한 일상과 게임 캐릭터의 새로운 모험을 그린 일본어 인디 웹코믹입니다. 창작 만화와 팬 만화가 각자의 사이트에서 이야기를 이어갑니다."
+        "zh-Hans": "独立网络漫画托管社区 Comic Fury 的日语分区，收录创作者在自建站点发布的日语网络漫画。",
+        "zh-Hant": "獨立網路漫畫代管社群 Comic Fury 的日語分區，收錄創作者在自建站點發表的日語網路漫畫。",
+        "en": "The Japanese section of Comic Fury, an independent webcomic hosting community, lists comics published in Japanese on sites run by their creators.",
+        "ja": "独立系ウェブ漫画のホスティングコミュニティComic Furyの日本語部門。作者が個別のサイトで公開する日本語のウェブ漫画を収録する。",
+        "ko": "독립 웹 만화 호스팅 커뮤니티 코믹 퓨리의 일본어 분류로, 창작자가 각자의 사이트에 공개한 일본어 웹 만화를 수록한다."
       },
       "listing.popular": {
         "zh-Hans": "热门",
@@ -366,11 +366,11 @@
         "ko": "Comic Fury (일본어)"
       },
       "description": {
-        "zh-Hans": "日语独立网漫既有乡下家庭的轻松日常，也有游戏角色的新冒险，原创和同人作品在各自的小站上慢慢展开。",
-        "zh-Hant": "日語獨立網漫既有鄉下家庭的輕鬆日常，也有遊戲角色的新冒險，原創和同人作品在各自的小站上慢慢展開。",
-        "en": "Japanese-language indie webcomics follow the quiet everyday life of a rural family and send video-game characters on new adventures. Originals and fan comics unfold on their own sites.",
-        "ja": "田舎の家族ののんびりした日常から、ゲームのキャラクターの新たな冒険まで。日本語のオリジナル漫画やファン漫画が、それぞれのサイトで展開します。",
-        "ko": "시골 가족의 느긋한 일상과 게임 캐릭터의 새로운 모험을 그린 일본어 인디 웹코믹입니다. 창작 만화와 팬 만화가 각자의 사이트에서 이야기를 이어갑니다."
+        "zh-Hans": "独立网络漫画托管社区 Comic Fury 的日语分区，收录创作者在自建站点发布的日语网络漫画。",
+        "zh-Hant": "獨立網路漫畫代管社群 Comic Fury 的日語分區，收錄創作者在自建站點發表的日語網路漫畫。",
+        "en": "The Japanese section of Comic Fury, an independent webcomic hosting community, lists comics published in Japanese on sites run by their creators.",
+        "ja": "独立系ウェブ漫画のホスティングコミュニティComic Furyの日本語部門。作者が個別のサイトで公開する日本語のウェブ漫画を収録する。",
+        "ko": "독립 웹 만화 호스팅 커뮤니티 코믹 퓨리의 일본어 분류로, 창작자가 각자의 사이트에 공개한 일본어 웹 만화를 수록한다."
       }
     }
   }

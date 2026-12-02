@@ -2,7 +2,7 @@
 const SOURCE_INFO: SourceInfo = SourceInfo {
     id: "com.globalcomix.ru.koma", name: "GlobalComix", version: env!("CARGO_PKG_VERSION"),
     api_version: "0.2", language: "ru", author: "Koma source contributors",
-    description: "GlobalComix’s Russian-language indies take you into unsettling corners of the internet, mysterious small towns and a robot’s wordless journey through space.", content_rating: "nsfw",
+    description: "The Russian-language catalogue of the digital comics platform GlobalComix includes works published by independent creators.", content_rating: "nsfw",
 };
 const METADATA: &[u8] = include_bytes!("../metadata.json");
 const LANG: &[u8] = b"ru";

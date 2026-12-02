@@ -9,7 +9,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "《魔法纪录》官漫《魔法报告》第一季中文版，由漫画家帕帕用圆滚滚的魔法少女和夸张表情，把召唤和战斗变成日常笑话。",
+    description: "《魔法纪录》官方四格漫画《魔法报告》第一季的简体中文版，由漫画家帕帕创作，以游戏角色和玩法为题材。",
     content_rating: "unknown",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

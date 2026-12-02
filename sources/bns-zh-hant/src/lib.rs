@@ -9,7 +9,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh-Hant",
     author: "Koma",
-    description: "台服《劍靈》官漫從無日峰的同門往事寫起，講述洪門弟子無塵如何走上歧途，以及他對師兄弟始終割捨不下的牽掛。",
+    description: "網路遊戲《劍靈》臺灣官網的繁體中文外傳漫畫，以洪門弟子無塵的過往經歷為主線。",
     content_rating: "unknown",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

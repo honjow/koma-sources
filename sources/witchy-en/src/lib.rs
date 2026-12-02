@@ -8,7 +8,7 @@ const CLIENT: &str = "Koma-Source-witchy-en/0.1.0";
 const HAS_SETTINGS: bool = true;
 const HAS_FILTERS: bool = true;
 const ORDER_KEY: &str = "chapterOrder_witchy";
-const DESCRIPTION: &str = "In a kingdom where hair length decides magical power, a girl must choose whether to join the Witch Guard. A haircut brings family and the cost of defiance into focus.";
+const DESCRIPTION: &str = "Witchy is an English-language fantasy webcomic by Australian cartoonist Ariel Ries, set in a kingdom where hair length determines magical power.";
 const METADATA: &[u8] = include_bytes!("../metadata.json");
 const SOURCE_INFO: SourceInfo = SourceInfo {
     id: ID,

@@ -1,15 +1,15 @@
 {
   "localizedDescriptions": {
-    "zh-Hans": "铁匠学徒救下一只茶龙，由此学会照料这些会长出茶叶的小家伙。两获艾斯纳奖的彩色绘本讲手艺、友谊和记忆。",
-    "zh-Hant": "鐵匠學徒救下一隻茶龍，由此學會照料這些會長出茶葉的小傢伙。兩獲艾斯納獎的彩色繪本講手藝、友誼和記憶。",
-    "en": "A smith's apprentice rescues a tea dragon and learns to care for the little creatures that grow tea leaves. A two-time Eisner winner about craft, friendship and memory.",
-    "ja": "鍛冶屋見習いが茶竜を助け、茶葉を育む小さな竜の世話を学ぶ。手仕事と友情、記憶を描く、アイズナー賞二冠のカラー絵本。",
-    "ko": "대장장이 견습생이 차 용을 구하고 찻잎이 자라는 작은 용들을 돌보는 법을 배운다. 손기술과 우정, 기억을 그린 아이스너상 2관왕 그림책이다."
+    "zh-Hans": "凯·奥尼尔创作的英文儿童奇幻图像小说，以铁匠学徒照料茶龙为主线，同名作品曾获两项艾斯纳奖。",
+    "zh-Hant": "凱·奧尼爾創作的英語兒童奇幻圖像小說，以鐵匠學徒照料茶龍為主線，同名作品曾獲兩項艾斯納獎。",
+    "en": "The Tea Dragon Society is an English-language children’s fantasy graphic novel by K. O’Neill about a blacksmith’s apprentice who learns to care for tea dragons. It won two Eisner Awards.",
+    "ja": "『The Tea Dragon Society』はK・オニールによる英語の児童向けファンタジー・グラフィックノベル。鍛冶屋見習いとティードラゴンを描き、アイズナー賞を2部門で受賞した。",
+    "ko": "《The Tea Dragon Society》는 K. 오닐의 영어 어린이 판타지 그래픽 노블이다. 대장장이 견습생이 차 용을 돌보는 이야기로, 아이스너상 두 부문에서 수상했다."
   },
   "id": "com.teadragonsociety.en.koma",
   "sourceId": "com.teadragonsociety.en.koma",
   "name": "The Tea Dragon Society",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "language": "en",
   "homepage": "https://teadragonsociety.com",
   "author": "Koma source contributors",
@@ -46,11 +46,11 @@
         "ko": "The Tea Dragon Society"
       },
       "description": {
-        "zh-Hans": "铁匠学徒救下一只茶龙，由此学会照料这些会长出茶叶的小家伙。两获艾斯纳奖的彩色绘本讲手艺、友谊和记忆。",
-        "zh-Hant": "鐵匠學徒救下一隻茶龍，由此學會照料這些會長出茶葉的小傢伙。兩獲艾斯納獎的彩色繪本講手藝、友誼和記憶。",
-        "en": "A smith's apprentice rescues a tea dragon and learns to care for the little creatures that grow tea leaves. A two-time Eisner winner about craft, friendship and memory.",
-        "ja": "鍛冶屋見習いが茶竜を助け、茶葉を育む小さな竜の世話を学ぶ。手仕事と友情、記憶を描く、アイズナー賞二冠のカラー絵本。",
-        "ko": "대장장이 견습생이 차 용을 구하고 찻잎이 자라는 작은 용들을 돌보는 법을 배운다. 손기술과 우정, 기억을 그린 아이스너상 2관왕 그림책이다."
+        "zh-Hans": "凯·奥尼尔创作的英文儿童奇幻图像小说，以铁匠学徒照料茶龙为主线，同名作品曾获两项艾斯纳奖。",
+        "zh-Hant": "凱·奧尼爾創作的英語兒童奇幻圖像小說，以鐵匠學徒照料茶龍為主線，同名作品曾獲兩項艾斯納獎。",
+        "en": "The Tea Dragon Society is an English-language children’s fantasy graphic novel by K. O’Neill about a blacksmith’s apprentice who learns to care for tea dragons. It won two Eisner Awards.",
+        "ja": "『The Tea Dragon Society』はK・オニールによる英語の児童向けファンタジー・グラフィックノベル。鍛冶屋見習いとティードラゴンを描き、アイズナー賞を2部門で受賞した。",
+        "ko": "《The Tea Dragon Society》는 K. 오닐의 영어 어린이 판타지 그래픽 노블이다. 대장장이 견습생이 차 용을 돌보는 이야기로, 아이스너상 두 부문에서 수상했다."
       }
     }
   },
@@ -248,11 +248,11 @@
         "ko": "최신순"
       },
       "source.description": {
-        "zh-Hans": "铁匠学徒救下一只茶龙，由此学会照料这些会长出茶叶的小家伙。两获艾斯纳奖的彩色绘本讲手艺、友谊和记忆。",
-        "zh-Hant": "鐵匠學徒救下一隻茶龍，由此學會照料這些會長出茶葉的小傢伙。兩獲艾斯納獎的彩色繪本講手藝、友誼和記憶。",
-        "en": "A smith's apprentice rescues a tea dragon and learns to care for the little creatures that grow tea leaves. A two-time Eisner winner about craft, friendship and memory.",
-        "ja": "鍛冶屋見習いが茶竜を助け、茶葉を育む小さな竜の世話を学ぶ。手仕事と友情、記憶を描く、アイズナー賞二冠のカラー絵本。",
-        "ko": "대장장이 견습생이 차 용을 구하고 찻잎이 자라는 작은 용들을 돌보는 법을 배운다. 손기술과 우정, 기억을 그린 아이스너상 2관왕 그림책이다."
+        "zh-Hans": "凯·奥尼尔创作的英文儿童奇幻图像小说，以铁匠学徒照料茶龙为主线，同名作品曾获两项艾斯纳奖。",
+        "zh-Hant": "凱·奧尼爾創作的英語兒童奇幻圖像小說，以鐵匠學徒照料茶龍為主線，同名作品曾獲兩項艾斯納獎。",
+        "en": "The Tea Dragon Society is an English-language children’s fantasy graphic novel by K. O’Neill about a blacksmith’s apprentice who learns to care for tea dragons. It won two Eisner Awards.",
+        "ja": "『The Tea Dragon Society』はK・オニールによる英語の児童向けファンタジー・グラフィックノベル。鍛冶屋見習いとティードラゴンを描き、アイズナー賞を2部門で受賞した。",
+        "ko": "《The Tea Dragon Society》는 K. 오닐의 영어 어린이 판타지 그래픽 노블이다. 대장장이 견습생이 차 용을 돌보는 이야기로, 아이스너상 두 부문에서 수상했다."
       },
       "status.unknown": {
         "zh-Hans": "未标明",

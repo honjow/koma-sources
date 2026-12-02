@@ -71,7 +71,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     language: "en",
     version: env!("CARGO_PKG_VERSION"),
     api_version: "0.2",
-    description: "A manga archive in English centered on relationships between women. Long-form yuri sits alongside magazine shorts, themed anthologies and doujinshi in a range of artists’ styles.",
+    description: "Dynasty Reader is an English-language manga archive focused on yuri. It collects fan translations of serials, magazine shorts and doujinshi.",
     author: "Koma source contributors",
     content_rating: "mixed",
 };

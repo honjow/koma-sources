@@ -27,32 +27,32 @@
     "defaultLocale": "zh-Hans",
     "messages": {
       "source.description": {
-        "zh-Hans": "AsmHentai 的中文成人漫画里，既有同人社团的独立成册作品，也能看到漫画杂志或选集中的单篇译作。适合想从一个短篇认识新画师的读者。",
-        "zh-Hant": "AsmHentai 的中文成人漫畫裡，既有同人社團獨立成冊的作品，也有漫畫雜誌或選集中的單篇譯作。適合想從一篇短作認識新畫師的讀者。",
-        "en": "AsmHentai’s Chinese-language adult comics range from standalone books by doujin circles to individual translated stories from manga magazines and anthologies. It’s a place to discover a new artist one short story at a time.",
-        "ja": "AsmHentaiの中国語版成人向け漫画には、同人サークルの一冊ものに加え、漫画雑誌や短編集から翻訳された読み切りもあります。短編をきっかけに新しい作家と出会えます。",
-        "ko": "AsmHentai의 중국어 성인 만화에는 동인 서클이 낸 독립 작품과 만화 잡지나 앤솔러지에서 번역한 단편이 함께 있습니다. 짧은 작품 한 편으로 새로운 작가를 만나기 좋습니다."
+        "zh-Hans": "成人漫画图库AsmHentai的中文分区，收录同人志及成人漫画杂志或选集中的短篇译作。",
+        "zh-Hant": "成人漫畫圖庫AsmHentai的中文分區，收錄同人誌及成人漫畫雜誌或選集中的短篇譯作。",
+        "en": "The Chinese-language section of AsmHentai contains adult dōjinshi and translated short comics from adult manga magazines and anthologies.",
+        "ja": "AsmHentaiの中国語部門。成人向け同人誌のほか、成人向け漫画雑誌やアンソロジーに掲載された短編の中国語訳を収録する。",
+        "ko": "AsmHentai의 중국어 섹션으로, 성인 동인지와 성인 만화 잡지 및 선집에 실린 단편 만화의 번역본을 수록한다."
       }
     }
   },
-  "version": "0.1.11",
+  "version": "0.1.12",
   "localizedDescriptions": {
-    "zh-Hans": "AsmHentai 的中文成人漫画里，既有同人社团的独立成册作品，也能看到漫画杂志或选集中的单篇译作。适合想从一个短篇认识新画师的读者。",
-    "zh-Hant": "AsmHentai 的中文成人漫畫裡，既有同人社團獨立成冊的作品，也有漫畫雜誌或選集中的單篇譯作。適合想從一篇短作認識新畫師的讀者。",
-    "en": "AsmHentai’s Chinese-language adult comics range from standalone books by doujin circles to individual translated stories from manga magazines and anthologies. It’s a place to discover a new artist one short story at a time.",
-    "ja": "AsmHentaiの中国語版成人向け漫画には、同人サークルの一冊ものに加え、漫画雑誌や短編集から翻訳された読み切りもあります。短編をきっかけに新しい作家と出会えます。",
-    "ko": "AsmHentai의 중국어 성인 만화에는 동인 서클이 낸 독립 작품과 만화 잡지나 앤솔러지에서 번역한 단편이 함께 있습니다. 짧은 작품 한 편으로 새로운 작가를 만나기 좋습니다."
+    "zh-Hans": "成人漫画图库AsmHentai的中文分区，收录同人志及成人漫画杂志或选集中的短篇译作。",
+    "zh-Hant": "成人漫畫圖庫AsmHentai的中文分區，收錄同人誌及成人漫畫雜誌或選集中的短篇譯作。",
+    "en": "The Chinese-language section of AsmHentai contains adult dōjinshi and translated short comics from adult manga magazines and anthologies.",
+    "ja": "AsmHentaiの中国語部門。成人向け同人誌のほか、成人向け漫画雑誌やアンソロジーに掲載された短編の中国語訳を収録する。",
+    "ko": "AsmHentai의 중국어 섹션으로, 성인 동인지와 성인 만화 잡지 및 선집에 실린 단편 만화의 번역본을 수록한다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hans",
     "texts": {
       "description": {
-        "zh-Hans": "AsmHentai 的中文成人漫画里，既有同人社团的独立成册作品，也能看到漫画杂志或选集中的单篇译作。适合想从一个短篇认识新画师的读者。",
-        "zh-Hant": "AsmHentai 的中文成人漫畫裡，既有同人社團獨立成冊的作品，也有漫畫雜誌或選集中的單篇譯作。適合想從一篇短作認識新畫師的讀者。",
-        "en": "AsmHentai’s Chinese-language adult comics range from standalone books by doujin circles to individual translated stories from manga magazines and anthologies. It’s a place to discover a new artist one short story at a time.",
-        "ja": "AsmHentaiの中国語版成人向け漫画には、同人サークルの一冊ものに加え、漫画雑誌や短編集から翻訳された読み切りもあります。短編をきっかけに新しい作家と出会えます。",
-        "ko": "AsmHentai의 중국어 성인 만화에는 동인 서클이 낸 독립 작품과 만화 잡지나 앤솔러지에서 번역한 단편이 함께 있습니다. 짧은 작품 한 편으로 새로운 작가를 만나기 좋습니다."
+        "zh-Hans": "成人漫画图库AsmHentai的中文分区，收录同人志及成人漫画杂志或选集中的短篇译作。",
+        "zh-Hant": "成人漫畫圖庫AsmHentai的中文分區，收錄同人誌及成人漫畫雜誌或選集中的短篇譯作。",
+        "en": "The Chinese-language section of AsmHentai contains adult dōjinshi and translated short comics from adult manga magazines and anthologies.",
+        "ja": "AsmHentaiの中国語部門。成人向け同人誌のほか、成人向け漫画雑誌やアンソロジーに掲載された短編の中国語訳を収録する。",
+        "ko": "AsmHentai의 중국어 섹션으로, 성인 동인지와 성인 만화 잡지 및 선집에 실린 단편 만화의 번역본을 수록한다."
       }
     }
   }

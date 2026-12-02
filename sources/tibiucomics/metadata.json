@@ -1,5 +1,5 @@
 {
-  "version": "0.1.5",
+  "version": "0.1.6",
   "homepage": "https://comic.tibiu.net",
   "requestLimits": [{"group":"tibiu-web","hosts":["comic.tibiu.net"],"permits":2,"periodMs":1000}],
   "identity": {
@@ -15,11 +15,31 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "TIBIU 的主角是 BL。想读彩色韩漫里的哨向、娱乐圈故事，或换一本国产耽美漫画，可以在这里找到两边的作品。",
-        "zh-Hant": "TIBIU 以 BL 為主。想讀彩色韓漫裡的嚮導哨兵、演藝圈故事，或換一本中國原創耽美漫畫，這裡兩種都找得到。",
-        "en": "BL takes center stage at TIBIU, from glossy Korean guideverse and showbiz webtoons to original Chinese danmei comics.",
-        "ja": "BLが主役のTIBIU。ガイドバースや芸能界を描く韓国のカラーウェブトゥーンから、中国オリジナルの耽美漫画まで楽しめます。",
-        "ko": "BL이 중심인 TIBIU입니다. 가이드버스와 연예계를 그리는 한국 컬러 웹툰부터 중국 창작 BL 만화까지 만날 수 있습니다."
+        "zh-Hans": "TIBIU 是中文耽美漫画网站，以韩国全彩耽美条漫的中文译本及中国原创耽美连载为主。",
+        "zh-Hant": "TIBIU 是中文耽美漫畫網站，以韓國全彩耽美條漫的中文譯本及中國原創耽美連載為主。",
+        "en": "TIBIU is a Chinese-language boys’ love comics site focused on translations of full-color Korean BL webtoons and original Chinese serials.",
+        "ja": "TIBIUは中国語のBL漫画サイトで、韓国のフルカラーBLウェブトゥーンの中国語訳と、中国オリジナルのBL連載を中心に収録する。",
+        "ko": "TIBIU는 중국어 BL 만화 사이트로, 한국 컬러 BL 웹툰의 중국어 번역본과 중국 오리지널 BL 연재작을 주로 수록한다."
+      }
+    }
+  },
+  "localizedDescriptions": {
+    "zh-Hans": "TIBIU 是中文耽美漫画网站，以韩国全彩耽美条漫的中文译本及中国原创耽美连载为主。",
+    "zh-Hant": "TIBIU 是中文耽美漫畫網站，以韓國全彩耽美條漫的中文譯本及中國原創耽美連載為主。",
+    "en": "TIBIU is a Chinese-language boys’ love comics site focused on translations of full-color Korean BL webtoons and original Chinese serials.",
+    "ja": "TIBIUは中国語のBL漫画サイトで、韓国のフルカラーBLウェブトゥーンの中国語訳と、中国オリジナルのBL連載を中心に収録する。",
+    "ko": "TIBIU는 중국어 BL 만화 사이트로, 한국 컬러 BL 웹툰의 중국어 번역본과 중국 오리지널 BL 연재작을 주로 수록한다."
+  },
+  "presentation": {
+    "version": 1,
+    "defaultLocale": "zh-Hant",
+    "texts": {
+      "description": {
+        "zh-Hans": "TIBIU 是中文耽美漫画网站，以韩国全彩耽美条漫的中文译本及中国原创耽美连载为主。",
+        "zh-Hant": "TIBIU 是中文耽美漫畫網站，以韓國全彩耽美條漫的中文譯本及中國原創耽美連載為主。",
+        "en": "TIBIU is a Chinese-language boys’ love comics site focused on translations of full-color Korean BL webtoons and original Chinese serials.",
+        "ja": "TIBIUは中国語のBL漫画サイトで、韓国のフルカラーBLウェブトゥーンの中国語訳と、中国オリジナルのBL連載を中心に収録する。",
+        "ko": "TIBIU는 중국어 BL 만화 사이트로, 한국 컬러 BL 웹툰의 중국어 번역본과 중국 오리지널 BL 연재작을 주로 수록한다."
       }
     }
   }

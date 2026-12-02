@@ -4,11 +4,11 @@
     "defaultLocale": "zh-Hans",
     "texts": {
       "description": {
-        "zh-Hans": "库洛官方《战双帕弥什》漫画里，可以看灰鸦小队的作战间隙，也可以跟着赛利卡换个视角，或从《间章旧闻》和《多米尼克的孤儿》补读游戏之外的往事。",
-        "zh-Hant": "庫洛官方《戰雙帕彌什》漫畫裡，可以看灰鴉小隊的作戰空檔，也可以跟著賽利卡換個視角，或從《間章舊聞》和《多米尼克的孤兒》補讀遊戲之外的往事。",
-        "en": "Kuro’s official Punishing: Gray Raven comics spend time with the Gray Raven squad between missions, give Celica the spotlight, and dig into the world’s past in the interlude stories and The Orphans of Dominik.",
-        "ja": "Kuro公式の『パニシング：グレイレイヴン』漫画。灰鴉小隊の任務の合間をのぞいたり、セリカの視点で世界を見たり。間章やドミニクの孤児たちを描く物語では、ゲームの外で語られる過去にも触れられます。",
-        "ko": "쿠로의 《퍼니싱: 그레이 레이븐》 공식 만화에서 회색 까마귀 소대의 임무 사이 일상을 보고, 세리카의 시선으로 세계를 둘러보세요. 막간 이야기와 도미니크의 고아들로 게임 밖의 과거도 읽을 수 있습니다."
+        "zh-Hans": "库洛游戏《战双帕弥什》的官方中文漫画栏目，刊载以灰鸦小队及游戏世界观为题材的衍生漫画。",
+        "zh-Hant": "庫洛遊戲《戰雙帕彌什》的官方中文漫畫專欄，刊載以灰鴉小隊及遊戲世界觀為題材的衍生漫畫。",
+        "en": "Kuro Games’ official Chinese-language Punishing: Gray Raven comics section publishes spin-off comics about the Gray Raven squad and the game’s setting.",
+        "ja": "KURO GAMESの『パニシング：グレイレイヴン』の中国語公式漫画コーナーで、グレイレイヴン小隊やゲームの世界を題材とする派生漫画を掲載する。",
+        "ko": "쿠로게임즈의 《퍼니싱: 그레이 레이븐》 중국어 공식 만화 코너로, 그레이 레이븐 소대와 게임 세계관을 다룬 파생 만화를 싣는다."
       }
     }
   },
@@ -17,22 +17,22 @@
     "defaultLocale": "zh-Hans",
     "messages": {
       "source.description": {
-        "zh-Hans": "库洛官方《战双帕弥什》漫画里，可以看灰鸦小队的作战间隙，也可以跟着赛利卡换个视角，或从《间章旧闻》和《多米尼克的孤儿》补读游戏之外的往事。",
-        "zh-Hant": "庫洛官方《戰雙帕彌什》漫畫裡，可以看灰鴉小隊的作戰空檔，也可以跟著賽利卡換個視角，或從《間章舊聞》和《多米尼克的孤兒》補讀遊戲之外的往事。",
-        "en": "Kuro’s official Punishing: Gray Raven comics spend time with the Gray Raven squad between missions, give Celica the spotlight, and dig into the world’s past in the interlude stories and The Orphans of Dominik.",
-        "ja": "Kuro公式の『パニシング：グレイレイヴン』漫画。灰鴉小隊の任務の合間をのぞいたり、セリカの視点で世界を見たり。間章やドミニクの孤児たちを描く物語では、ゲームの外で語られる過去にも触れられます。",
-        "ko": "쿠로의 《퍼니싱: 그레이 레이븐》 공식 만화에서 회색 까마귀 소대의 임무 사이 일상을 보고, 세리카의 시선으로 세계를 둘러보세요. 막간 이야기와 도미니크의 고아들로 게임 밖의 과거도 읽을 수 있습니다."
+        "zh-Hans": "库洛游戏《战双帕弥什》的官方中文漫画栏目，刊载以灰鸦小队及游戏世界观为题材的衍生漫画。",
+        "zh-Hant": "庫洛遊戲《戰雙帕彌什》的官方中文漫畫專欄，刊載以灰鴉小隊及遊戲世界觀為題材的衍生漫畫。",
+        "en": "Kuro Games’ official Chinese-language Punishing: Gray Raven comics section publishes spin-off comics about the Gray Raven squad and the game’s setting.",
+        "ja": "KURO GAMESの『パニシング：グレイレイヴン』の中国語公式漫画コーナーで、グレイレイヴン小隊やゲームの世界を題材とする派生漫画を掲載する。",
+        "ko": "쿠로게임즈의 《퍼니싱: 그레이 레이븐》 중국어 공식 만화 코너로, 그레이 레이븐 소대와 게임 세계관을 다룬 파생 만화를 싣는다."
       }
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "库洛官方《战双帕弥什》漫画里，可以看灰鸦小队的作战间隙，也可以跟着赛利卡换个视角，或从《间章旧闻》和《多米尼克的孤儿》补读游戏之外的往事。",
-    "zh-Hant": "庫洛官方《戰雙帕彌什》漫畫裡，可以看灰鴉小隊的作戰空檔，也可以跟著賽利卡換個視角，或從《間章舊聞》和《多米尼克的孤兒》補讀遊戲之外的往事。",
-    "en": "Kuro’s official Punishing: Gray Raven comics spend time with the Gray Raven squad between missions, give Celica the spotlight, and dig into the world’s past in the interlude stories and The Orphans of Dominik.",
-    "ja": "Kuro公式の『パニシング：グレイレイヴン』漫画。灰鴉小隊の任務の合間をのぞいたり、セリカの視点で世界を見たり。間章やドミニクの孤児たちを描く物語では、ゲームの外で語られる過去にも触れられます。",
-    "ko": "쿠로의 《퍼니싱: 그레이 레이븐》 공식 만화에서 회색 까마귀 소대의 임무 사이 일상을 보고, 세리카의 시선으로 세계를 둘러보세요. 막간 이야기와 도미니크의 고아들로 게임 밖의 과거도 읽을 수 있습니다."
+    "zh-Hans": "库洛游戏《战双帕弥什》的官方中文漫画栏目，刊载以灰鸦小队及游戏世界观为题材的衍生漫画。",
+    "zh-Hant": "庫洛遊戲《戰雙帕彌什》的官方中文漫畫專欄，刊載以灰鴉小隊及遊戲世界觀為題材的衍生漫畫。",
+    "en": "Kuro Games’ official Chinese-language Punishing: Gray Raven comics section publishes spin-off comics about the Gray Raven squad and the game’s setting.",
+    "ja": "KURO GAMESの『パニシング：グレイレイヴン』の中国語公式漫画コーナーで、グレイレイヴン小隊やゲームの世界を題材とする派生漫画を掲載する。",
+    "ko": "쿠로게임즈의 《퍼니싱: 그레이 레이븐》 중국어 공식 만화 코너로, 그레이 레이븐 소대와 게임 세계관을 다룬 파생 만화를 싣는다."
   },
-  "version": "0.1.6",
+  "version": "0.1.7",
   "homepage": "https://pns.kurogames.com/comics/comicsOfficial/",
   "chapterOrder": "oldest_first"
 }

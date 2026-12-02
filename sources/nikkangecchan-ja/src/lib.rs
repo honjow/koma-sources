@@ -7,7 +7,7 @@ const BASE: &str = "https://nikkangecchan.jp";
 const CLIENT: &str = "Koma-Source-nikkangecchan-ja/0.1.0";
 const HAS_FILTERS: bool = false;
 const DESCRIPTION: &str =
-    "Akita Shoten’s official free daily web manga hub for Monthly Shōnen Champion, featuring original comedy shorts, slice-of-life strips and spin-offs.";
+    "Nikkan Gecchan is Akita Shoten’s Japanese-language comics site associated with Monthly Shōnen Champion. It publishes original and spin-off four-panel manga.";
 const RATING: &str = "safe";
 const METADATA: &[u8] = include_bytes!("../metadata.json");
 const SOURCE_INFO: SourceInfo = SourceInfo {

@@ -2,7 +2,7 @@
   "id": "com.namesake.en.koma",
   "sourceId": "com.namesake.en.koma",
   "name": "Namesake",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "language": "en",
   "homepage": "https://www.namesakecomic.com",
   "nsfw": false,
@@ -27,11 +27,11 @@
         "ko": "Namesake"
       },
       "description": {
-        "zh-Hans": "艾玛误入奥兹国，被当成下一任桃乐丝，妹妹却能让笔下的故事成真。姐妹在童话之间穿行，试着改写早已安排好的结局。",
-        "zh-Hant": "艾瑪誤入奧茲國，被當成下一任桃樂絲，妹妹卻能讓筆下的故事成真。姊妹在童話之間穿行，試著改寫早已安排好的結局。",
-        "en": "Emma lands in Oz and is mistaken for the next Dorothy, while her sister can make stories come true. Together they cross fairy-tale worlds to rewrite the ending laid out for them.",
-        "ja": "オズに迷い込んだエマは次のドロシーと思われ、妹は書いた物語を現実にできると知ります。姉妹はおとぎ話の世界を渡り、決められた結末を変えようとします。",
-        "ko": "오즈에 떨어진 에마는 다음 도로시로 오해받고, 동생은 자신이 쓴 이야기를 현실로 만드는 힘을 얻습니다. 자매는 동화 속을 넘나들며 정해진 결말을 바꾸려 합니다."
+        "zh-Hans": "《Namesake》是以奥兹国等童话世界为背景的英文奇幻网络漫画，围绕两姐妹与童话人物展开。",
+        "zh-Hant": "《Namesake》是以奧茲國等童話世界為背景的英文奇幻網路漫畫，圍繞兩姊妹與童話人物展開。",
+        "en": "Namesake is an English-language fantasy webcomic about two sisters and fairy-tale characters, set in literary worlds including Oz.",
+        "ja": "『Namesake』は、オズの国などの童話世界を舞台に、姉妹と童話の登場人物を描く英語のファンタジーウェブ漫画である。",
+        "ko": "《Namesake》는 오즈를 비롯한 동화 속 세계를 배경으로 두 자매와 동화 인물들을 그린 영어 판타지 웹만화다."
       }
     }
   },
@@ -264,11 +264,11 @@
         "ko": "Namesake"
       },
       "source.description": {
-        "zh-Hans": "艾玛误入奥兹国，被当成下一任桃乐丝，妹妹却能让笔下的故事成真。姐妹在童话之间穿行，试着改写早已安排好的结局。",
-        "zh-Hant": "艾瑪誤入奧茲國，被當成下一任桃樂絲，妹妹卻能讓筆下的故事成真。姊妹在童話之間穿行，試著改寫早已安排好的結局。",
-        "en": "Emma lands in Oz and is mistaken for the next Dorothy, while her sister can make stories come true. Together they cross fairy-tale worlds to rewrite the ending laid out for them.",
-        "ja": "オズに迷い込んだエマは次のドロシーと思われ、妹は書いた物語を現実にできると知ります。姉妹はおとぎ話の世界を渡り、決められた結末を変えようとします。",
-        "ko": "오즈에 떨어진 에마는 다음 도로시로 오해받고, 동생은 자신이 쓴 이야기를 현실로 만드는 힘을 얻습니다. 자매는 동화 속을 넘나들며 정해진 결말을 바꾸려 합니다."
+        "zh-Hans": "《Namesake》是以奥兹国等童话世界为背景的英文奇幻网络漫画，围绕两姐妹与童话人物展开。",
+        "zh-Hant": "《Namesake》是以奧茲國等童話世界為背景的英文奇幻網路漫畫，圍繞兩姊妹與童話人物展開。",
+        "en": "Namesake is an English-language fantasy webcomic about two sisters and fairy-tale characters, set in literary worlds including Oz.",
+        "ja": "『Namesake』は、オズの国などの童話世界を舞台に、姉妹と童話の登場人物を描く英語のファンタジーウェブ漫画である。",
+        "ko": "《Namesake》는 오즈를 비롯한 동화 속 세계를 배경으로 두 자매와 동화 인물들을 그린 영어 판타지 웹만화다."
       }
     }
   },
@@ -301,10 +301,10 @@
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "艾玛误入奥兹国，被当成下一任桃乐丝，妹妹却能让笔下的故事成真。姐妹在童话之间穿行，试着改写早已安排好的结局。",
-    "zh-Hant": "艾瑪誤入奧茲國，被當成下一任桃樂絲，妹妹卻能讓筆下的故事成真。姊妹在童話之間穿行，試著改寫早已安排好的結局。",
-    "en": "Emma lands in Oz and is mistaken for the next Dorothy, while her sister can make stories come true. Together they cross fairy-tale worlds to rewrite the ending laid out for them.",
-    "ja": "オズに迷い込んだエマは次のドロシーと思われ、妹は書いた物語を現実にできると知ります。姉妹はおとぎ話の世界を渡り、決められた結末を変えようとします。",
-    "ko": "오즈에 떨어진 에마는 다음 도로시로 오해받고, 동생은 자신이 쓴 이야기를 현실로 만드는 힘을 얻습니다. 자매는 동화 속을 넘나들며 정해진 결말을 바꾸려 합니다."
+    "zh-Hans": "《Namesake》是以奥兹国等童话世界为背景的英文奇幻网络漫画，围绕两姐妹与童话人物展开。",
+    "zh-Hant": "《Namesake》是以奧茲國等童話世界為背景的英文奇幻網路漫畫，圍繞兩姊妹與童話人物展開。",
+    "en": "Namesake is an English-language fantasy webcomic about two sisters and fairy-tale characters, set in literary worlds including Oz.",
+    "ja": "『Namesake』は、オズの国などの童話世界を舞台に、姉妹と童話の登場人物を描く英語のファンタジーウェブ漫画である。",
+    "ko": "《Namesake》는 오즈를 비롯한 동화 속 세계를 배경으로 두 자매와 동화 인물들을 그린 영어 판타지 웹만화다."
   }
 }

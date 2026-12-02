@@ -1,23 +1,23 @@
 {
-  "version": "0.1.23",
+  "version": "0.1.24",
   "supportsFilters": false,
   "localizedDescriptions": {
-    "zh-Hans": "XCOMIC.ME 把日本漫画和韩国条漫放在同一个书架上。看惯了分页漫画，想换一部竖着读的长篇时，可以来这里找。",
-    "zh-Hant": "XCOMIC.ME 把日本漫畫和韓國條漫放在同一個書架上。看慣了分頁漫畫，想換一部直式長篇時，可以來這裡找。",
-    "en": "XCOMIC.ME puts Japanese manga and Korean webtoons on the same shelf. It’s a place to look when you feel like switching from page-based manga to a long vertical-scroll series.",
-    "ja": "XCOMIC.MEでは日本の漫画と韓国の縦読み漫画が一つの本棚に並びます。ページをめくる漫画の次に、縦スクロールの長編を読みたいときにも探せます。",
-    "ko": "XCOMIC.ME에서는 일본 만화와 한국 웹툰을 한곳에서 볼 수 있습니다. 페이지를 넘겨 읽는 만화에서 세로로 읽는 장편으로 바꿔 보고 싶을 때 찾아보세요."
+    "zh-Hans": "XCOMIC 的繁体中文漫画目录，收录日本漫画及韩国条漫译作，涵盖分页漫画与全彩纵向连载。",
+    "zh-Hant": "XCOMIC 的繁體中文漫畫目錄，收錄日本漫畫及韓國條漫譯作，涵蓋分頁漫畫與全彩直式連載。",
+    "en": "XCOMIC's Traditional Chinese catalog carries translations of Japanese manga and Korean webtoons in paginated and full-color vertical formats.",
+    "ja": "XCOMICの繁体字中国語版。日本漫画と韓国ウェブ漫画の翻訳を、ページ形式やフルカラーの縦読み形式で掲載する。",
+    "ko": "XCOMIC의 번체 중국어 목록은 일본 만화와 한국 웹툰 번역본을 수록하며, 페이지형 만화와 컬러 세로 스크롤 연재작을 함께 다룬다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hant",
     "texts": {
       "description": {
-        "zh-Hans": "XCOMIC.ME 把日本漫画和韩国条漫放在同一个书架上。看惯了分页漫画，想换一部竖着读的长篇时，可以来这里找。",
-        "zh-Hant": "XCOMIC.ME 把日本漫畫和韓國條漫放在同一個書架上。看慣了分頁漫畫，想換一部直式長篇時，可以來這裡找。",
-        "en": "XCOMIC.ME puts Japanese manga and Korean webtoons on the same shelf. It’s a place to look when you feel like switching from page-based manga to a long vertical-scroll series.",
-        "ja": "XCOMIC.MEでは日本の漫画と韓国の縦読み漫画が一つの本棚に並びます。ページをめくる漫画の次に、縦スクロールの長編を読みたいときにも探せます。",
-        "ko": "XCOMIC.ME에서는 일본 만화와 한국 웹툰을 한곳에서 볼 수 있습니다. 페이지를 넘겨 읽는 만화에서 세로로 읽는 장편으로 바꿔 보고 싶을 때 찾아보세요."
+        "zh-Hans": "XCOMIC 的繁体中文漫画目录，收录日本漫画及韩国条漫译作，涵盖分页漫画与全彩纵向连载。",
+        "zh-Hant": "XCOMIC 的繁體中文漫畫目錄，收錄日本漫畫及韓國條漫譯作，涵蓋分頁漫畫與全彩直式連載。",
+        "en": "XCOMIC's Traditional Chinese catalog carries translations of Japanese manga and Korean webtoons in paginated and full-color vertical formats.",
+        "ja": "XCOMICの繁体字中国語版。日本漫画と韓国ウェブ漫画の翻訳を、ページ形式やフルカラーの縦読み形式で掲載する。",
+        "ko": "XCOMIC의 번체 중국어 목록은 일본 만화와 한국 웹툰 번역본을 수록하며, 페이지형 만화와 컬러 세로 스크롤 연재작을 함께 다룬다."
       }
     }
   },
@@ -48,11 +48,11 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "XCOMIC.ME 把日本漫画和韩国条漫放在同一个书架上。看惯了分页漫画，想换一部竖着读的长篇时，可以来这里找。",
-        "zh-Hant": "XCOMIC.ME 把日本漫畫和韓國條漫放在同一個書架上。看慣了分頁漫畫，想換一部直式長篇時，可以來這裡找。",
-        "en": "XCOMIC.ME puts Japanese manga and Korean webtoons on the same shelf. It’s a place to look when you feel like switching from page-based manga to a long vertical-scroll series.",
-        "ja": "XCOMIC.MEでは日本の漫画と韓国の縦読み漫画が一つの本棚に並びます。ページをめくる漫画の次に、縦スクロールの長編を読みたいときにも探せます。",
-        "ko": "XCOMIC.ME에서는 일본 만화와 한국 웹툰을 한곳에서 볼 수 있습니다. 페이지를 넘겨 읽는 만화에서 세로로 읽는 장편으로 바꿔 보고 싶을 때 찾아보세요."
+        "zh-Hans": "XCOMIC 的繁体中文漫画目录，收录日本漫画及韩国条漫译作，涵盖分页漫画与全彩纵向连载。",
+        "zh-Hant": "XCOMIC 的繁體中文漫畫目錄，收錄日本漫畫及韓國條漫譯作，涵蓋分頁漫畫與全彩直式連載。",
+        "en": "XCOMIC's Traditional Chinese catalog carries translations of Japanese manga and Korean webtoons in paginated and full-color vertical formats.",
+        "ja": "XCOMICの繁体字中国語版。日本漫画と韓国ウェブ漫画の翻訳を、ページ形式やフルカラーの縦読み形式で掲載する。",
+        "ko": "XCOMIC의 번체 중국어 목록은 일본 만화와 한국 웹툰 번역본을 수록하며, 페이지형 만화와 컬러 세로 스크롤 연재작을 함께 다룬다."
       }
     }
   }

@@ -198,11 +198,11 @@
         "ko": "응답이 너무 커서 전체를 불러올 수 없습니다."
       },
       "source.description": {
-        "zh-Hans": "按模特翻看 MetArt 的成人摄影档案，棚拍布光强调轮廓，外景则借背景色彩构图，同一位模特也能呈现多种风格。",
-        "zh-Hant": "按模特翻看 MetArt 的成人攝影檔案，棚拍布光強調輪廓，外景則借背景色彩構圖，同一位模特也能呈現多種風格。",
-        "en": "Browse MetArt’s adult photography by model. Sculpted studio light and outdoor compositions built around color show how differently the same model can be photographed.",
-        "ja": "モデル別に見るMetArtの成人向け写真アーカイブ。輪郭を際立たせるスタジオ照明と背景の色を生かしたロケ撮影で、同じモデルの異なる表情を楽しめます。",
-        "ko": "모델별로 보는 MetArt의 성인 사진 아카이브입니다. 윤곽을 살린 스튜디오 조명과 배경색을 활용한 야외 구도가 같은 모델의 여러 모습을 보여 줍니다."
+        "zh-Hans": "以成人摄影品牌作品为主的写真档案网站，收录棚拍和外景人像套图，并按出镜模特归档。",
+        "zh-Hant": "以成人攝影品牌作品為主的寫真檔案網站，收錄棚拍和外景人像組照，並依出鏡模特兒歸檔。",
+        "en": "MetArt Hunter is a photo archive focused on work from adult photography brands. It catalogs studio and location portrait sets by model.",
+        "ja": "MetArt Hunterは成人向け写真ブランドの作品を中心とするアーカイブ。スタジオや屋外で撮影されたポートレートの写真集を、モデル別に収録する。",
+        "ko": "MetArt Hunter는 성인 사진 브랜드의 작품을 중심으로 실내 스튜디오와 야외 인물 화보를 모델별로 정리한 아카이브다."
       }
     }
   },
@@ -233,13 +233,20 @@
         "ko": "Metart Hunter"
       },
       "description": {
-        "zh-Hans": "按模特翻看 MetArt 的成人摄影档案，棚拍布光强调轮廓，外景则借背景色彩构图，同一位模特也能呈现多种风格。",
-        "zh-Hant": "按模特翻看 MetArt 的成人攝影檔案，棚拍布光強調輪廓，外景則借背景色彩構圖，同一位模特也能呈現多種風格。",
-        "en": "Browse MetArt’s adult photography by model. Sculpted studio light and outdoor compositions built around color show how differently the same model can be photographed.",
-        "ja": "モデル別に見るMetArtの成人向け写真アーカイブ。輪郭を際立たせるスタジオ照明と背景の色を生かしたロケ撮影で、同じモデルの異なる表情を楽しめます。",
-        "ko": "모델별로 보는 MetArt의 성인 사진 아카이브입니다. 윤곽을 살린 스튜디오 조명과 배경색을 활용한 야외 구도가 같은 모델의 여러 모습을 보여 줍니다."
+        "zh-Hans": "以成人摄影品牌作品为主的写真档案网站，收录棚拍和外景人像套图，并按出镜模特归档。",
+        "zh-Hant": "以成人攝影品牌作品為主的寫真檔案網站，收錄棚拍和外景人像組照，並依出鏡模特兒歸檔。",
+        "en": "MetArt Hunter is a photo archive focused on work from adult photography brands. It catalogs studio and location portrait sets by model.",
+        "ja": "MetArt Hunterは成人向け写真ブランドの作品を中心とするアーカイブ。スタジオや屋外で撮影されたポートレートの写真集を、モデル別に収録する。",
+        "ko": "MetArt Hunter는 성인 사진 브랜드의 작품을 중심으로 실내 스튜디오와 야외 인물 화보를 모델별로 정리한 아카이브다."
       }
     }
   },
-  "version": "0.1.1"
+  "version": "0.1.2",
+  "localizedDescriptions": {
+    "zh-Hans": "以成人摄影品牌作品为主的写真档案网站，收录棚拍和外景人像套图，并按出镜模特归档。",
+    "zh-Hant": "以成人攝影品牌作品為主的寫真檔案網站，收錄棚拍和外景人像組照，並依出鏡模特兒歸檔。",
+    "en": "MetArt Hunter is a photo archive focused on work from adult photography brands. It catalogs studio and location portrait sets by model.",
+    "ja": "MetArt Hunterは成人向け写真ブランドの作品を中心とするアーカイブ。スタジオや屋外で撮影されたポートレートの写真集を、モデル別に収録する。",
+    "ko": "MetArt Hunter는 성인 사진 브랜드의 작품을 중심으로 실내 스튜디오와 야외 인물 화보를 모델별로 정리한 아카이브다."
+  }
 }

@@ -18,11 +18,11 @@
     "defaultLocale": "en",
     "messages": {
       "source.description": {
-        "zh-Hans": "越南语独立漫画里，神秘族群共居在元素石创造的土地上，还有借超自然寄生展开的冒险，以及海外漫画的越语译本。",
-        "zh-Hant": "越南語獨立漫畫裡，神祕族群共居在元素石創造的土地上，還有由超自然寄生展開的冒險，以及海外漫畫的越語譯本。",
-        "en": "GlobalComix in Vietnamese features indie adventures in lands shaped by elemental stones, stories of supernatural symbiosis and Vietnamese editions of overseas comics.",
-        "ja": "ベトナム語版には、元素の石が生み出した地で暮らす不思議な種族の物語、超常の存在との共生を描く冒険、海外漫画のベトナム語版が並びます。",
-        "ko": "베트남어 목록에서는 원소의 돌이 만든 땅의 신비한 종족 이야기와 초자연적 공생에서 시작되는 모험, 해외 만화의 베트남어판을 만날 수 있습니다."
+        "zh-Hans": "数字漫画发行平台 GlobalComix 的越南语目录，收录独立创作者以该语言发表的作品。",
+        "zh-Hant": "數位漫畫發行平台 GlobalComix 的越南語目錄，收錄獨立創作者以該語言發表的作品。",
+        "en": "The Vietnamese-language catalogue of the digital comics platform GlobalComix includes works published by independent creators.",
+        "ja": "デジタル漫画配信プラットフォーム GlobalComix のベトナム語カタログ。独立系の作家が発表した漫画を収録する。",
+        "ko": "디지털 만화 출판 플랫폼 글로벌코믹스의 베트남어 카탈로그로, 독립 창작자가 발표한 만화를 수록한다."
       },
       "listing.popular": {
         "zh-Hans": "热门漫画",
@@ -190,11 +190,11 @@
         "ko": "GlobalComix"
       },
       "description": {
-        "zh-Hans": "越南语独立漫画里，神秘族群共居在元素石创造的土地上，还有借超自然寄生展开的冒险，以及海外漫画的越语译本。",
-        "zh-Hant": "越南語獨立漫畫裡，神祕族群共居在元素石創造的土地上，還有由超自然寄生展開的冒險，以及海外漫畫的越語譯本。",
-        "en": "GlobalComix in Vietnamese features indie adventures in lands shaped by elemental stones, stories of supernatural symbiosis and Vietnamese editions of overseas comics.",
-        "ja": "ベトナム語版には、元素の石が生み出した地で暮らす不思議な種族の物語、超常の存在との共生を描く冒険、海外漫画のベトナム語版が並びます。",
-        "ko": "베트남어 목록에서는 원소의 돌이 만든 땅의 신비한 종족 이야기와 초자연적 공생에서 시작되는 모험, 해외 만화의 베트남어판을 만날 수 있습니다."
+        "zh-Hans": "数字漫画发行平台 GlobalComix 的越南语目录，收录独立创作者以该语言发表的作品。",
+        "zh-Hant": "數位漫畫發行平台 GlobalComix 的越南語目錄，收錄獨立創作者以該語言發表的作品。",
+        "en": "The Vietnamese-language catalogue of the digital comics platform GlobalComix includes works published by independent creators.",
+        "ja": "デジタル漫画配信プラットフォーム GlobalComix のベトナム語カタログ。独立系の作家が発表した漫画を収録する。",
+        "ko": "디지털 만화 출판 플랫폼 글로벌코믹스의 베트남어 카탈로그로, 독립 창작자가 발표한 만화를 수록한다."
       },
       "author": {
         "zh-Hans": "Koma 书源贡献者",
@@ -208,5 +208,12 @@
   "id": "com.globalcomix.vi.koma",
   "nsfw": true,
   "contentRating": "nsfw",
-  "version": "0.1.1"
+  "version": "0.1.2",
+  "localizedDescriptions": {
+    "zh-Hans": "数字漫画发行平台 GlobalComix 的越南语目录，收录独立创作者以该语言发表的作品。",
+    "zh-Hant": "數位漫畫發行平台 GlobalComix 的越南語目錄，收錄獨立創作者以該語言發表的作品。",
+    "en": "The Vietnamese-language catalogue of the digital comics platform GlobalComix includes works published by independent creators.",
+    "ja": "デジタル漫画配信プラットフォーム GlobalComix のベトナム語カタログ。独立系の作家が発表した漫画を収録する。",
+    "ko": "디지털 만화 출판 플랫폼 글로벌코믹스의 베트남어 카탈로그로, 독립 창작자가 발표한 만화를 수록한다."
+  }
 }

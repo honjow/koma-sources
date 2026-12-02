@@ -2,7 +2,7 @@
   "id": "com.litterboxcomics.en.koma",
   "sourceId": "com.litterboxcomics.en.koma",
   "name": "Litterbox Comics",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "language": "en",
   "homepage": "https://www.litterboxcomics.com",
   "author": "Koma source contributors",
@@ -266,11 +266,11 @@
         "ko": "만화"
       },
       "source.description": {
-        "zh-Hans": "切斯卡豪斯把养育两个男孩的趣事画成猫咪一家的生活，饭桌上的较劲和孩子自成一套的逻辑，几格就能让家长会心一笑。",
-        "zh-Hant": "切斯卡豪斯把養育兩個男孩的趣事畫成貓咪一家的生活，飯桌上的較勁和孩子自成一套的邏輯，幾格就能讓家長會心一笑。",
-        "en": "Chesca Hause turns life with two boys into a family of cats. Mealtime standoffs and impeccable kid logic give parents something to laugh about in just a few panels.",
-        "ja": "チェスカ・ハウズが二人の息子との暮らしを猫一家の漫画に。食卓での攻防や子ども独自の理屈に、親なら数コマで思わず笑ってしまいます。",
-        "ko": "체스카 하우스는 두 아들을 키우며 겪은 일을 고양이 가족의 이야기로 그립니다. 식탁에서의 실랑이와 아이들만의 논리에 부모라면 몇 컷 만에 웃음이 납니다."
+        "zh-Hans": "切斯卡·豪斯创作的英文网络漫画，以拟人化的猫咪家庭为主角，描绘养育两个孩子的日常生活。",
+        "zh-Hant": "切斯卡・豪斯創作的英文網路漫畫，以擬人化的貓咪家庭為主角，描繪養育兩個孩子的日常生活。",
+        "en": "Litterbox Comics is an English-language comic strip by Chesca Hause about an anthropomorphic cat family raising two children.",
+        "ja": "チェスカ・ハウスによる英語のウェブ漫画。擬人化された猫の一家を主人公に、二人の子どもを育てる日常を描く。",
+        "ko": "체스카 하우스가 그린 영어 웹 만화로, 의인화된 고양이 가족이 두 아이를 키우는 일상을 다룬다."
       }
     },
     "version": 1
@@ -287,11 +287,11 @@
         "ko": "Litterbox Comics"
       },
       "description": {
-        "zh-Hans": "切斯卡豪斯把养育两个男孩的趣事画成猫咪一家的生活，饭桌上的较劲和孩子自成一套的逻辑，几格就能让家长会心一笑。",
-        "zh-Hant": "切斯卡豪斯把養育兩個男孩的趣事畫成貓咪一家的生活，飯桌上的較勁和孩子自成一套的邏輯，幾格就能讓家長會心一笑。",
-        "en": "Chesca Hause turns life with two boys into a family of cats. Mealtime standoffs and impeccable kid logic give parents something to laugh about in just a few panels.",
-        "ja": "チェスカ・ハウズが二人の息子との暮らしを猫一家の漫画に。食卓での攻防や子ども独自の理屈に、親なら数コマで思わず笑ってしまいます。",
-        "ko": "체스카 하우스는 두 아들을 키우며 겪은 일을 고양이 가족의 이야기로 그립니다. 식탁에서의 실랑이와 아이들만의 논리에 부모라면 몇 컷 만에 웃음이 납니다."
+        "zh-Hans": "切斯卡·豪斯创作的英文网络漫画，以拟人化的猫咪家庭为主角，描绘养育两个孩子的日常生活。",
+        "zh-Hant": "切斯卡・豪斯創作的英文網路漫畫，以擬人化的貓咪家庭為主角，描繪養育兩個孩子的日常生活。",
+        "en": "Litterbox Comics is an English-language comic strip by Chesca Hause about an anthropomorphic cat family raising two children.",
+        "ja": "チェスカ・ハウスによる英語のウェブ漫画。擬人化された猫の一家を主人公に、二人の子どもを育てる日常を描く。",
+        "ko": "체스카 하우스가 그린 영어 웹 만화로, 의인화된 고양이 가족이 두 아이를 키우는 일상을 다룬다."
       }
     }
   },
@@ -323,10 +323,10 @@
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "切斯卡豪斯把养育两个男孩的趣事画成猫咪一家的生活，饭桌上的较劲和孩子自成一套的逻辑，几格就能让家长会心一笑。",
-    "zh-Hant": "切斯卡豪斯把養育兩個男孩的趣事畫成貓咪一家的生活，飯桌上的較勁和孩子自成一套的邏輯，幾格就能讓家長會心一笑。",
-    "en": "Chesca Hause turns life with two boys into a family of cats. Mealtime standoffs and impeccable kid logic give parents something to laugh about in just a few panels.",
-    "ja": "チェスカ・ハウズが二人の息子との暮らしを猫一家の漫画に。食卓での攻防や子ども独自の理屈に、親なら数コマで思わず笑ってしまいます。",
-    "ko": "체스카 하우스는 두 아들을 키우며 겪은 일을 고양이 가족의 이야기로 그립니다. 식탁에서의 실랑이와 아이들만의 논리에 부모라면 몇 컷 만에 웃음이 납니다."
+    "zh-Hans": "切斯卡·豪斯创作的英文网络漫画，以拟人化的猫咪家庭为主角，描绘养育两个孩子的日常生活。",
+    "zh-Hant": "切斯卡・豪斯創作的英文網路漫畫，以擬人化的貓咪家庭為主角，描繪養育兩個孩子的日常生活。",
+    "en": "Litterbox Comics is an English-language comic strip by Chesca Hause about an anthropomorphic cat family raising two children.",
+    "ja": "チェスカ・ハウスによる英語のウェブ漫画。擬人化された猫の一家を主人公に、二人の子どもを育てる日常を描く。",
+    "ko": "체스카 하우스가 그린 영어 웹 만화로, 의인화된 고양이 가족이 두 아이를 키우는 일상을 다룬다."
   }
 }

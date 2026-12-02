@@ -47,11 +47,11 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "哔咔的中文成人漫画既有单册同人志，也有多集原创连载。读者会给作品送爱心和指名，阅读时可以选原图看细节。",
-        "zh-Hant": "嗶咔的中文成人漫畫既有單冊同人誌，也有多集原創連載。讀者會給作品送愛心和指名，閱讀時可以選原圖看細節。",
-        "en": "Picacomic’s adult Chinese-language library includes single-volume doujinshi and original serials. Readers can show their support with likes and recommendations, and original-quality pages are available for close reading.",
-        "ja": "中国語の成人向け漫画サイト。単巻の同人誌やオリジナル連載があり、読者はいいねや推薦で応援できます。細部を見たいときは原画質で読めます。",
-        "ko": "중국어 성인 만화로 한 권짜리 동인지와 오리지널 연재를 모두 볼 수 있습니다. 독자들은 좋아요와 추천을 남기며, 원본 화질로 그림의 세부를 살펴볼 수 있습니다."
+        "zh-Hans": "哔咔漫画是中文成人漫画社区，书目涵盖单册同人志、原创连载与海外漫画的中文译本。",
+        "zh-Hant": "嗶咔漫畫是中文成人漫畫社群，書目涵蓋單冊同人誌、原創連載與海外漫畫的中文譯本。",
+        "en": "PicaComic is a Chinese-language adult comics community whose catalog includes single-volume dōjinshi, original serials, and Chinese translations of overseas comics.",
+        "ja": "嗶咔漫画は中国語の成人向け漫画コミュニティで、単冊の同人誌、オリジナル連載、海外漫画の中国語訳を収録する。",
+        "ko": "피카코믹은 중국어 성인 만화 커뮤니티로, 단권 동인지와 창작 연재물, 해외 만화의 중국어 번역본을 수록한다."
       }
     }
   },
@@ -61,24 +61,24 @@
       "manga"
     ]
   },
-  "version": "0.1.9",
+  "version": "0.1.10",
   "localizedDescriptions": {
-    "zh-Hans": "哔咔的中文成人漫画既有单册同人志，也有多集原创连载。读者会给作品送爱心和指名，阅读时可以选原图看细节。",
-    "zh-Hant": "嗶咔的中文成人漫畫既有單冊同人誌，也有多集原創連載。讀者會給作品送愛心和指名，閱讀時可以選原圖看細節。",
-    "en": "Picacomic’s adult Chinese-language library includes single-volume doujinshi and original serials. Readers can show their support with likes and recommendations, and original-quality pages are available for close reading.",
-    "ja": "中国語の成人向け漫画サイト。単巻の同人誌やオリジナル連載があり、読者はいいねや推薦で応援できます。細部を見たいときは原画質で読めます。",
-    "ko": "중국어 성인 만화로 한 권짜리 동인지와 오리지널 연재를 모두 볼 수 있습니다. 독자들은 좋아요와 추천을 남기며, 원본 화질로 그림의 세부를 살펴볼 수 있습니다."
+    "zh-Hans": "哔咔漫画是中文成人漫画社区，书目涵盖单册同人志、原创连载与海外漫画的中文译本。",
+    "zh-Hant": "嗶咔漫畫是中文成人漫畫社群，書目涵蓋單冊同人誌、原創連載與海外漫畫的中文譯本。",
+    "en": "PicaComic is a Chinese-language adult comics community whose catalog includes single-volume dōjinshi, original serials, and Chinese translations of overseas comics.",
+    "ja": "嗶咔漫画は中国語の成人向け漫画コミュニティで、単冊の同人誌、オリジナル連載、海外漫画の中国語訳を収録する。",
+    "ko": "피카코믹은 중국어 성인 만화 커뮤니티로, 단권 동인지와 창작 연재물, 해외 만화의 중국어 번역본을 수록한다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hant",
     "texts": {
       "description": {
-        "zh-Hans": "哔咔的中文成人漫画既有单册同人志，也有多集原创连载。读者会给作品送爱心和指名，阅读时可以选原图看细节。",
-        "zh-Hant": "嗶咔的中文成人漫畫既有單冊同人誌，也有多集原創連載。讀者會給作品送愛心和指名，閱讀時可以選原圖看細節。",
-        "en": "Picacomic’s adult Chinese-language library includes single-volume doujinshi and original serials. Readers can show their support with likes and recommendations, and original-quality pages are available for close reading.",
-        "ja": "中国語の成人向け漫画サイト。単巻の同人誌やオリジナル連載があり、読者はいいねや推薦で応援できます。細部を見たいときは原画質で読めます。",
-        "ko": "중국어 성인 만화로 한 권짜리 동인지와 오리지널 연재를 모두 볼 수 있습니다. 독자들은 좋아요와 추천을 남기며, 원본 화질로 그림의 세부를 살펴볼 수 있습니다."
+        "zh-Hans": "哔咔漫画是中文成人漫画社区，书目涵盖单册同人志、原创连载与海外漫画的中文译本。",
+        "zh-Hant": "嗶咔漫畫是中文成人漫畫社群，書目涵蓋單冊同人誌、原創連載與海外漫畫的中文譯本。",
+        "en": "PicaComic is a Chinese-language adult comics community whose catalog includes single-volume dōjinshi, original serials, and Chinese translations of overseas comics.",
+        "ja": "嗶咔漫画は中国語の成人向け漫画コミュニティで、単冊の同人誌、オリジナル連載、海外漫画の中国語訳を収録する。",
+        "ko": "피카코믹은 중국어 성인 만화 커뮤니티로, 단권 동인지와 창작 연재물, 해외 만화의 중국어 번역본을 수록한다."
       }
     }
   }

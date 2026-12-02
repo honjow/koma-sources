@@ -4,7 +4,7 @@
   "homepage": "https://www.ichigokitty.com/gallery.html",
   "language": "en",
   "author": "Koma source contributors",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "nsfw": false,
   "contentRating": "suggestive",
   "minAppVersion": "1.5.5",
@@ -165,11 +165,11 @@
         "ko": "공개 접근이 허용되지 않은 콘텐츠입니다."
       },
       "source.description": {
-        "zh-Hans": "同一位角色扮演者在镜头前变换造型，从福音战士的鲜明配色到偶像大师的舞台服，能看出演绎不同角色的巧思。",
-        "zh-Hant": "同一位角色扮演者在鏡頭前變換造型，從福音戰士的鮮明配色到偶像大師的舞臺服，能看出演繹不同角色的巧思。",
-        "en": "Ichigokitty transforms in front of the camera, from Evangelion’s bold colors to the stage costumes of The Idolmaster, with a different approach to each character.",
-        "ja": "いちごキティがカメラの前でさまざまなキャラクターに変身。エヴァンゲリオンの鮮やかな配色やアイドルマスターのステージ衣装に、役ごとの工夫が見えます。",
-        "ko": "이치고키티가 카메라 앞에서 에반게리온의 선명한 색감부터 아이돌마스터의 무대 의상까지 소화하며, 캐릭터마다 다른 해석을 보여 줍니다."
+        "zh-Hans": "Ichigokitty 是角色扮演创作者的个人作品网站，收录以日本动画和游戏角色为题材的扮装摄影。",
+        "zh-Hant": "Ichigokitty 是角色扮演創作者的個人作品網站，收錄以日本動畫和遊戲角色為題材的扮裝攝影。",
+        "en": "Ichigokitty is a cosplayer’s personal portfolio featuring photographs of costumes based on Japanese anime and video game characters.",
+        "ja": "Ichigokittyはコスプレイヤーの個人作品サイトで、日本のアニメやゲームのキャラクターを題材にしたコスプレ写真を掲載する。",
+        "ko": "Ichigokitty는 코스프레 창작자의 개인 작품 사이트로, 일본 애니메이션과 게임 캐릭터를 소재로 한 코스프레 사진을 수록한다."
       },
       "source.name": {
         "zh-Hans": "Ichigokitty Cosplay",
@@ -223,22 +223,22 @@
     "ko": "Ichigokitty Cosplay"
   },
   "localizedDescriptions": {
-    "zh-Hans": "同一位角色扮演者在镜头前变换造型，从福音战士的鲜明配色到偶像大师的舞台服，能看出演绎不同角色的巧思。",
-    "zh-Hant": "同一位角色扮演者在鏡頭前變換造型，從福音戰士的鮮明配色到偶像大師的舞臺服，能看出演繹不同角色的巧思。",
-    "en": "Ichigokitty transforms in front of the camera, from Evangelion’s bold colors to the stage costumes of The Idolmaster, with a different approach to each character.",
-    "ja": "いちごキティがカメラの前でさまざまなキャラクターに変身。エヴァンゲリオンの鮮やかな配色やアイドルマスターのステージ衣装に、役ごとの工夫が見えます。",
-    "ko": "이치고키티가 카메라 앞에서 에반게리온의 선명한 색감부터 아이돌마스터의 무대 의상까지 소화하며, 캐릭터마다 다른 해석을 보여 줍니다."
+    "zh-Hans": "Ichigokitty 是角色扮演创作者的个人作品网站，收录以日本动画和游戏角色为题材的扮装摄影。",
+    "zh-Hant": "Ichigokitty 是角色扮演創作者的個人作品網站，收錄以日本動畫和遊戲角色為題材的扮裝攝影。",
+    "en": "Ichigokitty is a cosplayer’s personal portfolio featuring photographs of costumes based on Japanese anime and video game characters.",
+    "ja": "Ichigokittyはコスプレイヤーの個人作品サイトで、日本のアニメやゲームのキャラクターを題材にしたコスプレ写真を掲載する。",
+    "ko": "Ichigokitty는 코스프레 창작자의 개인 작품 사이트로, 일본 애니메이션과 게임 캐릭터를 소재로 한 코스프레 사진을 수록한다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "en",
     "texts": {
       "description": {
-        "zh-Hans": "同一位角色扮演者在镜头前变换造型，从福音战士的鲜明配色到偶像大师的舞台服，能看出演绎不同角色的巧思。",
-        "zh-Hant": "同一位角色扮演者在鏡頭前變換造型，從福音戰士的鮮明配色到偶像大師的舞臺服，能看出演繹不同角色的巧思。",
-        "en": "Ichigokitty transforms in front of the camera, from Evangelion’s bold colors to the stage costumes of The Idolmaster, with a different approach to each character.",
-        "ja": "いちごキティがカメラの前でさまざまなキャラクターに変身。エヴァンゲリオンの鮮やかな配色やアイドルマスターのステージ衣装に、役ごとの工夫が見えます。",
-        "ko": "이치고키티가 카메라 앞에서 에반게리온의 선명한 색감부터 아이돌마스터의 무대 의상까지 소화하며, 캐릭터마다 다른 해석을 보여 줍니다."
+        "zh-Hans": "Ichigokitty 是角色扮演创作者的个人作品网站，收录以日本动画和游戏角色为题材的扮装摄影。",
+        "zh-Hant": "Ichigokitty 是角色扮演創作者的個人作品網站，收錄以日本動畫和遊戲角色為題材的扮裝攝影。",
+        "en": "Ichigokitty is a cosplayer’s personal portfolio featuring photographs of costumes based on Japanese anime and video game characters.",
+        "ja": "Ichigokittyはコスプレイヤーの個人作品サイトで、日本のアニメやゲームのキャラクターを題材にしたコスプレ写真を掲載する。",
+        "ko": "Ichigokitty는 코스프레 창작자의 개인 작품 사이트로, 일본 애니메이션과 게임 캐릭터를 소재로 한 코스프레 사진을 수록한다."
       }
     }
   }

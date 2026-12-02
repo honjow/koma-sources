@@ -1,5 +1,5 @@
 {
-  "version": "0.1.6",
+  "version": "0.1.7",
   "homepage": "https://m.hipmh.com",
   "localizedNames": {"zh-Hans":"嬉皮漫画","zh-Hant":"嬉皮漫畫","en":"Xipi Manhua"},
   "requestLimits": [{"group":"xipi-api","hosts":["hipapi1.s3file.top"],"permits":4,"periodMs":1000}],
@@ -8,12 +8,32 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "嬉皮漫画把国产玄幻和韩式武林条漫放在同一个书库。想追重生逆袭、门派恩怨和闯关升级的长篇，两边都有得选。",
-        "zh-Hant": "嬉皮漫畫把中國玄幻與韓式武林條漫放在同一個書庫。想追重生逆襲、門派恩怨與闖關升級的長篇，兩邊都有得選。",
-        "en": "Xipi brings Chinese fantasy and Korean murim webtoons together. Pick up a long-running tale of second chances, rival martial sects or heroes fighting their way up the ranks.",
-        "ja": "中国の玄幻漫画と韓国の武林ウェブトゥーンが並ぶ嬉皮漫画。転生からの逆転劇、武術の流派同士の因縁、強くなっていく主人公を描く長編がそろいます。",
-        "ko": "중국 현환 만화와 한국 무림 웹툰을 한곳에 모았습니다. 회귀 후의 역전극, 문파의 은원, 주인공이 강해지는 장편을 두루 만날 수 있습니다."
+        "zh-Hans": "嬉皮漫画是中文网络漫画网站，主要收录中国原创玄幻连载和韩国武侠条漫的中文译作。",
+        "zh-Hant": "嬉皮漫畫是中文網路漫畫網站，主要收錄中國原創玄幻連載和韓國武俠條漫的中文譯作。",
+        "en": "Xipi Manhua is a Chinese-language comics site focused on Chinese fantasy serials and translations of Korean martial arts webtoons.",
+        "ja": "嬉皮漫畫は中国語のウェブ漫画サイト。中国のオリジナル玄幻漫画と韓国の武侠ウェブ漫画の中国語訳を主に掲載する。",
+        "ko": "시피만화는 중국어 웹 만화 사이트로, 중국 창작 판타지 연재작과 한국 무협 웹툰의 중국어 번역본을 주로 싣는다."
       }
     }
+  },
+  "presentation": {
+    "version": 1,
+    "defaultLocale": "zh-Hant",
+    "texts": {
+      "description": {
+        "zh-Hans": "嬉皮漫画是中文网络漫画网站，主要收录中国原创玄幻连载和韩国武侠条漫的中文译作。",
+        "zh-Hant": "嬉皮漫畫是中文網路漫畫網站，主要收錄中國原創玄幻連載和韓國武俠條漫的中文譯作。",
+        "en": "Xipi Manhua is a Chinese-language comics site focused on Chinese fantasy serials and translations of Korean martial arts webtoons.",
+        "ja": "嬉皮漫畫は中国語のウェブ漫画サイト。中国のオリジナル玄幻漫画と韓国の武侠ウェブ漫画の中国語訳を主に掲載する。",
+        "ko": "시피만화는 중국어 웹 만화 사이트로, 중국 창작 판타지 연재작과 한국 무협 웹툰의 중국어 번역본을 주로 싣는다."
+      }
+    }
+  },
+  "localizedDescriptions": {
+    "zh-Hans": "嬉皮漫画是中文网络漫画网站，主要收录中国原创玄幻连载和韩国武侠条漫的中文译作。",
+    "zh-Hant": "嬉皮漫畫是中文網路漫畫網站，主要收錄中國原創玄幻連載和韓國武俠條漫的中文譯作。",
+    "en": "Xipi Manhua is a Chinese-language comics site focused on Chinese fantasy serials and translations of Korean martial arts webtoons.",
+    "ja": "嬉皮漫畫は中国語のウェブ漫画サイト。中国のオリジナル玄幻漫画と韓国の武侠ウェブ漫画の中国語訳を主に掲載する。",
+    "ko": "시피만화는 중국어 웹 만화 사이트로, 중국 창작 판타지 연재작과 한국 무협 웹툰의 중국어 번역본을 주로 싣는다."
   }
 }

@@ -44,7 +44,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh-Hans",
     author: "Koma",
-    description: "香香腐宅专做中文 BL 漫画，韩式彩色条漫占有一席之地。既能读清水校园恋爱，也有面向成年读者的恋爱长篇，想看哪种感情戏都找得到。",
+    description: "香香腐宅是中文耽美漫画网站，以韩国彩色条漫译本为主要内容，部分作品面向成人。",
     content_rating: "nsfw",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

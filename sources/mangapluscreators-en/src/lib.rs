@@ -13,7 +13,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "en",
     author: "Koma",
-    description: "Read English one-shots and original series submitted by independent creators to Shueisha’s platform. Monthly Awards winners can go on to appear on MANGA Plus.",
+    description: "The English-language section of MANGA Plus Creators publishes original series and one-shots submitted by independent creators. Shueisha editors select the monthly award winners.",
     content_rating: "safe",
 };
 koma_source_sdk::koma_source_buffers! {payload:1048000,http_out:MAX,body:MAX,http_req:32768,scratch:8192,}

@@ -4,15 +4,15 @@
     "defaultLocale": "zh-Hans",
     "texts": {
       "description": {
-        "zh-Hans": "从街头穿搭抓拍到古风男士写真，再到日系杂志人像、韩系写真和 Cosplay 套图，俊美图让你在影棚造型之外也能看到街头的光线和衣着细节。含成人内容。",
-        "zh-Hant": "從街頭穿搭抓拍到古風男士寫真，再到日系雜誌人像、韓系寫真與 Cosplay 套圖，俊美圖讓你在棚拍造型之外也能看到街頭的光線和衣著細節。含成人內容。",
-        "en": "Junmeitu pairs street-style candids and historical-costume portraits of men with Japanese magazine shoots, Korean photo sets and cosplay sets. Switch from studio styling to outfits and light as they look on the street. Includes adult content.",
-        "ja": "街角のファッションスナップ、時代衣装を着た男性の写真、日本の雑誌ポートレート、韓国の写真集やコスプレ写真が楽しめます。作り込んだスタジオ撮影に加え、街の光で見える着こなしも見どころです。成人向けを含みます。",
-        "ko": "길거리 패션 스냅과 전통 의상을 입은 남성의 화보부터 일본 잡지 인물 사진, 한국 화보, 코스프레 화보까지 볼 수 있습니다. 스튜디오 연출과는 또 다른 자연광과 거리의 옷차림도 눈여겨보세요. 성인 콘텐츠가 포함되어 있습니다."
+        "zh-Hans": "俊美图是中文摄影图集网站，收录街拍、古风人像、日韩杂志写真和角色扮装摄影，含成人内容。",
+        "zh-Hant": "俊美圖是中文攝影圖集網站，收錄街拍、古風人像、日韓雜誌寫真和角色扮裝攝影，含成人內容。",
+        "en": "Junmeitu is a Chinese-language photography site featuring street fashion, period-costume portraits, Japanese and Korean magazine photography, and cosplay. Its collection includes adult material.",
+        "ja": "俊美図は中国語の写真サイトで、ストリートスナップ、中国風の時代衣装を用いたポートレート、日韓の雑誌写真、コスプレ写真を掲載し、成人向け作品も扱う。",
+        "ko": "준메이투는 중국어 사진 갤러리 사이트로, 거리 패션 사진, 중국풍 시대 의상 인물 사진, 일본과 한국 잡지 화보, 코스프레 사진을 수록하며 성인 대상 콘텐츠도 다룬다."
       }
     }
   },
-  "version": "0.1.3",
+  "version": "0.1.4",
   "icon": "icon.png",
   "homepage": "https://www.junmeitu.com/",
   "minAppVersion": "1.5.5",
@@ -25,11 +25,11 @@
     "ko": "준메이투"
   },
   "localizedDescriptions": {
-    "zh-Hans": "从街头穿搭抓拍到古风男士写真，再到日系杂志人像、韩系写真和 Cosplay 套图，俊美图让你在影棚造型之外也能看到街头的光线和衣着细节。含成人内容。",
-    "zh-Hant": "從街頭穿搭抓拍到古風男士寫真，再到日系雜誌人像、韓系寫真與 Cosplay 套圖，俊美圖讓你在棚拍造型之外也能看到街頭的光線和衣著細節。含成人內容。",
-    "en": "Junmeitu pairs street-style candids and historical-costume portraits of men with Japanese magazine shoots, Korean photo sets and cosplay sets. Switch from studio styling to outfits and light as they look on the street. Includes adult content.",
-    "ja": "街角のファッションスナップ、時代衣装を着た男性の写真、日本の雑誌ポートレート、韓国の写真集やコスプレ写真が楽しめます。作り込んだスタジオ撮影に加え、街の光で見える着こなしも見どころです。成人向けを含みます。",
-    "ko": "길거리 패션 스냅과 전통 의상을 입은 남성의 화보부터 일본 잡지 인물 사진, 한국 화보, 코스프레 화보까지 볼 수 있습니다. 스튜디오 연출과는 또 다른 자연광과 거리의 옷차림도 눈여겨보세요. 성인 콘텐츠가 포함되어 있습니다."
+    "zh-Hans": "俊美图是中文摄影图集网站，收录街拍、古风人像、日韩杂志写真和角色扮装摄影，含成人内容。",
+    "zh-Hant": "俊美圖是中文攝影圖集網站，收錄街拍、古風人像、日韓雜誌寫真和角色扮裝攝影，含成人內容。",
+    "en": "Junmeitu is a Chinese-language photography site featuring street fashion, period-costume portraits, Japanese and Korean magazine photography, and cosplay. Its collection includes adult material.",
+    "ja": "俊美図は中国語の写真サイトで、ストリートスナップ、中国風の時代衣装を用いたポートレート、日韓の雑誌写真、コスプレ写真を掲載し、成人向け作品も扱う。",
+    "ko": "준메이투는 중국어 사진 갤러리 사이트로, 거리 패션 사진, 중국풍 시대 의상 인물 사진, 일본과 한국 잡지 화보, 코스프레 사진을 수록하며 성인 대상 콘텐츠도 다룬다."
   },
   "localization": {
     "version": 1,
@@ -148,11 +148,11 @@
         "ko": "준메이투"
       },
       "source.description": {
-        "zh-Hans": "从街头穿搭抓拍到古风男士写真，再到日系杂志人像、韩系写真和 Cosplay 套图，俊美图让你在影棚造型之外也能看到街头的光线和衣着细节。含成人内容。",
-        "zh-Hant": "從街頭穿搭抓拍到古風男士寫真，再到日系雜誌人像、韓系寫真與 Cosplay 套圖，俊美圖讓你在棚拍造型之外也能看到街頭的光線和衣著細節。含成人內容。",
-        "en": "Junmeitu pairs street-style candids and historical-costume portraits of men with Japanese magazine shoots, Korean photo sets and cosplay sets. Switch from studio styling to outfits and light as they look on the street. Includes adult content.",
-        "ja": "街角のファッションスナップ、時代衣装を着た男性の写真、日本の雑誌ポートレート、韓国の写真集やコスプレ写真が楽しめます。作り込んだスタジオ撮影に加え、街の光で見える着こなしも見どころです。成人向けを含みます。",
-        "ko": "길거리 패션 스냅과 전통 의상을 입은 남성의 화보부터 일본 잡지 인물 사진, 한국 화보, 코스프레 화보까지 볼 수 있습니다. 스튜디오 연출과는 또 다른 자연광과 거리의 옷차림도 눈여겨보세요. 성인 콘텐츠가 포함되어 있습니다."
+        "zh-Hans": "俊美图是中文摄影图集网站，收录街拍、古风人像、日韩杂志写真和角色扮装摄影，含成人内容。",
+        "zh-Hant": "俊美圖是中文攝影圖集網站，收錄街拍、古風人像、日韓雜誌寫真和角色扮裝攝影，含成人內容。",
+        "en": "Junmeitu is a Chinese-language photography site featuring street fashion, period-costume portraits, Japanese and Korean magazine photography, and cosplay. Its collection includes adult material.",
+        "ja": "俊美図は中国語の写真サイトで、ストリートスナップ、中国風の時代衣装を用いたポートレート、日韓の雑誌写真、コスプレ写真を掲載し、成人向け作品も扱う。",
+        "ko": "준메이투는 중국어 사진 갤러리 사이트로, 거리 패션 사진, 중국풍 시대 의상 인물 사진, 일본과 한국 잡지 화보, 코스프레 사진을 수록하며 성인 대상 콘텐츠도 다룬다."
       },
       "option.category.beauty": {
         "zh-Hans": "女性写真",

@@ -1,5 +1,5 @@
 {
-  "version": "0.1.1",
+  "version": "0.1.2",
   "identity": {
     "mihon": {
       "sourceIds": [
@@ -31,22 +31,22 @@
   },
   "homepage": "https://namicomi.com/pt-br",
   "localizedDescriptions": {
-    "zh-Hans": "巴西葡语区的独立创作社群活跃，校园生活遇上魔法的奇幻连载值得追，也能沿着作者的作品页发现新故事。",
-    "zh-Hant": "巴西葡語區的獨立創作社群活躍，校園生活遇上魔法的奇幻連載值得追，也能沿著作者的作品頁發現新故事。",
-    "en": "NamiComi’s Brazilian Portuguese catalog has an active indie creator community. Follow fantasy serials where magic meets school life, then browse creator pages to find new stories.",
-    "ja": "NamiComiのブラジルポルトガル語圏では、インディー作家の活動が盛んです。学校生活に魔法が入り込むファンタジー連載を追ったり、作家のページから新しい作品を見つけたりできます。",
-    "ko": "NamiComi 브라질 포르투갈어권에서는 독립 창작자들이 활발하게 활동합니다. 학교생활에 마법이 섞인 판타지 연재를 따라가거나 작가 페이지에서 새로운 이야기를 찾아보세요."
+    "zh-Hans": "独立漫画自出版平台 NamiComi 的巴西葡萄牙语书目，收录创作者发布的作品，部分作品另有其他语种版本。",
+    "zh-Hant": "獨立漫畫自出版平台 NamiComi 的巴西葡萄牙語書目，收錄創作者發表的作品，部分作品另有其他語言版本。",
+    "en": "The Brazilian Portuguese catalog of NamiComi, a platform for self-published comics. It lists works published by their creators, some of which also have editions in other languages.",
+    "ja": "漫画の自主出版プラットフォームNamiComiのブラジルポルトガル語作品一覧。作者が公開した漫画を収録し、一部の作品には他言語版もある。",
+    "ko": "만화 자가 출판 플랫폼 NamiComi의 브라질 포르투갈어 작품 목록이다. 창작자가 직접 공개한 만화를 수록하며, 일부 작품은 다른 언어로도 발행된다."
   },
   "localization": {
     "version": 1,
     "defaultLocale": "en",
     "messages": {
       "source.description": {
-        "zh-Hans": "巴西葡语区的独立创作社群活跃，校园生活遇上魔法的奇幻连载值得追，也能沿着作者的作品页发现新故事。",
-        "zh-Hant": "巴西葡語區的獨立創作社群活躍，校園生活遇上魔法的奇幻連載值得追，也能沿著作者的作品頁發現新故事。",
-        "en": "NamiComi’s Brazilian Portuguese catalog has an active indie creator community. Follow fantasy serials where magic meets school life, then browse creator pages to find new stories.",
-        "ja": "NamiComiのブラジルポルトガル語圏では、インディー作家の活動が盛んです。学校生活に魔法が入り込むファンタジー連載を追ったり、作家のページから新しい作品を見つけたりできます。",
-        "ko": "NamiComi 브라질 포르투갈어권에서는 독립 창작자들이 활발하게 활동합니다. 학교생활에 마법이 섞인 판타지 연재를 따라가거나 작가 페이지에서 새로운 이야기를 찾아보세요."
+        "zh-Hans": "独立漫画自出版平台 NamiComi 的巴西葡萄牙语书目，收录创作者发布的作品，部分作品另有其他语种版本。",
+        "zh-Hant": "獨立漫畫自出版平台 NamiComi 的巴西葡萄牙語書目，收錄創作者發表的作品，部分作品另有其他語言版本。",
+        "en": "The Brazilian Portuguese catalog of NamiComi, a platform for self-published comics. It lists works published by their creators, some of which also have editions in other languages.",
+        "ja": "漫画の自主出版プラットフォームNamiComiのブラジルポルトガル語作品一覧。作者が公開した漫画を収録し、一部の作品には他言語版もある。",
+        "ko": "만화 자가 출판 플랫폼 NamiComi의 브라질 포르투갈어 작품 목록이다. 창작자가 직접 공개한 만화를 수록하며, 일부 작품은 다른 언어로도 발행된다."
       },
       "listing.popular": {
         "zh-Hans": "热门漫画",
@@ -505,11 +505,11 @@
         "ko": "NamiComi"
       },
       "description": {
-        "zh-Hans": "巴西葡语区的独立创作社群活跃，校园生活遇上魔法的奇幻连载值得追，也能沿着作者的作品页发现新故事。",
-        "zh-Hant": "巴西葡語區的獨立創作社群活躍，校園生活遇上魔法的奇幻連載值得追，也能沿著作者的作品頁發現新故事。",
-        "en": "NamiComi’s Brazilian Portuguese catalog has an active indie creator community. Follow fantasy serials where magic meets school life, then browse creator pages to find new stories.",
-        "ja": "NamiComiのブラジルポルトガル語圏では、インディー作家の活動が盛んです。学校生活に魔法が入り込むファンタジー連載を追ったり、作家のページから新しい作品を見つけたりできます。",
-        "ko": "NamiComi 브라질 포르투갈어권에서는 독립 창작자들이 활발하게 활동합니다. 학교생활에 마법이 섞인 판타지 연재를 따라가거나 작가 페이지에서 새로운 이야기를 찾아보세요."
+        "zh-Hans": "独立漫画自出版平台 NamiComi 的巴西葡萄牙语书目，收录创作者发布的作品，部分作品另有其他语种版本。",
+        "zh-Hant": "獨立漫畫自出版平台 NamiComi 的巴西葡萄牙語書目，收錄創作者發表的作品，部分作品另有其他語言版本。",
+        "en": "The Brazilian Portuguese catalog of NamiComi, a platform for self-published comics. It lists works published by their creators, some of which also have editions in other languages.",
+        "ja": "漫画の自主出版プラットフォームNamiComiのブラジルポルトガル語作品一覧。作者が公開した漫画を収録し、一部の作品には他言語版もある。",
+        "ko": "만화 자가 출판 플랫폼 NamiComi의 브라질 포르투갈어 작품 목록이다. 창작자가 직접 공개한 만화를 수록하며, 일부 작품은 다른 언어로도 발행된다."
       },
       "author": {
         "zh-Hans": "Koma 书源贡献者",

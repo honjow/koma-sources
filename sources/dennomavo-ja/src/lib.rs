@@ -7,7 +7,7 @@ const BASE: &str = "https://mavo.takekuma.jp";
 const CLIENT: &str = "Koma-Source-dennomavo-ja/0.1.0";
 const HAS_FILTERS: bool = false;
 const DESCRIPTION: &str =
-    "Alternative online manga magazine founded and edited by Kentaro Takekuma, featuring free experimental, offbeat and creator-driven serials and shorts outside mainstream commercial molds.";
+    "Denno Mavo is an independent Japanese web manga magazine founded and edited by Kentaro Takekuma. It publishes experimental comics, original serials and one-shots by emerging creators.";
 const RATING: &str = "suggestive";
 const METADATA: &[u8] = include_bytes!("../metadata.json");
 const SOURCE_INFO: SourceInfo = SourceInfo {

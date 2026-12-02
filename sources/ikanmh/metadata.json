@@ -1,5 +1,5 @@
 {
-  "version": "0.1.5",
+  "version": "0.1.6",
   "homepage": "https://ikanmh.xyz",
   "localizedNames": { "zh-Hans": "漫小肆韩漫", "zh-Hant": "漫小肆韓漫", "en": "Ikanmh" },
   "chapterOrder": "newest_first",
@@ -26,11 +26,31 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "漫小肆以中文译本的成人向韩漫为主。喜欢彩色长条里暧昧拉扯和情感纠葛的读者，可以在这里找到不少长篇连载。",
-        "zh-Hant": "漫小肆以中文譯本的成人向韓漫為主。喜歡彩色條漫裡曖昧拉扯與情感糾葛的讀者，可以在這裡找到不少長篇連載。",
-        "en": "Manxiaosi focuses on adult Korean webtoons in Chinese, with full-color, long-running romances built around messy relationships and slow-burning tension.",
-        "ja": "中国語に翻訳された成人向け韓国ウェブトゥーンが中心。じれったい恋の駆け引きや複雑な関係を描く、フルカラーの長期連載がそろいます。",
-        "ko": "성인 대상 한국 웹툰의 중국어 번역판이 중심입니다. 아슬아슬한 관계와 복잡한 감정을 풀컬러 세로 스크롤로 풀어낸 장편을 만날 수 있습니다."
+        "zh-Hans": "漫小肆是中文成人漫画网站，主要收录韩国全彩条漫的中文译本，以都市恋爱题材的长篇连载为主。",
+        "zh-Hant": "漫小肆是中文成人漫畫網站，主要收錄韓國全彩條漫的中文譯本，以都會戀愛題材的長篇連載為主。",
+        "en": "Manxiaosi is a Chinese-language adult comics site focused on translations of full-color Korean webtoons, chiefly long-running contemporary romances.",
+        "ja": "漫小肆は韓国のフルカラーウェブトゥーンの中国語訳を中心に掲載する成人向け漫画サイトで、現代を舞台とした恋愛の長期連載が多い。",
+        "ko": "만샤오쓰는 한국 풀컬러 웹툰의 중국어 번역판을 수록하는 성인 만화 사이트로, 현대 로맨스 장편 연재작이 주를 이룬다."
+      }
+    }
+  },
+  "localizedDescriptions": {
+    "zh-Hans": "漫小肆是中文成人漫画网站，主要收录韩国全彩条漫的中文译本，以都市恋爱题材的长篇连载为主。",
+    "zh-Hant": "漫小肆是中文成人漫畫網站，主要收錄韓國全彩條漫的中文譯本，以都會戀愛題材的長篇連載為主。",
+    "en": "Manxiaosi is a Chinese-language adult comics site focused on translations of full-color Korean webtoons, chiefly long-running contemporary romances.",
+    "ja": "漫小肆は韓国のフルカラーウェブトゥーンの中国語訳を中心に掲載する成人向け漫画サイトで、現代を舞台とした恋愛の長期連載が多い。",
+    "ko": "만샤오쓰는 한국 풀컬러 웹툰의 중국어 번역판을 수록하는 성인 만화 사이트로, 현대 로맨스 장편 연재작이 주를 이룬다."
+  },
+  "presentation": {
+    "version": 1,
+    "defaultLocale": "zh-Hant",
+    "texts": {
+      "description": {
+        "zh-Hans": "漫小肆是中文成人漫画网站，主要收录韩国全彩条漫的中文译本，以都市恋爱题材的长篇连载为主。",
+        "zh-Hant": "漫小肆是中文成人漫畫網站，主要收錄韓國全彩條漫的中文譯本，以都會戀愛題材的長篇連載為主。",
+        "en": "Manxiaosi is a Chinese-language adult comics site focused on translations of full-color Korean webtoons, chiefly long-running contemporary romances.",
+        "ja": "漫小肆は韓国のフルカラーウェブトゥーンの中国語訳を中心に掲載する成人向け漫画サイトで、現代を舞台とした恋愛の長期連載が多い。",
+        "ko": "만샤오쓰는 한국 풀컬러 웹툰의 중국어 번역판을 수록하는 성인 만화 사이트로, 현대 로맨스 장편 연재작이 주를 이룬다."
       }
     }
   }

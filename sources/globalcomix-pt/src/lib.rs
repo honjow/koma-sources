@@ -1,7 +1,7 @@
 #![no_std]
 const SOURCE_INFO:SourceInfo=SourceInfo {
  id:"com.globalcomix.pt.koma",name:"GlobalComix",version:env!("CARGO_PKG_VERSION"),api_version:"0.2",
- language:"pt",author:"Koma source contributors",description:"Explore GlobalComix in Portuguese, from indie comics about school-day mishaps and eerie village mysteries to cyberpunk stories about life in a future city.",content_rating:"nsfw",
+ language:"pt",author:"Koma source contributors",description:"The Portuguese-language catalogue of the digital comics platform GlobalComix includes works published by independent creators.",content_rating:"nsfw",
 };
 const METADATA: &[u8] = include_bytes!("../metadata.json");
 const LANG: &[u8] = b"pt";

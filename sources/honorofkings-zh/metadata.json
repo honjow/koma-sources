@@ -4,11 +4,11 @@
     "defaultLocale": "zh-Hans",
     "texts": {
       "description": {
-        "zh-Hans": "在《王者荣耀》世界观体验站读英雄的前史与羁绊。跟李信走上长城，随镜踏进玄雍的军营，也能从英雄短篇接着读到多话连载。",
-        "zh-Hant": "在《王者榮耀》世界觀體驗站讀英雄的過往與羈絆。跟李信走上長城，隨鏡踏進玄雍的軍營，也能從英雄短篇接著讀到多話連載。",
-        "en": "Explore the heroes’ pasts and relationships in the official Honor of Kings lore comics. Follow Li Xin to the Great Wall and Jing to a military camp in Xuanyong, then go from self-contained shorts to multi-chapter series.",
-        "ja": "『王者栄耀』公式の世界観コミックで、英雄たちの過去と絆を描きます。李信と長城へ、鏡と玄雍の軍営へ。読み切りから複数話の連載まで楽しめます。",
-        "ko": "《왕자영요》 공식 세계관 만화에서 영웅들의 과거와 인연을 만나 보세요. 이신과 함께 장성에 오르고, 경을 따라 현옹의 군영에 들어갑니다. 한 편짜리 단편부터 여러 화에 걸친 연재작까지 있습니다."
+        "zh-Hans": "《王者荣耀》世界观体验站是腾讯的官方中文设定网站，刊载以游戏角色及其背景为主题的漫画短篇与连载。",
+        "zh-Hant": "《王者榮耀》世界觀體驗站是騰訊的官方中文設定網站，刊載以遊戲角色及其背景為主題的漫畫短篇與連載。",
+        "en": "Tencent’s official Chinese-language Honor of Kings lore site publishes comic shorts and serials about the game’s characters and their backstories.",
+        "ja": "テンセントの『Honor of Kings』公式世界観サイトは、中国語でゲームの登場人物とその背景を描く漫画の短編や連載を掲載する。",
+        "ko": "텐센트의 《왕자영요》 공식 중국어 세계관 사이트는 게임 캐릭터와 그 배경을 다룬 단편 만화와 연재작을 게재한다."
       }
     }
   },
@@ -17,21 +17,21 @@
     "defaultLocale": "zh-Hans",
     "messages": {
       "source.description": {
-        "zh-Hans": "在《王者荣耀》世界观体验站读英雄的前史与羁绊。跟李信走上长城，随镜踏进玄雍的军营，也能从英雄短篇接着读到多话连载。",
-        "zh-Hant": "在《王者榮耀》世界觀體驗站讀英雄的過往與羈絆。跟李信走上長城，隨鏡踏進玄雍的軍營，也能從英雄短篇接著讀到多話連載。",
-        "en": "Explore the heroes’ pasts and relationships in the official Honor of Kings lore comics. Follow Li Xin to the Great Wall and Jing to a military camp in Xuanyong, then go from self-contained shorts to multi-chapter series.",
-        "ja": "『王者栄耀』公式の世界観コミックで、英雄たちの過去と絆を描きます。李信と長城へ、鏡と玄雍の軍営へ。読み切りから複数話の連載まで楽しめます。",
-        "ko": "《왕자영요》 공식 세계관 만화에서 영웅들의 과거와 인연을 만나 보세요. 이신과 함께 장성에 오르고, 경을 따라 현옹의 군영에 들어갑니다. 한 편짜리 단편부터 여러 화에 걸친 연재작까지 있습니다."
+        "zh-Hans": "《王者荣耀》世界观体验站是腾讯的官方中文设定网站，刊载以游戏角色及其背景为主题的漫画短篇与连载。",
+        "zh-Hant": "《王者榮耀》世界觀體驗站是騰訊的官方中文設定網站，刊載以遊戲角色及其背景為主題的漫畫短篇與連載。",
+        "en": "Tencent’s official Chinese-language Honor of Kings lore site publishes comic shorts and serials about the game’s characters and their backstories.",
+        "ja": "テンセントの『Honor of Kings』公式世界観サイトは、中国語でゲームの登場人物とその背景を描く漫画の短編や連載を掲載する。",
+        "ko": "텐센트의 《왕자영요》 공식 중국어 세계관 사이트는 게임 캐릭터와 그 배경을 다룬 단편 만화와 연재작을 게재한다."
       }
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "在《王者荣耀》世界观体验站读英雄的前史与羁绊。跟李信走上长城，随镜踏进玄雍的军营，也能从英雄短篇接着读到多话连载。",
-    "zh-Hant": "在《王者榮耀》世界觀體驗站讀英雄的過往與羈絆。跟李信走上長城，隨鏡踏進玄雍的軍營，也能從英雄短篇接著讀到多話連載。",
-    "en": "Explore the heroes’ pasts and relationships in the official Honor of Kings lore comics. Follow Li Xin to the Great Wall and Jing to a military camp in Xuanyong, then go from self-contained shorts to multi-chapter series.",
-    "ja": "『王者栄耀』公式の世界観コミックで、英雄たちの過去と絆を描きます。李信と長城へ、鏡と玄雍の軍営へ。読み切りから複数話の連載まで楽しめます。",
-    "ko": "《왕자영요》 공식 세계관 만화에서 영웅들의 과거와 인연을 만나 보세요. 이신과 함께 장성에 오르고, 경을 따라 현옹의 군영에 들어갑니다. 한 편짜리 단편부터 여러 화에 걸친 연재작까지 있습니다."
+    "zh-Hans": "《王者荣耀》世界观体验站是腾讯的官方中文设定网站，刊载以游戏角色及其背景为主题的漫画短篇与连载。",
+    "zh-Hant": "《王者榮耀》世界觀體驗站是騰訊的官方中文設定網站，刊載以遊戲角色及其背景為主題的漫畫短篇與連載。",
+    "en": "Tencent’s official Chinese-language Honor of Kings lore site publishes comic shorts and serials about the game’s characters and their backstories.",
+    "ja": "テンセントの『Honor of Kings』公式世界観サイトは、中国語でゲームの登場人物とその背景を描く漫画の短編や連載を掲載する。",
+    "ko": "텐센트의 《왕자영요》 공식 중국어 세계관 사이트는 게임 캐릭터와 그 배경을 다룬 단편 만화와 연재작을 게재한다."
   },
-  "version": "0.1.3",
+  "version": "0.1.4",
   "homepage": "https://pvp.qq.com/ip/"
 }

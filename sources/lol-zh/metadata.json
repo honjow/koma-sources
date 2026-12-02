@@ -4,11 +4,11 @@
     "defaultLocale": "zh-Hans",
     "texts": {
       "description": {
-        "zh-Hans": "《英雄联盟》宇宙官方中文漫画，读拉克丝与艾希的身世、劫与慎的恩怨，也看 K/DA 幕后与星之守护者的故事。",
-        "zh-Hant": "《英雄聯盟》宇宙官方中文漫畫，讀拉克絲與艾希的身世、劫與慎的恩怨，也看 K/DA 幕後與星光戰士的故事。",
-        "en": "Official League of Legends comics in Chinese. Read Lux and Ashe’s backstories, Zed and Shen’s feud, K/DA backstage and Star Guardian stories.",
-        "ja": "LoL公式中国語コミック。ラックスとアッシュの来歴、ゼドとシェンの因縁、K/DAの舞台裏やスターガーディアンの物語。",
-        "ko": "《리그 오브 레전드》 공식 중국어 만화. 럭스와 애쉬의 과거, 제드와 쉔의 악연, K/DA의 무대 뒤와 별 수호자 이야기."
+        "zh-Hans": "《英雄联盟》宇宙的官方简体中文漫画栏目，收录以符文之地英雄及星之守护者等衍生设定为题材的漫画。",
+        "zh-Hant": "《英雄聯盟》宇宙的官方簡體中文漫畫專欄，收錄以符文大地英雄及星光戰士等衍生設定為題材的漫畫。",
+        "en": "The official Simplified Chinese comics section of League of Legends Universe features stories about the champions of Runeterra and alternate settings such as Star Guardian.",
+        "ja": "『リーグ・オブ・レジェンド』ユニバースの公式簡体字中国語コミック欄。ルーンテラのチャンピオンやスターガーディアンなどの派生世界を扱う。",
+        "ko": "《리그 오브 레전드》 유니버스의 공식 중국어 간체 만화 코너로, 룬테라의 챔피언과 별 수호자 등 파생 세계관을 다룬다."
       }
     }
   },
@@ -17,21 +17,21 @@
     "defaultLocale": "zh-Hans",
     "messages": {
       "source.description": {
-        "zh-Hans": "《英雄联盟》宇宙官方中文漫画，读拉克丝与艾希的身世、劫与慎的恩怨，也看 K/DA 幕后与星之守护者的故事。",
-        "zh-Hant": "《英雄聯盟》宇宙官方中文漫畫，讀拉克絲與艾希的身世、劫與慎的恩怨，也看 K/DA 幕後與星光戰士的故事。",
-        "en": "Official League of Legends comics in Chinese. Read Lux and Ashe’s backstories, Zed and Shen’s feud, K/DA backstage and Star Guardian stories.",
-        "ja": "LoL公式中国語コミック。ラックスとアッシュの来歴、ゼドとシェンの因縁、K/DAの舞台裏やスターガーディアンの物語。",
-        "ko": "《리그 오브 레전드》 공식 중국어 만화. 럭스와 애쉬의 과거, 제드와 쉔의 악연, K/DA의 무대 뒤와 별 수호자 이야기."
+        "zh-Hans": "《英雄联盟》宇宙的官方简体中文漫画栏目，收录以符文之地英雄及星之守护者等衍生设定为题材的漫画。",
+        "zh-Hant": "《英雄聯盟》宇宙的官方簡體中文漫畫專欄，收錄以符文大地英雄及星光戰士等衍生設定為題材的漫畫。",
+        "en": "The official Simplified Chinese comics section of League of Legends Universe features stories about the champions of Runeterra and alternate settings such as Star Guardian.",
+        "ja": "『リーグ・オブ・レジェンド』ユニバースの公式簡体字中国語コミック欄。ルーンテラのチャンピオンやスターガーディアンなどの派生世界を扱う。",
+        "ko": "《리그 오브 레전드》 유니버스의 공식 중국어 간체 만화 코너로, 룬테라의 챔피언과 별 수호자 등 파생 세계관을 다룬다."
       }
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "《英雄联盟》宇宙官方中文漫画，读拉克丝与艾希的身世、劫与慎的恩怨，也看 K/DA 幕后与星之守护者的故事。",
-    "zh-Hant": "《英雄聯盟》宇宙官方中文漫畫，讀拉克絲與艾希的身世、劫與慎的恩怨，也看 K/DA 幕後與星光戰士的故事。",
-    "en": "Official League of Legends comics in Chinese. Read Lux and Ashe’s backstories, Zed and Shen’s feud, K/DA backstage and Star Guardian stories.",
-    "ja": "LoL公式中国語コミック。ラックスとアッシュの来歴、ゼドとシェンの因縁、K/DAの舞台裏やスターガーディアンの物語。",
-    "ko": "《리그 오브 레전드》 공식 중국어 만화. 럭스와 애쉬의 과거, 제드와 쉔의 악연, K/DA의 무대 뒤와 별 수호자 이야기."
+    "zh-Hans": "《英雄联盟》宇宙的官方简体中文漫画栏目，收录以符文之地英雄及星之守护者等衍生设定为题材的漫画。",
+    "zh-Hant": "《英雄聯盟》宇宙的官方簡體中文漫畫專欄，收錄以符文大地英雄及星光戰士等衍生設定為題材的漫畫。",
+    "en": "The official Simplified Chinese comics section of League of Legends Universe features stories about the champions of Runeterra and alternate settings such as Star Guardian.",
+    "ja": "『リーグ・オブ・レジェンド』ユニバースの公式簡体字中国語コミック欄。ルーンテラのチャンピオンやスターガーディアンなどの派生世界を扱う。",
+    "ko": "《리그 오브 레전드》 유니버스의 공식 중국어 간체 만화 코너로, 룬테라의 챔피언과 별 수호자 등 파생 세계관을 다룬다."
   },
-  "version": "0.1.3",
+  "version": "0.1.4",
   "homepage": "https://yz.lol.qq.com/zh_CN/comic/"
 }
