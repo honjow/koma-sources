@@ -2471,6 +2471,16 @@ name = "koma_gigaviewer_tile_processor"
 version = "0.1.0"
 
 [[package]]
+name = "koma_girlgenius_en_source"
+version = "0.1.0"
+dependencies = [
+ "dlmalloc",
+ "koma_source_sdk",
+ "serde_json",
+ "url",
+]
+
+[[package]]
 name = "koma_girlsnews_ja_source"
 version = "0.1.2"
 dependencies = [
@@ -3192,6 +3202,16 @@ dependencies = [
 ]
 
 [[package]]
+name = "koma_maliki_fr_source"
+version = "0.1.0"
+dependencies = [
+ "dlmalloc",
+ "koma_source_sdk",
+ "serde_json",
+ "url",
+]
+
+[[package]]
 name = "koma_manben_source"
 version = "0.1.6"
 dependencies = [
@@ -3759,6 +3779,16 @@ name = "koma_nhentaixxx_zh_source"
 version = "0.1.10"
 dependencies = [
  "koma_source_sdk",
+]
+
+[[package]]
+name = "koma_nichtlustig_de_source"
+version = "0.1.0"
+dependencies = [
+ "dlmalloc",
+ "koma_source_sdk",
+ "serde_json",
+ "url",
 ]
 
 [[package]]

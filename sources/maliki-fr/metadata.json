@@ -1,0 +1,205 @@
+{
+  "id": "com.maliki.fr.koma",
+  "sourceId": "com.maliki.fr.koma",
+  "name": "Maliki",
+  "version": "0.1.0",
+  "language": "fr",
+  "homepage": "https://maliki.com/strips/",
+  "nsfw": false,
+  "contentRating": "safe",
+  "minAppVersion": "1.5.5",
+  "icon": "icon.png",
+  "description": "Maliki is a French-language webcomic by the cartoonist Souillon. It follows the title character, her family, and friends, mixing everyday episodes with fantasy. The comic has also been published in print.",
+  "localization": {
+    "version": 1,
+    "defaultLocale": "en",
+    "messages": {
+      "error.invalid_request": {
+        "zh-Hans": "请求参数无效。",
+        "zh-Hant": "請求參數無效。",
+        "en": "The request is invalid.",
+        "ja": "リクエストが正しくありません。",
+        "ko": "요청이 올바르지 않습니다."
+      },
+      "error.forbidden": {
+        "zh-Hans": "原站拒绝了请求，请检查原网页。",
+        "zh-Hant": "原站拒絕了請求，請檢查原網頁。",
+        "en": "The site refused this request. Check the original page.",
+        "ja": "サイトがリクエストを拒否しました。元のページをご確認ください。",
+        "ko": "사이트에서 요청을 거부했습니다. 원본 페이지를 확인해 주세요."
+      },
+      "error.not_found": {
+        "zh-Hans": "原站未提供此内容。",
+        "zh-Hant": "原站未提供此內容。",
+        "en": "This content was not found on the site.",
+        "ja": "サイトにこのコンテンツがありません。",
+        "ko": "사이트에서 콘텐츠를 찾을 수 없습니다."
+      },
+      "error.rate_limit": {
+        "zh-Hans": "请求过于频繁，请稍后重试。",
+        "zh-Hant": "請求過於頻繁，請稍後重試。",
+        "en": "Too many requests. Try again later.",
+        "ja": "リクエストが多すぎます。しばらくしてからお試しください。",
+        "ko": "요청이 너무 많습니다. 잠시 후 다시 시도해 주세요."
+      },
+      "error.network_error": {
+        "zh-Hans": "原站请求未完成，请稍后重试。",
+        "zh-Hant": "原站請求未完成，請稍後重試。",
+        "en": "The site request failed. Try again later.",
+        "ja": "サイトへの接続に失敗しました。しばらくしてからお試しください。",
+        "ko": "사이트에 연결하지 못했습니다. 잠시 후 다시 시도해 주세요."
+      },
+      "error.parse_error": {
+        "zh-Hans": "原站页面结构发生变化，暂时无法读取。",
+        "zh-Hant": "原站頁面結構發生變化，暫時無法讀取。",
+        "en": "The site layout has changed and cannot be read at present.",
+        "ja": "サイトの構造が変わったため、現在読み込めません。",
+        "ko": "사이트 구조가 변경되어 현재 읽을 수 없습니다."
+      },
+      "error.chapter_unavailable": {
+        "zh-Hans": "原站未提供本话图片。",
+        "zh-Hant": "原站未提供本話圖片。",
+        "en": "No images are available for this chapter.",
+        "ja": "この話の画像がありません。",
+        "ko": "이 회차의 이미지가 없습니다."
+      },
+      "error.chapter_locked": {
+        "zh-Hans": "原站暂未向匿名读者开放本话，请查看原网页。",
+        "zh-Hant": "原站暫未向匿名讀者開放本話，請查看原網頁。",
+        "en": "This chapter is not available to anonymous readers. Check the original page.",
+        "ja": "この話はログインせずに読めません。元のページをご確認ください。",
+        "ko": "이 회차는 비로그인 상태에서 읽을 수 없습니다. 원본 페이지를 확인해 주세요."
+      },
+      "error.auth_required": {
+        "zh-Hans": "请先在原站登录。",
+        "zh-Hant": "請先在原站登入。",
+        "en": "Sign in on the original site first.",
+        "ja": "先に元のサイトでログインしてください。",
+        "ko": "먼저 원본 사이트에 로그인해 주세요."
+      },
+      "error.cancelled": {
+        "zh-Hans": "请求已取消。",
+        "zh-Hant": "請求已取消。",
+        "en": "The request was cancelled.",
+        "ja": "リクエストをキャンセルしました。",
+        "ko": "요청이 취소되었습니다."
+      },
+      "error.result_too_large": {
+        "zh-Hans": "原站返回的内容过大，无法完整载入。",
+        "zh-Hant": "原站傳回的內容過大，無法完整載入。",
+        "en": "The site response is too large to load in full.",
+        "ja": "応答が大きすぎるため、全体を読み込めません。",
+        "ko": "사이트 응답이 너무 커서 전체를 불러올 수 없습니다."
+      },
+      "error.internal_error": {
+        "zh-Hans": "处理失败，请重试。",
+        "zh-Hant": "處理失敗，請重試。",
+        "en": "Processing failed. Please try again.",
+        "ja": "処理に失敗しました。もう一度お試しください。",
+        "ko": "처리하지 못했습니다. 다시 시도해 주세요."
+      },
+      "error.unsupported": {
+        "zh-Hans": "此书源不提供该功能。",
+        "zh-Hant": "此書源不提供該功能。",
+        "en": "This source does not provide this feature.",
+        "ja": "このソースでは利用できない機能です。",
+        "ko": "이 소스에서 제공하지 않는 기능입니다."
+      },
+      "error.unavailable": {
+        "zh-Hans": "暂时无法获取此内容。",
+        "zh-Hant": "暫時無法取得此內容。",
+        "en": "This content is temporarily unavailable.",
+        "ja": "現在このコンテンツを取得できません。",
+        "ko": "현재 이 콘텐츠를 불러올 수 없습니다."
+      },
+      "error.server_error": {
+        "zh-Hans": "暂时无法提供此内容。",
+        "zh-Hant": "暫時無法提供此內容。",
+        "en": "This content is unavailable.",
+        "ja": "このコンテンツは利用できません。",
+        "ko": "이 콘텐츠를 이용할 수 없습니다."
+      },
+      "error.http_error": {
+        "zh-Hans": "暂时无法提供此内容。",
+        "zh-Hant": "暫時無法提供此內容。",
+        "en": "This content is unavailable.",
+        "ja": "このコンテンツは利用できません。",
+        "ko": "이 콘텐츠를 이용할 수 없습니다."
+      },
+      "error.challenge_required": {
+        "zh-Hans": "暂时无法提供此内容。",
+        "zh-Hant": "暫時無法提供此內容。",
+        "en": "This content is unavailable.",
+        "ja": "このコンテンツは利用できません。",
+        "ko": "이 콘텐츠를 이용할 수 없습니다."
+      },
+      "error.client_error": {
+        "zh-Hans": "原站返回了无法读取的响应。",
+        "zh-Hant": "原站傳回了無法讀取的回應。",
+        "en": "The site returned a response that could not be read.",
+        "ja": "サイトから読み取れない応答が返されました。",
+        "ko": "사이트에서 읽을 수 없는 응답을 반환했습니다."
+      },
+      "error.host_feature_required": {
+        "zh-Hans": "宿主缺少此功能所需的运行时能力。",
+        "zh-Hant": "宿主缺少此功能所需的執行階段能力。",
+        "en": "The host does not support the runtime feature required here.",
+        "ja": "この操作に必要なランタイム機能に対応していません。",
+        "ko": "이 작업에 필요한 런타임 기능을 지원하지 않습니다."
+      },
+      "error.permission_denied": {
+        "zh-Hans": "本源仅提供原站公开的非成人漫画。",
+        "zh-Hant": "本源僅提供原站公開的非成人漫畫。",
+        "en": "This source only includes public, non-adult comics.",
+        "ja": "このソースでは一般向けの公開マンガのみを提供します。",
+        "ko": "이 소스는 공개된 비성인 만화만 제공합니다."
+      },
+      "listing.archive": {
+        "zh-Hans": "全部条漫",
+        "zh-Hant": "全部條漫",
+        "en": "All strips",
+        "ja": "全エピソード",
+        "ko": "전체 에피소드"
+      },
+      "source.description": {
+        "zh-Hans": "《Maliki》是法国漫画家 Souillon 创作的法语网络漫画。作品以同名角色及其家人和友人为中心，在日常题材中融入奇幻情节，并有纸本出版。",
+        "zh-Hant": "《Maliki》是法國漫畫家 Souillon 創作的法語網路漫畫。作品以同名角色及其家人與友人為中心，在日常題材中融入奇幻情節，並有紙本出版。",
+        "en": "Maliki is a French-language webcomic by the cartoonist Souillon. It follows the title character, her family, and friends, mixing everyday episodes with fantasy. The comic has also been published in print.",
+        "ja": "『Maliki』は、フランスの漫画家 Souillon によるフランス語のウェブ漫画。同名の主人公と家族や友人の日常に幻想的な出来事が織り込まれており、書籍版も刊行されている。",
+        "ko": "《Maliki》는 프랑스 만화가 Souillon이 창작한 프랑스어 웹 만화다. 제목과 같은 이름의 주인공과 가족, 친구들을 중심으로 일상에 판타지 요소를 더하며, 종이책으로도 출간되었다."
+      },
+      "source.name": {
+        "zh-Hans": "Maliki",
+        "zh-Hant": "Maliki",
+        "en": "Maliki",
+        "ja": "Maliki",
+        "ko": "Maliki"
+      }
+    }
+  },
+  "localizedDescriptions": {
+    "zh-Hans": "《Maliki》是法国漫画家 Souillon 创作的法语网络漫画。作品以同名角色及其家人和友人为中心，在日常题材中融入奇幻情节，并有纸本出版。",
+    "zh-Hant": "《Maliki》是法國漫畫家 Souillon 創作的法語網路漫畫。作品以同名角色及其家人與友人為中心，在日常題材中融入奇幻情節，並有紙本出版。",
+    "en": "Maliki is a French-language webcomic by the cartoonist Souillon. It follows the title character, her family, and friends, mixing everyday episodes with fantasy. The comic has also been published in print.",
+    "ja": "『Maliki』は、フランスの漫画家 Souillon によるフランス語のウェブ漫画。同名の主人公と家族や友人の日常に幻想的な出来事が織り込まれており、書籍版も刊行されている。",
+    "ko": "《Maliki》는 프랑스 만화가 Souillon이 창작한 프랑스어 웹 만화다. 제목과 같은 이름의 주인공과 가족, 친구들을 중심으로 일상에 판타지 요소를 더하며, 종이책으로도 출간되었다."
+  },
+  "useSearchForFilters": false,
+  "assetProvenance": {
+    "icon": {
+      "sourceUrl": "https://maliki.com/wp-content/themes/maliki/img/maliki-logo.svg",
+      "originalFile": "assets/official.svg",
+      "originalDimensions": [
+        247,
+        124
+      ],
+      "originalSha256": "8caa067b5a6a144ad2e3cdc29c29b9bb04cc52411ef4574591537f3c7e25ffd8",
+      "processing": "官方 SVG 等比例以 1024px 宽栅格化，缩至 256×129，垂直居中放入 256×256 透明画布，保留原有白边。",
+      "outputDimensions": [
+        256,
+        256
+      ],
+      "outputSha256": "21ceac5b193ff6fe613253cc7f0b204f43dbbb5759d7a3607b4b8734f85c134a"
+    }
+  }
+}

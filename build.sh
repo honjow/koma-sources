@@ -416,6 +416,9 @@ forgottenorder-en|forgottenorder-en|false|1.5.5
 mangadraft-fr|mangadraft-fr|false|1.5.5
 awkwardzombie-en|awkwardzombie-en|false|1.5.5
 mangaz-ja|mangaz-ja|false|1.5.5
+nichtlustig-de|nichtlustig-de|false|1.5.5
+girlgenius-en|girlgenius-en|false|1.5.5
+maliki-fr|maliki-fr|false|1.5.5
 '
 
 SOURCE_APP_VERSION_RE='^(0|[1-9][0-9]{0,8})\.(0|[1-9][0-9]{0,8})\.(0|[1-9][0-9]{0,8})$'

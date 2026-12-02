@@ -401,4 +401,7 @@ members = [
   "sources/awkwardzombie-en",
   "sources/mangaz-ja",
   "image-processors/mangaz-tiles",
+  "sources/nichtlustig-de",
+  "sources/girlgenius-en",
+  "sources/maliki-fr",
 ]
