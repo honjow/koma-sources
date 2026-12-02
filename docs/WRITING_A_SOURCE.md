@@ -814,6 +814,36 @@ python3 scripts/apply-release-package-pins.py --pins release-package-pins.json -
 
 脚本只读取明确 pin 的官方 GitHub Release，验证旧索引、完整包的身份／版本／manifest／三个根成员及原图标，按原 `release-packages`／`release-icons` 布局恢复完整旧条目。旧 manifest、WASM、包及图标不重写，不与候选字段混合；其余索引记录及候选 catalogue 保持。SHA、身份或未发布资产文件名冲突使发布前步骤失败；脚本不调用 Release 写接口，不覆写已发布资产。普通 `build.sh` 和本地单源构建不调用该联网步骤；没有 pin 时脚本不联网。正式宿主发布后由维护者复核解除条件，同时移除对应 pin 和不可用声明；局部 App 构建或提交成功不自动解除。
 
+### 书源更新日志
+
+发布包含用户可感知变化的新版本时，在该书源的 `sources/<name>/changelog.json`
+追加对应版本的说明，保留已有版本记录。源 ID 使用 `SOURCE_INFO.id`，版本键使用
+对应书源包的三段数字版本号。每条用一句面向用户的纯文本说明，最多 250 个字符。
+描述实际变化。测试结论、设备、CI、内部实现与发布过程写在工作记录中。
+未单独发行的候选改动合入正式版本，已发布且能核对的记录可以补录。
+
+```json
+{
+  "sourceId": "com.example.mysource",
+  "releases": {
+    "0.1.2": ["修复继续阅读时部分页面无法加载。"],
+    "0.1.1": ["增加最近更新栏目。"]
+  }
+}
+```
+
+官方增量发布脚本在稳定包保留步骤之后读取最终 `index.json`，仅收录每个可安装
+版本及之前具名版本的记录。日志写入共享的 UTF-8 JSON 附件。索引条目的可选
+`changelog` 包含同目录的 `path`、内容 `sha256` 和该源最后一条记录的
+`latestVersion`。主脚本先上传并核对日志附件，再上传索引、切换正式发行。相同
+内容复用附件，包和图标使用原校验。日志只更新订阅数据，可以在包版本不变时补充。
+
+订阅提供日志时，App 在书源详情显示一个「更新日志」入口，已安装、可更新和可安装
+的书源都可查看。点入口才读取，已校验的附件按订阅地址和校验值在 App 本次运行中
+复用。日志沿用关于页的版本切换界面，默认打开该条目提供的最新记录，可切换到此前
+版本。单次请求的文件上限为 1 MiB。字段缺省的第三方订阅沿用现有安装与更新流程。
+远程内容以纯文本显示。
+
 ### Third-party source repos
 
 Create your own repo with the same structure. Users add your release index URL in Koma settings.

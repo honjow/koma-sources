@@ -16,6 +16,8 @@ from urllib.error import HTTPError, URLError
 from urllib.parse import quote
 from urllib.request import Request, urlopen
 
+from source_release_changelogs import emit_changelogs, read_source_changelogs
+
 TAGS = ("source-library-a", "source-library-b")
 ARCHIVE_TAG = "source-delivery-archives"
 ARCHIVE_SUFFIX = "-delivery.zip"
@@ -235,6 +237,15 @@ def previous_paths(api, release, assets, directory):
                 raise RuntimeError(f"Current index checksum mismatch: {name}")
             required[name] = asset
             by_source[(entry["id"], field)] = name
+        ref = entry.get("changelog")
+        if isinstance(ref, dict):
+            # A missing older optional document cannot prevent the next installable release.
+            name = ref.get("path")
+            digest = ref.get("sha256")
+            if isinstance(digest, str) and name == f"source-changelogs-{digest}.json":
+                asset = assets.get(name)
+                if asset and asset["state"] == "uploaded" and asset.get("digest") == "sha256:" + digest:
+                    required[name] = asset
     return required, by_source
 
 
@@ -261,12 +272,15 @@ def choose_names(files, available, existing, previous, index):
     return names
 
 
-def write_documents(dist, directory, index, files, names):
+def write_documents(dist, directory, index, files, names, changelogs):
     for entry in index:
         if files[asset_name(entry["pkg"])].digest != "sha256:" + entry["sha256"]:
             raise ValueError(f"Output index checksum differs from package: {entry['id']}")
         asset_name(entry["icon"])
     docs = {}
+    notes_file = emit_changelogs(changelogs, index, directory)
+    if notes_file is not None:
+        docs[notes_file.name] = File.read(notes_file)
     for name, rows in (("index.json", index), ("catalogue.json", records(dist / "catalogue.json"))):
         for record in rows:
             for field in ("pkg", "icon"):
@@ -468,6 +482,7 @@ def publish(api, sha, branch, dist):
     if not current():
         print(f"Skipping superseded revision {sha}.")
         return
+    changelogs = read_source_changelogs(Path(__file__).resolve().parent.parent / "sources")
     active = api.latest()
     tag = TAGS[1] if active and active["tag_name"] == TAGS[0] else TAGS[0]
     files, archives = source_assets(dist)
@@ -502,7 +517,7 @@ def publish(api, sha, branch, dist):
         if active and active["tag_name"] in TAGS and not active_has_bundles:
             index = records(dist / "index.json")
             names = choose_names(files, previous, active_assets, by_source, index)
-            docs = write_documents(dist, docs_dir, index, files, names)
+            docs = write_documents(dist, docs_dir, index, files, names, changelogs)
             if (all(matches(active_assets.get(names[name]), file) for name, file in files.items())
                     and all(matches(active_assets.get(name), file) for name, file in docs.items())):
                 print(f"No changes to the {len(files)} source assets or the public index. Nothing to upload.")
@@ -510,7 +525,7 @@ def publish(api, sha, branch, dist):
 
         index = records(dist / "index.json")
         names = choose_names(files, previous, existing, by_source, index)
-        docs = write_documents(dist, docs_dir, index, files, names)
+        docs = write_documents(dist, docs_dir, index, files, names, changelogs)
         wanted = {names[name]: value for name, value in files.items()}
         next_required = set(wanted) | docs.keys()
         if len(next_required) > ASSET_LIMIT:
@@ -522,8 +537,9 @@ def publish(api, sha, branch, dist):
         prev_to_copy = []
         retained = {}
         for name, asset in previous.items():
-            if name in wanted:
-                if not matches(asset, wanted[name]):
+            current_file = wanted.get(name) or docs.get(name)
+            if current_file is not None:
+                if not matches(asset, current_file):
                     raise RuntimeError(f"New publication would overwrite a current asset: {name}")
             elif matches(existing.get(name), File(Path(name), asset["size"], asset["digest"])):
                 prev_in_existing.append((name, asset))
@@ -566,7 +582,13 @@ def publish(api, sha, branch, dist):
         for name, asset in retained.items():
             if not matches(before_index.get(name), File(Path(name), asset["size"], asset["digest"])):
                 raise RuntimeError(f"Missing or mismatched previous asset: {name}")
-        upload_missing(api, release, before_index, docs, docs_dir)
+        # A sidecar referenced by the new index goes up and is checked first.
+        note_documents = {name: doc for name, doc in docs.items() if name not in DOCUMENTS}
+        if note_documents:
+            upload_missing(api, release, before_index, note_documents, docs_dir)
+            before_index = api.assets(release)
+            verify(before_index, note_documents)
+        upload_missing(api, release, before_index, {name: docs[name] for name in DOCUMENTS}, docs_dir)
         verify(api.assets(release), docs)
 
         if not current() or (api.latest() or {}).get("id") != (active or {}).get("id"):
