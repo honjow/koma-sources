@@ -1455,6 +1455,17 @@ dependencies = [
 ]
 
 [[package]]
+name = "koma_beetlebum_de_source"
+version = "0.1.0"
+dependencies = [
+ "dlmalloc",
+ "koma_source_sdk",
+ "serde",
+ "serde_json",
+ "url",
+]
+
+[[package]]
 name = "koma_bh3_source"
 version = "0.1.9"
 dependencies = [
@@ -3283,6 +3294,17 @@ dependencies = [
  "dlmalloc",
  "koma_source_sdk",
  "serde_json",
+ "url",
+]
+
+[[package]]
+name = "koma_linuxhispano_tira_es_source"
+version = "0.1.0"
+dependencies = [
+ "dlmalloc",
+ "koma_source_sdk",
+ "serde_json",
+ "unicode-normalization",
  "url",
 ]
 
@@ -5149,6 +5171,17 @@ name = "koma_zerobyw_source"
 version = "0.1.18"
 dependencies = [
  "koma_source_sdk",
+]
+
+[[package]]
+name = "koma_zerocalcare_it_source"
+version = "0.1.0"
+dependencies = [
+ "dlmalloc",
+ "koma_source_sdk",
+ "serde",
+ "serde_json",
+ "url",
 ]
 
 [[package]]

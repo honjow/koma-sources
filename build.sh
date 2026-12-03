@@ -443,6 +443,9 @@ breakingcatnews-en|breakingcatnews-en|false|1.5.5
 humorme-fr|humorme-fr|false|1.5.5
 mamekichimameko-ja|mamekichimameko-ja|false|1.5.5
 umsabadoqualquer-pt-br|umsabadoqualquer-pt-br|false|1.5.5
+zerocalcare-it|zerocalcare-it|false|1.5.5
+linuxhispano-tira-es|linuxhispano-tira-es|false|1.5.5
+beetlebum-de|beetlebum-de|false|1.5.5
 '
 
 SOURCE_APP_VERSION_RE='^(0|[1-9][0-9]{0,8})\.(0|[1-9][0-9]{0,8})\.(0|[1-9][0-9]{0,8})$'

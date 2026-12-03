@@ -428,5 +428,8 @@ members = [
   "sources/humorme-fr",
   "sources/mamekichimameko-ja",
   "sources/umsabadoqualquer-pt-br",
+  "sources/zerocalcare-it",
+  "sources/linuxhispano-tira-es",
+  "sources/beetlebum-de",
   "image-processors/coronaex-tiles",
 ]
