@@ -6,32 +6,32 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "同一个动漫或游戏角色，换一位 Cosplayer 就有另一种造型和演绎。这里以真人角色写真成套收录，部分图集为成人向。",
-        "zh-Hant": "同一位動漫或遊戲角色，換一位 Cosplayer 就有不同的造型和演繹。這裡以成套的真人角色寫真為主，部分圖集為成人向。",
-        "en": "Different cosplayers bring their own take to the same anime or game character. The live-action portraits are collected in full photo sets, some intended for adults.",
-        "ja": "同じアニメやゲームのキャラクターでも、コスプレイヤーが変わると衣装や表情に別の個性が出る。実写のコスプレ写真をセットで楽しめ、成人向けの写真集もある。",
-        "ko": "같은 애니메이션이나 게임 캐릭터도 코스어가 달라지면 의상과 표현이 달라진다. 실사 코스프레 사진을 화보 단위로 볼 수 있으며 일부는 성인용이다."
+        "zh-Hans": "Kiutaku 收录以动画和游戏角色为主题的真人角色扮演摄影套图，包含成人向作品。",
+        "zh-Hant": "Kiutaku 收錄以動畫和遊戲角色為主題的真人角色扮演攝影套圖，包含成人向作品。",
+        "en": "Kiutaku collects live-action cosplay photography galleries based on anime and video game characters, including adult photo sets.",
+        "ja": "Kiutaku はアニメ・ゲームキャラクターをテーマにした実写コスプレ写真セットを収録しており、成人向け作品を含む。",
+        "ko": "Kiutaku는 애니메이션·게임 캐릭터를 주제로 한 실사 코스프레 화보 세트를 수록하며 성인용 작품을 포함한다."
       }
     }
   },
-  "version": "0.1.6",
+  "version": "0.1.7",
   "localizedDescriptions": {
-    "zh-Hans": "同一个动漫或游戏角色，换一位 Cosplayer 就有另一种造型和演绎。这里以真人角色写真成套收录，部分图集为成人向。",
-    "zh-Hant": "同一位動漫或遊戲角色，換一位 Cosplayer 就有不同的造型和演繹。這裡以成套的真人角色寫真為主，部分圖集為成人向。",
-    "en": "Different cosplayers bring their own take to the same anime or game character. The live-action portraits are collected in full photo sets, some intended for adults.",
-    "ja": "同じアニメやゲームのキャラクターでも、コスプレイヤーが変わると衣装や表情に別の個性が出る。実写のコスプレ写真をセットで楽しめ、成人向けの写真集もある。",
-    "ko": "같은 애니메이션이나 게임 캐릭터도 코스어가 달라지면 의상과 표현이 달라진다. 실사 코스프레 사진을 화보 단위로 볼 수 있으며 일부는 성인용이다."
+    "zh-Hans": "Kiutaku 收录以动画和游戏角色为主题的真人角色扮演摄影套图，包含成人向作品。",
+    "zh-Hant": "Kiutaku 收錄以動畫和遊戲角色為主題的真人角色扮演攝影套圖，包含成人向作品。",
+    "en": "Kiutaku collects live-action cosplay photography galleries based on anime and video game characters, including adult photo sets.",
+    "ja": "Kiutaku はアニメ・ゲームキャラクターをテーマにした実写コスプレ写真セットを収録しており、成人向け作品を含む。",
+    "ko": "Kiutaku는 애니메이션·게임 캐릭터를 주제로 한 실사 코스프레 화보 세트를 수록하며 성인용 작품을 포함한다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hant",
     "texts": {
       "description": {
-        "zh-Hans": "同一个动漫或游戏角色，换一位 Cosplayer 就有另一种造型和演绎。这里以真人角色写真成套收录，部分图集为成人向。",
-        "zh-Hant": "同一位動漫或遊戲角色，換一位 Cosplayer 就有不同的造型和演繹。這裡以成套的真人角色寫真為主，部分圖集為成人向。",
-        "en": "Different cosplayers bring their own take to the same anime or game character. The live-action portraits are collected in full photo sets, some intended for adults.",
-        "ja": "同じアニメやゲームのキャラクターでも、コスプレイヤーが変わると衣装や表情に別の個性が出る。実写のコスプレ写真をセットで楽しめ、成人向けの写真集もある。",
-        "ko": "같은 애니메이션이나 게임 캐릭터도 코스어가 달라지면 의상과 표현이 달라진다. 실사 코스프레 사진을 화보 단위로 볼 수 있으며 일부는 성인용이다."
+        "zh-Hans": "Kiutaku 收录以动画和游戏角色为主题的真人角色扮演摄影套图，包含成人向作品。",
+        "zh-Hant": "Kiutaku 收錄以動畫和遊戲角色為主題的真人角色扮演攝影套圖，包含成人向作品。",
+        "en": "Kiutaku collects live-action cosplay photography galleries based on anime and video game characters, including adult photo sets.",
+        "ja": "Kiutaku はアニメ・ゲームキャラクターをテーマにした実写コスプレ写真セットを収録しており、成人向け作品を含む。",
+        "ko": "Kiutaku는 애니메이션·게임 캐릭터를 주제로 한 실사 코스프레 화보 세트를 수록하며 성인용 작품을 포함한다."
       }
     }
   }

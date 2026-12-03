@@ -57,7 +57,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "國產長篇有熱血冒險和戀愛日常，日漫、韓國條漫與歐美漫畫也有中文譯本。想換個口味，還能翻到四格和同人短篇。",
+    description: "漫畫1234（一二三四）收錄中國長篇漫畫及日本、韓國與歐美漫畫中文譯本，並設四格與同人漫畫專區。",
     content_rating: "safe",
 };
 

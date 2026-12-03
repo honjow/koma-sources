@@ -56,11 +56,11 @@
         "en": "Komiic"
       },
       "source.description": {
-        "zh-Hans": "以日漫繁中译本为主，同一作品有时既有连载单话，也有单行本。阅读图片受站方额度限制。",
-        "zh-Hant": "以日漫繁中譯本為主，同一部作品有時既有連載單話，也有單行本。圖片瀏覽有站方設定的額度。",
-        "en": "Primarily Japanese manga in Traditional Chinese, with some series available as both individual chapters and collected volumes. The site limits how many images you can view.",
-        "ja": "日本漫画の繁体字中国語訳が中心。作品によっては連載の各話と単行本の両方があり、画像の閲覧には配信元の利用上限がある。",
-        "ko": "일본 만화의 번체 중국어 번역본이 중심이다. 연재 회차와 단행본이 모두 있는 작품도 있으며, 사이트에서 이미지 열람 한도를 정한다."
+        "zh-Hans": "Komiic 提供日本漫画繁体中文译本，将同一作品的连载分话与单行本分别编目；图片浏览受原站每日额度限制。",
+        "zh-Hant": "Komiic 提供日本漫畫繁體中文譯本，將同一作品的連載分話與單行本分別編目；圖片瀏覽受原站每日額度限制。",
+        "en": "Komiic offers Traditional Chinese translations of Japanese manga, cataloging serialized chapters and tankōbon volumes separately under daily image limits.",
+        "ja": "Komiic は日本漫画の繁体字中国語訳を掲載し、連載話と単行本を別々に整理している。画像閲覧にはサイト側の1日あたり上限がある。",
+        "ko": "Komiic은 일본 만화의 번체 중국어 번역본을 제공하며 연재 회차와 단행본을 별도 목록으로 관리한다. 이미지 열람에는 사이트 일일 제한이 적용된다."
       },
       "authentication.usernameLabel": {
         "zh-Hant": "電子郵件",
@@ -199,24 +199,24 @@
       }
     }
   },
-  "version": "0.1.30",
+  "version": "0.1.31",
   "localizedDescriptions": {
-    "zh-Hans": "以日漫繁中译本为主，同一作品有时既有连载单话，也有单行本。阅读图片受站方额度限制。",
-    "zh-Hant": "以日漫繁中譯本為主，同一部作品有時既有連載單話，也有單行本。圖片瀏覽有站方設定的額度。",
-    "en": "Primarily Japanese manga in Traditional Chinese, with some series available as both individual chapters and collected volumes. The site limits how many images you can view.",
-    "ja": "日本漫画の繁体字中国語訳が中心。作品によっては連載の各話と単行本の両方があり、画像の閲覧には配信元の利用上限がある。",
-    "ko": "일본 만화의 번체 중국어 번역본이 중심이다. 연재 회차와 단행본이 모두 있는 작품도 있으며, 사이트에서 이미지 열람 한도를 정한다."
+    "zh-Hans": "Komiic 提供日本漫画繁体中文译本，将同一作品的连载分话与单行本分别编目；图片浏览受原站每日额度限制。",
+    "zh-Hant": "Komiic 提供日本漫畫繁體中文譯本，將同一作品的連載分話與單行本分別編目；圖片瀏覽受原站每日額度限制。",
+    "en": "Komiic offers Traditional Chinese translations of Japanese manga, cataloging serialized chapters and tankōbon volumes separately under daily image limits.",
+    "ja": "Komiic は日本漫画の繁体字中国語訳を掲載し、連載話と単行本を別々に整理している。画像閲覧にはサイト側の1日あたり上限がある。",
+    "ko": "Komiic은 일본 만화의 번체 중국어 번역본을 제공하며 연재 회차와 단행본을 별도 목록으로 관리한다. 이미지 열람에는 사이트 일일 제한이 적용된다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hant",
     "texts": {
       "description": {
-        "zh-Hans": "以日漫繁中译本为主，同一作品有时既有连载单话，也有单行本。阅读图片受站方额度限制。",
-        "zh-Hant": "以日漫繁中譯本為主，同一部作品有時既有連載單話，也有單行本。圖片瀏覽有站方設定的額度。",
-        "en": "Primarily Japanese manga in Traditional Chinese, with some series available as both individual chapters and collected volumes. The site limits how many images you can view.",
-        "ja": "日本漫画の繁体字中国語訳が中心。作品によっては連載の各話と単行本の両方があり、画像の閲覧には配信元の利用上限がある。",
-        "ko": "일본 만화의 번체 중국어 번역본이 중심이다. 연재 회차와 단행본이 모두 있는 작품도 있으며, 사이트에서 이미지 열람 한도를 정한다."
+        "zh-Hans": "Komiic 提供日本漫画繁体中文译本，将同一作品的连载分话与单行本分别编目；图片浏览受原站每日额度限制。",
+        "zh-Hant": "Komiic 提供日本漫畫繁體中文譯本，將同一作品的連載分話與單行本分別編目；圖片瀏覽受原站每日額度限制。",
+        "en": "Komiic offers Traditional Chinese translations of Japanese manga, cataloging serialized chapters and tankōbon volumes separately under daily image limits.",
+        "ja": "Komiic は日本漫画の繁体字中国語訳を掲載し、連載話と単行本を別々に整理している。画像閲覧にはサイト側の1日あたり上限がある。",
+        "ko": "Komiic은 일본 만화의 번체 중국어 번역본을 제공하며 연재 회차와 단행본을 별도 목록으로 관리한다. 이미지 열람에는 사이트 일일 제한이 적용된다."
       }
     }
   }

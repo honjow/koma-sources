@@ -9,7 +9,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh-Hant",
     author: "Koma",
-    description: "被蚊子叮過為什麼又腫又癢？農業廢料怎麼變成燃料？台灣國科會「科技大觀園」刊出的科普漫畫大賽作品，用繁中對白和分鏡說明生活裡的科學。",
+    description: "臺灣國科會科技大觀園的科普漫畫專欄，收錄繁體中文科普漫畫競賽作品，涵蓋自然科學與應用科技。",
     content_rating: "unknown",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

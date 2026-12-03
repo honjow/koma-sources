@@ -1,23 +1,23 @@
 {
-  "version": "0.1.15",
+  "version": "0.1.16",
   "supportsFilters": false,
   "localizedDescriptions": {
-    "zh-Hans": "能读到中文成人漫画、同人志和以角色为主题的插画集。每次发布是一册图集，画页成组收在一起。内容仅供成年人。",
-    "zh-Hant": "中文成人漫畫與同人誌之外，也有以角色為主題的插畫集。畫頁隨每次刊載彙成一冊，內容僅供成年人。",
-    "en": "Chinese-language adult manga and dōjinshi share the archive with character illustration sets. Each release groups its pages into a single gallery. For adults only.",
-    "ja": "中国語の成人向け漫画や同人誌に加え、キャラクターを題材にしたイラスト集もある。作品ごとに画像が一冊分ずつまとまっている。成人向け。",
-    "ko": "중국어 성인 만화와 동인지, 캐릭터를 주제로 한 일러스트 모음을 볼 수 있다. 작품마다 페이지가 한 권으로 묶여 올라온다. 성인 전용이다."
+    "zh-Hans": "Simply Hentai 是成人漫画与插画图库，收录成人向同人志、漫画及角色题材插画图集。",
+    "zh-Hant": "Simply Hentai 是成人漫畫與插畫圖庫，收錄成人向同人誌、漫畫及角色題材插畫圖集。",
+    "en": "Simply Hentai is an adult comics and illustration archive covering dōjinshi, manga and character illustration galleries.",
+    "ja": "Simply Hentaiは成人向けの漫画・イラスト資料サイトで、成人向け同人誌、漫画、キャラクターイラスト集を収録する。",
+    "ko": "Simply Hentai는 성인용 만화와 일러스트 자료 사이트로, 성인 동인지와 만화, 캐릭터 일러스트 모음을 수록한다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hans",
     "texts": {
       "description": {
-        "zh-Hans": "能读到中文成人漫画、同人志和以角色为主题的插画集。每次发布是一册图集，画页成组收在一起。内容仅供成年人。",
-        "zh-Hant": "中文成人漫畫與同人誌之外，也有以角色為主題的插畫集。畫頁隨每次刊載彙成一冊，內容僅供成年人。",
-        "en": "Chinese-language adult manga and dōjinshi share the archive with character illustration sets. Each release groups its pages into a single gallery. For adults only.",
-        "ja": "中国語の成人向け漫画や同人誌に加え、キャラクターを題材にしたイラスト集もある。作品ごとに画像が一冊分ずつまとまっている。成人向け。",
-        "ko": "중국어 성인 만화와 동인지, 캐릭터를 주제로 한 일러스트 모음을 볼 수 있다. 작품마다 페이지가 한 권으로 묶여 올라온다. 성인 전용이다."
+        "zh-Hans": "Simply Hentai 是成人漫画与插画图库，收录成人向同人志、漫画及角色题材插画图集。",
+        "zh-Hant": "Simply Hentai 是成人漫畫與插畫圖庫，收錄成人向同人誌、漫畫及角色題材插畫圖集。",
+        "en": "Simply Hentai is an adult comics and illustration archive covering dōjinshi, manga and character illustration galleries.",
+        "ja": "Simply Hentaiは成人向けの漫画・イラスト資料サイトで、成人向け同人誌、漫画、キャラクターイラスト集を収録する。",
+        "ko": "Simply Hentai는 성인용 만화와 일러스트 자료 사이트로, 성인 동인지와 만화, 캐릭터 일러스트 모음을 수록한다."
       }
     }
   },
@@ -41,11 +41,11 @@
     "defaultLocale": "zh-Hans",
     "messages": {
       "source.description": {
-        "zh-Hans": "能读到中文成人漫画、同人志和以角色为主题的插画集。每次发布是一册图集，画页成组收在一起。内容仅供成年人。",
-        "zh-Hant": "中文成人漫畫與同人誌之外，也有以角色為主題的插畫集。畫頁隨每次刊載彙成一冊，內容僅供成年人。",
-        "en": "Chinese-language adult manga and dōjinshi share the archive with character illustration sets. Each release groups its pages into a single gallery. For adults only.",
-        "ja": "中国語の成人向け漫画や同人誌に加え、キャラクターを題材にしたイラスト集もある。作品ごとに画像が一冊分ずつまとまっている。成人向け。",
-        "ko": "중국어 성인 만화와 동인지, 캐릭터를 주제로 한 일러스트 모음을 볼 수 있다. 작품마다 페이지가 한 권으로 묶여 올라온다. 성인 전용이다."
+        "zh-Hans": "Simply Hentai 是成人漫画与插画图库，收录成人向同人志、漫画及角色题材插画图集。",
+        "zh-Hant": "Simply Hentai 是成人漫畫與插畫圖庫，收錄成人向同人誌、漫畫及角色題材插畫圖集。",
+        "en": "Simply Hentai is an adult comics and illustration archive covering dōjinshi, manga and character illustration galleries.",
+        "ja": "Simply Hentaiは成人向けの漫画・イラスト資料サイトで、成人向け同人誌、漫画、キャラクターイラスト集を収録する。",
+        "ko": "Simply Hentai는 성인용 만화와 일러스트 자료 사이트로, 성인 동인지와 만화, 캐릭터 일러스트 모음을 수록한다."
       }
     }
   }

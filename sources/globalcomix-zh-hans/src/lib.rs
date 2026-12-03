@@ -15,7 +15,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "簡體中文書目並列獨立作者的原創與出版社發行的中文版，從傳統分頁漫畫到直式條漫都有。閱讀限於 GlobalComix 公開的正文與試閱，付費章節須在原站解鎖。",
+    description: "數位漫畫平台 GlobalComix 的簡體中文目錄，收錄獨立創作者發布的分頁漫畫和直式條漫。",
     content_rating: "nsfw",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

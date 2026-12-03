@@ -2,14 +2,14 @@
   "id": "com.skindeepcomic.en",
   "sourceId": "com.skindeepcomic.en",
   "name": "Skin Deep",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "language": "en",
   "homepage": "https://www.skindeepcomic.com/",
   "nsfw": false,
   "contentRating": "safe",
   "minAppVersion": "1.5.5",
   "icon": "icon.png",
-  "description": "Mythological and folklore creatures pass for ordinary city dwellers through disguise magic—living alongside humans while guarding secrets that threaten to spill out. Built on the premise that little is as it seems, Kory Bing's urban fantasy (2013 Stumptown Comics Award winner for Best Colorist and Best New Talent) spans 14 interconnected story arcs including Orientations and Obverse & Reverse.",
+  "description": "English-language urban fantasy webcomic written and drawn by Kory Bing since late 2006, following mythological and folklore creatures disguised among humans in modern cities. Winner of 2013 Stumptown Comics Awards, spanning 14 story arcs including Orientations and Obverse & Reverse.",
   "chapterOrder": "oldest_first",
   "capabilities": {
     "filters": false
@@ -20,11 +20,11 @@
     "defaultLocale": "en",
     "messages": {
       "source.description": {
-        "zh-Hans": "依靠魔法伪装成普通人躲进现代都市，神话与民间传说里的生物如何在人前守住秘密而不露馅？以“万物往往并非表面那样”为起点，Kory Bing 自 2006 年底连载的都市奇幻长篇围绕这一群体展开多线叙事（2013 年 Stumptown 漫画奖最佳色彩与新人奖作品），收录《Orientations》《Obverse & Reverse》等 14 个篇章。",
-        "zh-Hant": "依靠魔法偽裝成普通人躲進現代都市，神話與民間傳說裡的生物如何在人前守住秘密而不露餡？以「萬物往往並非表面那樣」為起點，Kory Bing 自 2006 年底連載的都市奇幻長篇圍繞這一群體展開多線敘事（2013 年 Stumptown 漫畫獎最佳色彩與新人獎作品），收錄《Orientations》《Obverse & Reverse》等 14 個篇章。",
-        "en": "Mythological and folklore creatures pass for ordinary city dwellers through disguise magic—living alongside humans while guarding secrets that threaten to spill out. Built on the premise that little is as it seems, Kory Bing's urban fantasy (2013 Stumptown Comics Award winner for Best Colorist and Best New Talent) spans 14 interconnected story arcs including Orientations and Obverse & Reverse.",
-        "ja": "擬態の魔法で現代の都市に紛れ込み、正体を隠しながら人間と同じ日常を生きる神話や伝承の生物たち。「見かけ通りとは限らない」世界観のもと、コリー・ビングが2006年末から描く群像ファンタジー（2013年スタンプタウン賞最優秀色彩賞・新人賞）で、『Orientations』や『Obverse & Reverse』など14編を収録する。",
-        "ko": "변장 마법으로 평범한 사람처럼 현대 도시에 숨어 살며 비밀을 지키는 신화와 전승 속 존재들의 이야기다. ‘겉으로 보이는 것이 전부가 아니다’라는 전제에서 출발한 코리 빙의 도시 판타지(2013년 스텀프타운 코믹스 어워드 최우수 채색·신인상)로, 《Orientations》와 《Obverse & Reverse》 등 14개 에피소드를 수록했다."
+        "zh-Hans": "漫画家 Kory Bing 自 2006 年底连载的英语都市奇幻网络漫画，讲述现代都市中以魔法伪装身份生活的神话生物故事，曾获 2013 年 Stumptown 漫画奖，收录《Orientations》《Obverse & Reverse》等 14 个篇章。",
+        "zh-Hant": "漫畫家 Kory Bing 自 2006 年底連載的英語都市奇幻網路漫畫，講述現代都市中以魔法偽裝身分生活的神話生物故事，曾獲 2013 年 Stumptown 漫畫獎，收錄《Orientations》《Obverse & Reverse》等 14 個篇章。",
+        "en": "English-language urban fantasy webcomic written and drawn by Kory Bing since late 2006, following mythological and folklore creatures disguised among humans in modern cities. Winner of 2013 Stumptown Comics Awards, spanning 14 story arcs including Orientations and Obverse & Reverse.",
+        "ja": "コリー・ビング（Kory Bing）が2006年末から連載している英語のアーバン・ファンタジー・ウェブコミック。変身魔法で現代都市に紛れて暮らす神話・伝承の生き物たちを描き、2013年スタンプタウン・コミック賞受賞作を含む全14編を収録。",
+        "ko": "코리 빙(Kory Bing)이 2006년 말부터 연재한 영어 어반 판타지 웹코믹. 마법으로 정체를 숨긴 채 현대 도시에 섞여 사는 신화·민담 속 존재들을 다루며, 2013년 스텀프타운 코믹스 어워드 수상작을 포함한 14개 장을 수록했다."
       },
       "listing.popular": {
         "zh-Hans": "作品",

@@ -1,5 +1,5 @@
 {
-  "version": "0.1.6",
+  "version": "0.1.7",
   "homepage": "https://mikagogo.com",
   "localizedNames": {
     "zh-Hans": "米卡插画",
@@ -16,31 +16,31 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "次元小镇的中文图集从画师专题、动漫和游戏同人插画延伸到壁纸与 Cosplay 组照。公开相册可直接浏览，部分高清原档须在原站凭会员资格或积分下载。",
-        "zh-Hant": "次元小鎮的中文圖輯有繪師專題、動漫及遊戲同人插畫，也有桌布與 Cosplay 攝影。可瀏覽公開相簿，部分高解析原檔須在原站憑會員資格或點數下載。",
-        "en": "Dimensional Town’s Chinese-language galleries pair artist spotlights and anime or game fan art with wallpapers and cosplay shoots. The public albums are viewable here. Some high-resolution downloads require membership or points on the original site.",
-        "ja": "次元小鎮の中国語ギャラリーには、絵師特集やアニメ・ゲームのファンアート、壁紙、コスプレ写真が並ぶ。公開アルバムを閲覧でき、一部の高解像度データは配信元の会員資格やポイントが必要。",
-        "ko": "차원소진의 중국어 화보에는 일러스트레이터 특집과 애니메이션·게임 팬아트, 배경화면, 코스프레 사진이 실린다. 공개 앨범을 볼 수 있으며 일부 고해상도 원본은 원 사이트의 회원 자격이나 포인트가 필요하다."
+        "zh-Hans": "米卡插画（次元小镇）收录画师专题、动漫与游戏同人插画、壁纸及角色扮演摄影；高清原档下载需站内会员或积分。",
+        "zh-Hant": "米卡插畫（次元小鎮）收錄畫師專題、動漫與遊戲同人插畫、桌布及角色扮演攝影；高畫質原檔下載需站內會員或積分。",
+        "en": "Mikagogo indexes Chinese illustrator collections, anime/game fan art, wallpapers, and cosplay sets; downloading full-resolution originals requires site membership or credits.",
+        "ja": "米卡插画（Mikagogo）は絵師特集やアニメ・ゲーム同人イラスト、壁紙、コスプレ写真セットを収めており、高解像度原本は会員やポイントが必要。",
+        "ko": "미카고고(Mikagogo)는 일러스트레이터 특집, 애니·게임 팬아트, 배경화면 및 코스프레 화보를 수록하며 고화질 원본은 회원 또는 포인트가 필요하다."
       }
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "次元小镇的中文图集从画师专题、动漫和游戏同人插画延伸到壁纸与 Cosplay 组照。公开相册可直接浏览，部分高清原档须在原站凭会员资格或积分下载。",
-    "zh-Hant": "次元小鎮的中文圖輯有繪師專題、動漫及遊戲同人插畫，也有桌布與 Cosplay 攝影。可瀏覽公開相簿，部分高解析原檔須在原站憑會員資格或點數下載。",
-    "en": "Dimensional Town’s Chinese-language galleries pair artist spotlights and anime or game fan art with wallpapers and cosplay shoots. The public albums are viewable here. Some high-resolution downloads require membership or points on the original site.",
-    "ja": "次元小鎮の中国語ギャラリーには、絵師特集やアニメ・ゲームのファンアート、壁紙、コスプレ写真が並ぶ。公開アルバムを閲覧でき、一部の高解像度データは配信元の会員資格やポイントが必要。",
-    "ko": "차원소진의 중국어 화보에는 일러스트레이터 특집과 애니메이션·게임 팬아트, 배경화면, 코스프레 사진이 실린다. 공개 앨범을 볼 수 있으며 일부 고해상도 원본은 원 사이트의 회원 자격이나 포인트가 필요하다."
+    "zh-Hans": "米卡插画（次元小镇）收录画师专题、动漫与游戏同人插画、壁纸及角色扮演摄影；高清原档下载需站内会员或积分。",
+    "zh-Hant": "米卡插畫（次元小鎮）收錄畫師專題、動漫與遊戲同人插畫、桌布及角色扮演攝影；高畫質原檔下載需站內會員或積分。",
+    "en": "Mikagogo indexes Chinese illustrator collections, anime/game fan art, wallpapers, and cosplay sets; downloading full-resolution originals requires site membership or credits.",
+    "ja": "米卡插画（Mikagogo）は絵師特集やアニメ・ゲーム同人イラスト、壁紙、コスプレ写真セットを収めており、高解像度原本は会員やポイントが必要。",
+    "ko": "미카고고(Mikagogo)는 일러스트레이터 특집, 애니·게임 팬아트, 배경화면 및 코스프레 화보를 수록하며 고화질 원본은 회원 또는 포인트가 필요하다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hant",
     "texts": {
       "description": {
-        "zh-Hans": "次元小镇的中文图集从画师专题、动漫和游戏同人插画延伸到壁纸与 Cosplay 组照。公开相册可直接浏览，部分高清原档须在原站凭会员资格或积分下载。",
-        "zh-Hant": "次元小鎮的中文圖輯有繪師專題、動漫及遊戲同人插畫，也有桌布與 Cosplay 攝影。可瀏覽公開相簿，部分高解析原檔須在原站憑會員資格或點數下載。",
-        "en": "Dimensional Town’s Chinese-language galleries pair artist spotlights and anime or game fan art with wallpapers and cosplay shoots. The public albums are viewable here. Some high-resolution downloads require membership or points on the original site.",
-        "ja": "次元小鎮の中国語ギャラリーには、絵師特集やアニメ・ゲームのファンアート、壁紙、コスプレ写真が並ぶ。公開アルバムを閲覧でき、一部の高解像度データは配信元の会員資格やポイントが必要。",
-        "ko": "차원소진의 중국어 화보에는 일러스트레이터 특집과 애니메이션·게임 팬아트, 배경화면, 코스프레 사진이 실린다. 공개 앨범을 볼 수 있으며 일부 고해상도 원본은 원 사이트의 회원 자격이나 포인트가 필요하다."
+        "zh-Hans": "米卡插画（次元小镇）收录画师专题、动漫与游戏同人插画、壁纸及角色扮演摄影；高清原档下载需站内会员或积分。",
+        "zh-Hant": "米卡插畫（次元小鎮）收錄畫師專題、動漫與遊戲同人插畫、桌布及角色扮演攝影；高畫質原檔下載需站內會員或積分。",
+        "en": "Mikagogo indexes Chinese illustrator collections, anime/game fan art, wallpapers, and cosplay sets; downloading full-resolution originals requires site membership or credits.",
+        "ja": "米卡插画（Mikagogo）は絵師特集やアニメ・ゲーム同人イラスト、壁紙、コスプレ写真セットを収めており、高解像度原本は会員やポイントが必要。",
+        "ko": "미카고고(Mikagogo)는 일러스트레이터 특집, 애니·게임 팬아트, 배경화면 및 코스프레 화보를 수록하며 고화질 원본은 회원 또는 포인트가 필요하다."
       }
     }
   }

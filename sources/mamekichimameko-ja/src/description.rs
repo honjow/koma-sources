@@ -2,11 +2,11 @@ pub(crate) const DESCRIPTION: &str = TRANSLATIONS[2].1;
 pub(crate) const METADATA: &[u8] = include_bytes!("../metadata.json");
 
 const TRANSLATIONS: &[(&str, &str)] = &[
-    ("zh-Hans", "狗狗小町和猫咪塔比、辛巴、梅洛时常抢了主角的戏。まめきちまめこ把自己和姐姐、家人及猫狗相处时的忙乱与笑料，画成一篇篇日记漫画。"),
-    ("zh-Hant", "狗狗小町和貓咪塔比、辛巴、梅洛常常搶走主角的戲。まめきちまめこ把自己和姊姊、家人及貓狗相處時的手忙腳亂，畫成一篇篇有笑料的日記漫畫。"),
-    ("en", "Komachi the dog and the cats Tabi, Simba and Melo often steal the scene. Mamekichi Mameko draws the small disasters and absurd moments of life with her sister, her family and her pets as diary comics."),
-    ("ja", "犬のこまちと猫のタビ、シンバ、メロが、しばしば主役をさらう。まめきちまめこが、姉や家族、犬猫たちとの暮らしで起きる小さな騒動を日記漫画に描く。"),
-    ("ko", "강아지 고마치와 고양이 타비, 심바, 메로가 걸핏하면 주인공 자리를 빼앗는다. 마메키치 마메코는 언니와 가족, 반려동물과 지내며 겪는 소동과 웃음을 일기 만화로 그린다."),
+    ("zh-Hans", "日本漫画家まめきちまめこ连载的日语绘日记随笔漫画，记录作者与姐姐、家人及宠物狗小町、猫塔比等共同生活的日常趣事。"),
+    ("zh-Hant", "日本漫畫家まめきちまめこ連載的日語繪日記隨筆漫畫，記錄作者與姊姊、家人及寵物狗小町、貓塔比等共同生活的日常趣事。"),
+    ("en", "Japanese autobiographical diary webcomic by Mamekichi Mameko chronicling daily life with her sister, family, her dog Komachi, and cats Tabi, Simba, and Melo."),
+    ("ja", "漫画家まめきちまめこによる日本語の絵日記エッセイ漫画。作者自身と姉・家族、飼い犬のこまちや飼い猫のタビたちとの賑やかな日々の出来事を綴る。"),
+    ("ko", "일본 만화가 마메키치 마메코의 일상 그림일기 웹코믹. 작가와 언니·가족, 반려견 코마치와 고양이 타비·심바·멜로의 소소한 일상을 담았다."),
 ];
 
 #[cfg(test)]

@@ -1,5 +1,5 @@
 {
-  "version": "0.1.3",
+  "version": "0.1.4",
   "icon": "icon.png",
   "homepage": "https://mangataro.org/",
   "minAppVersion": "1.5.5",
@@ -11,11 +11,11 @@
     "ko": "MangaTaro"
   },
   "localizedDescriptions": {
-    "zh-Hans": "少年日漫的冒险长篇、韩国武侠条漫和中国修仙连载都有英语译本，既适合接着追新章，也有已完结的系列可以补读。",
-    "zh-Hant": "少年日漫的冒險長篇、韓國武俠條漫和中國修仙連載都有英語譯本，既能接著追新話，也有已完結的系列可以補完。",
-    "en": "English translations span long Japanese shōnen adventures, Korean martial-arts webtoons, and Chinese cultivation serials. You’ll find fresh chapters alongside stories with a finished run.",
-    "ja": "日本の少年漫画の長編冒険もの、韓国の武侠ウェブトゥーン、中国の修仙連載を英訳で。新しい話を追える作品も、最後まで揃った完結作もある。",
-    "ko": "일본 소년 만화의 장편 모험물, 한국 무협 웹툰, 중국 수련 판타지 연재를 영어 번역으로 만날 수 있다. 새 회차가 올라오는 작품과 끝까지 나온 완결작이 함께 있다."
+    "zh-Hans": "MangaTaro 的英语书库汇集日本冒险漫画、韩国武侠条漫及中国修仙连载译本，兼顾连载与完结作品。",
+    "zh-Hant": "MangaTaro 的英語書庫彙集日本冒險漫畫、韓國武俠條漫及中國修仙連載譯本，兼顧連載與完結作品。",
+    "en": "MangaTaro compiles English translations of Japanese adventure manga, Korean martial-arts webtoons, and Chinese cultivation serials across ongoing and completed titles.",
+    "ja": "MangaTaro は日本の冒険漫画、韓国の武侠ウェブトゥーン、中国の修仙連載の英訳版を連載中・完結作ともに揃えている。",
+    "ko": "MangaTaro는 일본 모험 만화, 한국 무협 웹툰, 중국 수선 연재물의 영어 번역본을 연재작과 완결작 모두 수록한다."
   },
   "localization": {
     "version": 1,
@@ -120,11 +120,11 @@
         "ko": "MangaTaro"
       },
       "source.description": {
-        "zh-Hans": "少年日漫的冒险长篇、韩国武侠条漫和中国修仙连载都有英语译本，既适合接着追新章，也有已完结的系列可以补读。",
-        "zh-Hant": "少年日漫的冒險長篇、韓國武俠條漫和中國修仙連載都有英語譯本，既能接著追新話，也有已完結的系列可以補完。",
-        "en": "English translations span long Japanese shōnen adventures, Korean martial-arts webtoons, and Chinese cultivation serials. You’ll find fresh chapters alongside stories with a finished run.",
-        "ja": "日本の少年漫画の長編冒険もの、韓国の武侠ウェブトゥーン、中国の修仙連載を英訳で。新しい話を追える作品も、最後まで揃った完結作もある。",
-        "ko": "일본 소년 만화의 장편 모험물, 한국 무협 웹툰, 중국 수련 판타지 연재를 영어 번역으로 만날 수 있다. 새 회차가 올라오는 작품과 끝까지 나온 완결작이 함께 있다."
+        "zh-Hans": "MangaTaro 的英语书库汇集日本冒险漫画、韩国武侠条漫及中国修仙连载译本，兼顾连载与完结作品。",
+        "zh-Hant": "MangaTaro 的英語書庫彙集日本冒險漫畫、韓國武俠條漫及中國修仙連載譯本，兼顧連載與完結作品。",
+        "en": "MangaTaro compiles English translations of Japanese adventure manga, Korean martial-arts webtoons, and Chinese cultivation serials across ongoing and completed titles.",
+        "ja": "MangaTaro は日本の冒険漫画、韓国の武侠ウェブトゥーン、中国の修仙連載の英訳版を連載中・完結作ともに揃えている。",
+        "ko": "MangaTaro는 일본 모험 만화, 한국 무협 웹툰, 중국 수선 연재물의 영어 번역본을 연재작과 완결작 모두 수록한다."
       },
       "filter.genre": {
         "zh-Hans": "类型题材",
@@ -389,11 +389,11 @@
     "defaultLocale": "en",
     "texts": {
       "description": {
-        "zh-Hans": "少年日漫的冒险长篇、韩国武侠条漫和中国修仙连载都有英语译本，既适合接着追新章，也有已完结的系列可以补读。",
-        "zh-Hant": "少年日漫的冒險長篇、韓國武俠條漫和中國修仙連載都有英語譯本，既能接著追新話，也有已完結的系列可以補完。",
-        "en": "English translations span long Japanese shōnen adventures, Korean martial-arts webtoons, and Chinese cultivation serials. You’ll find fresh chapters alongside stories with a finished run.",
-        "ja": "日本の少年漫画の長編冒険もの、韓国の武侠ウェブトゥーン、中国の修仙連載を英訳で。新しい話を追える作品も、最後まで揃った完結作もある。",
-        "ko": "일본 소년 만화의 장편 모험물, 한국 무협 웹툰, 중국 수련 판타지 연재를 영어 번역으로 만날 수 있다. 새 회차가 올라오는 작품과 끝까지 나온 완결작이 함께 있다."
+        "zh-Hans": "MangaTaro 的英语书库汇集日本冒险漫画、韩国武侠条漫及中国修仙连载译本，兼顾连载与完结作品。",
+        "zh-Hant": "MangaTaro 的英語書庫彙集日本冒險漫畫、韓國武俠條漫及中國修仙連載譯本，兼顧連載與完結作品。",
+        "en": "MangaTaro compiles English translations of Japanese adventure manga, Korean martial-arts webtoons, and Chinese cultivation serials across ongoing and completed titles.",
+        "ja": "MangaTaro は日本の冒険漫画、韓国の武侠ウェブトゥーン、中国の修仙連載の英訳版を連載中・完結作ともに揃えている。",
+        "ko": "MangaTaro는 일본 모험 만화, 한국 무협 웹툰, 중국 수선 연재물의 영어 번역본을 연재작과 완결작 모두 수록한다."
       }
     }
   }

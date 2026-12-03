@@ -1,15 +1,15 @@
 {
   "localizedDescriptions": {
-    "zh-Hans": "戴红头巾的黑猫最爱打游戏，还捡回了连新手关都要学的小猫格利奇。萨曼莎·惠滕用短漫画打游戏遇到的怪事，条漫现已休刊，旧作仍可翻阅。",
-    "zh-Hant": "戴紅頭巾的黑貓最愛打電玩，還帶回一隻連新手關都得慢慢學的小貓格利奇。莎曼珊・惠滕把遊戲裡外的趣事畫成短漫。連載目前休刊，舊作仍可閱讀。",
-    "en": "Samantha Whitten’s black cat in a red bandana loves video games and takes in Glitch, a kitten with a lot to learn about them. The English-language strips make jokes out of life on both sides of the screen. The series is on hiatus, and the archive remains readable.",
-    "ja": "赤いバンダナの黒猫はゲームが大好き。拾ってきた子猫のグリッチはまだ初心者だ。サマンサ・ウィッテンがゲームの中と外の珍騒動を英語の短編で描く。連載は休止中で、過去の作品を読める。",
-    "ko": "빨간 두건을 두른 검은 고양이는 게임을 좋아한다. 데려온 아기 고양이 글리치는 아직 초보다. 사만다 휘튼이 게임 안팎에서 벌어지는 소동을 영어 단편 만화로 그렸다. 연재는 휴재 중이며 지난 회차를 볼 수 있다."
+    "zh-Hans": "萨曼莎·惠滕创作的英文短篇网络漫画，以一只玩电子游戏的黑猫及其同伴为主角，题材涵盖游戏文化。",
+    "zh-Hant": "莎曼珊·惠滕創作的英語短篇網路漫畫，以一隻玩電子遊戲的黑貓及其同伴為主角，題材涵蓋遊戲文化。",
+    "en": "The GaMERCaT is an English-language webcomic by Samantha Whitten about video game culture, featuring a black cat and his companions.",
+    "ja": "『The GaMERCaT』はサマンサ・ウィッテンによる英語の短編ウェブ漫画で、ゲームで遊ぶ黒猫とその仲間を主人公に、ゲーム文化を題材とする。",
+    "ko": "《The GaMERCaT》는 서맨사 휘튼의 영어 단편 웹코믹으로, 비디오 게임을 하는 검은 고양이와 그 친구들을 주인공으로 게임 문화를 다룬다."
   },
   "id": "com.thegamercat.en.koma",
   "sourceId": "com.thegamercat.en.koma",
   "name": "The GaMERCaT",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "language": "en",
   "homepage": "https://thegamercat.com/archives/",
   "author": "Koma source contributors",
@@ -46,11 +46,11 @@
         "ko": "The GaMERCaT"
       },
       "description": {
-        "zh-Hans": "戴红头巾的黑猫最爱打游戏，还捡回了连新手关都要学的小猫格利奇。萨曼莎·惠滕用短漫画打游戏遇到的怪事，条漫现已休刊，旧作仍可翻阅。",
-        "zh-Hant": "戴紅頭巾的黑貓最愛打電玩，還帶回一隻連新手關都得慢慢學的小貓格利奇。莎曼珊・惠滕把遊戲裡外的趣事畫成短漫。連載目前休刊，舊作仍可閱讀。",
-        "en": "Samantha Whitten’s black cat in a red bandana loves video games and takes in Glitch, a kitten with a lot to learn about them. The English-language strips make jokes out of life on both sides of the screen. The series is on hiatus, and the archive remains readable.",
-        "ja": "赤いバンダナの黒猫はゲームが大好き。拾ってきた子猫のグリッチはまだ初心者だ。サマンサ・ウィッテンがゲームの中と外の珍騒動を英語の短編で描く。連載は休止中で、過去の作品を読める。",
-        "ko": "빨간 두건을 두른 검은 고양이는 게임을 좋아한다. 데려온 아기 고양이 글리치는 아직 초보다. 사만다 휘튼이 게임 안팎에서 벌어지는 소동을 영어 단편 만화로 그렸다. 연재는 휴재 중이며 지난 회차를 볼 수 있다."
+        "zh-Hans": "萨曼莎·惠滕创作的英文短篇网络漫画，以一只玩电子游戏的黑猫及其同伴为主角，题材涵盖游戏文化。",
+        "zh-Hant": "莎曼珊·惠滕創作的英語短篇網路漫畫，以一隻玩電子遊戲的黑貓及其同伴為主角，題材涵蓋遊戲文化。",
+        "en": "The GaMERCaT is an English-language webcomic by Samantha Whitten about video game culture, featuring a black cat and his companions.",
+        "ja": "『The GaMERCaT』はサマンサ・ウィッテンによる英語の短編ウェブ漫画で、ゲームで遊ぶ黒猫とその仲間を主人公に、ゲーム文化を題材とする。",
+        "ko": "《The GaMERCaT》는 서맨사 휘튼의 영어 단편 웹코믹으로, 비디오 게임을 하는 검은 고양이와 그 친구들을 주인공으로 게임 문화를 다룬다."
       }
     }
   },
@@ -248,11 +248,11 @@
         "ko": "최신순"
       },
       "source.description": {
-        "zh-Hans": "戴红头巾的黑猫最爱打游戏，还捡回了连新手关都要学的小猫格利奇。萨曼莎·惠滕用短漫画打游戏遇到的怪事，条漫现已休刊，旧作仍可翻阅。",
-        "zh-Hant": "戴紅頭巾的黑貓最愛打電玩，還帶回一隻連新手關都得慢慢學的小貓格利奇。莎曼珊・惠滕把遊戲裡外的趣事畫成短漫。連載目前休刊，舊作仍可閱讀。",
-        "en": "Samantha Whitten’s black cat in a red bandana loves video games and takes in Glitch, a kitten with a lot to learn about them. The English-language strips make jokes out of life on both sides of the screen. The series is on hiatus, and the archive remains readable.",
-        "ja": "赤いバンダナの黒猫はゲームが大好き。拾ってきた子猫のグリッチはまだ初心者だ。サマンサ・ウィッテンがゲームの中と外の珍騒動を英語の短編で描く。連載は休止中で、過去の作品を読める。",
-        "ko": "빨간 두건을 두른 검은 고양이는 게임을 좋아한다. 데려온 아기 고양이 글리치는 아직 초보다. 사만다 휘튼이 게임 안팎에서 벌어지는 소동을 영어 단편 만화로 그렸다. 연재는 휴재 중이며 지난 회차를 볼 수 있다."
+        "zh-Hans": "萨曼莎·惠滕创作的英文短篇网络漫画，以一只玩电子游戏的黑猫及其同伴为主角，题材涵盖游戏文化。",
+        "zh-Hant": "莎曼珊·惠滕創作的英語短篇網路漫畫，以一隻玩電子遊戲的黑貓及其同伴為主角，題材涵蓋遊戲文化。",
+        "en": "The GaMERCaT is an English-language webcomic by Samantha Whitten about video game culture, featuring a black cat and his companions.",
+        "ja": "『The GaMERCaT』はサマンサ・ウィッテンによる英語の短編ウェブ漫画で、ゲームで遊ぶ黒猫とその仲間を主人公に、ゲーム文化を題材とする。",
+        "ko": "《The GaMERCaT》는 서맨사 휘튼의 영어 단편 웹코믹으로, 비디오 게임을 하는 검은 고양이와 그 친구들을 주인공으로 게임 문화를 다룬다."
       },
       "status.ongoing": {
         "zh-Hans": "连载中",

@@ -37,7 +37,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "韓國全彩條漫的中文譯本占大宗，現代都會戀愛多以單話連載，也能找到已完結的作品。書庫含成人向漫畫。",
+    description: "漫小肆（iKanMH）集中收錄韓國全彩成人條漫的中文譯本，書目以現代都市戀愛長篇連載為主。",
     content_rating: "nsfw",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

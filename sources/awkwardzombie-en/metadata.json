@@ -2,14 +2,14 @@
   "id": "com.awkwardzombie.en.koma",
   "sourceId": "com.awkwardzombie.en.koma",
   "name": "Awkward Zombie",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "language": "en",
   "homepage": "https://www.awkwardzombie.com",
   "nsfw": false,
   "contentRating": "safe",
   "minAppVersion": "1.5.5",
   "icon": "icon.png",
-  "description": "Katie Tiedrich’s gag strips poke fun at the odd rules of video games, the ways characters react, and the things players do without thinking twice.",
+  "description": "Awkward Zombie is an English-language webcomic by Katie Tiedrich about video game rules, characters and the things players do.",
   "localization": {
     "version": 1,
     "defaultLocale": "en",
@@ -169,11 +169,11 @@
         "ko": "게임별 찾아보기"
       },
       "source.description": {
-        "zh-Hans": "凯蒂·蒂德里奇的游戏吐槽短漫，专画那些一细想就不对劲的游戏规则、角色反应和玩家操作。",
-        "zh-Hant": "凱蒂·蒂德里奇的遊戲吐槽短漫，專畫那些仔細一想就不太對勁的遊戲規則、角色反應和玩家操作。",
-        "en": "Katie Tiedrich’s gag strips poke fun at the odd rules of video games, the ways characters react, and the things players do without thinking twice.",
-        "ja": "ケイティ・ティードリッチのゲームネタ短編。よく考えるとおかしなゲームのルールやキャラクターの反応、プレイヤーの行動にツッコミを入れる。",
-        "ko": "케이티 티드리치의 게임 개그 단편. 곰곰이 생각하면 이상한 게임 규칙과 캐릭터 반응, 플레이어의 행동을 웃음거리로 삼는다."
+        "zh-Hans": "凯蒂·蒂德里奇创作的英语短篇网络漫画，以电子游戏的规则、人物和玩家行为为题材。",
+        "zh-Hant": "凱蒂·蒂德里奇創作的英語短篇網路漫畫，以電子遊戲的規則、人物和玩家行為為題材。",
+        "en": "Awkward Zombie is an English-language webcomic by Katie Tiedrich about video game rules, characters and the things players do.",
+        "ja": "Awkward Zombieはケイティ・ティードリッチによる英語のウェブ漫画で、ゲームのルールやキャラクター、プレイヤーの行動を短編で描く。",
+        "ko": "Awkward Zombie는 케이티 티드리치가 그리는 영어 웹툰으로, 비디오 게임의 규칙과 캐릭터, 플레이어의 행동을 짧은 에피소드로 다룬다."
       },
       "source.name": {
         "zh-Hans": "Awkward Zombie",
@@ -185,11 +185,11 @@
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "凯蒂·蒂德里奇的游戏吐槽短漫，专画那些一细想就不对劲的游戏规则、角色反应和玩家操作。",
-    "zh-Hant": "凱蒂·蒂德里奇的遊戲吐槽短漫，專畫那些仔細一想就不太對勁的遊戲規則、角色反應和玩家操作。",
-    "en": "Katie Tiedrich’s gag strips poke fun at the odd rules of video games, the ways characters react, and the things players do without thinking twice.",
-    "ja": "ケイティ・ティードリッチのゲームネタ短編。よく考えるとおかしなゲームのルールやキャラクターの反応、プレイヤーの行動にツッコミを入れる。",
-    "ko": "케이티 티드리치의 게임 개그 단편. 곰곰이 생각하면 이상한 게임 규칙과 캐릭터 반응, 플레이어의 행동을 웃음거리로 삼는다."
+    "zh-Hans": "凯蒂·蒂德里奇创作的英语短篇网络漫画，以电子游戏的规则、人物和玩家行为为题材。",
+    "zh-Hant": "凱蒂·蒂德里奇創作的英語短篇網路漫畫，以電子遊戲的規則、人物和玩家行為為題材。",
+    "en": "Awkward Zombie is an English-language webcomic by Katie Tiedrich about video game rules, characters and the things players do.",
+    "ja": "Awkward Zombieはケイティ・ティードリッチによる英語のウェブ漫画で、ゲームのルールやキャラクター、プレイヤーの行動を短編で描く。",
+    "ko": "Awkward Zombie는 케이티 티드리치가 그리는 영어 웹툰으로, 비디오 게임의 규칙과 캐릭터, 플레이어의 행동을 짧은 에피소드로 다룬다."
   },
   "useSearchForFilters": false,
   "assetProvenance": {

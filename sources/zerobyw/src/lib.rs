@@ -63,7 +63,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "日漫中文译本既有汉化组逐话更新的连载，也有机器翻译版和按卷收录的单行本。部分章节须在原站登录或拥有 VIP 资格，书目也含成人向作品。",
+    description: "Zero搬运网提供日本漫画中文译本，兼收汉化组译作与机器翻译版本的单行本及连载，含成人向作品，部分章节须登录或持 VIP 资格。",
     content_rating: "nsfw",
 };
 

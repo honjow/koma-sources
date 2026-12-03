@@ -2,14 +2,14 @@
   "id": "com.mangadraft.fr.koma",
   "sourceId": "com.mangadraft.fr.koma",
   "name": "MangaDraft",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "language": "fr",
   "homepage": "https://www.mangadraft.com",
   "nsfw": false,
   "contentRating": "safe",
   "minAppVersion": "1.5.5",
   "icon": "icon.png",
-  "description": "French-language comics by independent creators and publishers range from traditional page layouts to vertical-scroll series. You can read all-ages chapters made available without signing in.",
+  "description": "MangaDraft is a French digital comics platform run by MangaDraft SAS that publishes French-language comics and vertical-scroll series from creators and publishers.",
   "localization": {
     "version": 1,
     "defaultLocale": "en",
@@ -169,11 +169,11 @@
         "ko": "프랑스어 최신"
       },
       "source.description": {
-        "zh-Hans": "法语原创漫画既有一页页翻的分镜，也有手机上顺着读的竖屏连载，作品来自独立作者和出版社。这里可读面向全年龄、无需登录的公开章节。",
-        "zh-Hant": "法語原創漫畫有一頁頁翻的故事，也有在手機上向下滑的直式條漫，作品來自獨立作者和出版社。可閱讀原站對訪客開放的全年齡章節。",
-        "en": "French-language comics by independent creators and publishers range from traditional page layouts to vertical-scroll series. You can read all-ages chapters made available without signing in.",
-        "ja": "個人作家や出版社によるフランス語の漫画。ページをめくって読む作品も、スマホで縦に読み進める連載もある。ログインなしで公開されている全年齢向けの話が読める。",
-        "ko": "독립 작가와 출판사가 내놓은 프랑스어 만화로, 페이지를 넘겨 읽는 작품과 모바일에서 세로로 읽는 연재작이 함께 있다. 로그인 없이 공개된 전 연령용 회차를 읽을 수 있다."
+        "zh-Hans": "法国 MangaDraft SAS 运营的数字漫画平台，收录作者及出版社发布的法语漫画与竖屏漫画。",
+        "zh-Hant": "法國 MangaDraft SAS 營運的數位漫畫平台，收錄作者及出版社發布的法語漫畫與直式漫畫。",
+        "en": "MangaDraft is a French digital comics platform run by MangaDraft SAS that publishes French-language comics and vertical-scroll series from creators and publishers.",
+        "ja": "MangaDraftはフランスのMangaDraft SASが運営する電子コミックサイトで、作家や出版社によるフランス語の漫画や縦読み作品を掲載する。",
+        "ko": "MangaDraft는 프랑스의 MangaDraft SAS가 운영하는 디지털 만화 플랫폼으로, 작가와 출판사가 공개한 프랑스어 만화와 세로 스크롤 만화를 싣는다."
       },
       "source.name": {
         "zh-Hans": "MangaDraft",
@@ -185,11 +185,11 @@
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "法语原创漫画既有一页页翻的分镜，也有手机上顺着读的竖屏连载，作品来自独立作者和出版社。这里可读面向全年龄、无需登录的公开章节。",
-    "zh-Hant": "法語原創漫畫有一頁頁翻的故事，也有在手機上向下滑的直式條漫，作品來自獨立作者和出版社。可閱讀原站對訪客開放的全年齡章節。",
-    "en": "French-language comics by independent creators and publishers range from traditional page layouts to vertical-scroll series. You can read all-ages chapters made available without signing in.",
-    "ja": "個人作家や出版社によるフランス語の漫画。ページをめくって読む作品も、スマホで縦に読み進める連載もある。ログインなしで公開されている全年齢向けの話が読める。",
-    "ko": "독립 작가와 출판사가 내놓은 프랑스어 만화로, 페이지를 넘겨 읽는 작품과 모바일에서 세로로 읽는 연재작이 함께 있다. 로그인 없이 공개된 전 연령용 회차를 읽을 수 있다."
+    "zh-Hans": "法国 MangaDraft SAS 运营的数字漫画平台，收录作者及出版社发布的法语漫画与竖屏漫画。",
+    "zh-Hant": "法國 MangaDraft SAS 營運的數位漫畫平台，收錄作者及出版社發布的法語漫畫與直式漫畫。",
+    "en": "MangaDraft is a French digital comics platform run by MangaDraft SAS that publishes French-language comics and vertical-scroll series from creators and publishers.",
+    "ja": "MangaDraftはフランスのMangaDraft SASが運営する電子コミックサイトで、作家や出版社によるフランス語の漫画や縦読み作品を掲載する。",
+    "ko": "MangaDraft는 프랑스의 MangaDraft SAS가 운영하는 디지털 만화 플랫폼으로, 작가와 출판사가 공개한 프랑스어 만화와 세로 스크롤 만화를 싣는다."
   },
   "useSearchForFilters": false,
   "assetProvenance": {

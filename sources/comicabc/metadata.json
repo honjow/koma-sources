@@ -29,32 +29,32 @@
     "defaultLocale": "zh-Hans",
     "messages": {
       "source.description": {
-        "zh-Hans": "香港武侠、格斗漫画和日漫译作并存，既收录还在更新的连载，也保留了一批早年的漫画。",
-        "zh-Hant": "香港武俠、格鬥漫畫和日漫譯作並存，既收錄還在更新的連載，也保留了一批早年的漫畫。",
-        "en": "Hong Kong martial-arts and fighting comics sit alongside translated Japanese manga, with ongoing serials as well as older work.",
-        "ja": "香港の武侠・格闘漫画と日本漫画の中国語訳が並ぶ。更新中の連載に加え、昔の作品も収録されている。",
-        "ko": "홍콩 무협·격투 만화와 일본 만화의 중국어 번역본을 함께 모았다. 지금도 연재 중인 작품부터 오래된 만화까지 볼 수 있다."
+        "zh-Hans": "无限动漫（ComicABC）的繁体中文书目收录香港武侠与格斗漫画、日本漫画连载及早年作品。",
+        "zh-Hant": "無限動漫（ComicABC）的繁體中文書目收錄香港武俠與格鬥漫畫、日本漫畫連載及早年作品。",
+        "en": "ComicABC’s Traditional Chinese catalog preserves Hong Kong wuxia and martial arts comics alongside ongoing and classic Japanese manga translations.",
+        "ja": "無限動漫（ComicABC）の繁体字中国語カタログは、香港の武侠・格闘漫画や日本の連載作品・初期作品まで幅広く収録している。",
+        "ko": "무한동만(ComicABC)의 번체 중국어 목록은 홍콩 무협·격투 만화와 함께 일본 만화 연재작 및 고전 작품을 폭넓게 수록한다."
       }
     }
   },
-  "version": "0.1.21",
+  "version": "0.1.22",
   "localizedDescriptions": {
-    "zh-Hans": "香港武侠、格斗漫画和日漫译作并存，既收录还在更新的连载，也保留了一批早年的漫画。",
-    "zh-Hant": "香港武俠、格鬥漫畫和日漫譯作並存，既收錄還在更新的連載，也保留了一批早年的漫畫。",
-    "en": "Hong Kong martial-arts and fighting comics sit alongside translated Japanese manga, with ongoing serials as well as older work.",
-    "ja": "香港の武侠・格闘漫画と日本漫画の中国語訳が並ぶ。更新中の連載に加え、昔の作品も収録されている。",
-    "ko": "홍콩 무협·격투 만화와 일본 만화의 중국어 번역본을 함께 모았다. 지금도 연재 중인 작품부터 오래된 만화까지 볼 수 있다."
+    "zh-Hans": "无限动漫（ComicABC）的繁体中文书目收录香港武侠与格斗漫画、日本漫画连载及早年作品。",
+    "zh-Hant": "無限動漫（ComicABC）的繁體中文書目收錄香港武俠與格鬥漫畫、日本漫畫連載及早年作品。",
+    "en": "ComicABC’s Traditional Chinese catalog preserves Hong Kong wuxia and martial arts comics alongside ongoing and classic Japanese manga translations.",
+    "ja": "無限動漫（ComicABC）の繁体字中国語カタログは、香港の武侠・格闘漫画や日本の連載作品・初期作品まで幅広く収録している。",
+    "ko": "무한동만(ComicABC)의 번체 중국어 목록은 홍콩 무협·격투 만화와 함께 일본 만화 연재작 및 고전 작품을 폭넓게 수록한다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hans",
     "texts": {
       "description": {
-        "zh-Hans": "香港武侠、格斗漫画和日漫译作并存，既收录还在更新的连载，也保留了一批早年的漫画。",
-        "zh-Hant": "香港武俠、格鬥漫畫和日漫譯作並存，既收錄還在更新的連載，也保留了一批早年的漫畫。",
-        "en": "Hong Kong martial-arts and fighting comics sit alongside translated Japanese manga, with ongoing serials as well as older work.",
-        "ja": "香港の武侠・格闘漫画と日本漫画の中国語訳が並ぶ。更新中の連載に加え、昔の作品も収録されている。",
-        "ko": "홍콩 무협·격투 만화와 일본 만화의 중국어 번역본을 함께 모았다. 지금도 연재 중인 작품부터 오래된 만화까지 볼 수 있다."
+        "zh-Hans": "无限动漫（ComicABC）的繁体中文书目收录香港武侠与格斗漫画、日本漫画连载及早年作品。",
+        "zh-Hant": "無限動漫（ComicABC）的繁體中文書目收錄香港武俠與格鬥漫畫、日本漫畫連載及早年作品。",
+        "en": "ComicABC’s Traditional Chinese catalog preserves Hong Kong wuxia and martial arts comics alongside ongoing and classic Japanese manga translations.",
+        "ja": "無限動漫（ComicABC）の繁体字中国語カタログは、香港の武侠・格闘漫画や日本の連載作品・初期作品まで幅広く収録している。",
+        "ko": "무한동만(ComicABC)의 번체 중국어 목록은 홍콩 무협·격투 만화와 함께 일본 만화 연재작 및 고전 작품을 폭넓게 수록한다."
       }
     }
   }

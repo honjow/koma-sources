@@ -14,7 +14,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "收录国产网漫连载，常见的是修仙、玄幻和穿越故事。",
+    description: "漫画屋以中文网络漫画为主，收录修仙、玄幻及穿越题材的长篇连载作品。",
     content_rating: "safe",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

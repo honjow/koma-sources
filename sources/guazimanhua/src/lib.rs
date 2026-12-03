@@ -21,7 +21,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "书目以国产长篇网漫为主，常见民俗奇幻、重生逆袭和修炼题材。连载按话更新，同时也收录日韩漫画的中文译本。",
+    description: "瓜子漫画主打中国大陆奇幻、修炼与重生题材的长篇网络连载，同时也收录日本与韩国漫画的中文译本。",
     content_rating: "safe",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

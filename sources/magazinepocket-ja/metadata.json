@@ -10,11 +10,11 @@
     "ko": "매거진 포켓"
   },
   "localizedDescriptions": {
-    "zh-Hans": "讲谈社汇集《蓝色监狱》等《周刊少年 Magazine》连载、《别册少年 Magazine》作品，以及《薰香花朵凛然绽放》等原创。可读官网对访客公开的章节。",
-    "zh-Hant": "《BLUE LOCK 藍色監獄》這類《週刊少年 Magazine》連載，和《薰香花朵凜然綻放》這類原創漫畫都在這裡。講談社也刊登《別冊少年 Magazine》的作品，可讀話數以官網對訪客公開的範圍為準。",
-    "en": "Kodansha brings together Weekly Shōnen Magazine hits such as Blue Lock, Bessatsu Shōnen Magazine series, and originals like The Fragrant Flower Blooms with Dignity. You can read the chapters the publisher opens to guests.",
-    "ja": "『ブルーロック』などの週刊少年マガジン連載、別冊少年マガジンの作品、『薫る花は凛と咲く』などのマガポケオリジナルが揃う。読めるのは講談社がログインなしで公開している話。",
-    "ko": "고단샤의 《블루 록》 같은 주간 소년 매거진 연재작, 별책 소년 매거진 작품, 《향기로운 꽃은 늠름하게 핀다》 같은 오리지널 만화를 만날 수 있다. 출판사가 비회원에게 공개한 회차를 읽을 수 있다."
+    "zh-Hans": "讲谈社旗下日语漫画平台，刊载平台原创连载及《周刊少年 Magazine》《别册少年 Magazine》等杂志作品。",
+    "zh-Hant": "講談社旗下日語漫畫平台，刊載平台原創連載及《週刊少年 Magazine》《別冊少年 Magazine》等雜誌作品。",
+    "en": "Magazine Pocket is Kodansha’s Japanese digital comics platform for original series and titles from magazines including Weekly Shōnen Magazine and Bessatsu Shōnen Magazine.",
+    "ja": "マガポケは講談社の漫画配信サービス。オリジナル連載のほか、『週刊少年マガジン』『別冊少年マガジン』などの掲載作品を配信する。",
+    "ko": "매거진 포켓은 고단샤의 일본어 만화 플랫폼으로, 자체 연재작과 《주간 소년 매거진》, 《별책 소년 매거진》 등의 잡지 연재작을 게재한다."
   },
   "requiredImageDecodes": [
     "wasm_image_v1"
@@ -72,11 +72,11 @@
         "ko": "매거진 포켓"
       },
       "source.description": {
-        "zh-Hans": "讲谈社汇集《蓝色监狱》等《周刊少年 Magazine》连载、《别册少年 Magazine》作品，以及《薰香花朵凛然绽放》等原创。可读官网对访客公开的章节。",
-        "zh-Hant": "《BLUE LOCK 藍色監獄》這類《週刊少年 Magazine》連載，和《薰香花朵凜然綻放》這類原創漫畫都在這裡。講談社也刊登《別冊少年 Magazine》的作品，可讀話數以官網對訪客公開的範圍為準。",
-        "en": "Kodansha brings together Weekly Shōnen Magazine hits such as Blue Lock, Bessatsu Shōnen Magazine series, and originals like The Fragrant Flower Blooms with Dignity. You can read the chapters the publisher opens to guests.",
-        "ja": "『ブルーロック』などの週刊少年マガジン連載、別冊少年マガジンの作品、『薫る花は凛と咲く』などのマガポケオリジナルが揃う。読めるのは講談社がログインなしで公開している話。",
-        "ko": "고단샤의 《블루 록》 같은 주간 소년 매거진 연재작, 별책 소년 매거진 작품, 《향기로운 꽃은 늠름하게 핀다》 같은 오리지널 만화를 만날 수 있다. 출판사가 비회원에게 공개한 회차를 읽을 수 있다."
+        "zh-Hans": "讲谈社旗下日语漫画平台，刊载平台原创连载及《周刊少年 Magazine》《别册少年 Magazine》等杂志作品。",
+        "zh-Hant": "講談社旗下日語漫畫平台，刊載平台原創連載及《週刊少年 Magazine》《別冊少年 Magazine》等雜誌作品。",
+        "en": "Magazine Pocket is Kodansha’s Japanese digital comics platform for original series and titles from magazines including Weekly Shōnen Magazine and Bessatsu Shōnen Magazine.",
+        "ja": "マガポケは講談社の漫画配信サービス。オリジナル連載のほか、『週刊少年マガジン』『別冊少年マガジン』などの掲載作品を配信する。",
+        "ko": "매거진 포켓은 고단샤의 일본어 만화 플랫폼으로, 자체 연재작과 《주간 소년 매거진》, 《별책 소년 매거진》 등의 잡지 연재작을 게재한다."
       },
       "listing.popular": {
         "zh-Hans": "热门排行",
@@ -700,11 +700,11 @@
     "version": 1,
     "texts": {
       "description": {
-        "zh-Hans": "讲谈社汇集《蓝色监狱》等《周刊少年 Magazine》连载、《别册少年 Magazine》作品，以及《薰香花朵凛然绽放》等原创。可读官网对访客公开的章节。",
-        "zh-Hant": "《BLUE LOCK 藍色監獄》這類《週刊少年 Magazine》連載，和《薰香花朵凜然綻放》這類原創漫畫都在這裡。講談社也刊登《別冊少年 Magazine》的作品，可讀話數以官網對訪客公開的範圍為準。",
-        "en": "Kodansha brings together Weekly Shōnen Magazine hits such as Blue Lock, Bessatsu Shōnen Magazine series, and originals like The Fragrant Flower Blooms with Dignity. You can read the chapters the publisher opens to guests.",
-        "ja": "『ブルーロック』などの週刊少年マガジン連載、別冊少年マガジンの作品、『薫る花は凛と咲く』などのマガポケオリジナルが揃う。読めるのは講談社がログインなしで公開している話。",
-        "ko": "고단샤의 《블루 록》 같은 주간 소년 매거진 연재작, 별책 소년 매거진 작품, 《향기로운 꽃은 늠름하게 핀다》 같은 오리지널 만화를 만날 수 있다. 출판사가 비회원에게 공개한 회차를 읽을 수 있다."
+        "zh-Hans": "讲谈社旗下日语漫画平台，刊载平台原创连载及《周刊少年 Magazine》《别册少年 Magazine》等杂志作品。",
+        "zh-Hant": "講談社旗下日語漫畫平台，刊載平台原創連載及《週刊少年 Magazine》《別冊少年 Magazine》等雜誌作品。",
+        "en": "Magazine Pocket is Kodansha’s Japanese digital comics platform for original series and titles from magazines including Weekly Shōnen Magazine and Bessatsu Shōnen Magazine.",
+        "ja": "マガポケは講談社の漫画配信サービス。オリジナル連載のほか、『週刊少年マガジン』『別冊少年マガジン』などの掲載作品を配信する。",
+        "ko": "매거진 포켓은 고단샤의 일본어 만화 플랫폼으로, 자체 연재작과 《주간 소년 매거진》, 《별책 소년 매거진》 등의 잡지 연재작을 게재한다."
       }
     }
   }

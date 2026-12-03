@@ -1,23 +1,23 @@
 {
-  "version": "0.1.13",
+  "version": "0.1.14",
   "supportsFilters": false,
   "localizedDescriptions": {
-    "zh-Hans": "繁中独立漫画有都市悬疑、幻想与感情题材，也有海外条漫的繁中译本。同一故事有时会发行多个语种的版本，这里可读繁中公开章节。",
-    "zh-Hant": "繁中獨立漫畫有都市懸疑、奇幻與情感題材，也有海外條漫的繁中譯本。同一個故事有時會發行不同語言的版本，這裡可讀繁中公開回次。",
-    "en": "The Traditional Chinese catalogue spans urban suspense, fantasy, and relationship drama, with indie originals alongside webtoons in translation. Some stories have several language editions. This selection covers public chapters in Traditional Chinese.",
-    "ja": "都市サスペンスやファンタジー、人間関係を描く漫画を繁体字中国語で。インディー作家のオリジナルと海外ウェブトゥーンの翻訳があり、複数言語で刊行する作品もある。ここでは繁体字の公開話を読める。",
-    "ko": "도시 미스터리와 판타지, 관계를 다룬 번체 중국어 창작 만화에 해외 웹툰 번역본도 나란히 실린다. 여러 언어로 나오는 작품도 있으며 여기서는 번체 중국어 공개 회차를 읽을 수 있다."
+    "zh-Hans": "独立漫画自出版平台 NamiComi 的繁体中文书目，收录创作者发布的作品，部分作品另有其他语种版本。",
+    "zh-Hant": "獨立漫畫自出版平台 NamiComi 的繁體中文書目，收錄創作者發表的作品，部分作品另有其他語言版本。",
+    "en": "The Traditional Chinese catalog of NamiComi, a platform for self-published comics. It lists works published by their creators, some of which also have editions in other languages.",
+    "ja": "漫画の自主出版プラットフォームNamiComiの繁体字中国語作品一覧。作者が公開した漫画を収録し、一部の作品には他言語版もある。",
+    "ko": "만화 자가 출판 플랫폼 NamiComi의 번체 중국어 작품 목록이다. 창작자가 직접 공개한 만화를 수록하며, 일부 작품은 다른 언어로도 발행된다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hant",
     "texts": {
       "description": {
-        "zh-Hans": "繁中独立漫画有都市悬疑、幻想与感情题材，也有海外条漫的繁中译本。同一故事有时会发行多个语种的版本，这里可读繁中公开章节。",
-        "zh-Hant": "繁中獨立漫畫有都市懸疑、奇幻與情感題材，也有海外條漫的繁中譯本。同一個故事有時會發行不同語言的版本，這裡可讀繁中公開回次。",
-        "en": "The Traditional Chinese catalogue spans urban suspense, fantasy, and relationship drama, with indie originals alongside webtoons in translation. Some stories have several language editions. This selection covers public chapters in Traditional Chinese.",
-        "ja": "都市サスペンスやファンタジー、人間関係を描く漫画を繁体字中国語で。インディー作家のオリジナルと海外ウェブトゥーンの翻訳があり、複数言語で刊行する作品もある。ここでは繁体字の公開話を読める。",
-        "ko": "도시 미스터리와 판타지, 관계를 다룬 번체 중국어 창작 만화에 해외 웹툰 번역본도 나란히 실린다. 여러 언어로 나오는 작품도 있으며 여기서는 번체 중국어 공개 회차를 읽을 수 있다."
+        "zh-Hans": "独立漫画自出版平台 NamiComi 的繁体中文书目，收录创作者发布的作品，部分作品另有其他语种版本。",
+        "zh-Hant": "獨立漫畫自出版平台 NamiComi 的繁體中文書目，收錄創作者發表的作品，部分作品另有其他語言版本。",
+        "en": "The Traditional Chinese catalog of NamiComi, a platform for self-published comics. It lists works published by their creators, some of which also have editions in other languages.",
+        "ja": "漫画の自主出版プラットフォームNamiComiの繁体字中国語作品一覧。作者が公開した漫画を収録し、一部の作品には他言語版もある。",
+        "ko": "만화 자가 출판 플랫폼 NamiComi의 번체 중국어 작품 목록이다. 창작자가 직접 공개한 만화를 수록하며, 일부 작품은 다른 언어로도 발행된다."
       }
     }
   },
@@ -54,11 +54,11 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "繁中独立漫画有都市悬疑、幻想与感情题材，也有海外条漫的繁中译本。同一故事有时会发行多个语种的版本，这里可读繁中公开章节。",
-        "zh-Hant": "繁中獨立漫畫有都市懸疑、奇幻與情感題材，也有海外條漫的繁中譯本。同一個故事有時會發行不同語言的版本，這裡可讀繁中公開回次。",
-        "en": "The Traditional Chinese catalogue spans urban suspense, fantasy, and relationship drama, with indie originals alongside webtoons in translation. Some stories have several language editions. This selection covers public chapters in Traditional Chinese.",
-        "ja": "都市サスペンスやファンタジー、人間関係を描く漫画を繁体字中国語で。インディー作家のオリジナルと海外ウェブトゥーンの翻訳があり、複数言語で刊行する作品もある。ここでは繁体字の公開話を読める。",
-        "ko": "도시 미스터리와 판타지, 관계를 다룬 번체 중국어 창작 만화에 해외 웹툰 번역본도 나란히 실린다. 여러 언어로 나오는 작품도 있으며 여기서는 번체 중국어 공개 회차를 읽을 수 있다."
+        "zh-Hans": "独立漫画自出版平台 NamiComi 的繁体中文书目，收录创作者发布的作品，部分作品另有其他语种版本。",
+        "zh-Hant": "獨立漫畫自出版平台 NamiComi 的繁體中文書目，收錄創作者發表的作品，部分作品另有其他語言版本。",
+        "en": "The Traditional Chinese catalog of NamiComi, a platform for self-published comics. It lists works published by their creators, some of which also have editions in other languages.",
+        "ja": "漫画の自主出版プラットフォームNamiComiの繁体字中国語作品一覧。作者が公開した漫画を収録し、一部の作品には他言語版もある。",
+        "ko": "만화 자가 출판 플랫폼 NamiComi의 번체 중국어 작품 목록이다. 창작자가 직접 공개한 만화를 수록하며, 일부 작품은 다른 언어로도 발행된다."
       }
     }
   }

@@ -7,7 +7,7 @@ const BASE: &str = "https://www.girlsnews.tv";
 const CLIENT: &str = "Koma-Source-girlsnews-ja/0.1.0";
 const HAS_FILTERS: bool = true;
 const DESCRIPTION: &str =
-    "Idol groups take to small theater stages and release new singles, while voice actors meet fans to present their latest photo books. GirlsNews covers these events in words and pictures and also publishes swimsuit photography.";
+    "GirlsNews is a Japanese entertainment news site covering idol groups and voice actors through event photography and photobook reporting.";
 const RATING: &str = "suggestive";
 const METADATA: &[u8] = include_bytes!("../metadata.json");
 const SOURCE_INFO: SourceInfo = SourceInfo {

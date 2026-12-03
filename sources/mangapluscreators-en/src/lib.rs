@@ -13,7 +13,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "en",
     author: "Koma",
-    description: "Independent creators publish English-language one-shots and serials, so you can follow new stories from their first chapter. Shueisha helps judge the Monthly Awards, and winning comics can be published on MANGA Plus.",
+    description: "The English-language section of MANGA Plus Creators publishes original series and one-shots submitted by independent creators. Shueisha editors select the monthly award winners.",
     content_rating: "safe",
 };
 koma_source_sdk::koma_source_buffers! {payload:1048000,http_out:MAX,body:MAX,http_req:32768,scratch:8192,}

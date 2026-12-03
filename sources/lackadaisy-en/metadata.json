@@ -2,7 +2,7 @@
   "id": "com.lackadaisy.en.koma",
   "sourceId": "com.lackadaisy.en.koma",
   "name": "Lackadaisy",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "language": "en",
   "homepage": "https://lackadaisy.com/archive.php",
   "author": "Koma source contributors",
@@ -40,11 +40,11 @@
         "ko": "Lackadaisy"
       },
       "description": {
-        "zh-Hans": "禁酒令下的圣路易斯，洛基和一群猫为地下酒吧走私烈酒。特蕾西·巴特勒用细密的复古画风把爵士时代、帮派冲突和冷幽默画进正篇，作者建议约 13 岁以上阅读。",
-        "zh-Hant": "禁酒令下的聖路易，洛基和一群貓替地下酒吧走私烈酒。崔西・巴特勒用細膩的復古畫風描繪爵士年代、幫派衝突與冷面笑話，作者建議約 13 歲以上閱讀。",
-        "en": "In Prohibition-era St. Louis, Rocky and his fellow cats run liquor for a speakeasy. Tracy J. Butler’s main story pairs meticulously drawn Jazz Age settings with gang rivalries and dry humor. The author rates it roughly PG-13.",
-        "ja": "禁酒法時代のセントルイス。ロッキーたち猫の一味が、もぐり酒場のために酒を密輸する。トレイシー・J・バトラーがジャズ時代の街並み、ギャングの抗争、皮肉な笑いを緻密な絵で描く本編。作者の目安はPG-13相当。",
-        "ko": "금주법 시대의 세인트루이스에서 로키와 고양이들이 밀주를 날라 비밀 술집을 꾸려 간다. 트레이시 J. 버틀러의 본편은 재즈 시대의 거리와 갱단의 갈등, 건조한 유머를 세밀한 그림에 담았다. 작가의 관람 등급 기준은 PG-13 정도다."
+        "zh-Hans": "特蕾西·巴特勒创作的英文网络漫画，以美国禁酒令时期圣路易斯的拟人化猫群及私酒交易为题材。",
+        "zh-Hant": "特蕾西・巴特勒創作的英文網路漫畫，以美國禁酒令時期聖路易斯的擬人化貓群及私酒交易為題材。",
+        "en": "Lackadaisy is an English-language webcomic by Tracy Butler about anthropomorphic cats involved in the liquor trade in Prohibition-era St. Louis.",
+        "ja": "トレイシー・バトラーによる英語のウェブ漫画。禁酒法時代の米国セントルイスを舞台に、擬人化された猫たちと酒の密売を描く。",
+        "ko": "트레이시 버틀러가 그린 영어 웹 만화로, 미국 금주법 시대 세인트루이스를 배경으로 의인화된 고양이들과 밀주 거래를 다룬다."
       }
     }
   },
@@ -242,11 +242,11 @@
         "ko": "최신순"
       },
       "source.description": {
-        "zh-Hans": "禁酒令下的圣路易斯，洛基和一群猫为地下酒吧走私烈酒。特蕾西·巴特勒用细密的复古画风把爵士时代、帮派冲突和冷幽默画进正篇，作者建议约 13 岁以上阅读。",
-        "zh-Hant": "禁酒令下的聖路易，洛基和一群貓替地下酒吧走私烈酒。崔西・巴特勒用細膩的復古畫風描繪爵士年代、幫派衝突與冷面笑話，作者建議約 13 歲以上閱讀。",
-        "en": "In Prohibition-era St. Louis, Rocky and his fellow cats run liquor for a speakeasy. Tracy J. Butler’s main story pairs meticulously drawn Jazz Age settings with gang rivalries and dry humor. The author rates it roughly PG-13.",
-        "ja": "禁酒法時代のセントルイス。ロッキーたち猫の一味が、もぐり酒場のために酒を密輸する。トレイシー・J・バトラーがジャズ時代の街並み、ギャングの抗争、皮肉な笑いを緻密な絵で描く本編。作者の目安はPG-13相当。",
-        "ko": "금주법 시대의 세인트루이스에서 로키와 고양이들이 밀주를 날라 비밀 술집을 꾸려 간다. 트레이시 J. 버틀러의 본편은 재즈 시대의 거리와 갱단의 갈등, 건조한 유머를 세밀한 그림에 담았다. 작가의 관람 등급 기준은 PG-13 정도다."
+        "zh-Hans": "特蕾西·巴特勒创作的英文网络漫画，以美国禁酒令时期圣路易斯的拟人化猫群及私酒交易为题材。",
+        "zh-Hant": "特蕾西・巴特勒創作的英文網路漫畫，以美國禁酒令時期聖路易斯的擬人化貓群及私酒交易為題材。",
+        "en": "Lackadaisy is an English-language webcomic by Tracy Butler about anthropomorphic cats involved in the liquor trade in Prohibition-era St. Louis.",
+        "ja": "トレイシー・バトラーによる英語のウェブ漫画。禁酒法時代の米国セントルイスを舞台に、擬人化された猫たちと酒の密売を描く。",
+        "ko": "트레이시 버틀러가 그린 영어 웹 만화로, 미국 금주법 시대 세인트루이스를 배경으로 의인화된 고양이들과 밀주 거래를 다룬다."
       },
       "status.ongoing": {
         "zh-Hans": "连载中",
@@ -281,10 +281,10 @@
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "禁酒令下的圣路易斯，洛基和一群猫为地下酒吧走私烈酒。特蕾西·巴特勒用细密的复古画风把爵士时代、帮派冲突和冷幽默画进正篇，作者建议约 13 岁以上阅读。",
-    "zh-Hant": "禁酒令下的聖路易，洛基和一群貓替地下酒吧走私烈酒。崔西・巴特勒用細膩的復古畫風描繪爵士年代、幫派衝突與冷面笑話，作者建議約 13 歲以上閱讀。",
-    "en": "In Prohibition-era St. Louis, Rocky and his fellow cats run liquor for a speakeasy. Tracy J. Butler’s main story pairs meticulously drawn Jazz Age settings with gang rivalries and dry humor. The author rates it roughly PG-13.",
-    "ja": "禁酒法時代のセントルイス。ロッキーたち猫の一味が、もぐり酒場のために酒を密輸する。トレイシー・J・バトラーがジャズ時代の街並み、ギャングの抗争、皮肉な笑いを緻密な絵で描く本編。作者の目安はPG-13相当。",
-    "ko": "금주법 시대의 세인트루이스에서 로키와 고양이들이 밀주를 날라 비밀 술집을 꾸려 간다. 트레이시 J. 버틀러의 본편은 재즈 시대의 거리와 갱단의 갈등, 건조한 유머를 세밀한 그림에 담았다. 작가의 관람 등급 기준은 PG-13 정도다."
+    "zh-Hans": "特蕾西·巴特勒创作的英文网络漫画，以美国禁酒令时期圣路易斯的拟人化猫群及私酒交易为题材。",
+    "zh-Hant": "特蕾西・巴特勒創作的英文網路漫畫，以美國禁酒令時期聖路易斯的擬人化貓群及私酒交易為題材。",
+    "en": "Lackadaisy is an English-language webcomic by Tracy Butler about anthropomorphic cats involved in the liquor trade in Prohibition-era St. Louis.",
+    "ja": "トレイシー・バトラーによる英語のウェブ漫画。禁酒法時代の米国セントルイスを舞台に、擬人化された猫たちと酒の密売を描く。",
+    "ko": "트레이시 버틀러가 그린 영어 웹 만화로, 미국 금주법 시대 세인트루이스를 배경으로 의인화된 고양이들과 밀주 거래를 다룬다."
   }
 }

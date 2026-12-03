@@ -9,7 +9,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "召唤从者、御主带队这些游戏里的正经事，到了莉优笔下尽是笑话。收录哔哩哔哩国服发布的《Fate/Grand Order》官方四格第一系列。",
+    description: "哔哩哔哩《FGO》国服官网刊载的莉优四格漫画第一系列中文版，以御主、从者和召唤机制为题材。",
     content_rating: "unknown",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

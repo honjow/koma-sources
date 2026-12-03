@@ -18,11 +18,11 @@
     "defaultLocale": "en",
     "messages": {
       "source.description": {
-        "zh-Hans": "阿拉伯语书目并列独立原创和海外漫画的阿语译本。出版社和独立作者在 GlobalComix 发行分页漫画与竖向条漫。这里可读原站公开的正文和试读，付费章节依原站权限。",
-        "zh-Hant": "阿拉伯語書目並列獨立原創和海外漫畫的阿語譯本。出版社與獨立作者在 GlobalComix 發行分頁漫畫與直式條漫。這裡可讀原站公開的正文與試閱，付費章節依原站權限。",
-        "en": "Independent originals and Arabic translations of comics from abroad share the Arabic catalogue. Publishers and indie creators release traditional page comics and vertical webcomics on GlobalComix. Only public pages and previews are readable here. Paid chapters follow the platform’s access rules.",
-        "ja": "アラビア語のカタログには、インディー作家のオリジナルと海外漫画のアラビア語訳が並ぶ。GlobalComixでは出版社と個人作家がページ形式の漫画や縦読み漫画を配信する。読めるのは公開本文と試し読みで、有料話は配信元の閲覧条件に従う。",
-        "ko": "아랍어 목록에는 독립 창작 만화와 해외 만화의 아랍어 번역본이 나란히 실린다. GlobalComix에서는 출판사와 독립 작가가 페이지형 만화와 세로 스크롤 만화를 발행한다. 공개 본문과 미리보기만 읽을 수 있으며 유료 회차는 원 사이트의 열람 조건을 따른다."
+        "zh-Hans": "数字漫画发行平台 GlobalComix 的阿拉伯语目录，收录独立创作者以该语言发表的作品。",
+        "zh-Hant": "數位漫畫發行平台 GlobalComix 的阿拉伯語目錄，收錄獨立創作者以該語言發表的作品。",
+        "en": "The Arabic-language catalogue of the digital comics platform GlobalComix includes works published by independent creators.",
+        "ja": "デジタル漫画配信プラットフォーム GlobalComix のアラビア語カタログ。独立系の作家が発表した漫画を収録する。",
+        "ko": "디지털 만화 출판 플랫폼 글로벌코믹스의 아랍어 카탈로그로, 독립 창작자가 발표한 만화를 수록한다."
       },
       "listing.popular": {
         "zh-Hans": "热门漫画",
@@ -190,11 +190,11 @@
         "ko": "GlobalComix"
       },
       "description": {
-        "zh-Hans": "阿拉伯语书目并列独立原创和海外漫画的阿语译本。出版社和独立作者在 GlobalComix 发行分页漫画与竖向条漫。这里可读原站公开的正文和试读，付费章节依原站权限。",
-        "zh-Hant": "阿拉伯語書目並列獨立原創和海外漫畫的阿語譯本。出版社與獨立作者在 GlobalComix 發行分頁漫畫與直式條漫。這裡可讀原站公開的正文與試閱，付費章節依原站權限。",
-        "en": "Independent originals and Arabic translations of comics from abroad share the Arabic catalogue. Publishers and indie creators release traditional page comics and vertical webcomics on GlobalComix. Only public pages and previews are readable here. Paid chapters follow the platform’s access rules.",
-        "ja": "アラビア語のカタログには、インディー作家のオリジナルと海外漫画のアラビア語訳が並ぶ。GlobalComixでは出版社と個人作家がページ形式の漫画や縦読み漫画を配信する。読めるのは公開本文と試し読みで、有料話は配信元の閲覧条件に従う。",
-        "ko": "아랍어 목록에는 독립 창작 만화와 해외 만화의 아랍어 번역본이 나란히 실린다. GlobalComix에서는 출판사와 독립 작가가 페이지형 만화와 세로 스크롤 만화를 발행한다. 공개 본문과 미리보기만 읽을 수 있으며 유료 회차는 원 사이트의 열람 조건을 따른다."
+        "zh-Hans": "数字漫画发行平台 GlobalComix 的阿拉伯语目录，收录独立创作者以该语言发表的作品。",
+        "zh-Hant": "數位漫畫發行平台 GlobalComix 的阿拉伯語目錄，收錄獨立創作者以該語言發表的作品。",
+        "en": "The Arabic-language catalogue of the digital comics platform GlobalComix includes works published by independent creators.",
+        "ja": "デジタル漫画配信プラットフォーム GlobalComix のアラビア語カタログ。独立系の作家が発表した漫画を収録する。",
+        "ko": "디지털 만화 출판 플랫폼 글로벌코믹스의 아랍어 카탈로그로, 독립 창작자가 발표한 만화를 수록한다."
       },
       "author": {
         "zh-Hans": "Koma 书源贡献者",
@@ -208,12 +208,12 @@
   "id": "com.globalcomix.ar.koma",
   "nsfw": true,
   "contentRating": "nsfw",
-  "version": "0.1.3",
+  "version": "0.1.4",
   "localizedDescriptions": {
-    "zh-Hans": "阿拉伯语书目并列独立原创和海外漫画的阿语译本。出版社和独立作者在 GlobalComix 发行分页漫画与竖向条漫。这里可读原站公开的正文和试读，付费章节依原站权限。",
-    "zh-Hant": "阿拉伯語書目並列獨立原創和海外漫畫的阿語譯本。出版社與獨立作者在 GlobalComix 發行分頁漫畫與直式條漫。這裡可讀原站公開的正文與試閱，付費章節依原站權限。",
-    "en": "Independent originals and Arabic translations of comics from abroad share the Arabic catalogue. Publishers and indie creators release traditional page comics and vertical webcomics on GlobalComix. Only public pages and previews are readable here. Paid chapters follow the platform’s access rules.",
-    "ja": "アラビア語のカタログには、インディー作家のオリジナルと海外漫画のアラビア語訳が並ぶ。GlobalComixでは出版社と個人作家がページ形式の漫画や縦読み漫画を配信する。読めるのは公開本文と試し読みで、有料話は配信元の閲覧条件に従う。",
-    "ko": "아랍어 목록에는 독립 창작 만화와 해외 만화의 아랍어 번역본이 나란히 실린다. GlobalComix에서는 출판사와 독립 작가가 페이지형 만화와 세로 스크롤 만화를 발행한다. 공개 본문과 미리보기만 읽을 수 있으며 유료 회차는 원 사이트의 열람 조건을 따른다."
+    "zh-Hans": "数字漫画发行平台 GlobalComix 的阿拉伯语目录，收录独立创作者以该语言发表的作品。",
+    "zh-Hant": "數位漫畫發行平台 GlobalComix 的阿拉伯語目錄，收錄獨立創作者以該語言發表的作品。",
+    "en": "The Arabic-language catalogue of the digital comics platform GlobalComix includes works published by independent creators.",
+    "ja": "デジタル漫画配信プラットフォーム GlobalComix のアラビア語カタログ。独立系の作家が発表した漫画を収録する。",
+    "ko": "디지털 만화 출판 플랫폼 글로벌코믹스의 아랍어 카탈로그로, 독립 창작자가 발표한 만화를 수록한다."
   }
 }

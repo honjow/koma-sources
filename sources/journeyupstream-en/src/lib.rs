@@ -8,7 +8,7 @@ const CLIENT: &str = "Koma-Source-journeyupstream-en/0.1.0";
 const HAS_SETTINGS: bool = true;
 const HAS_FILTERS: bool = true;
 const ORDER_KEY: &str = "chapterOrder_ju";
-const DESCRIPTION: &str = "A mismatched band of animals sets out together in Minna Sundberg’s full-color adventure. Their encounters and choices give the comic an episodic way to explore Christian faith. The author recommends it for teens and older readers.";
+const DESCRIPTION: &str = "Journey Upstream is an English-language full-color webcomic by Minna Sundberg that explores Christian faith through the journey of anthropomorphic animals.";
 const METADATA: &[u8] = include_bytes!("../metadata.json");
 const SOURCE_INFO: SourceInfo = SourceInfo {
     id: ID,

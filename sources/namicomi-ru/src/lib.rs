@@ -19,7 +19,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "ru",
     author: "Koma source contributors",
-    description: "Uncanny city streets, survival in other worlds, and lighthearted animal stories all turn up in NamiComi’s Russian catalogue. Read public chapters of indie originals and Russian translations.",
+    description: "The Russian catalog of NamiComi, a platform for self-published comics. It lists works published by their creators, some of which also have editions in other languages.",
     content_rating: "safe",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

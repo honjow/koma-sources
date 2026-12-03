@@ -32,7 +32,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "以繁體中文翻譯的日漫為主，也收錄中國原創連載，有些作品還附單行本和番外篇。",
+    description: "拷貝漫畫的繁體中文書庫收錄日本漫畫譯本及中國原創連載，部分作品同時提供連載分話、單行本與番外篇。",
     content_rating: "unknown",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

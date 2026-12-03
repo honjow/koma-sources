@@ -63,7 +63,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "追日漫的中文連載時，有時也能找到同一部作品的單行本或番外篇。少年、少女和青年漫畫都有，書庫含成人向作品。",
+    description: "92漫畫（九二漫畫）的中文目錄以日本漫畫譯本為主，包含連載分話、單行本與番外篇，書庫內含成人向作品。",
     content_rating: "nsfw",
 };
 

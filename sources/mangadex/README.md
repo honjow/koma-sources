@@ -2,7 +2,7 @@
 
 ## 书源简介
 
-The same comic can have community translations in several languages, sometimes with different versions from different groups. English is the default, and each translation progresses at its own pace. Only chapters hosted on MangaDex are included.
+以社区投稿为基础的多语言漫画平台，收录各地漫画及其多语种译本，同一作品下按语言与译组标注章节。
 
 独立源 `org.mangadex.koma`，API 0.2，语言 en。既有 `mdx:` 漫画 ID、`ch:` 章节身份、原官方图标和[资产归属](ASSET_SOURCES.md)保持。普通公开搜索/列表/详情/Home、精确章节恢复和既有筛选保持；不跟随外部提供方体。
 

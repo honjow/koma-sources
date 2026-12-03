@@ -1,5 +1,5 @@
 {
-  "version": "0.1.4",
+  "version": "0.1.5",
   "homepage": "https://m.90mh.cc",
   "localizedNames": {
     "zh-Hans": "90漫画网",
@@ -21,31 +21,31 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "日漫既有单行本，也有独立短篇，旁边还能翻到韩漫译本和国产连载。校园恋爱、冒险与科幻都有，也收录成人向作品。",
-        "zh-Hant": "日漫既有單行本也有獨立短篇，還能找到韓漫中文譯本和中國原創連載。校園戀愛、冒險和科幻都有，也收錄成人向作品。",
-        "en": "Japanese manga come in collected volumes and one-shots, alongside Korean comics in Chinese translation and original Chinese serials. Genres range from school romance to science fiction and adventure. Includes adult titles.",
-        "ja": "日本漫画の単行本や読み切りのほか、韓国漫画の中国語訳や中国オリジナルの連載も読める。学園恋愛、冒険、SFなどが揃い、成人向け作品も含む。",
-        "ko": "일본 만화의 단행본과 단편에 더해 한국 만화의 중국어 번역본과 중국 창작 연재작도 있다. 학원 로맨스, 모험, SF를 두루 다루며 성인용 작품이 포함되어 있다."
+        "zh-Hans": "90漫画网汇集日本漫画单行本与独立短篇，并收录韩国条漫与国产连载的中文版本，题材涵盖恋爱、冒险与科幻，含成人向作品。",
+        "zh-Hant": "90漫畫網匯集日本漫畫單行本與獨立短篇，並收錄韓國條漫與國產連載的中文版本，題材涵蓋戀愛、冒險與科幻，含成人向作品。",
+        "en": "90Manhua gathers Japanese tankōbon and one-shots alongside Chinese editions of Korean webtoons and domestic serials across romance, adventure, and sci-fi, including adult titles.",
+        "ja": "90漫画網は日本漫画の単行本・読み切りに加え、韓国ウェブトゥーンや中国連載を中国語で収録し、恋愛・冒険・SFおよび成人向け作品を扱う。",
+        "ko": "90만화망은 일본 만화 단행본·단편과 함께 한국 웹툰 및 중국 연재작의 중국어판을 수록하며 로맨스·모험·SF와 성인용 작품을 포함한다."
       }
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "日漫既有单行本，也有独立短篇，旁边还能翻到韩漫译本和国产连载。校园恋爱、冒险与科幻都有，也收录成人向作品。",
-    "zh-Hant": "日漫既有單行本也有獨立短篇，還能找到韓漫中文譯本和中國原創連載。校園戀愛、冒險和科幻都有，也收錄成人向作品。",
-    "en": "Japanese manga come in collected volumes and one-shots, alongside Korean comics in Chinese translation and original Chinese serials. Genres range from school romance to science fiction and adventure. Includes adult titles.",
-    "ja": "日本漫画の単行本や読み切りのほか、韓国漫画の中国語訳や中国オリジナルの連載も読める。学園恋愛、冒険、SFなどが揃い、成人向け作品も含む。",
-    "ko": "일본 만화의 단행본과 단편에 더해 한국 만화의 중국어 번역본과 중국 창작 연재작도 있다. 학원 로맨스, 모험, SF를 두루 다루며 성인용 작품이 포함되어 있다."
+    "zh-Hans": "90漫画网汇集日本漫画单行本与独立短篇，并收录韩国条漫与国产连载的中文版本，题材涵盖恋爱、冒险与科幻，含成人向作品。",
+    "zh-Hant": "90漫畫網匯集日本漫畫單行本與獨立短篇，並收錄韓國條漫與國產連載的中文版本，題材涵蓋戀愛、冒險與科幻，含成人向作品。",
+    "en": "90Manhua gathers Japanese tankōbon and one-shots alongside Chinese editions of Korean webtoons and domestic serials across romance, adventure, and sci-fi, including adult titles.",
+    "ja": "90漫画網は日本漫画の単行本・読み切りに加え、韓国ウェブトゥーンや中国連載を中国語で収録し、恋愛・冒険・SFおよび成人向け作品を扱う。",
+    "ko": "90만화망은 일본 만화 단행본·단편과 함께 한국 웹툰 및 중국 연재작의 중국어판을 수록하며 로맨스·모험·SF와 성인용 작품을 포함한다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hant",
     "texts": {
       "description": {
-        "zh-Hans": "日漫既有单行本，也有独立短篇，旁边还能翻到韩漫译本和国产连载。校园恋爱、冒险与科幻都有，也收录成人向作品。",
-        "zh-Hant": "日漫既有單行本也有獨立短篇，還能找到韓漫中文譯本和中國原創連載。校園戀愛、冒險和科幻都有，也收錄成人向作品。",
-        "en": "Japanese manga come in collected volumes and one-shots, alongside Korean comics in Chinese translation and original Chinese serials. Genres range from school romance to science fiction and adventure. Includes adult titles.",
-        "ja": "日本漫画の単行本や読み切りのほか、韓国漫画の中国語訳や中国オリジナルの連載も読める。学園恋愛、冒険、SFなどが揃い、成人向け作品も含む。",
-        "ko": "일본 만화의 단행본과 단편에 더해 한국 만화의 중국어 번역본과 중국 창작 연재작도 있다. 학원 로맨스, 모험, SF를 두루 다루며 성인용 작품이 포함되어 있다."
+        "zh-Hans": "90漫画网汇集日本漫画单行本与独立短篇，并收录韩国条漫与国产连载的中文版本，题材涵盖恋爱、冒险与科幻，含成人向作品。",
+        "zh-Hant": "90漫畫網匯集日本漫畫單行本與獨立短篇，並收錄韓國條漫與國產連載的中文版本，題材涵蓋戀愛、冒險與科幻，含成人向作品。",
+        "en": "90Manhua gathers Japanese tankōbon and one-shots alongside Chinese editions of Korean webtoons and domestic serials across romance, adventure, and sci-fi, including adult titles.",
+        "ja": "90漫画網は日本漫画の単行本・読み切りに加え、韓国ウェブトゥーンや中国連載を中国語で収録し、恋愛・冒険・SFおよび成人向け作品を扱う。",
+        "ko": "90만화망은 일본 만화 단행본·단편과 함께 한국 웹툰 및 중국 연재작의 중국어판을 수록하며 로맨스·모험·SF와 성인용 작품을 포함한다."
       }
     }
   }

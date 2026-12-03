@@ -339,11 +339,11 @@
         "ko": "현재 호스트에서 필요한 이미지 복원을 지원하지 않습니다."
       },
       "source.description": {
-        "zh-Hans": "始于 DeNA 创办的手机漫画周刊，孕育了《恋爱禁止的世界》，也刊载《我的死亡旗标毫无止境》这样的网文改编。可读章节以原站向访客开放的内容为准。",
-        "zh-Hant": "從 DeNA 創辦的手機漫畫週刊起家，孕育了《戀愛與謊言》，也刊登《我的死亡旗標毫無止境》這類網路小說改編。可讀話數以原站對訪客公開的內容為準。",
-        "en": "Originally launched by DeNA as a weekly manga magazine for phones, MangaBox was home to Love and Lies and publishes web-novel adaptations such as My Death Flags Show No Sign of Ending. You can read the chapters open to guests.",
-        "ja": "DeNAが創刊した週刊の漫画アプリから生まれた『恋と嘘』に、ウェブ小説を漫画化した『俺の死亡フラグが留まるところを知らない』。こうしたオリジナル連載やコミカライズのうち、配信元でログインなしに公開されている話を読める。",
-        "ko": "DeNA가 창간한 모바일 주간 만화지에서 《사랑과 거짓말》이 나왔고, 《내 사망 플래그가 그칠 줄 모른다》 같은 웹소설 각색작도 연재된다. 원래 사이트에서 비회원에게 공개한 회차를 읽을 수 있다."
+        "zh-Hans": "由日本公司 DeNA 创办的日语漫画平台，最初以手机漫画杂志形式发行，刊载原创连载与改编作品。",
+        "zh-Hant": "由日本公司 DeNA 創辦的日語漫畫平台，最初以手機漫畫雜誌形式發行，刊載原創連載與改編作品。",
+        "en": "MangaBox is a Japanese comics platform founded by DeNA as a mobile manga magazine. It publishes original series and adaptations.",
+        "ja": "マンガボックスはDeNAが携帯端末向け漫画雑誌として創刊した日本の漫画配信サービス。オリジナル連載や漫画化作品を掲載する。",
+        "ko": "망가박스는 일본 기업 DeNA가 모바일 만화 잡지로 시작한 일본어 만화 플랫폼으로, 오리지널 연재작과 각색 만화를 게재한다."
       },
       "filter.provider": {
         "zh-Hans": "原站顺序",
@@ -365,11 +365,11 @@
         "ko": "MangaBox (일본어)"
       },
       "description": {
-        "zh-Hans": "始于 DeNA 创办的手机漫画周刊，孕育了《恋爱禁止的世界》，也刊载《我的死亡旗标毫无止境》这样的网文改编。可读章节以原站向访客开放的内容为准。",
-        "zh-Hant": "從 DeNA 創辦的手機漫畫週刊起家，孕育了《戀愛與謊言》，也刊登《我的死亡旗標毫無止境》這類網路小說改編。可讀話數以原站對訪客公開的內容為準。",
-        "en": "Originally launched by DeNA as a weekly manga magazine for phones, MangaBox was home to Love and Lies and publishes web-novel adaptations such as My Death Flags Show No Sign of Ending. You can read the chapters open to guests.",
-        "ja": "DeNAが創刊した週刊の漫画アプリから生まれた『恋と嘘』に、ウェブ小説を漫画化した『俺の死亡フラグが留まるところを知らない』。こうしたオリジナル連載やコミカライズのうち、配信元でログインなしに公開されている話を読める。",
-        "ko": "DeNA가 창간한 모바일 주간 만화지에서 《사랑과 거짓말》이 나왔고, 《내 사망 플래그가 그칠 줄 모른다》 같은 웹소설 각색작도 연재된다. 원래 사이트에서 비회원에게 공개한 회차를 읽을 수 있다."
+        "zh-Hans": "由日本公司 DeNA 创办的日语漫画平台，最初以手机漫画杂志形式发行，刊载原创连载与改编作品。",
+        "zh-Hant": "由日本公司 DeNA 創辦的日語漫畫平台，最初以手機漫畫雜誌形式發行，刊載原創連載與改編作品。",
+        "en": "MangaBox is a Japanese comics platform founded by DeNA as a mobile manga magazine. It publishes original series and adaptations.",
+        "ja": "マンガボックスはDeNAが携帯端末向け漫画雑誌として創刊した日本の漫画配信サービス。オリジナル連載や漫画化作品を掲載する。",
+        "ko": "망가박스는 일본 기업 DeNA가 모바일 만화 잡지로 시작한 일본어 만화 플랫폼으로, 오리지널 연재작과 각색 만화를 게재한다."
       }
     }
   },
@@ -416,12 +416,12 @@
       "processing": "Official native 229x229 touch artwork. Retain the original white mark at native pixel scale; reconstruct only its blue underlay from unshadowed official background samples to remove the diagonal UI shadow/rounded mask, then crop blue padding to 159x159. No glyph redraw or upscaling. Original and reconstruction are reviewed together."
     }
   },
-  "version": "0.1.4",
+  "version": "0.1.5",
   "localizedDescriptions": {
-    "zh-Hans": "始于 DeNA 创办的手机漫画周刊，孕育了《恋爱禁止的世界》，也刊载《我的死亡旗标毫无止境》这样的网文改编。可读章节以原站向访客开放的内容为准。",
-    "zh-Hant": "從 DeNA 創辦的手機漫畫週刊起家，孕育了《戀愛與謊言》，也刊登《我的死亡旗標毫無止境》這類網路小說改編。可讀話數以原站對訪客公開的內容為準。",
-    "en": "Originally launched by DeNA as a weekly manga magazine for phones, MangaBox was home to Love and Lies and publishes web-novel adaptations such as My Death Flags Show No Sign of Ending. You can read the chapters open to guests.",
-    "ja": "DeNAが創刊した週刊の漫画アプリから生まれた『恋と嘘』に、ウェブ小説を漫画化した『俺の死亡フラグが留まるところを知らない』。こうしたオリジナル連載やコミカライズのうち、配信元でログインなしに公開されている話を読める。",
-    "ko": "DeNA가 창간한 모바일 주간 만화지에서 《사랑과 거짓말》이 나왔고, 《내 사망 플래그가 그칠 줄 모른다》 같은 웹소설 각색작도 연재된다. 원래 사이트에서 비회원에게 공개한 회차를 읽을 수 있다."
+    "zh-Hans": "由日本公司 DeNA 创办的日语漫画平台，最初以手机漫画杂志形式发行，刊载原创连载与改编作品。",
+    "zh-Hant": "由日本公司 DeNA 創辦的日語漫畫平台，最初以手機漫畫雜誌形式發行，刊載原創連載與改編作品。",
+    "en": "MangaBox is a Japanese comics platform founded by DeNA as a mobile manga magazine. It publishes original series and adaptations.",
+    "ja": "マンガボックスはDeNAが携帯端末向け漫画雑誌として創刊した日本の漫画配信サービス。オリジナル連載や漫画化作品を掲載する。",
+    "ko": "망가박스는 일본 기업 DeNA가 모바일 만화 잡지로 시작한 일본어 만화 플랫폼으로, 오리지널 연재작과 각색 만화를 게재한다."
   }
 }

@@ -1,12 +1,12 @@
 {
   "localizedDescriptions": {
-    "zh-Hans": "来自中国、韩国、日本等地的漫画多以英文彩色条漫连载。奇幻和动作故事之外，也有喜剧与科幻。已开放的话可以直接读，付费章节仍锁定。",
-    "zh-Hant": "來自中國、韓國、日本等地的漫畫，多以英語彩色條漫連載。想看奇幻、動作，也找得到喜劇和科幻。可讀原站開放的話數，付費章節仍維持鎖定。",
-    "en": "Comics from China, South Korea, Japan, and elsewhere run in English, often in full-color vertical episodes. The selection spans action, fantasy, comedy, and science fiction. Public episodes are readable, while paid ones remain locked.",
-    "ja": "中国、韓国、日本などの漫画を英語で読める。カラーの縦読み連載が多く、アクションやファンタジー、コメディ、SFが並ぶ。閲覧できるのは公開話で、有料話はロックされている。",
-    "ko": "중국, 한국, 일본 등에서 온 만화가 영어로 연재된다. 컬러 세로 스크롤 작품이 많고 액션, 판타지, 코미디, SF를 만날 수 있다. 공개 회차를 읽을 수 있으며 유료 회차는 잠겨 있다."
+    "zh-Hans": "以英文发行网络漫画的数字平台，收录中国、韩国和日本等地的漫画译作，以全彩条漫连载为主。",
+    "zh-Hant": "以英文發行網路漫畫的數位平台，收錄中國、韓國和日本等地的漫畫譯作，以全彩條漫連載為主。",
+    "en": "WebComics publishes comics from China, South Korea, Japan and elsewhere in English, primarily as full-color vertical serials.",
+    "ja": "WebComicsは中国、韓国、日本などの漫画を英訳で配信するプラットフォーム。フルカラーの縦読み連載を主に掲載する。",
+    "ko": "WebComics는 중국, 한국, 일본 등 여러 지역의 만화를 영어로 발행하며 컬러 세로 스크롤 연재작을 중심으로 수록한다."
   },
-  "version": "0.1.3",
+  "version": "0.1.4",
   "icon": "icon.png",
   "nsfw": false,
   "contentRating": "safe",
@@ -347,11 +347,11 @@
         "ko": "일요일"
       },
       "source.description": {
-        "zh-Hans": "来自中国、韩国、日本等地的漫画多以英文彩色条漫连载。奇幻和动作故事之外，也有喜剧与科幻。已开放的话可以直接读，付费章节仍锁定。",
-        "zh-Hant": "來自中國、韓國、日本等地的漫畫，多以英語彩色條漫連載。想看奇幻、動作，也找得到喜劇和科幻。可讀原站開放的話數，付費章節仍維持鎖定。",
-        "en": "Comics from China, South Korea, Japan, and elsewhere run in English, often in full-color vertical episodes. The selection spans action, fantasy, comedy, and science fiction. Public episodes are readable, while paid ones remain locked.",
-        "ja": "中国、韓国、日本などの漫画を英語で読める。カラーの縦読み連載が多く、アクションやファンタジー、コメディ、SFが並ぶ。閲覧できるのは公開話で、有料話はロックされている。",
-        "ko": "중국, 한국, 일본 등에서 온 만화가 영어로 연재된다. 컬러 세로 스크롤 작품이 많고 액션, 판타지, 코미디, SF를 만날 수 있다. 공개 회차를 읽을 수 있으며 유료 회차는 잠겨 있다."
+        "zh-Hans": "以英文发行网络漫画的数字平台，收录中国、韩国和日本等地的漫画译作，以全彩条漫连载为主。",
+        "zh-Hant": "以英文發行網路漫畫的數位平台，收錄中國、韓國和日本等地的漫畫譯作，以全彩條漫連載為主。",
+        "en": "WebComics publishes comics from China, South Korea, Japan and elsewhere in English, primarily as full-color vertical serials.",
+        "ja": "WebComicsは中国、韓国、日本などの漫画を英訳で配信するプラットフォーム。フルカラーの縦読み連載を主に掲載する。",
+        "ko": "WebComics는 중국, 한국, 일본 등 여러 지역의 만화를 영어로 발행하며 컬러 세로 스크롤 연재작을 중심으로 수록한다."
       },
       "chapter.limited": {
         "zh-Hans": "[访客范围外]",
@@ -401,11 +401,11 @@
         "ko": "WebComics (영어 엄선작)"
       },
       "description": {
-        "zh-Hans": "来自中国、韩国、日本等地的漫画多以英文彩色条漫连载。奇幻和动作故事之外，也有喜剧与科幻。已开放的话可以直接读，付费章节仍锁定。",
-        "zh-Hant": "來自中國、韓國、日本等地的漫畫，多以英語彩色條漫連載。想看奇幻、動作，也找得到喜劇和科幻。可讀原站開放的話數，付費章節仍維持鎖定。",
-        "en": "Comics from China, South Korea, Japan, and elsewhere run in English, often in full-color vertical episodes. The selection spans action, fantasy, comedy, and science fiction. Public episodes are readable, while paid ones remain locked.",
-        "ja": "中国、韓国、日本などの漫画を英語で読める。カラーの縦読み連載が多く、アクションやファンタジー、コメディ、SFが並ぶ。閲覧できるのは公開話で、有料話はロックされている。",
-        "ko": "중국, 한국, 일본 등에서 온 만화가 영어로 연재된다. 컬러 세로 스크롤 작품이 많고 액션, 판타지, 코미디, SF를 만날 수 있다. 공개 회차를 읽을 수 있으며 유료 회차는 잠겨 있다."
+        "zh-Hans": "以英文发行网络漫画的数字平台，收录中国、韩国和日本等地的漫画译作，以全彩条漫连载为主。",
+        "zh-Hant": "以英文發行網路漫畫的數位平台，收錄中國、韓國和日本等地的漫畫譯作，以全彩條漫連載為主。",
+        "en": "WebComics publishes comics from China, South Korea, Japan and elsewhere in English, primarily as full-color vertical serials.",
+        "ja": "WebComicsは中国、韓国、日本などの漫画を英訳で配信するプラットフォーム。フルカラーの縦読み連載を主に掲載する。",
+        "ko": "WebComics는 중국, 한국, 일본 등 여러 지역의 만화를 영어로 발행하며 컬러 세로 스크롤 연재작을 중심으로 수록한다."
       }
     }
   },

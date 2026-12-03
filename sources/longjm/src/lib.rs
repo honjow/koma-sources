@@ -41,7 +41,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "中文成人漫画既有逐话更新的长篇，也有完结系列和独立短篇。有些短篇用三维渲染呈现，画面和手绘作品很不一样。",
+    description: "龙禁漫收录中文成人向连载与完结漫画，其中部分短篇采用三维渲染画面制作。",
     content_rating: "nsfw",
 };
 

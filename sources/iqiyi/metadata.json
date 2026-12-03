@@ -30,32 +30,32 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "爱奇艺叭嗒的全彩连载里，修仙和都市恋爱常能看到网文改编，也有悬疑故事。部分章节需在爱奇艺购买。",
-        "zh-Hant": "愛奇藝叭嗒的全彩連載裡，修仙和都會戀愛常見網路小說改編，也有懸疑故事。部分章節須在愛奇藝購買。",
-        "en": "iQIYI’s Bada comics include full-color cultivation and modern romance serials adapted from web novels, as well as mysteries. Some chapters require a purchase through iQIYI.",
-        "ja": "愛奇芸の叭嗒には、ウェブ小説を原作とする修仙ものや都会の恋愛もの、サスペンスなどのカラー連載が揃う。一部の話は愛奇芸での購入が必要。",
-        "ko": "아이치이의 바다 만화에서는 웹소설을 각색한 선협물과 도시 로맨스, 미스터리 등 컬러 연재작을 볼 수 있다. 일부 회차는 아이치이에서 구매해야 한다."
+        "zh-Hans": "叭嗒漫画是爱奇艺旗下的中文漫画品牌，刊载由网络小说改编的全彩连载，题材涵盖修仙、都市恋爱和悬疑。",
+        "zh-Hant": "叭嗒漫畫是愛奇藝旗下的中文漫畫品牌，刊載由網路小說改編的全彩連載，題材涵蓋修仙、都會戀愛和懸疑。",
+        "en": "Bada Comics is iQIYI’s Chinese-language comics brand. It publishes full-color serials adapted from web novels in genres including cultivation fantasy, contemporary romance and suspense.",
+        "ja": "叭嗒漫画は愛奇芸（iQIYI）の中国語漫画ブランドで、ウェブ小説を原作とするフルカラー連載を掲載する。修仙、現代恋愛、サスペンスなどを扱う。",
+        "ko": "바다만화는 아이치이의 중국어 만화 브랜드로, 수련 판타지·현대 로맨스·서스펜스 등 웹소설 원작의 풀컬러 연재물을 게재한다."
       }
     }
   },
-  "version": "0.1.10",
+  "version": "0.1.11",
   "localizedDescriptions": {
-    "zh-Hans": "爱奇艺叭嗒的全彩连载里，修仙和都市恋爱常能看到网文改编，也有悬疑故事。部分章节需在爱奇艺购买。",
-    "zh-Hant": "愛奇藝叭嗒的全彩連載裡，修仙和都會戀愛常見網路小說改編，也有懸疑故事。部分章節須在愛奇藝購買。",
-    "en": "iQIYI’s Bada comics include full-color cultivation and modern romance serials adapted from web novels, as well as mysteries. Some chapters require a purchase through iQIYI.",
-    "ja": "愛奇芸の叭嗒には、ウェブ小説を原作とする修仙ものや都会の恋愛もの、サスペンスなどのカラー連載が揃う。一部の話は愛奇芸での購入が必要。",
-    "ko": "아이치이의 바다 만화에서는 웹소설을 각색한 선협물과 도시 로맨스, 미스터리 등 컬러 연재작을 볼 수 있다. 일부 회차는 아이치이에서 구매해야 한다."
+    "zh-Hans": "叭嗒漫画是爱奇艺旗下的中文漫画品牌，刊载由网络小说改编的全彩连载，题材涵盖修仙、都市恋爱和悬疑。",
+    "zh-Hant": "叭嗒漫畫是愛奇藝旗下的中文漫畫品牌，刊載由網路小說改編的全彩連載，題材涵蓋修仙、都會戀愛和懸疑。",
+    "en": "Bada Comics is iQIYI’s Chinese-language comics brand. It publishes full-color serials adapted from web novels in genres including cultivation fantasy, contemporary romance and suspense.",
+    "ja": "叭嗒漫画は愛奇芸（iQIYI）の中国語漫画ブランドで、ウェブ小説を原作とするフルカラー連載を掲載する。修仙、現代恋愛、サスペンスなどを扱う。",
+    "ko": "바다만화는 아이치이의 중국어 만화 브랜드로, 수련 판타지·현대 로맨스·서스펜스 등 웹소설 원작의 풀컬러 연재물을 게재한다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hant",
     "texts": {
       "description": {
-        "zh-Hans": "爱奇艺叭嗒的全彩连载里，修仙和都市恋爱常能看到网文改编，也有悬疑故事。部分章节需在爱奇艺购买。",
-        "zh-Hant": "愛奇藝叭嗒的全彩連載裡，修仙和都會戀愛常見網路小說改編，也有懸疑故事。部分章節須在愛奇藝購買。",
-        "en": "iQIYI’s Bada comics include full-color cultivation and modern romance serials adapted from web novels, as well as mysteries. Some chapters require a purchase through iQIYI.",
-        "ja": "愛奇芸の叭嗒には、ウェブ小説を原作とする修仙ものや都会の恋愛もの、サスペンスなどのカラー連載が揃う。一部の話は愛奇芸での購入が必要。",
-        "ko": "아이치이의 바다 만화에서는 웹소설을 각색한 선협물과 도시 로맨스, 미스터리 등 컬러 연재작을 볼 수 있다. 일부 회차는 아이치이에서 구매해야 한다."
+        "zh-Hans": "叭嗒漫画是爱奇艺旗下的中文漫画品牌，刊载由网络小说改编的全彩连载，题材涵盖修仙、都市恋爱和悬疑。",
+        "zh-Hant": "叭嗒漫畫是愛奇藝旗下的中文漫畫品牌，刊載由網路小說改編的全彩連載，題材涵蓋修仙、都會戀愛和懸疑。",
+        "en": "Bada Comics is iQIYI’s Chinese-language comics brand. It publishes full-color serials adapted from web novels in genres including cultivation fantasy, contemporary romance and suspense.",
+        "ja": "叭嗒漫画は愛奇芸（iQIYI）の中国語漫画ブランドで、ウェブ小説を原作とするフルカラー連載を掲載する。修仙、現代恋愛、サスペンスなどを扱う。",
+        "ko": "바다만화는 아이치이의 중국어 만화 브랜드로, 수련 판타지·현대 로맨스·서스펜스 등 웹소설 원작의 풀컬러 연재물을 게재한다."
       }
     }
   }

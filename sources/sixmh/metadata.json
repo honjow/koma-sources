@@ -1,23 +1,23 @@
 {
-  "version": "0.1.15",
+  "version": "0.1.16",
   "supportsFilters": false,
   "localizedDescriptions": {
-    "zh-Hans": "都市异能和玄幻长篇占了不少篇幅，日式异世界冒险也有中文译本。连载逐话更新，已下架的作品可能还看得到书名，正文已经撤下。书目整体标为成人向。",
-    "zh-Hant": "想追都市異能或玄幻長篇，可以接著讀逐話更新的華語漫畫，也有日系異世界作品的中文譯本。已下架的作品可能仍顯示書名，正文無法閱讀。書目整體標為成人向。",
-    "en": "Urban supernatural stories and long-running Chinese fantasy share the catalogue with Japanese isekai manga in Chinese translation. Serials update chapter by chapter. A title can remain listed after its pages have been taken down. The catalogue is marked adult.",
-    "ja": "都市異能ものや玄幻の長編中国漫画に加え、日本の異世界漫画も中国語訳で読める。連載は話ごとに更新。配信終了後も作品名だけ残る場合がある。書目全体は成人向け扱い。",
-    "ko": "도시 초능력물과 중국 현환 장편이 꾸준히 이어지고, 일본 이세계 만화의 중국어 번역본도 만날 수 있다. 내려간 작품은 제목이 남아 있어도 본문을 읽을 수 없다. 전체 목록은 성인용으로 표시된다."
+    "zh-Hans": "六漫画刊载中国都市异能与玄幻网络连载，以及日本异世界漫画中文译本（部分下架作品仅余标题，整体标为成人向）。",
+    "zh-Hant": "六漫畫刊載中國都市異能與玄幻網路連載，以及日本異世界漫畫中文譯本（部分下架作品僅餘標題，整體標為成人向）。",
+    "en": "SixMH lists Chinese urban ability and fantasy webcomics alongside Chinese translations of Japanese isekai series; some removed titles remain as stubs and the library is rated adult.",
+    "ja": "六漫画は中国の都市異能・玄幻ウェブ連載および日本の異世界漫画中国語訳を掲載。一部削除済みタイトルの記載が残るほか、全体が成人向け区分となっている。",
+    "ko": "식스만화(SixMH)는 중국 도시 이능력·현환 웹코믹과 일본 이세계 만화 중국어 번역본을 수록하며 일부 삭제된 작품은 제목만 남아 있고 전체 성인 등급으로 분류된다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hans",
     "texts": {
       "description": {
-        "zh-Hans": "都市异能和玄幻长篇占了不少篇幅，日式异世界冒险也有中文译本。连载逐话更新，已下架的作品可能还看得到书名，正文已经撤下。书目整体标为成人向。",
-        "zh-Hant": "想追都市異能或玄幻長篇，可以接著讀逐話更新的華語漫畫，也有日系異世界作品的中文譯本。已下架的作品可能仍顯示書名，正文無法閱讀。書目整體標為成人向。",
-        "en": "Urban supernatural stories and long-running Chinese fantasy share the catalogue with Japanese isekai manga in Chinese translation. Serials update chapter by chapter. A title can remain listed after its pages have been taken down. The catalogue is marked adult.",
-        "ja": "都市異能ものや玄幻の長編中国漫画に加え、日本の異世界漫画も中国語訳で読める。連載は話ごとに更新。配信終了後も作品名だけ残る場合がある。書目全体は成人向け扱い。",
-        "ko": "도시 초능력물과 중국 현환 장편이 꾸준히 이어지고, 일본 이세계 만화의 중국어 번역본도 만날 수 있다. 내려간 작품은 제목이 남아 있어도 본문을 읽을 수 없다. 전체 목록은 성인용으로 표시된다."
+        "zh-Hans": "六漫画刊载中国都市异能与玄幻网络连载，以及日本异世界漫画中文译本（部分下架作品仅余标题，整体标为成人向）。",
+        "zh-Hant": "六漫畫刊載中國都市異能與玄幻網路連載，以及日本異世界漫畫中文譯本（部分下架作品僅餘標題，整體標為成人向）。",
+        "en": "SixMH lists Chinese urban ability and fantasy webcomics alongside Chinese translations of Japanese isekai series; some removed titles remain as stubs and the library is rated adult.",
+        "ja": "六漫画は中国の都市異能・玄幻ウェブ連載および日本の異世界漫画中国語訳を掲載。一部削除済みタイトルの記載が残るほか、全体が成人向け区分となっている。",
+        "ko": "식스만화(SixMH)는 중국 도시 이능력·현환 웹코믹과 일본 이세계 만화 중국어 번역본을 수록하며 일부 삭제된 작품은 제목만 남아 있고 전체 성인 등급으로 분류된다."
       }
     }
   },
@@ -50,11 +50,11 @@
     "defaultLocale": "zh-Hans",
     "messages": {
       "source.description": {
-        "zh-Hans": "都市异能和玄幻长篇占了不少篇幅，日式异世界冒险也有中文译本。连载逐话更新，已下架的作品可能还看得到书名，正文已经撤下。书目整体标为成人向。",
-        "zh-Hant": "想追都市異能或玄幻長篇，可以接著讀逐話更新的華語漫畫，也有日系異世界作品的中文譯本。已下架的作品可能仍顯示書名，正文無法閱讀。書目整體標為成人向。",
-        "en": "Urban supernatural stories and long-running Chinese fantasy share the catalogue with Japanese isekai manga in Chinese translation. Serials update chapter by chapter. A title can remain listed after its pages have been taken down. The catalogue is marked adult.",
-        "ja": "都市異能ものや玄幻の長編中国漫画に加え、日本の異世界漫画も中国語訳で読める。連載は話ごとに更新。配信終了後も作品名だけ残る場合がある。書目全体は成人向け扱い。",
-        "ko": "도시 초능력물과 중국 현환 장편이 꾸준히 이어지고, 일본 이세계 만화의 중국어 번역본도 만날 수 있다. 내려간 작품은 제목이 남아 있어도 본문을 읽을 수 없다. 전체 목록은 성인용으로 표시된다."
+        "zh-Hans": "六漫画刊载中国都市异能与玄幻网络连载，以及日本异世界漫画中文译本（部分下架作品仅余标题，整体标为成人向）。",
+        "zh-Hant": "六漫畫刊載中國都市異能與玄幻網路連載，以及日本異世界漫畫中文譯本（部分下架作品僅餘標題，整體標為成人向）。",
+        "en": "SixMH lists Chinese urban ability and fantasy webcomics alongside Chinese translations of Japanese isekai series; some removed titles remain as stubs and the library is rated adult.",
+        "ja": "六漫画は中国の都市異能・玄幻ウェブ連載および日本の異世界漫画中国語訳を掲載。一部削除済みタイトルの記載が残るほか、全体が成人向け区分となっている。",
+        "ko": "식스만화(SixMH)는 중국 도시 이능력·현환 웹코믹과 일본 이세계 만화 중국어 번역본을 수록하며 일부 삭제된 작품은 제목만 남아 있고 전체 성인 등급으로 분류된다."
       }
     }
   }

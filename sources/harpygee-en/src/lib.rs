@@ -8,7 +8,7 @@ const CLIENT: &str = "Koma-Source-harpygee-en/0.1.0";
 const HAS_SETTINGS: bool = true;
 const HAS_FILTERS: bool = true;
 const ORDER_KEY: &str = "chapterOrder_hg";
-const DESCRIPTION: &str = "Harpy is an elf who can’t use magic, but her cat can cough up weapons. Brianne Drouhard follows her on errands for the local shop, where finding supplies, fighting monsters, and making friends go together.";
+const DESCRIPTION: &str = "Harpy Gee is an English-language fantasy webcomic by Brianne Drouhard about a young elf and her adventures in a small town.";
 const METADATA: &[u8] = include_bytes!("../metadata.json");
 const SOURCE_INFO: SourceInfo = SourceInfo {
     id: ID,

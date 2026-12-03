@@ -1,5 +1,5 @@
 {
-  "version": "0.1.3",
+  "version": "0.1.4",
   "author": "Koma source contributors",
   "nsfw": false,
   "contentRating": "safe",
@@ -200,11 +200,11 @@
         "ko": "최신순"
       },
       "source.description": {
-        "zh-Hans": "日本线下 Cosplay 活动 acosta! 的官方摄影图库，按地区和场次收录池袋等活动现场的扮装返图。",
-        "zh-Hant": "日本線下 Cosplay 活動 acosta! 的官方攝影圖庫，按地區和場次收錄池袋等活動現場的扮裝返圖。",
-        "en": "Official photo gallery of the Japanese cosplay event acosta!, organizing on-location event photography from Ikebukuro and other venues by region and date.",
-        "ja": "日本のコスプレイベント「acosta!」の公式フォトギャラリー。池袋などの会場で行われたイベントの撮影写真を地域・開催回別に掲載する。",
-        "ko": "일본 오프라인 코스프레 행사 ‘acosta!’의 공식 포토 갤러리. 이케부쿠로 등 각 행사장 현장 사진을 지역과 회차별로 모아 놓았다."
+        "zh-Hans": "日本角色扮演活动acosta!的官方摄影档案，收录主办方在池袋等地举办活动的现场相册与扮装人像。",
+        "zh-Hant": "日本角色扮演活動acosta!的官方攝影檔案，收錄主辦單位在池袋等地舉辦活動的現場相簿與扮裝人像。",
+        "en": "The official photo archive of Japan’s acosta! cosplay events contains event galleries and portraits from Ikebukuro and other venues.",
+        "ja": "日本のコスプレイベントacosta!の公式写真アーカイブ。池袋など各会場のイベント写真やコスプレイヤーのポートレートを収録する。",
+        "ko": "일본 코스프레 행사 acosta!의 공식 사진 아카이브로, 이케부쿠로 등 여러 개최지의 현장 사진과 코스플레이어 인물 사진을 수록한다."
       },
       "status.ongoing": {
         "zh-Hans": "连载中",
@@ -409,19 +409,19 @@
         "ko": "acosta! 행사 사진"
       },
       "description": {
-        "zh-Hans": "日本线下 Cosplay 活动 acosta! 的官方摄影图库，按地区和场次收录池袋等活动现场的扮装返图。",
-        "zh-Hant": "日本線下 Cosplay 活動 acosta! 的官方攝影圖庫，按地區和場次收錄池袋等活動現場的扮裝返圖。",
-        "en": "Official photo gallery of the Japanese cosplay event acosta!, organizing on-location event photography from Ikebukuro and other venues by region and date.",
-        "ja": "日本のコスプレイベント「acosta!」の公式フォトギャラリー。池袋などの会場で行われたイベントの撮影写真を地域・開催回別に掲載する。",
-        "ko": "일본 오프라인 코스프레 행사 ‘acosta!’의 공식 포토 갤러리. 이케부쿠로 등 각 행사장 현장 사진을 지역과 회차별로 모아 놓았다."
+        "zh-Hans": "日本角色扮演活动acosta!的官方摄影档案，收录主办方在池袋等地举办活动的现场相册与扮装人像。",
+        "zh-Hant": "日本角色扮演活動acosta!的官方攝影檔案，收錄主辦單位在池袋等地舉辦活動的現場相簿與扮裝人像。",
+        "en": "The official photo archive of Japan’s acosta! cosplay events contains event galleries and portraits from Ikebukuro and other venues.",
+        "ja": "日本のコスプレイベントacosta!の公式写真アーカイブ。池袋など各会場のイベント写真やコスプレイヤーのポートレートを収録する。",
+        "ko": "일본 코스프레 행사 acosta!의 공식 사진 아카이브로, 이케부쿠로 등 여러 개최지의 현장 사진과 코스플레이어 인물 사진을 수록한다."
       }
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "日本线下 Cosplay 活动 acosta! 的官方摄影图库，按地区和场次收录池袋等活动现场的扮装返图。",
-    "zh-Hant": "日本線下 Cosplay 活動 acosta! 的官方攝影圖庫，按地區和場次收錄池袋等活動現場的扮裝返圖。",
-    "en": "Official photo gallery of the Japanese cosplay event acosta!, organizing on-location event photography from Ikebukuro and other venues by region and date.",
-    "ja": "日本のコスプレイベント「acosta!」の公式フォトギャラリー。池袋などの会場で行われたイベントの撮影写真を地域・開催回別に掲載する。",
-    "ko": "일본 오프라인 코스프레 행사 ‘acosta!’의 공식 포토 갤러리. 이케부쿠로 등 각 행사장 현장 사진을 지역과 회차별로 모아 놓았다."
+    "zh-Hans": "日本角色扮演活动acosta!的官方摄影档案，收录主办方在池袋等地举办活动的现场相册与扮装人像。",
+    "zh-Hant": "日本角色扮演活動acosta!的官方攝影檔案，收錄主辦單位在池袋等地舉辦活動的現場相簿與扮裝人像。",
+    "en": "The official photo archive of Japan’s acosta! cosplay events contains event galleries and portraits from Ikebukuro and other venues.",
+    "ja": "日本のコスプレイベントacosta!の公式写真アーカイブ。池袋など各会場のイベント写真やコスプレイヤーのポートレートを収録する。",
+    "ko": "일본 코스프레 행사 acosta!의 공식 사진 아카이브로, 이케부쿠로 등 여러 개최지의 현장 사진과 코스플레이어 인물 사진을 수록한다."
   }
 }

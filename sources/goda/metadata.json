@@ -1,23 +1,23 @@
 {
-  "version": "0.1.14",
+  "version": "0.1.15",
   "supportsFilters": false,
   "localizedDescriptions": {
-    "zh-Hans": "国产网漫与日漫、韩漫的中文译本按话更新。日漫里有校园喜剧和恋爱连载，国产与韩漫书目也收录玄幻和热血动作。",
-    "zh-Hant": "中國網漫與日漫、韓漫的中文譯本逐話更新。日漫裡有校園喜劇和戀愛連載，中國漫畫與韓漫書目也收錄玄幻和熱血動作作品。",
-    "en": "Chinese webcomics update chapter by chapter alongside Chinese translations of Japanese manga and Korean comics. Japanese titles include school comedies and romance, while the Chinese and Korean selections also feature fantasy and action.",
-    "ja": "中国のウェブ漫画と、日本・韓国の漫画の中国語訳を話ごとに更新。日本漫画には学園コメディや恋愛連載、中国・韓国の作品にはファンタジーや熱血アクションもある。",
-    "ko": "중국 웹만화와 일본·한국 만화의 중국어 번역본이 회차별로 올라온다. 일본 만화에는 학원 코미디와 로맨스가 있고, 중국과 한국 작품에는 판타지와 열혈 액션물도 있다."
+    "zh-Hans": "G站漫画收录国产网络漫画及日本、韩国漫画的中文译本，题材涵盖校园喜剧、恋爱、玄幻与热血动作。",
+    "zh-Hant": "G站漫畫收錄國產網路漫畫及日本、韓國漫畫的中文譯本，題材涵蓋校園喜劇、戀愛、玄幻與熱血動作。",
+    "en": "GoDaManhua gathers Chinese webcomics alongside Chinese translations of Japanese and Korean series across school comedy, romance, fantasy, and action genres.",
+    "ja": "G站漫画（GoDa）は中国ウェブコミックおよび日韓作品の中国語翻訳版を掲載し、学園コメディ、恋愛、玄幻、バトルアクションなどを扱う。",
+    "ko": "G다만화(GoDa)는 중국 웹코믹과 한·일 만화의 중국어 번역본을 수록하며 학원 코미디·로맨스·현환·액션 장르를 다룬다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hans",
     "texts": {
       "description": {
-        "zh-Hans": "国产网漫与日漫、韩漫的中文译本按话更新。日漫里有校园喜剧和恋爱连载，国产与韩漫书目也收录玄幻和热血动作。",
-        "zh-Hant": "中國網漫與日漫、韓漫的中文譯本逐話更新。日漫裡有校園喜劇和戀愛連載，中國漫畫與韓漫書目也收錄玄幻和熱血動作作品。",
-        "en": "Chinese webcomics update chapter by chapter alongside Chinese translations of Japanese manga and Korean comics. Japanese titles include school comedies and romance, while the Chinese and Korean selections also feature fantasy and action.",
-        "ja": "中国のウェブ漫画と、日本・韓国の漫画の中国語訳を話ごとに更新。日本漫画には学園コメディや恋愛連載、中国・韓国の作品にはファンタジーや熱血アクションもある。",
-        "ko": "중국 웹만화와 일본·한국 만화의 중국어 번역본이 회차별로 올라온다. 일본 만화에는 학원 코미디와 로맨스가 있고, 중국과 한국 작품에는 판타지와 열혈 액션물도 있다."
+        "zh-Hans": "G站漫画收录国产网络漫画及日本、韩国漫画的中文译本，题材涵盖校园喜剧、恋爱、玄幻与热血动作。",
+        "zh-Hant": "G站漫畫收錄國產網路漫畫及日本、韓國漫畫的中文譯本，題材涵蓋校園喜劇、戀愛、玄幻與熱血動作。",
+        "en": "GoDaManhua gathers Chinese webcomics alongside Chinese translations of Japanese and Korean series across school comedy, romance, fantasy, and action genres.",
+        "ja": "G站漫画（GoDa）は中国ウェブコミックおよび日韓作品の中国語翻訳版を掲載し、学園コメディ、恋愛、玄幻、バトルアクションなどを扱う。",
+        "ko": "G다만화(GoDa)는 중국 웹코믹과 한·일 만화의 중국어 번역본을 수록하며 학원 코미디·로맨스·현환·액션 장르를 다룬다."
       }
     }
   },
@@ -75,11 +75,11 @@
     "defaultLocale": "zh-Hans",
     "messages": {
       "source.description": {
-        "zh-Hans": "国产网漫与日漫、韩漫的中文译本按话更新。日漫里有校园喜剧和恋爱连载，国产与韩漫书目也收录玄幻和热血动作。",
-        "zh-Hant": "中國網漫與日漫、韓漫的中文譯本逐話更新。日漫裡有校園喜劇和戀愛連載，中國漫畫與韓漫書目也收錄玄幻和熱血動作作品。",
-        "en": "Chinese webcomics update chapter by chapter alongside Chinese translations of Japanese manga and Korean comics. Japanese titles include school comedies and romance, while the Chinese and Korean selections also feature fantasy and action.",
-        "ja": "中国のウェブ漫画と、日本・韓国の漫画の中国語訳を話ごとに更新。日本漫画には学園コメディや恋愛連載、中国・韓国の作品にはファンタジーや熱血アクションもある。",
-        "ko": "중국 웹만화와 일본·한국 만화의 중국어 번역본이 회차별로 올라온다. 일본 만화에는 학원 코미디와 로맨스가 있고, 중국과 한국 작품에는 판타지와 열혈 액션물도 있다."
+        "zh-Hans": "G站漫画收录国产网络漫画及日本、韩国漫画的中文译本，题材涵盖校园喜剧、恋爱、玄幻与热血动作。",
+        "zh-Hant": "G站漫畫收錄國產網路漫畫及日本、韓國漫畫的中文譯本，題材涵蓋校園喜劇、戀愛、玄幻與熱血動作。",
+        "en": "GoDaManhua gathers Chinese webcomics alongside Chinese translations of Japanese and Korean series across school comedy, romance, fantasy, and action genres.",
+        "ja": "G站漫画（GoDa）は中国ウェブコミックおよび日韓作品の中国語翻訳版を掲載し、学園コメディ、恋愛、玄幻、バトルアクションなどを扱う。",
+        "ko": "G다만화(GoDa)는 중국 웹코믹과 한·일 만화의 중국어 번역본을 수록하며 학원 코미디·로맨스·현환·액션 장르를 다룬다."
       }
     }
   }

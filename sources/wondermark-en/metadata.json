@@ -2,14 +2,14 @@
   "id": "com.wondermark.en",
   "sourceId": "com.wondermark.en",
   "name": "Wondermark",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "language": "en",
   "homepage": "https://wondermark.com/",
   "nsfw": false,
   "contentRating": "safe",
   "minAppVersion": "1.5.5",
   "icon": "icon.png",
-  "description": "Classical woodcuts and copperplate engravings clipped from 19th-century books and periodicals are recombined with deadpan modern dialogue and dry social commentary. David Malki has published these collage satire strips since 2003, archived by year across more than 1,600 installments.",
+  "description": "English-language collage satire webcomic created by David Malki in 2003, pairing 19th-century Victorian woodcuts and engravings with contemporary humor. Archived by year across more than 1,600 regular strips and extras.",
   "chapterOrder": "oldest_first",
   "capabilities": {
     "filters": false
@@ -20,11 +20,11 @@
     "defaultLocale": "en",
     "messages": {
       "source.description": {
-        "zh-Hans": "从十九世纪旧书刊与老报纸里剪出古典木刻与铜版画，让一身严谨打扮的维多利亚时代人物一本正经地聊起现代人的荒诞烦恼与社会调侃。David Malki 自 2003 年创作至今的拼贴讽刺条漫，按年归档二十余年共 1,600 余篇本篇及补刊。",
-        "zh-Hant": "從十九世紀舊書刊與老報紙裡剪出古典木刻與銅版畫，讓一身嚴謹打扮的維多利亞時代人物一本正經地聊起現代人的荒誕煩惱與社會調侃。David Malki 自 2003 年創作至今的拼貼諷刺條漫，按年歸檔二十餘年共 1,600 餘篇本篇及補刊。",
-        "en": "Classical woodcuts and copperplate engravings clipped from 19th-century books and periodicals are recombined with deadpan modern dialogue and dry social commentary. David Malki has published these collage satire strips since 2003, archived by year across more than 1,600 installments.",
-        "ja": "19世紀の書籍や雑誌から切り抜いた木版画や銅版画の人物たちに、現代人さながらのぎこちない世間話や不条理な皮肉を語らせる風刺コラージュ漫画。デイヴィッド・マルキが2003年から発表してきた本編と補遺1,600本以上を年代別に収めている。",
-        "ko": "19세기 책과 잡지에서 오려 낸 고전 목판화·동판화 속 인물들에게 현대인의 우스꽝스러운 고민과 건조한 사회 풍자를 입힌 콜라주 만화다. 데이비드 맬키가 2003년부터 발표해 온 1,600여 편과 보충 편을 연도별로 모았다."
+        "zh-Hans": "漫画家 David Malki 自 2003 年连载至今的英语拼贴讽刺漫画，剪辑十九世纪维多利亚时代书籍版画搭配当代幽默对白，按年份归档 1,600 余篇正刊与补刊。",
+        "zh-Hant": "漫畫家 David Malki 自 2003 年連載至今的英語拼貼諷刺漫畫，剪輯十九世紀維多利亞時代書籍版畫搭配當代幽默對白，按年份歸檔 1,600 餘篇正刊與補刊。",
+        "en": "English-language collage satire webcomic created by David Malki in 2003, pairing 19th-century Victorian woodcuts and engravings with contemporary humor. Archived by year across more than 1,600 regular strips and extras.",
+        "ja": "デヴィッド・マルキが2003年から続ける英語コラージュ風刺漫画。19世紀のヴィクトリア朝の木版画・銅版画に現代的な風刺やユーモアを添えた作品で、年別アーカイブに1,600話以上の本編と番外編を収録。",
+        "ko": "데이비드 말키가 2003년부터 연재 중인 영어 콜라주 풍자 만화. 19세기 빅토리아 시대 목판·동판화에 현대적 유머와 사회 풍자를 결합했으며, 연도별 아카이브에 1,600여 편이 수록되어 있다."
       },
       "listing.popular": {
         "zh-Hans": "作品",

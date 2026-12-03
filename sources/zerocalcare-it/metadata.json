@@ -3,14 +3,14 @@
   "sourceId": "com.zerocalcare.it.koma",
   "name": "Zerocalcare",
   "author": "Koma source contributors",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "language": "it",
   "homepage": "https://www.zerocalcare.net/storie-a-fumetti/",
   "nsfw": false,
   "contentRating": "safe",
   "minAppVersion": "1.5.5",
   "icon": "icon.png",
-  "description": "A Star Wars trailer and a tabletop that never stays clear both get the Zerocalcare treatment. His blog comics from 2011 to 2019 bring the same self-deprecating wit to pop culture, everyday embarrassment and social life.",
+  "description": "Italian autobiographical webcomic archive by cartoonist Zerocalcare, collecting self-deprecating blog strips on pop culture, daily routines, and social commentary published between 2011 and 2019.",
   "capabilities": {
     "filters": false
   },
@@ -21,11 +21,11 @@
     "defaultLocale": "en",
     "messages": {
       "source.description": {
-        "zh-Hans": "从《星球大战》预告片到越堆越乱的桌面，泽罗卡尔卡雷把流行文化、日常窘事和社会观察画成自嘲的短篇。这里收录他在 2011 至 2019 年画下的博客故事。",
-        "zh-Hant": "從《星際大戰》預告片到越堆越亂的桌面，澤羅卡爾卡雷把流行文化、日常窘事和社會觀察畫成自嘲的短篇。這裡收錄他在 2011 至 2019 年畫下的部落格故事。",
-        "en": "A Star Wars trailer and a tabletop that never stays clear both get the Zerocalcare treatment. His blog comics from 2011 to 2019 bring the same self-deprecating wit to pop culture, everyday embarrassment and social life.",
-        "ja": "『スター・ウォーズ』の予告編も、いつの間にか物で埋まる机も、ゼロカルカーレの手にかかれば自虐まじりの短編になる。ポップカルチャーや日常の気まずさ、社会へのまなざしを描いた、2011年から2019年までのブログ漫画。",
-        "ko": "《스타워즈》 예고편도, 치워도 금세 물건이 쌓이는 책상도 제로칼카레의 손에서는 자조 섞인 단편이 된다. 대중문화와 일상의 민망한 순간, 사회를 바라보는 시선을 담은 2011년부터 2019년까지의 블로그 만화."
+        "zh-Hans": "意大利漫画家 Zerocalcare 在个人博客连载的意大利语自嘲随笔漫画合集，聚焦流行文化、生活杂事与社会观察，收录 2011 至 2019 年间的博客连载作品。",
+        "zh-Hant": "義大利漫畫家 Zerocalcare 在個人部落格連載的義大利語自嘲隨筆漫畫合集，聚焦流行文化、生活雜事與社會觀察，收錄 2011 至 2019 年間的部落格連載作品。",
+        "en": "Italian autobiographical webcomic archive by cartoonist Zerocalcare, collecting self-deprecating blog strips on pop culture, daily routines, and social commentary published between 2011 and 2019.",
+        "ja": "イタリアの漫画家ゼロカルカーレのブログ漫画アーカイブ。ポップカルチャーや身の回りの出来事、社会観察を自虐的なユーモアで描いた2011〜2019年のイタリア語作品を収録。",
+        "ko": "이탈리아 만화가 제로칼카레의 블로그 만화 아카이브. 대중문화와 일상 에피소드, 사회 관찰을 자기 풍자적 시선으로 그린 2011~2019년 이탈리아어 연재작을 수록했다."
       },
       "listing.comics": {
         "zh-Hans": "作品",

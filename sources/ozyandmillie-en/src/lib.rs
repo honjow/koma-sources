@@ -8,7 +8,7 @@ const CLIENT: &str = "Koma-Source-ozyandmillie-en/0.1.0";
 const HAS_SETTINGS: bool = true;
 const HAS_FILTERS: bool = true;
 const ORDER_KEY: &str = "chapterOrder_om";
-const DESCRIPTION: &str = "Millie charges into trouble, Ozy thinks things through, and his dragon dad always has an odd bit of wisdom to offer. Dana Simpson uses the two young foxes to poke at school, growing up, and grown-up rules. The English archive runs from 1998 to 2008.";
+const DESCRIPTION: &str = "Ozy and Millie is an English-language webcomic about two anthropomorphic foxes. Its strips cover school life, family relationships, and social satire.";
 const METADATA: &[u8] = include_bytes!("../metadata.json");
 const SOURCE_INFO: SourceInfo = SourceInfo {
     id: ID,

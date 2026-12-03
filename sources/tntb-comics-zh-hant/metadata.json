@@ -4,26 +4,26 @@
     "defaultLocale": "zh-Hant",
     "texts": {
       "description": {
-        "zh-Hans": "遇到冒充税务机关的骗子怎么办？电子发票又是怎么兑奖的？台南市政府财政税务局展出的繁体中文获奖漫画，从高中职和社会组的不同视角画这些生活里的税务问题。",
-        "zh-Hant": "遇到假冒稅務機關的詐騙怎麼辦？電子發票又該怎麼兌獎？臺南市政府財政稅務局展出高中職組和社會組的繁中得獎漫畫，從不同角度畫出生活裡的稅務問題。",
-        "en": "How do you spot a tax scam or claim a prize from an electronic receipt? In these winning Traditional Chinese comics exhibited by Tainan’s tax bureau, high school and vocational students and members of the public put everyday tax questions into panels.",
-        "ja": "税務署をかたる詐欺をどう見抜く？　電子レシートくじが当たったらどうする？　台南市政府財政税務局が公開した繁体字中国語の受賞漫画。高校・職業学校の部と一般の部、それぞれの目線で暮らしと税を描く。",
-        "ko": "세무기관을 사칭한 사기를 어떻게 알아볼까? 전자 영수증 복권에 당첨되면 어떻게 해야 할까? 타이난시 재정세무국이 공개한 번체 중국어 수상작에는 고등학교·직업학교 학생과 일반 참가자가 생활 속 세금 문제를 그린 만화가 담겼다."
+        "zh-Hans": "台南市政府财政税务局开设的繁体中文漫画展，收录以地方税务与生活教育为主题的竞赛获奖作品。",
+        "zh-Hant": "臺南市政府財政稅務局開設的繁體中文漫畫展，收錄以地方稅務與生活教育為主題的競賽得獎作品。",
+        "en": "Tainan's municipal tax bureau exhibits prize-winning Traditional Chinese comics about local taxation and everyday life.",
+        "ja": "台南市政府財政税務局による繁体字中国語の漫画展。地方税や暮らしを題材とした公募の受賞作を掲載する。",
+        "ko": "타이난시 재정세무국의 번체 중국어 만화 전시로, 지방세와 생활을 주제로 한 공모전 수상작을 수록한다."
       }
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "遇到冒充税务机关的骗子怎么办？电子发票又是怎么兑奖的？台南市政府财政税务局展出的繁体中文获奖漫画，从高中职和社会组的不同视角画这些生活里的税务问题。",
-    "zh-Hant": "遇到假冒稅務機關的詐騙怎麼辦？電子發票又該怎麼兌獎？臺南市政府財政稅務局展出高中職組和社會組的繁中得獎漫畫，從不同角度畫出生活裡的稅務問題。",
-    "en": "How do you spot a tax scam or claim a prize from an electronic receipt? In these winning Traditional Chinese comics exhibited by Tainan’s tax bureau, high school and vocational students and members of the public put everyday tax questions into panels.",
-    "ja": "税務署をかたる詐欺をどう見抜く？　電子レシートくじが当たったらどうする？　台南市政府財政税務局が公開した繁体字中国語の受賞漫画。高校・職業学校の部と一般の部、それぞれの目線で暮らしと税を描く。",
-    "ko": "세무기관을 사칭한 사기를 어떻게 알아볼까? 전자 영수증 복권에 당첨되면 어떻게 해야 할까? 타이난시 재정세무국이 공개한 번체 중국어 수상작에는 고등학교·직업학교 학생과 일반 참가자가 생활 속 세금 문제를 그린 만화가 담겼다."
+    "zh-Hans": "台南市政府财政税务局开设的繁体中文漫画展，收录以地方税务与生活教育为主题的竞赛获奖作品。",
+    "zh-Hant": "臺南市政府財政稅務局開設的繁體中文漫畫展，收錄以地方稅務與生活教育為主題的競賽得獎作品。",
+    "en": "Tainan's municipal tax bureau exhibits prize-winning Traditional Chinese comics about local taxation and everyday life.",
+    "ja": "台南市政府財政税務局による繁体字中国語の漫画展。地方税や暮らしを題材とした公募の受賞作を掲載する。",
+    "ko": "타이난시 재정세무국의 번체 중국어 만화 전시로, 지방세와 생활을 주제로 한 공모전 수상작을 수록한다."
   },
   "id": "com.tntbcomics.zh.hant.koma",
   "name": "臺南財稅漫畫展",
   "language": "zh-Hant",
   "homepage": "https://www.tntb.gov.tw/core/teenager/artwork_list.php?lmenuid=38&qkind=2",
-  "version": "0.1.3",
+  "version": "0.1.4",
   "author": "Koma source contributors",
   "contentRating": "safe",
   "nsfw": false,
@@ -182,11 +182,11 @@
         "ko": "타이난 세무 만화전"
       },
       "source.description": {
-        "zh-Hans": "遇到冒充税务机关的骗子怎么办？电子发票又是怎么兑奖的？台南市政府财政税务局展出的繁体中文获奖漫画，从高中职和社会组的不同视角画这些生活里的税务问题。",
-        "zh-Hant": "遇到假冒稅務機關的詐騙怎麼辦？電子發票又該怎麼兌獎？臺南市政府財政稅務局展出高中職組和社會組的繁中得獎漫畫，從不同角度畫出生活裡的稅務問題。",
-        "en": "How do you spot a tax scam or claim a prize from an electronic receipt? In these winning Traditional Chinese comics exhibited by Tainan’s tax bureau, high school and vocational students and members of the public put everyday tax questions into panels.",
-        "ja": "税務署をかたる詐欺をどう見抜く？　電子レシートくじが当たったらどうする？　台南市政府財政税務局が公開した繁体字中国語の受賞漫画。高校・職業学校の部と一般の部、それぞれの目線で暮らしと税を描く。",
-        "ko": "세무기관을 사칭한 사기를 어떻게 알아볼까? 전자 영수증 복권에 당첨되면 어떻게 해야 할까? 타이난시 재정세무국이 공개한 번체 중국어 수상작에는 고등학교·직업학교 학생과 일반 참가자가 생활 속 세금 문제를 그린 만화가 담겼다."
+        "zh-Hans": "台南市政府财政税务局开设的繁体中文漫画展，收录以地方税务与生活教育为主题的竞赛获奖作品。",
+        "zh-Hant": "臺南市政府財政稅務局開設的繁體中文漫畫展，收錄以地方稅務與生活教育為主題的競賽得獎作品。",
+        "en": "Tainan's municipal tax bureau exhibits prize-winning Traditional Chinese comics about local taxation and everyday life.",
+        "ja": "台南市政府財政税務局による繁体字中国語の漫画展。地方税や暮らしを題材とした公募の受賞作を掲載する。",
+        "ko": "타이난시 재정세무국의 번체 중국어 만화 전시로, 지방세와 생활을 주제로 한 공모전 수상작을 수록한다."
       },
       "source.author": {
         "zh-Hans": "Koma source contributors",

@@ -8,7 +8,7 @@ const CLIENT: &str = "Koma-Source-savagechickens/0.1.0";
 const HAS_SETTINGS: bool = false;
 const HAS_FILTERS: bool = true;
 const ORDER_KEY: &str = "chapterOrder_savagechickens";
-const DESCRIPTION: &str = "A few lines on a yellow sticky note are all Doug Savage needs to set chickens and robots talking deadpan about work and office absurdities. Most of these English-language cartoons stand on their own in a single panel.";
+const DESCRIPTION: &str = "Savage Chickens is an English-language single-panel webcomic by Doug Savage featuring chickens drawn on yellow sticky notes, often in workplace settings.";
 const METADATA: &[u8] = include_bytes!("../metadata.json");
 const SOURCE_INFO: SourceInfo = SourceInfo {
     id: ID,

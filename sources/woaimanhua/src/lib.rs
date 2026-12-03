@@ -52,7 +52,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "韓國全彩條漫多以中文逐話更新，不少故事從女主角的眼光看宮廷裡的感情與奇幻冒險。部分章節限會員閱讀。",
+    description: "我愛漫畫主要刊載韓國全彩條漫的中文譯本，以奇幻戀愛與宮廷題材連載為主，部分章節僅對站內會員開放。",
     content_rating: "safe",
 };
 const SOURCE_CAPS: SourceCapabilities = book_site::CAPABILITIES;

@@ -38,7 +38,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     version: env!("CARGO_PKG_VERSION"),
     api_version: "0.2",
     description:
-        "一撃で勝負がつくほど強くなったサイタマは、本気で戦える相手が見つからない。ONE原作・村田雄介作画の『ワンパンマン』が連載を始めた集英社のレーベルで、さまざまな青年漫画や読み切りも並ぶ。日本語の公開話を読める。",
+        "集英社が運営する青年向けウェブ漫画サイト。オリジナル連載と読み切りを掲載し、村田雄介による『ワンパンマン』の連載が始まった。",
     author: "Koma source contributors",
     content_rating: "mixed",
 };

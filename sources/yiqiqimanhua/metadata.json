@@ -25,11 +25,11 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "中文和日文的成人漫画往往一册一篇，另外还能翻到成套的全彩 CG 插画。有些画集从头到尾没有对白，按图集整册刊出。内容仅供成年人。",
-        "zh-Hant": "中文和日文的成人漫畫多以獨立圖冊刊出，另有成套的全彩 CG 插畫。有些畫集從頭到尾沒有對白，一冊就能翻完。內容僅供成年人。",
-        "en": "Adult comics in Chinese and Japanese appear as individual galleries alongside full-color digital illustration sets. Some collections are entirely wordless and can be browsed as a single album. For adults only.",
-        "ja": "中国語と日本語の成人向け漫画が一冊ずつまとまり、フルカラーのCGイラスト集も並ぶ。せりふのない画集もあり、一つのギャラリーで通して見られる。成人向け。",
-        "ko": "중국어와 일본어 성인 만화가 한 권씩 묶여 있고, 풀컬러 CG 일러스트 모음도 있다. 처음부터 끝까지 대사 없이 그림만 이어지는 화보도 한 권 단위로 볼 수 있다. 성인 전용이다."
+        "zh-Hans": "177漫画（YiQiQi）为中文成人漫画与图集站点，收录中日文成人漫画、全彩 CG 插画集与无对白画集。",
+        "zh-Hant": "177漫畫（YiQiQi）為中文成人漫畫與圖集站點，收錄中日文成人漫畫、全彩 CG 插畫集與無對白畫集。",
+        "en": "177Manhua (YiQiQi) hosts Chinese and Japanese adult comics, full-color digital CG collections, and dialogue-free artbooks.",
+        "ja": "177漫画（YiQiQi）は日中両語の成人向け漫画、フルカラーCGイラスト集、セリフなし画集を収録している。",
+        "ko": "177만화(YiQiQi)는 중·일 성인 만화와 풀컬러 CG 일러스트집, 무대사 화보집을 수록한 성인 사이트다."
       },
       "listing.popular": {
         "zh-Hant": "熱門排行",
@@ -103,24 +103,24 @@
       }
     }
   },
-  "version": "0.1.6",
+  "version": "0.1.7",
   "localizedDescriptions": {
-    "zh-Hans": "中文和日文的成人漫画往往一册一篇，另外还能翻到成套的全彩 CG 插画。有些画集从头到尾没有对白，按图集整册刊出。内容仅供成年人。",
-    "zh-Hant": "中文和日文的成人漫畫多以獨立圖冊刊出，另有成套的全彩 CG 插畫。有些畫集從頭到尾沒有對白，一冊就能翻完。內容僅供成年人。",
-    "en": "Adult comics in Chinese and Japanese appear as individual galleries alongside full-color digital illustration sets. Some collections are entirely wordless and can be browsed as a single album. For adults only.",
-    "ja": "中国語と日本語の成人向け漫画が一冊ずつまとまり、フルカラーのCGイラスト集も並ぶ。せりふのない画集もあり、一つのギャラリーで通して見られる。成人向け。",
-    "ko": "중국어와 일본어 성인 만화가 한 권씩 묶여 있고, 풀컬러 CG 일러스트 모음도 있다. 처음부터 끝까지 대사 없이 그림만 이어지는 화보도 한 권 단위로 볼 수 있다. 성인 전용이다."
+    "zh-Hans": "177漫画（YiQiQi）为中文成人漫画与图集站点，收录中日文成人漫画、全彩 CG 插画集与无对白画集。",
+    "zh-Hant": "177漫畫（YiQiQi）為中文成人漫畫與圖集站點，收錄中日文成人漫畫、全彩 CG 插畫集與無對白畫集。",
+    "en": "177Manhua (YiQiQi) hosts Chinese and Japanese adult comics, full-color digital CG collections, and dialogue-free artbooks.",
+    "ja": "177漫画（YiQiQi）は日中両語の成人向け漫画、フルカラーCGイラスト集、セリフなし画集を収録している。",
+    "ko": "177만화(YiQiQi)는 중·일 성인 만화와 풀컬러 CG 일러스트집, 무대사 화보집을 수록한 성인 사이트다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hant",
     "texts": {
       "description": {
-        "zh-Hans": "中文和日文的成人漫画往往一册一篇，另外还能翻到成套的全彩 CG 插画。有些画集从头到尾没有对白，按图集整册刊出。内容仅供成年人。",
-        "zh-Hant": "中文和日文的成人漫畫多以獨立圖冊刊出，另有成套的全彩 CG 插畫。有些畫集從頭到尾沒有對白，一冊就能翻完。內容僅供成年人。",
-        "en": "Adult comics in Chinese and Japanese appear as individual galleries alongside full-color digital illustration sets. Some collections are entirely wordless and can be browsed as a single album. For adults only.",
-        "ja": "中国語と日本語の成人向け漫画が一冊ずつまとまり、フルカラーのCGイラスト集も並ぶ。せりふのない画集もあり、一つのギャラリーで通して見られる。成人向け。",
-        "ko": "중국어와 일본어 성인 만화가 한 권씩 묶여 있고, 풀컬러 CG 일러스트 모음도 있다. 처음부터 끝까지 대사 없이 그림만 이어지는 화보도 한 권 단위로 볼 수 있다. 성인 전용이다."
+        "zh-Hans": "177漫画（YiQiQi）为中文成人漫画与图集站点，收录中日文成人漫画、全彩 CG 插画集与无对白画集。",
+        "zh-Hant": "177漫畫（YiQiQi）為中文成人漫畫與圖集站點，收錄中日文成人漫畫、全彩 CG 插畫集與無對白畫集。",
+        "en": "177Manhua (YiQiQi) hosts Chinese and Japanese adult comics, full-color digital CG collections, and dialogue-free artbooks.",
+        "ja": "177漫画（YiQiQi）は日中両語の成人向け漫画、フルカラーCGイラスト集、セリフなし画集を収録している。",
+        "ko": "177만화(YiQiQi)는 중·일 성인 만화와 풀컬러 CG 일러스트집, 무대사 화보집을 수록한 성인 사이트다."
       }
     }
   }

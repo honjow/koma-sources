@@ -8,7 +8,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     version: env!("CARGO_PKG_VERSION"),
     api_version: "0.2",
     author: "Koma source contributors",
-    description: "Dona Anésia brings the sharp remarks, Astolfo the cat has his own troubles, and Viva Intensamente! finds jokes in everyday life. These three series by Brazilian cartoonist Willian Leite are told in short strips in Brazilian Portuguese.",
+    description: "WillTirando is the Brazilian Portuguese webcomic site of Willian Leite, publishing Dona Anésia, Viva Intensamente!, and the cat strip Astolfo: Um gato num mundo cão.",
     content_rating: "suggestive",
 };
 const METADATA: &[u8] = include_bytes!("../metadata.json");

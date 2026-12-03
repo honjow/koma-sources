@@ -2,25 +2,25 @@
   "id": "com.purrsia.freefall.en.koma",
   "sourceId": "com.purrsia.freefall.en.koma",
   "name": "Freefall",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "language": "en",
   "homepage": "https://freefall.purrsia.com/",
   "nsfw": false,
   "contentRating": "suggestive",
   "minAppVersion": "1.5.5",
   "icon": "icon.png",
-  "description": "Florence the wolf engineer shares a spaceship with Sam the alien and Helix the robot. Mark Stanley has been drawing the crew’s everyday life in space in short comic strips since 1998.",
+  "description": "Freefall is an English-language science fiction strip that Mark Stanley began publishing in 1998. It follows a spaceship crew that includes Florence, a wolf engineer, Sam, an alien, and Helix, a robot.",
   "useSearchForFilters": false,
   "localization": {
     "version": 1,
     "defaultLocale": "en",
     "messages": {
       "source.description": {
-        "zh-Hans": "狼工程师弗洛伦斯、外星人萨姆和机器人赫利克斯在一艘飞船上搭伙过日子。马克·斯坦利从 1998 年起用一篇篇短幅漫画讲这群船员的太空日常。",
-        "zh-Hant": "狼工程師弗洛倫斯、外星人山姆和機器人赫利克斯在同一艘太空船上過日子。馬克・史丹利從 1998 年起用一篇篇短幅漫畫描繪這群船員的太空日常。",
-        "en": "Florence the wolf engineer shares a spaceship with Sam the alien and Helix the robot. Mark Stanley has been drawing the crew’s everyday life in space in short comic strips since 1998.",
-        "ja": "オオカミの技師フローレンス、異星人のサム、ロボットのヘリックスは同じ宇宙船で暮らす。マーク・スタンリーが1998年から短い漫画で描き続ける、乗組員たちの宇宙での日常。",
-        "ko": "늑대 엔지니어 플로렌스는 외계인 샘, 로봇 헬릭스와 한 우주선에서 지낸다. 마크 스탠리는 1998년부터 승무원들의 우주 일상을 짧은 연재 만화로 그리고 있다."
+        "zh-Hans": "《Freefall》是 Mark Stanley 自 1998 年起发表的英语科幻条漫。作品描绘飞船船员的生活，主要角色包括狼工程师 Florence、外星人 Sam 和机器人 Helix。",
+        "zh-Hant": "《Freefall》是 Mark Stanley 自 1998 年起發表的英語科幻條漫。作品描寫太空船船員的生活，主要角色包括狼工程師 Florence、外星人 Sam 和機器人 Helix。",
+        "en": "Freefall is an English-language science fiction strip that Mark Stanley began publishing in 1998. It follows a spaceship crew that includes Florence, a wolf engineer, Sam, an alien, and Helix, a robot.",
+        "ja": "『Freefall』は、マーク・スタンリーが1998年に発表を始めた英語のSFコミック・ストリップ。オオカミの技術者フローレンス、異星人のサム、ロボットのヘリックスら宇宙船の乗組員を描く。",
+        "ko": "《Freefall》은 마크 스탠리가 1998년부터 발표한 영어 SF 연재 만화다. 늑대 엔지니어 플로렌스, 외계인 샘, 로봇 헬릭스 등 우주선 승무원들의 이야기를 다룬다."
       },
       "listing.popular": {
         "zh-Hans": "作品",

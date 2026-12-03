@@ -8,7 +8,7 @@ const CLIENT: &str = "Koma-Source-riceboy/0.1.0";
 const HAS_SETTINGS: bool = true;
 const HAS_FILTERS: bool = true;
 const ORDER_KEY: &str = "chapterOrder_riceboy";
-const DESCRIPTION: &str = "A tiny wanderer is drawn into a prophecy in Rice Boy, while a nomadic girl faces an expanding empire in Vattu. Evan Dahm’s completed English-language fantasies set in Overside appear alongside his separate long-form comic 3rd Voice.";
+const DESCRIPTION: &str = "Rice Boy is Evan Dahm’s English-language comics site, home to long-form fantasy webcomics including his original series Rice Boy.";
 const METADATA: &[u8] = include_bytes!("../metadata.json");
 const SOURCE_INFO: SourceInfo = SourceInfo {
     id: ID,

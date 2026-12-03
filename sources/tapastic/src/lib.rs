@@ -36,7 +36,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "en",
     author: "Koma",
-    description: "英語彩色條漫有獨立作者自刊的故事，也有簽約連載，從戀愛奇幻到小說改編長篇都找得到。公開話數可直接讀，已解鎖的章節跟著 Tapas 帳號，其餘鎖定話須回原站解鎖。成人專區另須通過 Tapas 的年齡驗證。",
+    description: "Tapas 是以英語為主的數位漫畫與小說平台，刊載獨立創作者投稿、平台原創及小說改編條漫。",
     content_rating: "unknown",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

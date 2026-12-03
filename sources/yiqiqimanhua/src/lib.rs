@@ -44,7 +44,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     language: "zh",
     author: "Koma",
     description:
-        "中文和日文的成人漫畫多以獨立圖冊刊出，另有成套的全彩 CG 插畫。有些畫集從頭到尾沒有對白，一冊就能翻完。內容僅供成年人。",
+        "177漫畫（YiQiQi）為中文成人漫畫與圖集站點，收錄中日文成人漫畫、全彩 CG 插畫集與無對白畫集。",
     content_rating: "nsfw",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

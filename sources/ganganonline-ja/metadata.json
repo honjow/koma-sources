@@ -10,11 +10,11 @@
     "ko": "간간 ONLINE"
   },
   "localizedDescriptions": {
-    "zh-Hans": "史克威尔艾尼克斯旗下的网络漫画志，既刊载原创连载，也与 GA 文库合作推出轻小说改编漫画。可读原站目前公开的章节。",
-    "zh-Hant": "史克威爾艾尼克斯旗下的網路漫畫誌，除了刊登原創連載，也與 GA 文庫合作推出輕小說改編漫畫。可閱讀原站目前公開的章節。",
-    "en": "Square Enix’s online manga magazine runs original series and manga adaptations produced with the GA Bunko light novel imprint. Chapters are available while the site keeps them open to the public.",
-    "ja": "スクウェア・エニックスのウェブ漫画誌。オリジナル連載のほか、GA文庫と組んだライトノベルのコミカライズも掲載する。配信元で公開中の話を読める。",
-    "ko": "스퀘어 에닉스의 웹 만화지. 오리지널 연재작과 GA문고 협업으로 나온 라이트노벨 원작 만화를 싣는다. 사이트에서 현재 공개 중인 회차를 읽을 수 있다."
+    "zh-Hans": "史克威尔艾尼克斯旗下的日本网络漫画杂志，刊载原创连载及 Gangan GA 的轻小说改编漫画。",
+    "zh-Hant": "史克威爾艾尼克斯旗下的日本網路漫畫雜誌，刊載原創連載及 Gangan GA 的輕小說改編漫畫。",
+    "en": "Gangan Online is Square Enix’s Japanese web manga magazine. It publishes original series and light novel adaptations under the Gangan GA collaboration.",
+    "ja": "ガンガンONLINEはスクウェア・エニックスのウェブ漫画誌。オリジナル連載や、ガンガンGAで展開するライトノベルの漫画化作品を掲載する。",
+    "ko": "간간 온라인은 스퀘어 에닉스의 일본 웹 만화 잡지로, 창작 연재작과 간간 GA의 라이트 노벨 각색 만화를 게재한다."
   },
   "localization": {
     "version": 1,
@@ -28,11 +28,11 @@
         "ko": "간간 ONLINE"
       },
       "source.description": {
-        "zh-Hans": "史克威尔艾尼克斯旗下的网络漫画志，既刊载原创连载，也与 GA 文库合作推出轻小说改编漫画。可读原站目前公开的章节。",
-        "zh-Hant": "史克威爾艾尼克斯旗下的網路漫畫誌，除了刊登原創連載，也與 GA 文庫合作推出輕小說改編漫畫。可閱讀原站目前公開的章節。",
-        "en": "Square Enix’s online manga magazine runs original series and manga adaptations produced with the GA Bunko light novel imprint. Chapters are available while the site keeps them open to the public.",
-        "ja": "スクウェア・エニックスのウェブ漫画誌。オリジナル連載のほか、GA文庫と組んだライトノベルのコミカライズも掲載する。配信元で公開中の話を読める。",
-        "ko": "스퀘어 에닉스의 웹 만화지. 오리지널 연재작과 GA문고 협업으로 나온 라이트노벨 원작 만화를 싣는다. 사이트에서 현재 공개 중인 회차를 읽을 수 있다."
+        "zh-Hans": "史克威尔艾尼克斯旗下的日本网络漫画杂志，刊载原创连载及 Gangan GA 的轻小说改编漫画。",
+        "zh-Hant": "史克威爾艾尼克斯旗下的日本網路漫畫雜誌，刊載原創連載及 Gangan GA 的輕小說改編漫畫。",
+        "en": "Gangan Online is Square Enix’s Japanese web manga magazine. It publishes original series and light novel adaptations under the Gangan GA collaboration.",
+        "ja": "ガンガンONLINEはスクウェア・エニックスのウェブ漫画誌。オリジナル連載や、ガンガンGAで展開するライトノベルの漫画化作品を掲載する。",
+        "ko": "간간 온라인은 스퀘어 에닉스의 일본 웹 만화 잡지로, 창작 연재작과 간간 GA의 라이트 노벨 각색 만화를 게재한다."
       },
       "error.unavailable": {
         "zh-Hans": "原站未提供此内容或图片。",
@@ -124,11 +124,11 @@
     "version": 1,
     "texts": {
       "description": {
-        "zh-Hans": "史克威尔艾尼克斯旗下的网络漫画志，既刊载原创连载，也与 GA 文库合作推出轻小说改编漫画。可读原站目前公开的章节。",
-        "zh-Hant": "史克威爾艾尼克斯旗下的網路漫畫誌，除了刊登原創連載，也與 GA 文庫合作推出輕小說改編漫畫。可閱讀原站目前公開的章節。",
-        "en": "Square Enix’s online manga magazine runs original series and manga adaptations produced with the GA Bunko light novel imprint. Chapters are available while the site keeps them open to the public.",
-        "ja": "スクウェア・エニックスのウェブ漫画誌。オリジナル連載のほか、GA文庫と組んだライトノベルのコミカライズも掲載する。配信元で公開中の話を読める。",
-        "ko": "스퀘어 에닉스의 웹 만화지. 오리지널 연재작과 GA문고 협업으로 나온 라이트노벨 원작 만화를 싣는다. 사이트에서 현재 공개 중인 회차를 읽을 수 있다."
+        "zh-Hans": "史克威尔艾尼克斯旗下的日本网络漫画杂志，刊载原创连载及 Gangan GA 的轻小说改编漫画。",
+        "zh-Hant": "史克威爾艾尼克斯旗下的日本網路漫畫雜誌，刊載原創連載及 Gangan GA 的輕小說改編漫畫。",
+        "en": "Gangan Online is Square Enix’s Japanese web manga magazine. It publishes original series and light novel adaptations under the Gangan GA collaboration.",
+        "ja": "ガンガンONLINEはスクウェア・エニックスのウェブ漫画誌。オリジナル連載や、ガンガンGAで展開するライトノベルの漫画化作品を掲載する。",
+        "ko": "간간 온라인은 스퀘어 에닉스의 일본 웹 만화 잡지로, 창작 연재작과 간간 GA의 라이트 노벨 각색 만화를 게재한다."
       }
     }
   }

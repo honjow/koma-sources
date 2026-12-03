@@ -1,5 +1,5 @@
 #![no_std]
-const SOURCE_INFO:SourceInfo=SourceInfo{id:"com.olympusscanlation.koma",name:"Olympus Scanlation",language:"es",version:env!("CARGO_PKG_VERSION"),api_version:"0.2",author:"Koma source contributors",description:"Magic academies, second chances at life, and battles against ever tougher foes fill Olympus Scanlation’s Spanish-language webtoons. The fan group puts out chapters as each translation progresses.",content_rating:"safe"};
+const SOURCE_INFO:SourceInfo=SourceInfo{id:"com.olympusscanlation.koma",name:"Olympus Scanlation",language:"es",version:env!("CARGO_PKG_VERSION"),api_version:"0.2",author:"Koma source contributors",description:"Olympus Scanlation is the site of a Spanish-language fan translation group that publishes Spanish translations of webtoons, primarily fantasy and action series.",content_rating:"safe"};
 const BASE: &str = "https://olympusxyz.com";
 const LANG_BYTES: &[u8] = b"es";
 const METADATA: &[u8] = include_bytes!("../metadata.json");

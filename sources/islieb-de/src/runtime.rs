@@ -29,7 +29,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     version: env!("CARGO_PKG_VERSION"),
     api_version: "0.2",
     language: LANGUAGE,
-    description: "Eylou draws big-headed stick figures in fineliner for short German comics about love and everyday absurdities. Alpacas, cats and cookies make regular appearances.",
+    description: "German minimalist stick-figure comic blog islieb by Eylou, presenting short strips about love, social life, and everyday absurdities alongside recurring alpacas, cats, and cookies.",
     author: "Koma source contributors",
     content_rating: "safe",
 };

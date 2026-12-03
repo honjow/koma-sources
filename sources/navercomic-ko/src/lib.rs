@@ -35,7 +35,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "ko",
     author: "Koma",
-    description: "韩语正版条漫从校园恋爱、职场日常写到动作奇幻，签约连载按周更新。「挑战漫画」与「最佳挑战」里还能读到作者自行发表的新作。可读公开章节，付费或有年龄限制的内容依原站权限开放。",
+    description: "韩国网络漫画平台 NAVER Webtoon 的韩语站，刊载签约连载与挑战漫画栏目的投稿作品。",
     content_rating: "safe",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

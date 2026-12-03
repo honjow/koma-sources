@@ -23,7 +23,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "《秘密教学》《美丽新世界》等韩国成人连载以繁体中文译本刊载。长篇按季展开，有些作品在正篇之外还收了外传和作者后记。",
+    description: "18漫画刊载《秘密教学》《美丽新世界》等韩国成人条漫的繁体中文译本，按季编目并包含部分作品外传与后记。",
     content_rating: "unknown",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

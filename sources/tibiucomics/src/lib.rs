@@ -37,7 +37,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "韓國全彩 BL 條漫多以中文譯本逐話更新，也有中國作者的原創耽美連載。書目含成人向作品，正文限原站開放的章節。",
+    description: "TIBIU 的中文耽美漫畫庫以韓國全彩耽美條漫譯本為主，兼收中國作者原創耽美連載，包含成人向內容。",
     content_rating: "nsfw",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

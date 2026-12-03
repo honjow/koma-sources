@@ -11,32 +11,32 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "老板临时改口、同事把责任推来推去，台湾插画家马克用自嘲和黑色幽默写出上班族的心声。这里是《五斗米靠腰》作者为《今周刊》画的「图文并靠」。",
-        "zh-Hant": "老闆臨時改口、同事互踢皮球，台灣圖文作家馬克用自嘲和黑色幽默畫出上班族的心聲。這裡是《五斗米靠腰》作者為《今周刊》畫的「圖文並靠」。",
-        "en": "Bosses change their minds and coworkers pass the buck in Taiwanese cartoonist Mark Lee’s wry take on office life. The author of 《五斗米靠腰》 drew these strips for his Today Business column.",
-        "ja": "上司の突然の方針転換や同僚の責任の押し付け合いを、台湾のイラスト作家マークが自虐とブラックユーモアで描く。『五斗米靠腰』の著者が『今周刊』に寄せた「圖文並靠」の漫画集。",
-        "ko": "말을 바꾸는 상사와 책임을 미루는 동료. 대만의 만화가 마크 리가 자조와 블랙 유머로 직장인의 속마음을 그린다. 《五斗米靠腰》 작가가 《今周刊》에 연재한 ‘圖文並靠’ 모음이다."
+        "zh-Hans": "我是马克是台湾漫画家马克的繁体中文图文博客，收录《今周刊》专栏「图文并靠」等职场漫画。",
+        "zh-Hant": "我是馬克是台灣漫畫家馬克的繁體中文圖文部落格，收錄《今周刊》專欄「圖文並靠」等職場漫畫。",
+        "en": "I’m Mark is the Traditional Chinese illustrated blog of Taiwanese cartoonist Mark. It includes his workplace comics from the Business Today column Tu Wen Bing Kao.",
+        "ja": "「我是馬克」は台湾の漫画家・馬克の繁体字中国語ブログで、『今周刊』のコラム「圖文並靠」など、職場を題材とした漫画を掲載する。",
+        "ko": "‘나는 마크’는 대만 만화가 마크의 중국어 번체 그림 블로그로, 《금주간》의 ‘圖文並靠’ 연재분 등 직장 생활을 다룬 만화를 수록한다."
       }
     }
   },
-  "version": "0.1.8",
+  "version": "0.1.9",
   "localizedDescriptions": {
-    "zh-Hans": "老板临时改口、同事把责任推来推去，台湾插画家马克用自嘲和黑色幽默写出上班族的心声。这里是《五斗米靠腰》作者为《今周刊》画的「图文并靠」。",
-    "zh-Hant": "老闆臨時改口、同事互踢皮球，台灣圖文作家馬克用自嘲和黑色幽默畫出上班族的心聲。這裡是《五斗米靠腰》作者為《今周刊》畫的「圖文並靠」。",
-    "en": "Bosses change their minds and coworkers pass the buck in Taiwanese cartoonist Mark Lee’s wry take on office life. The author of 《五斗米靠腰》 drew these strips for his Today Business column.",
-    "ja": "上司の突然の方針転換や同僚の責任の押し付け合いを、台湾のイラスト作家マークが自虐とブラックユーモアで描く。『五斗米靠腰』の著者が『今周刊』に寄せた「圖文並靠」の漫画集。",
-    "ko": "말을 바꾸는 상사와 책임을 미루는 동료. 대만의 만화가 마크 리가 자조와 블랙 유머로 직장인의 속마음을 그린다. 《五斗米靠腰》 작가가 《今周刊》에 연재한 ‘圖文並靠’ 모음이다."
+    "zh-Hans": "我是马克是台湾漫画家马克的繁体中文图文博客，收录《今周刊》专栏「图文并靠」等职场漫画。",
+    "zh-Hant": "我是馬克是台灣漫畫家馬克的繁體中文圖文部落格，收錄《今周刊》專欄「圖文並靠」等職場漫畫。",
+    "en": "I’m Mark is the Traditional Chinese illustrated blog of Taiwanese cartoonist Mark. It includes his workplace comics from the Business Today column Tu Wen Bing Kao.",
+    "ja": "「我是馬克」は台湾の漫画家・馬克の繁体字中国語ブログで、『今周刊』のコラム「圖文並靠」など、職場を題材とした漫画を掲載する。",
+    "ko": "‘나는 마크’는 대만 만화가 마크의 중국어 번체 그림 블로그로, 《금주간》의 ‘圖文並靠’ 연재분 등 직장 생활을 다룬 만화를 수록한다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hant",
     "texts": {
       "description": {
-        "zh-Hans": "老板临时改口、同事把责任推来推去，台湾插画家马克用自嘲和黑色幽默写出上班族的心声。这里是《五斗米靠腰》作者为《今周刊》画的「图文并靠」。",
-        "zh-Hant": "老闆臨時改口、同事互踢皮球，台灣圖文作家馬克用自嘲和黑色幽默畫出上班族的心聲。這裡是《五斗米靠腰》作者為《今周刊》畫的「圖文並靠」。",
-        "en": "Bosses change their minds and coworkers pass the buck in Taiwanese cartoonist Mark Lee’s wry take on office life. The author of 《五斗米靠腰》 drew these strips for his Today Business column.",
-        "ja": "上司の突然の方針転換や同僚の責任の押し付け合いを、台湾のイラスト作家マークが自虐とブラックユーモアで描く。『五斗米靠腰』の著者が『今周刊』に寄せた「圖文並靠」の漫画集。",
-        "ko": "말을 바꾸는 상사와 책임을 미루는 동료. 대만의 만화가 마크 리가 자조와 블랙 유머로 직장인의 속마음을 그린다. 《五斗米靠腰》 작가가 《今周刊》에 연재한 ‘圖文並靠’ 모음이다."
+        "zh-Hans": "我是马克是台湾漫画家马克的繁体中文图文博客，收录《今周刊》专栏「图文并靠」等职场漫画。",
+        "zh-Hant": "我是馬克是台灣漫畫家馬克的繁體中文圖文部落格，收錄《今周刊》專欄「圖文並靠」等職場漫畫。",
+        "en": "I’m Mark is the Traditional Chinese illustrated blog of Taiwanese cartoonist Mark. It includes his workplace comics from the Business Today column Tu Wen Bing Kao.",
+        "ja": "「我是馬克」は台湾の漫画家・馬克の繁体字中国語ブログで、『今周刊』のコラム「圖文並靠」など、職場を題材とした漫画を掲載する。",
+        "ko": "‘나는 마크’는 대만 만화가 마크의 중국어 번체 그림 블로그로, 《금주간》의 ‘圖文並靠’ 연재분 등 직장 생활을 다룬 만화를 수록한다."
       }
     }
   }

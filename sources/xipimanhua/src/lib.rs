@@ -51,7 +51,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "穿越重來、修煉復仇和江湖對決，是不少長篇的主線。中文書目有中國原創玄幻，也有韓國武俠條漫及日漫譯本，連載逐話更新。書目整體標為成人向。",
+    description: "嬉皮漫畫的中文成人向書庫收錄中國玄幻連載、韓國武俠條漫及日本漫畫譯本，包含多部長篇連載。",
     content_rating: "nsfw",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

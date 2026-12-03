@@ -2,7 +2,7 @@
   "id": "com.gunnerkrigg.en.koma",
   "sourceId": "com.gunnerkrigg.en.koma",
   "name": "Gunnerkrigg Court",
-  "version": "0.1.3",
+  "version": "0.1.4",
   "language": "en",
   "homepage": "https://www.gunnerkrigg.com",
   "author": "Koma source contributors",
@@ -45,11 +45,11 @@
         "ko": "Gunnerkrigg Court"
       },
       "description": {
-        "zh-Hans": "机器人与神话生物共存的寄宿学校外，一片古老森林守着难解的秘密——汤姆·西德尔的科幻奇幻长篇，围绕少女安蒂莫妮在校园与森林间的探索展开。",
-        "zh-Hant": "機器人與神話生物共存的寄宿學校外，一片古老森林守著難解的秘密——湯姆·西德爾的科幻奇幻長篇，圍繞少女安蒂莫妮在校園與森林間的探索展開。",
-        "en": "Outside a boarding school populated by robots and mythical creatures lies a forest steeped in old secrets—Tom Siddell’s long-running science-fantasy follows Antimony as she unravels the mysteries of both worlds.",
-        "ja": "ロボットと神話の生き物が共生する寄宿学校と、そのすぐ隣に広がる古の森の謎。少女アンティモニーが双方の秘密に迫っていく、トム・シデルの長期SFファンタジー連載。",
-        "ko": "로봇과 신화 속 존재들이 어우러진 기숙학교 너머, 오래된 비밀을 간직한 숲이 맞닿아 있다. 소녀 앤티모니가 학교와 숲 양쪽의 수수께끼를 파헤쳐 가는 톰 시델의 장편 SF 판타지."
+        "zh-Hans": "《Gunnerkrigg Court》是汤姆·西德尔创作的英文科幻奇幻漫画，以寄宿学校及其毗邻的森林为背景。",
+        "zh-Hant": "《Gunnerkrigg Court》是湯姆·西德爾創作的英文科幻奇幻漫畫，以寄宿學校及其毗鄰的森林為背景。",
+        "en": "Gunnerkrigg Court is an English-language science fantasy webcomic by Tom Siddell, set at a boarding school and in the forest adjoining it.",
+        "ja": "『Gunnerkrigg Court』はトム・シデルによる英語のサイエンスファンタジー漫画で、寄宿学校と隣接する森を舞台とする。",
+        "ko": "《Gunnerkrigg Court》는 톰 시델의 영어 과학 판타지 웹만화로, 기숙학교와 그 옆 숲을 배경으로 한다."
       }
     }
   },
@@ -310,11 +310,11 @@
         "ko": "Gunnerkrigg Court"
       },
       "source.description": {
-        "zh-Hans": "机器人与神话生物共存的寄宿学校外，一片古老森林守着难解的秘密——汤姆·西德尔的科幻奇幻长篇，围绕少女安蒂莫妮在校园与森林间的探索展开。",
-        "zh-Hant": "機器人與神話生物共存的寄宿學校外，一片古老森林守著難解的秘密——湯姆·西德爾的科幻奇幻長篇，圍繞少女安蒂莫妮在校園與森林間的探索展開。",
-        "en": "Outside a boarding school populated by robots and mythical creatures lies a forest steeped in old secrets—Tom Siddell’s long-running science-fantasy follows Antimony as she unravels the mysteries of both worlds.",
-        "ja": "ロボットと神話の生き物が共生する寄宿学校と、そのすぐ隣に広がる古の森の謎。少女アンティモニーが双方の秘密に迫っていく、トム・シデルの長期SFファンタジー連載。",
-        "ko": "로봇과 신화 속 존재들이 어우러진 기숙학교 너머, 오래된 비밀을 간직한 숲이 맞닿아 있다. 소녀 앤티모니가 학교와 숲 양쪽의 수수께끼를 파헤쳐 가는 톰 시델의 장편 SF 판타지."
+        "zh-Hans": "《Gunnerkrigg Court》是汤姆·西德尔创作的英文科幻奇幻漫画，以寄宿学校及其毗邻的森林为背景。",
+        "zh-Hant": "《Gunnerkrigg Court》是湯姆·西德爾創作的英文科幻奇幻漫畫，以寄宿學校及其毗鄰的森林為背景。",
+        "en": "Gunnerkrigg Court is an English-language science fantasy webcomic by Tom Siddell, set at a boarding school and in the forest adjoining it.",
+        "ja": "『Gunnerkrigg Court』はトム・シデルによる英語のサイエンスファンタジー漫画で、寄宿学校と隣接する森を舞台とする。",
+        "ko": "《Gunnerkrigg Court》는 톰 시델의 영어 과학 판타지 웹만화로, 기숙학교와 그 옆 숲을 배경으로 한다."
       }
     }
   },
@@ -329,10 +329,10 @@
     }
   ],
   "localizedDescriptions": {
-    "zh-Hans": "机器人与神话生物共存的寄宿学校外，一片古老森林守着难解的秘密——汤姆·西德尔的科幻奇幻长篇，围绕少女安蒂莫妮在校园与森林间的探索展开。",
-    "zh-Hant": "機器人與神話生物共存的寄宿學校外，一片古老森林守著難解的秘密——湯姆·西德爾的科幻奇幻長篇，圍繞少女安蒂莫妮在校園與森林間的探索展開。",
-    "en": "Outside a boarding school populated by robots and mythical creatures lies a forest steeped in old secrets—Tom Siddell’s long-running science-fantasy follows Antimony as she unravels the mysteries of both worlds.",
-    "ja": "ロボットと神話の生き物が共生する寄宿学校と、そのすぐ隣に広がる古の森の謎。少女アンティモニーが双方の秘密に迫っていく、トム・シデルの長期SFファンタジー連載。",
-    "ko": "로봇과 신화 속 존재들이 어우러진 기숙학교 너머, 오래된 비밀을 간직한 숲이 맞닿아 있다. 소녀 앤티모니가 학교와 숲 양쪽의 수수께끼를 파헤쳐 가는 톰 시델의 장편 SF 판타지."
+    "zh-Hans": "《Gunnerkrigg Court》是汤姆·西德尔创作的英文科幻奇幻漫画，以寄宿学校及其毗邻的森林为背景。",
+    "zh-Hant": "《Gunnerkrigg Court》是湯姆·西德爾創作的英文科幻奇幻漫畫，以寄宿學校及其毗鄰的森林為背景。",
+    "en": "Gunnerkrigg Court is an English-language science fantasy webcomic by Tom Siddell, set at a boarding school and in the forest adjoining it.",
+    "ja": "『Gunnerkrigg Court』はトム・シデルによる英語のサイエンスファンタジー漫画で、寄宿学校と隣接する森を舞台とする。",
+    "ko": "《Gunnerkrigg Court》는 톰 시델의 영어 과학 판타지 웹만화로, 기숙학교와 그 옆 숲을 배경으로 한다."
   }
 }

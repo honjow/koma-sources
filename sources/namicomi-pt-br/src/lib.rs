@@ -19,7 +19,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "pt-BR",
     author: "Koma source contributors",
-    description: "Brazilian Portuguese originals include magical girls and school stories that spill into science fiction. Translations of indie comics from abroad are available too. Public releases range from shorts to chapters of longer serials.",
+    description: "The Brazilian Portuguese catalog of NamiComi, a platform for self-published comics. It lists works published by their creators, some of which also have editions in other languages.",
     content_rating: "safe",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

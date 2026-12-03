@@ -1,6 +1,6 @@
 {
   "id": "com.nozlan.en.koma",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "author": "Koma source contributors",
   "name": "NoZLan",
   "language": "en",
@@ -232,11 +232,11 @@
         "ko": "NoZLan 코스프레 사진"
       },
       "source.description": {
-        "zh-Hans": "荷兰、比利时漫展的现场返图和专门拍摄的角色肖像，都是 NoZLan 团队镜头里的 Cosplay。英文公开相册既能回看活动，也能细看服装、道具和造型。",
-        "zh-Hant": "荷蘭、比利時漫展的現場紀錄，加上另行拍攝的角色肖像，都是 NoZLan 團隊鏡頭下的 Cosplay。英文公開相簿既能回顧活動，也能細看服裝、道具與造型。",
-        "en": "NoZLan’s team photographs cosplay at conventions in the Netherlands and Belgium and in dedicated portrait shoots. Its public English-language albums capture both the gatherings and the details of the costumes and props.",
-        "ja": "オランダやベルギーのイベント会場でのスナップも、キャラクターを作り込んだポートレートも、NoZLanチームのコスプレ写真。英語表記の公開アルバムで会場の空気や衣装、小道具までじっくり見られる。",
-        "ko": "네덜란드와 벨기에 행사 현장의 스냅부터 캐릭터에 집중한 인물 촬영까지 NoZLan 팀이 코스프레를 카메라에 담는다. 영어로 소개되는 공개 앨범에서 행사 분위기와 의상, 소품을 함께 볼 수 있다."
+        "zh-Hans": "NoZLan 是以角色扮演为题材的英文摄影作品集，收录荷兰及比利时漫展纪实和角色肖像。",
+        "zh-Hant": "NoZLan 是以角色扮演為題材的英文攝影作品集，收錄荷蘭及比利時漫展紀實與角色肖像。",
+        "en": "NoZLan is an English-language cosplay photography portfolio featuring coverage of conventions in the Netherlands and Belgium, as well as character portraits.",
+        "ja": "NoZLanはコスプレを題材とする英語の写真作品集で、オランダとベルギーのコンベンションの記録写真やキャラクターのポートレートを収録する。",
+        "ko": "NoZLan은 코스프레를 주제로 한 영어 사진 포트폴리오로, 네덜란드와 벨기에의 만화 행사 기록 사진과 캐릭터 인물 사진을 수록한다."
       },
       "source.author": {
         "zh-Hans": "Koma source contributors",
@@ -259,22 +259,22 @@
     }
   ],
   "localizedDescriptions": {
-    "zh-Hans": "荷兰、比利时漫展的现场返图和专门拍摄的角色肖像，都是 NoZLan 团队镜头里的 Cosplay。英文公开相册既能回看活动，也能细看服装、道具和造型。",
-    "zh-Hant": "荷蘭、比利時漫展的現場紀錄，加上另行拍攝的角色肖像，都是 NoZLan 團隊鏡頭下的 Cosplay。英文公開相簿既能回顧活動，也能細看服裝、道具與造型。",
-    "en": "NoZLan’s team photographs cosplay at conventions in the Netherlands and Belgium and in dedicated portrait shoots. Its public English-language albums capture both the gatherings and the details of the costumes and props.",
-    "ja": "オランダやベルギーのイベント会場でのスナップも、キャラクターを作り込んだポートレートも、NoZLanチームのコスプレ写真。英語表記の公開アルバムで会場の空気や衣装、小道具までじっくり見られる。",
-    "ko": "네덜란드와 벨기에 행사 현장의 스냅부터 캐릭터에 집중한 인물 촬영까지 NoZLan 팀이 코스프레를 카메라에 담는다. 영어로 소개되는 공개 앨범에서 행사 분위기와 의상, 소품을 함께 볼 수 있다."
+    "zh-Hans": "NoZLan 是以角色扮演为题材的英文摄影作品集，收录荷兰及比利时漫展纪实和角色肖像。",
+    "zh-Hant": "NoZLan 是以角色扮演為題材的英文攝影作品集，收錄荷蘭及比利時漫展紀實與角色肖像。",
+    "en": "NoZLan is an English-language cosplay photography portfolio featuring coverage of conventions in the Netherlands and Belgium, as well as character portraits.",
+    "ja": "NoZLanはコスプレを題材とする英語の写真作品集で、オランダとベルギーのコンベンションの記録写真やキャラクターのポートレートを収録する。",
+    "ko": "NoZLan은 코스프레를 주제로 한 영어 사진 포트폴리오로, 네덜란드와 벨기에의 만화 행사 기록 사진과 캐릭터 인물 사진을 수록한다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "en",
     "texts": {
       "description": {
-        "zh-Hans": "荷兰、比利时漫展的现场返图和专门拍摄的角色肖像，都是 NoZLan 团队镜头里的 Cosplay。英文公开相册既能回看活动，也能细看服装、道具和造型。",
-        "zh-Hant": "荷蘭、比利時漫展的現場紀錄，加上另行拍攝的角色肖像，都是 NoZLan 團隊鏡頭下的 Cosplay。英文公開相簿既能回顧活動，也能細看服裝、道具與造型。",
-        "en": "NoZLan’s team photographs cosplay at conventions in the Netherlands and Belgium and in dedicated portrait shoots. Its public English-language albums capture both the gatherings and the details of the costumes and props.",
-        "ja": "オランダやベルギーのイベント会場でのスナップも、キャラクターを作り込んだポートレートも、NoZLanチームのコスプレ写真。英語表記の公開アルバムで会場の空気や衣装、小道具までじっくり見られる。",
-        "ko": "네덜란드와 벨기에 행사 현장의 스냅부터 캐릭터에 집중한 인물 촬영까지 NoZLan 팀이 코스프레를 카메라에 담는다. 영어로 소개되는 공개 앨범에서 행사 분위기와 의상, 소품을 함께 볼 수 있다."
+        "zh-Hans": "NoZLan 是以角色扮演为题材的英文摄影作品集，收录荷兰及比利时漫展纪实和角色肖像。",
+        "zh-Hant": "NoZLan 是以角色扮演為題材的英文攝影作品集，收錄荷蘭及比利時漫展紀實與角色肖像。",
+        "en": "NoZLan is an English-language cosplay photography portfolio featuring coverage of conventions in the Netherlands and Belgium, as well as character portraits.",
+        "ja": "NoZLanはコスプレを題材とする英語の写真作品集で、オランダとベルギーのコンベンションの記録写真やキャラクターのポートレートを収録する。",
+        "ko": "NoZLan은 코스프레를 주제로 한 영어 사진 포트폴리오로, 네덜란드와 벨기에의 만화 행사 기록 사진과 캐릭터 인물 사진을 수록한다."
       }
     }
   }

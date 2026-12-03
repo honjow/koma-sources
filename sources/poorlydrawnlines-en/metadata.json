@@ -2,7 +2,7 @@
   "id": "com.poorlydrawnlines.en.koma",
   "sourceId": "com.poorlydrawnlines.en.koma",
   "name": "Poorly Drawn Lines",
-  "version": "0.1.3",
+  "version": "0.1.4",
   "language": "en",
   "homepage": "https://poorlydrawnlines.com",
   "nsfw": false,
@@ -27,11 +27,11 @@
         "ko": "Poorly Drawn Lines"
       },
       "description": {
-        "zh-Hans": "老鼠、小鸟和乌龟一本正经地闲聊，到最后一格，平常话题往往已经变成荒唐难题。雷扎·法拉兹曼德用简洁的线条和冷面对白画这些英文短漫。",
-        "zh-Hant": "老鼠、小鳥和烏龜一本正經地閒聊，到了最後一格，平常的話題往往已變成荒唐難題。雷札・法拉茲曼德用簡單的線條與冷面對白畫出這些英文短漫。",
-        "en": "Mouse, Bird, and Turtle start with an ordinary conversation. By the last panel they’ve talked themselves into something ridiculous. Reza Farazmand keeps the lines simple and the delivery deadpan in these English-language strips.",
-        "ja": "ネズミや鳥、カメがまじめな顔で世間話を始め、最後のコマにはとんでもない話になっている。レザ・ファラズマンドがシンプルな線とすました台詞で笑わせる英語の短編。",
-        "ko": "생쥐와 새, 거북이가 진지한 얼굴로 잡담을 시작하고, 마지막 컷에 이르면 이야기가 황당한 방향으로 흘러 있다. 레자 파라즈만드가 간결한 선과 무심한 대사로 그린 영어 단편 만화다."
+        "zh-Hans": "雷扎·法拉兹曼德创作的英文短篇网络漫画，以动物角色、日常对话和荒诞幽默为主要特色。",
+        "zh-Hant": "雷扎·法拉茲曼德創作的英語短篇網路漫畫，以動物角色、日常對話與荒誕幽默為主要特色。",
+        "en": "Poorly Drawn Lines is an English-language webcomic by Reza Farazmand, featuring animal characters, everyday dialogue and absurdist humor.",
+        "ja": "『Poorly Drawn Lines』はレザ・ファラズマンドによる英語の短編ウェブ漫画で、動物の登場人物や日常会話を題材とした不条理なユーモアを特徴とする。",
+        "ko": "《Poorly Drawn Lines》는 레자 파라즈맨드가 그린 영어 단편 웹코믹으로, 동물 캐릭터와 일상 대화를 소재로 부조리한 유머를 다룬다."
       }
     }
   },
@@ -264,11 +264,11 @@
         "ko": "Poorly Drawn Lines"
       },
       "source.description": {
-        "zh-Hans": "老鼠、小鸟和乌龟一本正经地闲聊，到最后一格，平常话题往往已经变成荒唐难题。雷扎·法拉兹曼德用简洁的线条和冷面对白画这些英文短漫。",
-        "zh-Hant": "老鼠、小鳥和烏龜一本正經地閒聊，到了最後一格，平常的話題往往已變成荒唐難題。雷札・法拉茲曼德用簡單的線條與冷面對白畫出這些英文短漫。",
-        "en": "Mouse, Bird, and Turtle start with an ordinary conversation. By the last panel they’ve talked themselves into something ridiculous. Reza Farazmand keeps the lines simple and the delivery deadpan in these English-language strips.",
-        "ja": "ネズミや鳥、カメがまじめな顔で世間話を始め、最後のコマにはとんでもない話になっている。レザ・ファラズマンドがシンプルな線とすました台詞で笑わせる英語の短編。",
-        "ko": "생쥐와 새, 거북이가 진지한 얼굴로 잡담을 시작하고, 마지막 컷에 이르면 이야기가 황당한 방향으로 흘러 있다. 레자 파라즈만드가 간결한 선과 무심한 대사로 그린 영어 단편 만화다."
+        "zh-Hans": "雷扎·法拉兹曼德创作的英文短篇网络漫画，以动物角色、日常对话和荒诞幽默为主要特色。",
+        "zh-Hant": "雷扎·法拉茲曼德創作的英語短篇網路漫畫，以動物角色、日常對話與荒誕幽默為主要特色。",
+        "en": "Poorly Drawn Lines is an English-language webcomic by Reza Farazmand, featuring animal characters, everyday dialogue and absurdist humor.",
+        "ja": "『Poorly Drawn Lines』はレザ・ファラズマンドによる英語の短編ウェブ漫画で、動物の登場人物や日常会話を題材とした不条理なユーモアを特徴とする。",
+        "ko": "《Poorly Drawn Lines》는 레자 파라즈맨드가 그린 영어 단편 웹코믹으로, 동물 캐릭터와 일상 대화를 소재로 부조리한 유머를 다룬다."
       }
     }
   },
@@ -301,10 +301,10 @@
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "老鼠、小鸟和乌龟一本正经地闲聊，到最后一格，平常话题往往已经变成荒唐难题。雷扎·法拉兹曼德用简洁的线条和冷面对白画这些英文短漫。",
-    "zh-Hant": "老鼠、小鳥和烏龜一本正經地閒聊，到了最後一格，平常的話題往往已變成荒唐難題。雷札・法拉茲曼德用簡單的線條與冷面對白畫出這些英文短漫。",
-    "en": "Mouse, Bird, and Turtle start with an ordinary conversation. By the last panel they’ve talked themselves into something ridiculous. Reza Farazmand keeps the lines simple and the delivery deadpan in these English-language strips.",
-    "ja": "ネズミや鳥、カメがまじめな顔で世間話を始め、最後のコマにはとんでもない話になっている。レザ・ファラズマンドがシンプルな線とすました台詞で笑わせる英語の短編。",
-    "ko": "생쥐와 새, 거북이가 진지한 얼굴로 잡담을 시작하고, 마지막 컷에 이르면 이야기가 황당한 방향으로 흘러 있다. 레자 파라즈만드가 간결한 선과 무심한 대사로 그린 영어 단편 만화다."
+    "zh-Hans": "雷扎·法拉兹曼德创作的英文短篇网络漫画，以动物角色、日常对话和荒诞幽默为主要特色。",
+    "zh-Hant": "雷扎·法拉茲曼德創作的英語短篇網路漫畫，以動物角色、日常對話與荒誕幽默為主要特色。",
+    "en": "Poorly Drawn Lines is an English-language webcomic by Reza Farazmand, featuring animal characters, everyday dialogue and absurdist humor.",
+    "ja": "『Poorly Drawn Lines』はレザ・ファラズマンドによる英語の短編ウェブ漫画で、動物の登場人物や日常会話を題材とした不条理なユーモアを特徴とする。",
+    "ko": "《Poorly Drawn Lines》는 레자 파라즈맨드가 그린 영어 단편 웹코믹으로, 동물 캐릭터와 일상 대화를 소재로 부조리한 유머를 다룬다."
   }
 }

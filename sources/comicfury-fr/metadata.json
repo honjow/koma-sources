@@ -1,11 +1,11 @@
 {
-  "version": "0.1.3",
+  "version": "0.1.4",
   "localizedDescriptions": {
-    "zh-Hans": "从几格的幽默短漫到长篇连载，法语创作者把作品发在 Comic Fury 托管的个人小站，各自保留自己的版面和画风。",
-    "zh-Hant": "從幾格的幽默短漫到長篇連載，法語創作者將作品發表在 Comic Fury 託管的個人小站，各自保有自己的版面與畫風。",
-    "en": "From a few panels of humor to long-running serials, French-language creators publish on their own Comic Fury sites. Each comic keeps its own layout and visual style.",
-    "ja": "数コマのギャグ漫画から長編連載まで、フランス語の作品を作家がComic Furyの個人サイトで発表する。サイトのレイアウトも絵柄も作品ごとに異なる。",
-    "ko": "몇 컷짜리 유머 만화부터 장편 연재까지, 프랑스어 작품은 작가가 Comic Fury에 꾸린 개인 사이트에 올라온다. 사이트의 구성도 그림체도 작품마다 다르다."
+    "zh-Hans": "独立网络漫画托管社区 Comic Fury 的法语分区，收录创作者在自建站点发布的法语网络漫画。",
+    "zh-Hant": "獨立網路漫畫代管社群 Comic Fury 的法語分區，收錄創作者在自建站點發表的法語網路漫畫。",
+    "en": "The French section of Comic Fury, an independent webcomic hosting community, lists comics published in French on sites run by their creators.",
+    "ja": "独立系ウェブ漫画のホスティングコミュニティComic Furyのフランス語部門。作者が個別のサイトで公開するフランス語のウェブ漫画を収録する。",
+    "ko": "독립 웹 만화 호스팅 커뮤니티 코믹 퓨리의 프랑스어 분류로, 창작자가 각자의 사이트에 공개한 프랑스어 웹 만화를 수록한다."
   },
   "icon": "icon.png",
   "localizedNames": {
@@ -21,11 +21,11 @@
     "defaultLocale": "en",
     "messages": {
       "source.description": {
-        "zh-Hans": "从几格的幽默短漫到长篇连载，法语创作者把作品发在 Comic Fury 托管的个人小站，各自保留自己的版面和画风。",
-        "zh-Hant": "從幾格的幽默短漫到長篇連載，法語創作者將作品發表在 Comic Fury 託管的個人小站，各自保有自己的版面與畫風。",
-        "en": "From a few panels of humor to long-running serials, French-language creators publish on their own Comic Fury sites. Each comic keeps its own layout and visual style.",
-        "ja": "数コマのギャグ漫画から長編連載まで、フランス語の作品を作家がComic Furyの個人サイトで発表する。サイトのレイアウトも絵柄も作品ごとに異なる。",
-        "ko": "몇 컷짜리 유머 만화부터 장편 연재까지, 프랑스어 작품은 작가가 Comic Fury에 꾸린 개인 사이트에 올라온다. 사이트의 구성도 그림체도 작품마다 다르다."
+        "zh-Hans": "独立网络漫画托管社区 Comic Fury 的法语分区，收录创作者在自建站点发布的法语网络漫画。",
+        "zh-Hant": "獨立網路漫畫代管社群 Comic Fury 的法語分區，收錄創作者在自建站點發表的法語網路漫畫。",
+        "en": "The French section of Comic Fury, an independent webcomic hosting community, lists comics published in French on sites run by their creators.",
+        "ja": "独立系ウェブ漫画のホスティングコミュニティComic Furyのフランス語部門。作者が個別のサイトで公開するフランス語のウェブ漫画を収録する。",
+        "ko": "독립 웹 만화 호스팅 커뮤니티 코믹 퓨리의 프랑스어 분류로, 창작자가 각자의 사이트에 공개한 프랑스어 웹 만화를 수록한다."
       },
       "listing.popular": {
         "zh-Hans": "热门",
@@ -366,11 +366,11 @@
         "ko": "Comic Fury (프랑스어)"
       },
       "description": {
-        "zh-Hans": "从几格的幽默短漫到长篇连载，法语创作者把作品发在 Comic Fury 托管的个人小站，各自保留自己的版面和画风。",
-        "zh-Hant": "從幾格的幽默短漫到長篇連載，法語創作者將作品發表在 Comic Fury 託管的個人小站，各自保有自己的版面與畫風。",
-        "en": "From a few panels of humor to long-running serials, French-language creators publish on their own Comic Fury sites. Each comic keeps its own layout and visual style.",
-        "ja": "数コマのギャグ漫画から長編連載まで、フランス語の作品を作家がComic Furyの個人サイトで発表する。サイトのレイアウトも絵柄も作品ごとに異なる。",
-        "ko": "몇 컷짜리 유머 만화부터 장편 연재까지, 프랑스어 작품은 작가가 Comic Fury에 꾸린 개인 사이트에 올라온다. 사이트의 구성도 그림체도 작품마다 다르다."
+        "zh-Hans": "独立网络漫画托管社区 Comic Fury 的法语分区，收录创作者在自建站点发布的法语网络漫画。",
+        "zh-Hant": "獨立網路漫畫代管社群 Comic Fury 的法語分區，收錄創作者在自建站點發表的法語網路漫畫。",
+        "en": "The French section of Comic Fury, an independent webcomic hosting community, lists comics published in French on sites run by their creators.",
+        "ja": "独立系ウェブ漫画のホスティングコミュニティComic Furyのフランス語部門。作者が個別のサイトで公開するフランス語のウェブ漫画を収録する。",
+        "ko": "독립 웹 만화 호스팅 커뮤니티 코믹 퓨리의 프랑스어 분류로, 창작자가 각자의 사이트에 공개한 프랑스어 웹 만화를 수록한다."
       }
     }
   }

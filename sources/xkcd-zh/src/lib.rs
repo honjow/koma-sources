@@ -8,11 +8,11 @@ use koma_source_sdk::{
 const SOURCE_INFO: SourceInfo = SourceInfo {
     id: "com.xkcd.zh.koma",
     name: "xkcd",
-    version: "0.1.13",
+    version: "0.1.12",
     api_version: "0.2",
     language: "zh",
     author: "Koma source contributors",
-    description: "兰德尔·门罗火柴人漫画的民间中文译本，连数学冷笑话、日常吐槽和图注里的双关也保留下来。",
+    description: "兰德尔·门罗英文网络漫画的民间中文翻译站，收录数学、科学与计算机题材漫画，并翻译原作补充图注。",
     content_rating: "safe",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

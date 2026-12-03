@@ -4,7 +4,7 @@
   "homepage": "https://wunau.com/abukuma",
   "language": "zh-Hant",
   "author": "Koma source contributors",
-  "version": "0.1.3",
+  "version": "0.1.4",
   "nsfw": false,
   "contentRating": "safe",
   "minAppVersion": "1.5.5",
@@ -216,11 +216,11 @@
         "ko": "阿布熊 Abukuma"
       },
       "source.description": {
-        "zh-Hans": "阿布熊和鹅吉是台湾创作品牌 WÜNAU 笔下的一对朋友。《雨天过后》等短篇写的是他们相处时的小事。",
-        "zh-Hant": "阿布熊和鵝吉是台灣創作品牌 WÜNAU 筆下的一對朋友。《雨天過後》等短篇寫的是他們相處時的小事。",
-        "en": "Abukuma and Goosey are two friends created by the Taiwanese studio WÜNAU. Shorts such as After the Rain follow the little things they do together.",
-        "ja": "台湾のクリエイティブブランド WÜNAU が描く、クマの阿布熊とガチョウの鵝吉。『雨天過後』などの短編では、ふたりが一緒に過ごす何気ない日々を描く。",
-        "ko": "대만 창작 브랜드 WÜNAU가 그린 곰 아부와 거위 어지의 이야기. 《雨天過後》 같은 단편에 두 친구가 함께 보내는 소소한 일상이 담겨 있다."
+        "zh-Hans": "台湾创作品牌WÜNAU推出的繁体中文短篇漫画，以阿布熊和鹅吉为主角，描写朋友间的日常生活。",
+        "zh-Hant": "臺灣創作品牌WÜNAU推出的繁體中文短篇漫畫，以阿布熊和鵝吉為主角，描寫朋友間的日常生活。",
+        "en": "Abukuma is a Traditional Chinese short comic by the Taiwanese creative brand WÜNAU. It depicts the everyday lives of Abukuma and Goosey.",
+        "ja": "台湾のクリエイティブブランドWÜNAUによる繁体字中国語の短編漫画。阿布熊と鵝吉を主人公に、友人同士の日常を描く。",
+        "ko": "대만 창작 브랜드 WÜNAU의 번체 중국어 단편 만화로, 아부쿠마와 구시를 주인공으로 친구들의 일상을 그린다."
       }
     }
   },
@@ -232,22 +232,22 @@
     "ko": "阿布熊 Abukuma"
   },
   "localizedDescriptions": {
-    "zh-Hans": "阿布熊和鹅吉是台湾创作品牌 WÜNAU 笔下的一对朋友。《雨天过后》等短篇写的是他们相处时的小事。",
-    "zh-Hant": "阿布熊和鵝吉是台灣創作品牌 WÜNAU 筆下的一對朋友。《雨天過後》等短篇寫的是他們相處時的小事。",
-    "en": "Abukuma and Goosey are two friends created by the Taiwanese studio WÜNAU. Shorts such as After the Rain follow the little things they do together.",
-    "ja": "台湾のクリエイティブブランド WÜNAU が描く、クマの阿布熊とガチョウの鵝吉。『雨天過後』などの短編では、ふたりが一緒に過ごす何気ない日々を描く。",
-    "ko": "대만 창작 브랜드 WÜNAU가 그린 곰 아부와 거위 어지의 이야기. 《雨天過後》 같은 단편에 두 친구가 함께 보내는 소소한 일상이 담겨 있다."
+    "zh-Hans": "台湾创作品牌WÜNAU推出的繁体中文短篇漫画，以阿布熊和鹅吉为主角，描写朋友间的日常生活。",
+    "zh-Hant": "臺灣創作品牌WÜNAU推出的繁體中文短篇漫畫，以阿布熊和鵝吉為主角，描寫朋友間的日常生活。",
+    "en": "Abukuma is a Traditional Chinese short comic by the Taiwanese creative brand WÜNAU. It depicts the everyday lives of Abukuma and Goosey.",
+    "ja": "台湾のクリエイティブブランドWÜNAUによる繁体字中国語の短編漫画。阿布熊と鵝吉を主人公に、友人同士の日常を描く。",
+    "ko": "대만 창작 브랜드 WÜNAU의 번체 중국어 단편 만화로, 아부쿠마와 구시를 주인공으로 친구들의 일상을 그린다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "en",
     "texts": {
       "description": {
-        "zh-Hans": "阿布熊和鹅吉是台湾创作品牌 WÜNAU 笔下的一对朋友。《雨天过后》等短篇写的是他们相处时的小事。",
-        "zh-Hant": "阿布熊和鵝吉是台灣創作品牌 WÜNAU 筆下的一對朋友。《雨天過後》等短篇寫的是他們相處時的小事。",
-        "en": "Abukuma and Goosey are two friends created by the Taiwanese studio WÜNAU. Shorts such as After the Rain follow the little things they do together.",
-        "ja": "台湾のクリエイティブブランド WÜNAU が描く、クマの阿布熊とガチョウの鵝吉。『雨天過後』などの短編では、ふたりが一緒に過ごす何気ない日々を描く。",
-        "ko": "대만 창작 브랜드 WÜNAU가 그린 곰 아부와 거위 어지의 이야기. 《雨天過後》 같은 단편에 두 친구가 함께 보내는 소소한 일상이 담겨 있다."
+        "zh-Hans": "台湾创作品牌WÜNAU推出的繁体中文短篇漫画，以阿布熊和鹅吉为主角，描写朋友间的日常生活。",
+        "zh-Hant": "臺灣創作品牌WÜNAU推出的繁體中文短篇漫畫，以阿布熊和鵝吉為主角，描寫朋友間的日常生活。",
+        "en": "Abukuma is a Traditional Chinese short comic by the Taiwanese creative brand WÜNAU. It depicts the everyday lives of Abukuma and Goosey.",
+        "ja": "台湾のクリエイティブブランドWÜNAUによる繁体字中国語の短編漫画。阿布熊と鵝吉を主人公に、友人同士の日常を描く。",
+        "ko": "대만 창작 브랜드 WÜNAU의 번체 중국어 단편 만화로, 아부쿠마와 구시를 주인공으로 친구들의 일상을 그린다."
       }
     }
   }

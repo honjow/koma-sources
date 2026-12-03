@@ -5,7 +5,7 @@ const NAME: &str = "El Goonish Shive";
 const BASE: &str = "https://www.egscomics.com";
 const AUTHOR: &str = "Dan Shive";
 const RATING: &str = "suggestive";
-const DESCRIPTION: &str = "High school friendships and growing pains take a turn when magic and transformations enter the picture. Dan Shive started the main comic in 2002 and also publishes EGS:NP side stories and Sketchbook drawings. The creator recommends it for ages 13 and up.";
+const DESCRIPTION: &str = "El Goonish Shive is an English-language webcomic that Dan Shive began publishing in 2002. It follows a group of teenagers through everyday life and supernatural events. The author's site also hosts EGS:NP short stories and a Sketchbook section of one-off comics and sketches.";
 
 extern crate alloc;
 

@@ -61,7 +61,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "原創連載從取材《山海經》的奇幻、修練成長的玄幻，一路寫到民國背景的愛情故事。許多作品是中國漫畫作者與工作室創作的分話長篇。",
+    description: "漫本是中國原創網路漫畫發行平台，刊載本土漫畫工作室的長篇連載，題材包括武俠、玄幻與言情。",
     content_rating: "safe",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

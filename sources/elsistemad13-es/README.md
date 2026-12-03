@@ -4,7 +4,7 @@
 
 ## 书源简介
 
-- **zh-Hans**　Joan Tretze 自 2009 年起把自己也画进这部西班牙语短篇连载。桌面跑团、网上生活和人情往来都能变成笑料，角色偶尔还会想起自己活在漫画里。
+西班牙漫画家 Joan Tretze 自 2009 年起创作的西班牙语短篇条漫《El Sistema D13》，围绕桌面角色扮演游戏、网络文化与日常生活幽默创作，并包含作者自画像与打破第四面墙题材。
 - **zh-Hant**　Joan Tretze 自 2009 年起把自己也畫進這部西班牙語短篇連載。桌上角色扮演、網路生活和人情往來都能變成笑料，角色偶爾還會想起自己活在漫畫裡。
 - **en**　Joan Tretze has drawn himself into this Spanish comic strip since 2009. Tabletop role-playing, life online and relationships fuel the jokes, and the characters sometimes realize they are in a comic.
 - **ja**　ジョアン・トレッツェが2009年から自分自身も登場人物として描いてきたスペイン語の短編連載。TRPGやネット、人付き合いを笑いに変え、登場人物が自分たちは漫画の中にいると気づくことも。

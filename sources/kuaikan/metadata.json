@@ -32,32 +32,32 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "以原创全彩条漫为主，涵盖青春恋爱、悬疑与民俗奇幻等题材，支持阅读原站公开发布的章节。",
-        "zh-Hant": "以原創全彩條漫為主，涵蓋青春戀愛、懸疑與民俗奇幻等題材，支援閱讀原站公開發布的章節。",
-        "en": "Original full-color webtoons ranging from teen romance to suspense and folklore fantasy, supporting chapters publicly released by the platform.",
-        "ja": "オリジナルフルカラー縦読み漫画が中心で、青春恋愛、サスペンス、民俗ファンタジーなどを扱い、公開されている話数を読める。",
-        "ko": "청춘 로맨스부터 서스펜스, 민속 판타지까지 아우르는 창작 올컬러 웹툰이 중심이며, 플랫폼에서 공개한 회차를 읽을 수 있다."
+        "zh-Hans": "快看是中国大陆的中文漫画平台，主要刊载原创全彩竖屏条漫，题材包括青春恋爱、悬疑和民俗奇幻。",
+        "zh-Hant": "快看是中國大陸的中文漫畫平台，主要刊載原創全彩直式條漫，題材包括青春戀愛、懸疑和民俗奇幻。",
+        "en": "Kuaikan is a mainland Chinese comics platform that primarily publishes original full-color vertical-scroll comics in Chinese, including young adult romance, suspense and folklore-based fantasy.",
+        "ja": "快看は中国大陸の中国語漫画プラットフォームで、青春恋愛、サスペンス、民間伝承を題材としたファンタジーなど、オリジナルのフルカラー縦読み漫画を中心に掲載する。",
+        "ko": "콰이칸은 중국 본토의 중국어 만화 플랫폼으로, 청춘 로맨스·서스펜스·민간설화 판타지 등 오리지널 풀컬러 세로 스크롤 만화를 주로 게재한다."
       }
     }
   },
-  "version": "0.1.17",
+  "version": "0.1.18",
   "localizedDescriptions": {
-    "zh-Hans": "以原创全彩条漫为主，涵盖青春恋爱、悬疑与民俗奇幻等题材，支持阅读原站公开发布的章节。",
-    "zh-Hant": "以原創全彩條漫為主，涵蓋青春戀愛、懸疑與民俗奇幻等題材，支援閱讀原站公開發布的章節。",
-    "en": "Original full-color webtoons ranging from teen romance to suspense and folklore fantasy, supporting chapters publicly released by the platform.",
-    "ja": "オリジナルフルカラー縦読み漫画が中心で、青春恋愛、サスペンス、民俗ファンタジーなどを扱い、公開されている話数を読める。",
-    "ko": "청춘 로맨스부터 서스펜스, 민속 판타지까지 아우르는 창작 올컬러 웹툰이 중심이며, 플랫폼에서 공개한 회차를 읽을 수 있다."
+    "zh-Hans": "快看是中国大陆的中文漫画平台，主要刊载原创全彩竖屏条漫，题材包括青春恋爱、悬疑和民俗奇幻。",
+    "zh-Hant": "快看是中國大陸的中文漫畫平台，主要刊載原創全彩直式條漫，題材包括青春戀愛、懸疑和民俗奇幻。",
+    "en": "Kuaikan is a mainland Chinese comics platform that primarily publishes original full-color vertical-scroll comics in Chinese, including young adult romance, suspense and folklore-based fantasy.",
+    "ja": "快看は中国大陸の中国語漫画プラットフォームで、青春恋愛、サスペンス、民間伝承を題材としたファンタジーなど、オリジナルのフルカラー縦読み漫画を中心に掲載する。",
+    "ko": "콰이칸은 중국 본토의 중국어 만화 플랫폼으로, 청춘 로맨스·서스펜스·민간설화 판타지 등 오리지널 풀컬러 세로 스크롤 만화를 주로 게재한다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hant",
     "texts": {
       "description": {
-        "zh-Hans": "以原创全彩条漫为主，涵盖青春恋爱、悬疑与民俗奇幻等题材，支持阅读原站公开发布的章节。",
-        "zh-Hant": "以原創全彩條漫為主，涵蓋青春戀愛、懸疑與民俗奇幻等題材，支援閱讀原站公開發布的章節。",
-        "en": "Original full-color webtoons ranging from teen romance to suspense and folklore fantasy, supporting chapters publicly released by the platform.",
-        "ja": "オリジナルフルカラー縦読み漫画が中心で、青春恋愛、サスペンス、民俗ファンタジーなどを扱い、公開されている話数を読める。",
-        "ko": "청춘 로맨스부터 서스펜스, 민속 판타지까지 아우르는 창작 올컬러 웹툰이 중심이며, 플랫폼에서 공개한 회차를 읽을 수 있다."
+        "zh-Hans": "快看是中国大陆的中文漫画平台，主要刊载原创全彩竖屏条漫，题材包括青春恋爱、悬疑和民俗奇幻。",
+        "zh-Hant": "快看是中國大陸的中文漫畫平台，主要刊載原創全彩直式條漫，題材包括青春戀愛、懸疑和民俗奇幻。",
+        "en": "Kuaikan is a mainland Chinese comics platform that primarily publishes original full-color vertical-scroll comics in Chinese, including young adult romance, suspense and folklore-based fantasy.",
+        "ja": "快看は中国大陸の中国語漫画プラットフォームで、青春恋愛、サスペンス、民間伝承を題材としたファンタジーなど、オリジナルのフルカラー縦読み漫画を中心に掲載する。",
+        "ko": "콰이칸은 중국 본토의 중국어 만화 플랫폼으로, 청춘 로맨스·서스펜스·민간설화 판타지 등 오리지널 풀컬러 세로 스크롤 만화를 주로 게재한다."
       }
     }
   }

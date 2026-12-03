@@ -38,7 +38,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "民俗傳說裡的異事、古裝探案和網路小說改編的成長故事，多以中文長篇呈現。既有還在更新的連載，也有能從頭讀到完結的系列。搜尋時偶爾會遇到原站驗證碼。",
+    description: "ManhuaManga 聚焦中文長篇網路漫畫與網路小說改編作，題材涵蓋民俗奇幻與古裝探案；站內搜尋偶需完成原站驗證碼。",
     content_rating: "unknown",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

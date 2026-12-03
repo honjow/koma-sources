@@ -4,7 +4,7 @@
   "homepage": "https://manga-no.com/",
   "language": "ja",
   "author": "Koma source contributors",
-  "version": "0.1.3",
+  "version": "0.1.4",
   "minAppVersion": "1.5.5",
   "icon": "icon.png",
   "useSearchForFilters": false,
@@ -22,11 +22,11 @@
     }
   ],
   "localizedDescriptions": {
-    "zh-Hans": "漫画家可以在 Hatena 与集英社创办的マンガノ自行发作品，日常随笔、奇幻短篇和分话连载都能遇到。这里能读无需登录或购买的整话。",
-    "zh-Hant": "漫畫家可在 Hatena 與集英社創辦的マンガノ自行發表作品，日常隨筆、奇幻短篇和分話連載都找得到。這裡可讀不須登入或購買的完整話數。",
-    "en": "Artists publish their own work on Hatena and Shueisha’s Manga-no, from slice-of-life sketches and fantasy one-shots to ongoing serials. You can read complete episodes that require neither a login nor a purchase.",
-    "ja": "はてなと集英社が始めたマンガノには、作家が自ら発表する日常エッセイやファンタジーの短編、自主連載が並ぶ。ログインや購入なしで最後まで読める話が対象。",
-    "ko": "하테나와 슈에이샤가 만든 만가노에서는 작가들이 일상 에세이, 판타지 단편, 오리지널 연재를 직접 발표한다. 로그인이나 구매 없이 끝까지 열려 있는 회차를 읽을 수 있다."
+    "zh-Hans": "由日本企业 Hatena 与集英社共同创办的漫画投稿平台，作者在平台自行发表或销售日语漫画。",
+    "zh-Hant": "由日本企業 Hatena 與集英社共同創辦的漫畫投稿平台，作者在平台自行發表或銷售日語漫畫。",
+    "en": "Manga-no is a Japanese comics platform founded by Hatena and Shueisha for creators to publish and sell their own comics.",
+    "ja": "マンガノは、はてなと集英社が共同で立ち上げた漫画投稿プラットフォーム。作者が日本語の漫画を自ら公開・販売する場となっている。",
+    "ko": "망가노는 일본의 하테나와 슈에이샤가 공동으로 설립한 만화 투고 플랫폼으로, 작가가 일본어 만화를 직접 공개하거나 판매하는 곳이다."
   },
   "localization": {
     "version": 1,
@@ -243,11 +243,11 @@
         "ko": "マンガノ"
       },
       "source.description": {
-        "zh-Hans": "漫画家可以在 Hatena 与集英社创办的マンガノ自行发作品，日常随笔、奇幻短篇和分话连载都能遇到。这里能读无需登录或购买的整话。",
-        "zh-Hant": "漫畫家可在 Hatena 與集英社創辦的マンガノ自行發表作品，日常隨筆、奇幻短篇和分話連載都找得到。這裡可讀不須登入或購買的完整話數。",
-        "en": "Artists publish their own work on Hatena and Shueisha’s Manga-no, from slice-of-life sketches and fantasy one-shots to ongoing serials. You can read complete episodes that require neither a login nor a purchase.",
-        "ja": "はてなと集英社が始めたマンガノには、作家が自ら発表する日常エッセイやファンタジーの短編、自主連載が並ぶ。ログインや購入なしで最後まで読める話が対象。",
-        "ko": "하테나와 슈에이샤가 만든 만가노에서는 작가들이 일상 에세이, 판타지 단편, 오리지널 연재를 직접 발표한다. 로그인이나 구매 없이 끝까지 열려 있는 회차를 읽을 수 있다."
+        "zh-Hans": "由日本企业 Hatena 与集英社共同创办的漫画投稿平台，作者在平台自行发表或销售日语漫画。",
+        "zh-Hant": "由日本企業 Hatena 與集英社共同創辦的漫畫投稿平台，作者在平台自行發表或銷售日語漫畫。",
+        "en": "Manga-no is a Japanese comics platform founded by Hatena and Shueisha for creators to publish and sell their own comics.",
+        "ja": "マンガノは、はてなと集英社が共同で立ち上げた漫画投稿プラットフォーム。作者が日本語の漫画を自ら公開・販売する場となっている。",
+        "ko": "망가노는 일본의 하테나와 슈에이샤가 공동으로 설립한 만화 투고 플랫폼으로, 작가가 일본어 만화를 직접 공개하거나 판매하는 곳이다."
       }
     }
   },
@@ -271,11 +271,11 @@
     "version": 1,
     "texts": {
       "description": {
-        "zh-Hans": "漫画家可以在 Hatena 与集英社创办的マンガノ自行发作品，日常随笔、奇幻短篇和分话连载都能遇到。这里能读无需登录或购买的整话。",
-        "zh-Hant": "漫畫家可在 Hatena 與集英社創辦的マンガノ自行發表作品，日常隨筆、奇幻短篇和分話連載都找得到。這裡可讀不須登入或購買的完整話數。",
-        "en": "Artists publish their own work on Hatena and Shueisha’s Manga-no, from slice-of-life sketches and fantasy one-shots to ongoing serials. You can read complete episodes that require neither a login nor a purchase.",
-        "ja": "はてなと集英社が始めたマンガノには、作家が自ら発表する日常エッセイやファンタジーの短編、自主連載が並ぶ。ログインや購入なしで最後まで読める話が対象。",
-        "ko": "하테나와 슈에이샤가 만든 만가노에서는 작가들이 일상 에세이, 판타지 단편, 오리지널 연재를 직접 발표한다. 로그인이나 구매 없이 끝까지 열려 있는 회차를 읽을 수 있다."
+        "zh-Hans": "由日本企业 Hatena 与集英社共同创办的漫画投稿平台，作者在平台自行发表或销售日语漫画。",
+        "zh-Hant": "由日本企業 Hatena 與集英社共同創辦的漫畫投稿平台，作者在平台自行發表或銷售日語漫畫。",
+        "en": "Manga-no is a Japanese comics platform founded by Hatena and Shueisha for creators to publish and sell their own comics.",
+        "ja": "マンガノは、はてなと集英社が共同で立ち上げた漫画投稿プラットフォーム。作者が日本語の漫画を自ら公開・販売する場となっている。",
+        "ko": "망가노는 일본의 하테나와 슈에이샤가 공동으로 설립한 만화 투고 플랫폼으로, 작가가 일본어 만화를 직접 공개하거나 판매하는 곳이다."
       }
     }
   }

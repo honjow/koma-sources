@@ -1,0 +1,69 @@
+{
+  "id": "com.amphibian.koma",
+  "sourceId": "com.amphibian.koma",
+  "name": "Amphibian.com",
+  "version": "0.1.0",
+  "language": "en",
+  "homepage": "https://amphibian.com/",
+  "nsfw": false,
+  "contentRating": "safe",
+  "minAppVersion": "1.5.5",
+  "icon": "icon.png",
+  "description": "English-language tech workplace comic by Casey Leonard running since 2014, spanning over 820 strips about frogs running a software startup. This source loads official static strip exports; animations and interactive features remain web-only.",
+  "capabilities": {
+    "filters": true
+  },
+  "useSearchForFilters": false,
+  "chapterOrder": "newest_first",
+  "localization": {
+    "version": 1,
+    "defaultLocale": "en",
+    "messages": {
+      "source.description": {
+        "zh-Hans": "漫画家 Casey Leonard 自 2014 年起连载的英语短漫（逾 820 话），主角为经营科技创业公司的青蛙，围绕编程、服务器故障与职场会议展开；本源加载官方静态长图，网页版动态与交互内容须回原站查看。",
+        "zh-Hant": "漫畫家 Casey Leonard 自 2014 年起連載的英語短漫（逾 820 話），主角為經營科技新創公司的青蛙，圍繞寫程式、伺服器故障與職場會議展開；本源載入官方靜態長圖，網頁版動態與互動內容須回原站查看。",
+        "en": "English-language tech workplace comic by Casey Leonard running since 2014, spanning over 820 strips about frogs running a software startup. This source loads official static strip exports; animations and interactive features remain web-only.",
+        "ja": "2014年から続くケイシー・レナードの英語ウェブコミック（820話以上）。IT企業を立ち上げたカエルたちが、コードやサーバー障害、会議に振り回される職場コメディ。本ソースでは公式書き出しの静止縦長画像を読み込み、Web版のアニメーションやインタラクティブ要素は公式サイト限定。",
+        "ko": "2014년부터 이어진 케이시 레너드의 영어 테크 코미디(820화 이상). 소프트웨어 스타트업을 세운 개구리들이 코딩, 서버 장애, 회사 회의와 씨름하는 이야기를 다룬다. 공식 정적 세로 이미지를 불러오며, 웹 원작의 애니메이션·인터랙션은 원사이트에서만 볼 수 있다."
+      },
+      "listing.archive": {
+        "zh-Hans": "漫画归档",
+        "zh-Hant": "漫畫歸檔",
+        "en": "Comic archive",
+        "ja": "漫画アーカイブ",
+        "ko": "만화 아카이브"
+      },
+      "filter.year": {
+        "zh-Hans": "年份",
+        "zh-Hant": "年份",
+        "en": "Year",
+        "ja": "年",
+        "ko": "연도"
+      },
+      "filter.all": {
+        "zh-Hans": "全部年份",
+        "zh-Hant": "全部年份",
+        "en": "All years",
+        "ja": "すべての年",
+        "ko": "모든 연도"
+      }
+    }
+  },
+  "assetProvenance": {
+    "icon": {
+      "sourceUrl": "https://amphibian.com/images/frog.svg",
+      "originalFile": "assets/frog.svg",
+      "originalDimensions": [
+        276.336,
+        281.617
+      ],
+      "originalSha256": "4e91278ad0c5614d307fa96e76c1629db7c0b2e24633d3c12180c2d2f53efcfc",
+      "processing": "只移除原 SVG 首个 fill-opacity=\".49\" 的椭圆投影路径，保留视框及全部青蛙路径。等比渲染至高 480 px，透明补边至 512 × 512。",
+      "outputDimensions": [
+        512,
+        512
+      ],
+      "outputSha256": "39f412df57e02a65814275f4ac2a53a536d26d3dcdaafab8884ae4b7c389977c"
+    }
+  }
+}

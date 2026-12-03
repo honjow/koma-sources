@@ -4,7 +4,7 @@
   "homepage": "https://chafumi.com/",
   "language": "ja",
   "author": "Koma source contributors",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "minAppVersion": "1.5.5",
   "icon": "icon.png",
   "nsfw": false,
@@ -165,11 +165,11 @@
         "ko": "공개 접근이 허용되지 않은 콘텐츠입니다."
       },
       "source.description": {
-        "zh-Hans": "想当画家的少女、来到东京的座敷童子，都出自茶文汤治一人创作的漫画。既有给青少年读的奇幻长篇，也有带民间怪谈色彩的故事。",
-        "zh-Hant": "想當畫家的少女、來到東京的座敷童子，都出自茶文湯治一人創作的漫畫。既有給青少年讀的奇幻長篇，也有帶民間怪談色彩的故事。",
-        "en": "A girl who wants to paint and a household spirit who moves to Tokyo are among Chafumi Touji’s characters. The solo creator draws long-form fantasy for teens as well as tales with a touch of Japanese folklore.",
-        "ja": "絵描きを目指す少女や、東京に出てきた座敷童子。茶文湯治が一人で手がける漫画には、中高生向けの長編ファンタジーも、昔話や怪談の趣を持つ作品もある。",
-        "ko": "화가를 꿈꾸는 소녀와 도쿄에 온 집의 정령 자시키와라시. 차후미 도지가 혼자 만든 만화에는 청소년을 위한 장편 판타지도, 일본 민담과 괴담의 분위기를 담은 이야기도 있다."
+        "zh-Hans": "日本独立漫画家茶文汤治的个人官网，刊载《椎の木物語》等全年龄日语原创奇幻漫画。",
+        "zh-Hant": "日本獨立漫畫家茶文湯治的個人官網，刊載《椎の木物語》等全年齡日語原創奇幻漫畫。",
+        "en": "The official site of independent Japanese cartoonist Chafumi Tōji publishes original Japanese-language fantasy comics for all ages, including Shii no Ki Monogatari.",
+        "ja": "日本のインディーズ漫画家・茶文湯治の公式サイト。『椎の木物語』など、全年齢向けのオリジナルファンタジー漫画を日本語で公開する。",
+        "ko": "일본 독립 만화가 차후미 도지의 공식 사이트로, 《椎の木物語》 등 전 연령 대상의 일본어 창작 판타지 만화를 게재한다."
       },
       "listing.works": {
         "zh-Hans": "漫画作品",
@@ -195,22 +195,22 @@
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "想当画家的少女、来到东京的座敷童子，都出自茶文汤治一人创作的漫画。既有给青少年读的奇幻长篇，也有带民间怪谈色彩的故事。",
-    "zh-Hant": "想當畫家的少女、來到東京的座敷童子，都出自茶文湯治一人創作的漫畫。既有給青少年讀的奇幻長篇，也有帶民間怪談色彩的故事。",
-    "en": "A girl who wants to paint and a household spirit who moves to Tokyo are among Chafumi Touji’s characters. The solo creator draws long-form fantasy for teens as well as tales with a touch of Japanese folklore.",
-    "ja": "絵描きを目指す少女や、東京に出てきた座敷童子。茶文湯治が一人で手がける漫画には、中高生向けの長編ファンタジーも、昔話や怪談の趣を持つ作品もある。",
-    "ko": "화가를 꿈꾸는 소녀와 도쿄에 온 집의 정령 자시키와라시. 차후미 도지가 혼자 만든 만화에는 청소년을 위한 장편 판타지도, 일본 민담과 괴담의 분위기를 담은 이야기도 있다."
+    "zh-Hans": "日本独立漫画家茶文汤治的个人官网，刊载《椎の木物語》等全年龄日语原创奇幻漫画。",
+    "zh-Hant": "日本獨立漫畫家茶文湯治的個人官網，刊載《椎の木物語》等全年齡日語原創奇幻漫畫。",
+    "en": "The official site of independent Japanese cartoonist Chafumi Tōji publishes original Japanese-language fantasy comics for all ages, including Shii no Ki Monogatari.",
+    "ja": "日本のインディーズ漫画家・茶文湯治の公式サイト。『椎の木物語』など、全年齢向けのオリジナルファンタジー漫画を日本語で公開する。",
+    "ko": "일본 독립 만화가 차후미 도지의 공식 사이트로, 《椎の木物語》 등 전 연령 대상의 일본어 창작 판타지 만화를 게재한다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "en",
     "texts": {
       "description": {
-        "zh-Hans": "想当画家的少女、来到东京的座敷童子，都出自茶文汤治一人创作的漫画。既有给青少年读的奇幻长篇，也有带民间怪谈色彩的故事。",
-        "zh-Hant": "想當畫家的少女、來到東京的座敷童子，都出自茶文湯治一人創作的漫畫。既有給青少年讀的奇幻長篇，也有帶民間怪談色彩的故事。",
-        "en": "A girl who wants to paint and a household spirit who moves to Tokyo are among Chafumi Touji’s characters. The solo creator draws long-form fantasy for teens as well as tales with a touch of Japanese folklore.",
-        "ja": "絵描きを目指す少女や、東京に出てきた座敷童子。茶文湯治が一人で手がける漫画には、中高生向けの長編ファンタジーも、昔話や怪談の趣を持つ作品もある。",
-        "ko": "화가를 꿈꾸는 소녀와 도쿄에 온 집의 정령 자시키와라시. 차후미 도지가 혼자 만든 만화에는 청소년을 위한 장편 판타지도, 일본 민담과 괴담의 분위기를 담은 이야기도 있다."
+        "zh-Hans": "日本独立漫画家茶文汤治的个人官网，刊载《椎の木物語》等全年龄日语原创奇幻漫画。",
+        "zh-Hant": "日本獨立漫畫家茶文湯治的個人官網，刊載《椎の木物語》等全年齡日語原創奇幻漫畫。",
+        "en": "The official site of independent Japanese cartoonist Chafumi Tōji publishes original Japanese-language fantasy comics for all ages, including Shii no Ki Monogatari.",
+        "ja": "日本のインディーズ漫画家・茶文湯治の公式サイト。『椎の木物語』など、全年齢向けのオリジナルファンタジー漫画を日本語で公開する。",
+        "ko": "일본 독립 만화가 차후미 도지의 공식 사이트로, 《椎の木物語》 등 전 연령 대상의 일본어 창작 판타지 만화를 게재한다."
       }
     }
   }

@@ -34,32 +34,32 @@
     "defaultLocale": "zh-Hans",
     "messages": {
       "source.description": {
-        "zh-Hans": "国产网文改编的修真长篇有时一追就是几季，日本少年漫画则以中文译本按话刊载。部分章节能否打开取决于原站的访问限制。",
-        "zh-Hant": "中國網文改編的修真長篇有時一追就是好幾季，日本少年漫畫則以中文譯本逐話刊載。部分章節能否開啟取決於原站的存取限制。",
-        "en": "Cultivation epics adapted from Chinese web novels can run for several seasons. Japanese shōnen manga appears chapter by chapter in Chinese translation. Access to some chapters depends on the original site.",
-        "ja": "中国のウェブ小説を原作とする修仙ものには、何シーズンも続く長編がある。日本の少年漫画は中国語訳で話ごとに刊行。一部の話は配信元の閲覧制限に従う。",
-        "ko": "중국 웹소설을 각색한 수련 판타지에는 여러 시즌에 걸친 장편도 있다. 일본 소년 만화는 중국어 번역본으로 회차별로 실린다. 일부 회차는 원 사이트의 열람 제한을 따른다."
+        "zh-Hans": "漫画160（MH160）的中文书库收录中国网络小说改编长篇与日本少年漫画译本，部分章节受原站访问限制。",
+        "zh-Hant": "漫畫160（MH160）的中文書庫收錄中國網路小說改編長篇與日本少年漫畫譯本，部分章節受原站訪問限制。",
+        "en": "MH160 gathers Chinese web-novel comic adaptations and Chinese translations of Japanese shōnen manga, with selected chapters gated by the origin host.",
+        "ja": "漫画160（MH160）は中国のネット小説原作長編と日本少年漫画の中国語訳を掲載しており、一部話数はサイト側のアクセス制限を受ける。",
+        "ko": "만화160(MH160)은 중국 웹소설 각색 장편과 일본 소년 만화의 중국어 번역본을 수록하며 일부 회차는 원사이트 접근 제한이 적용된다."
       }
     }
   },
-  "version": "0.1.18",
+  "version": "0.1.19",
   "localizedDescriptions": {
-    "zh-Hans": "国产网文改编的修真长篇有时一追就是几季，日本少年漫画则以中文译本按话刊载。部分章节能否打开取决于原站的访问限制。",
-    "zh-Hant": "中國網文改編的修真長篇有時一追就是好幾季，日本少年漫畫則以中文譯本逐話刊載。部分章節能否開啟取決於原站的存取限制。",
-    "en": "Cultivation epics adapted from Chinese web novels can run for several seasons. Japanese shōnen manga appears chapter by chapter in Chinese translation. Access to some chapters depends on the original site.",
-    "ja": "中国のウェブ小説を原作とする修仙ものには、何シーズンも続く長編がある。日本の少年漫画は中国語訳で話ごとに刊行。一部の話は配信元の閲覧制限に従う。",
-    "ko": "중국 웹소설을 각색한 수련 판타지에는 여러 시즌에 걸친 장편도 있다. 일본 소년 만화는 중국어 번역본으로 회차별로 실린다. 일부 회차는 원 사이트의 열람 제한을 따른다."
+    "zh-Hans": "漫画160（MH160）的中文书库收录中国网络小说改编长篇与日本少年漫画译本，部分章节受原站访问限制。",
+    "zh-Hant": "漫畫160（MH160）的中文書庫收錄中國網路小說改編長篇與日本少年漫畫譯本，部分章節受原站訪問限制。",
+    "en": "MH160 gathers Chinese web-novel comic adaptations and Chinese translations of Japanese shōnen manga, with selected chapters gated by the origin host.",
+    "ja": "漫画160（MH160）は中国のネット小説原作長編と日本少年漫画の中国語訳を掲載しており、一部話数はサイト側のアクセス制限を受ける。",
+    "ko": "만화160(MH160)은 중국 웹소설 각색 장편과 일본 소년 만화의 중국어 번역본을 수록하며 일부 회차는 원사이트 접근 제한이 적용된다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hans",
     "texts": {
       "description": {
-        "zh-Hans": "国产网文改编的修真长篇有时一追就是几季，日本少年漫画则以中文译本按话刊载。部分章节能否打开取决于原站的访问限制。",
-        "zh-Hant": "中國網文改編的修真長篇有時一追就是好幾季，日本少年漫畫則以中文譯本逐話刊載。部分章節能否開啟取決於原站的存取限制。",
-        "en": "Cultivation epics adapted from Chinese web novels can run for several seasons. Japanese shōnen manga appears chapter by chapter in Chinese translation. Access to some chapters depends on the original site.",
-        "ja": "中国のウェブ小説を原作とする修仙ものには、何シーズンも続く長編がある。日本の少年漫画は中国語訳で話ごとに刊行。一部の話は配信元の閲覧制限に従う。",
-        "ko": "중국 웹소설을 각색한 수련 판타지에는 여러 시즌에 걸친 장편도 있다. 일본 소년 만화는 중국어 번역본으로 회차별로 실린다. 일부 회차는 원 사이트의 열람 제한을 따른다."
+        "zh-Hans": "漫画160（MH160）的中文书库收录中国网络小说改编长篇与日本少年漫画译本，部分章节受原站访问限制。",
+        "zh-Hant": "漫畫160（MH160）的中文書庫收錄中國網路小說改編長篇與日本少年漫畫譯本，部分章節受原站訪問限制。",
+        "en": "MH160 gathers Chinese web-novel comic adaptations and Chinese translations of Japanese shōnen manga, with selected chapters gated by the origin host.",
+        "ja": "漫画160（MH160）は中国のネット小説原作長編と日本少年漫画の中国語訳を掲載しており、一部話数はサイト側のアクセス制限を受ける。",
+        "ko": "만화160(MH160)은 중국 웹소설 각색 장편과 일본 소년 만화의 중국어 번역본을 수록하며 일부 회차는 원사이트 접근 제한이 적용된다."
       }
     }
   }

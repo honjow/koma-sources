@@ -48,7 +48,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "以中國長篇網漫為主，網路小說改編的玄幻和修仙漫畫尤其多。既有還在逐話更新的系列，也有能從頭讀到結局的完結作品。",
+    description: "讀漫屋專注中文國產網路漫畫，書目包含大量網路小說改編的玄幻、修仙與都市長篇連載及完結作品。",
     content_rating: "safe",
 };
 

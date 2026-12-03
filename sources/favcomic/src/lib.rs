@@ -57,7 +57,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     language: "zh",
     author: "Koma",
     description:
-        "华语连载和日韩漫画的中文译本一同更新，另有成人漫画和写真。游客有每日阅读额度，部分章节需用原站金币购买。",
+        "喜漫漫画收录华语连载及日韩漫画中文译本，并设成人漫画与写真栏目；未登录游客设每日阅读额度，部分章节需站内金币购买。",
     content_rating: "mixed",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

@@ -15,7 +15,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     language: "zh",
     author: "Koma",
     description:
-        "以中文全彩成人漫画为主，多数作品以独立图册刊载，一册收录成组画页。",
+        "H-Comic 收录中文全彩成人漫画，多数作品以单册独立图集形式刊载。",
     content_rating: "nsfw",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

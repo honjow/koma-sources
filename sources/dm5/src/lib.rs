@@ -30,7 +30,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "国产长篇里有仙侠和网文改编，也能找到香港武侠漫画和日漫译本，既有连载，也有完结旧作。",
+    description: "動漫屋（DM5）收錄中國原創網路漫畫、香港武俠漫畫及日本漫畫中文譯本，兼顧更新連載與完結舊作。",
     content_rating: "nsfw",
 };
 

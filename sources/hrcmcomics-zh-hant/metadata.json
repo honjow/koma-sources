@@ -3,7 +3,7 @@
   "name": "高灘地四格漫畫",
   "language": "zh-Hant",
   "homepage": "https://www.hrcm.ntpc.gov.tw/Service/Publications/Comic",
-  "version": "0.1.3",
+  "version": "0.1.4",
   "author": "Koma source contributors",
   "contentRating": "safe",
   "nsfw": false,
@@ -162,11 +162,11 @@
         "ko": "신베이 하천 네 컷 만화"
       },
       "source.description": {
-        "zh-Hans": "辰光桥上的约会、五股湿地里的候鸟和树林沐心池的小鱼，都被画进四格漫画。新北市高滩地工程管理处用这些短篇讲身边的河滨景观和湿地生态。",
-        "zh-Hant": "辰光橋上的約會、五股濕地裡的候鳥和樹林沐心池的小魚，都被畫進四格漫畫。新北市高灘地工程管理處用這些短篇講身邊的河濱景觀與濕地生態。",
-        "en": "A date on Chenguang Bridge, migratory birds in Wugu Wetland, and little fish in Shulin’s Muxin Pond all get their own four-panel strips. New Taipei City’s High Riverbank Construction Management Office uses these short comics to tell stories about local riverbanks and wetlands.",
-        "ja": "辰光橋でのデート、五股湿地の渡り鳥、樹林にある沐心池の小魚が4コマに。新北市の高灘地工程管理処が、身近な河川敷の風景と湿地の生態を短編で紹介する。",
-        "ko": "천광교에서의 데이트와 우구 습지의 철새, 수린 무신츠의 작은 물고기가 네 컷 만화에 담긴다. 신베이시 하천변 관리기관이 강변 풍경과 습지 생태를 짧은 만화로 전한다."
+        "zh-Hans": "《高滩地四格漫画》由新北市政府高滩地工程管理处发布，以繁体中文介绍当地河滨景观和湿地生态。",
+        "zh-Hant": "《高灘地四格漫畫》由新北市政府高灘地工程管理處發布，以繁體中文介紹當地河濱景觀和濕地生態。",
+        "en": "The High Riverbank Comic Strips are published by New Taipei City’s High Riverbank Construction Management Office and cover local riverside landscapes and wetland ecology in Traditional Chinese.",
+        "ja": "『高灘地四格漫畫』は新北市政府高灘地工程管理処が公開する繁体字中国語の四コマ漫画で、市内の河川敷の景観と湿地の生態を紹介する。",
+        "ko": "《고수부지 네 컷 만화》는 신베이시 정부 고수부지 공정관리처가 공개한 중국어 번체 만화로, 지역 하천변 경관과 습지 생태를 소개한다."
       },
       "source.author": {
         "zh-Hans": "Koma source contributors",
@@ -216,22 +216,22 @@
     }
   ],
   "localizedDescriptions": {
-    "zh-Hans": "辰光桥上的约会、五股湿地里的候鸟和树林沐心池的小鱼，都被画进四格漫画。新北市高滩地工程管理处用这些短篇讲身边的河滨景观和湿地生态。",
-    "zh-Hant": "辰光橋上的約會、五股濕地裡的候鳥和樹林沐心池的小魚，都被畫進四格漫畫。新北市高灘地工程管理處用這些短篇講身邊的河濱景觀與濕地生態。",
-    "en": "A date on Chenguang Bridge, migratory birds in Wugu Wetland, and little fish in Shulin’s Muxin Pond all get their own four-panel strips. New Taipei City’s High Riverbank Construction Management Office uses these short comics to tell stories about local riverbanks and wetlands.",
-    "ja": "辰光橋でのデート、五股湿地の渡り鳥、樹林にある沐心池の小魚が4コマに。新北市の高灘地工程管理処が、身近な河川敷の風景と湿地の生態を短編で紹介する。",
-    "ko": "천광교에서의 데이트와 우구 습지의 철새, 수린 무신츠의 작은 물고기가 네 컷 만화에 담긴다. 신베이시 하천변 관리기관이 강변 풍경과 습지 생태를 짧은 만화로 전한다."
+    "zh-Hans": "《高滩地四格漫画》由新北市政府高滩地工程管理处发布，以繁体中文介绍当地河滨景观和湿地生态。",
+    "zh-Hant": "《高灘地四格漫畫》由新北市政府高灘地工程管理處發布，以繁體中文介紹當地河濱景觀和濕地生態。",
+    "en": "The High Riverbank Comic Strips are published by New Taipei City’s High Riverbank Construction Management Office and cover local riverside landscapes and wetland ecology in Traditional Chinese.",
+    "ja": "『高灘地四格漫畫』は新北市政府高灘地工程管理処が公開する繁体字中国語の四コマ漫画で、市内の河川敷の景観と湿地の生態を紹介する。",
+    "ko": "《고수부지 네 컷 만화》는 신베이시 정부 고수부지 공정관리처가 공개한 중국어 번체 만화로, 지역 하천변 경관과 습지 생태를 소개한다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hant",
     "texts": {
       "description": {
-        "zh-Hans": "辰光桥上的约会、五股湿地里的候鸟和树林沐心池的小鱼，都被画进四格漫画。新北市高滩地工程管理处用这些短篇讲身边的河滨景观和湿地生态。",
-        "zh-Hant": "辰光橋上的約會、五股濕地裡的候鳥和樹林沐心池的小魚，都被畫進四格漫畫。新北市高灘地工程管理處用這些短篇講身邊的河濱景觀與濕地生態。",
-        "en": "A date on Chenguang Bridge, migratory birds in Wugu Wetland, and little fish in Shulin’s Muxin Pond all get their own four-panel strips. New Taipei City’s High Riverbank Construction Management Office uses these short comics to tell stories about local riverbanks and wetlands.",
-        "ja": "辰光橋でのデート、五股湿地の渡り鳥、樹林にある沐心池の小魚が4コマに。新北市の高灘地工程管理処が、身近な河川敷の風景と湿地の生態を短編で紹介する。",
-        "ko": "천광교에서의 데이트와 우구 습지의 철새, 수린 무신츠의 작은 물고기가 네 컷 만화에 담긴다. 신베이시 하천변 관리기관이 강변 풍경과 습지 생태를 짧은 만화로 전한다."
+        "zh-Hans": "《高滩地四格漫画》由新北市政府高滩地工程管理处发布，以繁体中文介绍当地河滨景观和湿地生态。",
+        "zh-Hant": "《高灘地四格漫畫》由新北市政府高灘地工程管理處發布，以繁體中文介紹當地河濱景觀和濕地生態。",
+        "en": "The High Riverbank Comic Strips are published by New Taipei City’s High Riverbank Construction Management Office and cover local riverside landscapes and wetland ecology in Traditional Chinese.",
+        "ja": "『高灘地四格漫畫』は新北市政府高灘地工程管理処が公開する繁体字中国語の四コマ漫画で、市内の河川敷の景観と湿地の生態を紹介する。",
+        "ko": "《고수부지 네 컷 만화》는 신베이시 정부 고수부지 공정관리처가 공개한 중국어 번체 만화로, 지역 하천변 경관과 습지 생태를 소개한다."
       }
     }
   }

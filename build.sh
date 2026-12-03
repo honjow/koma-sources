@@ -449,6 +449,9 @@ beetlebum-de|beetlebum-de|false|1.5.5
 citytoon-fr|citytoon-fr|false|1.5.5
 islieb-de|islieb-de|false|1.5.5
 elsistemad13-es|elsistemad13-es|false|1.5.5
+grisebouille-fr-en|grisebouille-fr-en|false|1.5.5
+mentirinhas-pt-br|mentirinhas-pt-br|false|1.5.5
+amphibian-en|amphibian-en|false|1.5.5
 '
 
 SOURCE_APP_VERSION_RE='^(0|[1-9][0-9]{0,8})\.(0|[1-9][0-9]{0,8})\.(0|[1-9][0-9]{0,8})$'
@@ -578,6 +581,9 @@ if any(r[2] not in ('true','false') for r in rows):
     raise SystemExit('Invalid source nsfw flag')
 print(f'Registry covers {len(workspace)-1} production sources and one teaching demo', file=sys.stderr)
 PYREG
+if [[ ${#ONLY_SOURCES[@]} -eq 0 ]]; then
+  python3 "$SCRIPT_DIR/scripts/check_copy_style.py"
+fi
 if [[ "$CHECK_REGISTRY" == 1 ]]; then
   exit 0
 fi

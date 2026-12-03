@@ -1,22 +1,22 @@
 {
-  "version": "0.1.37",
+  "version": "0.1.38",
   "localizedDescriptions": {
-    "zh-Hans": "国产长篇里有仙侠和网文改编，也能找到香港武侠漫画和日漫译本，既有连载，也有完结旧作。",
-    "zh-Hant": "中國原創長篇有仙俠和網路小說改編，也找得到香港武俠漫畫和日漫譯本，連載與完結舊作都有。",
-    "en": "Chinese cultivation fantasy and web novel adaptations share the collection with Hong Kong martial-arts comics and translated Japanese manga, from ongoing series to older completed works.",
-    "ja": "仙侠ものやウェブ小説のコミカライズといった中国の長編に加え、香港の武侠漫画や日本漫画の中国語訳もある。連載中の作品も、昔の完結作も読める。",
-    "ko": "선협물과 웹소설 원작 만화 등 중국 장편과 함께 홍콩 무협 만화, 일본 만화 번역본을 볼 수 있다. 연재작과 오래된 완결작을 두루 담았다."
+    "zh-Hans": "动漫屋（DM5）收录中国原创网络漫画、香港武侠漫画及日本漫画中文译本，兼顾更新连载与完结旧作。",
+    "zh-Hant": "動漫屋（DM5）收錄中國原創網路漫畫、香港武俠漫畫及日本漫畫中文譯本，兼顧更新連載與完結舊作。",
+    "en": "DM5 is a Chinese manga library collecting original Chinese webcomics, Hong Kong martial-arts titles, and Japanese manga translations across both ongoing and completed series.",
+    "ja": "動漫屋（DM5）は中国オリジナルウェブコミック、香港武侠漫画、日本漫画の中国語翻訳版を収録し、連載中作品と完結済み旧作の両方を扱う。",
+    "ko": "동만옥(DM5)은 중국 오리지널 웹코믹, 홍콩 무협 만화, 일본 만화의 중국어 번역본을 수록하며 연재작과 완결 구작을 모두 제공한다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hant",
     "texts": {
       "description": {
-        "zh-Hans": "国产长篇里有仙侠和网文改编，也能找到香港武侠漫画和日漫译本，既有连载，也有完结旧作。",
-        "zh-Hant": "中國原創長篇有仙俠和網路小說改編，也找得到香港武俠漫畫和日漫譯本，連載與完結舊作都有。",
-        "en": "Chinese cultivation fantasy and web novel adaptations share the collection with Hong Kong martial-arts comics and translated Japanese manga, from ongoing series to older completed works.",
-        "ja": "仙侠ものやウェブ小説のコミカライズといった中国の長編に加え、香港の武侠漫画や日本漫画の中国語訳もある。連載中の作品も、昔の完結作も読める。",
-        "ko": "선협물과 웹소설 원작 만화 등 중국 장편과 함께 홍콩 무협 만화, 일본 만화 번역본을 볼 수 있다. 연재작과 오래된 완결작을 두루 담았다."
+        "zh-Hans": "动漫屋（DM5）收录中国原创网络漫画、香港武侠漫画及日本漫画中文译本，兼顾更新连载与完结旧作。",
+        "zh-Hant": "動漫屋（DM5）收錄中國原創網路漫畫、香港武俠漫畫及日本漫畫中文譯本，兼顧更新連載與完結舊作。",
+        "en": "DM5 is a Chinese manga library collecting original Chinese webcomics, Hong Kong martial-arts titles, and Japanese manga translations across both ongoing and completed series.",
+        "ja": "動漫屋（DM5）は中国オリジナルウェブコミック、香港武侠漫画、日本漫画の中国語翻訳版を収録し、連載中作品と完結済み旧作の両方を扱う。",
+        "ko": "동만옥(DM5)은 중국 오리지널 웹코믹, 홍콩 무협 만화, 일본 만화의 중국어 번역본을 수록하며 연재작과 완결 구작을 모두 제공한다."
       }
     }
   },
@@ -56,11 +56,11 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "国产长篇里有仙侠和网文改编，也能找到香港武侠漫画和日漫译本，既有连载，也有完结旧作。",
-        "zh-Hant": "中國原創長篇有仙俠和網路小說改編，也找得到香港武俠漫畫和日漫譯本，連載與完結舊作都有。",
-        "en": "Chinese cultivation fantasy and web novel adaptations share the collection with Hong Kong martial-arts comics and translated Japanese manga, from ongoing series to older completed works.",
-        "ja": "仙侠ものやウェブ小説のコミカライズといった中国の長編に加え、香港の武侠漫画や日本漫画の中国語訳もある。連載中の作品も、昔の完結作も読める。",
-        "ko": "선협물과 웹소설 원작 만화 등 중국 장편과 함께 홍콩 무협 만화, 일본 만화 번역본을 볼 수 있다. 연재작과 오래된 완결작을 두루 담았다."
+        "zh-Hans": "动漫屋（DM5）收录中国原创网络漫画、香港武侠漫画及日本漫画中文译本，兼顾更新连载与完结旧作。",
+        "zh-Hant": "動漫屋（DM5）收錄中國原創網路漫畫、香港武俠漫畫及日本漫畫中文譯本，兼顧更新連載與完結舊作。",
+        "en": "DM5 is a Chinese manga library collecting original Chinese webcomics, Hong Kong martial-arts titles, and Japanese manga translations across both ongoing and completed series.",
+        "ja": "動漫屋（DM5）は中国オリジナルウェブコミック、香港武侠漫画、日本漫画の中国語翻訳版を収録し、連載中作品と完結済み旧作の両方を扱う。",
+        "ko": "동만옥(DM5)은 중국 오리지널 웹코믹, 홍콩 무협 만화, 일본 만화의 중국어 번역본을 수록하며 연재작과 완결 구작을 모두 제공한다."
       }
     }
   }

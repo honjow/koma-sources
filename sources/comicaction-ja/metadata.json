@@ -1,5 +1,5 @@
 {
-  "version": "0.1.3",
+  "version": "0.1.4",
   "icon": "icon.png",
   "homepage": "https://comic-action.com",
   "minAppVersion": "1.5.5",
@@ -175,11 +175,11 @@
         "ko": "webアクション"
       },
       "source.description": {
-        "zh-Hans": "双叶社把《漫画行动》的连载和网络原创放在一起。《地下城里的人们》写管理迷宫的幕后日常，杂志也刊登新人漫画家的一话完结短篇。",
-        "zh-Hant": "雙葉社匯集《漫畫 Action》的連載與網路原創。《地下城中的人》寫管理迷宮的幕後日常，雜誌也刊登新銳漫畫家一話完結的短篇。",
-        "en": "Futabasha brings together Manga Action serials and original web comics. Dungeon People goes behind the scenes of running a dungeon, and newer cartoonists also contribute one-shots.",
-        "ja": "双葉社の『漫画アクション』の連載とウェブオリジナルが並ぶ。『ダンジョンの中のひと』が描く迷宮運営の舞台裏から、新人作家の読み切りまで読める。",
-        "ko": "후타바샤의 《만화 액션》 연재작과 웹 오리지널을 함께 싣는다. 《던전 관리인》의 미궁 운영 뒷이야기부터 신인 만화가의 단편까지 만날 수 있다."
+        "zh-Hans": "日本双叶社的官方网络漫画平台，刊载《漫画行动》连载、网站原创漫画及独立短篇。",
+        "zh-Hant": "日本雙葉社的官方網路漫畫平台，刊載《漫畫行動》連載、網站原創漫畫及獨立短篇。",
+        "en": "Web Action is the official webcomics platform of Japanese publisher Futabasha. It publishes Manga Action serials, original web serials, and one-shots.",
+        "ja": "webアクションは双葉社の公式ウェブ漫画サイト。『漫画アクション』の連載作品のほか、ウェブ発のオリジナル連載や読み切りを掲載する。",
+        "ko": "웹 액션은 일본 후타바샤의 공식 웹만화 플랫폼으로, 《만화 액션》 연재작과 웹 오리지널 만화, 단편을 게재한다."
       },
       "source.author": {
         "zh-Hans": "Koma 书源贡献者",
@@ -198,11 +198,11 @@
     "ko": "webアクション"
   },
   "localizedDescriptions": {
-    "zh-Hans": "双叶社把《漫画行动》的连载和网络原创放在一起。《地下城里的人们》写管理迷宫的幕后日常，杂志也刊登新人漫画家的一话完结短篇。",
-    "zh-Hant": "雙葉社匯集《漫畫 Action》的連載與網路原創。《地下城中的人》寫管理迷宮的幕後日常，雜誌也刊登新銳漫畫家一話完結的短篇。",
-    "en": "Futabasha brings together Manga Action serials and original web comics. Dungeon People goes behind the scenes of running a dungeon, and newer cartoonists also contribute one-shots.",
-    "ja": "双葉社の『漫画アクション』の連載とウェブオリジナルが並ぶ。『ダンジョンの中のひと』が描く迷宮運営の舞台裏から、新人作家の読み切りまで読める。",
-    "ko": "후타바샤의 《만화 액션》 연재작과 웹 오리지널을 함께 싣는다. 《던전 관리인》의 미궁 운영 뒷이야기부터 신인 만화가의 단편까지 만날 수 있다."
+    "zh-Hans": "日本双叶社的官方网络漫画平台，刊载《漫画行动》连载、网站原创漫画及独立短篇。",
+    "zh-Hant": "日本雙葉社的官方網路漫畫平台，刊載《漫畫行動》連載、網站原創漫畫及獨立短篇。",
+    "en": "Web Action is the official webcomics platform of Japanese publisher Futabasha. It publishes Manga Action serials, original web serials, and one-shots.",
+    "ja": "webアクションは双葉社の公式ウェブ漫画サイト。『漫画アクション』の連載作品のほか、ウェブ発のオリジナル連載や読み切りを掲載する。",
+    "ko": "웹 액션은 일본 후타바샤의 공식 웹만화 플랫폼으로, 《만화 액션》 연재작과 웹 오리지널 만화, 단편을 게재한다."
   },
   "requestLimits": [
     {
@@ -219,11 +219,11 @@
     "defaultLocale": "ja",
     "texts": {
       "description": {
-        "zh-Hans": "双叶社把《漫画行动》的连载和网络原创放在一起。《地下城里的人们》写管理迷宫的幕后日常，杂志也刊登新人漫画家的一话完结短篇。",
-        "zh-Hant": "雙葉社匯集《漫畫 Action》的連載與網路原創。《地下城中的人》寫管理迷宮的幕後日常，雜誌也刊登新銳漫畫家一話完結的短篇。",
-        "en": "Futabasha brings together Manga Action serials and original web comics. Dungeon People goes behind the scenes of running a dungeon, and newer cartoonists also contribute one-shots.",
-        "ja": "双葉社の『漫画アクション』の連載とウェブオリジナルが並ぶ。『ダンジョンの中のひと』が描く迷宮運営の舞台裏から、新人作家の読み切りまで読める。",
-        "ko": "후타바샤의 《만화 액션》 연재작과 웹 오리지널을 함께 싣는다. 《던전 관리인》의 미궁 운영 뒷이야기부터 신인 만화가의 단편까지 만날 수 있다."
+        "zh-Hans": "日本双叶社的官方网络漫画平台，刊载《漫画行动》连载、网站原创漫画及独立短篇。",
+        "zh-Hant": "日本雙葉社的官方網路漫畫平台，刊載《漫畫行動》連載、網站原創漫畫及獨立短篇。",
+        "en": "Web Action is the official webcomics platform of Japanese publisher Futabasha. It publishes Manga Action serials, original web serials, and one-shots.",
+        "ja": "webアクションは双葉社の公式ウェブ漫画サイト。『漫画アクション』の連載作品のほか、ウェブ発のオリジナル連載や読み切りを掲載する。",
+        "ko": "웹 액션은 일본 후타바샤의 공식 웹만화 플랫폼으로, 《만화 액션》 연재작과 웹 오리지널 만화, 단편을 게재한다."
       }
     }
   }

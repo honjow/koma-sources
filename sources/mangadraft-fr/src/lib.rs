@@ -4,7 +4,7 @@ const ID: &str = "com.mangadraft.fr.koma";
 const NAME: &str = "MangaDraft";
 const LANG: &str = "fr";
 const BASE: &str = "https://www.mangadraft.com";
-const DESCRIPTION: &str = "French-language comics by independent creators and publishers range from traditional page layouts to vertical-scroll series. You can read all-ages chapters made available without signing in.";
+const DESCRIPTION: &str = "MangaDraft is a French digital comics platform run by MangaDraft SAS that publishes French-language comics and vertical-scroll series from creators and publishers.";
 
 include!("runtime.rs");
 include!("protocol.rs");

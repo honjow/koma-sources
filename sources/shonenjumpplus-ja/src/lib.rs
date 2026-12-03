@@ -43,7 +43,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     version: env!("CARGO_PKG_VERSION"),
     api_version: "0.2",
     description:
-        "集英社のウェブ漫画誌。『SPY×FAMILY』などのオリジナル連載に加え、1話完結の読み切りも掲載する。公開中の話を読めるほか、期間限定の無料公開もある。",
+        "少年ジャンプ＋は集英社のウェブ漫画誌で、『SPY×FAMILY』などのオリジナル連載や読み切りを掲載する。",
     author: "Koma source contributors",
     content_rating: "mixed",
 };

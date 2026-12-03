@@ -40,32 +40,32 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "民俗传说里的异事、古装探案和网文改编的成长故事，多以中文长篇呈现。既有还在更新的连载，也有能从头读到完结的系列。搜索时有时会遇到原站验证码。",
-        "zh-Hant": "民俗傳說裡的異事、古裝探案和網路小說改編的成長故事，多以中文長篇呈現。既有還在更新的連載，也有能從頭讀到完結的系列。搜尋時偶爾會遇到原站驗證碼。",
-        "en": "Folklore mysteries, historical detective stories, and coming-of-age tales adapted from web novels make up much of this long-form Chinese comics catalog. It includes ongoing series and completed runs. Searches may prompt a CAPTCHA on the original site.",
-        "ja": "民間伝承にまつわる怪異、時代ものの謎解き、ウェブ小説原作の成長譚など、中国語の長編漫画が中心。連載中の作品も、最後まで読める完結作もある。検索時に配信元の認証コード入力を求められることがある。",
-        "ko": "민간전승 속 기이한 사건과 시대극 추리물, 웹소설을 각색한 성장담이 장편 중국어 만화로 펼쳐진다. 연재 중인 작품과 끝까지 읽을 수 있는 완결작이 함께 있다. 검색할 때 원래 사이트에서 보안 문자 입력을 요구할 수 있다."
+        "zh-Hans": "ManhuaManga 聚焦中文长篇网络漫画与网络小说改编作，题材涵盖民俗奇幻与古装探案；站内搜索偶需完成原站验证码。",
+        "zh-Hant": "ManhuaManga 聚焦中文長篇網路漫畫與網路小說改編作，題材涵蓋民俗奇幻與古裝探案；站內搜尋偶需完成原站驗證碼。",
+        "en": "ManhuaManga concentrates on long-form Chinese webcomics and web-novel adaptations featuring folklore fantasy and historical mystery; origin searches occasionally prompt for CAPTCHA.",
+        "ja": "ManhuaManga は中国語長期ウェブ連載とネット小説原作作品を扱い、民俗ファンタジーや時代劇ミステリーを中心に収録。検索時に認証入力を求められる場合がある。",
+        "ko": "ManhuaManga는 민속 판타지와 고대 추리 장르 중심의 중국 장편 웹코믹과 웹소설 각색작을 수록하며, 검색 시 원사이트 보안 문자가 표시될 수 있다."
       }
     }
   },
-  "version": "0.1.5",
+  "version": "0.1.6",
   "localizedDescriptions": {
-    "zh-Hans": "民俗传说里的异事、古装探案和网文改编的成长故事，多以中文长篇呈现。既有还在更新的连载，也有能从头读到完结的系列。搜索时有时会遇到原站验证码。",
-    "zh-Hant": "民俗傳說裡的異事、古裝探案和網路小說改編的成長故事，多以中文長篇呈現。既有還在更新的連載，也有能從頭讀到完結的系列。搜尋時偶爾會遇到原站驗證碼。",
-    "en": "Folklore mysteries, historical detective stories, and coming-of-age tales adapted from web novels make up much of this long-form Chinese comics catalog. It includes ongoing series and completed runs. Searches may prompt a CAPTCHA on the original site.",
-    "ja": "民間伝承にまつわる怪異、時代ものの謎解き、ウェブ小説原作の成長譚など、中国語の長編漫画が中心。連載中の作品も、最後まで読める完結作もある。検索時に配信元の認証コード入力を求められることがある。",
-    "ko": "민간전승 속 기이한 사건과 시대극 추리물, 웹소설을 각색한 성장담이 장편 중국어 만화로 펼쳐진다. 연재 중인 작품과 끝까지 읽을 수 있는 완결작이 함께 있다. 검색할 때 원래 사이트에서 보안 문자 입력을 요구할 수 있다."
+    "zh-Hans": "ManhuaManga 聚焦中文长篇网络漫画与网络小说改编作，题材涵盖民俗奇幻与古装探案；站内搜索偶需完成原站验证码。",
+    "zh-Hant": "ManhuaManga 聚焦中文長篇網路漫畫與網路小說改編作，題材涵蓋民俗奇幻與古裝探案；站內搜尋偶需完成原站驗證碼。",
+    "en": "ManhuaManga concentrates on long-form Chinese webcomics and web-novel adaptations featuring folklore fantasy and historical mystery; origin searches occasionally prompt for CAPTCHA.",
+    "ja": "ManhuaManga は中国語長期ウェブ連載とネット小説原作作品を扱い、民俗ファンタジーや時代劇ミステリーを中心に収録。検索時に認証入力を求められる場合がある。",
+    "ko": "ManhuaManga는 민속 판타지와 고대 추리 장르 중심의 중국 장편 웹코믹과 웹소설 각색작을 수록하며, 검색 시 원사이트 보안 문자가 표시될 수 있다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hant",
     "texts": {
       "description": {
-        "zh-Hans": "民俗传说里的异事、古装探案和网文改编的成长故事，多以中文长篇呈现。既有还在更新的连载，也有能从头读到完结的系列。搜索时有时会遇到原站验证码。",
-        "zh-Hant": "民俗傳說裡的異事、古裝探案和網路小說改編的成長故事，多以中文長篇呈現。既有還在更新的連載，也有能從頭讀到完結的系列。搜尋時偶爾會遇到原站驗證碼。",
-        "en": "Folklore mysteries, historical detective stories, and coming-of-age tales adapted from web novels make up much of this long-form Chinese comics catalog. It includes ongoing series and completed runs. Searches may prompt a CAPTCHA on the original site.",
-        "ja": "民間伝承にまつわる怪異、時代ものの謎解き、ウェブ小説原作の成長譚など、中国語の長編漫画が中心。連載中の作品も、最後まで読める完結作もある。検索時に配信元の認証コード入力を求められることがある。",
-        "ko": "민간전승 속 기이한 사건과 시대극 추리물, 웹소설을 각색한 성장담이 장편 중국어 만화로 펼쳐진다. 연재 중인 작품과 끝까지 읽을 수 있는 완결작이 함께 있다. 검색할 때 원래 사이트에서 보안 문자 입력을 요구할 수 있다."
+        "zh-Hans": "ManhuaManga 聚焦中文长篇网络漫画与网络小说改编作，题材涵盖民俗奇幻与古装探案；站内搜索偶需完成原站验证码。",
+        "zh-Hant": "ManhuaManga 聚焦中文長篇網路漫畫與網路小說改編作，題材涵蓋民俗奇幻與古裝探案；站內搜尋偶需完成原站驗證碼。",
+        "en": "ManhuaManga concentrates on long-form Chinese webcomics and web-novel adaptations featuring folklore fantasy and historical mystery; origin searches occasionally prompt for CAPTCHA.",
+        "ja": "ManhuaManga は中国語長期ウェブ連載とネット小説原作作品を扱い、民俗ファンタジーや時代劇ミステリーを中心に収録。検索時に認証入力を求められる場合がある。",
+        "ko": "ManhuaManga는 민속 판타지와 고대 추리 장르 중심의 중국 장편 웹코믹과 웹소설 각색작을 수록하며, 검색 시 원사이트 보안 문자가 표시될 수 있다."
       }
     }
   }

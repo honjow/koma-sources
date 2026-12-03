@@ -1,7 +1,7 @@
 #![no_std]
 const SOURCE_INFO: SourceInfo = SourceInfo {
  id:"com.globalcomix.tr.koma",name:"GlobalComix",version:env!("CARGO_PKG_VERSION"),api_version:"0.2",
- language:"tr",author:"Koma source contributors",description:"Fantasy and action are among the independently created serials in the Turkish catalogue. GlobalComix also carries releases from publishers, in both page and vertical formats. Only public pages and previews are readable here. Paid chapters are governed by the platform’s access terms.",content_rating:"nsfw",
+ language:"tr",author:"Koma source contributors",description:"The Turkish-language catalogue of the digital comics platform GlobalComix includes works published by independent creators.",content_rating:"nsfw",
 };
 const METADATA: &[u8] = include_bytes!("../metadata.json");
 const LANG: &[u8] = b"tr";

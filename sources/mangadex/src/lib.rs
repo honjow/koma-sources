@@ -145,7 +145,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "en",
     author: "Koma",
-    description: "The same comic can have community translations in several languages, sometimes with different versions from different groups. English is the default, and each translation progresses at its own pace. Only chapters hosted on MangaDex are included.",
+    description: "MangaDex is a multilingual comics platform built around community submissions. It groups originals and translations under the same title and labels chapters by language and translation group.",
     content_rating: "unknown",
 };
 

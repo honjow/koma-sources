@@ -4,7 +4,7 @@ pub(super) mod port;
 
 const SOURCE_ID: &str = "com.wondermark.en";
 const TITLE: &str = "Wondermark";
-const DESCRIPTION: &str = "Classical woodcuts and copperplate engravings clipped from 19th-century books and periodicals are recombined with deadpan modern dialogue and dry social commentary. David Malki has published these collage satire strips since 2003, archived by year across more than 1,600 installments.";
+const DESCRIPTION: &str = "English-language collage satire webcomic created by David Malki in 2003, pairing 19th-century Victorian woodcuts and engravings with contemporary humor. Archived by year across more than 1,600 regular strips and extras.";
 const METADATA: &[u8] = include_bytes!("../metadata.json");
 const AUTHORS: &[&str] = &["David Malki"];
 const ARTISTS: &[&str] = AUTHORS;

@@ -90,11 +90,11 @@
         "ko": "콘텐츠를 불러오지 못했습니다."
       },
       "source.description": {
-        "zh-Hans": "从《机动战士高达 THE ORIGIN》的机甲战争，到《无职转生》的异世界冒险，KADOKAWA 把旗下杂志作品、轻小说改编和网络原创放在同一书架。可读章节随原站公开期限变动。",
-        "zh-Hant": "從《機動戰士鋼彈 THE ORIGIN》的機甲戰爭，到《無職轉生》的異世界冒險，KADOKAWA 匯集旗下雜誌作品、輕小說改編和網路原創。可讀話數會隨原站公開期限變動。",
-        "en": "From Mobile Suit Gundam: The Origin to Mushoku Tensei, KADOKAWA brings together magazine series, light-novel adaptations, and original web manga. Chapter availability follows the publisher’s release windows.",
-        "ja": "『機動戦士ガンダム THE ORIGIN』の戦場から『無職転生』の異世界まで。KADOKAWAの雑誌連載、ライトノベルのコミカライズ、ウェブオリジナルが読める。公開話は配信期間によって入れ替わる。",
-        "ko": "《기동전사 건담 THE ORIGIN》의 전쟁부터 《무직전생》의 이세계 모험까지, 카도카와의 잡지 연재작과 라이트노벨 원작, 웹 오리지널 만화를 만날 수 있다. 읽을 수 있는 회차는 출판사의 공개 기간에 따라 달라진다."
+        "zh-Hans": "KadoComi 是角川旗下的官方日语漫画平台，刊载旗下漫画杂志、出版品牌及平台原创连载。",
+        "zh-Hant": "KadoComi 是角川旗下的官方日語漫畫平台，刊載旗下漫畫雜誌、出版品牌及平台原創連載。",
+        "en": "KadoComi is KADOKAWA’s official Japanese-language manga platform, publishing series from its manga magazines and imprints as well as original KadoComi serials.",
+        "ja": "カドコミはKADOKAWAの公式ウェブ漫画サイトで、同社の漫画誌やレーベルの連載に加え、カドコミオリジナル作品を掲載する。",
+        "ko": "카도코미는 카도카와의 공식 일본어 만화 플랫폼으로, 자사 만화 잡지와 출판 레이블의 연재물 및 카도코미 오리지널 작품을 게재한다."
       },
       "filter.sort": {
         "zh-Hans": "搜索排序",
@@ -133,24 +133,24 @@
       }
     }
   },
-  "version": "0.1.3",
+  "version": "0.1.4",
   "localizedDescriptions": {
-    "zh-Hans": "从《机动战士高达 THE ORIGIN》的机甲战争，到《无职转生》的异世界冒险，KADOKAWA 把旗下杂志作品、轻小说改编和网络原创放在同一书架。可读章节随原站公开期限变动。",
-    "zh-Hant": "從《機動戰士鋼彈 THE ORIGIN》的機甲戰爭，到《無職轉生》的異世界冒險，KADOKAWA 匯集旗下雜誌作品、輕小說改編和網路原創。可讀話數會隨原站公開期限變動。",
-    "en": "From Mobile Suit Gundam: The Origin to Mushoku Tensei, KADOKAWA brings together magazine series, light-novel adaptations, and original web manga. Chapter availability follows the publisher’s release windows.",
-    "ja": "『機動戦士ガンダム THE ORIGIN』の戦場から『無職転生』の異世界まで。KADOKAWAの雑誌連載、ライトノベルのコミカライズ、ウェブオリジナルが読める。公開話は配信期間によって入れ替わる。",
-    "ko": "《기동전사 건담 THE ORIGIN》의 전쟁부터 《무직전생》의 이세계 모험까지, 카도카와의 잡지 연재작과 라이트노벨 원작, 웹 오리지널 만화를 만날 수 있다. 읽을 수 있는 회차는 출판사의 공개 기간에 따라 달라진다."
+    "zh-Hans": "KadoComi 是角川旗下的官方日语漫画平台，刊载旗下漫画杂志、出版品牌及平台原创连载。",
+    "zh-Hant": "KadoComi 是角川旗下的官方日語漫畫平台，刊載旗下漫畫雜誌、出版品牌及平台原創連載。",
+    "en": "KadoComi is KADOKAWA’s official Japanese-language manga platform, publishing series from its manga magazines and imprints as well as original KadoComi serials.",
+    "ja": "カドコミはKADOKAWAの公式ウェブ漫画サイトで、同社の漫画誌やレーベルの連載に加え、カドコミオリジナル作品を掲載する。",
+    "ko": "카도코미는 카도카와의 공식 일본어 만화 플랫폼으로, 자사 만화 잡지와 출판 레이블의 연재물 및 카도코미 오리지널 작품을 게재한다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "ja",
     "texts": {
       "description": {
-        "zh-Hans": "从《机动战士高达 THE ORIGIN》的机甲战争，到《无职转生》的异世界冒险，KADOKAWA 把旗下杂志作品、轻小说改编和网络原创放在同一书架。可读章节随原站公开期限变动。",
-        "zh-Hant": "從《機動戰士鋼彈 THE ORIGIN》的機甲戰爭，到《無職轉生》的異世界冒險，KADOKAWA 匯集旗下雜誌作品、輕小說改編和網路原創。可讀話數會隨原站公開期限變動。",
-        "en": "From Mobile Suit Gundam: The Origin to Mushoku Tensei, KADOKAWA brings together magazine series, light-novel adaptations, and original web manga. Chapter availability follows the publisher’s release windows.",
-        "ja": "『機動戦士ガンダム THE ORIGIN』の戦場から『無職転生』の異世界まで。KADOKAWAの雑誌連載、ライトノベルのコミカライズ、ウェブオリジナルが読める。公開話は配信期間によって入れ替わる。",
-        "ko": "《기동전사 건담 THE ORIGIN》의 전쟁부터 《무직전생》의 이세계 모험까지, 카도카와의 잡지 연재작과 라이트노벨 원작, 웹 오리지널 만화를 만날 수 있다. 읽을 수 있는 회차는 출판사의 공개 기간에 따라 달라진다."
+        "zh-Hans": "KadoComi 是角川旗下的官方日语漫画平台，刊载旗下漫画杂志、出版品牌及平台原创连载。",
+        "zh-Hant": "KadoComi 是角川旗下的官方日語漫畫平台，刊載旗下漫畫雜誌、出版品牌及平台原創連載。",
+        "en": "KadoComi is KADOKAWA’s official Japanese-language manga platform, publishing series from its manga magazines and imprints as well as original KadoComi serials.",
+        "ja": "カドコミはKADOKAWAの公式ウェブ漫画サイトで、同社の漫画誌やレーベルの連載に加え、カドコミオリジナル作品を掲載する。",
+        "ko": "카도코미는 카도카와의 공식 일본어 만화 플랫폼으로, 자사 만화 잡지와 출판 레이블의 연재물 및 카도코미 오리지널 작품을 게재한다."
       }
     }
   }

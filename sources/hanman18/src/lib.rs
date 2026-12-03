@@ -61,7 +61,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "以韩国全彩成人条漫的中文译本为主，长篇按话连载。另有少量用真人照片排成画格的成人漫画。",
+    description: "韩漫十八汇集韩国全彩成人条漫的中文译本，另有少量以真人摄影照片编排格子的成人向作品。",
     content_rating: "nsfw",
 };
 

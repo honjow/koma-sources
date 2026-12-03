@@ -9,7 +9,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "鹿目圆和环彩羽带着玩家认识魔法少女，也拿游戏玩法开玩笑。这里是 PAPA 绘制的《魔法纪录》官方四格《魔法报告》第一季，由哔哩哔哩游戏刊出简中版。",
+    description: "《魔法纪录》官方四格漫画《魔法报告》第一季的简体中文版，由漫画家帕帕创作，以游戏角色和玩法为题材。",
     content_rating: "unknown",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

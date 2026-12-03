@@ -50,7 +50,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "中國玄幻與都市故事多是逐話刊載的中文長篇。想在兩部長篇之間歇一歇，書目裡也有幾話就能看完的短漫畫。",
+    description: "如漫畫收錄中國國產玄幻與都市題材長篇網路連載，並刊載多部短篇漫畫。",
     content_rating: "safe",
 };
 

@@ -1,23 +1,23 @@
 {
-  "version": "0.1.13",
+  "version": "0.1.14",
   "supportsFilters": false,
   "localizedDescriptions": {
-    "zh-Hans": "NamiComi 上有些独立漫画也刊发简体中文版。这里能读到作者或译者已公开的简中章节，新一话何时刊出由创作者或译者决定。",
-    "zh-Hant": "NamiComi 有些獨立漫畫也發行簡體中文版。這裡可讀作者或譯者已公開的簡中回次，後續依各作品自己的節奏更新。",
-    "en": "Some independent comics on NamiComi have Simplified Chinese editions. Read the chapters their creators or translators have released to the public. New chapters appear on each team’s own schedule.",
-    "ja": "NamiComiのインディー漫画には、簡体字中国語版が刊行される作品もある。読めるのは作者や翻訳者が公開した簡体字の話で、更新のペースは作品ごとに異なる。",
-    "ko": "NamiComi의 독립 만화 중에는 간체 중국어판이 나온 작품도 있다. 작가나 번역자가 공개한 간체 중국어 회차를 읽을 수 있으며 새 회차가 나오는 시점은 작품마다 다르다."
+    "zh-Hans": "独立漫画自出版平台 NamiComi 的简体中文书目，收录创作者发布的作品，部分作品另有其他语种版本。",
+    "zh-Hant": "獨立漫畫自出版平台 NamiComi 的簡體中文書目，收錄創作者發表的作品，部分作品另有其他語言版本。",
+    "en": "The Simplified Chinese catalog of NamiComi, a platform for self-published comics. It lists works published by their creators, some of which also have editions in other languages.",
+    "ja": "漫画の自主出版プラットフォームNamiComiの簡体字中国語作品一覧。作者が公開した漫画を収録し、一部の作品には他言語版もある。",
+    "ko": "만화 자가 출판 플랫폼 NamiComi의 간체 중국어 작품 목록이다. 창작자가 직접 공개한 만화를 수록하며, 일부 작품은 다른 언어로도 발행된다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hant",
     "texts": {
       "description": {
-        "zh-Hans": "NamiComi 上有些独立漫画也刊发简体中文版。这里能读到作者或译者已公开的简中章节，新一话何时刊出由创作者或译者决定。",
-        "zh-Hant": "NamiComi 有些獨立漫畫也發行簡體中文版。這裡可讀作者或譯者已公開的簡中回次，後續依各作品自己的節奏更新。",
-        "en": "Some independent comics on NamiComi have Simplified Chinese editions. Read the chapters their creators or translators have released to the public. New chapters appear on each team’s own schedule.",
-        "ja": "NamiComiのインディー漫画には、簡体字中国語版が刊行される作品もある。読めるのは作者や翻訳者が公開した簡体字の話で、更新のペースは作品ごとに異なる。",
-        "ko": "NamiComi의 독립 만화 중에는 간체 중국어판이 나온 작품도 있다. 작가나 번역자가 공개한 간체 중국어 회차를 읽을 수 있으며 새 회차가 나오는 시점은 작품마다 다르다."
+        "zh-Hans": "独立漫画自出版平台 NamiComi 的简体中文书目，收录创作者发布的作品，部分作品另有其他语种版本。",
+        "zh-Hant": "獨立漫畫自出版平台 NamiComi 的簡體中文書目，收錄創作者發表的作品，部分作品另有其他語言版本。",
+        "en": "The Simplified Chinese catalog of NamiComi, a platform for self-published comics. It lists works published by their creators, some of which also have editions in other languages.",
+        "ja": "漫画の自主出版プラットフォームNamiComiの簡体字中国語作品一覧。作者が公開した漫画を収録し、一部の作品には他言語版もある。",
+        "ko": "만화 자가 출판 플랫폼 NamiComi의 간체 중국어 작품 목록이다. 창작자가 직접 공개한 만화를 수록하며, 일부 작품은 다른 언어로도 발행된다."
       }
     }
   },
@@ -54,11 +54,11 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "NamiComi 上有些独立漫画也刊发简体中文版。这里能读到作者或译者已公开的简中章节，新一话何时刊出由创作者或译者决定。",
-        "zh-Hant": "NamiComi 有些獨立漫畫也發行簡體中文版。這裡可讀作者或譯者已公開的簡中回次，後續依各作品自己的節奏更新。",
-        "en": "Some independent comics on NamiComi have Simplified Chinese editions. Read the chapters their creators or translators have released to the public. New chapters appear on each team’s own schedule.",
-        "ja": "NamiComiのインディー漫画には、簡体字中国語版が刊行される作品もある。読めるのは作者や翻訳者が公開した簡体字の話で、更新のペースは作品ごとに異なる。",
-        "ko": "NamiComi의 독립 만화 중에는 간체 중국어판이 나온 작품도 있다. 작가나 번역자가 공개한 간체 중국어 회차를 읽을 수 있으며 새 회차가 나오는 시점은 작품마다 다르다."
+        "zh-Hans": "独立漫画自出版平台 NamiComi 的简体中文书目，收录创作者发布的作品，部分作品另有其他语种版本。",
+        "zh-Hant": "獨立漫畫自出版平台 NamiComi 的簡體中文書目，收錄創作者發表的作品，部分作品另有其他語言版本。",
+        "en": "The Simplified Chinese catalog of NamiComi, a platform for self-published comics. It lists works published by their creators, some of which also have editions in other languages.",
+        "ja": "漫画の自主出版プラットフォームNamiComiの簡体字中国語作品一覧。作者が公開した漫画を収録し、一部の作品には他言語版もある。",
+        "ko": "만화 자가 출판 플랫폼 NamiComi의 간체 중국어 작품 목록이다. 창작자가 직접 공개한 만화를 수록하며, 일부 작품은 다른 언어로도 발행된다."
       }
     }
   }

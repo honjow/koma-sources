@@ -47,31 +47,31 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "以国产长篇网漫为主，常见修真、奇幻和恋爱连载，也收录日漫与韩漫的中文译本，可随章节追更。",
-        "zh-Hant": "以中國長篇網漫為主，常見修真、奇幻和戀愛連載，也收錄日漫與韓漫的中文譯本，可逐話追更。",
-        "en": "Long-running Chinese webcomics make up much of the catalogue, with cultivation stories, fantasy adventures, and romance among the serials. Chinese translations of Japanese manga and Korean comics are also available chapter by chapter.",
-        "ja": "中国の長編ウェブ漫画が中心で、修仙ものやファンタジー、恋愛ものが多い。日本漫画と韓国漫画の中国語訳もあり、話ごとに読める。",
-        "ko": "중국 장편 웹만화가 중심이며, 수련을 소재로 한 선협물과 판타지, 로맨스 연재작이 많다. 일본 만화와 한국 만화의 중국어 번역본도 회차별로 볼 수 있다."
+        "zh-Hans": "哔咔漫画刊载中国原创修真、奇幻与恋爱长篇连载，并收录日本漫画与韩国条漫的中文译本。",
+        "zh-Hant": "嗶咔漫畫刊載中國原創修真、奇幻與戀愛長篇連載，並收錄日本漫畫與韓國條漫的中文譯本。",
+        "en": "BikaManhua catalogues original Chinese cultivation, fantasy, and romance serials alongside Chinese translations of Japanese manga and Korean webtoons.",
+        "ja": "BikaManhua は中国オリジナルの修真・ファンタジー・恋愛長期連載に加え、日本漫画と韓国ウェブトゥーンの中国語翻訳版を掲載している。",
+        "ko": "비카만화는 중국 오리지널 수선·판타지·로맨스 장편 연재작과 함께 일본 만화 및 한국 웹툰의 중국어 번역본을 수록한다."
       }
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "以国产长篇网漫为主，常见修真、奇幻和恋爱连载，也收录日漫与韩漫的中文译本，可随章节追更。",
-    "zh-Hant": "以中國長篇網漫為主，常見修真、奇幻和戀愛連載，也收錄日漫與韓漫的中文譯本，可逐話追更。",
-    "en": "Long-running Chinese webcomics make up much of the catalogue, with cultivation stories, fantasy adventures, and romance among the serials. Chinese translations of Japanese manga and Korean comics are also available chapter by chapter.",
-    "ja": "中国の長編ウェブ漫画が中心で、修仙ものやファンタジー、恋愛ものが多い。日本漫画と韓国漫画の中国語訳もあり、話ごとに読める。",
-    "ko": "중국 장편 웹만화가 중심이며, 수련을 소재로 한 선협물과 판타지, 로맨스 연재작이 많다. 일본 만화와 한국 만화의 중국어 번역본도 회차별로 볼 수 있다."
+    "zh-Hans": "哔咔漫画刊载中国原创修真、奇幻与恋爱长篇连载，并收录日本漫画与韩国条漫的中文译本。",
+    "zh-Hant": "嗶咔漫畫刊載中國原創修真、奇幻與戀愛長篇連載，並收錄日本漫畫與韓國條漫的中文譯本。",
+    "en": "BikaManhua catalogues original Chinese cultivation, fantasy, and romance serials alongside Chinese translations of Japanese manga and Korean webtoons.",
+    "ja": "BikaManhua は中国オリジナルの修真・ファンタジー・恋愛長期連載に加え、日本漫画と韓国ウェブトゥーンの中国語翻訳版を掲載している。",
+    "ko": "비카만화는 중국 오리지널 수선·판타지·로맨스 장편 연재작과 함께 일본 만화 및 한국 웹툰의 중국어 번역본을 수록한다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hant",
     "texts": {
       "description": {
-        "zh-Hans": "以国产长篇网漫为主，常见修真、奇幻和恋爱连载，也收录日漫与韩漫的中文译本，可随章节追更。",
-        "zh-Hant": "以中國長篇網漫為主，常見修真、奇幻和戀愛連載，也收錄日漫與韓漫的中文譯本，可逐話追更。",
-        "en": "Long-running Chinese webcomics make up much of the catalogue, with cultivation stories, fantasy adventures, and romance among the serials. Chinese translations of Japanese manga and Korean comics are also available chapter by chapter.",
-        "ja": "中国の長編ウェブ漫画が中心で、修仙ものやファンタジー、恋愛ものが多い。日本漫画と韓国漫画の中国語訳もあり、話ごとに読める。",
-        "ko": "중국 장편 웹만화가 중심이며, 수련을 소재로 한 선협물과 판타지, 로맨스 연재작이 많다. 일본 만화와 한국 만화의 중국어 번역본도 회차별로 볼 수 있다."
+        "zh-Hans": "哔咔漫画刊载中国原创修真、奇幻与恋爱长篇连载，并收录日本漫画与韩国条漫的中文译本。",
+        "zh-Hant": "嗶咔漫畫刊載中國原創修真、奇幻與戀愛長篇連載，並收錄日本漫畫與韓國條漫的中文譯本。",
+        "en": "BikaManhua catalogues original Chinese cultivation, fantasy, and romance serials alongside Chinese translations of Japanese manga and Korean webtoons.",
+        "ja": "BikaManhua は中国オリジナルの修真・ファンタジー・恋愛長期連載に加え、日本漫画と韓国ウェブトゥーンの中国語翻訳版を掲載している。",
+        "ko": "비카만화는 중국 오리지널 수선·판타지·로맨스 장편 연재작과 함께 일본 만화 및 한국 웹툰의 중국어 번역본을 수록한다."
       }
     }
   }

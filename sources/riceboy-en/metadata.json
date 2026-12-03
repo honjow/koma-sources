@@ -2,7 +2,7 @@
   "id": "com.riceboy.en.koma",
   "sourceId": "com.riceboy.en.koma",
   "name": "Rice-Boy.com",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "language": "en",
   "homepage": "https://www.rice-boy.com",
   "nsfw": false,
@@ -27,11 +27,11 @@
         "ko": "Rice-Boy.com"
       },
       "description": {
-        "zh-Hans": "《Rice Boy》的小家伙被卷进一个古老预言，《Vattu》的游牧少女则被迫面对扩张中的帝国。埃文·达姆在 Overside 写下多部已完结的英文奇幻漫画，也有另一部长篇《3rd Voice》。",
-        "zh-Hant": "《Rice Boy》的小傢伙被捲進古老預言，《Vattu》的遊牧少女則被迫面對擴張中的帝國。伊凡・達姆以 Overside 為舞台畫了多部已完結的英文奇幻漫畫，另有長篇《3rd Voice》。",
-        "en": "A tiny wanderer is drawn into a prophecy in Rice Boy, while a nomadic girl faces an expanding empire in Vattu. Evan Dahm’s completed English-language fantasies set in Overside appear alongside his separate long-form comic 3rd Voice.",
-        "ja": "『Rice Boy』では小さな旅人が古い予言に巻き込まれ、『Vattu』では遊牧民の少女が拡大する帝国と向き合う。エヴァン・ダームが異世界Oversideを舞台に描いた完結作に、別の長編『3rd Voice』も並ぶ。",
-        "ko": "《Rice Boy》에서는 작은 여행자가 오래된 예언에 휘말리고, 《Vattu》에서는 유목민 소녀가 세력을 넓혀 가는 제국과 마주한다. 에번 담이 오버사이드를 배경으로 그린 완결작들과 별개의 영어 장편 《3rd Voice》를 읽을 수 있다."
+        "zh-Hans": "埃文·达姆的英文网络漫画作品站，收录《Rice Boy》等以虚构世界为背景的长篇奇幻漫画。",
+        "zh-Hant": "伊凡·達姆的英語網路漫畫作品站，收錄《Rice Boy》等以虛構世界為背景的長篇奇幻漫畫。",
+        "en": "Rice Boy is Evan Dahm’s English-language comics site, home to long-form fantasy webcomics including his original series Rice Boy.",
+        "ja": "エヴァン・ダームの英語ウェブ漫画作品サイト。作者自身の『Rice Boy』など、架空世界を舞台とした長編ファンタジー漫画を掲載する。",
+        "ko": "에번 담의 영어 웹코믹 작품 사이트로, 《Rice Boy》 등 가상의 세계를 배경으로 한 작가의 장편 판타지 만화를 수록한다."
       }
     }
   },
@@ -264,11 +264,11 @@
         "ko": "Rice-Boy.com"
       },
       "source.description": {
-        "zh-Hans": "《Rice Boy》的小家伙被卷进一个古老预言，《Vattu》的游牧少女则被迫面对扩张中的帝国。埃文·达姆在 Overside 写下多部已完结的英文奇幻漫画，也有另一部长篇《3rd Voice》。",
-        "zh-Hant": "《Rice Boy》的小傢伙被捲進古老預言，《Vattu》的遊牧少女則被迫面對擴張中的帝國。伊凡・達姆以 Overside 為舞台畫了多部已完結的英文奇幻漫畫，另有長篇《3rd Voice》。",
-        "en": "A tiny wanderer is drawn into a prophecy in Rice Boy, while a nomadic girl faces an expanding empire in Vattu. Evan Dahm’s completed English-language fantasies set in Overside appear alongside his separate long-form comic 3rd Voice.",
-        "ja": "『Rice Boy』では小さな旅人が古い予言に巻き込まれ、『Vattu』では遊牧民の少女が拡大する帝国と向き合う。エヴァン・ダームが異世界Oversideを舞台に描いた完結作に、別の長編『3rd Voice』も並ぶ。",
-        "ko": "《Rice Boy》에서는 작은 여행자가 오래된 예언에 휘말리고, 《Vattu》에서는 유목민 소녀가 세력을 넓혀 가는 제국과 마주한다. 에번 담이 오버사이드를 배경으로 그린 완결작들과 별개의 영어 장편 《3rd Voice》를 읽을 수 있다."
+        "zh-Hans": "埃文·达姆的英文网络漫画作品站，收录《Rice Boy》等以虚构世界为背景的长篇奇幻漫画。",
+        "zh-Hant": "伊凡·達姆的英語網路漫畫作品站，收錄《Rice Boy》等以虛構世界為背景的長篇奇幻漫畫。",
+        "en": "Rice Boy is Evan Dahm’s English-language comics site, home to long-form fantasy webcomics including his original series Rice Boy.",
+        "ja": "エヴァン・ダームの英語ウェブ漫画作品サイト。作者自身の『Rice Boy』など、架空世界を舞台とした長編ファンタジー漫画を掲載する。",
+        "ko": "에번 담의 영어 웹코믹 작품 사이트로, 《Rice Boy》 등 가상의 세계를 배경으로 한 작가의 장편 판타지 만화를 수록한다."
       },
       "listing.ongoing": {
         "zh-Hans": "连载中",
@@ -358,10 +358,10 @@
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "《Rice Boy》的小家伙被卷进一个古老预言，《Vattu》的游牧少女则被迫面对扩张中的帝国。埃文·达姆在 Overside 写下多部已完结的英文奇幻漫画，也有另一部长篇《3rd Voice》。",
-    "zh-Hant": "《Rice Boy》的小傢伙被捲進古老預言，《Vattu》的遊牧少女則被迫面對擴張中的帝國。伊凡・達姆以 Overside 為舞台畫了多部已完結的英文奇幻漫畫，另有長篇《3rd Voice》。",
-    "en": "A tiny wanderer is drawn into a prophecy in Rice Boy, while a nomadic girl faces an expanding empire in Vattu. Evan Dahm’s completed English-language fantasies set in Overside appear alongside his separate long-form comic 3rd Voice.",
-    "ja": "『Rice Boy』では小さな旅人が古い予言に巻き込まれ、『Vattu』では遊牧民の少女が拡大する帝国と向き合う。エヴァン・ダームが異世界Oversideを舞台に描いた完結作に、別の長編『3rd Voice』も並ぶ。",
-    "ko": "《Rice Boy》에서는 작은 여행자가 오래된 예언에 휘말리고, 《Vattu》에서는 유목민 소녀가 세력을 넓혀 가는 제국과 마주한다. 에번 담이 오버사이드를 배경으로 그린 완결작들과 별개의 영어 장편 《3rd Voice》를 읽을 수 있다."
+    "zh-Hans": "埃文·达姆的英文网络漫画作品站，收录《Rice Boy》等以虚构世界为背景的长篇奇幻漫画。",
+    "zh-Hant": "伊凡·達姆的英語網路漫畫作品站，收錄《Rice Boy》等以虛構世界為背景的長篇奇幻漫畫。",
+    "en": "Rice Boy is Evan Dahm’s English-language comics site, home to long-form fantasy webcomics including his original series Rice Boy.",
+    "ja": "エヴァン・ダームの英語ウェブ漫画作品サイト。作者自身の『Rice Boy』など、架空世界を舞台とした長編ファンタジー漫画を掲載する。",
+    "ko": "에번 담의 영어 웹코믹 작품 사이트로, 《Rice Boy》 등 가상의 세계를 배경으로 한 작가의 장편 판타지 만화를 수록한다."
   }
 }

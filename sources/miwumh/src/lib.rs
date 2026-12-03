@@ -39,7 +39,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "韩国 BL 和 GL 条漫以中文译本按话连载，有些作品还刊载番外和作者后记。浏览和阅读须先在原站登录，锁定话依原站权限开放。部分内容为成人向。",
+    description: "迷雾漫画收录韩国耽美与百合条漫中文译本（部分含番外及作者后记）；需登录原站浏览，部分付费章节按账号权限开放，含成人向内容。",
     content_rating: "nsfw",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

@@ -36,32 +36,32 @@
     "defaultLocale": "zh-Hans",
     "messages": {
       "source.description": {
-        "zh-Hans": "韩国 BL 和 GL 条漫以中文译本按话连载，有些作品还刊载番外和作者后记。浏览和阅读须先在原站登录，锁定话依原站权限开放。部分内容为成人向。",
-        "zh-Hant": "韓國 BL、GL 條漫以中文譯本逐話連載，有些作品另有番外篇與作者後記。瀏覽與閱讀須先在原站登入，鎖定回次依原站權限開放。部分內容為成人向。",
-        "en": "Korean BL and GL webtoons appear in Chinese translation, chapter by chapter. Some series continue with side stories or notes from the creator. Browsing and reading require a site login, and locked episodes follow the site’s access rules. Some content is for adults.",
-        "ja": "韓国のBL・GLウェブトゥーンを中国語訳で連載。番外編や作者のあとがきまで読める作品もある。閲覧には配信元へのログインが必要で、ロックされた話は配信元の条件に従う。一部は成人向け。",
-        "ko": "한국 BL·GL 웹툰이 중국어 번역본으로 회차별로 실린다. 외전이나 작가 후기가 붙는 작품도 있다. 작품을 보려면 원 사이트에 로그인해야 하며 잠긴 회차는 해당 사이트의 열람 조건을 따른다. 일부 작품에는 성인용 콘텐츠가 포함된다."
+        "zh-Hans": "迷雾漫画收录韩国耽美与百合条漫中文译本（部分含番外及作者后记）；需登录原站浏览，部分付费章节按账号权限开放，含成人向内容。",
+        "zh-Hant": "迷霧漫畫收錄韓國耽美與百合條漫中文譯本（部分含番外及作者後記）；需登入原站瀏覽，部分付費章節按帳號權限開放，含成人向內容。",
+        "en": "MiwuMH focuses on Chinese translations of Korean BL and GL webtoons (often with extras and afterwords), including adult series; browsing requires site login and paid chapters depend on account permissions.",
+        "ja": "迷霧漫画（MiwuMH）は韓国のBL・GLウェブトゥーンの中国語翻訳版を番外編・あとがき付きで掲載。閲覧にはログインが必要で、ロック話はサイト権限に応じる。",
+        "ko": "미우만화(MiwuMH)는 한국 BL·GL 웹툰의 중국어 번역본(번외·후기 포함)을 제공하며 성인용 작품을 포함한다. 이용 시 원사이트 로그인이 필요하며 잠금 회차는 계정 권한을 따른다."
       }
     }
   },
-  "version": "0.1.12",
+  "version": "0.1.13",
   "localizedDescriptions": {
-    "zh-Hans": "韩国 BL 和 GL 条漫以中文译本按话连载，有些作品还刊载番外和作者后记。浏览和阅读须先在原站登录，锁定话依原站权限开放。部分内容为成人向。",
-    "zh-Hant": "韓國 BL、GL 條漫以中文譯本逐話連載，有些作品另有番外篇與作者後記。瀏覽與閱讀須先在原站登入，鎖定回次依原站權限開放。部分內容為成人向。",
-    "en": "Korean BL and GL webtoons appear in Chinese translation, chapter by chapter. Some series continue with side stories or notes from the creator. Browsing and reading require a site login, and locked episodes follow the site’s access rules. Some content is for adults.",
-    "ja": "韓国のBL・GLウェブトゥーンを中国語訳で連載。番外編や作者のあとがきまで読める作品もある。閲覧には配信元へのログインが必要で、ロックされた話は配信元の条件に従う。一部は成人向け。",
-    "ko": "한국 BL·GL 웹툰이 중국어 번역본으로 회차별로 실린다. 외전이나 작가 후기가 붙는 작품도 있다. 작품을 보려면 원 사이트에 로그인해야 하며 잠긴 회차는 해당 사이트의 열람 조건을 따른다. 일부 작품에는 성인용 콘텐츠가 포함된다."
+    "zh-Hans": "迷雾漫画收录韩国耽美与百合条漫中文译本（部分含番外及作者后记）；需登录原站浏览，部分付费章节按账号权限开放，含成人向内容。",
+    "zh-Hant": "迷霧漫畫收錄韓國耽美與百合條漫中文譯本（部分含番外及作者後記）；需登入原站瀏覽，部分付費章節按帳號權限開放，含成人向內容。",
+    "en": "MiwuMH focuses on Chinese translations of Korean BL and GL webtoons (often with extras and afterwords), including adult series; browsing requires site login and paid chapters depend on account permissions.",
+    "ja": "迷霧漫画（MiwuMH）は韓国のBL・GLウェブトゥーンの中国語翻訳版を番外編・あとがき付きで掲載。閲覧にはログインが必要で、ロック話はサイト権限に応じる。",
+    "ko": "미우만화(MiwuMH)는 한국 BL·GL 웹툰의 중국어 번역본(번외·후기 포함)을 제공하며 성인용 작품을 포함한다. 이용 시 원사이트 로그인이 필요하며 잠금 회차는 계정 권한을 따른다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hans",
     "texts": {
       "description": {
-        "zh-Hans": "韩国 BL 和 GL 条漫以中文译本按话连载，有些作品还刊载番外和作者后记。浏览和阅读须先在原站登录，锁定话依原站权限开放。部分内容为成人向。",
-        "zh-Hant": "韓國 BL、GL 條漫以中文譯本逐話連載，有些作品另有番外篇與作者後記。瀏覽與閱讀須先在原站登入，鎖定回次依原站權限開放。部分內容為成人向。",
-        "en": "Korean BL and GL webtoons appear in Chinese translation, chapter by chapter. Some series continue with side stories or notes from the creator. Browsing and reading require a site login, and locked episodes follow the site’s access rules. Some content is for adults.",
-        "ja": "韓国のBL・GLウェブトゥーンを中国語訳で連載。番外編や作者のあとがきまで読める作品もある。閲覧には配信元へのログインが必要で、ロックされた話は配信元の条件に従う。一部は成人向け。",
-        "ko": "한국 BL·GL 웹툰이 중국어 번역본으로 회차별로 실린다. 외전이나 작가 후기가 붙는 작품도 있다. 작품을 보려면 원 사이트에 로그인해야 하며 잠긴 회차는 해당 사이트의 열람 조건을 따른다. 일부 작품에는 성인용 콘텐츠가 포함된다."
+        "zh-Hans": "迷雾漫画收录韩国耽美与百合条漫中文译本（部分含番外及作者后记）；需登录原站浏览，部分付费章节按账号权限开放，含成人向内容。",
+        "zh-Hant": "迷霧漫畫收錄韓國耽美與百合條漫中文譯本（部分含番外及作者後記）；需登入原站瀏覽，部分付費章節按帳號權限開放，含成人向內容。",
+        "en": "MiwuMH focuses on Chinese translations of Korean BL and GL webtoons (often with extras and afterwords), including adult series; browsing requires site login and paid chapters depend on account permissions.",
+        "ja": "迷霧漫画（MiwuMH）は韓国のBL・GLウェブトゥーンの中国語翻訳版を番外編・あとがき付きで掲載。閲覧にはログインが必要で、ロック話はサイト権限に応じる。",
+        "ko": "미우만화(MiwuMH)는 한국 BL·GL 웹툰의 중국어 번역본(번외·후기 포함)을 제공하며 성인용 작품을 포함한다. 이용 시 원사이트 로그인이 필요하며 잠금 회차는 계정 권한을 따른다."
       }
     }
   }

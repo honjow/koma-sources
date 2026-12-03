@@ -4,7 +4,7 @@
   "homepage": "https://www.nijiophotography.com/portfolio.php",
   "language": "en",
   "author": "Koma source contributors",
-  "version": "0.1.3",
+  "version": "0.1.4",
   "nsfw": false,
   "contentRating": "suggestive",
   "minAppVersion": "1.5.5",
@@ -172,11 +172,11 @@
         "ko": "Nijio Photography"
       },
       "source.description": {
-        "zh-Hans": "捷克摄影师用实景、特效妆和有戏剧感的光线，把动漫或游戏角色拍成带情节感的肖像。英文作品集里既有同一角色的组照，也有独立成幅的人像，限公开作品。",
-        "zh-Hant": "捷克攝影師用實景、特效妝與戲劇化的光線，把動漫或遊戲角色拍成帶有故事感的肖像。英文作品集裡有角色組照，也有單幅人像，限公開作品。",
-        "en": "A Czech photographer uses locations, effects makeup, and dramatic lighting to bring anime and game characters into their own worlds. The public portfolio has English titles and includes both character sets and standalone portraits.",
-        "ja": "チェコの写真家がロケ地や特殊メイク、陰影の強い照明を使い、アニメやゲームのキャラクターを物語の一場面のように撮る。英語表記の公開作品集には、同じ役の組写真も一枚もののポートレートもある。",
-        "ko": "체코 사진가가 실제 장소와 특수 분장, 극적인 조명을 활용해 애니메이션과 게임 캐릭터를 이야기 속 한 장면처럼 담는다. 영어 제목이 붙은 공개 작업에는 캐릭터별 연작과 단독 인물 사진이 있다."
+        "zh-Hans": "Nijio Photography 是捷克摄影师的英文作品集，以角色扮演肖像为主，采用实景布置和特效妆容。",
+        "zh-Hant": "Nijio Photography 是捷克攝影師的英文作品集，以角色扮演肖像為主，採用實景布置與特效妝容。",
+        "en": "Nijio Photography is the English-language portfolio of a Czech photographer specializing in cosplay portraits that use location settings and special-effects makeup.",
+        "ja": "Nijio Photographyはチェコの写真家の英語版作品集で、ロケ撮影や特殊メイクを用いたコスプレポートレートを中心に掲載する。",
+        "ko": "Nijio Photography는 체코 사진가의 영어 포트폴리오로, 현장 촬영과 특수 분장을 활용한 코스프레 인물 사진이 중심이다."
       },
       "source.author": {
         "zh-Hans": "Koma source contributors",
@@ -244,22 +244,22 @@
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "捷克摄影师用实景、特效妆和有戏剧感的光线，把动漫或游戏角色拍成带情节感的肖像。英文作品集里既有同一角色的组照，也有独立成幅的人像，限公开作品。",
-    "zh-Hant": "捷克攝影師用實景、特效妝與戲劇化的光線，把動漫或遊戲角色拍成帶有故事感的肖像。英文作品集裡有角色組照，也有單幅人像，限公開作品。",
-    "en": "A Czech photographer uses locations, effects makeup, and dramatic lighting to bring anime and game characters into their own worlds. The public portfolio has English titles and includes both character sets and standalone portraits.",
-    "ja": "チェコの写真家がロケ地や特殊メイク、陰影の強い照明を使い、アニメやゲームのキャラクターを物語の一場面のように撮る。英語表記の公開作品集には、同じ役の組写真も一枚もののポートレートもある。",
-    "ko": "체코 사진가가 실제 장소와 특수 분장, 극적인 조명을 활용해 애니메이션과 게임 캐릭터를 이야기 속 한 장면처럼 담는다. 영어 제목이 붙은 공개 작업에는 캐릭터별 연작과 단독 인물 사진이 있다."
+    "zh-Hans": "Nijio Photography 是捷克摄影师的英文作品集，以角色扮演肖像为主，采用实景布置和特效妆容。",
+    "zh-Hant": "Nijio Photography 是捷克攝影師的英文作品集，以角色扮演肖像為主，採用實景布置與特效妝容。",
+    "en": "Nijio Photography is the English-language portfolio of a Czech photographer specializing in cosplay portraits that use location settings and special-effects makeup.",
+    "ja": "Nijio Photographyはチェコの写真家の英語版作品集で、ロケ撮影や特殊メイクを用いたコスプレポートレートを中心に掲載する。",
+    "ko": "Nijio Photography는 체코 사진가의 영어 포트폴리오로, 현장 촬영과 특수 분장을 활용한 코스프레 인물 사진이 중심이다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "en",
     "texts": {
       "description": {
-        "zh-Hans": "捷克摄影师用实景、特效妆和有戏剧感的光线，把动漫或游戏角色拍成带情节感的肖像。英文作品集里既有同一角色的组照，也有独立成幅的人像，限公开作品。",
-        "zh-Hant": "捷克攝影師用實景、特效妝與戲劇化的光線，把動漫或遊戲角色拍成帶有故事感的肖像。英文作品集裡有角色組照，也有單幅人像，限公開作品。",
-        "en": "A Czech photographer uses locations, effects makeup, and dramatic lighting to bring anime and game characters into their own worlds. The public portfolio has English titles and includes both character sets and standalone portraits.",
-        "ja": "チェコの写真家がロケ地や特殊メイク、陰影の強い照明を使い、アニメやゲームのキャラクターを物語の一場面のように撮る。英語表記の公開作品集には、同じ役の組写真も一枚もののポートレートもある。",
-        "ko": "체코 사진가가 실제 장소와 특수 분장, 극적인 조명을 활용해 애니메이션과 게임 캐릭터를 이야기 속 한 장면처럼 담는다. 영어 제목이 붙은 공개 작업에는 캐릭터별 연작과 단독 인물 사진이 있다."
+        "zh-Hans": "Nijio Photography 是捷克摄影师的英文作品集，以角色扮演肖像为主，采用实景布置和特效妆容。",
+        "zh-Hant": "Nijio Photography 是捷克攝影師的英文作品集，以角色扮演肖像為主，採用實景布置與特效妝容。",
+        "en": "Nijio Photography is the English-language portfolio of a Czech photographer specializing in cosplay portraits that use location settings and special-effects makeup.",
+        "ja": "Nijio Photographyはチェコの写真家の英語版作品集で、ロケ撮影や特殊メイクを用いたコスプレポートレートを中心に掲載する。",
+        "ko": "Nijio Photography는 체코 사진가의 영어 포트폴리오로, 현장 촬영과 특수 분장을 활용한 코스프레 인물 사진이 중심이다."
       }
     }
   }

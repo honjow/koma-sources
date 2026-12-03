@@ -19,7 +19,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "es",
     author: "Koma source contributors",
-    description: "Fantasy quests, myth retellings, and adventure fan comics are among NamiComi’s serials in European Spanish. Some were written in Spanish and others were translated. Only publicly released chapters are readable here.",
+    description: "The European Spanish catalog of NamiComi, a platform for self-published comics. It lists works published by their creators, some of which also have editions in other languages.",
     content_rating: "safe",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

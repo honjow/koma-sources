@@ -32,7 +32,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "换季穿搭、日系发型和家居布置，可以直接翻日本生活时尚杂志的整期原刊。除了日文原版，还有部分中文译刊和往期合刊。",
+    description: "杂志迷归档日本生活与时尚杂志整期期刊，涵盖穿搭、美发与家居栏目，兼收日文原刊、往期合刊及部分中文译刊。",
     content_rating: "safe",
 };
 

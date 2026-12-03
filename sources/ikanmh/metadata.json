@@ -1,5 +1,5 @@
 {
-  "version": "0.1.7",
+  "version": "0.1.8",
   "homepage": "https://ikanmh.xyz",
   "localizedNames": {
     "zh-Hans": "漫小肆韩漫",
@@ -52,31 +52,31 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "韩国全彩条漫的中文译本占大头，现代都市恋爱多是分话连载，也能翻到已完结的作品。书库包含成人向漫画。",
-        "zh-Hant": "韓國全彩條漫的中文譯本占大宗，現代都會戀愛多以單話連載，也能找到已完結的作品。書庫含成人向漫畫。",
-        "en": "Chinese translations of full-color Korean webtoons make up most of the catalog. Modern romance is a staple, with both ongoing serials and completed runs. Includes adult comics.",
-        "ja": "韓国のカラーウェブトゥーンの中国語訳が中心。現代を舞台にした恋愛ものが多く、連載中の作品も完結作もある。成人向け漫画を含む。",
-        "ko": "한국 컬러 웹툰의 중국어 번역본이 주를 이룬다. 현대 로맨스가 많고 연재 중인 작품과 완결작을 함께 볼 수 있다. 성인 만화가 포함되어 있다."
+        "zh-Hans": "漫小肆（iKanMH）集中收录韩国全彩成人条漫的中文译本，书目以现代都市恋爱长篇连载为主。",
+        "zh-Hant": "漫小肆（iKanMH）集中收錄韓國全彩成人條漫的中文譯本，書目以現代都市戀愛長篇連載為主。",
+        "en": "iKanMH compiles Chinese translations of Korean full-color adult webtoons, focusing primarily on long-running modern urban romance serials.",
+        "ja": "漫小肆（iKanMH）は韓国のフルカラー成人向けウェブトゥーン中国語訳を中心に扱い、現代都市恋愛の長期連載を多く掲載している。",
+        "ko": "만샤오쓰(iKanMH)는 현대 도시 로맨스 장편을 중심으로 한국 풀컬러 성인 웹툰의 중국어 번역본을 수록한다."
       }
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "韩国全彩条漫的中文译本占大头，现代都市恋爱多是分话连载，也能翻到已完结的作品。书库包含成人向漫画。",
-    "zh-Hant": "韓國全彩條漫的中文譯本占大宗，現代都會戀愛多以單話連載，也能找到已完結的作品。書庫含成人向漫畫。",
-    "en": "Chinese translations of full-color Korean webtoons make up most of the catalog. Modern romance is a staple, with both ongoing serials and completed runs. Includes adult comics.",
-    "ja": "韓国のカラーウェブトゥーンの中国語訳が中心。現代を舞台にした恋愛ものが多く、連載中の作品も完結作もある。成人向け漫画を含む。",
-    "ko": "한국 컬러 웹툰의 중국어 번역본이 주를 이룬다. 현대 로맨스가 많고 연재 중인 작품과 완결작을 함께 볼 수 있다. 성인 만화가 포함되어 있다."
+    "zh-Hans": "漫小肆（iKanMH）集中收录韩国全彩成人条漫的中文译本，书目以现代都市恋爱长篇连载为主。",
+    "zh-Hant": "漫小肆（iKanMH）集中收錄韓國全彩成人條漫的中文譯本，書目以現代都市戀愛長篇連載為主。",
+    "en": "iKanMH compiles Chinese translations of Korean full-color adult webtoons, focusing primarily on long-running modern urban romance serials.",
+    "ja": "漫小肆（iKanMH）は韓国のフルカラー成人向けウェブトゥーン中国語訳を中心に扱い、現代都市恋愛の長期連載を多く掲載している。",
+    "ko": "만샤오쓰(iKanMH)는 현대 도시 로맨스 장편을 중심으로 한국 풀컬러 성인 웹툰의 중국어 번역본을 수록한다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hant",
     "texts": {
       "description": {
-        "zh-Hans": "韩国全彩条漫的中文译本占大头，现代都市恋爱多是分话连载，也能翻到已完结的作品。书库包含成人向漫画。",
-        "zh-Hant": "韓國全彩條漫的中文譯本占大宗，現代都會戀愛多以單話連載，也能找到已完結的作品。書庫含成人向漫畫。",
-        "en": "Chinese translations of full-color Korean webtoons make up most of the catalog. Modern romance is a staple, with both ongoing serials and completed runs. Includes adult comics.",
-        "ja": "韓国のカラーウェブトゥーンの中国語訳が中心。現代を舞台にした恋愛ものが多く、連載中の作品も完結作もある。成人向け漫画を含む。",
-        "ko": "한국 컬러 웹툰의 중국어 번역본이 주를 이룬다. 현대 로맨스가 많고 연재 중인 작품과 완결작을 함께 볼 수 있다. 성인 만화가 포함되어 있다."
+        "zh-Hans": "漫小肆（iKanMH）集中收录韩国全彩成人条漫的中文译本，书目以现代都市恋爱长篇连载为主。",
+        "zh-Hant": "漫小肆（iKanMH）集中收錄韓國全彩成人條漫的中文譯本，書目以現代都市戀愛長篇連載為主。",
+        "en": "iKanMH compiles Chinese translations of Korean full-color adult webtoons, focusing primarily on long-running modern urban romance serials.",
+        "ja": "漫小肆（iKanMH）は韓国のフルカラー成人向けウェブトゥーン中国語訳を中心に扱い、現代都市恋愛の長期連載を多く掲載している。",
+        "ko": "만샤오쓰(iKanMH)는 현대 도시 로맨스 장편을 중심으로 한국 풀컬러 성인 웹툰의 중국어 번역본을 수록한다."
       }
     }
   }

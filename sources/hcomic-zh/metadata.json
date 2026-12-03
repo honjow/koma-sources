@@ -10,32 +10,32 @@
     "defaultLocale": "zh-Hans",
     "messages": {
       "source.description": {
-        "zh-Hans": "以中文全彩成人漫画为主，多数作品以独立图册刊载，一册收录成组画页。",
-        "zh-Hant": "以中文全彩成人漫畫為主，多數作品以獨立圖冊刊載，一冊收錄成組畫頁。",
-        "en": "The catalogue focuses on full-color adult comics in Chinese. Most appear as standalone galleries that group a set of pages together.",
-        "ja": "中国語の成人向けカラー漫画が中心。多くは複数のページをまとめた個別の画像集として掲載される。",
-        "ko": "중국어 컬러 성인 만화가 중심이다. 대부분 여러 페이지를 한데 묶은 개별 화첩으로 실린다."
+        "zh-Hans": "H-Comic 收录中文全彩成人漫画，多数作品以单册独立图集形式刊载。",
+        "zh-Hant": "H-Comic 收錄中文全彩成人漫畫，多數作品以單冊獨立圖集形式刊載。",
+        "en": "H-Comic is a Chinese adult manga library focused on full-color works published primarily as standalone albums.",
+        "ja": "H-Comic は中国語フルカラー成人向け漫画の書庫で、大半の作品を単独アルバム形式で掲載している。",
+        "ko": "H-Comic은 중국어 풀컬러 성인 만화 아카이브로 대부분 단독 화보집 형식으로 수록된다."
       }
     }
   },
-  "version": "0.1.8",
+  "version": "0.1.9",
   "localizedDescriptions": {
-    "zh-Hans": "以中文全彩成人漫画为主，多数作品以独立图册刊载，一册收录成组画页。",
-    "zh-Hant": "以中文全彩成人漫畫為主，多數作品以獨立圖冊刊載，一冊收錄成組畫頁。",
-    "en": "The catalogue focuses on full-color adult comics in Chinese. Most appear as standalone galleries that group a set of pages together.",
-    "ja": "中国語の成人向けカラー漫画が中心。多くは複数のページをまとめた個別の画像集として掲載される。",
-    "ko": "중국어 컬러 성인 만화가 중심이다. 대부분 여러 페이지를 한데 묶은 개별 화첩으로 실린다."
+    "zh-Hans": "H-Comic 收录中文全彩成人漫画，多数作品以单册独立图集形式刊载。",
+    "zh-Hant": "H-Comic 收錄中文全彩成人漫畫，多數作品以單冊獨立圖集形式刊載。",
+    "en": "H-Comic is a Chinese adult manga library focused on full-color works published primarily as standalone albums.",
+    "ja": "H-Comic は中国語フルカラー成人向け漫画の書庫で、大半の作品を単独アルバム形式で掲載している。",
+    "ko": "H-Comic은 중국어 풀컬러 성인 만화 아카이브로 대부분 단독 화보집 형식으로 수록된다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hans",
     "texts": {
       "description": {
-        "zh-Hans": "以中文全彩成人漫画为主，多数作品以独立图册刊载，一册收录成组画页。",
-        "zh-Hant": "以中文全彩成人漫畫為主，多數作品以獨立圖冊刊載，一冊收錄成組畫頁。",
-        "en": "The catalogue focuses on full-color adult comics in Chinese. Most appear as standalone galleries that group a set of pages together.",
-        "ja": "中国語の成人向けカラー漫画が中心。多くは複数のページをまとめた個別の画像集として掲載される。",
-        "ko": "중국어 컬러 성인 만화가 중심이다. 대부분 여러 페이지를 한데 묶은 개별 화첩으로 실린다."
+        "zh-Hans": "H-Comic 收录中文全彩成人漫画，多数作品以单册独立图集形式刊载。",
+        "zh-Hant": "H-Comic 收錄中文全彩成人漫畫，多數作品以單冊獨立圖集形式刊載。",
+        "en": "H-Comic is a Chinese adult manga library focused on full-color works published primarily as standalone albums.",
+        "ja": "H-Comic は中国語フルカラー成人向け漫画の書庫で、大半の作品を単独アルバム形式で掲載している。",
+        "ko": "H-Comic은 중국어 풀컬러 성인 만화 아카이브로 대부분 단독 화보집 형식으로 수록된다."
       }
     }
   }

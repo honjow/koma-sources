@@ -1,2 +1,2 @@
 const METADATA: &[u8] = include_bytes!("../metadata.json");
-const DESCRIPTION: &str = "Live from the living room, three real cats named Elvis, Puck and Lupin give their own takes on an empty bowl, a bug in the house or everything getting swept off the nightstand. Georgia Dunn pencils, inks and watercolors the broadcasts, and the ten news desks in the site archive hold 249 early reports and specials from 2014 to 2017.";
+const DESCRIPTION: &str = "Watercolor English webcomic by Georgia Dunn starring three house cats—Elvis, Puck, and Lupin—who report on household events as living-room news anchors. The archive preserves 249 early strips and specials from 2014 to 2017 across ten news desks.";

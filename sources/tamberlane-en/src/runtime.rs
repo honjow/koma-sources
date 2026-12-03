@@ -4,7 +4,7 @@ pub(super) mod port;
 
 const SOURCE_ID: &str = "com.tamberlanecomic.en";
 const TITLE: &str = "Tamberlane";
-const DESCRIPTION: &str = "In the woodland critter town of Treehollow, humans are spoken of only in whispers—until a storm leaves a lone human child in the care of Belfry, an anxious, big-hearted bat. As Tamberlane grows, secrets beyond the border begin to unravel. Drawn by Caytlin Vilbrandt and co-written with Ari Noble since 2016, collecting five chapters and interludes.";
+const DESCRIPTION: &str = "English-language fantasy webcomic illustrated by Caytlin Vilbrandt and co-written with Ari Noble since 2016. Set in the animal town of Treehollow, the story follows a bat named Belfry raising a human child named Tamberlane across five main chapters and interludes.";
 const METADATA: &[u8] = include_bytes!("../metadata.json");
 const AUTHORS: &[&str] = &["Caytlin Vilbrandt", "Ari Noble"];
 const ARTISTS: &[&str] = &["Caytlin Vilbrandt"];

@@ -34,7 +34,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "想一口氣補完一套漫畫，可以從這一卷接著讀下一卷。中文書目以單行本和完全版為主，部分作品也有全彩版本，重讀時能換個版本看。",
+    description: "UTIFA 按卷次編排中文漫畫目錄，收錄漫畫單行本、完全版及部分作品的全彩版本。",
     content_rating: "unknown",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

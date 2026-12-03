@@ -22,7 +22,7 @@ use port_support::{self as port, Node, Result};
 static ALLOCATOR: dlmalloc::GlobalDlmalloc = dlmalloc::GlobalDlmalloc;
 
 const SITE: &str = "https://acomics.ru";
-const DESCRIPTION: &str = "New and independent creators publish their own serials here, alongside fan translations of webcomics from abroad. Some titles are age-restricted.";
+const DESCRIPTION: &str = "Acomics is a Russian-language community for independent webcomics. It hosts original Russian-language series and fan translations of international comics.";
 const SOURCE_INFO: SourceInfo = SourceInfo {
     id: "com.acomics.ru.koma",
     name: "AComics",

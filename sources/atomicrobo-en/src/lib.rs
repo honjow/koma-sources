@@ -8,7 +8,7 @@ const CLIENT: &str = "Koma-Source-atomicrobo-en/0.1.0";
 const HAS_SETTINGS: bool = true;
 const HAS_FILTERS: bool = true;
 const ORDER_KEY: &str = "chapterOrder_ar";
-const DESCRIPTION: &str = "Sci-fi adventure by Brian Clevinger and Scott Wegener: a robot built by Nikola Tesla teams up with action scientists to investigate strange events across decades, with the full main series published on the creators’ site.";
+const DESCRIPTION: &str = "The official site of Atomic Robo, an American science-fiction webcomic in English about the adventures of a robot built by Nikola Tesla.";
 const METADATA: &[u8] = include_bytes!("../metadata.json");
 const SOURCE_INFO: SourceInfo = SourceInfo {
     id: ID,

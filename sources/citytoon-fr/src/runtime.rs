@@ -33,7 +33,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     version: env!("CARGO_PKG_VERSION"),
     api_version: "0.2",
     language: LANGUAGE,
-    description: "French documentary webtoons tell the stories of Charroux Abbey, the siege of La Rochelle and other places in Nouvelle-Aquitaine. The collection also follows real athletes and sporting events.",
+    description: "French documentary webtoon library by Citytoon presenting vertical-scroll comics on historical sites in Nouvelle-Aquitaine—such as Charroux Abbey and the siege of La Rochelle—alongside profiles of athletes and sporting events.",
     author: "Koma source contributors",
     content_rating: "safe",
 };

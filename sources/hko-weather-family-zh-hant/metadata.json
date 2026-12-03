@@ -1,22 +1,22 @@
 {
-  "version": "0.1.7",
+  "version": "0.1.8",
   "localizedDescriptions": {
-    "zh-Hans": "天为什么是蓝的？太阳、云和清风化成角色，在粤语对白里聊起这些天气问题。这个选集收录香港天文台《谈天说地》第 77 至 82 期的六篇气象与防灾漫画。",
-    "zh-Hant": "天為甚麼是藍色的？太陽、雲和清風化成角色，用廣東話聊起這些天氣問題。選集收錄香港天文台《談天說地》第 77 至 82 期的六篇氣象與防災漫畫。",
-    "en": "Why is the sky blue? The Sun, a cloud, and a breeze become characters who talk about the weather in Cantonese. These six comics on weather and safety come from issues 77–82 of the Hong Kong Observatory’s newsletter.",
-    "ja": "空はどうして青いのか。太陽や雲、そよ風が登場人物になり、広東語で天気の疑問を語り合う。香港天文台の広報誌『談天說地』第77〜82号から、気象と防災を扱う漫画6編を収録。",
-    "ko": "하늘은 왜 파란색일까? 태양과 구름, 산들바람이 등장인물이 되어 광둥어로 날씨 이야기를 나눈다. 홍콩천문대 소식지 《談天說地》 77~82호에서 기상과 재난 대비를 다룬 만화 여섯 편을 모았다."
+    "zh-Hans": "《天气家族》是香港天文台发布的繁体中文气象科普漫画，以拟人角色介绍天气现象和防灾知识。",
+    "zh-Hant": "《天氣家族》是香港天文台發布的繁體中文氣象科普漫畫，以擬人角色介紹天氣現象和防災知識。",
+    "en": "Weather Family is a Traditional Chinese educational comic from the Hong Kong Observatory. Its personified characters explain weather phenomena and safety precautions.",
+    "ja": "『天氣家族』は香港天文台が公開する繁体字中国語の気象啓発漫画で、擬人化したキャラクターを通じて気象現象や防災を解説する。",
+    "ko": "《날씨 가족》은 홍콩 천문대가 공개한 중국어 번체 기상 교육 만화로, 의인화한 캐릭터를 통해 기상 현상과 재해 예방을 설명한다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hant",
     "texts": {
       "description": {
-        "zh-Hans": "天为什么是蓝的？太阳、云和清风化成角色，在粤语对白里聊起这些天气问题。这个选集收录香港天文台《谈天说地》第 77 至 82 期的六篇气象与防灾漫画。",
-        "zh-Hant": "天為甚麼是藍色的？太陽、雲和清風化成角色，用廣東話聊起這些天氣問題。選集收錄香港天文台《談天說地》第 77 至 82 期的六篇氣象與防災漫畫。",
-        "en": "Why is the sky blue? The Sun, a cloud, and a breeze become characters who talk about the weather in Cantonese. These six comics on weather and safety come from issues 77–82 of the Hong Kong Observatory’s newsletter.",
-        "ja": "空はどうして青いのか。太陽や雲、そよ風が登場人物になり、広東語で天気の疑問を語り合う。香港天文台の広報誌『談天說地』第77〜82号から、気象と防災を扱う漫画6編を収録。",
-        "ko": "하늘은 왜 파란색일까? 태양과 구름, 산들바람이 등장인물이 되어 광둥어로 날씨 이야기를 나눈다. 홍콩천문대 소식지 《談天說地》 77~82호에서 기상과 재난 대비를 다룬 만화 여섯 편을 모았다."
+        "zh-Hans": "《天气家族》是香港天文台发布的繁体中文气象科普漫画，以拟人角色介绍天气现象和防灾知识。",
+        "zh-Hant": "《天氣家族》是香港天文台發布的繁體中文氣象科普漫畫，以擬人角色介紹天氣現象和防災知識。",
+        "en": "Weather Family is a Traditional Chinese educational comic from the Hong Kong Observatory. Its personified characters explain weather phenomena and safety precautions.",
+        "ja": "『天氣家族』は香港天文台が公開する繁体字中国語の気象啓発漫画で、擬人化したキャラクターを通じて気象現象や防災を解説する。",
+        "ko": "《날씨 가족》은 홍콩 천문대가 공개한 중국어 번체 기상 교육 만화로, 의인화한 캐릭터를 통해 기상 현상과 재해 예방을 설명한다."
       }
     }
   },
@@ -26,11 +26,11 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "天为什么是蓝的？太阳、云和清风化成角色，在粤语对白里聊起这些天气问题。这个选集收录香港天文台《谈天说地》第 77 至 82 期的六篇气象与防灾漫画。",
-        "zh-Hant": "天為甚麼是藍色的？太陽、雲和清風化成角色，用廣東話聊起這些天氣問題。選集收錄香港天文台《談天說地》第 77 至 82 期的六篇氣象與防災漫畫。",
-        "en": "Why is the sky blue? The Sun, a cloud, and a breeze become characters who talk about the weather in Cantonese. These six comics on weather and safety come from issues 77–82 of the Hong Kong Observatory’s newsletter.",
-        "ja": "空はどうして青いのか。太陽や雲、そよ風が登場人物になり、広東語で天気の疑問を語り合う。香港天文台の広報誌『談天說地』第77〜82号から、気象と防災を扱う漫画6編を収録。",
-        "ko": "하늘은 왜 파란색일까? 태양과 구름, 산들바람이 등장인물이 되어 광둥어로 날씨 이야기를 나눈다. 홍콩천문대 소식지 《談天說地》 77~82호에서 기상과 재난 대비를 다룬 만화 여섯 편을 모았다."
+        "zh-Hans": "《天气家族》是香港天文台发布的繁体中文气象科普漫画，以拟人角色介绍天气现象和防灾知识。",
+        "zh-Hant": "《天氣家族》是香港天文台發布的繁體中文氣象科普漫畫，以擬人角色介紹天氣現象和防災知識。",
+        "en": "Weather Family is a Traditional Chinese educational comic from the Hong Kong Observatory. Its personified characters explain weather phenomena and safety precautions.",
+        "ja": "『天氣家族』は香港天文台が公開する繁体字中国語の気象啓発漫画で、擬人化したキャラクターを通じて気象現象や防災を解説する。",
+        "ko": "《날씨 가족》은 홍콩 천문대가 공개한 중국어 번체 기상 교육 만화로, 의인화한 캐릭터를 통해 기상 현상과 재해 예방을 설명한다."
       }
     }
   }

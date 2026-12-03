@@ -19,7 +19,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "es",
     author: "Koma source contributors",
-    description: "Everyday comedy by Latin American artists and Korean fantasy adventures in Spanish translation are both told one vertical episode at a time. Spanish-language WEBTOON pairs commissioned Originals with self-published CANVAS series. Reading covers publicly available web episodes.",
+    description: "WEBTOON's Spanish edition carries contracted and translated webcomic series, alongside creator-published works on CANVAS.",
     content_rating: "safe",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

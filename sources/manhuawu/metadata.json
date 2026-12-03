@@ -40,33 +40,33 @@
     "defaultLocale": "zh-Hans",
     "messages": {
       "source.description": {
-        "zh-Hans": "收录国产网漫连载，常见的是修仙、玄幻和穿越故事。",
-        "zh-Hant": "收錄中國原創網漫連載，常見題材有修仙、玄幻與穿越。",
-        "en": "Serialized Chinese webcomics, with plenty of cultivation fantasy, otherworldly adventures, and stories about crossing into another era or world.",
-        "ja": "中国のウェブ連載漫画を収録。修仙や中華ファンタジー、時代や世界を越える転移ものが多い。",
-        "ko": "중국 웹만화 연재작을 모았다. 수련을 통해 신선이 되는 이야기나 현환 판타지, 다른 시대나 세계로 건너가는 이야기가 많다."
+        "zh-Hans": "漫画屋以中文网络漫画为主，收录修仙、玄幻及穿越题材的长篇连载作品。",
+        "zh-Hant": "漫畫屋以中文網路漫畫為主，收錄修仙、玄幻及穿越題材的長篇連載作品。",
+        "en": "ManhuaWu focuses on Chinese webcomics, cataloging ongoing serials in xianxia cultivation, eastern fantasy, and transmigration genres.",
+        "ja": "漫画屋（ManhuaWu）は中国語ウェブコミックを中心に、修仙・玄幻・異世界転生ジャンルの長期連載を収録している。",
+        "ko": "만화옥(ManhuaWu)은 중국어 웹코믹을 중심으로 수선·현환·회귀 장르의 장편 연재작을 수록한다."
       }
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "收录国产网漫连载，常见的是修仙、玄幻和穿越故事。",
-    "zh-Hant": "收錄中國原創網漫連載，常見題材有修仙、玄幻與穿越。",
-    "en": "Serialized Chinese webcomics, with plenty of cultivation fantasy, otherworldly adventures, and stories about crossing into another era or world.",
-    "ja": "中国のウェブ連載漫画を収録。修仙や中華ファンタジー、時代や世界を越える転移ものが多い。",
-    "ko": "중국 웹만화 연재작을 모았다. 수련을 통해 신선이 되는 이야기나 현환 판타지, 다른 시대나 세계로 건너가는 이야기가 많다."
+    "zh-Hans": "漫画屋以中文网络漫画为主，收录修仙、玄幻及穿越题材的长篇连载作品。",
+    "zh-Hant": "漫畫屋以中文網路漫畫為主，收錄修仙、玄幻及穿越題材的長篇連載作品。",
+    "en": "ManhuaWu focuses on Chinese webcomics, cataloging ongoing serials in xianxia cultivation, eastern fantasy, and transmigration genres.",
+    "ja": "漫画屋（ManhuaWu）は中国語ウェブコミックを中心に、修仙・玄幻・異世界転生ジャンルの長期連載を収録している。",
+    "ko": "만화옥(ManhuaWu)은 중국어 웹코믹을 중심으로 수선·현환·회귀 장르의 장편 연재작을 수록한다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hans",
     "texts": {
       "description": {
-        "zh-Hans": "收录国产网漫连载，常见的是修仙、玄幻和穿越故事。",
-        "zh-Hant": "收錄中國原創網漫連載，常見題材有修仙、玄幻與穿越。",
-        "en": "Serialized Chinese webcomics, with plenty of cultivation fantasy, otherworldly adventures, and stories about crossing into another era or world.",
-        "ja": "中国のウェブ連載漫画を収録。修仙や中華ファンタジー、時代や世界を越える転移ものが多い。",
-        "ko": "중국 웹만화 연재작을 모았다. 수련을 통해 신선이 되는 이야기나 현환 판타지, 다른 시대나 세계로 건너가는 이야기가 많다."
+        "zh-Hans": "漫画屋以中文网络漫画为主，收录修仙、玄幻及穿越题材的长篇连载作品。",
+        "zh-Hant": "漫畫屋以中文網路漫畫為主，收錄修仙、玄幻及穿越題材的長篇連載作品。",
+        "en": "ManhuaWu focuses on Chinese webcomics, cataloging ongoing serials in xianxia cultivation, eastern fantasy, and transmigration genres.",
+        "ja": "漫画屋（ManhuaWu）は中国語ウェブコミックを中心に、修仙・玄幻・異世界転生ジャンルの長期連載を収録している。",
+        "ko": "만화옥(ManhuaWu)은 중국어 웹코믹을 중심으로 수선·현환·회귀 장르의 장편 연재작을 수록한다."
       }
     }
   },
-  "version": "0.1.22"
+  "version": "0.1.23"
 }

@@ -20,33 +20,33 @@
     "defaultLocale": "zh-Hans",
     "messages": {
       "source.description": {
-        "zh-Hans": "换季穿搭、日系发型和家居布置，可以直接翻日本生活时尚杂志的整期原刊。除了日文原版，还有部分中文译刊和往期合刊。",
-        "zh-Hant": "換季穿搭、日系髮型和居家布置，都能翻日本生活時尚雜誌的整期原刊。除了日文版，也有部分中文譯刊和往期合刊。",
-        "en": "Look through whole issues of Japanese lifestyle and fashion magazines for seasonal outfits, hairstyles, and ideas for the home. The archive carries Japanese originals, some Chinese translations, and combined back issues.",
-        "ja": "季節の着こなしやヘアスタイル、部屋づくりを、日本のファッション・生活雑誌の誌面で読める。日本語の原誌は号ごとにまとまり、一部の中国語訳やバックナンバーの合本もある。",
-        "ko": "계절별 옷차림, 일본식 헤어스타일, 집 꾸미기를 일본 패션·생활 잡지의 한 호 전체를 넘기며 살펴볼 수 있다. 일본어 원본 외에 중국어 번역판과 지난 호를 묶은 합본도 일부 있다."
+        "zh-Hans": "杂志迷归档日本生活与时尚杂志整期期刊，涵盖穿搭、美发与家居栏目，兼收日文原刊、往期合刊及部分中文译刊。",
+        "zh-Hant": "雜誌迷歸檔日本生活與時尚雜誌整期期刊，涵蓋穿搭、美髮與家居欄目，兼收日文原刊、往期合刊及部分中文譯刊。",
+        "en": "Zazhimi archives full issues of Japanese lifestyle and fashion magazines covering styling, hair, and home living in original Japanese, omnibus issues, and selected Chinese translations.",
+        "ja": "雑誌迷（Zazhimi）は日本のライフスタイル・ファッション誌を号単位でアーカイブし、コーディネートやヘアスタイル、インテリア特集の原刊および一部中国語訳版を掲載。",
+        "ko": "잡지미(Zazhimi)는 패션·헤어·인테리어를 다루는 일본 라이프스타일 잡지를 호 단위로 아카이브하며 원판·합본과 일부 중국어 번역판을 수록한다."
       }
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "换季穿搭、日系发型和家居布置，可以直接翻日本生活时尚杂志的整期原刊。除了日文原版，还有部分中文译刊和往期合刊。",
-    "zh-Hant": "換季穿搭、日系髮型和居家布置，都能翻日本生活時尚雜誌的整期原刊。除了日文版，也有部分中文譯刊和往期合刊。",
-    "en": "Look through whole issues of Japanese lifestyle and fashion magazines for seasonal outfits, hairstyles, and ideas for the home. The archive carries Japanese originals, some Chinese translations, and combined back issues.",
-    "ja": "季節の着こなしやヘアスタイル、部屋づくりを、日本のファッション・生活雑誌の誌面で読める。日本語の原誌は号ごとにまとまり、一部の中国語訳やバックナンバーの合本もある。",
-    "ko": "계절별 옷차림, 일본식 헤어스타일, 집 꾸미기를 일본 패션·생활 잡지의 한 호 전체를 넘기며 살펴볼 수 있다. 일본어 원본 외에 중국어 번역판과 지난 호를 묶은 합본도 일부 있다."
+    "zh-Hans": "杂志迷归档日本生活与时尚杂志整期期刊，涵盖穿搭、美发与家居栏目，兼收日文原刊、往期合刊及部分中文译刊。",
+    "zh-Hant": "雜誌迷歸檔日本生活與時尚雜誌整期期刊，涵蓋穿搭、美髮與家居欄目，兼收日文原刊、往期合刊及部分中文譯刊。",
+    "en": "Zazhimi archives full issues of Japanese lifestyle and fashion magazines covering styling, hair, and home living in original Japanese, omnibus issues, and selected Chinese translations.",
+    "ja": "雑誌迷（Zazhimi）は日本のライフスタイル・ファッション誌を号単位でアーカイブし、コーディネートやヘアスタイル、インテリア特集の原刊および一部中国語訳版を掲載。",
+    "ko": "잡지미(Zazhimi)는 패션·헤어·인테리어를 다루는 일본 라이프스타일 잡지를 호 단위로 아카이브하며 원판·합본과 일부 중국어 번역판을 수록한다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hans",
     "texts": {
       "description": {
-        "zh-Hans": "换季穿搭、日系发型和家居布置，可以直接翻日本生活时尚杂志的整期原刊。除了日文原版，还有部分中文译刊和往期合刊。",
-        "zh-Hant": "換季穿搭、日系髮型和居家布置，都能翻日本生活時尚雜誌的整期原刊。除了日文版，也有部分中文譯刊和往期合刊。",
-        "en": "Look through whole issues of Japanese lifestyle and fashion magazines for seasonal outfits, hairstyles, and ideas for the home. The archive carries Japanese originals, some Chinese translations, and combined back issues.",
-        "ja": "季節の着こなしやヘアスタイル、部屋づくりを、日本のファッション・生活雑誌の誌面で読める。日本語の原誌は号ごとにまとまり、一部の中国語訳やバックナンバーの合本もある。",
-        "ko": "계절별 옷차림, 일본식 헤어스타일, 집 꾸미기를 일본 패션·생활 잡지의 한 호 전체를 넘기며 살펴볼 수 있다. 일본어 원본 외에 중국어 번역판과 지난 호를 묶은 합본도 일부 있다."
+        "zh-Hans": "杂志迷归档日本生活与时尚杂志整期期刊，涵盖穿搭、美发与家居栏目，兼收日文原刊、往期合刊及部分中文译刊。",
+        "zh-Hant": "雜誌迷歸檔日本生活與時尚雜誌整期期刊，涵蓋穿搭、美髮與家居欄目，兼收日文原刊、往期合刊及部分中文譯刊。",
+        "en": "Zazhimi archives full issues of Japanese lifestyle and fashion magazines covering styling, hair, and home living in original Japanese, omnibus issues, and selected Chinese translations.",
+        "ja": "雑誌迷（Zazhimi）は日本のライフスタイル・ファッション誌を号単位でアーカイブし、コーディネートやヘアスタイル、インテリア特集の原刊および一部中国語訳版を掲載。",
+        "ko": "잡지미(Zazhimi)는 패션·헤어·인테리어를 다루는 일본 라이프스타일 잡지를 호 단위로 아카이브하며 원판·합본과 일부 중국어 번역판을 수록한다."
       }
     }
   },
-  "version": "0.1.9"
+  "version": "0.1.10"
 }

@@ -1,5 +1,5 @@
 {
-  "version": "0.1.3",
+  "version": "0.1.4",
   "localizedNames": {
     "zh-Hans": "WEBTOON（西班牙语）",
     "zh-Hant": "WEBTOON（西班牙語）",
@@ -20,11 +20,11 @@
     "defaultLocale": "en",
     "messages": {
       "source.description": {
-        "zh-Hans": "从拉美作者画的日常笑料，到译成西语的韩漫奇幻长篇，都可以一话一话往下读。西语 WEBTOON 有签约连载，也有 CANVAS 自刊作品，阅读范围以网页公开章节为准。",
-        "zh-Hant": "從拉美作者畫的日常笑料，到譯成西語的韓漫奇幻長篇，都可以一話一話往下讀。西語 WEBTOON 有簽約連載，也有 CANVAS 自刊作品，閱讀範圍以網頁公開章節為準。",
-        "en": "Everyday comedy by Latin American artists and Korean fantasy adventures in Spanish translation are both told one vertical episode at a time. Spanish-language WEBTOON pairs commissioned Originals with self-published CANVAS series. Reading covers publicly available web episodes.",
-        "ja": "ラテンアメリカの作家が描く日常コメディから、韓国の長編ファンタジーのスペイン語訳まで、縦読みで一話ずつ追える。スペイン語版WEBTOONには公式連載とCANVASの自主連載があり、ウェブ公開話が対象。",
-        "ko": "라틴아메리카 작가의 일상 코미디부터 스페인어로 옮긴 한국 판타지 장편까지 세로 스크롤로 한 회씩 읽을 수 있다. 스페인어 WEBTOON에는 정식 연재작과 CANVAS의 자가 연재작이 있으며, 웹 공개 회차를 읽을 수 있다."
+        "zh-Hans": "WEBTOON 的西班牙语网络漫画分区，刊载平台签约连载和翻译作品，并收录 CANVAS 的作者投稿。",
+        "zh-Hant": "WEBTOON 的西班牙語網路漫畫分區，刊載平台簽約連載和翻譯作品，並收錄 CANVAS 的創作者投稿。",
+        "en": "WEBTOON's Spanish edition carries contracted and translated webcomic series, alongside creator-published works on CANVAS.",
+        "ja": "WEBTOONのスペイン語版。契約作家の連載や翻訳作品に加え、CANVASで作家が自主公開する作品を掲載する。",
+        "ko": "WEBTOON의 스페인어판으로, 계약 연재작과 번역 웹툰을 싣고 CANVAS에 창작자가 직접 공개한 작품도 수록한다."
       },
       "error.locked": {
         "zh-Hans": "该章节当前未公开。",
@@ -525,11 +525,11 @@
         "ko": "WEBTOON (스페인어)"
       },
       "description": {
-        "zh-Hans": "从拉美作者画的日常笑料，到译成西语的韩漫奇幻长篇，都可以一话一话往下读。西语 WEBTOON 有签约连载，也有 CANVAS 自刊作品，阅读范围以网页公开章节为准。",
-        "zh-Hant": "從拉美作者畫的日常笑料，到譯成西語的韓漫奇幻長篇，都可以一話一話往下讀。西語 WEBTOON 有簽約連載，也有 CANVAS 自刊作品，閱讀範圍以網頁公開章節為準。",
-        "en": "Everyday comedy by Latin American artists and Korean fantasy adventures in Spanish translation are both told one vertical episode at a time. Spanish-language WEBTOON pairs commissioned Originals with self-published CANVAS series. Reading covers publicly available web episodes.",
-        "ja": "ラテンアメリカの作家が描く日常コメディから、韓国の長編ファンタジーのスペイン語訳まで、縦読みで一話ずつ追える。スペイン語版WEBTOONには公式連載とCANVASの自主連載があり、ウェブ公開話が対象。",
-        "ko": "라틴아메리카 작가의 일상 코미디부터 스페인어로 옮긴 한국 판타지 장편까지 세로 스크롤로 한 회씩 읽을 수 있다. 스페인어 WEBTOON에는 정식 연재작과 CANVAS의 자가 연재작이 있으며, 웹 공개 회차를 읽을 수 있다."
+        "zh-Hans": "WEBTOON 的西班牙语网络漫画分区，刊载平台签约连载和翻译作品，并收录 CANVAS 的作者投稿。",
+        "zh-Hant": "WEBTOON 的西班牙語網路漫畫分區，刊載平台簽約連載和翻譯作品，並收錄 CANVAS 的創作者投稿。",
+        "en": "WEBTOON's Spanish edition carries contracted and translated webcomic series, alongside creator-published works on CANVAS.",
+        "ja": "WEBTOONのスペイン語版。契約作家の連載や翻訳作品に加え、CANVASで作家が自主公開する作品を掲載する。",
+        "ko": "WEBTOON의 스페인어판으로, 계약 연재작과 번역 웹툰을 싣고 CANVAS에 창작자가 직접 공개한 작품도 수록한다."
       },
       "author": {
         "zh-Hans": "Koma 书源贡献者",
@@ -541,10 +541,10 @@
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "从拉美作者画的日常笑料，到译成西语的韩漫奇幻长篇，都可以一话一话往下读。西语 WEBTOON 有签约连载，也有 CANVAS 自刊作品，阅读范围以网页公开章节为准。",
-    "zh-Hant": "從拉美作者畫的日常笑料，到譯成西語的韓漫奇幻長篇，都可以一話一話往下讀。西語 WEBTOON 有簽約連載，也有 CANVAS 自刊作品，閱讀範圍以網頁公開章節為準。",
-    "en": "Everyday comedy by Latin American artists and Korean fantasy adventures in Spanish translation are both told one vertical episode at a time. Spanish-language WEBTOON pairs commissioned Originals with self-published CANVAS series. Reading covers publicly available web episodes.",
-    "ja": "ラテンアメリカの作家が描く日常コメディから、韓国の長編ファンタジーのスペイン語訳まで、縦読みで一話ずつ追える。スペイン語版WEBTOONには公式連載とCANVASの自主連載があり、ウェブ公開話が対象。",
-    "ko": "라틴아메리카 작가의 일상 코미디부터 스페인어로 옮긴 한국 판타지 장편까지 세로 스크롤로 한 회씩 읽을 수 있다. 스페인어 WEBTOON에는 정식 연재작과 CANVAS의 자가 연재작이 있으며, 웹 공개 회차를 읽을 수 있다."
+    "zh-Hans": "WEBTOON 的西班牙语网络漫画分区，刊载平台签约连载和翻译作品，并收录 CANVAS 的作者投稿。",
+    "zh-Hant": "WEBTOON 的西班牙語網路漫畫分區，刊載平台簽約連載和翻譯作品，並收錄 CANVAS 的創作者投稿。",
+    "en": "WEBTOON's Spanish edition carries contracted and translated webcomic series, alongside creator-published works on CANVAS.",
+    "ja": "WEBTOONのスペイン語版。契約作家の連載や翻訳作品に加え、CANVASで作家が自主公開する作品を掲載する。",
+    "ko": "WEBTOON의 스페인어판으로, 계약 연재작과 번역 웹툰을 싣고 CANVAS에 창작자가 직접 공개한 작품도 수록한다."
   }
 }

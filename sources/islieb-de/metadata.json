@@ -2,14 +2,14 @@
   "id": "de.islieb.koma",
   "sourceId": "de.islieb.koma",
   "name": "islieb",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "language": "de",
   "homepage": "https://islieb.de/",
   "nsfw": false,
   "contentRating": "safe",
   "minAppVersion": "1.5.5",
   "icon": "icon.png",
-  "description": "Eylou draws big-headed stick figures in fineliner for short German comics about love and everyday absurdities. Alpacas, cats and cookies make regular appearances.",
+  "description": "German minimalist stick-figure comic blog islieb by Eylou, presenting short strips about love, social life, and everyday absurdities alongside recurring alpacas, cats, and cookies.",
   "capabilities": {
     "filters": true
   },
@@ -19,11 +19,11 @@
     "defaultLocale": "en",
     "messages": {
       "source.description": {
-        "zh-Hans": "Eylou 用针管笔画下大脑袋的火柴人，讲恋爱、社交和生活里那些有点荒唐的小事。羊驼、猫和饼干也常来客串。",
-        "zh-Hant": "Eylou 用代針筆畫出大頭火柴人，談戀愛、人際關係，還有日常生活裡那些有點荒唐的小事。羊駝、貓和餅乾也常來串場。",
-        "en": "Eylou draws big-headed stick figures in fineliner for short German comics about love and everyday absurdities. Alpacas, cats and cookies make regular appearances.",
-        "ja": "エイルーが細いペンで描く、大きな頭の棒人間たちのドイツ語短編。恋や日常の妙な出来事を描き、アルパカや猫、クッキーもたびたび登場する。",
-        "ko": "에일루가 가는 펜으로 그린 머리 큰 막대인간들이 사랑과 일상의 엉뚱한 순간을 이야기한다. 독일어 단편마다 알파카와 고양이, 쿠키가 종종 얼굴을 내민다."
+        "zh-Hans": "德国创作者 Eylou 绘制的德语简洁火柴人漫画博客《islieb》，以大头火柴人主角与常驻动物角色（羊驼、猫咪与饼干）讲述恋爱、社交与生活中的荒诞趣事。",
+        "zh-Hant": "德國創作者 Eylou 繪製的德語簡潔火柴人漫畫部落格《islieb》，以大頭火柴人主角與常駐動物角色（羊駝、貓咪與餅乾）講述戀愛、社交與生活中的荒誕趣事。",
+        "en": "German minimalist stick-figure comic blog islieb by Eylou, presenting short strips about love, social life, and everyday absurdities alongside recurring alpacas, cats, and cookies.",
+        "ja": "ドイツの作者エイロウ（Eylou）によるシンプル線のドイツ語スティックフィギュア漫画『islieb』。頭身の大きい棒人間やアルパカ・猫・クッキーなどのキャラクターを通じ、恋愛や日常の滑稽な出来事を描く。",
+        "ko": "독일 작가 에일로(Eylou)의 독일어 미니멀 막대인간 웹코믹 블로그 《islieb》. 큰 머리 막대인간과 알파카·고양이·쿠키 캐릭터가 등장해 연애와 사회생활, 일상의 엉뚱한 순간을 그린다."
       },
       "listing.latest": {
         "zh-Hans": "最新漫画",

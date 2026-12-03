@@ -4,7 +4,7 @@
 
 ## 书源简介
 
-- **zh-Hans**　从沙鲁修道院到拉罗谢尔围城，新阿基坦的地方故事被画成一篇篇纵向条漫，也有记录运动员与赛事的纪实作品。
+法国地方文化项目 Citytoon 刊载的法语纪实条漫库，以纵向滚动形式讲述新阿基坦大区的历史遗址故事（如沙鲁修道院、拉罗谢尔围城）及当地运动员与体育赛事报道。
 - **zh-Hant**　從沙魯修道院到拉羅謝爾圍城，新亞奎丹的地方故事化成一篇篇直式漫畫，也記錄運動員與賽事的真實故事。
 - **en**　French documentary webtoons tell the stories of Charroux Abbey, the siege of La Rochelle and other places in Nouvelle-Aquitaine. The collection also follows real athletes and sporting events.
 - **ja**　シャルー修道院やラ・ロシェル包囲戦など、フランスのヌーヴェル＝アキテーヌ地方の史実を縦読み漫画で描く。実在のアスリートや競技を題材にした作品もある。

@@ -30,11 +30,11 @@
     "defaultLocale": "zh-Hans",
     "messages": {
       "source.description": {
-        "zh-Hans": "韩语正版条漫从校园恋爱、职场日常写到动作奇幻，签约连载按周更新。「挑战漫画」与「最佳挑战」里还能读到作者自行发表的新作。可读公开章节，付费或有年龄限制的内容依原站权限开放。",
-        "zh-Hant": "韓語正版條漫從校園戀愛、職場日常寫到動作奇幻，簽約作品按週更新。「挑戰漫畫」與「最佳挑戰」也有作者自行發表的新作。正文限公開回次，付費或年齡限制依原站規則。",
-        "en": "NAVER’s Korean-language serials update weekly, from school romance and office life to action fantasy. Creators also post their own work in Challenge Comics and Best Challenge. Reading here covers public episodes. Paid and age-restricted episodes follow NAVER’s access rules.",
-        "ja": "NAVERの韓国語ウェブトゥーンには、学園恋愛、職場の日常、アクションファンタジーなどの週刊連載が並ぶ。「挑戦漫画」「ベスト挑戦」では作家の自主投稿も読める。閲覧は公開話まで。有料話や年齢制限のある話は配信元の条件に従う。",
-        "ko": "학원 로맨스와 직장 일상물부터 액션 판타지까지 네이버웹툰의 정식 연재가 매주 이어진다. 도전만화와 베스트도전에는 작가들이 직접 올린 신작도 있다. 공개 회차를 읽을 수 있으며 유료·연령 제한 회차는 네이버의 열람 조건을 따른다."
+        "zh-Hans": "韩国网络漫画平台 NAVER Webtoon 的韩语站，刊载签约连载与挑战漫画栏目的投稿作品。",
+        "zh-Hant": "韓國網路漫畫平台 NAVER Webtoon 的韓語站，刊載簽約連載與挑戰漫畫專區的投稿作品。",
+        "en": "The Korean-language site of NAVER Webtoon publishes contracted series and user submissions through its Challenge Comics section.",
+        "ja": "韓国のウェブ漫画サービスNAVER WEBTOONの韓国語版で、契約連載と「挑戦漫画」コーナーへの投稿作品を掲載する。",
+        "ko": "네이버웹툰의 한국어 서비스로, 정식 연재작과 도전만화 코너에 투고된 작품을 함께 싣는다."
       },
       "listing.popular": {
         "zh-Hans": "热门",
@@ -74,24 +74,24 @@
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "韩语正版条漫从校园恋爱、职场日常写到动作奇幻，签约连载按周更新。「挑战漫画」与「最佳挑战」里还能读到作者自行发表的新作。可读公开章节，付费或有年龄限制的内容依原站权限开放。",
-    "zh-Hant": "韓語正版條漫從校園戀愛、職場日常寫到動作奇幻，簽約作品按週更新。「挑戰漫畫」與「最佳挑戰」也有作者自行發表的新作。正文限公開回次，付費或年齡限制依原站規則。",
-    "en": "NAVER’s Korean-language serials update weekly, from school romance and office life to action fantasy. Creators also post their own work in Challenge Comics and Best Challenge. Reading here covers public episodes. Paid and age-restricted episodes follow NAVER’s access rules.",
-    "ja": "NAVERの韓国語ウェブトゥーンには、学園恋愛、職場の日常、アクションファンタジーなどの週刊連載が並ぶ。「挑戦漫画」「ベスト挑戦」では作家の自主投稿も読める。閲覧は公開話まで。有料話や年齢制限のある話は配信元の条件に従う。",
-    "ko": "학원 로맨스와 직장 일상물부터 액션 판타지까지 네이버웹툰의 정식 연재가 매주 이어진다. 도전만화와 베스트도전에는 작가들이 직접 올린 신작도 있다. 공개 회차를 읽을 수 있으며 유료·연령 제한 회차는 네이버의 열람 조건을 따른다."
+    "zh-Hans": "韩国网络漫画平台 NAVER Webtoon 的韩语站，刊载签约连载与挑战漫画栏目的投稿作品。",
+    "zh-Hant": "韓國網路漫畫平台 NAVER Webtoon 的韓語站，刊載簽約連載與挑戰漫畫專區的投稿作品。",
+    "en": "The Korean-language site of NAVER Webtoon publishes contracted series and user submissions through its Challenge Comics section.",
+    "ja": "韓国のウェブ漫画サービスNAVER WEBTOONの韓国語版で、契約連載と「挑戦漫画」コーナーへの投稿作品を掲載する。",
+    "ko": "네이버웹툰의 한국어 서비스로, 정식 연재작과 도전만화 코너에 투고된 작품을 함께 싣는다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hans",
     "texts": {
       "description": {
-        "zh-Hans": "韩语正版条漫从校园恋爱、职场日常写到动作奇幻，签约连载按周更新。「挑战漫画」与「最佳挑战」里还能读到作者自行发表的新作。可读公开章节，付费或有年龄限制的内容依原站权限开放。",
-        "zh-Hant": "韓語正版條漫從校園戀愛、職場日常寫到動作奇幻，簽約作品按週更新。「挑戰漫畫」與「最佳挑戰」也有作者自行發表的新作。正文限公開回次，付費或年齡限制依原站規則。",
-        "en": "NAVER’s Korean-language serials update weekly, from school romance and office life to action fantasy. Creators also post their own work in Challenge Comics and Best Challenge. Reading here covers public episodes. Paid and age-restricted episodes follow NAVER’s access rules.",
-        "ja": "NAVERの韓国語ウェブトゥーンには、学園恋愛、職場の日常、アクションファンタジーなどの週刊連載が並ぶ。「挑戦漫画」「ベスト挑戦」では作家の自主投稿も読める。閲覧は公開話まで。有料話や年齢制限のある話は配信元の条件に従う。",
-        "ko": "학원 로맨스와 직장 일상물부터 액션 판타지까지 네이버웹툰의 정식 연재가 매주 이어진다. 도전만화와 베스트도전에는 작가들이 직접 올린 신작도 있다. 공개 회차를 읽을 수 있으며 유료·연령 제한 회차는 네이버의 열람 조건을 따른다."
+        "zh-Hans": "韩国网络漫画平台 NAVER Webtoon 的韩语站，刊载签约连载与挑战漫画栏目的投稿作品。",
+        "zh-Hant": "韓國網路漫畫平台 NAVER Webtoon 的韓語站，刊載簽約連載與挑戰漫畫專區的投稿作品。",
+        "en": "The Korean-language site of NAVER Webtoon publishes contracted series and user submissions through its Challenge Comics section.",
+        "ja": "韓国のウェブ漫画サービスNAVER WEBTOONの韓国語版で、契約連載と「挑戦漫画」コーナーへの投稿作品を掲載する。",
+        "ko": "네이버웹툰의 한국어 서비스로, 정식 연재작과 도전만화 코너에 투고된 작품을 함께 싣는다."
       }
     }
   },
-  "version": "0.1.4"
+  "version": "0.1.5"
 }

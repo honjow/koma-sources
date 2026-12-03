@@ -27,32 +27,32 @@
     "defaultLocale": "en",
     "messages": {
       "source.description": {
-        "zh-Hans": "独立作者把英语原创短篇和连载直接发给读者，能从第一话就跟上新作品。集英社参与评选月度奖，获奖作品有机会登上 MANGA Plus。",
-        "zh-Hant": "獨立作者直接發表英語原創短篇和連載，讀者能從第一話就跟上新作品。集英社參與評選月度獎，得獎作品有機會登上 MANGA Plus。",
-        "en": "Independent creators publish English-language one-shots and serials, so you can follow new stories from their first chapter. Shueisha helps judge the Monthly Awards, and winning comics can be published on MANGA Plus.",
-        "ja": "個人作家が英語のオリジナル読み切りや連載を投稿している。第1話から追いかけられる新作もあり、集英社が選考に関わる月例賞の受賞作はMANGA Plusに掲載されることがある。",
-        "ko": "독립 작가들이 영어 오리지널 단편과 연재작을 직접 올린다. 새 작품을 첫 회부터 따라갈 수 있고, 슈에이샤가 심사에 참여하는 월간 공모전 수상작은 MANGA Plus에 실릴 수 있다."
+        "zh-Hans": "集英社漫画投稿平台的英语分区，刊载独立作者提交的原创短篇与连载，并由集英社编辑评选月度奖项。",
+        "zh-Hant": "集英社漫畫投稿平台的英語分區，刊載獨立作者提交的原創短篇與連載，並由集英社編輯評選月度獎項。",
+        "en": "The English-language section of MANGA Plus Creators publishes original series and one-shots submitted by independent creators. Shueisha editors select the monthly award winners.",
+        "ja": "MANGA Plus Creatorsの英語部門。独立系の作者が投稿したオリジナル連載や読み切りを掲載し、集英社の編集者が月例賞を選考する。",
+        "ko": "MANGA Plus Creators의 영어 부문으로, 독립 창작자가 투고한 오리지널 연재작과 단편을 게재하며 슈에이샤 편집자가 월간 수상작을 선정한다."
       }
     }
   },
-  "version": "0.1.13",
+  "version": "0.1.14",
   "localizedDescriptions": {
-    "zh-Hans": "独立作者把英语原创短篇和连载直接发给读者，能从第一话就跟上新作品。集英社参与评选月度奖，获奖作品有机会登上 MANGA Plus。",
-    "zh-Hant": "獨立作者直接發表英語原創短篇和連載，讀者能從第一話就跟上新作品。集英社參與評選月度獎，得獎作品有機會登上 MANGA Plus。",
-    "en": "Independent creators publish English-language one-shots and serials, so you can follow new stories from their first chapter. Shueisha helps judge the Monthly Awards, and winning comics can be published on MANGA Plus.",
-    "ja": "個人作家が英語のオリジナル読み切りや連載を投稿している。第1話から追いかけられる新作もあり、集英社が選考に関わる月例賞の受賞作はMANGA Plusに掲載されることがある。",
-    "ko": "독립 작가들이 영어 오리지널 단편과 연재작을 직접 올린다. 새 작품을 첫 회부터 따라갈 수 있고, 슈에이샤가 심사에 참여하는 월간 공모전 수상작은 MANGA Plus에 실릴 수 있다."
+    "zh-Hans": "集英社漫画投稿平台的英语分区，刊载独立作者提交的原创短篇与连载，并由集英社编辑评选月度奖项。",
+    "zh-Hant": "集英社漫畫投稿平台的英語分區，刊載獨立作者提交的原創短篇與連載，並由集英社編輯評選月度獎項。",
+    "en": "The English-language section of MANGA Plus Creators publishes original series and one-shots submitted by independent creators. Shueisha editors select the monthly award winners.",
+    "ja": "MANGA Plus Creatorsの英語部門。独立系の作者が投稿したオリジナル連載や読み切りを掲載し、集英社の編集者が月例賞を選考する。",
+    "ko": "MANGA Plus Creators의 영어 부문으로, 독립 창작자가 투고한 오리지널 연재작과 단편을 게재하며 슈에이샤 편집자가 월간 수상작을 선정한다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "en",
     "texts": {
       "description": {
-        "zh-Hans": "独立作者把英语原创短篇和连载直接发给读者，能从第一话就跟上新作品。集英社参与评选月度奖，获奖作品有机会登上 MANGA Plus。",
-        "zh-Hant": "獨立作者直接發表英語原創短篇和連載，讀者能從第一話就跟上新作品。集英社參與評選月度獎，得獎作品有機會登上 MANGA Plus。",
-        "en": "Independent creators publish English-language one-shots and serials, so you can follow new stories from their first chapter. Shueisha helps judge the Monthly Awards, and winning comics can be published on MANGA Plus.",
-        "ja": "個人作家が英語のオリジナル読み切りや連載を投稿している。第1話から追いかけられる新作もあり、集英社が選考に関わる月例賞の受賞作はMANGA Plusに掲載されることがある。",
-        "ko": "독립 작가들이 영어 오리지널 단편과 연재작을 직접 올린다. 새 작품을 첫 회부터 따라갈 수 있고, 슈에이샤가 심사에 참여하는 월간 공모전 수상작은 MANGA Plus에 실릴 수 있다."
+        "zh-Hans": "集英社漫画投稿平台的英语分区，刊载独立作者提交的原创短篇与连载，并由集英社编辑评选月度奖项。",
+        "zh-Hant": "集英社漫畫投稿平台的英語分區，刊載獨立作者提交的原創短篇與連載，並由集英社編輯評選月度獎項。",
+        "en": "The English-language section of MANGA Plus Creators publishes original series and one-shots submitted by independent creators. Shueisha editors select the monthly award winners.",
+        "ja": "MANGA Plus Creatorsの英語部門。独立系の作者が投稿したオリジナル連載や読み切りを掲載し、集英社の編集者が月例賞を選考する。",
+        "ko": "MANGA Plus Creators의 영어 부문으로, 독립 창작자가 투고한 오리지널 연재작과 단편을 게재하며 슈에이샤 편집자가 월간 수상작을 선정한다."
       }
     }
   }

@@ -71,7 +71,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     language: "zh",
     author: "Koma",
     description:
-        "成人漫画从一话读完的全彩短篇到整册单行本都有，既有画师的原创本，也有借用动漫、游戏角色的同人作品。",
+        "JComic 收录中文成人漫画全彩短篇与单行本，涵盖创作者原创作品以及动漫、游戏题材同人志。",
     content_rating: "nsfw",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

@@ -43,7 +43,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "以中國長篇網漫為主，常見修真、奇幻和戀愛連載，也收錄日漫與韓漫的中文譯本，可逐話追更。",
+    description: "嗶咔漫畫刊載中國原創修真、奇幻與戀愛長篇連載，並收錄日本漫畫與韓國條漫的中文譯本。",
     content_rating: "safe",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

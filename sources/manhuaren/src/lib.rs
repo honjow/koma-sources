@@ -44,7 +44,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "港台作品中，香港武侠和格斗漫画是特色，有些连载还收录单行本与番外。部分章节需要付费。",
+    description: "漫画人（ManhuaRen）在中文漫画目录中专设港台漫画栏目，收录香港武侠、格斗漫画及部分单行本与番外；部分章节需付费。",
     content_rating: "unknown",
 };
 

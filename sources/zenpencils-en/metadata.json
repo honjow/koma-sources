@@ -1,15 +1,15 @@
 {
   "localizedDescriptions": {
-    "zh-Hans": "海伦·凯勒、卡尔·萨根和玛丽·雪莱的话，到了加文·昂·谭笔下各自长成一个小故事。澳大利亚漫画家用英文原句和画格把引文重新讲一遍，收录作者公开的编号短篇。",
-    "zh-Hant": "海倫・凱勒、卡爾・薩根和瑪麗・雪萊的話，在加文・昂・譚筆下各自長成一個小故事。這位澳洲漫畫家以英語引文搭配分鏡來說故事，收錄作者公開的編號短篇。",
-    "en": "Words by Helen Keller, Carl Sagan, and Mary Shelley each become a little story in Gavin Aung Than’s hands. The Australian cartoonist pairs English quotations with visual narratives in these numbered, publicly posted shorts.",
-    "ja": "ヘレン・ケラーやカール・セーガン、メアリー・シェリーの言葉が、ギャヴィン・アン・タンの手で一つずつ小さな物語になる。オーストラリアの漫画家が英語の引用を絵に織り込んだ、番号付きの公開短編。",
-    "ko": "헬렌 켈러와 칼 세이건, 메리 셸리의 말이 개빈 아웅 탄의 손에서 저마다 짧은 이야기가 된다. 호주 만화가가 영어 인용문에 그림 이야기를 붙여 공개한 번호가 붙은 단편을 모았다."
+    "zh-Hans": "澳大利亚漫画家加文·昂·谭创作的英文网络漫画系列，以作家、科学家等人的引文为基础改编成独立短篇。",
+    "zh-Hant": "澳洲漫畫家加文·昂·譚創作的英文網路漫畫系列，以作家、科學家等人的引文為基礎改編成獨立短篇。",
+    "en": "Zen Pencils is an English-language webcomic by Australian cartoonist Gavin Aung Than, who adapts quotations from writers, scientists and others.",
+    "ja": "『Zen Pencils』はオーストラリアの漫画家ギャビン・アン・タンによる英語のウェブ漫画。作家や科学者などの言葉を独立した短編漫画に翻案する。",
+    "ko": "《Zen Pencils》는 호주 만화가 개빈 앙 탄의 영어 웹코믹으로, 작가와 과학자 등의 인용문을 독립된 단편 만화로 각색한다."
   },
   "id": "com.zenpencils.en.koma",
   "sourceId": "com.zenpencils.en.koma",
   "name": "Zen Pencils",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "language": "en",
   "homepage": "https://www.zenpencils.com",
   "author": "Koma source contributors",
@@ -46,11 +46,11 @@
         "ko": "Zen Pencils"
       },
       "description": {
-        "zh-Hans": "海伦·凯勒、卡尔·萨根和玛丽·雪莱的话，到了加文·昂·谭笔下各自长成一个小故事。澳大利亚漫画家用英文原句和画格把引文重新讲一遍，收录作者公开的编号短篇。",
-        "zh-Hant": "海倫・凱勒、卡爾・薩根和瑪麗・雪萊的話，在加文・昂・譚筆下各自長成一個小故事。這位澳洲漫畫家以英語引文搭配分鏡來說故事，收錄作者公開的編號短篇。",
-        "en": "Words by Helen Keller, Carl Sagan, and Mary Shelley each become a little story in Gavin Aung Than’s hands. The Australian cartoonist pairs English quotations with visual narratives in these numbered, publicly posted shorts.",
-        "ja": "ヘレン・ケラーやカール・セーガン、メアリー・シェリーの言葉が、ギャヴィン・アン・タンの手で一つずつ小さな物語になる。オーストラリアの漫画家が英語の引用を絵に織り込んだ、番号付きの公開短編。",
-        "ko": "헬렌 켈러와 칼 세이건, 메리 셸리의 말이 개빈 아웅 탄의 손에서 저마다 짧은 이야기가 된다. 호주 만화가가 영어 인용문에 그림 이야기를 붙여 공개한 번호가 붙은 단편을 모았다."
+        "zh-Hans": "澳大利亚漫画家加文·昂·谭创作的英文网络漫画系列，以作家、科学家等人的引文为基础改编成独立短篇。",
+        "zh-Hant": "澳洲漫畫家加文·昂·譚創作的英文網路漫畫系列，以作家、科學家等人的引文為基礎改編成獨立短篇。",
+        "en": "Zen Pencils is an English-language webcomic by Australian cartoonist Gavin Aung Than, who adapts quotations from writers, scientists and others.",
+        "ja": "『Zen Pencils』はオーストラリアの漫画家ギャビン・アン・タンによる英語のウェブ漫画。作家や科学者などの言葉を独立した短編漫画に翻案する。",
+        "ko": "《Zen Pencils》는 호주 만화가 개빈 앙 탄의 영어 웹코믹으로, 작가와 과학자 등의 인용문을 독립된 단편 만화로 각색한다."
       }
     }
   },
@@ -255,11 +255,11 @@
         "ko": "휴재 중"
       },
       "source.description": {
-        "zh-Hans": "海伦·凯勒、卡尔·萨根和玛丽·雪莱的话，到了加文·昂·谭笔下各自长成一个小故事。澳大利亚漫画家用英文原句和画格把引文重新讲一遍，收录作者公开的编号短篇。",
-        "zh-Hant": "海倫・凱勒、卡爾・薩根和瑪麗・雪萊的話，在加文・昂・譚筆下各自長成一個小故事。這位澳洲漫畫家以英語引文搭配分鏡來說故事，收錄作者公開的編號短篇。",
-        "en": "Words by Helen Keller, Carl Sagan, and Mary Shelley each become a little story in Gavin Aung Than’s hands. The Australian cartoonist pairs English quotations with visual narratives in these numbered, publicly posted shorts.",
-        "ja": "ヘレン・ケラーやカール・セーガン、メアリー・シェリーの言葉が、ギャヴィン・アン・タンの手で一つずつ小さな物語になる。オーストラリアの漫画家が英語の引用を絵に織り込んだ、番号付きの公開短編。",
-        "ko": "헬렌 켈러와 칼 세이건, 메리 셸리의 말이 개빈 아웅 탄의 손에서 저마다 짧은 이야기가 된다. 호주 만화가가 영어 인용문에 그림 이야기를 붙여 공개한 번호가 붙은 단편을 모았다."
+        "zh-Hans": "澳大利亚漫画家加文·昂·谭创作的英文网络漫画系列，以作家、科学家等人的引文为基础改编成独立短篇。",
+        "zh-Hant": "澳洲漫畫家加文·昂·譚創作的英文網路漫畫系列，以作家、科學家等人的引文為基礎改編成獨立短篇。",
+        "en": "Zen Pencils is an English-language webcomic by Australian cartoonist Gavin Aung Than, who adapts quotations from writers, scientists and others.",
+        "ja": "『Zen Pencils』はオーストラリアの漫画家ギャビン・アン・タンによる英語のウェブ漫画。作家や科学者などの言葉を独立した短編漫画に翻案する。",
+        "ko": "《Zen Pencils》는 호주 만화가 개빈 앙 탄의 영어 웹코믹으로, 작가와 과학자 등의 인용문을 독립된 단편 만화로 각색한다."
       }
     }
   },

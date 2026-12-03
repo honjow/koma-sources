@@ -1,7 +1,7 @@
 #![no_std]
 const SOURCE_INFO:SourceInfo=SourceInfo {
  id:"com.globalcomix.it.koma",name:"GlobalComix",version:env!("CARGO_PKG_VERSION"),api_version:"0.2",
- language:"it",author:"Koma source contributors",description:"Italian-language serials share a catalogue with Italian translations of comics from abroad. Publishers and independent creators release digital comics on GlobalComix in traditional page and vertical formats. Public chapters and previews are readable here. Paid chapters follow GlobalComix’s access terms.",content_rating:"nsfw",
+ language:"it",author:"Koma source contributors",description:"The Italian-language catalogue of the digital comics platform GlobalComix includes works published by independent creators.",content_rating:"nsfw",
 };
 const METADATA: &[u8] = include_bytes!("../metadata.json");
 const LANG: &[u8] = b"it";

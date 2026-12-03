@@ -4,27 +4,27 @@
     "defaultLocale": "en",
     "texts": {
       "description": {
-        "zh-Hans": "多年未见的竹马重新住到同一屋檐下，反倒不知道怎么相处。台湾漫画家阿卢 EPC 在《詇虎为患》里画这段别扭的重逢，也有《楼下的姊姊》这样的原创百合。作品仅开放试读，部分为成人向。",
-        "zh-Hant": "多年未見的竹馬重新住在同一屋簷下，反倒不知道該怎麼相處。台灣漫畫家阿盧 EPC 在《詇虎為患》裡畫這段彆扭的重逢，也有《樓下的姊姊》這樣的原創百合。作品僅開放試閱，部分為成人向。",
-        "en": "Two childhood friends move in together after years apart and find they no longer know how to talk to each other. Taiwanese cartoonist ARUEPC draws their awkward reunion in the BL comic 詇虎為患 and also draws original yuri such as 樓下的姊姊. Only previews are available, and some works are for adults.",
-        "ja": "久しぶりに同じ屋根の下で暮らすことになった幼なじみは、かえってどう接すればいいか分からない。台湾の漫画家・阿盧EPCがBL漫画『詇虎為患』で描く、ぎこちない再会。『樓下的姊姊』などのオリジナル百合漫画もある。いずれも試し読みのみで、一部は成人向け。",
-        "ko": "오랜만에 한집에서 살게 된 두 소꿉친구는 오히려 서로를 어떻게 대해야 할지 모른다. 대만 만화가 아루 EPC는 BL 만화 《詇虎為患》에서 이 어색한 재회를 그린다. 《樓下的姊姊》 같은 창작 백합 만화도 있다. 미리보기만 공개되며 일부는 성인용이다."
+        "zh-Hans": "台湾漫画家阿卢EPC的个人官网，刊载繁体中文原创漫画及试读章节，部分作品为成人向。",
+        "zh-Hant": "臺灣漫畫家阿盧EPC的個人官網，刊載繁體中文原創漫畫及試閱章節，部分作品為成人向。",
+        "en": "Taiwanese cartoonist ARUEPC’s official site publishes original comics and sample chapters in Traditional Chinese. Some works are intended for adults.",
+        "ja": "台湾の漫画家ARUEPC（阿盧EPC）の公式サイト。繁体字中国語のオリジナル漫画や試し読み用の話を掲載する。一部は成人向け作品である。",
+        "ko": "대만 만화가 ARUEPC의 공식 사이트로, 번체 중국어 창작 만화와 미리보기 회차를 게재한다. 일부 작품은 성인 대상이다."
       }
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "多年未见的竹马重新住到同一屋檐下，反倒不知道怎么相处。台湾漫画家阿卢 EPC 在《詇虎为患》里画这段别扭的重逢，也有《楼下的姊姊》这样的原创百合。作品仅开放试读，部分为成人向。",
-    "zh-Hant": "多年未見的竹馬重新住在同一屋簷下，反倒不知道該怎麼相處。台灣漫畫家阿盧 EPC 在《詇虎為患》裡畫這段彆扭的重逢，也有《樓下的姊姊》這樣的原創百合。作品僅開放試閱，部分為成人向。",
-    "en": "Two childhood friends move in together after years apart and find they no longer know how to talk to each other. Taiwanese cartoonist ARUEPC draws their awkward reunion in the BL comic 詇虎為患 and also draws original yuri such as 樓下的姊姊. Only previews are available, and some works are for adults.",
-    "ja": "久しぶりに同じ屋根の下で暮らすことになった幼なじみは、かえってどう接すればいいか分からない。台湾の漫画家・阿盧EPCがBL漫画『詇虎為患』で描く、ぎこちない再会。『樓下的姊姊』などのオリジナル百合漫画もある。いずれも試し読みのみで、一部は成人向け。",
-    "ko": "오랜만에 한집에서 살게 된 두 소꿉친구는 오히려 서로를 어떻게 대해야 할지 모른다. 대만 만화가 아루 EPC는 BL 만화 《詇虎為患》에서 이 어색한 재회를 그린다. 《樓下的姊姊》 같은 창작 백합 만화도 있다. 미리보기만 공개되며 일부는 성인용이다."
+    "zh-Hans": "台湾漫画家阿卢EPC的个人官网，刊载繁体中文原创漫画及试读章节，部分作品为成人向。",
+    "zh-Hant": "臺灣漫畫家阿盧EPC的個人官網，刊載繁體中文原創漫畫及試閱章節，部分作品為成人向。",
+    "en": "Taiwanese cartoonist ARUEPC’s official site publishes original comics and sample chapters in Traditional Chinese. Some works are intended for adults.",
+    "ja": "台湾の漫画家ARUEPC（阿盧EPC）の公式サイト。繁体字中国語のオリジナル漫画や試し読み用の話を掲載する。一部は成人向け作品である。",
+    "ko": "대만 만화가 ARUEPC의 공식 사이트로, 번체 중국어 창작 만화와 미리보기 회차를 게재한다. 일부 작품은 성인 대상이다."
   },
   "id": "com.aruepc.zh-hant.koma",
   "name": "阿盧EPC",
   "homepage": "https://aruepc.github.io/aruepc_officesite/",
   "language": "zh-Hant",
   "author": "Koma source contributors",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "nsfw": true,
   "contentRating": "explicit",
   "minAppVersion": "1.5.5",
@@ -255,11 +255,11 @@
         "ko": "阿盧EPC"
       },
       "source.description": {
-        "zh-Hans": "多年未见的竹马重新住到同一屋檐下，反倒不知道怎么相处。台湾漫画家阿卢 EPC 在《詇虎为患》里画这段别扭的重逢，也有《楼下的姊姊》这样的原创百合。作品仅开放试读，部分为成人向。",
-        "zh-Hant": "多年未見的竹馬重新住在同一屋簷下，反倒不知道該怎麼相處。台灣漫畫家阿盧 EPC 在《詇虎為患》裡畫這段彆扭的重逢，也有《樓下的姊姊》這樣的原創百合。作品僅開放試閱，部分為成人向。",
-        "en": "Two childhood friends move in together after years apart and find they no longer know how to talk to each other. Taiwanese cartoonist ARUEPC draws their awkward reunion in the BL comic 詇虎為患 and also draws original yuri such as 樓下的姊姊. Only previews are available, and some works are for adults.",
-        "ja": "久しぶりに同じ屋根の下で暮らすことになった幼なじみは、かえってどう接すればいいか分からない。台湾の漫画家・阿盧EPCがBL漫画『詇虎為患』で描く、ぎこちない再会。『樓下的姊姊』などのオリジナル百合漫画もある。いずれも試し読みのみで、一部は成人向け。",
-        "ko": "오랜만에 한집에서 살게 된 두 소꿉친구는 오히려 서로를 어떻게 대해야 할지 모른다. 대만 만화가 아루 EPC는 BL 만화 《詇虎為患》에서 이 어색한 재회를 그린다. 《樓下的姊姊》 같은 창작 백합 만화도 있다. 미리보기만 공개되며 일부는 성인용이다."
+        "zh-Hans": "台湾漫画家阿卢EPC的个人官网，刊载繁体中文原创漫画及试读章节，部分作品为成人向。",
+        "zh-Hant": "臺灣漫畫家阿盧EPC的個人官網，刊載繁體中文原創漫畫及試閱章節，部分作品為成人向。",
+        "en": "Taiwanese cartoonist ARUEPC’s official site publishes original comics and sample chapters in Traditional Chinese. Some works are intended for adults.",
+        "ja": "台湾の漫画家ARUEPC（阿盧EPC）の公式サイト。繁体字中国語のオリジナル漫画や試し読み用の話を掲載する。一部は成人向け作品である。",
+        "ko": "대만 만화가 ARUEPC의 공식 사이트로, 번체 중국어 창작 만화와 미리보기 회차를 게재한다. 일부 작품은 성인 대상이다."
       }
     }
   },

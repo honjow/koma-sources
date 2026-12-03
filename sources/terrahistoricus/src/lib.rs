@@ -30,7 +30,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "鹰角网络的官方衍生漫画，既有《明日方舟》里莱茵生命的长篇和罗德岛干员的日常短篇，也有《明日方舟：终末地》的塔卫二故事。",
+    description: "泰拉记事社是鹰角网络旗下中文漫画平台，刊载《明日方舟》世界观衍生的官方连载与短篇漫画。",
     content_rating: "safe",
 };
 

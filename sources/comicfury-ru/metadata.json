@@ -1,11 +1,11 @@
 {
-  "version": "0.1.3",
+  "version": "0.1.4",
   "localizedDescriptions": {
-    "zh-Hans": "在 Comic Fury 的俄语分区，同人连载与独立网漫的俄语版本一起收录。作者在自己的作品小站更新，自行编排篇章。",
-    "zh-Hant": "在 Comic Fury 的俄語分區，同人連載與獨立網漫的俄語版本一併收錄。作者在自己的作品小站更新，自行編排篇章。",
-    "en": "Russian-language fan serials share Comic Fury’s Russian catalogue with Russian editions of independent webcomics. Creators post updates and organize chapters on their own comic sites.",
-    "ja": "Comic Furyのロシア語カタログには、ファン漫画の連載とインディーウェブ漫画のロシア語版が並ぶ。作家が自分の作品サイトを更新し、話をまとめている。",
-    "ko": "Comic Fury의 러시아어 목록에는 팬 만화 연재작과 독립 웹만화의 러시아어판이 함께 실린다. 작가가 자기 사이트에서 직접 연재하고 회차도 정리한다."
+    "zh-Hans": "独立网络漫画托管社区 Comic Fury 的俄语分区，收录创作者在自建站点发布的俄语网络漫画。",
+    "zh-Hant": "獨立網路漫畫代管社群 Comic Fury 的俄語分區，收錄創作者在自建站點發表的俄語網路漫畫。",
+    "en": "The Russian section of Comic Fury, an independent webcomic hosting community, lists comics published in Russian on sites run by their creators.",
+    "ja": "独立系ウェブ漫画のホスティングコミュニティComic Furyのロシア語部門。作者が個別のサイトで公開するロシア語のウェブ漫画を収録する。",
+    "ko": "독립 웹 만화 호스팅 커뮤니티 코믹 퓨리의 러시아어 분류로, 창작자가 각자의 사이트에 공개한 러시아어 웹 만화를 수록한다."
   },
   "icon": "icon.png",
   "localizedNames": {
@@ -21,11 +21,11 @@
     "defaultLocale": "en",
     "messages": {
       "source.description": {
-        "zh-Hans": "在 Comic Fury 的俄语分区，同人连载与独立网漫的俄语版本一起收录。作者在自己的作品小站更新，自行编排篇章。",
-        "zh-Hant": "在 Comic Fury 的俄語分區，同人連載與獨立網漫的俄語版本一併收錄。作者在自己的作品小站更新，自行編排篇章。",
-        "en": "Russian-language fan serials share Comic Fury’s Russian catalogue with Russian editions of independent webcomics. Creators post updates and organize chapters on their own comic sites.",
-        "ja": "Comic Furyのロシア語カタログには、ファン漫画の連載とインディーウェブ漫画のロシア語版が並ぶ。作家が自分の作品サイトを更新し、話をまとめている。",
-        "ko": "Comic Fury의 러시아어 목록에는 팬 만화 연재작과 독립 웹만화의 러시아어판이 함께 실린다. 작가가 자기 사이트에서 직접 연재하고 회차도 정리한다."
+        "zh-Hans": "独立网络漫画托管社区 Comic Fury 的俄语分区，收录创作者在自建站点发布的俄语网络漫画。",
+        "zh-Hant": "獨立網路漫畫代管社群 Comic Fury 的俄語分區，收錄創作者在自建站點發表的俄語網路漫畫。",
+        "en": "The Russian section of Comic Fury, an independent webcomic hosting community, lists comics published in Russian on sites run by their creators.",
+        "ja": "独立系ウェブ漫画のホスティングコミュニティComic Furyのロシア語部門。作者が個別のサイトで公開するロシア語のウェブ漫画を収録する。",
+        "ko": "독립 웹 만화 호스팅 커뮤니티 코믹 퓨리의 러시아어 분류로, 창작자가 각자의 사이트에 공개한 러시아어 웹 만화를 수록한다."
       },
       "listing.popular": {
         "zh-Hans": "热门",
@@ -366,11 +366,11 @@
         "ko": "Comic Fury (러시아어)"
       },
       "description": {
-        "zh-Hans": "在 Comic Fury 的俄语分区，同人连载与独立网漫的俄语版本一起收录。作者在自己的作品小站更新，自行编排篇章。",
-        "zh-Hant": "在 Comic Fury 的俄語分區，同人連載與獨立網漫的俄語版本一併收錄。作者在自己的作品小站更新，自行編排篇章。",
-        "en": "Russian-language fan serials share Comic Fury’s Russian catalogue with Russian editions of independent webcomics. Creators post updates and organize chapters on their own comic sites.",
-        "ja": "Comic Furyのロシア語カタログには、ファン漫画の連載とインディーウェブ漫画のロシア語版が並ぶ。作家が自分の作品サイトを更新し、話をまとめている。",
-        "ko": "Comic Fury의 러시아어 목록에는 팬 만화 연재작과 독립 웹만화의 러시아어판이 함께 실린다. 작가가 자기 사이트에서 직접 연재하고 회차도 정리한다."
+        "zh-Hans": "独立网络漫画托管社区 Comic Fury 的俄语分区，收录创作者在自建站点发布的俄语网络漫画。",
+        "zh-Hant": "獨立網路漫畫代管社群 Comic Fury 的俄語分區，收錄創作者在自建站點發表的俄語網路漫畫。",
+        "en": "The Russian section of Comic Fury, an independent webcomic hosting community, lists comics published in Russian on sites run by their creators.",
+        "ja": "独立系ウェブ漫画のホスティングコミュニティComic Furyのロシア語部門。作者が個別のサイトで公開するロシア語のウェブ漫画を収録する。",
+        "ko": "독립 웹 만화 호스팅 커뮤니티 코믹 퓨리의 러시아어 분류로, 창작자가 각자의 사이트에 공개한 러시아어 웹 만화를 수록한다."
       }
     }
   }

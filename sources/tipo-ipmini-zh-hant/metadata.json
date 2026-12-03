@@ -1,22 +1,22 @@
 {
-  "version": "0.1.8",
+  "version": "0.1.9",
   "localizedDescriptions": {
-    "zh-Hans": "阿玮不把保密流程当回事，公司的商业秘密差点出岔子。台湾经济部智慧财产局的《IP手札mini!》把这类麻烦画成繁体中文四格，画完再解释商标、专利和商业秘密里的门道。",
-    "zh-Hant": "阿瑋沒把保密流程放在心上，公司的營業祕密差點出岔子。經濟部智慧財產局把這類日常麻煩畫成《IP手札mini!》的繁中四格，再用短文說明商標、專利和營業祕密。",
-    "en": "A-Wei shrugs off the confidentiality rules, and his company’s trade secrets are suddenly at risk. Taiwan’s Intellectual Property Office turns incidents like this into four-panel comics in Traditional Chinese, with short explanations of trademarks, patents, and trade secrets.",
-    "ja": "秘密保持の手順を軽く見た阿瑋は、会社の営業秘密を危うくしてしまう。台湾経済部智慧財産局の『IP手札mini!』は、こんな身近なトラブルを繁体字中国語の4コマで描き、商標や特許、営業秘密について短い解説を添える。",
-    "ko": "보안 절차를 대수롭지 않게 여긴 아웨이 때문에 회사의 영업비밀이 위태로워진다. 대만 경제부 지식재산국의 《IP手札mini!》는 이런 일을 번체 중국어 네 컷 만화로 그리고 상표, 특허, 영업비밀을 짧게 설명한다."
+    "zh-Hans": "台湾经济部智慧财产局的迷你漫画专栏，以繁体中文短篇介绍商标、专利及其他知识产权概念。",
+    "zh-Hant": "臺灣經濟部智慧財產局的迷你漫畫專欄，以繁體中文短篇介紹商標、專利及其他智慧財產權概念。",
+    "en": "Taiwan's Intellectual Property Office publishes short comics in Traditional Chinese about trademarks, patents and other intellectual property concepts.",
+    "ja": "台湾の経済部智慧財産局による繁体字中国語の短編漫画コーナー。商標や特許など、知的財産の基礎を扱う。",
+    "ko": "대만 경제부 지식재산국의 번체 중국어 단편 만화 코너로, 상표와 특허 등 지식재산의 기본 개념을 다룬다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hant",
     "texts": {
       "description": {
-        "zh-Hans": "阿玮不把保密流程当回事，公司的商业秘密差点出岔子。台湾经济部智慧财产局的《IP手札mini!》把这类麻烦画成繁体中文四格，画完再解释商标、专利和商业秘密里的门道。",
-        "zh-Hant": "阿瑋沒把保密流程放在心上，公司的營業祕密差點出岔子。經濟部智慧財產局把這類日常麻煩畫成《IP手札mini!》的繁中四格，再用短文說明商標、專利和營業祕密。",
-        "en": "A-Wei shrugs off the confidentiality rules, and his company’s trade secrets are suddenly at risk. Taiwan’s Intellectual Property Office turns incidents like this into four-panel comics in Traditional Chinese, with short explanations of trademarks, patents, and trade secrets.",
-        "ja": "秘密保持の手順を軽く見た阿瑋は、会社の営業秘密を危うくしてしまう。台湾経済部智慧財産局の『IP手札mini!』は、こんな身近なトラブルを繁体字中国語の4コマで描き、商標や特許、営業秘密について短い解説を添える。",
-        "ko": "보안 절차를 대수롭지 않게 여긴 아웨이 때문에 회사의 영업비밀이 위태로워진다. 대만 경제부 지식재산국의 《IP手札mini!》는 이런 일을 번체 중국어 네 컷 만화로 그리고 상표, 특허, 영업비밀을 짧게 설명한다."
+        "zh-Hans": "台湾经济部智慧财产局的迷你漫画专栏，以繁体中文短篇介绍商标、专利及其他知识产权概念。",
+        "zh-Hant": "臺灣經濟部智慧財產局的迷你漫畫專欄，以繁體中文短篇介紹商標、專利及其他智慧財產權概念。",
+        "en": "Taiwan's Intellectual Property Office publishes short comics in Traditional Chinese about trademarks, patents and other intellectual property concepts.",
+        "ja": "台湾の経済部智慧財産局による繁体字中国語の短編漫画コーナー。商標や特許など、知的財産の基礎を扱う。",
+        "ko": "대만 경제부 지식재산국의 번체 중국어 단편 만화 코너로, 상표와 특허 등 지식재산의 기본 개념을 다룬다."
       }
     }
   },
@@ -26,11 +26,11 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "阿玮不把保密流程当回事，公司的商业秘密差点出岔子。台湾经济部智慧财产局的《IP手札mini!》把这类麻烦画成繁体中文四格，画完再解释商标、专利和商业秘密里的门道。",
-        "zh-Hant": "阿瑋沒把保密流程放在心上，公司的營業祕密差點出岔子。經濟部智慧財產局把這類日常麻煩畫成《IP手札mini!》的繁中四格，再用短文說明商標、專利和營業祕密。",
-        "en": "A-Wei shrugs off the confidentiality rules, and his company’s trade secrets are suddenly at risk. Taiwan’s Intellectual Property Office turns incidents like this into four-panel comics in Traditional Chinese, with short explanations of trademarks, patents, and trade secrets.",
-        "ja": "秘密保持の手順を軽く見た阿瑋は、会社の営業秘密を危うくしてしまう。台湾経済部智慧財産局の『IP手札mini!』は、こんな身近なトラブルを繁体字中国語の4コマで描き、商標や特許、営業秘密について短い解説を添える。",
-        "ko": "보안 절차를 대수롭지 않게 여긴 아웨이 때문에 회사의 영업비밀이 위태로워진다. 대만 경제부 지식재산국의 《IP手札mini!》는 이런 일을 번체 중국어 네 컷 만화로 그리고 상표, 특허, 영업비밀을 짧게 설명한다."
+        "zh-Hans": "台湾经济部智慧财产局的迷你漫画专栏，以繁体中文短篇介绍商标、专利及其他知识产权概念。",
+        "zh-Hant": "臺灣經濟部智慧財產局的迷你漫畫專欄，以繁體中文短篇介紹商標、專利及其他智慧財產權概念。",
+        "en": "Taiwan's Intellectual Property Office publishes short comics in Traditional Chinese about trademarks, patents and other intellectual property concepts.",
+        "ja": "台湾の経済部智慧財産局による繁体字中国語の短編漫画コーナー。商標や特許など、知的財産の基礎を扱う。",
+        "ko": "대만 경제부 지식재산국의 번체 중국어 단편 만화 코너로, 상표와 특허 등 지식재산의 기본 개념을 다룬다."
       }
     }
   }

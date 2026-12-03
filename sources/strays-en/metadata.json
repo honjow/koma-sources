@@ -1,15 +1,15 @@
 {
   "localizedDescriptions": {
-    "zh-Hans": "能化身为狼的孤女米拉一心要跟着佣兵费拉尔走，可这位不说话的旅伴并不想收留她。萨曼莎·惠滕和斯泰西·佩弗科恩画他们一路遇上的怪物与往事，三卷正篇和尾声均已完结。",
-    "zh-Hant": "能變成狼的孤女米拉執意跟著傭兵費拉爾走，但這位不說話的旅伴可不想收留她。莎曼珊・惠滕與史黛西・佩弗科恩畫下兩人沿途遇見的怪物與揭開的往事，三卷正篇和尾聲均已完結。",
-    "en": "Meela, an orphan who can turn into a wolf, insists on tagging along with Feral, a mercenary who doesn’t speak and has little interest in company. Samantha Whitten and Stacey Pefferkorn draw their encounters with strange creatures and the past they uncover along the way. All three volumes and the epilogue are complete.",
-    "ja": "狼に変身できる孤児のミーラは、口のきけない傭兵フェラルについていく。本人は連れが欲しいわけでもない。サマンサ・ウィッテンとステイシー・ペファーコーンが、奇妙な生き物と二人の過去に出会う旅を描く。全3巻とエピローグまで完結。",
-    "ko": "늑대로 변할 수 있는 고아 밀라는 말을 하지 못하는 용병 페럴을 따라나선다. 정작 페럴은 동행을 반기지 않는다. 사만다 휘튼과 스테이시 페퍼콘이 두 사람이 길에서 만나는 기묘한 생물과 서서히 드러나는 과거를 그렸다. 본편 세 권과 에필로그까지 완결됐다."
+    "zh-Hans": "萨曼莎·惠滕与斯泰西·佩弗科恩创作的英文奇幻网络漫画，以能化身为狼的孤女和一名佣兵为主角。",
+    "zh-Hant": "莎曼珊·惠滕與史黛西·佩弗科恩創作的英語奇幻網路漫畫，以能化身為狼的孤女和一名傭兵為主角。",
+    "en": "Strays is an English-language fantasy webcomic by Samantha Whitten and Stacey Pefferkorn following a girl who can turn into a wolf and her companion, a mercenary.",
+    "ja": "『Strays』はサマンサ・ウィッテンとステイシー・ペファーコーンによる英語のファンタジーウェブ漫画で、狼に変身できる孤児の少女と傭兵を主人公とする。",
+    "ko": "《Strays》는 서맨사 휘튼과 스테이시 페퍼콘의 영어 판타지 웹코믹으로, 늑대로 변신하는 고아 소녀와 용병이 주인공이다."
   },
   "id": "com.strays.en.koma",
   "sourceId": "com.strays.en.koma",
   "name": "Strays",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "language": "en",
   "homepage": "https://www.straysonline.com/chapters/archives/",
   "author": "Koma source contributors",
@@ -46,11 +46,11 @@
         "ko": "Strays"
       },
       "description": {
-        "zh-Hans": "能化身为狼的孤女米拉一心要跟着佣兵费拉尔走，可这位不说话的旅伴并不想收留她。萨曼莎·惠滕和斯泰西·佩弗科恩画他们一路遇上的怪物与往事，三卷正篇和尾声均已完结。",
-        "zh-Hant": "能變成狼的孤女米拉執意跟著傭兵費拉爾走，但這位不說話的旅伴可不想收留她。莎曼珊・惠滕與史黛西・佩弗科恩畫下兩人沿途遇見的怪物與揭開的往事，三卷正篇和尾聲均已完結。",
-        "en": "Meela, an orphan who can turn into a wolf, insists on tagging along with Feral, a mercenary who doesn’t speak and has little interest in company. Samantha Whitten and Stacey Pefferkorn draw their encounters with strange creatures and the past they uncover along the way. All three volumes and the epilogue are complete.",
-        "ja": "狼に変身できる孤児のミーラは、口のきけない傭兵フェラルについていく。本人は連れが欲しいわけでもない。サマンサ・ウィッテンとステイシー・ペファーコーンが、奇妙な生き物と二人の過去に出会う旅を描く。全3巻とエピローグまで完結。",
-        "ko": "늑대로 변할 수 있는 고아 밀라는 말을 하지 못하는 용병 페럴을 따라나선다. 정작 페럴은 동행을 반기지 않는다. 사만다 휘튼과 스테이시 페퍼콘이 두 사람이 길에서 만나는 기묘한 생물과 서서히 드러나는 과거를 그렸다. 본편 세 권과 에필로그까지 완결됐다."
+        "zh-Hans": "萨曼莎·惠滕与斯泰西·佩弗科恩创作的英文奇幻网络漫画，以能化身为狼的孤女和一名佣兵为主角。",
+        "zh-Hant": "莎曼珊·惠滕與史黛西·佩弗科恩創作的英語奇幻網路漫畫，以能化身為狼的孤女和一名傭兵為主角。",
+        "en": "Strays is an English-language fantasy webcomic by Samantha Whitten and Stacey Pefferkorn following a girl who can turn into a wolf and her companion, a mercenary.",
+        "ja": "『Strays』はサマンサ・ウィッテンとステイシー・ペファーコーンによる英語のファンタジーウェブ漫画で、狼に変身できる孤児の少女と傭兵を主人公とする。",
+        "ko": "《Strays》는 서맨사 휘튼과 스테이시 페퍼콘의 영어 판타지 웹코믹으로, 늑대로 변신하는 고아 소녀와 용병이 주인공이다."
       }
     }
   },
@@ -248,11 +248,11 @@
         "ko": "최신순"
       },
       "source.description": {
-        "zh-Hans": "能化身为狼的孤女米拉一心要跟着佣兵费拉尔走，可这位不说话的旅伴并不想收留她。萨曼莎·惠滕和斯泰西·佩弗科恩画他们一路遇上的怪物与往事，三卷正篇和尾声均已完结。",
-        "zh-Hant": "能變成狼的孤女米拉執意跟著傭兵費拉爾走，但這位不說話的旅伴可不想收留她。莎曼珊・惠滕與史黛西・佩弗科恩畫下兩人沿途遇見的怪物與揭開的往事，三卷正篇和尾聲均已完結。",
-        "en": "Meela, an orphan who can turn into a wolf, insists on tagging along with Feral, a mercenary who doesn’t speak and has little interest in company. Samantha Whitten and Stacey Pefferkorn draw their encounters with strange creatures and the past they uncover along the way. All three volumes and the epilogue are complete.",
-        "ja": "狼に変身できる孤児のミーラは、口のきけない傭兵フェラルについていく。本人は連れが欲しいわけでもない。サマンサ・ウィッテンとステイシー・ペファーコーンが、奇妙な生き物と二人の過去に出会う旅を描く。全3巻とエピローグまで完結。",
-        "ko": "늑대로 변할 수 있는 고아 밀라는 말을 하지 못하는 용병 페럴을 따라나선다. 정작 페럴은 동행을 반기지 않는다. 사만다 휘튼과 스테이시 페퍼콘이 두 사람이 길에서 만나는 기묘한 생물과 서서히 드러나는 과거를 그렸다. 본편 세 권과 에필로그까지 완결됐다."
+        "zh-Hans": "萨曼莎·惠滕与斯泰西·佩弗科恩创作的英文奇幻网络漫画，以能化身为狼的孤女和一名佣兵为主角。",
+        "zh-Hant": "莎曼珊·惠滕與史黛西·佩弗科恩創作的英語奇幻網路漫畫，以能化身為狼的孤女和一名傭兵為主角。",
+        "en": "Strays is an English-language fantasy webcomic by Samantha Whitten and Stacey Pefferkorn following a girl who can turn into a wolf and her companion, a mercenary.",
+        "ja": "『Strays』はサマンサ・ウィッテンとステイシー・ペファーコーンによる英語のファンタジーウェブ漫画で、狼に変身できる孤児の少女と傭兵を主人公とする。",
+        "ko": "《Strays》는 서맨사 휘튼과 스테이시 페퍼콘의 영어 판타지 웹코믹으로, 늑대로 변신하는 고아 소녀와 용병이 주인공이다."
       },
       "status.ongoing": {
         "zh-Hans": "连载中",

@@ -5,11 +5,11 @@ use koma_source_sdk::{build_get_request, decode_json_body_into, host};
 const SOURCE_INFO: SourceInfo = SourceInfo {
     id: "com.perfectworld.dota2.zh.koma",
     name: "DOTA2官方漫画",
-    version: "0.1.7",
+    version: "0.1.6",
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "《DOTA2》中国官网刊出的官方漫画《我们是英雄了吗？秘密店铺之传说》，由神秘商店老板牵出一场汇集游戏角色与装备的冒险。",
+    description: "《DOTA2》中国官网刊载的官方漫画《我们是英雄了吗？秘密店铺之传说》中文版。",
     content_rating: "unknown",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

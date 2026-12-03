@@ -38,7 +38,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     version: env!("CARGO_PKG_VERSION"),
     api_version: "0.2",
     language: "es",
-    description: "Spanish translations run from long Japanese manga series to Korean post-apocalyptic webtoons and Chinese cultivation comics, with plenty of serialized adventure along the way.",
+    description: "LeerCapitulo provides a Spanish-language library translating Japanese manga, Korean webtoons, and Chinese webcomics across adventure and fantasy genres.",
     author: "Koma source contributors",
     content_rating: "sfw",
 };

@@ -1,24 +1,24 @@
 {
   "localizedDescriptions": {
-    "zh-Hans": "英文独立原创与同人漫画在 Comic Fury 各有自己的小站。既有短篇，也有逐页更新的长篇，有些画页旁还留着作者的话。",
-    "zh-Hant": "英文獨立原創與同人漫畫在 Comic Fury 各有自己的小站。既有短篇，也有逐頁更新的長篇，有些畫頁旁還留著作者的話。",
-    "en": "English-language indie originals and fan comics have their own homes on Comic Fury. Short comics sit alongside long serials that update a page at a time, sometimes with a note from the creator.",
-    "ja": "英語のオリジナル漫画やファン漫画を、作家がComic Furyの個別サイトで公開する。短編から1ページずつ更新される長編まであり、作者のコメントが添えられるページもある。",
-    "ko": "영어 독립 창작 만화와 팬 만화는 Comic Fury에서 저마다의 작품 사이트를 꾸린다. 단편부터 한 페이지씩 이어지는 장편까지 있으며, 만화 옆에 작가의 말이 붙기도 한다."
+    "zh-Hans": "独立网络漫画托管社区 Comic Fury 的英语分区，收录创作者在自建站点发布的英语网络漫画。",
+    "zh-Hant": "獨立網路漫畫代管社群 Comic Fury 的英語分區，收錄創作者在自建站點發表的英語網路漫畫。",
+    "en": "The English section of Comic Fury, an independent webcomic hosting community, lists comics published in English on sites run by their creators.",
+    "ja": "独立系ウェブ漫画のホスティングコミュニティComic Furyの英語部門。作者が個別のサイトで公開する英語のウェブ漫画を収録する。",
+    "ko": "독립 웹 만화 호스팅 커뮤니티 코믹 퓨리의 영어 분류로, 창작자가 각자의 사이트에 공개한 영어 웹 만화를 수록한다."
   },
   "presentation": {
     "version": 1,
     "texts": {
       "description": {
-        "zh-Hans": "英文独立原创与同人漫画在 Comic Fury 各有自己的小站。既有短篇，也有逐页更新的长篇，有些画页旁还留着作者的话。",
-        "zh-Hant": "英文獨立原創與同人漫畫在 Comic Fury 各有自己的小站。既有短篇，也有逐頁更新的長篇，有些畫頁旁還留著作者的話。",
-        "en": "English-language indie originals and fan comics have their own homes on Comic Fury. Short comics sit alongside long serials that update a page at a time, sometimes with a note from the creator.",
-        "ja": "英語のオリジナル漫画やファン漫画を、作家がComic Furyの個別サイトで公開する。短編から1ページずつ更新される長編まであり、作者のコメントが添えられるページもある。",
-        "ko": "영어 독립 창작 만화와 팬 만화는 Comic Fury에서 저마다의 작품 사이트를 꾸린다. 단편부터 한 페이지씩 이어지는 장편까지 있으며, 만화 옆에 작가의 말이 붙기도 한다."
+        "zh-Hans": "独立网络漫画托管社区 Comic Fury 的英语分区，收录创作者在自建站点发布的英语网络漫画。",
+        "zh-Hant": "獨立網路漫畫代管社群 Comic Fury 的英語分區，收錄創作者在自建站點發表的英語網路漫畫。",
+        "en": "The English section of Comic Fury, an independent webcomic hosting community, lists comics published in English on sites run by their creators.",
+        "ja": "独立系ウェブ漫画のホスティングコミュニティComic Furyの英語部門。作者が個別のサイトで公開する英語のウェブ漫画を収録する。",
+        "ko": "독립 웹 만화 호스팅 커뮤니티 코믹 퓨리의 영어 분류로, 창작자가 각자의 사이트에 공개한 영어 웹 만화를 수록한다."
       }
     }
   },
-  "version": "0.1.3",
+  "version": "0.1.4",
   "icon": "icon.png",
   "localizedNames": {
     "zh-Hans": "Comic Fury（英文）",
@@ -33,11 +33,11 @@
     "defaultLocale": "en",
     "messages": {
       "source.description": {
-        "zh-Hans": "英文独立原创与同人漫画在 Comic Fury 各有自己的小站。既有短篇，也有逐页更新的长篇，有些画页旁还留着作者的话。",
-        "zh-Hant": "英文獨立原創與同人漫畫在 Comic Fury 各有自己的小站。既有短篇，也有逐頁更新的長篇，有些畫頁旁還留著作者的話。",
-        "en": "English-language indie originals and fan comics have their own homes on Comic Fury. Short comics sit alongside long serials that update a page at a time, sometimes with a note from the creator.",
-        "ja": "英語のオリジナル漫画やファン漫画を、作家がComic Furyの個別サイトで公開する。短編から1ページずつ更新される長編まであり、作者のコメントが添えられるページもある。",
-        "ko": "영어 독립 창작 만화와 팬 만화는 Comic Fury에서 저마다의 작품 사이트를 꾸린다. 단편부터 한 페이지씩 이어지는 장편까지 있으며, 만화 옆에 작가의 말이 붙기도 한다."
+        "zh-Hans": "独立网络漫画托管社区 Comic Fury 的英语分区，收录创作者在自建站点发布的英语网络漫画。",
+        "zh-Hant": "獨立網路漫畫代管社群 Comic Fury 的英語分區，收錄創作者在自建站點發表的英語網路漫畫。",
+        "en": "The English section of Comic Fury, an independent webcomic hosting community, lists comics published in English on sites run by their creators.",
+        "ja": "独立系ウェブ漫画のホスティングコミュニティComic Furyの英語部門。作者が個別のサイトで公開する英語のウェブ漫画を収録する。",
+        "ko": "독립 웹 만화 호스팅 커뮤니티 코믹 퓨리의 영어 분류로, 창작자가 각자의 사이트에 공개한 영어 웹 만화를 수록한다."
       },
       "listing.popular": {
         "zh-Hans": "热门",

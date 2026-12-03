@@ -4,7 +4,7 @@
   "homepage": "https://kirapo.jp/meteor",
   "language": "ja",
   "author": "Koma source contributors",
-  "version": "0.1.3",
+  "version": "0.1.4",
   "nsfw": false,
   "contentRating": "suggestive",
   "minAppVersion": "1.5.5",
@@ -221,11 +221,11 @@
         "ko": "최신작"
       },
       "source.description": {
-        "zh-Hans": "被召来的蛇尾恶魔总想对召唤她的少女下手，《邪神与厨二病少女》把这场同居画成了闹剧。Flex Comix 也在这份漫画志刊登奇幻冒险连载。",
-        "zh-Hant": "被召來的蛇尾惡魔老想對召喚她的少女下手，《邪神與廚二病少女》把這場同居畫成了鬧劇。Flex Comix 也在這份漫畫誌刊登奇幻冒險連載。",
-        "en": "A snake-tailed demon keeps plotting against the girl who summoned her in Dropkick on My Devil!, a supernatural roommate comedy. Flex Comix’s magazine also runs fantasy adventures.",
-        "ja": "『邪神ちゃんドロップキック』は、召喚された蛇の尾を持つ悪魔が、呼び出した少女をしつこく狙う同居コメディ。フレックスコミックスの漫画誌で、ファンタジー冒険ものも連載している。",
-        "ko": "《사신 짱 드롭킥》은 자신을 소환한 소녀를 호시탐탐 노리는 뱀 꼬리 악마의 동거 소동을 그린다. 플렉스 코믹스의 이 만화지에는 판타지 모험 연재작도 실린다."
+        "zh-Hans": "日本 Flex Comix 旗下的网络漫画杂志，刊载奇幻、冒险与喜剧连载，包括《邪神与厨二病少女》。",
+        "zh-Hant": "日本 Flex Comix 旗下的網路漫畫雜誌，刊載奇幻、冒險與喜劇連載，包括《邪神與廚二病少女》。",
+        "en": "Comic Meteor is a Japanese web manga magazine published by Flex Comix. Its fantasy, adventure and comedy serials include Dropkick on My Devil!",
+        "ja": "COMICメテオはフレックスコミックスのウェブ漫画誌で、『邪神ちゃんドロップキック』など、ファンタジーや冒険、コメディーの連載を掲載する。",
+        "ko": "코믹 메테오는 일본 플렉스 코믹스의 웹 만화 잡지로, 《사신 짱 드롭킥》을 비롯해 판타지, 모험, 코미디 만화를 연재한다."
       },
       "source.name": {
         "zh-Hans": "COMICメテオ",
@@ -251,22 +251,22 @@
     "imageProcessorCrate": "koma_polaris_ptimg_processor"
   },
   "localizedDescriptions": {
-    "zh-Hans": "被召来的蛇尾恶魔总想对召唤她的少女下手，《邪神与厨二病少女》把这场同居画成了闹剧。Flex Comix 也在这份漫画志刊登奇幻冒险连载。",
-    "zh-Hant": "被召來的蛇尾惡魔老想對召喚她的少女下手，《邪神與廚二病少女》把這場同居畫成了鬧劇。Flex Comix 也在這份漫畫誌刊登奇幻冒險連載。",
-    "en": "A snake-tailed demon keeps plotting against the girl who summoned her in Dropkick on My Devil!, a supernatural roommate comedy. Flex Comix’s magazine also runs fantasy adventures.",
-    "ja": "『邪神ちゃんドロップキック』は、召喚された蛇の尾を持つ悪魔が、呼び出した少女をしつこく狙う同居コメディ。フレックスコミックスの漫画誌で、ファンタジー冒険ものも連載している。",
-    "ko": "《사신 짱 드롭킥》은 자신을 소환한 소녀를 호시탐탐 노리는 뱀 꼬리 악마의 동거 소동을 그린다. 플렉스 코믹스의 이 만화지에는 판타지 모험 연재작도 실린다."
+    "zh-Hans": "日本 Flex Comix 旗下的网络漫画杂志，刊载奇幻、冒险与喜剧连载，包括《邪神与厨二病少女》。",
+    "zh-Hant": "日本 Flex Comix 旗下的網路漫畫雜誌，刊載奇幻、冒險與喜劇連載，包括《邪神與廚二病少女》。",
+    "en": "Comic Meteor is a Japanese web manga magazine published by Flex Comix. Its fantasy, adventure and comedy serials include Dropkick on My Devil!",
+    "ja": "COMICメテオはフレックスコミックスのウェブ漫画誌で、『邪神ちゃんドロップキック』など、ファンタジーや冒険、コメディーの連載を掲載する。",
+    "ko": "코믹 메테오는 일본 플렉스 코믹스의 웹 만화 잡지로, 《사신 짱 드롭킥》을 비롯해 판타지, 모험, 코미디 만화를 연재한다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "en",
     "texts": {
       "description": {
-        "zh-Hans": "被召来的蛇尾恶魔总想对召唤她的少女下手，《邪神与厨二病少女》把这场同居画成了闹剧。Flex Comix 也在这份漫画志刊登奇幻冒险连载。",
-        "zh-Hant": "被召來的蛇尾惡魔老想對召喚她的少女下手，《邪神與廚二病少女》把這場同居畫成了鬧劇。Flex Comix 也在這份漫畫誌刊登奇幻冒險連載。",
-        "en": "A snake-tailed demon keeps plotting against the girl who summoned her in Dropkick on My Devil!, a supernatural roommate comedy. Flex Comix’s magazine also runs fantasy adventures.",
-        "ja": "『邪神ちゃんドロップキック』は、召喚された蛇の尾を持つ悪魔が、呼び出した少女をしつこく狙う同居コメディ。フレックスコミックスの漫画誌で、ファンタジー冒険ものも連載している。",
-        "ko": "《사신 짱 드롭킥》은 자신을 소환한 소녀를 호시탐탐 노리는 뱀 꼬리 악마의 동거 소동을 그린다. 플렉스 코믹스의 이 만화지에는 판타지 모험 연재작도 실린다."
+        "zh-Hans": "日本 Flex Comix 旗下的网络漫画杂志，刊载奇幻、冒险与喜剧连载，包括《邪神与厨二病少女》。",
+        "zh-Hant": "日本 Flex Comix 旗下的網路漫畫雜誌，刊載奇幻、冒險與喜劇連載，包括《邪神與廚二病少女》。",
+        "en": "Comic Meteor is a Japanese web manga magazine published by Flex Comix. Its fantasy, adventure and comedy serials include Dropkick on My Devil!",
+        "ja": "COMICメテオはフレックスコミックスのウェブ漫画誌で、『邪神ちゃんドロップキック』など、ファンタジーや冒険、コメディーの連載を掲載する。",
+        "ko": "코믹 메테오는 일본 플렉스 코믹스의 웹 만화 잡지로, 《사신 짱 드롭킥》을 비롯해 판타지, 모험, 코미디 만화를 연재한다."
       }
     }
   }

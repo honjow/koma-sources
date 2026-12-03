@@ -28,7 +28,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "少年鼓堂律来到数码世界，得想办法帮搭档脉冲兽打破无法进化的诅咒。薮野展也绘制的《DIGIMON DREAMERS》，收录官方中文版。",
+    description: "数码宝贝官网发布的《DIGIMON DREAMERS》中文版，由薮野展也绘制，以少年鼓堂律与脉冲兽为主角。",
     content_rating: "safe",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

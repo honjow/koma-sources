@@ -8,7 +8,7 @@ const CLIENT: &str = "Koma-Source-howtobeawerewolf-en/0.1.0";
 const HAS_SETTINGS: bool = true;
 const HAS_FILTERS: bool = true;
 const ORDER_KEY: &str = "chapterOrder_howtobeawerewolf";
-const DESCRIPTION: &str = "Bitten as a child, Malaya keeps her werewolf side hidden until she meets another werewolf in her family’s coffee shop. Shawn Lenore’s small-town fantasy follows her as she gradually learns to trust others.";
+const DESCRIPTION: &str = "How to Be a Werewolf is an English-language fantasy webcomic by Shawn Lenore about Malaya and her relationship with the local werewolf community.";
 const METADATA: &[u8] = include_bytes!("../metadata.json");
 const SOURCE_INFO: SourceInfo = SourceInfo {
     id: ID,

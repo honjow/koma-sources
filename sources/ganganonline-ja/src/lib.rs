@@ -39,7 +39,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     language: LANGUAGE,
     version: env!("CARGO_PKG_VERSION"),
     api_version: "0.2",
-    description: "スクウェア・エニックスのウェブ漫画誌。オリジナル連載のほか、GA文庫と組んだライトノベルのコミカライズも掲載する。配信元で公開中の話を読める。",
+    description: "ガンガンONLINEはスクウェア・エニックスのウェブ漫画誌。オリジナル連載や、ガンガンGAで展開するライトノベルの漫画化作品を掲載する。",
     author: "Koma source contributors",
     content_rating: "safe",
 };

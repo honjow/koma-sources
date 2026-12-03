@@ -1,0 +1,69 @@
+{
+  "id": "br.com.mentirinhas.koma",
+  "sourceId": "br.com.mentirinhas.koma",
+  "name": "Mentirinhas",
+  "version": "0.1.0",
+  "language": "pt-BR",
+  "homepage": "https://mentirinhas.com.br/",
+  "nsfw": false,
+  "contentRating": "safe",
+  "minAppVersion": "1.5.5",
+  "icon": "icon.png",
+  "description": "Brazilian comic site by Fábio Coala, featuring over 2,360 numbered everyday animal gag strips alongside ongoing story serials like IO and O Monstro in Brazilian Portuguese.",
+  "capabilities": {
+    "filters": true
+  },
+  "useSearchForFilters": false,
+  "chapterOrder": "newest_first",
+  "localization": {
+    "version": 1,
+    "defaultLocale": "en",
+    "messages": {
+      "source.description": {
+        "zh-Hans": "《Mentirinhas》汇集巴西漫画家 Fábio Coala 的日常动物四格短漫（已编号逾 2360 期），并有《IO》《O Monstro》等剧情向系列，均为巴西葡萄牙语原版。",
+        "zh-Hant": "《Mentirinhas》收錄巴西漫畫家 Fábio Coala 的日常動物四格短漫（已編號逾 2360 期），並有《IO》《O Monstro》等劇情向系列，均為巴西葡萄牙語原版。",
+        "en": "Brazilian comic site by Fábio Coala, featuring over 2,360 numbered everyday animal gag strips alongside ongoing story serials like IO and O Monstro in Brazilian Portuguese.",
+        "ja": "ブラジルの漫画家ファビオ・コアラによるサイト。2,360回を超える日常の動物4コマに加え、『IO』『O Monstro』などのストーリー連載をブラジル・ポルトガル語で公開。",
+        "ko": "브라질 만화가 파비우 코알라의 개인 사이트. 2,360편이 넘는 일상 동물 네 컷 만화와 《IO》《O Monstro》 같은 장편 시리즈를 브라질 포르투갈어로 볼 수 있다."
+      },
+      "listing.comics": {
+        "zh-Hans": "短漫与连载",
+        "zh-Hant": "短漫與連載",
+        "en": "Strips and serials",
+        "ja": "短編と連載",
+        "ko": "단편과 연재"
+      },
+      "filter.category": {
+        "zh-Hans": "栏目",
+        "zh-Hant": "欄目",
+        "en": "Category",
+        "ja": "カテゴリー",
+        "ko": "카테고리"
+      },
+      "filter.strips": {
+        "zh-Hans": "Mentirinhas 短漫",
+        "zh-Hant": "Mentirinhas 短漫",
+        "en": "Mentirinhas strips",
+        "ja": "Mentirinhas の短編",
+        "ko": "Mentirinhas 단편"
+      }
+    }
+  },
+  "assetProvenance": {
+    "icon": {
+      "sourceUrl": "https://mentirinhas.com.br/wp-content/uploads/2010/01/personagem1.png",
+      "originalFile": "assets/personagem1.png",
+      "originalDimensions": [
+        141,
+        124
+      ],
+      "originalSha256": "25c4bce32e5a0bcf0a653f11cfa001a39c18c22495bd03c44704397833749e58",
+      "processing": "保留 141 × 124 原比例、原色与透明轮廓，不缩放，居中透明补边至 156 × 156。",
+      "outputDimensions": [
+        156,
+        156
+      ],
+      "outputSha256": "44dccd87ca52e729c01737defb4c5fc401d13513b7f4fd70deeda25867d9e026"
+    }
+  }
+}

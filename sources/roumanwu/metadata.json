@@ -73,32 +73,32 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "都市关系剧、现代奇幻和宫廷情节都能在这些韩漫中文译本里看到，长篇按话刊载。一些作品已有较长的连载可补读。书目以成人向为主。",
-        "zh-Hant": "都會關係劇、現代奇幻與宮廷故事，都能在這些韓漫中文譯本裡看到，長篇逐話刊載。有些作品已累積不少回，可以從頭補讀。書目以成人向為主。",
-        "en": "Chinese translations of Korean webtoons cover urban relationship drama, contemporary fantasy, and palace intrigue. Long series run episode by episode, with extensive backlogs on some titles. The catalogue is primarily for adults.",
-        "ja": "都会の人間関係、現代ファンタジー、宮廷劇。韓国ウェブトゥーンの中国語訳を話ごとに読める。すでに何十話もたまっている長編もあり、成人向けが中心。",
-        "ko": "도시의 인간관계와 현대 판타지, 궁중 이야기를 다룬 한국 웹툰이 중국어 번역본으로 회차별 연재된다. 이미 여러 회차가 쌓인 장편도 있다. 주로 성인용 작품이다."
+        "zh-Hans": "肉漫屋以韩国成人网络漫画中文译本为核心，题材涵盖都市情感、奇幻与宫廷故事。",
+        "zh-Hant": "肉漫屋以韓國成人網路漫畫中文譯本為核心，題材涵蓋都市情感、奇幻與宮廷故事。",
+        "en": "Roumanwu centers on Chinese translations of Korean adult webtoons across modern urban romance, fantasy, and court drama.",
+        "ja": "肉漫屋は韓国の成人向けウェブトゥーンの中国語訳を主体とし、現代都市恋愛、ファンタジー、宮廷ドラマなどを扱う。",
+        "ko": "로우만우(Roumanwu)는 현대 도시 로맨스·판타지·궁정극 중심의 한국 성인 웹툰 중국어 번역본을 제공한다."
       }
     }
   },
-  "version": "0.1.4",
+  "version": "0.1.5",
   "localizedDescriptions": {
-    "zh-Hans": "都市关系剧、现代奇幻和宫廷情节都能在这些韩漫中文译本里看到，长篇按话刊载。一些作品已有较长的连载可补读。书目以成人向为主。",
-    "zh-Hant": "都會關係劇、現代奇幻與宮廷故事，都能在這些韓漫中文譯本裡看到，長篇逐話刊載。有些作品已累積不少回，可以從頭補讀。書目以成人向為主。",
-    "en": "Chinese translations of Korean webtoons cover urban relationship drama, contemporary fantasy, and palace intrigue. Long series run episode by episode, with extensive backlogs on some titles. The catalogue is primarily for adults.",
-    "ja": "都会の人間関係、現代ファンタジー、宮廷劇。韓国ウェブトゥーンの中国語訳を話ごとに読める。すでに何十話もたまっている長編もあり、成人向けが中心。",
-    "ko": "도시의 인간관계와 현대 판타지, 궁중 이야기를 다룬 한국 웹툰이 중국어 번역본으로 회차별 연재된다. 이미 여러 회차가 쌓인 장편도 있다. 주로 성인용 작품이다."
+    "zh-Hans": "肉漫屋以韩国成人网络漫画中文译本为核心，题材涵盖都市情感、奇幻与宫廷故事。",
+    "zh-Hant": "肉漫屋以韓國成人網路漫畫中文譯本為核心，題材涵蓋都市情感、奇幻與宮廷故事。",
+    "en": "Roumanwu centers on Chinese translations of Korean adult webtoons across modern urban romance, fantasy, and court drama.",
+    "ja": "肉漫屋は韓国の成人向けウェブトゥーンの中国語訳を主体とし、現代都市恋愛、ファンタジー、宮廷ドラマなどを扱う。",
+    "ko": "로우만우(Roumanwu)는 현대 도시 로맨스·판타지·궁정극 중심의 한국 성인 웹툰 중국어 번역본을 제공한다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hant",
     "texts": {
       "description": {
-        "zh-Hans": "都市关系剧、现代奇幻和宫廷情节都能在这些韩漫中文译本里看到，长篇按话刊载。一些作品已有较长的连载可补读。书目以成人向为主。",
-        "zh-Hant": "都會關係劇、現代奇幻與宮廷故事，都能在這些韓漫中文譯本裡看到，長篇逐話刊載。有些作品已累積不少回，可以從頭補讀。書目以成人向為主。",
-        "en": "Chinese translations of Korean webtoons cover urban relationship drama, contemporary fantasy, and palace intrigue. Long series run episode by episode, with extensive backlogs on some titles. The catalogue is primarily for adults.",
-        "ja": "都会の人間関係、現代ファンタジー、宮廷劇。韓国ウェブトゥーンの中国語訳を話ごとに読める。すでに何十話もたまっている長編もあり、成人向けが中心。",
-        "ko": "도시의 인간관계와 현대 판타지, 궁중 이야기를 다룬 한국 웹툰이 중국어 번역본으로 회차별 연재된다. 이미 여러 회차가 쌓인 장편도 있다. 주로 성인용 작품이다."
+        "zh-Hans": "肉漫屋以韩国成人网络漫画中文译本为核心，题材涵盖都市情感、奇幻与宫廷故事。",
+        "zh-Hant": "肉漫屋以韓國成人網路漫畫中文譯本為核心，題材涵蓋都市情感、奇幻與宮廷故事。",
+        "en": "Roumanwu centers on Chinese translations of Korean adult webtoons across modern urban romance, fantasy, and court drama.",
+        "ja": "肉漫屋は韓国の成人向けウェブトゥーンの中国語訳を主体とし、現代都市恋愛、ファンタジー、宮廷ドラマなどを扱う。",
+        "ko": "로우만우(Roumanwu)는 현대 도시 로맨스·판타지·궁정극 중심의 한국 성인 웹툰 중국어 번역본을 제공한다."
       }
     }
   }

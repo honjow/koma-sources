@@ -22,7 +22,7 @@ const SITE: &str = "https://www.junmeitu.com/";
 const MAX_GALLERY_PARTS: usize = 1000;
 const LANGUAGE: &str = "zh-Hans";
 const METADATA: &[u8] = include_bytes!("../metadata.json");
-const SOURCE_INFO:koma_source_sdk::source::SourceInfo=info("com.junmeitu.koma","俊美图","街头穿搭抓拍和古风人像放在一起看，既有自然光下的街景，也有讲究妆造的棚拍。还能翻到日韩杂志写真和 Cosplay 图集，部分内容为成人向。");
+const SOURCE_INFO:koma_source_sdk::source::SourceInfo=info("com.junmeitu.koma","俊美图","俊美图的中文摄影图库收录街拍、古风人像、日韩杂志写真与角色扮演套图，部分内容为成人向。");
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {
     filters: false,
     image_request: true,

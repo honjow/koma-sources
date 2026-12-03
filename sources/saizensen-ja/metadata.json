@@ -2,7 +2,7 @@
   "id": "com.saizensen.ja.koma",
   "sourceId": "com.saizensen.ja.koma",
   "name": "最前線コミックス",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "language": "ja",
   "homepage": "https://sai-zen-sen.jp",
   "nsfw": false,
@@ -27,11 +27,11 @@
         "ko": "최전선 코믹스"
       },
       "description": {
-        "zh-Hans": "两仪式走进都市怪异，月亮与海则串起另一段幻想。天空すふぃあ与佐佐木少年分别把奈须蘑菇的《空之境界》《月之珊瑚》画成漫画。可读星海社「最前线」仍在刊载的日语章节。",
-        "zh-Hant": "兩儀式走進都市怪異，月亮與海則串起另一段幻想。天空すふぃあ與佐佐木少年分別把奈須蘑菇的《空之境界》《月之珊瑚》畫成漫畫。這裡可讀星海社「最前線」目前刊載的日語回次。",
-        "en": "Shiki Ryōgi encounters strange phenomena in the city in The Garden of Sinners. The moon and the sea connect another tale in Tsuki no Sango. Sphere Tenku and Shonen Sasaki adapt Kinoko Nasu’s stories for Seikaisha. Read the Japanese chapters currently published on Sai-Zen-Sen.",
-        "ja": "両儀式が都市の怪異に向き合う『空の境界』と、月と海をめぐる『月の珊瑚』。奈須きのこの物語を、天空すふぃあと佐々木少年がそれぞれ漫画にした。星海社「最前線」で現在掲載中の話を読める。",
-        "ko": "료기 시키가 도시의 괴이와 마주하는 《공의 경계》와 달과 바다를 잇는 《달의 산호》. 나스 키노코의 이야기를 텐쿠 스피어와 사사키 쇼넨이 각각 만화로 옮겼다. 세이카이샤 ‘최전선’에서 현재 공개 중인 일본어 회차를 읽을 수 있다."
+        "zh-Hans": "星海社旗下日语出版网站最前线的漫画栏目，刊载原创连载及《空之境界》《月之珊瑚》等小说改编漫画。",
+        "zh-Hant": "星海社旗下日語出版網站最前線的漫畫專欄，刊載原創連載及《空之境界》《月之珊瑚》等小說改編漫畫。",
+        "en": "The manga section of Seikaisha’s Japanese publishing site Sai-Zen-Sen runs original serials and adaptations such as The Garden of Sinners and Tsuki no Sango.",
+        "ja": "星海社のウェブサイト「最前線」の漫画部門。オリジナル連載や『空の境界』『月の珊瑚』などの小説の漫画版を掲載する。",
+        "ko": "세이카이샤의 일본어 출판 사이트 사이젠센의 만화 코너다. 오리지널 연재와 《공의 경계》, 《달의 산호》 등 소설을 만화로 각색한 작품을 싣는다."
       }
     }
   },
@@ -250,11 +250,11 @@
         "ko": "최전선 코믹스"
       },
       "source.description": {
-        "zh-Hans": "两仪式走进都市怪异，月亮与海则串起另一段幻想。天空すふぃあ与佐佐木少年分别把奈须蘑菇的《空之境界》《月之珊瑚》画成漫画。可读星海社「最前线」仍在刊载的日语章节。",
-        "zh-Hant": "兩儀式走進都市怪異，月亮與海則串起另一段幻想。天空すふぃあ與佐佐木少年分別把奈須蘑菇的《空之境界》《月之珊瑚》畫成漫畫。這裡可讀星海社「最前線」目前刊載的日語回次。",
-        "en": "Shiki Ryōgi encounters strange phenomena in the city in The Garden of Sinners. The moon and the sea connect another tale in Tsuki no Sango. Sphere Tenku and Shonen Sasaki adapt Kinoko Nasu’s stories for Seikaisha. Read the Japanese chapters currently published on Sai-Zen-Sen.",
-        "ja": "両儀式が都市の怪異に向き合う『空の境界』と、月と海をめぐる『月の珊瑚』。奈須きのこの物語を、天空すふぃあと佐々木少年がそれぞれ漫画にした。星海社「最前線」で現在掲載中の話を読める。",
-        "ko": "료기 시키가 도시의 괴이와 마주하는 《공의 경계》와 달과 바다를 잇는 《달의 산호》. 나스 키노코의 이야기를 텐쿠 스피어와 사사키 쇼넨이 각각 만화로 옮겼다. 세이카이샤 ‘최전선’에서 현재 공개 중인 일본어 회차를 읽을 수 있다."
+        "zh-Hans": "星海社旗下日语出版网站最前线的漫画栏目，刊载原创连载及《空之境界》《月之珊瑚》等小说改编漫画。",
+        "zh-Hant": "星海社旗下日語出版網站最前線的漫畫專欄，刊載原創連載及《空之境界》《月之珊瑚》等小說改編漫畫。",
+        "en": "The manga section of Seikaisha’s Japanese publishing site Sai-Zen-Sen runs original serials and adaptations such as The Garden of Sinners and Tsuki no Sango.",
+        "ja": "星海社のウェブサイト「最前線」の漫画部門。オリジナル連載や『空の境界』『月の珊瑚』などの小説の漫画版を掲載する。",
+        "ko": "세이카이샤의 일본어 출판 사이트 사이젠센의 만화 코너다. 오리지널 연재와 《공의 경계》, 《달의 산호》 등 소설을 만화로 각색한 작품을 싣는다."
       },
       "sort.site": {
         "zh-Hans": "官网顺序",
@@ -294,10 +294,10 @@
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "两仪式走进都市怪异，月亮与海则串起另一段幻想。天空すふぃあ与佐佐木少年分别把奈须蘑菇的《空之境界》《月之珊瑚》画成漫画。可读星海社「最前线」仍在刊载的日语章节。",
-    "zh-Hant": "兩儀式走進都市怪異，月亮與海則串起另一段幻想。天空すふぃあ與佐佐木少年分別把奈須蘑菇的《空之境界》《月之珊瑚》畫成漫畫。這裡可讀星海社「最前線」目前刊載的日語回次。",
-    "en": "Shiki Ryōgi encounters strange phenomena in the city in The Garden of Sinners. The moon and the sea connect another tale in Tsuki no Sango. Sphere Tenku and Shonen Sasaki adapt Kinoko Nasu’s stories for Seikaisha. Read the Japanese chapters currently published on Sai-Zen-Sen.",
-    "ja": "両儀式が都市の怪異に向き合う『空の境界』と、月と海をめぐる『月の珊瑚』。奈須きのこの物語を、天空すふぃあと佐々木少年がそれぞれ漫画にした。星海社「最前線」で現在掲載中の話を読める。",
-    "ko": "료기 시키가 도시의 괴이와 마주하는 《공의 경계》와 달과 바다를 잇는 《달의 산호》. 나스 키노코의 이야기를 텐쿠 스피어와 사사키 쇼넨이 각각 만화로 옮겼다. 세이카이샤 ‘최전선’에서 현재 공개 중인 일본어 회차를 읽을 수 있다."
+    "zh-Hans": "星海社旗下日语出版网站最前线的漫画栏目，刊载原创连载及《空之境界》《月之珊瑚》等小说改编漫画。",
+    "zh-Hant": "星海社旗下日語出版網站最前線的漫畫專欄，刊載原創連載及《空之境界》《月之珊瑚》等小說改編漫畫。",
+    "en": "The manga section of Seikaisha’s Japanese publishing site Sai-Zen-Sen runs original serials and adaptations such as The Garden of Sinners and Tsuki no Sango.",
+    "ja": "星海社のウェブサイト「最前線」の漫画部門。オリジナル連載や『空の境界』『月の珊瑚』などの小説の漫画版を掲載する。",
+    "ko": "세이카이샤의 일본어 출판 사이트 사이젠센의 만화 코너다. 오리지널 연재와 《공의 경계》, 《달의 산호》 등 소설을 만화로 각색한 작품을 싣는다."
   }
 }

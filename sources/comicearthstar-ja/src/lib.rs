@@ -62,7 +62,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     language: "ja",
     version: env!("CARGO_PKG_VERSION"),
     api_version: "0.2",
-    description: "『ヤマノススメ』の山歩きから『戦国小町苦労譚』の戦国時代の農業まで。アース・スターの漫画誌で、オリジナル作品と自社のライトノベルを原作とする漫画が連載されている。",
+    description: "コミック アース・スターはアース・スター エンターテイメントのウェブ漫画誌。異世界やアウトドアを題材とするオリジナル漫画や、自社レーベルのライトノベルの漫画化作品などを連載する。",
     author: "Koma source contributors",
     content_rating: "safe",
 };

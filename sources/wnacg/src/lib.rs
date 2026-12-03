@@ -53,7 +53,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "成人向同人誌與漫畫漢化本是大宗，另有插畫集和真人角色扮演寫真。單冊以圖集刊出，同一系列也可能合成多冊。這裡只讀公開內容，僅供成年人。",
+    description: "紳士漫畫（WNACG）收錄中文漢化成人同人誌、成人漫畫及多冊合集，另有插畫集與真人角色扮演攝影。",
     content_rating: "nsfw",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

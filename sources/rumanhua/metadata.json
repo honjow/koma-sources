@@ -17,32 +17,32 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "国产玄幻和都市故事多以中文长篇逐话连载。想在两部长篇之间歇一歇，书目里也有几话就能读完的短漫画。",
-        "zh-Hant": "中國玄幻與都市故事多是逐話刊載的中文長篇。想在兩部長篇之間歇一歇，書目裡也有幾話就能看完的短漫畫。",
-        "en": "Long Chinese serials follow fantasy adventures and modern urban stories chapter by chapter. Shorter comics offer something to finish in a few sittings between the longer reads.",
-        "ja": "中国の玄幻ものや都会を舞台にした物語には、話ごとに続く中国語の長編が多い。長編の合間に読める、数話で終わる短い漫画もある。",
-        "ko": "중국식 판타지와 도시를 배경으로 한 이야기는 중국어 장편으로 한 회씩 이어지는 경우가 많다. 장편을 쉬어 가며 몇 회 만에 끝낼 수 있는 짧은 만화도 있다."
+        "zh-Hans": "如漫画收录中国国产玄幻与都市题材长篇网络连载，并刊载多部短篇漫画。",
+        "zh-Hant": "如漫畫收錄中國國產玄幻與都市題材長篇網路連載，並刊載多部短篇漫畫。",
+        "en": "RuManhua provides a Chinese library of domestic fantasy and urban long-running webcomics alongside shorter multi-chapter works.",
+        "ja": "如漫画は中国オリジナルの玄幻・都市系長期ウェブ連載に加え、短い話数で完結する短編作品も掲載している。",
+        "ko": "루만화(RuManhua)는 중국 오리지널 현환·도시 장르 장편 웹코믹과 함께 단편 만화를 함께 수록한다."
       }
     }
   },
-  "version": "0.1.5",
+  "version": "0.1.6",
   "localizedDescriptions": {
-    "zh-Hans": "国产玄幻和都市故事多以中文长篇逐话连载。想在两部长篇之间歇一歇，书目里也有几话就能读完的短漫画。",
-    "zh-Hant": "中國玄幻與都市故事多是逐話刊載的中文長篇。想在兩部長篇之間歇一歇，書目裡也有幾話就能看完的短漫畫。",
-    "en": "Long Chinese serials follow fantasy adventures and modern urban stories chapter by chapter. Shorter comics offer something to finish in a few sittings between the longer reads.",
-    "ja": "中国の玄幻ものや都会を舞台にした物語には、話ごとに続く中国語の長編が多い。長編の合間に読める、数話で終わる短い漫画もある。",
-    "ko": "중국식 판타지와 도시를 배경으로 한 이야기는 중국어 장편으로 한 회씩 이어지는 경우가 많다. 장편을 쉬어 가며 몇 회 만에 끝낼 수 있는 짧은 만화도 있다."
+    "zh-Hans": "如漫画收录中国国产玄幻与都市题材长篇网络连载，并刊载多部短篇漫画。",
+    "zh-Hant": "如漫畫收錄中國國產玄幻與都市題材長篇網路連載，並刊載多部短篇漫畫。",
+    "en": "RuManhua provides a Chinese library of domestic fantasy and urban long-running webcomics alongside shorter multi-chapter works.",
+    "ja": "如漫画は中国オリジナルの玄幻・都市系長期ウェブ連載に加え、短い話数で完結する短編作品も掲載している。",
+    "ko": "루만화(RuManhua)는 중국 오리지널 현환·도시 장르 장편 웹코믹과 함께 단편 만화를 함께 수록한다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hant",
     "texts": {
       "description": {
-        "zh-Hans": "国产玄幻和都市故事多以中文长篇逐话连载。想在两部长篇之间歇一歇，书目里也有几话就能读完的短漫画。",
-        "zh-Hant": "中國玄幻與都市故事多是逐話刊載的中文長篇。想在兩部長篇之間歇一歇，書目裡也有幾話就能看完的短漫畫。",
-        "en": "Long Chinese serials follow fantasy adventures and modern urban stories chapter by chapter. Shorter comics offer something to finish in a few sittings between the longer reads.",
-        "ja": "中国の玄幻ものや都会を舞台にした物語には、話ごとに続く中国語の長編が多い。長編の合間に読める、数話で終わる短い漫画もある。",
-        "ko": "중국식 판타지와 도시를 배경으로 한 이야기는 중국어 장편으로 한 회씩 이어지는 경우가 많다. 장편을 쉬어 가며 몇 회 만에 끝낼 수 있는 짧은 만화도 있다."
+        "zh-Hans": "如漫画收录中国国产玄幻与都市题材长篇网络连载，并刊载多部短篇漫画。",
+        "zh-Hant": "如漫畫收錄中國國產玄幻與都市題材長篇網路連載，並刊載多部短篇漫畫。",
+        "en": "RuManhua provides a Chinese library of domestic fantasy and urban long-running webcomics alongside shorter multi-chapter works.",
+        "ja": "如漫画は中国オリジナルの玄幻・都市系長期ウェブ連載に加え、短い話数で完結する短編作品も掲載している。",
+        "ko": "루만화(RuManhua)는 중국 오리지널 현환·도시 장르 장편 웹코믹과 함께 단편 만화를 함께 수록한다."
       }
     }
   }

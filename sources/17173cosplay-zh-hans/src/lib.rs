@@ -9,7 +9,7 @@ const CLIENT: &str = concat!(
     env!("CARGO_PKG_VERSION")
 );
 const HAS_FILTERS: bool = true;
-const DESCRIPTION: &str = "游戏门户 17173 旗下的角色扮演专栏，汇集游戏与动漫角色的 Cosplay 摄影图集及玩家投稿。";
+const DESCRIPTION: &str = "中国游戏资讯门户17173的角色扮演栏目，刊载游戏和动画角色的扮装摄影图集。";
 const RATING: &str = "suggestive";
 const METADATA: &[u8] = include_bytes!("../metadata.json");
 const SOURCE_INFO: SourceInfo = SourceInfo {

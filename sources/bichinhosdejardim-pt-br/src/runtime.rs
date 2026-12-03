@@ -8,7 +8,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     version: env!("CARGO_PKG_VERSION"),
     api_version: "0.2",
     author: "Koma source contributors",
-    description: "The little creatures in a garden are the stars of Brazilian cartoonist Clara Gomes’s strips. They appeared in Tribuna de Petrópolis and Diário do Vale before a run in O Globo beginning in 2010.",
+    description: "Bichinhos de Jardim is a Portuguese-language comic strip by Brazilian cartoonist Clara Gomes. Its characters are small creatures found in a garden. The strip appeared in Tribuna de Petrópolis and Diário do Vale and began running in O Globo in 2010.",
     content_rating: "safe",
 };
 const METADATA: &[u8] = include_bytes!("../metadata.json");

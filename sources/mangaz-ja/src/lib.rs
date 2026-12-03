@@ -4,7 +4,7 @@ const ID: &str = "com.mangaz.ja.koma";
 const NAME: &str = "マンガ図書館Z";
 const LANG: &str = "ja";
 const BASE: &str = "https://www.mangaz.com";
-const DESCRIPTION: &str = "Out-of-print manga and stories that never made it into collected volumes return with the rights holders’ permission. Manga artist Ken Akamatsu launched J-Comi with his own Love Hina. You can read full volumes open to guests.";
+const DESCRIPTION: &str = "Manga Library Z is a Japanese digital manga service run by J Comic Terrace. It grew out of Ken Akamatsu’s J-Comi and republishes licensed manga, including out-of-print titles.";
 
 include!("runtime.rs");
 include!("protocol.rs");

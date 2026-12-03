@@ -2,25 +2,25 @@
   "id": "com.bloglaurel.fr.koma",
   "sourceId": "com.bloglaurel.fr.koma",
   "name": "Le blog de Laurel",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "language": "fr",
   "homepage": "https://bloglaurel.com/",
   "nsfw": false,
   "contentRating": "suggestive",
   "minAppVersion": "1.5.5",
   "icon": "icon.png",
-  "description": "French cartoonist Laurel’s personal comic site featuring two autobiographical series set in the US: Comme convenu chronicles the ups and downs of founding a game studio, and Californid follows a French family’s move to California.",
+  "description": "Le blog de Laurel is the personal blog of French cartoonist Laurel, who began publishing it in 2003. Her comics include Comme convenu, about the founding of a video game studio, and Californid, about a French family living in California.",
   "useSearchForFilters": false,
   "localization": {
     "version": 1,
     "defaultLocale": "en",
     "messages": {
       "source.description": {
-        "zh-Hans": "法国漫画家 Laurel 的个人连载站，收录两部旅美纪实长篇：《Comme convenu》讲述创办游戏工作室的创业波折，《Californid》记录全家移居加州后的生活点滴。",
-        "zh-Hant": "法國漫畫家 Laurel 的個人連載站，收錄兩部旅美紀實長篇：《Comme convenu》講述創辦遊戲工作室的創業波折，《Californid》記錄全家移居加州後的生活點滴。",
-        "en": "French cartoonist Laurel’s personal comic site featuring two autobiographical series set in the US: Comme convenu chronicles the ups and downs of founding a game studio, and Californid follows a French family’s move to California.",
-        "ja": "フランスの漫画家Laurelの個人連載サイト。アメリカでの体験を描く長編2作を収録し、『Comme convenu』はゲームスタジオ起業の顛末、『Californid』は一家でカリフォルニアへ移り住んだ日々を綴る。",
-        "ko": "프랑스 만화가 로렐의 개인 연재 사이트. 미국 생활을 바탕으로 한 장편 두 편을 수록했으며, 《Comme convenu》는 게임 스튜디오 창업기의 우여곡절을, 《Californid》는 캘리포니아로 이주한 가족의 일상을 담았다."
+        "zh-Hans": "Le blog de Laurel 是法国漫画家 Laurel 自 2003 年起撰写的个人博客。她的漫画《Comme convenu》描写一家电子游戏工作室的创办过程，《Californid》描写一个法国家庭在加利福尼亚州的生活。",
+        "zh-Hant": "Le blog de Laurel 是法國漫畫家 Laurel 自 2003 年起撰寫的個人部落格。她的漫畫《Comme convenu》描寫一間電子遊戲工作室的創辦過程，《Californid》描寫一個法國家庭在加利福尼亞州的生活。",
+        "en": "Le blog de Laurel is the personal blog of French cartoonist Laurel, who began publishing it in 2003. Her comics include Comme convenu, about the founding of a video game studio, and Californid, about a French family living in California.",
+        "ja": "Le blog de Laurelは、フランスの漫画家ローレルが2003年に開設した個人ブログ。著作には、ゲーム制作会社の設立を描く『Comme convenu』と、カリフォルニアに暮らすフランス人一家を描く『Californid』がある。",
+        "ko": "Le blog de Laurel은 프랑스 만화가 로렐이 2003년에 시작한 개인 블로그다. 로렐의 만화 《Comme convenu》는 비디오 게임 제작사의 창업을, 《Californid》는 캘리포니아에 사는 프랑스인 가족의 생활을 다룬다."
       },
       "listing.popular": {
         "zh-Hans": "作品",

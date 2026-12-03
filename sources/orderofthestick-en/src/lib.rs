@@ -5,7 +5,7 @@ const NAME: &str = "The Order of the Stick";
 const BASE: &str = "https://www.giantitp.com";
 const AUTHOR: &str = "Rich Burlew";
 const RATING: &str = "safe";
-const DESCRIPTION: &str = "Roy leads a party of stick-figure adventurers into the dungeon against the lich Xykon, and even a change of rules can throw the party off. Rich Burlew builds an English-language fantasy epic out of the jokes and conventions of Dungeons & Dragons.";
+const DESCRIPTION: &str = "The Order of the Stick is an English-language fantasy webcomic by Rich Burlew. It follows a party of adventurers drawn as stick figures and draws much of its humor from the rules and conventions of Dungeons & Dragons.";
 
 extern crate alloc;
 

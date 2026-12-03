@@ -2,14 +2,14 @@
   "id": "com.nichtlustig.de.koma",
   "sourceId": "com.nichtlustig.de.koma",
   "name": "NICHTLUSTIG",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "language": "de",
   "homepage": "https://joscha.com/nichtlustig/",
   "nsfw": false,
   "contentRating": "suggestive",
   "minAppVersion": "1.5.5",
   "icon": "icon.png",
-  "description": "Joscha Sauer gives yetis, lemmings, and even Death and his poodle everyday problems of their own. The punch lines are dry and the situations absurd. This selection contains the public German-language cartoons.",
+  "description": "NICHTLUSTIG is a German-language cartoon series by Joscha Sauer, first published online in 2000. Its standalone cartoons often use absurd situations and dark humor, and have been collected in print.",
   "localization": {
     "version": 1,
     "defaultLocale": "en",
@@ -162,11 +162,11 @@
         "ko": "전체 만화"
       },
       "source.description": {
-        "zh-Hans": "雪人、旅鼠，还有带着贵宾犬的死神，在约沙·绍尔笔下和普通人一样有日常烦恼。荒诞场面配上几句冷幽默对白，每篇都能单独读。这里收录公开的德语正篇。",
-        "zh-Hant": "雪人、旅鼠，還有帶著貴賓犬的死神，在約沙・紹爾筆下也有日常煩惱。荒誕場面配上幾句冷面對白，每篇都能單獨讀。這裡收錄公開的德語正篇。",
-        "en": "Joscha Sauer gives yetis, lemmings, and even Death and his poodle everyday problems of their own. The punch lines are dry and the situations absurd. This selection contains the public German-language cartoons.",
-        "ja": "イエティやレミング、プードルを連れた死神にも日々の悩みはある。ヨシャ・ザウアーがとぼけた台詞と不条理な状況で笑わせる、ドイツ語の公開漫画。一編ずつ読める。",
-        "ko": "예티와 레밍, 푸들을 데리고 다니는 저승사자에게도 일상적인 고민이 있다. 요샤 자우어는 황당한 상황에 무심한 농담을 얹어 한 편씩 읽을 수 있는 만화를 그린다. 독일어로 공개된 본편을 볼 수 있다."
+        "zh-Hans": "《NICHTLUSTIG》是德国漫画家约沙·绍尔创作的德语漫画系列，自 2000 年起在网上发表。作品以独立短篇为主，常用荒诞情境和黑色幽默，也有纸本合集。",
+        "zh-Hant": "《NICHTLUSTIG》是德國漫畫家約沙・紹爾創作的德語漫畫系列，自 2000 年起在網路發表。作品以獨立短篇為主，常用荒誕情境與黑色幽默，也有紙本合集。",
+        "en": "NICHTLUSTIG is a German-language cartoon series by Joscha Sauer, first published online in 2000. Its standalone cartoons often use absurd situations and dark humor, and have been collected in print.",
+        "ja": "『NICHTLUSTIG』は、ドイツの漫画家ヨシャ・ザウアーによるドイツ語の漫画シリーズ。2000年にウェブで発表が始まり、不条理な状況やブラックユーモアを描く独立した短編を中心に、書籍にもまとめられている。",
+        "ko": "《NICHTLUSTIG》는 독일 만화가 요샤 자우어의 독일어 만화 시리즈다. 2000년부터 온라인에서 발표되었으며, 부조리한 상황과 블랙 유머를 담은 독립 단편이 중심이다. 단행본으로도 출간되었다."
       },
       "source.name": {
         "zh-Hans": "NICHTLUSTIG",
@@ -178,11 +178,11 @@
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "雪人、旅鼠，还有带着贵宾犬的死神，在约沙·绍尔笔下和普通人一样有日常烦恼。荒诞场面配上几句冷幽默对白，每篇都能单独读。这里收录公开的德语正篇。",
-    "zh-Hant": "雪人、旅鼠，還有帶著貴賓犬的死神，在約沙・紹爾筆下也有日常煩惱。荒誕場面配上幾句冷面對白，每篇都能單獨讀。這裡收錄公開的德語正篇。",
-    "en": "Joscha Sauer gives yetis, lemmings, and even Death and his poodle everyday problems of their own. The punch lines are dry and the situations absurd. This selection contains the public German-language cartoons.",
-    "ja": "イエティやレミング、プードルを連れた死神にも日々の悩みはある。ヨシャ・ザウアーがとぼけた台詞と不条理な状況で笑わせる、ドイツ語の公開漫画。一編ずつ読める。",
-    "ko": "예티와 레밍, 푸들을 데리고 다니는 저승사자에게도 일상적인 고민이 있다. 요샤 자우어는 황당한 상황에 무심한 농담을 얹어 한 편씩 읽을 수 있는 만화를 그린다. 독일어로 공개된 본편을 볼 수 있다."
+    "zh-Hans": "《NICHTLUSTIG》是德国漫画家约沙·绍尔创作的德语漫画系列，自 2000 年起在网上发表。作品以独立短篇为主，常用荒诞情境和黑色幽默，也有纸本合集。",
+    "zh-Hant": "《NICHTLUSTIG》是德國漫畫家約沙・紹爾創作的德語漫畫系列，自 2000 年起在網路發表。作品以獨立短篇為主，常用荒誕情境與黑色幽默，也有紙本合集。",
+    "en": "NICHTLUSTIG is a German-language cartoon series by Joscha Sauer, first published online in 2000. Its standalone cartoons often use absurd situations and dark humor, and have been collected in print.",
+    "ja": "『NICHTLUSTIG』は、ドイツの漫画家ヨシャ・ザウアーによるドイツ語の漫画シリーズ。2000年にウェブで発表が始まり、不条理な状況やブラックユーモアを描く独立した短編を中心に、書籍にもまとめられている。",
+    "ko": "《NICHTLUSTIG》는 독일 만화가 요샤 자우어의 독일어 만화 시리즈다. 2000년부터 온라인에서 발표되었으며, 부조리한 상황과 블랙 유머를 담은 독립 단편이 중심이다. 단행본으로도 출간되었다."
   },
   "useSearchForFilters": false,
   "contentRatingReason": "Unrated original archive featuring dark humor. Explicit boundary tags are excluded from the public main-cartoon selection.",

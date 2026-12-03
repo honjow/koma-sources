@@ -10,11 +10,11 @@
     "ko": "JJCOS"
   },
   "localizedDescriptions": {
-    "zh-Hans": "动漫和游戏角色的真人 Cosplay 套图之外，还有日本杂志写真和韩国人像摄影，从角色造型到棚拍肖像都有。含成人向图集。",
-    "zh-Hant": "除了動漫與遊戲角色的真人 Cosplay 套圖，也有日本雜誌寫真和韓國人像攝影，從角色造型到棚拍人像都看得到。含成人向圖集。",
-    "en": "Live-action cosplay of anime and game characters shares the shelves with Japanese magazine spreads and Korean portraits. The galleries range from elaborate character shoots to studio photography and include adult material.",
-    "ja": "アニメ・ゲームのコスプレ写真に加え、日本の雑誌グラビアや韓国のポートレートも揃う。キャラクターの再現からスタジオ撮影まで幅広く、成人向け写真集も含む。",
-    "ko": "애니메이션과 게임 캐릭터의 실사 코스프레 화보에 일본 잡지 화보, 한국 인물 사진을 더했다. 캐릭터 재현 촬영부터 스튜디오 인물 사진까지 있으며 성인용 화보도 포함한다."
+    "zh-Hans": "JJCOS 汇集动漫与游戏角色扮演摄影、日本杂志写真及韩国人像套图，包含成人向内容。",
+    "zh-Hant": "JJCOS 匯集動漫與遊戲角色扮演攝影、日本雜誌寫真及韓國人像套圖，包含成人向內容。",
+    "en": "JJCOS archives anime and video game cosplay photography alongside Japanese magazine spreads and Korean portrait sets, including adult galleries.",
+    "ja": "JJCOS はアニメ・ゲーム系コスプレ写真に加え、日本のグラビア誌や韓国のポートレート写真集を掲載するギャラリーで、成人向けセットを含む。",
+    "ko": "JJCOS는 애니메이션·게임 코스프레 사진과 일본 잡지 화보, 한국 인물 화보 세트를 수록하며 성인용 갤러리를 포함한다."
   },
   "requestLimits": [
     {
@@ -80,11 +80,11 @@
         "ko": "JJCOS"
       },
       "source.description": {
-        "zh-Hans": "动漫和游戏角色的真人 Cosplay 套图之外，还有日本杂志写真和韩国人像摄影，从角色造型到棚拍肖像都有。含成人向图集。",
-        "zh-Hant": "除了動漫與遊戲角色的真人 Cosplay 套圖，也有日本雜誌寫真和韓國人像攝影，從角色造型到棚拍人像都看得到。含成人向圖集。",
-        "en": "Live-action cosplay of anime and game characters shares the shelves with Japanese magazine spreads and Korean portraits. The galleries range from elaborate character shoots to studio photography and include adult material.",
-        "ja": "アニメ・ゲームのコスプレ写真に加え、日本の雑誌グラビアや韓国のポートレートも揃う。キャラクターの再現からスタジオ撮影まで幅広く、成人向け写真集も含む。",
-        "ko": "애니메이션과 게임 캐릭터의 실사 코스프레 화보에 일본 잡지 화보, 한국 인물 사진을 더했다. 캐릭터 재현 촬영부터 스튜디오 인물 사진까지 있으며 성인용 화보도 포함한다."
+        "zh-Hans": "JJCOS 汇集动漫与游戏角色扮演摄影、日本杂志写真及韩国人像套图，包含成人向内容。",
+        "zh-Hant": "JJCOS 匯集動漫與遊戲角色扮演攝影、日本雜誌寫真及韓國人像套圖，包含成人向內容。",
+        "en": "JJCOS archives anime and video game cosplay photography alongside Japanese magazine spreads and Korean portrait sets, including adult galleries.",
+        "ja": "JJCOS はアニメ・ゲーム系コスプレ写真に加え、日本のグラビア誌や韓国のポートレート写真集を掲載するギャラリーで、成人向けセットを含む。",
+        "ko": "JJCOS는 애니메이션·게임 코스프레 사진과 일본 잡지 화보, 한국 인물 화보 세트를 수록하며 성인용 갤러리를 포함한다."
       },
       "listing.latest": {
         "zh-Hans": "最新相册",
@@ -163,11 +163,11 @@
     "defaultLocale": "en",
     "texts": {
       "description": {
-        "zh-Hans": "动漫和游戏角色的真人 Cosplay 套图之外，还有日本杂志写真和韩国人像摄影，从角色造型到棚拍肖像都有。含成人向图集。",
-        "zh-Hant": "除了動漫與遊戲角色的真人 Cosplay 套圖，也有日本雜誌寫真和韓國人像攝影，從角色造型到棚拍人像都看得到。含成人向圖集。",
-        "en": "Live-action cosplay of anime and game characters shares the shelves with Japanese magazine spreads and Korean portraits. The galleries range from elaborate character shoots to studio photography and include adult material.",
-        "ja": "アニメ・ゲームのコスプレ写真に加え、日本の雑誌グラビアや韓国のポートレートも揃う。キャラクターの再現からスタジオ撮影まで幅広く、成人向け写真集も含む。",
-        "ko": "애니메이션과 게임 캐릭터의 실사 코스프레 화보에 일본 잡지 화보, 한국 인물 사진을 더했다. 캐릭터 재현 촬영부터 스튜디오 인물 사진까지 있으며 성인용 화보도 포함한다."
+        "zh-Hans": "JJCOS 汇集动漫与游戏角色扮演摄影、日本杂志写真及韩国人像套图，包含成人向内容。",
+        "zh-Hant": "JJCOS 匯集動漫與遊戲角色扮演攝影、日本雜誌寫真及韓國人像套圖，包含成人向內容。",
+        "en": "JJCOS archives anime and video game cosplay photography alongside Japanese magazine spreads and Korean portrait sets, including adult galleries.",
+        "ja": "JJCOS はアニメ・ゲーム系コスプレ写真に加え、日本のグラビア誌や韓国のポートレート写真集を掲載するギャラリーで、成人向けセットを含む。",
+        "ko": "JJCOS는 애니메이션·게임 코스프레 사진과 일본 잡지 화보, 한국 인물 화보 세트를 수록하며 성인용 갤러리를 포함한다."
       }
     }
   }

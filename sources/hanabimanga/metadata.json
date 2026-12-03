@@ -22,32 +22,32 @@
     "defaultLocale": "zh-Hans",
     "messages": {
       "source.description": {
-        "zh-Hans": "以日漫中文译本为主，既有轻小说改编，也有校园乐队、运动等题材，多部作品仍在逐话更新。游客每天可读的图片数量有限。",
-        "zh-Hant": "以日漫中文譯本為主，既有輕小說改編，也有校園樂團、運動等題材，多部作品仍在逐話更新。訪客每天可讀的圖片數量有限。",
-        "en": "The catalogue focuses on Japanese manga in Chinese translation, with light novel adaptations, school bands, and sports among its ongoing serials. Guests can view a limited number of images each day.",
-        "ja": "日本漫画の中国語訳が中心。ライトノベルのコミカライズや学園バンドもの、スポーツ漫画などがあり、話ごとに更新中の作品も多い。ゲストが1日に閲覧できる画像枚数には上限がある。",
-        "ko": "일본 만화의 중국어 번역본이 중심이다. 라이트노벨 원작 만화, 학교 밴드물, 스포츠물 등 여러 작품이 회차별로 연재 중이다. 비회원이 하루에 볼 수 있는 이미지 수에는 한도가 있다."
+        "zh-Hans": "花火漫画以日本漫画中文译本为核心，聚焦轻小说改编作及校园、音乐与体育题材连载；游客每日可读取的图片数量设有限额。",
+        "zh-Hant": "花火漫畫以日本漫畫中文譯本為核心，聚焦輕小說改編作及校園、音樂與體育題材連載；遊客每日可讀取的圖片數量設有限額。",
+        "en": "HanabiManga centers on Chinese translations of Japanese manga—especially light-novel adaptations alongside school, music, and sports serials—with a daily image quota for guest readers.",
+        "ja": "花火漫画（Hanabi）は日本漫画の中国語翻訳版を中心に、ライトノベル原作や学園・音楽・スポーツ連載を掲載。ゲスト閲覧には日次画像枚数制限がある。",
+        "ko": "하나비망가(Hanabi)는 일본 만화의 중국어 번역판을 중심으로 라이트 노벨 각색작과 학원·음악·스포츠 연재를 다루며, 게스트 열람 시 일일 이미지 제한이 있다."
       }
     }
   },
-  "version": "0.1.8",
+  "version": "0.1.9",
   "localizedDescriptions": {
-    "zh-Hans": "以日漫中文译本为主，既有轻小说改编，也有校园乐队、运动等题材，多部作品仍在逐话更新。游客每天可读的图片数量有限。",
-    "zh-Hant": "以日漫中文譯本為主，既有輕小說改編，也有校園樂團、運動等題材，多部作品仍在逐話更新。訪客每天可讀的圖片數量有限。",
-    "en": "The catalogue focuses on Japanese manga in Chinese translation, with light novel adaptations, school bands, and sports among its ongoing serials. Guests can view a limited number of images each day.",
-    "ja": "日本漫画の中国語訳が中心。ライトノベルのコミカライズや学園バンドもの、スポーツ漫画などがあり、話ごとに更新中の作品も多い。ゲストが1日に閲覧できる画像枚数には上限がある。",
-    "ko": "일본 만화의 중국어 번역본이 중심이다. 라이트노벨 원작 만화, 학교 밴드물, 스포츠물 등 여러 작품이 회차별로 연재 중이다. 비회원이 하루에 볼 수 있는 이미지 수에는 한도가 있다."
+    "zh-Hans": "花火漫画以日本漫画中文译本为核心，聚焦轻小说改编作及校园、音乐与体育题材连载；游客每日可读取的图片数量设有限额。",
+    "zh-Hant": "花火漫畫以日本漫畫中文譯本為核心，聚焦輕小說改編作及校園、音樂與體育題材連載；遊客每日可讀取的圖片數量設有限額。",
+    "en": "HanabiManga centers on Chinese translations of Japanese manga—especially light-novel adaptations alongside school, music, and sports serials—with a daily image quota for guest readers.",
+    "ja": "花火漫画（Hanabi）は日本漫画の中国語翻訳版を中心に、ライトノベル原作や学園・音楽・スポーツ連載を掲載。ゲスト閲覧には日次画像枚数制限がある。",
+    "ko": "하나비망가(Hanabi)는 일본 만화의 중국어 번역판을 중심으로 라이트 노벨 각색작과 학원·음악·스포츠 연재를 다루며, 게스트 열람 시 일일 이미지 제한이 있다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hans",
     "texts": {
       "description": {
-        "zh-Hans": "以日漫中文译本为主，既有轻小说改编，也有校园乐队、运动等题材，多部作品仍在逐话更新。游客每天可读的图片数量有限。",
-        "zh-Hant": "以日漫中文譯本為主，既有輕小說改編，也有校園樂團、運動等題材，多部作品仍在逐話更新。訪客每天可讀的圖片數量有限。",
-        "en": "The catalogue focuses on Japanese manga in Chinese translation, with light novel adaptations, school bands, and sports among its ongoing serials. Guests can view a limited number of images each day.",
-        "ja": "日本漫画の中国語訳が中心。ライトノベルのコミカライズや学園バンドもの、スポーツ漫画などがあり、話ごとに更新中の作品も多い。ゲストが1日に閲覧できる画像枚数には上限がある。",
-        "ko": "일본 만화의 중국어 번역본이 중심이다. 라이트노벨 원작 만화, 학교 밴드물, 스포츠물 등 여러 작품이 회차별로 연재 중이다. 비회원이 하루에 볼 수 있는 이미지 수에는 한도가 있다."
+        "zh-Hans": "花火漫画以日本漫画中文译本为核心，聚焦轻小说改编作及校园、音乐与体育题材连载；游客每日可读取的图片数量设有限额。",
+        "zh-Hant": "花火漫畫以日本漫畫中文譯本為核心，聚焦輕小說改編作及校園、音樂與體育題材連載；遊客每日可讀取的圖片數量設有限額。",
+        "en": "HanabiManga centers on Chinese translations of Japanese manga—especially light-novel adaptations alongside school, music, and sports serials—with a daily image quota for guest readers.",
+        "ja": "花火漫画（Hanabi）は日本漫画の中国語翻訳版を中心に、ライトノベル原作や学園・音楽・スポーツ連載を掲載。ゲスト閲覧には日次画像枚数制限がある。",
+        "ko": "하나비망가(Hanabi)는 일본 만화의 중국어 번역판을 중심으로 라이트 노벨 각색작과 학원·음악·스포츠 연재를 다루며, 게스트 열람 시 일일 이미지 제한이 있다."
       }
     }
   }

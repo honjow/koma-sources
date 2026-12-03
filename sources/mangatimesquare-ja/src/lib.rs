@@ -40,7 +40,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     language: "ja",
     version: env!("CARGO_PKG_VERSION"),
     api_version: "0.2",
-    description: "芳文社の『まんがタイム』『まんがホーム』『まんがタイムオリジナル』の連載が揃う。日常4コマをはじめ、夜を食べ物にする『夜の缶詰』のようなストーリー漫画も。配信元で公開中の話を読める。",
+    description: "まんがタイムSquareは芳文社の公式漫画サイト。まんがタイム系の雑誌から、日常を題材にした4コマ漫画やストーリー漫画を掲載する。",
     author: "Koma source contributors",
     content_rating: "safe",
 };

@@ -57,7 +57,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "以日漫繁中譯本為主，同一部作品有時既有連載單話，也有單行本。圖片瀏覽有站方設定的額度。",
+    description: "Komiic 提供日本漫畫繁體中文譯本，將同一作品的連載分話與單行本分別編目；圖片瀏覽受原站每日額度限制。",
     content_rating: "nsfw",
 };
 

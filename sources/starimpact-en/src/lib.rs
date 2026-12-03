@@ -5,7 +5,7 @@ const LANG: &str = "en";
 const LANG_BYTES: &[u8] = b"en";
 const BASE: &str = "https://www.starimpactcomic.com";
 const CLIENT: &str = "Koma-Source-starimpact-en/0.1.0";
-const DESCRIPTION: &str = "Wearing the gloves of her missing idol, Aster steps into the ring in a world of superpowered boxing. She wants to climb the ranks and find out what happened to the fighter who inspired her. Jack McGee’s archive includes guest strips alongside the main story.";
+const DESCRIPTION: &str = "Star Impact is an English-language boxing webcomic by Jack McGee. Aster competes with her missing idol’s gloves, in a serial whose chapters are interspersed with guest comics.";
 const METADATA: &[u8] = include_bytes!("../metadata.json");
 const SOURCE_INFO: SourceInfo = SourceInfo {
     id: ID,

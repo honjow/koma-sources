@@ -2,14 +2,14 @@
   "id": "com.elsistemad13.es.koma",
   "sourceId": "com.elsistemad13.es.koma",
   "name": "El Sistema D13",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "language": "es",
   "homepage": "https://www.elsistemad13.com/",
   "nsfw": false,
   "contentRating": "safe",
   "minAppVersion": "1.5.5",
   "icon": "icon.png",
-  "description": "Joan Tretze has drawn himself into this Spanish comic strip since 2009. Tabletop role-playing, life online and relationships fuel the jokes, and the characters sometimes realize they are in a comic.",
+  "description": "Spanish humor webcomic El Sistema D13 drawn by Joan Tretze since 2009, covering tabletop role-playing games, internet culture, everyday life, and fourth-wall-breaking meta jokes.",
   "capabilities": {
     "filters": true
   },
@@ -19,11 +19,11 @@
     "defaultLocale": "en",
     "messages": {
       "source.description": {
-        "zh-Hans": "Joan Tretze 自 2009 年起把自己也画进这部西班牙语短篇连载。桌面跑团、网上生活和人情往来都能变成笑料，角色偶尔还会想起自己活在漫画里。",
-        "zh-Hant": "Joan Tretze 自 2009 年起把自己也畫進這部西班牙語短篇連載。桌上角色扮演、網路生活和人情往來都能變成笑料，角色偶爾還會想起自己活在漫畫裡。",
-        "en": "Joan Tretze has drawn himself into this Spanish comic strip since 2009. Tabletop role-playing, life online and relationships fuel the jokes, and the characters sometimes realize they are in a comic.",
-        "ja": "ジョアン・トレッツェが2009年から自分自身も登場人物として描いてきたスペイン語の短編連載。TRPGやネット、人付き合いを笑いに変え、登場人物が自分たちは漫画の中にいると気づくことも。",
-        "ko": "조안 트레체가 2009년부터 자기 자신도 등장시켜 온 스페인어 연재만화다. 테이블 롤플레잉과 인터넷 생활, 인간관계에서 웃음을 끌어내며, 등장인물들이 자신이 만화 속에 있다는 사실을 깨닫기도 한다."
+        "zh-Hans": "西班牙漫画家 Joan Tretze 自 2009 年起创作的西班牙语短篇条漫《El Sistema D13》，围绕桌面角色扮演游戏、网络文化与日常生活幽默创作，并包含作者自画像与打破第四面墙题材。",
+        "zh-Hant": "西班牙漫畫家 Joan Tretze 自 2009 年起創作的西班牙語短篇條漫《El Sistema D13》，圍繞桌上角色扮演遊戲、網路文化與日常生活幽默創作，並包含作者自畫像與打破第四面牆題材。",
+        "en": "Spanish humor webcomic El Sistema D13 drawn by Joan Tretze since 2009, covering tabletop role-playing games, internet culture, everyday life, and fourth-wall-breaking meta jokes.",
+        "ja": "スペインの漫画家ジョアン・トレツェが2009年から連載するスペイン語短編コミック『El Sistema D13』。TRPGやネット文化、日々の出来事をテーマに、メタフィクション要素を交えたユーモア作品を展開。",
+        "ko": "스페인 만화가 호안 트레체가 2009년부터 연재 중인 스페인어 단편 웹코믹 《El Sistema D13》. TRPG와 인터넷 문화, 일상의 유머 및 제4의 벽을 넘나드는 메타 개그를 다룬다."
       },
       "listing.comics": {
         "zh-Hans": "连载",

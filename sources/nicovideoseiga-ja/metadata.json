@@ -1,5 +1,5 @@
 {
-  "version": "0.1.3",
+  "version": "0.1.4",
   "icon": "icon.png",
   "homepage": "https://seiga.nicovideo.jp/manga/",
   "minAppVersion": "1.5.5",
@@ -11,11 +11,11 @@
     "ko": "니코니코 만화"
   },
   "localizedDescriptions": {
-    "zh-Hans": "日本出版社的正式连载和作者自行投稿的原创、同人漫画并列。奇幻冒险之外也有独立短篇。能读到目前公开的日语章节，需登录、付费或已结束公开的回次无法在这里阅读。",
-    "zh-Hant": "日本出版社的正式連載與作者自行投稿的原創、同人漫畫並列。奇幻冒險之外也有獨立短篇。可讀目前公開的日語回次，須登入、付費或已結束公開的回次仍有限制。",
-    "en": "Publisher serials run alongside creator-submitted originals and fan comics, from fantasy adventures to indie shorts. Only currently public Japanese episodes are readable here. Some episodes require a login or payment, and others have left public circulation.",
-    "ja": "出版社の公式連載と、作家が投稿するオリジナルや同人漫画が並ぶ。ファンタジーの冒険ものも自主制作の短編も、日本語の公開話が読める。ログインや購入が必要な話、公開期間が終わった話は対象外。",
-    "ko": "일본 출판사의 정식 연재물과 작가가 직접 올린 창작·팬 만화가 함께 실린다. 판타지 모험물부터 독립 단편까지 일본어 공개 회차를 읽을 수 있다. 로그인이나 결제가 필요한 회차, 공개가 끝난 회차는 열람 범위에서 제외된다."
+    "zh-Hans": "源于日本 Niconico 静画投稿社区的漫画平台，刊载出版社官方连载及用户投稿的原创与同人漫画。",
+    "zh-Hant": "源自日本 Niconico 靜畫投稿社群的漫畫平台，刊載出版社的官方連載與使用者投稿的原創及同人漫畫。",
+    "en": "Niconico Manga is a Japanese comics platform that originated in Niconico Seiga. It publishes official serials from publishers alongside user-submitted original and fan comics.",
+    "ja": "ニコニコ静画の投稿サービスを母体とする日本の漫画配信サイトで、出版社の公式連載とユーザー投稿の創作・二次創作漫画を掲載する。",
+    "ko": "니코니코 정화의 투고 서비스에서 출발한 일본 만화 플랫폼으로, 출판사의 공식 연재작과 이용자가 투고한 창작·2차 창작 만화를 싣는다."
   },
   "localization": {
     "version": 1,
@@ -120,11 +120,11 @@
         "ko": "니코니코 만화"
       },
       "source.description": {
-        "zh-Hans": "日本出版社的正式连载和作者自行投稿的原创、同人漫画并列。奇幻冒险之外也有独立短篇。能读到目前公开的日语章节，需登录、付费或已结束公开的回次无法在这里阅读。",
-        "zh-Hant": "日本出版社的正式連載與作者自行投稿的原創、同人漫畫並列。奇幻冒險之外也有獨立短篇。可讀目前公開的日語回次，須登入、付費或已結束公開的回次仍有限制。",
-        "en": "Publisher serials run alongside creator-submitted originals and fan comics, from fantasy adventures to indie shorts. Only currently public Japanese episodes are readable here. Some episodes require a login or payment, and others have left public circulation.",
-        "ja": "出版社の公式連載と、作家が投稿するオリジナルや同人漫画が並ぶ。ファンタジーの冒険ものも自主制作の短編も、日本語の公開話が読める。ログインや購入が必要な話、公開期間が終わった話は対象外。",
-        "ko": "일본 출판사의 정식 연재물과 작가가 직접 올린 창작·팬 만화가 함께 실린다. 판타지 모험물부터 독립 단편까지 일본어 공개 회차를 읽을 수 있다. 로그인이나 결제가 필요한 회차, 공개가 끝난 회차는 열람 범위에서 제외된다."
+        "zh-Hans": "源于日本 Niconico 静画投稿社区的漫画平台，刊载出版社官方连载及用户投稿的原创与同人漫画。",
+        "zh-Hant": "源自日本 Niconico 靜畫投稿社群的漫畫平台，刊載出版社的官方連載與使用者投稿的原創及同人漫畫。",
+        "en": "Niconico Manga is a Japanese comics platform that originated in Niconico Seiga. It publishes official serials from publishers alongside user-submitted original and fan comics.",
+        "ja": "ニコニコ静画の投稿サービスを母体とする日本の漫画配信サイトで、出版社の公式連載とユーザー投稿の創作・二次創作漫画を掲載する。",
+        "ko": "니코니코 정화의 투고 서비스에서 출발한 일본 만화 플랫폼으로, 출판사의 공식 연재작과 이용자가 투고한 창작·2차 창작 만화를 싣는다."
       },
       "option.category.": {
         "zh-Hans": "不限",
@@ -283,11 +283,11 @@
     "defaultLocale": "ja",
     "texts": {
       "description": {
-        "zh-Hans": "日本出版社的正式连载和作者自行投稿的原创、同人漫画并列。奇幻冒险之外也有独立短篇。能读到目前公开的日语章节，需登录、付费或已结束公开的回次无法在这里阅读。",
-        "zh-Hant": "日本出版社的正式連載與作者自行投稿的原創、同人漫畫並列。奇幻冒險之外也有獨立短篇。可讀目前公開的日語回次，須登入、付費或已結束公開的回次仍有限制。",
-        "en": "Publisher serials run alongside creator-submitted originals and fan comics, from fantasy adventures to indie shorts. Only currently public Japanese episodes are readable here. Some episodes require a login or payment, and others have left public circulation.",
-        "ja": "出版社の公式連載と、作家が投稿するオリジナルや同人漫画が並ぶ。ファンタジーの冒険ものも自主制作の短編も、日本語の公開話が読める。ログインや購入が必要な話、公開期間が終わった話は対象外。",
-        "ko": "일본 출판사의 정식 연재물과 작가가 직접 올린 창작·팬 만화가 함께 실린다. 판타지 모험물부터 독립 단편까지 일본어 공개 회차를 읽을 수 있다. 로그인이나 결제가 필요한 회차, 공개가 끝난 회차는 열람 범위에서 제외된다."
+        "zh-Hans": "源于日本 Niconico 静画投稿社区的漫画平台，刊载出版社官方连载及用户投稿的原创与同人漫画。",
+        "zh-Hant": "源自日本 Niconico 靜畫投稿社群的漫畫平台，刊載出版社的官方連載與使用者投稿的原創及同人漫畫。",
+        "en": "Niconico Manga is a Japanese comics platform that originated in Niconico Seiga. It publishes official serials from publishers alongside user-submitted original and fan comics.",
+        "ja": "ニコニコ静画の投稿サービスを母体とする日本の漫画配信サイトで、出版社の公式連載とユーザー投稿の創作・二次創作漫画を掲載する。",
+        "ko": "니코니코 정화의 투고 서비스에서 출발한 일본 만화 플랫폼으로, 출판사의 공식 연재작과 이용자가 투고한 창작·2차 창작 만화를 싣는다."
       }
     }
   }

@@ -2,9 +2,9 @@ pub(crate) const DESCRIPTION: &str = TRANSLATIONS[2].1;
 pub(crate) const METADATA: &[u8] = include_bytes!("../metadata.json");
 
 const TRANSLATIONS: &[(&str, &str)] = &[
-    ("zh-Hans", "约翰内斯·克雷奇马尔从 2005 年起用数位板画日记，把生活里的尴尬、对技术玩具的着迷和带孩子逛漫画节的见闻画进格子里。翻开早年的单幅，也能读到近年的多页短篇。"),
-    ("zh-Hant", "約翰內斯・克雷奇馬爾從 2005 年起用繪圖板畫日記，把生活裡的尷尬、對科技玩具的著迷，以及帶孩子逛漫畫節的見聞畫成一格格故事。從早年的單幅到近年的多頁短篇，都能在裡頭讀到。"),
-    ("en", "Johannes Kretzschmar has kept a drawn diary since 2005, finding jokes in awkward moments, a weakness for gadgets and trips to comic festivals with his kid. The archive ranges from early single drawings to recent multipage strips."),
-    ("ja", "ヨハネス・クレッチュマーは2005年からペンタブレットで日記を描いてきた。気まずい日常やガジェットへの愛、子どもと出かけた漫画祭の思い出を、初期の一枚絵から近年の数ページの短編まで、ユーモアたっぷりに綴る。"),
-    ("ko", "요하네스 크레치마르는 2005년부터 그림 일기를 써 왔다. 일상의 어색한 순간과 기기에 푹 빠진 이야기, 아이와 함께 간 만화 축제까지, 초기의 한 장짜리 그림부터 최근의 여러 쪽짜리 단편에 담았다."),
+    ("zh-Hans", "德国漫画家 Johannes Kretzschmar 自 2005 年起更新的德语图文日记漫画《Beetlebum》，题材涵盖个人生活经历、电子设备趣味以及亲子漫展见闻，收录早年单幅与近年多页短篇。"),
+    ("zh-Hant", "德國漫畫家 Johannes Kretzschmar 自 2005 年起更新的德語圖文日記漫畫《Beetlebum》，題材涵蓋個人生活經歷、科技產品趣味以及親子漫展見聞，收錄早年單幅與近年多頁短篇。"),
+    ("en", "German autobiographical diary webcomic Beetlebum by Johannes Kretzschmar, running since 2005 with strips on everyday awkwardness, tech hobbies, and comic festival trips from early single panels to longer stories."),
+    ("ja", "ドイツの漫画家ヨハネス・クレッチュマーが2005年から連載するドイツ語の絵日記ウェブコミック『Beetlebum』。日常の出来事やガジェット趣味、子どもとのイベント参加などを初期の1コマ作品から近年の短編まで収録。"),
+    ("ko", "독일 만화가 요하네스 크레치마르가 2005년부터 연재하는 독일어 그림일기 웹코믹 《Beetlebum》. 일상의 에피소드, 전자기기 취미, 자녀와의 만화 축제 경험 등을 초기 단편부터 최근 여러 쪽 단편까지 담았다."),
 ];

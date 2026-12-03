@@ -29,32 +29,32 @@
     "defaultLocale": "zh-Hans",
     "messages": {
       "source.description": {
-        "zh-Hans": "港台作品中，香港武侠和格斗漫画是特色，有些连载还收录单行本与番外。部分章节需要付费。",
-        "zh-Hant": "港台漫畫裡有不少香港武俠與格鬥作品，部分連載也收錄單行本和番外篇。有些章節需付費。",
-        "en": "Among the comics from Hong Kong and Taiwan are plenty of Hong Kong martial-arts and fighting stories. Some series include collected volumes and side stories, and some chapters are paid.",
-        "ja": "香港・台湾漫画の中でも香港の武侠・格闘ものが目を引く。単行本や番外編までそろう連載もあり、一部の話は有料。",
-        "ko": "홍콩·대만 만화 가운데 홍콩의 무협·격투물이 눈에 띈다. 일부 연재작은 단행본과 번외편도 있으며, 유료 회차도 있다."
+        "zh-Hans": "漫画人（ManhuaRen）在中文漫画目录中专设港台漫画栏目，收录香港武侠、格斗漫画及部分单行本与番外；部分章节需付费。",
+        "zh-Hant": "漫畫人（ManhuaRen）在中文漫畫目錄中專設港台漫畫欄目，收錄香港武俠、格鬥漫畫及部分單行本與番外；部分章節需付費。",
+        "en": "ManhuaRen runs a Chinese manga library with a dedicated Hong Kong/Taiwan section featuring wuxia and fighting comics alongside tankōbon and side stories; selected chapters are paid.",
+        "ja": "漫画人（ManhuaRen）は香港・台湾漫画の専用欄を設け、香港の武侠・格闘漫画や一部単行本・番外編を収録。一部話数は有料。",
+        "ko": "만화인(ManhuaRen)은 홍콩·대만 전용 코너를 운영해 홍콩 무협·격투 만화와 일부 단행본·번외편을 수록하며, 일부 회차는 유료다."
       }
     }
   },
-  "version": "0.1.17",
+  "version": "0.1.18",
   "localizedDescriptions": {
-    "zh-Hans": "港台作品中，香港武侠和格斗漫画是特色，有些连载还收录单行本与番外。部分章节需要付费。",
-    "zh-Hant": "港台漫畫裡有不少香港武俠與格鬥作品，部分連載也收錄單行本和番外篇。有些章節需付費。",
-    "en": "Among the comics from Hong Kong and Taiwan are plenty of Hong Kong martial-arts and fighting stories. Some series include collected volumes and side stories, and some chapters are paid.",
-    "ja": "香港・台湾漫画の中でも香港の武侠・格闘ものが目を引く。単行本や番外編までそろう連載もあり、一部の話は有料。",
-    "ko": "홍콩·대만 만화 가운데 홍콩의 무협·격투물이 눈에 띈다. 일부 연재작은 단행본과 번외편도 있으며, 유료 회차도 있다."
+    "zh-Hans": "漫画人（ManhuaRen）在中文漫画目录中专设港台漫画栏目，收录香港武侠、格斗漫画及部分单行本与番外；部分章节需付费。",
+    "zh-Hant": "漫畫人（ManhuaRen）在中文漫畫目錄中專設港台漫畫欄目，收錄香港武俠、格鬥漫畫及部分單行本與番外；部分章節需付費。",
+    "en": "ManhuaRen runs a Chinese manga library with a dedicated Hong Kong/Taiwan section featuring wuxia and fighting comics alongside tankōbon and side stories; selected chapters are paid.",
+    "ja": "漫画人（ManhuaRen）は香港・台湾漫画の専用欄を設け、香港の武侠・格闘漫画や一部単行本・番外編を収録。一部話数は有料。",
+    "ko": "만화인(ManhuaRen)은 홍콩·대만 전용 코너를 운영해 홍콩 무협·격투 만화와 일부 단행본·번외편을 수록하며, 일부 회차는 유료다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hans",
     "texts": {
       "description": {
-        "zh-Hans": "港台作品中，香港武侠和格斗漫画是特色，有些连载还收录单行本与番外。部分章节需要付费。",
-        "zh-Hant": "港台漫畫裡有不少香港武俠與格鬥作品，部分連載也收錄單行本和番外篇。有些章節需付費。",
-        "en": "Among the comics from Hong Kong and Taiwan are plenty of Hong Kong martial-arts and fighting stories. Some series include collected volumes and side stories, and some chapters are paid.",
-        "ja": "香港・台湾漫画の中でも香港の武侠・格闘ものが目を引く。単行本や番外編までそろう連載もあり、一部の話は有料。",
-        "ko": "홍콩·대만 만화 가운데 홍콩의 무협·격투물이 눈에 띈다. 일부 연재작은 단행본과 번외편도 있으며, 유료 회차도 있다."
+        "zh-Hans": "漫画人（ManhuaRen）在中文漫画目录中专设港台漫画栏目，收录香港武侠、格斗漫画及部分单行本与番外；部分章节需付费。",
+        "zh-Hant": "漫畫人（ManhuaRen）在中文漫畫目錄中專設港台漫畫欄目，收錄香港武俠、格鬥漫畫及部分單行本與番外；部分章節需付費。",
+        "en": "ManhuaRen runs a Chinese manga library with a dedicated Hong Kong/Taiwan section featuring wuxia and fighting comics alongside tankōbon and side stories; selected chapters are paid.",
+        "ja": "漫画人（ManhuaRen）は香港・台湾漫画の専用欄を設け、香港の武侠・格闘漫画や一部単行本・番外編を収録。一部話数は有料。",
+        "ko": "만화인(ManhuaRen)은 홍콩·대만 전용 코너를 운영해 홍콩 무협·격투 만화와 일부 단행본·번외편을 수록하며, 일부 회차는 유료다."
       }
     }
   }

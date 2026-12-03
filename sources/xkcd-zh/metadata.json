@@ -11,33 +11,33 @@
     "defaultLocale": "zh-Hans",
     "messages": {
       "source.description": {
-        "zh-Hans": "兰德尔·门罗火柴人漫画的民间中文译本，连数学冷笑话、日常吐槽和图注里的双关也保留下来。",
-        "zh-Hant": "蘭德爾·門羅火柴人漫畫的民間中文譯本，連數學冷笑話、日常吐槽和圖註裡的雙關也保留下來。",
-        "en": "Fan translations of Randall Munroe’s stick-figure comics bring the math jokes, everyday observations, and wordplay in the hover text into Chinese.",
-        "ja": "ランドール・マンローの棒人間漫画を有志が中国語に翻訳。数学ネタや日常へのツッコミから、画像に添えられた言葉遊びまで訳されている。",
-        "ko": "팬 번역자들이 랜들 먼로의 막대인간 만화를 중국어로 옮겼다. 수학 농담과 일상에 대한 재치 있는 관찰은 물론 이미지 설명의 말장난도 번역했다."
+        "zh-Hans": "兰德尔·门罗英文网络漫画的民间中文翻译站，收录数学、科学与计算机题材漫画，并翻译原作补充图注。",
+        "zh-Hant": "蘭德爾·門羅英文網路漫畫的民間中文翻譯站，收錄數學、科學與電腦題材漫畫，並翻譯原作補充圖說。",
+        "en": "An unofficial Chinese translation site for Randall Munroe's xkcd, covering its mathematics, science and computing strips and their hover captions.",
+        "ja": "ランドール・マンローの英語ウェブ漫画xkcdの非公式中国語翻訳サイト。数学、科学、コンピューターを題材とした漫画と補足文を翻訳する。",
+        "ko": "랜들 먼로의 영어 웹코믹 xkcd의 비공식 중국어 번역 사이트로, 수학, 과학, 컴퓨팅을 다룬 만화와 원작의 부가 설명을 번역한다."
       }
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "兰德尔·门罗火柴人漫画的民间中文译本，连数学冷笑话、日常吐槽和图注里的双关也保留下来。",
-    "zh-Hant": "蘭德爾·門羅火柴人漫畫的民間中文譯本，連數學冷笑話、日常吐槽和圖註裡的雙關也保留下來。",
-    "en": "Fan translations of Randall Munroe’s stick-figure comics bring the math jokes, everyday observations, and wordplay in the hover text into Chinese.",
-    "ja": "ランドール・マンローの棒人間漫画を有志が中国語に翻訳。数学ネタや日常へのツッコミから、画像に添えられた言葉遊びまで訳されている。",
-    "ko": "팬 번역자들이 랜들 먼로의 막대인간 만화를 중국어로 옮겼다. 수학 농담과 일상에 대한 재치 있는 관찰은 물론 이미지 설명의 말장난도 번역했다."
+    "zh-Hans": "兰德尔·门罗英文网络漫画的民间中文翻译站，收录数学、科学与计算机题材漫画，并翻译原作补充图注。",
+    "zh-Hant": "蘭德爾·門羅英文網路漫畫的民間中文翻譯站，收錄數學、科學與電腦題材漫畫，並翻譯原作補充圖說。",
+    "en": "An unofficial Chinese translation site for Randall Munroe's xkcd, covering its mathematics, science and computing strips and their hover captions.",
+    "ja": "ランドール・マンローの英語ウェブ漫画xkcdの非公式中国語翻訳サイト。数学、科学、コンピューターを題材とした漫画と補足文を翻訳する。",
+    "ko": "랜들 먼로의 영어 웹코믹 xkcd의 비공식 중국어 번역 사이트로, 수학, 과학, 컴퓨팅을 다룬 만화와 원작의 부가 설명을 번역한다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hans",
     "texts": {
       "description": {
-        "zh-Hans": "兰德尔·门罗火柴人漫画的民间中文译本，连数学冷笑话、日常吐槽和图注里的双关也保留下来。",
-        "zh-Hant": "蘭德爾·門羅火柴人漫畫的民間中文譯本，連數學冷笑話、日常吐槽和圖註裡的雙關也保留下來。",
-        "en": "Fan translations of Randall Munroe’s stick-figure comics bring the math jokes, everyday observations, and wordplay in the hover text into Chinese.",
-        "ja": "ランドール・マンローの棒人間漫画を有志が中国語に翻訳。数学ネタや日常へのツッコミから、画像に添えられた言葉遊びまで訳されている。",
-        "ko": "팬 번역자들이 랜들 먼로의 막대인간 만화를 중국어로 옮겼다. 수학 농담과 일상에 대한 재치 있는 관찰은 물론 이미지 설명의 말장난도 번역했다."
+        "zh-Hans": "兰德尔·门罗英文网络漫画的民间中文翻译站，收录数学、科学与计算机题材漫画，并翻译原作补充图注。",
+        "zh-Hant": "蘭德爾·門羅英文網路漫畫的民間中文翻譯站，收錄數學、科學與電腦題材漫畫，並翻譯原作補充圖說。",
+        "en": "An unofficial Chinese translation site for Randall Munroe's xkcd, covering its mathematics, science and computing strips and their hover captions.",
+        "ja": "ランドール・マンローの英語ウェブ漫画xkcdの非公式中国語翻訳サイト。数学、科学、コンピューターを題材とした漫画と補足文を翻訳する。",
+        "ko": "랜들 먼로의 영어 웹코믹 xkcd의 비공식 중국어 번역 사이트로, 수학, 과학, 컴퓨팅을 다룬 만화와 원작의 부가 설명을 번역한다."
       }
     }
   },
-  "version": "0.1.13"
+  "version": "0.1.14"
 }

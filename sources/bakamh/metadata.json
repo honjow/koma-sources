@@ -1,22 +1,22 @@
 {
-  "version": "0.1.7",
+  "version": "0.1.8",
   "localizedDescriptions": {
-    "zh-Hans": "以韩国彩色 BL 条漫的中文译本为主，从现代恋爱到宫廷故事，也包含成人向作品。",
-    "zh-Hant": "以韓國彩色 BL 條漫的中文譯本為主，從現代戀愛到宮廷故事都有，也包含成人向作品。",
-    "en": "Mostly Korean BL webtoons in color and in Chinese translation, ranging from contemporary romance to palace stories. The collection includes adult titles.",
-    "ja": "韓国のカラーBLウェブトゥーンの中国語訳が中心。現代の恋愛ものから宮廷ものまであり、成人向け作品も含む。",
-    "ko": "한국 컬러 BL 웹툰의 중국어 번역본이 중심이다. 현대 로맨스와 궁중물은 물론 성인향 작품도 있다."
+    "zh-Hans": "BakaMH 的中文书库集中于韩国彩色耽美条漫译本，涵盖现代恋爱与宫廷题材，并包含成人向作品。",
+    "zh-Hant": "BakaMH 的中文書庫集中於韓國彩色耽美條漫譯本，涵蓋現代戀愛與宮廷題材，並包含成人向作品。",
+    "en": "BakaMH hosts a Chinese-language catalogue centered on translated Korean full-color BL webtoons, spanning contemporary romance, historical court stories, and adult titles.",
+    "ja": "BakaMH は韓国発のフルカラーBLウェブトゥーンの中国語翻訳版を中心に扱うアーカイブで、現代恋愛や宮廷題材、成人向け作品を含む。",
+    "ko": "BakaMH는 현대 로맨스부터 궁정물까지 한국 풀컬러 BL 웹툰의 중국어 번역본을 중심으로 수록하며 성인용 작품도 포함한다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hans",
     "texts": {
       "description": {
-        "zh-Hans": "以韩国彩色 BL 条漫的中文译本为主，从现代恋爱到宫廷故事，也包含成人向作品。",
-        "zh-Hant": "以韓國彩色 BL 條漫的中文譯本為主，從現代戀愛到宮廷故事都有，也包含成人向作品。",
-        "en": "Mostly Korean BL webtoons in color and in Chinese translation, ranging from contemporary romance to palace stories. The collection includes adult titles.",
-        "ja": "韓国のカラーBLウェブトゥーンの中国語訳が中心。現代の恋愛ものから宮廷ものまであり、成人向け作品も含む。",
-        "ko": "한국 컬러 BL 웹툰의 중국어 번역본이 중심이다. 현대 로맨스와 궁중물은 물론 성인향 작품도 있다."
+        "zh-Hans": "BakaMH 的中文书库集中于韩国彩色耽美条漫译本，涵盖现代恋爱与宫廷题材，并包含成人向作品。",
+        "zh-Hant": "BakaMH 的中文書庫集中於韓國彩色耽美條漫譯本，涵蓋現代戀愛與宮廷題材，並包含成人向作品。",
+        "en": "BakaMH hosts a Chinese-language catalogue centered on translated Korean full-color BL webtoons, spanning contemporary romance, historical court stories, and adult titles.",
+        "ja": "BakaMH は韓国発のフルカラーBLウェブトゥーンの中国語翻訳版を中心に扱うアーカイブで、現代恋愛や宮廷題材、成人向け作品を含む。",
+        "ko": "BakaMH는 현대 로맨스부터 궁정물까지 한국 풀컬러 BL 웹툰의 중국어 번역본을 중심으로 수록하며 성인용 작품도 포함한다."
       }
     }
   },
@@ -68,11 +68,11 @@
     "defaultLocale": "zh-Hans",
     "messages": {
       "source.description": {
-        "zh-Hans": "以韩国彩色 BL 条漫的中文译本为主，从现代恋爱到宫廷故事，也包含成人向作品。",
-        "zh-Hant": "以韓國彩色 BL 條漫的中文譯本為主，從現代戀愛到宮廷故事都有，也包含成人向作品。",
-        "en": "Mostly Korean BL webtoons in color and in Chinese translation, ranging from contemporary romance to palace stories. The collection includes adult titles.",
-        "ja": "韓国のカラーBLウェブトゥーンの中国語訳が中心。現代の恋愛ものから宮廷ものまであり、成人向け作品も含む。",
-        "ko": "한국 컬러 BL 웹툰의 중국어 번역본이 중심이다. 현대 로맨스와 궁중물은 물론 성인향 작품도 있다."
+        "zh-Hans": "BakaMH 的中文书库集中于韩国彩色耽美条漫译本，涵盖现代恋爱与宫廷题材，并包含成人向作品。",
+        "zh-Hant": "BakaMH 的中文書庫集中於韓國彩色耽美條漫譯本，涵蓋現代戀愛與宮廷題材，並包含成人向作品。",
+        "en": "BakaMH hosts a Chinese-language catalogue centered on translated Korean full-color BL webtoons, spanning contemporary romance, historical court stories, and adult titles.",
+        "ja": "BakaMH は韓国発のフルカラーBLウェブトゥーンの中国語翻訳版を中心に扱うアーカイブで、現代恋愛や宮廷題材、成人向け作品を含む。",
+        "ko": "BakaMH는 현대 로맨스부터 궁정물까지 한국 풀컬러 BL 웹툰의 중국어 번역본을 중심으로 수록하며 성인용 작품도 포함한다."
       }
     }
   }

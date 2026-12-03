@@ -4,7 +4,7 @@
   "homepage": "https://nikkangecchan.jp/",
   "language": "ja",
   "author": "Koma source contributors",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "minAppVersion": "1.5.5",
   "icon": "icon.png",
   "nsfw": false,
@@ -172,11 +172,11 @@
         "ko": "전체 연재"
       },
       "source.description": {
-        "zh-Hans": "《吸血鬼马上死》里的犰狳约翰有了自己的彩色日常。另一边，《佐伯家的黑猫》里连续上班多日的主人发现猫变成了人。这些日语短篇出自秋田书店《月刊少年 Champion》的衍生企划「日刊月チャン」。",
-        "zh-Hant": "《吸血鬼馬上死》裡的犰狳約翰有了自己的彩色日常。《佐伯家的黑貓》裡，連日上班後回家的主人發現貓竟然變成了人。這些日語短篇出自秋田書店《月刊少年 Champion》的衍生企劃「日刊月チャン」。",
-        "en": "John the armadillo from The Vampire Dies in No Time gets a full-color series of his own. In Saeki-san’s Black Cat, an overworked owner comes home to find the cat has turned human. Both are part of Akita Shoten’s Japanese-language short-comics project from Monthly Shōnen Champion.",
-        "ja": "『吸血鬼すぐ死ぬ』のアルマジロ・ジョンはカラーでのんびりした日々を送り、『佐伯さん家のブラックキャット』では連勤明けの飼い主が人間になった猫と出くわす。秋田書店『月刊少年チャンピオン』発の四コマ・短編企画。",
-        "ko": "《흡혈귀는 툭하면 죽는다》의 아르마딜로 존은 컬러 연재에서 느긋한 일상을 보낸다. 《佐伯さん家のブラックキャット》에서는 연달아 출근하던 주인이 귀가해 고양이가 사람이 된 걸 발견한다. 아키타 쇼텐 《월간 소년 챔피언》에서 나온 일본어 단편 기획이다."
+        "zh-Hans": "日刊月チャン是秋田书店《月刊少年冠军》旗下的日语漫画网站，刊载原创及衍生四格漫画。",
+        "zh-Hant": "日刊月チャン是秋田書店《月刊少年 Champion》旗下的日語漫畫網站，刊載原創及衍生四格漫畫。",
+        "en": "Nikkan Gecchan is Akita Shoten’s Japanese-language comics site associated with Monthly Shōnen Champion. It publishes original and spin-off four-panel manga.",
+        "ja": "日刊月チャンは秋田書店の『月刊少年チャンピオン』と連動するウェブ漫画サイトで、オリジナルやスピンオフの4コマ漫画を掲載する。",
+        "ko": "닛칸 겟찬은 아키타쇼텐의 《월간 소년 챔피언》과 연계된 일본어 웹만화 사이트로, 창작 및 파생 네 컷 만화를 싣는다."
       }
     }
   },
@@ -195,22 +195,22 @@
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "《吸血鬼马上死》里的犰狳约翰有了自己的彩色日常。另一边，《佐伯家的黑猫》里连续上班多日的主人发现猫变成了人。这些日语短篇出自秋田书店《月刊少年 Champion》的衍生企划「日刊月チャン」。",
-    "zh-Hant": "《吸血鬼馬上死》裡的犰狳約翰有了自己的彩色日常。《佐伯家的黑貓》裡，連日上班後回家的主人發現貓竟然變成了人。這些日語短篇出自秋田書店《月刊少年 Champion》的衍生企劃「日刊月チャン」。",
-    "en": "John the armadillo from The Vampire Dies in No Time gets a full-color series of his own. In Saeki-san’s Black Cat, an overworked owner comes home to find the cat has turned human. Both are part of Akita Shoten’s Japanese-language short-comics project from Monthly Shōnen Champion.",
-    "ja": "『吸血鬼すぐ死ぬ』のアルマジロ・ジョンはカラーでのんびりした日々を送り、『佐伯さん家のブラックキャット』では連勤明けの飼い主が人間になった猫と出くわす。秋田書店『月刊少年チャンピオン』発の四コマ・短編企画。",
-    "ko": "《흡혈귀는 툭하면 죽는다》의 아르마딜로 존은 컬러 연재에서 느긋한 일상을 보낸다. 《佐伯さん家のブラックキャット》에서는 연달아 출근하던 주인이 귀가해 고양이가 사람이 된 걸 발견한다. 아키타 쇼텐 《월간 소년 챔피언》에서 나온 일본어 단편 기획이다."
+    "zh-Hans": "日刊月チャン是秋田书店《月刊少年冠军》旗下的日语漫画网站，刊载原创及衍生四格漫画。",
+    "zh-Hant": "日刊月チャン是秋田書店《月刊少年 Champion》旗下的日語漫畫網站，刊載原創及衍生四格漫畫。",
+    "en": "Nikkan Gecchan is Akita Shoten’s Japanese-language comics site associated with Monthly Shōnen Champion. It publishes original and spin-off four-panel manga.",
+    "ja": "日刊月チャンは秋田書店の『月刊少年チャンピオン』と連動するウェブ漫画サイトで、オリジナルやスピンオフの4コマ漫画を掲載する。",
+    "ko": "닛칸 겟찬은 아키타쇼텐의 《월간 소년 챔피언》과 연계된 일본어 웹만화 사이트로, 창작 및 파생 네 컷 만화를 싣는다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "en",
     "texts": {
       "description": {
-        "zh-Hans": "《吸血鬼马上死》里的犰狳约翰有了自己的彩色日常。另一边，《佐伯家的黑猫》里连续上班多日的主人发现猫变成了人。这些日语短篇出自秋田书店《月刊少年 Champion》的衍生企划「日刊月チャン」。",
-        "zh-Hant": "《吸血鬼馬上死》裡的犰狳約翰有了自己的彩色日常。《佐伯家的黑貓》裡，連日上班後回家的主人發現貓竟然變成了人。這些日語短篇出自秋田書店《月刊少年 Champion》的衍生企劃「日刊月チャン」。",
-        "en": "John the armadillo from The Vampire Dies in No Time gets a full-color series of his own. In Saeki-san’s Black Cat, an overworked owner comes home to find the cat has turned human. Both are part of Akita Shoten’s Japanese-language short-comics project from Monthly Shōnen Champion.",
-        "ja": "『吸血鬼すぐ死ぬ』のアルマジロ・ジョンはカラーでのんびりした日々を送り、『佐伯さん家のブラックキャット』では連勤明けの飼い主が人間になった猫と出くわす。秋田書店『月刊少年チャンピオン』発の四コマ・短編企画。",
-        "ko": "《흡혈귀는 툭하면 죽는다》의 아르마딜로 존은 컬러 연재에서 느긋한 일상을 보낸다. 《佐伯さん家のブラックキャット》에서는 연달아 출근하던 주인이 귀가해 고양이가 사람이 된 걸 발견한다. 아키타 쇼텐 《월간 소년 챔피언》에서 나온 일본어 단편 기획이다."
+        "zh-Hans": "日刊月チャン是秋田书店《月刊少年冠军》旗下的日语漫画网站，刊载原创及衍生四格漫画。",
+        "zh-Hant": "日刊月チャン是秋田書店《月刊少年 Champion》旗下的日語漫畫網站，刊載原創及衍生四格漫畫。",
+        "en": "Nikkan Gecchan is Akita Shoten’s Japanese-language comics site associated with Monthly Shōnen Champion. It publishes original and spin-off four-panel manga.",
+        "ja": "日刊月チャンは秋田書店の『月刊少年チャンピオン』と連動するウェブ漫画サイトで、オリジナルやスピンオフの4コマ漫画を掲載する。",
+        "ko": "닛칸 겟찬은 아키타쇼텐의 《월간 소년 챔피언》과 연계된 일본어 웹만화 사이트로, 창작 및 파생 네 컷 만화를 싣는다."
       }
     }
   }

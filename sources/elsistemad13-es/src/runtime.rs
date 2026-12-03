@@ -34,7 +34,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     version: env!("CARGO_PKG_VERSION"),
     api_version: "0.2",
     language: LANGUAGE,
-    description: "Joan Tretze has drawn himself into this Spanish comic strip since 2009. Tabletop role-playing, life online and relationships fuel the jokes, and the characters sometimes realize they are in a comic.",
+    description: "Spanish humor webcomic El Sistema D13 drawn by Joan Tretze since 2009, covering tabletop role-playing games, internet culture, everyday life, and fourth-wall-breaking meta jokes.",
     author: "Koma source contributors",
     content_rating: "safe",
 };

@@ -21,7 +21,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "all",
     author: "Koma",
-    description: "Costumes, makeup, and sets bring anime, manga, and video game characters to life in cosplay photo shoots. The galleries include both general-audience and adult sets.",
+    description: "CosplayTele is a cosplay photography archive themed around anime, manga, and video game characters, covering both standard shoots and adult photo sets.",
     content_rating: "nsfw",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

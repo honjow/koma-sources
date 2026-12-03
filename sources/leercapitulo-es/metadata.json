@@ -10,11 +10,11 @@
     "ko": "LeerCapitulo"
   },
   "localizedDescriptions": {
-    "zh-Hans": "西语读者能在这里读到日漫长篇，也能接着追韩国末世条漫或中国修炼连载。三地作品以西班牙语译本收录。",
-    "zh-Hant": "西語讀者在這裡能讀到日漫長篇，也能接著追韓國末日條漫或中國修練連載。三地作品都以西班牙語譯本收錄。",
-    "en": "Spanish translations run from long Japanese manga series to Korean post-apocalyptic webtoons and Chinese cultivation comics, with plenty of serialized adventure along the way.",
-    "ja": "日本の長編漫画、韓国の終末世界を描くウェブトゥーン、中国の修仙連載がスペイン語訳で読める。",
-    "ko": "일본 장편 만화부터 한국의 포스트 아포칼립스 웹툰, 중국의 수련 판타지 연재까지 스페인어 번역본으로 읽을 수 있다."
+    "zh-Hans": "LeerCapitulo 的西班牙语漫画书库收录日本漫画、韩国条漫与中国网络漫画的西语译本，涵盖冒险与奇幻题材。",
+    "zh-Hant": "LeerCapitulo 的西班牙語漫畫書庫收錄日本漫畫、韓國條漫與中國網路漫畫的西語譯本，涵蓋冒險與奇幻題材。",
+    "en": "LeerCapitulo provides a Spanish-language library translating Japanese manga, Korean webtoons, and Chinese webcomics across adventure and fantasy genres.",
+    "ja": "LeerCapitulo は日本漫画・韓国ウェブトゥーン・中国ウェブコミックのスペイン語翻訳版を扱うアーカイブで、冒険・ファンタジーなどを中心に掲載。",
+    "ko": "LeerCapitulo는 모험·판타지 장르를 중심으로 일본 만화, 한국 웹툰, 중국 웹코믹의 스페인어 번역본을 수록한 라이브러리다."
   },
   "requestLimits": [
     {
@@ -80,11 +80,11 @@
         "ko": "LeerCapitulo"
       },
       "source.description": {
-        "zh-Hans": "西语读者能在这里读到日漫长篇，也能接着追韩国末世条漫或中国修炼连载。三地作品以西班牙语译本收录。",
-        "zh-Hant": "西語讀者在這裡能讀到日漫長篇，也能接著追韓國末日條漫或中國修練連載。三地作品都以西班牙語譯本收錄。",
-        "en": "Spanish translations run from long Japanese manga series to Korean post-apocalyptic webtoons and Chinese cultivation comics, with plenty of serialized adventure along the way.",
-        "ja": "日本の長編漫画、韓国の終末世界を描くウェブトゥーン、中国の修仙連載がスペイン語訳で読める。",
-        "ko": "일본 장편 만화부터 한국의 포스트 아포칼립스 웹툰, 중국의 수련 판타지 연재까지 스페인어 번역본으로 읽을 수 있다."
+        "zh-Hans": "LeerCapitulo 的西班牙语漫画书库收录日本漫画、韩国条漫与中国网络漫画的西语译本，涵盖冒险与奇幻题材。",
+        "zh-Hant": "LeerCapitulo 的西班牙語漫畫書庫收錄日本漫畫、韓國條漫與中國網路漫畫的西語譯本，涵蓋冒險與奇幻題材。",
+        "en": "LeerCapitulo provides a Spanish-language library translating Japanese manga, Korean webtoons, and Chinese webcomics across adventure and fantasy genres.",
+        "ja": "LeerCapitulo は日本漫画・韓国ウェブトゥーン・中国ウェブコミックのスペイン語翻訳版を扱うアーカイブで、冒険・ファンタジーなどを中心に掲載。",
+        "ko": "LeerCapitulo는 모험·판타지 장르를 중심으로 일본 만화, 한국 웹툰, 중국 웹코믹의 스페인어 번역본을 수록한 라이브러리다."
       },
       "listing.popular": {
         "zh-Hans": "热门",
@@ -1051,13 +1051,13 @@
   "presentation": {
     "texts": {
       "description": {
-        "zh-Hans": "西语读者能在这里读到日漫长篇，也能接着追韩国末世条漫或中国修炼连载。三地作品以西班牙语译本收录。",
-        "zh-Hant": "西語讀者在這裡能讀到日漫長篇，也能接著追韓國末日條漫或中國修練連載。三地作品都以西班牙語譯本收錄。",
-        "en": "Spanish translations run from long Japanese manga series to Korean post-apocalyptic webtoons and Chinese cultivation comics, with plenty of serialized adventure along the way.",
-        "ja": "日本の長編漫画、韓国の終末世界を描くウェブトゥーン、中国の修仙連載がスペイン語訳で読める。",
-        "ko": "일본 장편 만화부터 한국의 포스트 아포칼립스 웹툰, 중국의 수련 판타지 연재까지 스페인어 번역본으로 읽을 수 있다."
+        "zh-Hans": "LeerCapitulo 的西班牙语漫画书库收录日本漫画、韩国条漫与中国网络漫画的西语译本，涵盖冒险与奇幻题材。",
+        "zh-Hant": "LeerCapitulo 的西班牙語漫畫書庫收錄日本漫畫、韓國條漫與中國網路漫畫的西語譯本，涵蓋冒險與奇幻題材。",
+        "en": "LeerCapitulo provides a Spanish-language library translating Japanese manga, Korean webtoons, and Chinese webcomics across adventure and fantasy genres.",
+        "ja": "LeerCapitulo は日本漫画・韓国ウェブトゥーン・中国ウェブコミックのスペイン語翻訳版を扱うアーカイブで、冒険・ファンタジーなどを中心に掲載。",
+        "ko": "LeerCapitulo는 모험·판타지 장르를 중심으로 일본 만화, 한국 웹툰, 중국 웹코믹의 스페인어 번역본을 수록한 라이브러리다."
       }
     }
   },
-  "version": "0.1.3"
+  "version": "0.1.4"
 }

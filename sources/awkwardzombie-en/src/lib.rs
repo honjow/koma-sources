@@ -4,7 +4,7 @@ const ID: &str = "com.awkwardzombie.en.koma";
 const NAME: &str = "Awkward Zombie";
 const LANG: &str = "en";
 const BASE: &str = "https://www.awkwardzombie.com";
-const DESCRIPTION: &str = "Katie Tiedrich’s gag strips poke fun at the odd rules of video games, the ways characters react, and the things players do without thinking twice.";
+const DESCRIPTION: &str = "Awkward Zombie is an English-language webcomic by Katie Tiedrich about video game rules, characters and the things players do.";
 
 include!("runtime.rs");
 include!("protocol.rs");

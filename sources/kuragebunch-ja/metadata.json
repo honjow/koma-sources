@@ -279,11 +279,11 @@
         "ko": "くらげバンチ"
       },
       "source.description": {
-        "zh-Hans": "前黑道把家务做成一场硬仗，宅家兄妹则慢悠悠过日子。新潮社把《极主夫道》《不工作的两人》和一话完结的短篇放在一起，部分话限时公开。",
-        "zh-Hant": "前黑道把家事做成一場硬仗，宅在家的兄妹則慢悠悠過日子。新潮社匯集《極道主夫》《不工作的兩人》和一話完結的短篇，部分話數限時公開。",
-        "en": "A former yakuza tackles housework like a turf war, while two siblings take life at their own pace. Shinchosha pairs The Way of the Househusband and The Jobless Siblings with one-shots. Some chapters are available for a limited time.",
-        "ja": "元ヤクザが家事に全力を注ぐ『極主夫道』と、家でのんびり過ごす兄妹の『働かないふたり』。新潮社の連載と読み切りが揃い、一部の話は期間限定で公開される。",
-        "ko": "전직 야쿠자가 집안일에 전력을 다하는 《극주부도》와 집에서 느긋하게 지내는 남매를 그린 《일하지 않는 두 사람》. 신초샤의 연재작과 단편을 함께 볼 수 있으며 일부 회차는 기간 한정으로 공개된다."
+        "zh-Hans": "くらげバンチ是新潮社旗下的日语网络漫画杂志，刊载《极主夫道》《不工作的两人》等原创连载。",
+        "zh-Hant": "くらげバンチ是新潮社旗下的日語網路漫畫雜誌，刊載《極道主夫》《不工作的兩人》等原創連載。",
+        "en": "Kurage Bunch is Shinchosha’s Japanese-language web manga magazine. Its original serials include The Way of the Househusband and Hatarakanai Futari.",
+        "ja": "くらげバンチは新潮社が運営するウェブ漫画誌で、『極主夫道』『働かないふたり』などのオリジナル連載を掲載する。",
+        "ko": "쿠라게 번치는 신초샤가 운영하는 일본어 웹만화 잡지로, 《극주부도》와 《일하지 않는 두 사람》 등의 오리지널 연재작을 게재한다."
       },
       "source.author": {
         "zh-Hans": "Koma 书源贡献者",
@@ -302,11 +302,11 @@
     "ko": "くらげバンチ"
   },
   "localizedDescriptions": {
-    "zh-Hans": "前黑道把家务做成一场硬仗，宅家兄妹则慢悠悠过日子。新潮社把《极主夫道》《不工作的两人》和一话完结的短篇放在一起，部分话限时公开。",
-    "zh-Hant": "前黑道把家事做成一場硬仗，宅在家的兄妹則慢悠悠過日子。新潮社匯集《極道主夫》《不工作的兩人》和一話完結的短篇，部分話數限時公開。",
-    "en": "A former yakuza tackles housework like a turf war, while two siblings take life at their own pace. Shinchosha pairs The Way of the Househusband and The Jobless Siblings with one-shots. Some chapters are available for a limited time.",
-    "ja": "元ヤクザが家事に全力を注ぐ『極主夫道』と、家でのんびり過ごす兄妹の『働かないふたり』。新潮社の連載と読み切りが揃い、一部の話は期間限定で公開される。",
-    "ko": "전직 야쿠자가 집안일에 전력을 다하는 《극주부도》와 집에서 느긋하게 지내는 남매를 그린 《일하지 않는 두 사람》. 신초샤의 연재작과 단편을 함께 볼 수 있으며 일부 회차는 기간 한정으로 공개된다."
+    "zh-Hans": "くらげバンチ是新潮社旗下的日语网络漫画杂志，刊载《极主夫道》《不工作的两人》等原创连载。",
+    "zh-Hant": "くらげバンチ是新潮社旗下的日語網路漫畫雜誌，刊載《極道主夫》《不工作的兩人》等原創連載。",
+    "en": "Kurage Bunch is Shinchosha’s Japanese-language web manga magazine. Its original serials include The Way of the Househusband and Hatarakanai Futari.",
+    "ja": "くらげバンチは新潮社が運営するウェブ漫画誌で、『極主夫道』『働かないふたり』などのオリジナル連載を掲載する。",
+    "ko": "쿠라게 번치는 신초샤가 운영하는 일본어 웹만화 잡지로, 《극주부도》와 《일하지 않는 두 사람》 등의 오리지널 연재작을 게재한다."
   },
   "requestLimits": [
     {
@@ -318,17 +318,17 @@
       ]
     }
   ],
-  "version": "0.1.3",
+  "version": "0.1.4",
   "presentation": {
     "version": 1,
     "defaultLocale": "ja",
     "texts": {
       "description": {
-        "zh-Hans": "前黑道把家务做成一场硬仗，宅家兄妹则慢悠悠过日子。新潮社把《极主夫道》《不工作的两人》和一话完结的短篇放在一起，部分话限时公开。",
-        "zh-Hant": "前黑道把家事做成一場硬仗，宅在家的兄妹則慢悠悠過日子。新潮社匯集《極道主夫》《不工作的兩人》和一話完結的短篇，部分話數限時公開。",
-        "en": "A former yakuza tackles housework like a turf war, while two siblings take life at their own pace. Shinchosha pairs The Way of the Househusband and The Jobless Siblings with one-shots. Some chapters are available for a limited time.",
-        "ja": "元ヤクザが家事に全力を注ぐ『極主夫道』と、家でのんびり過ごす兄妹の『働かないふたり』。新潮社の連載と読み切りが揃い、一部の話は期間限定で公開される。",
-        "ko": "전직 야쿠자가 집안일에 전력을 다하는 《극주부도》와 집에서 느긋하게 지내는 남매를 그린 《일하지 않는 두 사람》. 신초샤의 연재작과 단편을 함께 볼 수 있으며 일부 회차는 기간 한정으로 공개된다."
+        "zh-Hans": "くらげバンチ是新潮社旗下的日语网络漫画杂志，刊载《极主夫道》《不工作的两人》等原创连载。",
+        "zh-Hant": "くらげバンチ是新潮社旗下的日語網路漫畫雜誌，刊載《極道主夫》《不工作的兩人》等原創連載。",
+        "en": "Kurage Bunch is Shinchosha’s Japanese-language web manga magazine. Its original serials include The Way of the Househusband and Hatarakanai Futari.",
+        "ja": "くらげバンチは新潮社が運営するウェブ漫画誌で、『極主夫道』『働かないふたり』などのオリジナル連載を掲載する。",
+        "ko": "쿠라게 번치는 신초샤가 운영하는 일본어 웹만화 잡지로, 《극주부도》와 《일하지 않는 두 사람》 등의 오리지널 연재작을 게재한다."
       }
     }
   }

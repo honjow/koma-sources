@@ -26,7 +26,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "真人扮演動畫和遊戲角色，將妝容、服裝與場景拍成一整套寫真。圖集有 R-15 與 R-18 分級，部分僅供成年人。",
+    description: "紳士會所收錄動畫與遊戲角色主題的中文真人角色扮演攝影圖集，包含 R-15 與 R-18 成人向內容。",
     content_rating: "unknown",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

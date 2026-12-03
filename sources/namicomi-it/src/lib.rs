@@ -19,7 +19,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "it",
     author: "Koma source contributors",
-    description: "Full-color romance and magical fantasy share NamiComi’s Italian catalogue with illustrated holiday shorts. Read the public chapters of Italian originals and translations.",
+    description: "The Italian catalog of NamiComi, a platform for self-published comics. It lists works published by their creators, some of which also have editions in other languages.",
     content_rating: "safe",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

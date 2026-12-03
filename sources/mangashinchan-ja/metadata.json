@@ -2,7 +2,7 @@
   "id": "com.mangashinchan.ja.koma",
   "sourceId": "com.mangashinchan.ja.koma",
   "name": "まんがクレヨンしんちゃん.com",
-  "version": "0.1.3",
+  "version": "0.1.4",
   "language": "ja",
   "homepage": "https://manga-shinchan.com",
   "nsfw": false,
@@ -343,11 +343,11 @@
         "ko": "짱구는 못말려 만화 (공식)"
       },
       "source.description": {
-        "zh-Hans": "双叶社刊出的臼井仪人《蜡笔小新》和野原一家系列，写小新把平凡日子搅得鸡飞狗跳。衍生作里，塚原洋一还让爸爸广志认真研究上班午饭。公开话会轮换。",
-        "zh-Hant": "雙葉社刊出的臼井儀人《蠟筆小新》和野原一家系列，寫小新把平凡日子鬧得雞飛狗跳。衍生作裡，塚原洋一還讓爸爸廣志認真研究上班午餐。公開話數會輪替。",
-        "en": "Futabasha brings together Yoshito Usui’s Crayon Shin-chan and the Nohara family’s spin-offs. Shin-chan turns ordinary days upside down, while Yōichi Tsukahara gives Dad his own quest for a satisfying workday lunch. Public chapters rotate.",
-        "ja": "しんのすけが野原家の日常をかき回す、臼井儀人の『クレヨンしんちゃん』と双葉社のシリーズ作品。塚原洋一のスピンオフでは、父ちゃんが仕事の合間の昼メシにこだわる。公開話は順次入れ替わる。",
-        "ko": "우스이 요시토의 《크레용 신짱》과 후타바샤의 짱구네 가족 시리즈. 짱구가 평범한 하루를 뒤집어 놓고, 쓰카하라 요이치의 외전에서는 아빠 히로시가 직장인의 점심 한 끼에 진심을 다한다. 공개 회차는 순차적으로 바뀐다."
+        "zh-Hans": "日本双叶社运营的《蜡笔小新》官方漫画网站，刊载野原一家相关的日语漫画及系列衍生作品。",
+        "zh-Hant": "日本雙葉社營運的《蠟筆小新》官方漫畫網站，刊載野原一家相關的日語漫畫及系列衍生作品。",
+        "en": "Futabasha’s official Crayon Shin-chan comics site publishes Japanese-language comics about the Nohara family and spin-offs from the series.",
+        "ja": "双葉社が運営する『クレヨンしんちゃん』の公式漫画サイト。野原一家を描く日本語の漫画やシリーズのスピンオフ作品を掲載する。",
+        "ko": "일본 후타바샤가 운영하는 《크레용 신짱》 공식 만화 사이트로, 노하라 가족을 다룬 일본어 만화와 시리즈의 파생작을 게재한다."
       },
       "listing.popular": {
         "zh-Hans": "作品目录",
@@ -369,11 +369,11 @@
         "ko": "짱구는 못말려 만화 (공식)"
       },
       "description": {
-        "zh-Hans": "双叶社刊出的臼井仪人《蜡笔小新》和野原一家系列，写小新把平凡日子搅得鸡飞狗跳。衍生作里，塚原洋一还让爸爸广志认真研究上班午饭。公开话会轮换。",
-        "zh-Hant": "雙葉社刊出的臼井儀人《蠟筆小新》和野原一家系列，寫小新把平凡日子鬧得雞飛狗跳。衍生作裡，塚原洋一還讓爸爸廣志認真研究上班午餐。公開話數會輪替。",
-        "en": "Futabasha brings together Yoshito Usui’s Crayon Shin-chan and the Nohara family’s spin-offs. Shin-chan turns ordinary days upside down, while Yōichi Tsukahara gives Dad his own quest for a satisfying workday lunch. Public chapters rotate.",
-        "ja": "しんのすけが野原家の日常をかき回す、臼井儀人の『クレヨンしんちゃん』と双葉社のシリーズ作品。塚原洋一のスピンオフでは、父ちゃんが仕事の合間の昼メシにこだわる。公開話は順次入れ替わる。",
-        "ko": "우스이 요시토의 《크레용 신짱》과 후타바샤의 짱구네 가족 시리즈. 짱구가 평범한 하루를 뒤집어 놓고, 쓰카하라 요이치의 외전에서는 아빠 히로시가 직장인의 점심 한 끼에 진심을 다한다. 공개 회차는 순차적으로 바뀐다."
+        "zh-Hans": "日本双叶社运营的《蜡笔小新》官方漫画网站，刊载野原一家相关的日语漫画及系列衍生作品。",
+        "zh-Hant": "日本雙葉社營運的《蠟筆小新》官方漫畫網站，刊載野原一家相關的日語漫畫及系列衍生作品。",
+        "en": "Futabasha’s official Crayon Shin-chan comics site publishes Japanese-language comics about the Nohara family and spin-offs from the series.",
+        "ja": "双葉社が運営する『クレヨンしんちゃん』の公式漫画サイト。野原一家を描く日本語の漫画やシリーズのスピンオフ作品を掲載する。",
+        "ko": "일본 후타바샤가 운영하는 《크레용 신짱》 공식 만화 사이트로, 노하라 가족을 다룬 일본어 만화와 시리즈의 파생작을 게재한다."
       },
       "author": {
         "zh-Hans": "Koma 书源贡献者",
@@ -418,10 +418,10 @@
     "imageProcessorCrate": "koma_shinchan_speedbinb_processor"
   },
   "localizedDescriptions": {
-    "zh-Hans": "双叶社刊出的臼井仪人《蜡笔小新》和野原一家系列，写小新把平凡日子搅得鸡飞狗跳。衍生作里，塚原洋一还让爸爸广志认真研究上班午饭。公开话会轮换。",
-    "zh-Hant": "雙葉社刊出的臼井儀人《蠟筆小新》和野原一家系列，寫小新把平凡日子鬧得雞飛狗跳。衍生作裡，塚原洋一還讓爸爸廣志認真研究上班午餐。公開話數會輪替。",
-    "en": "Futabasha brings together Yoshito Usui’s Crayon Shin-chan and the Nohara family’s spin-offs. Shin-chan turns ordinary days upside down, while Yōichi Tsukahara gives Dad his own quest for a satisfying workday lunch. Public chapters rotate.",
-    "ja": "しんのすけが野原家の日常をかき回す、臼井儀人の『クレヨンしんちゃん』と双葉社のシリーズ作品。塚原洋一のスピンオフでは、父ちゃんが仕事の合間の昼メシにこだわる。公開話は順次入れ替わる。",
-    "ko": "우스이 요시토의 《크레용 신짱》과 후타바샤의 짱구네 가족 시리즈. 짱구가 평범한 하루를 뒤집어 놓고, 쓰카하라 요이치의 외전에서는 아빠 히로시가 직장인의 점심 한 끼에 진심을 다한다. 공개 회차는 순차적으로 바뀐다."
+    "zh-Hans": "日本双叶社运营的《蜡笔小新》官方漫画网站，刊载野原一家相关的日语漫画及系列衍生作品。",
+    "zh-Hant": "日本雙葉社營運的《蠟筆小新》官方漫畫網站，刊載野原一家相關的日語漫畫及系列衍生作品。",
+    "en": "Futabasha’s official Crayon Shin-chan comics site publishes Japanese-language comics about the Nohara family and spin-offs from the series.",
+    "ja": "双葉社が運営する『クレヨンしんちゃん』の公式漫画サイト。野原一家を描く日本語の漫画やシリーズのスピンオフ作品を掲載する。",
+    "ko": "일본 후타바샤가 운영하는 《크레용 신짱》 공식 만화 사이트로, 노하라 가족을 다룬 일본어 만화와 시리즈의 파생작을 게재한다."
   }
 }

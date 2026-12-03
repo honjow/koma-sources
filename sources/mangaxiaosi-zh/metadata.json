@@ -48,32 +48,32 @@
     "defaultLocale": "zh-Hans",
     "messages": {
       "source.description": {
-        "zh-Hans": "办公室、居酒屋和城市公寓，常是这些成人韩漫的开场。以现代人际关系和恋爱为主的彩色条漫，大多是分话连载的中文译本。",
-        "zh-Hant": "辦公室、居酒屋和都會公寓，常是這些成人韓漫的開場。內容多是現代人際關係和戀愛題材，以彩色條漫的中文譯本分話連載。",
-        "en": "Offices, bars, and city apartments set the scene for these adult Korean webtoons in Chinese translation. Modern relationships and romance play out in full-color installments.",
-        "ja": "オフィスや居酒屋、街中のアパートから始まる、韓国の成人向けウェブトゥーンの中国語訳。現代の人間関係や恋愛をカラーの連載で描く作品が中心。",
-        "ko": "사무실과 선술집, 도심의 아파트에서 이야기가 시작되는 경우가 많다. 현대의 인간관계와 로맨스를 그린 한국 성인 컬러 웹툰의 중국어 연재 번역본이 중심이다."
+        "zh-Hans": "漫小肆（MangaXiaosi）刊载韩国全彩成人条漫的中文译本，内容聚焦现代都市生活与恋爱关系。",
+        "zh-Hant": "漫小肆（MangaXiaosi）刊載韓國全彩成人條漫的中文譯本，內容聚焦現代都市生活與戀愛關係。",
+        "en": "MangaXiaosi focuses on Chinese translations of Korean full-color adult webtoons centered on contemporary urban life and relationships.",
+        "ja": "漫小肆（MangaXiaosi）は韓国フルカラー成人向けウェブトゥーンの中国語翻訳版を中心に、現代都市生活や恋愛関係を描く作品を掲載。",
+        "ko": "만샤오쓰(MangaXiaosi)는 현대 도시 생활과 연애 관계를 다룬 한국 풀컬러 성인 웹툰의 중국어 번역본을 게재한다."
       }
     }
   },
-  "version": "0.1.14",
+  "version": "0.1.15",
   "localizedDescriptions": {
-    "zh-Hans": "办公室、居酒屋和城市公寓，常是这些成人韩漫的开场。以现代人际关系和恋爱为主的彩色条漫，大多是分话连载的中文译本。",
-    "zh-Hant": "辦公室、居酒屋和都會公寓，常是這些成人韓漫的開場。內容多是現代人際關係和戀愛題材，以彩色條漫的中文譯本分話連載。",
-    "en": "Offices, bars, and city apartments set the scene for these adult Korean webtoons in Chinese translation. Modern relationships and romance play out in full-color installments.",
-    "ja": "オフィスや居酒屋、街中のアパートから始まる、韓国の成人向けウェブトゥーンの中国語訳。現代の人間関係や恋愛をカラーの連載で描く作品が中心。",
-    "ko": "사무실과 선술집, 도심의 아파트에서 이야기가 시작되는 경우가 많다. 현대의 인간관계와 로맨스를 그린 한국 성인 컬러 웹툰의 중국어 연재 번역본이 중심이다."
+    "zh-Hans": "漫小肆（MangaXiaosi）刊载韩国全彩成人条漫的中文译本，内容聚焦现代都市生活与恋爱关系。",
+    "zh-Hant": "漫小肆（MangaXiaosi）刊載韓國全彩成人條漫的中文譯本，內容聚焦現代都市生活與戀愛關係。",
+    "en": "MangaXiaosi focuses on Chinese translations of Korean full-color adult webtoons centered on contemporary urban life and relationships.",
+    "ja": "漫小肆（MangaXiaosi）は韓国フルカラー成人向けウェブトゥーンの中国語翻訳版を中心に、現代都市生活や恋愛関係を描く作品を掲載。",
+    "ko": "만샤오쓰(MangaXiaosi)는 현대 도시 생활과 연애 관계를 다룬 한국 풀컬러 성인 웹툰의 중국어 번역본을 게재한다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hans",
     "texts": {
       "description": {
-        "zh-Hans": "办公室、居酒屋和城市公寓，常是这些成人韩漫的开场。以现代人际关系和恋爱为主的彩色条漫，大多是分话连载的中文译本。",
-        "zh-Hant": "辦公室、居酒屋和都會公寓，常是這些成人韓漫的開場。內容多是現代人際關係和戀愛題材，以彩色條漫的中文譯本分話連載。",
-        "en": "Offices, bars, and city apartments set the scene for these adult Korean webtoons in Chinese translation. Modern relationships and romance play out in full-color installments.",
-        "ja": "オフィスや居酒屋、街中のアパートから始まる、韓国の成人向けウェブトゥーンの中国語訳。現代の人間関係や恋愛をカラーの連載で描く作品が中心。",
-        "ko": "사무실과 선술집, 도심의 아파트에서 이야기가 시작되는 경우가 많다. 현대의 인간관계와 로맨스를 그린 한국 성인 컬러 웹툰의 중국어 연재 번역본이 중심이다."
+        "zh-Hans": "漫小肆（MangaXiaosi）刊载韩国全彩成人条漫的中文译本，内容聚焦现代都市生活与恋爱关系。",
+        "zh-Hant": "漫小肆（MangaXiaosi）刊載韓國全彩成人條漫的中文譯本，內容聚焦現代都市生活與戀愛關係。",
+        "en": "MangaXiaosi focuses on Chinese translations of Korean full-color adult webtoons centered on contemporary urban life and relationships.",
+        "ja": "漫小肆（MangaXiaosi）は韓国フルカラー成人向けウェブトゥーンの中国語翻訳版を中心に、現代都市生活や恋愛関係を描く作品を掲載。",
+        "ko": "만샤오쓰(MangaXiaosi)는 현대 도시 생활과 연애 관계를 다룬 한국 풀컬러 성인 웹툰의 중국어 번역본을 게재한다."
       }
     }
   }

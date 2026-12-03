@@ -1,15 +1,15 @@
 {
   "localizedDescriptions": {
-    "zh-Hans": "为了躲开追捕，蒙面的法师西斯尔加入一支猎魔小队。一路上她没想到，这群佣兵会让她慢慢学会信任别人。梅格·西弗鲁德的奇幻连载，作者注明适合青少年及以上读者。",
-    "zh-Hant": "為了躲開追捕，蒙面的法師西斯爾加入一支獵魔小隊。她沒想到，這群傭兵會讓她慢慢學會信任別人。梅格・西弗魯德的奇幻連載，作者註明適合青少年及以上讀者。",
-    "en": "On the run, the masked mage Thistle joins a band of monster hunters. Their loyalty takes her by surprise and helps her learn to trust the people around her. Meg Syverud’s fantasy serial is rated PG-13 by the creator.",
-    "ja": "追手から逃れるため、仮面の魔法使いシスルは魔物狩りの一団に加わる。思いがけない仲間の優しさに触れ、少しずつ人を信じるようになる。メグ・シヴァルードの連載ファンタジーで、作者による対象年齢の目安は13歳以上。",
-    "ko": "쫓기는 신세가 된 가면 쓴 마법사 시슬은 괴물 사냥꾼 무리에 합류한다. 뜻밖에 따뜻한 동료들을 만나면서 조금씩 다른 사람을 믿게 된다. 메그 시버루드의 판타지 연재작으로, 작가는 13세 이상을 권한다."
+    "zh-Hans": "梅格·西弗鲁德创作的英文奇幻网络漫画，围绕蒙面法师西斯尔及其加入的猎魔小队展开。",
+    "zh-Hant": "梅格·西弗魯德創作的英文奇幻網路漫畫，圍繞蒙面法師西斯爾及其加入的獵魔小隊展開。",
+    "en": "Daughter of the Lilies is an English-language fantasy webcomic created by Meg Syverud. It follows a masked mage named Thistle and the band of monster hunters she joins.",
+    "ja": "『Daughter of the Lilies』はメグ・シヴァルードが創作した英語のファンタジーウェブ漫画で、仮面の魔法使いシスルと、彼女が加わった怪物退治の一団を描く。",
+    "ko": "《도터 오브 더 릴리스》는 메그 시버루드가 창작한 영어 판타지 웹 만화로, 가면을 쓴 마법사 시슬과 그가 합류한 괴물 사냥단의 이야기다."
   },
   "id": "com.daughterofthelilies.en.koma",
   "sourceId": "com.daughterofthelilies.en.koma",
   "name": "Daughter of the Lilies",
-  "version": "0.1.3",
+  "version": "0.1.4",
   "language": "en",
   "homepage": "https://www.daughterofthelilies.com/chapter/book-i-a-girl-with-no-face/",
   "author": "Koma source contributors",
@@ -46,11 +46,11 @@
         "ko": "Daughter of the Lilies"
       },
       "description": {
-        "zh-Hans": "为了躲开追捕，蒙面的法师西斯尔加入一支猎魔小队。一路上她没想到，这群佣兵会让她慢慢学会信任别人。梅格·西弗鲁德的奇幻连载，作者注明适合青少年及以上读者。",
-        "zh-Hant": "為了躲開追捕，蒙面的法師西斯爾加入一支獵魔小隊。她沒想到，這群傭兵會讓她慢慢學會信任別人。梅格・西弗魯德的奇幻連載，作者註明適合青少年及以上讀者。",
-        "en": "On the run, the masked mage Thistle joins a band of monster hunters. Their loyalty takes her by surprise and helps her learn to trust the people around her. Meg Syverud’s fantasy serial is rated PG-13 by the creator.",
-        "ja": "追手から逃れるため、仮面の魔法使いシスルは魔物狩りの一団に加わる。思いがけない仲間の優しさに触れ、少しずつ人を信じるようになる。メグ・シヴァルードの連載ファンタジーで、作者による対象年齢の目安は13歳以上。",
-        "ko": "쫓기는 신세가 된 가면 쓴 마법사 시슬은 괴물 사냥꾼 무리에 합류한다. 뜻밖에 따뜻한 동료들을 만나면서 조금씩 다른 사람을 믿게 된다. 메그 시버루드의 판타지 연재작으로, 작가는 13세 이상을 권한다."
+        "zh-Hans": "梅格·西弗鲁德创作的英文奇幻网络漫画，围绕蒙面法师西斯尔及其加入的猎魔小队展开。",
+        "zh-Hant": "梅格·西弗魯德創作的英文奇幻網路漫畫，圍繞蒙面法師西斯爾及其加入的獵魔小隊展開。",
+        "en": "Daughter of the Lilies is an English-language fantasy webcomic created by Meg Syverud. It follows a masked mage named Thistle and the band of monster hunters she joins.",
+        "ja": "『Daughter of the Lilies』はメグ・シヴァルードが創作した英語のファンタジーウェブ漫画で、仮面の魔法使いシスルと、彼女が加わった怪物退治の一団を描く。",
+        "ko": "《도터 오브 더 릴리스》는 메그 시버루드가 창작한 영어 판타지 웹 만화로, 가면을 쓴 마법사 시슬과 그가 합류한 괴물 사냥단의 이야기다."
       }
     }
   },
@@ -248,11 +248,11 @@
         "ko": "최신순"
       },
       "source.description": {
-        "zh-Hans": "为了躲开追捕，蒙面的法师西斯尔加入一支猎魔小队。一路上她没想到，这群佣兵会让她慢慢学会信任别人。梅格·西弗鲁德的奇幻连载，作者注明适合青少年及以上读者。",
-        "zh-Hant": "為了躲開追捕，蒙面的法師西斯爾加入一支獵魔小隊。她沒想到，這群傭兵會讓她慢慢學會信任別人。梅格・西弗魯德的奇幻連載，作者註明適合青少年及以上讀者。",
-        "en": "On the run, the masked mage Thistle joins a band of monster hunters. Their loyalty takes her by surprise and helps her learn to trust the people around her. Meg Syverud’s fantasy serial is rated PG-13 by the creator.",
-        "ja": "追手から逃れるため、仮面の魔法使いシスルは魔物狩りの一団に加わる。思いがけない仲間の優しさに触れ、少しずつ人を信じるようになる。メグ・シヴァルードの連載ファンタジーで、作者による対象年齢の目安は13歳以上。",
-        "ko": "쫓기는 신세가 된 가면 쓴 마법사 시슬은 괴물 사냥꾼 무리에 합류한다. 뜻밖에 따뜻한 동료들을 만나면서 조금씩 다른 사람을 믿게 된다. 메그 시버루드의 판타지 연재작으로, 작가는 13세 이상을 권한다."
+        "zh-Hans": "梅格·西弗鲁德创作的英文奇幻网络漫画，围绕蒙面法师西斯尔及其加入的猎魔小队展开。",
+        "zh-Hant": "梅格·西弗魯德創作的英文奇幻網路漫畫，圍繞蒙面法師西斯爾及其加入的獵魔小隊展開。",
+        "en": "Daughter of the Lilies is an English-language fantasy webcomic created by Meg Syverud. It follows a masked mage named Thistle and the band of monster hunters she joins.",
+        "ja": "『Daughter of the Lilies』はメグ・シヴァルードが創作した英語のファンタジーウェブ漫画で、仮面の魔法使いシスルと、彼女が加わった怪物退治の一団を描く。",
+        "ko": "《도터 오브 더 릴리스》는 메그 시버루드가 창작한 영어 판타지 웹 만화로, 가면을 쓴 마법사 시슬과 그가 합류한 괴물 사냥단의 이야기다."
       },
       "status.ongoing": {
         "zh-Hans": "连载中",

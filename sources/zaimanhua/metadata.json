@@ -31,32 +31,32 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "收录国产网漫连载，也有日漫和韩漫的中文译本。部分章节受原站阅读权限限制。",
-        "zh-Hant": "收錄中國原創網漫，也有日漫及韓漫的中文譯本。部分章節須符合原站的閱讀資格。",
-        "en": "Original Chinese webcomics run alongside Chinese translations of Japanese manga and Korean comics. Some chapters have access restrictions set by the site.",
-        "ja": "中国のオリジナルウェブ漫画に加え、日本・韓国漫画の中国語訳も収録。一部の話には配信元の閲覧制限がある。",
-        "ko": "중국 창작 웹만화와 일본·한국 만화의 중국어 번역본을 함께 볼 수 있다. 일부 회차는 원래 사이트의 열람 조건을 충족해야 한다."
+        "zh-Hans": "再漫画收录中国网络连载及日语、韩语漫画中文译作并设有章节评论，部分章节受原站阅读权限限制。",
+        "zh-Hant": "再漫畫收錄中國網路連載及日語、韓語漫畫中文譯作並設有章節評論，部分章節受原站閱讀權限限制。",
+        "en": "ZaiManhua carries Chinese webcomics alongside Chinese translations of Japanese and Korean manga with chapter comments; selected chapters have origin access restrictions.",
+        "ja": "再漫画は中国のウェブ連載および日韓漫画の中国語翻訳版と各話コメントを収録しており、一部話数にはサイト側の閲覧制限がある。",
+        "ko": "자이만화(ZaiManhua)는 중국 웹연재작과 한·일 만화의 중국어 번역본 및 회차 댓글을 제공하며 일부 회차에는 원사이트 열람 제한이 있다."
       }
     }
   },
-  "version": "0.1.18",
+  "version": "0.1.19",
   "localizedDescriptions": {
-    "zh-Hans": "收录国产网漫连载，也有日漫和韩漫的中文译本。部分章节受原站阅读权限限制。",
-    "zh-Hant": "收錄中國原創網漫，也有日漫及韓漫的中文譯本。部分章節須符合原站的閱讀資格。",
-    "en": "Original Chinese webcomics run alongside Chinese translations of Japanese manga and Korean comics. Some chapters have access restrictions set by the site.",
-    "ja": "中国のオリジナルウェブ漫画に加え、日本・韓国漫画の中国語訳も収録。一部の話には配信元の閲覧制限がある。",
-    "ko": "중국 창작 웹만화와 일본·한국 만화의 중국어 번역본을 함께 볼 수 있다. 일부 회차는 원래 사이트의 열람 조건을 충족해야 한다."
+    "zh-Hans": "再漫画收录中国网络连载及日语、韩语漫画中文译作并设有章节评论，部分章节受原站阅读权限限制。",
+    "zh-Hant": "再漫畫收錄中國網路連載及日語、韓語漫畫中文譯作並設有章節評論，部分章節受原站閱讀權限限制。",
+    "en": "ZaiManhua carries Chinese webcomics alongside Chinese translations of Japanese and Korean manga with chapter comments; selected chapters have origin access restrictions.",
+    "ja": "再漫画は中国のウェブ連載および日韓漫画の中国語翻訳版と各話コメントを収録しており、一部話数にはサイト側の閲覧制限がある。",
+    "ko": "자이만화(ZaiManhua)는 중국 웹연재작과 한·일 만화의 중국어 번역본 및 회차 댓글을 제공하며 일부 회차에는 원사이트 열람 제한이 있다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hant",
     "texts": {
       "description": {
-        "zh-Hans": "收录国产网漫连载，也有日漫和韩漫的中文译本。部分章节受原站阅读权限限制。",
-        "zh-Hant": "收錄中國原創網漫，也有日漫及韓漫的中文譯本。部分章節須符合原站的閱讀資格。",
-        "en": "Original Chinese webcomics run alongside Chinese translations of Japanese manga and Korean comics. Some chapters have access restrictions set by the site.",
-        "ja": "中国のオリジナルウェブ漫画に加え、日本・韓国漫画の中国語訳も収録。一部の話には配信元の閲覧制限がある。",
-        "ko": "중국 창작 웹만화와 일본·한국 만화의 중국어 번역본을 함께 볼 수 있다. 일부 회차는 원래 사이트의 열람 조건을 충족해야 한다."
+        "zh-Hans": "再漫画收录中国网络连载及日语、韩语漫画中文译作并设有章节评论，部分章节受原站阅读权限限制。",
+        "zh-Hant": "再漫畫收錄中國網路連載及日語、韓語漫畫中文譯作並設有章節評論，部分章節受原站閱讀權限限制。",
+        "en": "ZaiManhua carries Chinese webcomics alongside Chinese translations of Japanese and Korean manga with chapter comments; selected chapters have origin access restrictions.",
+        "ja": "再漫画は中国のウェブ連載および日韓漫画の中国語翻訳版と各話コメントを収録しており、一部話数にはサイト側の閲覧制限がある。",
+        "ko": "자이만화(ZaiManhua)는 중국 웹연재작과 한·일 만화의 중국어 번역본 및 회차 댓글을 제공하며 일부 회차에는 원사이트 열람 제한이 있다."
       }
     }
   }

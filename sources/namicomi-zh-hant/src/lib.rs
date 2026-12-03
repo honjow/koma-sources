@@ -14,7 +14,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh-Hant",
     author: "Koma",
-    description: "繁中獨立漫畫有都市懸疑、奇幻與情感題材，也有海外條漫的繁中譯本。同一個故事有時會發行不同語言的版本，這裡可讀繁中公開回次。",
+    description: "獨立漫畫自出版平台 NamiComi 的繁體中文書目，收錄創作者發表的作品，部分作品另有其他語言版本。",
     content_rating: "safe",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

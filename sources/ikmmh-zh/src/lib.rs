@@ -18,7 +18,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     language: "zh",
     author: "Koma",
     description:
-        "从修炼升级的国产玄幻长篇，到画成彩色条漫的韩国奇幻译作，常见的是弱小主角一路逆袭的故事。含成人向作品，部分地区可能无法阅读。",
+        "爱看漫（IKMMH）的中文目录收录中国玄幻连载与韩国奇幻条漫译本，包含成人向作品，部分地区受原站访问限制。",
     content_rating: "nsfw",
 };
 #[allow(dead_code)]

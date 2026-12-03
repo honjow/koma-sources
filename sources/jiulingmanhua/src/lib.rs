@@ -64,7 +64,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "日漫既有單行本也有獨立短篇，還能找到韓漫中文譯本和中國原創連載。校園戀愛、冒險和科幻都有，也收錄成人向作品。",
+    description: "90漫畫網匯集日本漫畫單行本與獨立短篇，並收錄韓國條漫與國產連載的中文版本，題材涵蓋戀愛、冒險與科幻，含成人向作品。",
     content_rating: "nsfw",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

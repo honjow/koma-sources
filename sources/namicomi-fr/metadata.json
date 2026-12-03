@@ -1,5 +1,5 @@
 {
-  "version": "0.1.3",
+  "version": "0.1.4",
   "identity": {
     "mihon": {
       "sourceIds": [
@@ -31,22 +31,22 @@
   },
   "homepage": "https://namicomi.com/fr",
   "localizedDescriptions": {
-    "zh-Hans": "法语独立漫画里既有异世界冒险，也有几格就讲完的荒诞笑话和轻松的恋爱日常。原创与法译连载目前公开的章节都能读。",
-    "zh-Hant": "法語獨立漫畫既有異世界冒險，也有幾格就說完的荒誕笑話和輕鬆的戀愛日常。原創與法譯連載可讀目前公開的回次。",
-    "en": "An offbeat joke told in a few panels, a low-key romance, a full fantasy adventure: all turn up among NamiComi’s indie comics in French. Read the public chapters of French originals and translations.",
-    "ja": "異世界の冒険もあれば、数コマで終わる不条理ギャグや気軽な恋愛日常ものもある。フランス語で発表されたオリジナルや翻訳連載は、公開話を読める。",
-    "ko": "프랑스어 독립 만화에는 이세계 모험부터 몇 컷으로 끝나는 엉뚱한 개그, 가벼운 일상 로맨스까지 있다. 프랑스어 창작 만화와 번역 연재의 공개 회차를 볼 수 있다."
+    "zh-Hans": "独立漫画自出版平台 NamiComi 的法语书目，收录创作者发布的作品，部分作品另有其他语种版本。",
+    "zh-Hant": "獨立漫畫自出版平台 NamiComi 的法語書目，收錄創作者發表的作品，部分作品另有其他語言版本。",
+    "en": "The French catalog of NamiComi, a platform for self-published comics. It lists works published by their creators, some of which also have editions in other languages.",
+    "ja": "漫画の自主出版プラットフォームNamiComiのフランス語作品一覧。作者が公開した漫画を収録し、一部の作品には他言語版もある。",
+    "ko": "만화 자가 출판 플랫폼 NamiComi의 프랑스어 작품 목록이다. 창작자가 직접 공개한 만화를 수록하며, 일부 작품은 다른 언어로도 발행된다."
   },
   "localization": {
     "version": 1,
     "defaultLocale": "en",
     "messages": {
       "source.description": {
-        "zh-Hans": "法语独立漫画里既有异世界冒险，也有几格就讲完的荒诞笑话和轻松的恋爱日常。原创与法译连载目前公开的章节都能读。",
-        "zh-Hant": "法語獨立漫畫既有異世界冒險，也有幾格就說完的荒誕笑話和輕鬆的戀愛日常。原創與法譯連載可讀目前公開的回次。",
-        "en": "An offbeat joke told in a few panels, a low-key romance, a full fantasy adventure: all turn up among NamiComi’s indie comics in French. Read the public chapters of French originals and translations.",
-        "ja": "異世界の冒険もあれば、数コマで終わる不条理ギャグや気軽な恋愛日常ものもある。フランス語で発表されたオリジナルや翻訳連載は、公開話を読める。",
-        "ko": "프랑스어 독립 만화에는 이세계 모험부터 몇 컷으로 끝나는 엉뚱한 개그, 가벼운 일상 로맨스까지 있다. 프랑스어 창작 만화와 번역 연재의 공개 회차를 볼 수 있다."
+        "zh-Hans": "独立漫画自出版平台 NamiComi 的法语书目，收录创作者发布的作品，部分作品另有其他语种版本。",
+        "zh-Hant": "獨立漫畫自出版平台 NamiComi 的法語書目，收錄創作者發表的作品，部分作品另有其他語言版本。",
+        "en": "The French catalog of NamiComi, a platform for self-published comics. It lists works published by their creators, some of which also have editions in other languages.",
+        "ja": "漫画の自主出版プラットフォームNamiComiのフランス語作品一覧。作者が公開した漫画を収録し、一部の作品には他言語版もある。",
+        "ko": "만화 자가 출판 플랫폼 NamiComi의 프랑스어 작품 목록이다. 창작자가 직접 공개한 만화를 수록하며, 일부 작품은 다른 언어로도 발행된다."
       },
       "listing.popular": {
         "zh-Hans": "热门漫画",
@@ -505,11 +505,11 @@
         "ko": "NamiComi"
       },
       "description": {
-        "zh-Hans": "法语独立漫画里既有异世界冒险，也有几格就讲完的荒诞笑话和轻松的恋爱日常。原创与法译连载目前公开的章节都能读。",
-        "zh-Hant": "法語獨立漫畫既有異世界冒險，也有幾格就說完的荒誕笑話和輕鬆的戀愛日常。原創與法譯連載可讀目前公開的回次。",
-        "en": "An offbeat joke told in a few panels, a low-key romance, a full fantasy adventure: all turn up among NamiComi’s indie comics in French. Read the public chapters of French originals and translations.",
-        "ja": "異世界の冒険もあれば、数コマで終わる不条理ギャグや気軽な恋愛日常ものもある。フランス語で発表されたオリジナルや翻訳連載は、公開話を読める。",
-        "ko": "프랑스어 독립 만화에는 이세계 모험부터 몇 컷으로 끝나는 엉뚱한 개그, 가벼운 일상 로맨스까지 있다. 프랑스어 창작 만화와 번역 연재의 공개 회차를 볼 수 있다."
+        "zh-Hans": "独立漫画自出版平台 NamiComi 的法语书目，收录创作者发布的作品，部分作品另有其他语种版本。",
+        "zh-Hant": "獨立漫畫自出版平台 NamiComi 的法語書目，收錄創作者發表的作品，部分作品另有其他語言版本。",
+        "en": "The French catalog of NamiComi, a platform for self-published comics. It lists works published by their creators, some of which also have editions in other languages.",
+        "ja": "漫画の自主出版プラットフォームNamiComiのフランス語作品一覧。作者が公開した漫画を収録し、一部の作品には他言語版もある。",
+        "ko": "만화 자가 출판 플랫폼 NamiComi의 프랑스어 작품 목록이다. 창작자가 직접 공개한 만화를 수록하며, 일부 작품은 다른 언어로도 발행된다."
       },
       "author": {
         "zh-Hans": "Koma 书源贡献者",

@@ -5,32 +5,32 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "洪门弟子无尘还有一段游戏主线以外的往事。《悲运的徒弟，无尘》和两集《恸哭的星》出自《剑灵》台服官方漫画。",
-        "zh-Hant": "洪門弟子無塵還有一段遊戲主線之外的往事。《悲運的徒弟，無塵》和兩集《慟哭的星》出自《劍靈》台服官方漫畫。",
-        "en": "The Blade & Soul comics released for Taiwan tell the story of Hongmoon disciple Musung’s past in 《悲運的徒弟，無塵》 and two installments of 《慟哭的星》.",
-        "ja": "洪門の弟子・無塵の過去を描く『ブレイドアンドソウル』台湾版の公式外伝漫画。『悲運的徒弟，無塵』と『慟哭的星』の第1集・第2集を収録。",
-        "ko": "홍문파 제자 무성의 과거를 그린 《블레이드 & 소울》 대만판 공식 외전 만화. 《悲運的徒弟，無塵》과 《慟哭的星》 1·2편을 담았다."
+        "zh-Hans": "网络游戏《剑灵》台湾官网的繁体中文外传漫画，以洪门弟子无尘的过往经历为主线。",
+        "zh-Hant": "網路遊戲《劍靈》臺灣官網的繁體中文外傳漫畫，以洪門弟子無塵的過往經歷為主線。",
+        "en": "The Taiwanese official site for Blade & Soul publishes Traditional Chinese side-story comics about the past of the Hongmoon disciple Musung.",
+        "ja": "オンラインゲーム『ブレイドアンドソウル』の台湾公式サイトに掲載される繁体字中国語の外伝漫画。ホン門の弟子ムソンの過去を描く。",
+        "ko": "온라인 게임 《블레이드 & 소울》의 대만 공식 사이트에 실린 번체 중국어 외전 만화로, 홍문파 제자 무성의 과거를 다룬다."
       }
     }
   },
-  "version": "0.1.7",
+  "version": "0.1.8",
   "localizedDescriptions": {
-    "zh-Hans": "洪门弟子无尘还有一段游戏主线以外的往事。《悲运的徒弟，无尘》和两集《恸哭的星》出自《剑灵》台服官方漫画。",
-    "zh-Hant": "洪門弟子無塵還有一段遊戲主線之外的往事。《悲運的徒弟，無塵》和兩集《慟哭的星》出自《劍靈》台服官方漫畫。",
-    "en": "The Blade & Soul comics released for Taiwan tell the story of Hongmoon disciple Musung’s past in 《悲運的徒弟，無塵》 and two installments of 《慟哭的星》.",
-    "ja": "洪門の弟子・無塵の過去を描く『ブレイドアンドソウル』台湾版の公式外伝漫画。『悲運的徒弟，無塵』と『慟哭的星』の第1集・第2集を収録。",
-    "ko": "홍문파 제자 무성의 과거를 그린 《블레이드 & 소울》 대만판 공식 외전 만화. 《悲運的徒弟，無塵》과 《慟哭的星》 1·2편을 담았다."
+    "zh-Hans": "网络游戏《剑灵》台湾官网的繁体中文外传漫画，以洪门弟子无尘的过往经历为主线。",
+    "zh-Hant": "網路遊戲《劍靈》臺灣官網的繁體中文外傳漫畫，以洪門弟子無塵的過往經歷為主線。",
+    "en": "The Taiwanese official site for Blade & Soul publishes Traditional Chinese side-story comics about the past of the Hongmoon disciple Musung.",
+    "ja": "オンラインゲーム『ブレイドアンドソウル』の台湾公式サイトに掲載される繁体字中国語の外伝漫画。ホン門の弟子ムソンの過去を描く。",
+    "ko": "온라인 게임 《블레이드 & 소울》의 대만 공식 사이트에 실린 번체 중국어 외전 만화로, 홍문파 제자 무성의 과거를 다룬다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hant",
     "texts": {
       "description": {
-        "zh-Hans": "洪门弟子无尘还有一段游戏主线以外的往事。《悲运的徒弟，无尘》和两集《恸哭的星》出自《剑灵》台服官方漫画。",
-        "zh-Hant": "洪門弟子無塵還有一段遊戲主線之外的往事。《悲運的徒弟，無塵》和兩集《慟哭的星》出自《劍靈》台服官方漫畫。",
-        "en": "The Blade & Soul comics released for Taiwan tell the story of Hongmoon disciple Musung’s past in 《悲運的徒弟，無塵》 and two installments of 《慟哭的星》.",
-        "ja": "洪門の弟子・無塵の過去を描く『ブレイドアンドソウル』台湾版の公式外伝漫画。『悲運的徒弟，無塵』と『慟哭的星』の第1集・第2集を収録。",
-        "ko": "홍문파 제자 무성의 과거를 그린 《블레이드 & 소울》 대만판 공식 외전 만화. 《悲運的徒弟，無塵》과 《慟哭的星》 1·2편을 담았다."
+        "zh-Hans": "网络游戏《剑灵》台湾官网的繁体中文外传漫画，以洪门弟子无尘的过往经历为主线。",
+        "zh-Hant": "網路遊戲《劍靈》臺灣官網的繁體中文外傳漫畫，以洪門弟子無塵的過往經歷為主線。",
+        "en": "The Taiwanese official site for Blade & Soul publishes Traditional Chinese side-story comics about the past of the Hongmoon disciple Musung.",
+        "ja": "オンラインゲーム『ブレイドアンドソウル』の台湾公式サイトに掲載される繁体字中国語の外伝漫画。ホン門の弟子ムソンの過去を描く。",
+        "ko": "온라인 게임 《블레이드 & 소울》의 대만 공식 사이트에 실린 번체 중국어 외전 만화로, 홍문파 제자 무성의 과거를 다룬다."
       }
     }
   }

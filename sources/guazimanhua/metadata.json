@@ -1,23 +1,23 @@
 {
-  "version": "0.1.16",
+  "version": "0.1.17",
   "supportsFilters": false,
   "localizedDescriptions": {
-    "zh-Hans": "书目以国产长篇网漫为主，常见民俗奇幻、重生逆袭和修炼题材。连载按话更新，同时也收录日韩漫画的中文译本。",
-    "zh-Hant": "書目以中國長篇網漫為主，常見民俗奇幻、重生逆襲和修練題材。連載逐話更新，也收錄日韓漫畫的中文譯本。",
-    "en": "Long-running Chinese webcomics are the main draw, with folklore-inspired fantasy, rebirth stories, and cultivation among the regular themes. Serials update chapter by chapter, and the catalogue also includes Chinese translations of Japanese and Korean comics.",
-    "ja": "中国の長編ウェブ漫画が中心で、民間伝承を取り入れたファンタジーや、転生して形勢を逆転する物語、修仙ものが多い。連載は話ごとに更新され、日本・韓国の漫画の中国語訳もある。",
-    "ko": "중국 장편 웹만화가 중심이며 민간 설화를 바탕으로 한 판타지, 다시 태어나 역전하는 이야기, 선협물이 많다. 연재작은 회차별로 올라오고 일본·한국 만화의 중국어 번역본도 실린다."
+    "zh-Hans": "瓜子漫画主打中国大陆奇幻、修炼与重生题材的长篇网络连载，同时也收录日本与韩国漫画的中文译本。",
+    "zh-Hant": "瓜子漫畫主打中國大陸奇幻、修煉與重生題材的長篇網路連載，同時也收錄日本與韓國漫畫的中文譯本。",
+    "en": "GuaziManhua highlights long-form Chinese fantasy, cultivation, and rebirth webcomics while also listing Chinese translations of Japanese and Korean series.",
+    "ja": "瓜子漫画（Guazi）は中国本土のファンタジー・修練・転生系長期ウェブ連載を中心に据え、日韓漫画の中国語訳も併せて収録している。",
+    "ko": "과자만화(Guazi)는 중국 본토 판타지·수련·환생 장르 장편 웹연재물을 주력으로 하며 한·일 만화의 중국어 번역본도 수록한다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hans",
     "texts": {
       "description": {
-        "zh-Hans": "书目以国产长篇网漫为主，常见民俗奇幻、重生逆袭和修炼题材。连载按话更新，同时也收录日韩漫画的中文译本。",
-        "zh-Hant": "書目以中國長篇網漫為主，常見民俗奇幻、重生逆襲和修練題材。連載逐話更新，也收錄日韓漫畫的中文譯本。",
-        "en": "Long-running Chinese webcomics are the main draw, with folklore-inspired fantasy, rebirth stories, and cultivation among the regular themes. Serials update chapter by chapter, and the catalogue also includes Chinese translations of Japanese and Korean comics.",
-        "ja": "中国の長編ウェブ漫画が中心で、民間伝承を取り入れたファンタジーや、転生して形勢を逆転する物語、修仙ものが多い。連載は話ごとに更新され、日本・韓国の漫画の中国語訳もある。",
-        "ko": "중국 장편 웹만화가 중심이며 민간 설화를 바탕으로 한 판타지, 다시 태어나 역전하는 이야기, 선협물이 많다. 연재작은 회차별로 올라오고 일본·한국 만화의 중국어 번역본도 실린다."
+        "zh-Hans": "瓜子漫画主打中国大陆奇幻、修炼与重生题材的长篇网络连载，同时也收录日本与韩国漫画的中文译本。",
+        "zh-Hant": "瓜子漫畫主打中國大陸奇幻、修煉與重生題材的長篇網路連載，同時也收錄日本與韓國漫畫的中文譯本。",
+        "en": "GuaziManhua highlights long-form Chinese fantasy, cultivation, and rebirth webcomics while also listing Chinese translations of Japanese and Korean series.",
+        "ja": "瓜子漫画（Guazi）は中国本土のファンタジー・修練・転生系長期ウェブ連載を中心に据え、日韓漫画の中国語訳も併せて収録している。",
+        "ko": "과자만화(Guazi)는 중국 본토 판타지·수련·환생 장르 장편 웹연재물을 주력으로 하며 한·일 만화의 중국어 번역본도 수록한다."
       }
     }
   },
@@ -48,11 +48,11 @@
     "defaultLocale": "zh-Hans",
     "messages": {
       "source.description": {
-        "zh-Hans": "书目以国产长篇网漫为主，常见民俗奇幻、重生逆袭和修炼题材。连载按话更新，同时也收录日韩漫画的中文译本。",
-        "zh-Hant": "書目以中國長篇網漫為主，常見民俗奇幻、重生逆襲和修練題材。連載逐話更新，也收錄日韓漫畫的中文譯本。",
-        "en": "Long-running Chinese webcomics are the main draw, with folklore-inspired fantasy, rebirth stories, and cultivation among the regular themes. Serials update chapter by chapter, and the catalogue also includes Chinese translations of Japanese and Korean comics.",
-        "ja": "中国の長編ウェブ漫画が中心で、民間伝承を取り入れたファンタジーや、転生して形勢を逆転する物語、修仙ものが多い。連載は話ごとに更新され、日本・韓国の漫画の中国語訳もある。",
-        "ko": "중국 장편 웹만화가 중심이며 민간 설화를 바탕으로 한 판타지, 다시 태어나 역전하는 이야기, 선협물이 많다. 연재작은 회차별로 올라오고 일본·한국 만화의 중국어 번역본도 실린다."
+        "zh-Hans": "瓜子漫画主打中国大陆奇幻、修炼与重生题材的长篇网络连载，同时也收录日本与韩国漫画的中文译本。",
+        "zh-Hant": "瓜子漫畫主打中國大陸奇幻、修煉與重生題材的長篇網路連載，同時也收錄日本與韓國漫畫的中文譯本。",
+        "en": "GuaziManhua highlights long-form Chinese fantasy, cultivation, and rebirth webcomics while also listing Chinese translations of Japanese and Korean series.",
+        "ja": "瓜子漫画（Guazi）は中国本土のファンタジー・修練・転生系長期ウェブ連載を中心に据え、日韓漫画の中国語訳も併せて収録している。",
+        "ko": "과자만화(Guazi)는 중국 본토 판타지·수련·환생 장르 장편 웹연재물을 주력으로 하며 한·일 만화의 중국어 번역본도 수록한다."
       }
     }
   }

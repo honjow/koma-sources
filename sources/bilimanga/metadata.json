@@ -62,32 +62,32 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "以日漫汉化为主，轻小说改编漫画和动画原作向作品较为集中。",
-        "zh-Hant": "以日漫漢化為主，輕小說改編漫畫和動畫原作向作品較為集中。",
-        "en": "Focuses on Japanese manga in Chinese translation, with strong coverage of light novel adaptations and anime source series.",
-        "ja": "日本漫画の中国語訳を中心に、ライトノベルのコミカライズやアニメ原作タイトルが多く集まっている。",
-        "ko": "일본 만화 중국어 번역본을 중심으로 라이트노벨 원작 코믹스와 애니메이션 원작 작품을 집중적으로 다룬다."
+        "zh-Hans": "哔哩漫画侧重日本漫画中文汉化版，书目以轻小说改编漫画及已动画化作品较为集中。",
+        "zh-Hant": "嗶哩漫畫側重日本漫畫中文漢化版，書目以輕小說改編漫畫及已動畫化作品較為集中。",
+        "en": "BiliManga focuses on Chinese translations of Japanese manga, with a catalogue concentrated on light-novel adaptations and series with anime counterparts.",
+        "ja": "BiliManga は日本漫画の中国語翻訳版を中心とし、ライトノベル原作のコミカライズやアニメ化作品のラインナップが充実している。",
+        "ko": "빌리망가는 일본 만화의 중국어 번역판을 중심으로 하며, 라이트 노벨 원작 코믹스와 애니메이션화 작품이 다수 수록되어 있다."
       }
     }
   },
-  "version": "0.1.21",
+  "version": "0.1.22",
   "localizedDescriptions": {
-    "zh-Hans": "以日漫汉化为主，轻小说改编漫画和动画原作向作品较为集中。",
-    "zh-Hant": "以日漫漢化為主，輕小說改編漫畫和動畫原作向作品較為集中。",
-    "en": "Focuses on Japanese manga in Chinese translation, with strong coverage of light novel adaptations and anime source series.",
-    "ja": "日本漫画の中国語訳を中心に、ライトノベルのコミカライズやアニメ原作タイトルが多く集まっている。",
-    "ko": "일본 만화 중국어 번역본을 중심으로 라이트노벨 원작 코믹스와 애니메이션 원작 작품을 집중적으로 다룬다."
+    "zh-Hans": "哔哩漫画侧重日本漫画中文汉化版，书目以轻小说改编漫画及已动画化作品较为集中。",
+    "zh-Hant": "嗶哩漫畫側重日本漫畫中文漢化版，書目以輕小說改編漫畫及已動畫化作品較為集中。",
+    "en": "BiliManga focuses on Chinese translations of Japanese manga, with a catalogue concentrated on light-novel adaptations and series with anime counterparts.",
+    "ja": "BiliManga は日本漫画の中国語翻訳版を中心とし、ライトノベル原作のコミカライズやアニメ化作品のラインナップが充実している。",
+    "ko": "빌리망가는 일본 만화의 중국어 번역판을 중심으로 하며, 라이트 노벨 원작 코믹스와 애니메이션화 작품이 다수 수록되어 있다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hant",
     "texts": {
       "description": {
-        "zh-Hans": "以日漫汉化为主，轻小说改编漫画和动画原作向作品较为集中。",
-        "zh-Hant": "以日漫漢化為主，輕小說改編漫畫和動畫原作向作品較為集中。",
-        "en": "Focuses on Japanese manga in Chinese translation, with strong coverage of light novel adaptations and anime source series.",
-        "ja": "日本漫画の中国語訳を中心に、ライトノベルのコミカライズやアニメ原作タイトルが多く集まっている。",
-        "ko": "일본 만화 중국어 번역본을 중심으로 라이트노벨 원작 코믹스와 애니메이션 원작 작품을 집중적으로 다룬다."
+        "zh-Hans": "哔哩漫画侧重日本漫画中文汉化版，书目以轻小说改编漫画及已动画化作品较为集中。",
+        "zh-Hant": "嗶哩漫畫側重日本漫畫中文漢化版，書目以輕小說改編漫畫及已動畫化作品較為集中。",
+        "en": "BiliManga focuses on Chinese translations of Japanese manga, with a catalogue concentrated on light-novel adaptations and series with anime counterparts.",
+        "ja": "BiliManga は日本漫画の中国語翻訳版を中心とし、ライトノベル原作のコミカライズやアニメ化作品のラインナップが充実している。",
+        "ko": "빌리망가는 일본 만화의 중국어 번역판을 중심으로 하며, 라이트 노벨 원작 코믹스와 애니메이션화 작품이 다수 수록되어 있다."
       }
     }
   }

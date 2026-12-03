@@ -2,7 +2,7 @@
   "id": "com.schlockmercenary.en.koma",
   "sourceId": "com.schlockmercenary.en.koma",
   "name": "Schlock Mercenary",
-  "version": "0.1.3",
+  "version": "0.1.4",
   "language": "en",
   "homepage": "https://www.schlockmercenary.com",
   "nsfw": false,
@@ -27,11 +27,11 @@
         "ko": "Schlock Mercenary"
       },
       "description": {
-        "zh-Hans": "会变形的外星人施洛克加入塔贡的佣兵队，从接活打仗走进一场又一场星际乱子。霍华德·泰勒把战术、飞船技术和冷笑话画成英文太空歌剧，日更二十年后于 2020 年完结。",
-        "zh-Hant": "會變形的外星人施洛克加入塔貢的傭兵隊，接案打仗，接著捲入一場又一場星際亂局。霍華德・泰勒把戰術、飛船科技和冷面笑話畫成英文太空歌劇，日更二十年後於 2020 年完結。",
-        "en": "Schlock, an alien who can change shape, joins Tagon’s mercenaries and goes from job to job and interstellar mess to interstellar mess. Howard Tayler mixes tactics, spacecraft technology, and dry jokes in an English-language space opera that ran daily for twenty years and ended in 2020.",
-        "ja": "姿を変えられる宇宙人シュロックがタゴンの傭兵団に加わり、仕事を請けるたび星間トラブルに巻き込まれる。ハワード・テイラーが戦術や宇宙船の技術に乾いた笑いを織り込んだ英語のスペースオペラ。20年にわたる毎日連載を経て2020年に完結。",
-        "ko": "몸의 형태를 바꿀 수 있는 외계인 슐록이 태건의 용병단에 들어가고, 의뢰를 맡을 때마다 새로운 성간 소동에 얽힌다. 하워드 테일러가 전술과 우주선 기술, 능청스러운 농담을 엮은 영어 스페이스 오페라로 20년간 매일 연재해 2020년에 완결했다."
+        "zh-Hans": "霍华德·泰勒创作的英文科幻网络漫画，以星际佣兵部队为主角，曾连续二十年每日刊载。",
+        "zh-Hant": "霍華德·泰勒創作的英語科幻網路漫畫，以星際傭兵部隊為主角，曾連續二十年每日刊載。",
+        "en": "Schlock Mercenary is an English-language science fiction webcomic by Howard Tayler about an interstellar mercenary company. It ran daily for twenty years.",
+        "ja": "『Schlock Mercenary』はハワード・テイラーによる英語のSFウェブ漫画で、宇宙の傭兵部隊を描き、20年間にわたり毎日連載された。",
+        "ko": "《Schlock Mercenary》는 하워드 테일러의 영어 SF 웹코믹이다. 성간 용병 부대를 주인공으로 20년간 매일 연재됐다."
       }
     }
   },
@@ -250,11 +250,11 @@
         "ko": "Schlock Mercenary"
       },
       "source.description": {
-        "zh-Hans": "会变形的外星人施洛克加入塔贡的佣兵队，从接活打仗走进一场又一场星际乱子。霍华德·泰勒把战术、飞船技术和冷笑话画成英文太空歌剧，日更二十年后于 2020 年完结。",
-        "zh-Hant": "會變形的外星人施洛克加入塔貢的傭兵隊，接案打仗，接著捲入一場又一場星際亂局。霍華德・泰勒把戰術、飛船科技和冷面笑話畫成英文太空歌劇，日更二十年後於 2020 年完結。",
-        "en": "Schlock, an alien who can change shape, joins Tagon’s mercenaries and goes from job to job and interstellar mess to interstellar mess. Howard Tayler mixes tactics, spacecraft technology, and dry jokes in an English-language space opera that ran daily for twenty years and ended in 2020.",
-        "ja": "姿を変えられる宇宙人シュロックがタゴンの傭兵団に加わり、仕事を請けるたび星間トラブルに巻き込まれる。ハワード・テイラーが戦術や宇宙船の技術に乾いた笑いを織り込んだ英語のスペースオペラ。20年にわたる毎日連載を経て2020年に完結。",
-        "ko": "몸의 형태를 바꿀 수 있는 외계인 슐록이 태건의 용병단에 들어가고, 의뢰를 맡을 때마다 새로운 성간 소동에 얽힌다. 하워드 테일러가 전술과 우주선 기술, 능청스러운 농담을 엮은 영어 스페이스 오페라로 20년간 매일 연재해 2020년에 완결했다."
+        "zh-Hans": "霍华德·泰勒创作的英文科幻网络漫画，以星际佣兵部队为主角，曾连续二十年每日刊载。",
+        "zh-Hant": "霍華德·泰勒創作的英語科幻網路漫畫，以星際傭兵部隊為主角，曾連續二十年每日刊載。",
+        "en": "Schlock Mercenary is an English-language science fiction webcomic by Howard Tayler about an interstellar mercenary company. It ran daily for twenty years.",
+        "ja": "『Schlock Mercenary』はハワード・テイラーによる英語のSFウェブ漫画で、宇宙の傭兵部隊を描き、20年間にわたり毎日連載された。",
+        "ko": "《Schlock Mercenary》는 하워드 테일러의 영어 SF 웹코믹이다. 성간 용병 부대를 주인공으로 20년간 매일 연재됐다."
       },
       "sort.site": {
         "zh-Hans": "官网顺序",
@@ -305,10 +305,10 @@
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "会变形的外星人施洛克加入塔贡的佣兵队，从接活打仗走进一场又一场星际乱子。霍华德·泰勒把战术、飞船技术和冷笑话画成英文太空歌剧，日更二十年后于 2020 年完结。",
-    "zh-Hant": "會變形的外星人施洛克加入塔貢的傭兵隊，接案打仗，接著捲入一場又一場星際亂局。霍華德・泰勒把戰術、飛船科技和冷面笑話畫成英文太空歌劇，日更二十年後於 2020 年完結。",
-    "en": "Schlock, an alien who can change shape, joins Tagon’s mercenaries and goes from job to job and interstellar mess to interstellar mess. Howard Tayler mixes tactics, spacecraft technology, and dry jokes in an English-language space opera that ran daily for twenty years and ended in 2020.",
-    "ja": "姿を変えられる宇宙人シュロックがタゴンの傭兵団に加わり、仕事を請けるたび星間トラブルに巻き込まれる。ハワード・テイラーが戦術や宇宙船の技術に乾いた笑いを織り込んだ英語のスペースオペラ。20年にわたる毎日連載を経て2020年に完結。",
-    "ko": "몸의 형태를 바꿀 수 있는 외계인 슐록이 태건의 용병단에 들어가고, 의뢰를 맡을 때마다 새로운 성간 소동에 얽힌다. 하워드 테일러가 전술과 우주선 기술, 능청스러운 농담을 엮은 영어 스페이스 오페라로 20년간 매일 연재해 2020년에 완결했다."
+    "zh-Hans": "霍华德·泰勒创作的英文科幻网络漫画，以星际佣兵部队为主角，曾连续二十年每日刊载。",
+    "zh-Hant": "霍華德·泰勒創作的英語科幻網路漫畫，以星際傭兵部隊為主角，曾連續二十年每日刊載。",
+    "en": "Schlock Mercenary is an English-language science fiction webcomic by Howard Tayler about an interstellar mercenary company. It ran daily for twenty years.",
+    "ja": "『Schlock Mercenary』はハワード・テイラーによる英語のSFウェブ漫画で、宇宙の傭兵部隊を描き、20年間にわたり毎日連載された。",
+    "ko": "《Schlock Mercenary》는 하워드 테일러의 영어 SF 웹코믹이다. 성간 용병 부대를 주인공으로 20년간 매일 연재됐다."
   }
 }

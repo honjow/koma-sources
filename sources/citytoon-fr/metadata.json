@@ -2,14 +2,14 @@
   "id": "org.citytoon.fr.koma",
   "sourceId": "org.citytoon.fr.koma",
   "name": "Citytoon",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "language": "fr",
   "homepage": "https://citytoon.org/",
   "nsfw": false,
   "contentRating": "safe",
   "minAppVersion": "1.5.5",
   "icon": "icon.png",
-  "description": "French documentary webtoons tell the stories of Charroux Abbey, the siege of La Rochelle and other places in Nouvelle-Aquitaine. The collection also follows real athletes and sporting events.",
+  "description": "French documentary webtoon library by Citytoon presenting vertical-scroll comics on historical sites in Nouvelle-Aquitaine—such as Charroux Abbey and the siege of La Rochelle—alongside profiles of athletes and sporting events.",
   "capabilities": {
     "filters": true
   },
@@ -19,11 +19,11 @@
     "defaultLocale": "en",
     "messages": {
       "source.description": {
-        "zh-Hans": "从沙鲁修道院到拉罗谢尔围城，新阿基坦的地方故事被画成一篇篇纵向条漫，也有记录运动员与赛事的纪实作品。",
-        "zh-Hant": "從沙魯修道院到拉羅謝爾圍城，新亞奎丹的地方故事化成一篇篇直式漫畫，也記錄運動員與賽事的真實故事。",
-        "en": "French documentary webtoons tell the stories of Charroux Abbey, the siege of La Rochelle and other places in Nouvelle-Aquitaine. The collection also follows real athletes and sporting events.",
-        "ja": "シャルー修道院やラ・ロシェル包囲戦など、フランスのヌーヴェル＝アキテーヌ地方の史実を縦読み漫画で描く。実在のアスリートや競技を題材にした作品もある。",
-        "ko": "샤루 수도원과 라로셸 포위전 등 프랑스 누벨아키텐의 실제 이야기를 세로형 웹툰에 담았다. 실존 선수와 스포츠 경기를 다룬 작품도 있다."
+        "zh-Hans": "法国地方文化项目 Citytoon 刊载的法语纪实条漫库，以纵向滚动形式讲述新阿基坦大区的历史遗址故事（如沙鲁修道院、拉罗谢尔围城）及当地运动员与体育赛事报道。",
+        "zh-Hant": "法國地方文化計畫 Citytoon 刊載的法語紀實條漫庫，以直式捲動形式講述新亞奎丹大區的歷史遺址故事（如沙魯修道院、拉羅謝爾圍城）及當地運動員與體育賽事報導。",
+        "en": "French documentary webtoon library by Citytoon presenting vertical-scroll comics on historical sites in Nouvelle-Aquitaine—such as Charroux Abbey and the siege of La Rochelle—alongside profiles of athletes and sporting events.",
+        "ja": "フランスの地域文化プロジェクト Citytoon によるフランス語ドキュメンタリー・ウェブトゥーン集。ヌーヴェル＝アキテーヌ地域圏の史跡や歴史（シャルー修道院、ラ・ロシェル包囲戦など）およびアスリート・スポーツ大会を縦スクロール形式で掲載。",
+        "ko": "프랑스 지역 문화 프로젝트 Citytoon의 다큐멘터리 웹툰 라이브러리. 샤루 수도원, 라로셸 공방전 등 누벨아키텐 지역의 역사적 명소와 현지 선수·스포츠 대회를 세로 스크롤 만화로 다룬다."
       },
       "listing.webtoons": {
         "zh-Hans": "条漫选集",

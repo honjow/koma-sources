@@ -1,15 +1,15 @@
 {
   "localizedDescriptions": {
-    "zh-Hans": "瘟疫摧毁旧世界九十年后，西格伦和拉利等人随一支准备不足的小队，走进北欧聚居地之外的寂静废土。明娜·松德贝里把怪物、魔法和北欧民间传说画进两部已完结的全彩冒险，其中有恐怖情节。",
-    "zh-Hant": "瘟疫摧毀舊世界九十年後，西格倫和拉利等人跟著準備不足的小隊，走進北歐聚落以外的寂靜廢土。明娜・松德貝里把怪物、魔法與北歐民間傳說畫進兩部已完結的全彩冒險，其中有恐怖情節。",
-    "en": "Ninety years after a plague brought down the old world, Sigrun and Lalli join an ill-prepared crew exploring the silent ruins beyond the surviving Nordic settlements. Minna Sundberg draws on Nordic folklore across two finished adventures in full color, with monsters, magic, and moments of horror.",
-    "ja": "疫病で旧世界が滅びてから90年。シグルンやラリたちは準備もろくにない探検隊で、北欧の生存者の集落を離れ、静まり返った廃墟へ向かう。ミンナ・スンドベリが北欧の伝承を織り込んだフルカラーの冒険譚で、完結済みの二編には怪物や恐怖描写もある。",
-    "ko": "전염병으로 옛 세계가 무너진 지 90년. 시그룬과 랄리는 준비도 부족한 탐험대와 함께 북유럽 생존자들의 거주지 너머, 적막한 폐허로 향한다. 민나 순드베리가 북유럽 민담을 바탕으로 그린 두 편의 완결 컬러 모험담으로, 괴물과 마법, 공포 장면이 나온다."
+    "zh-Hans": "明娜·松德贝里创作的英文全彩末世网络漫画，以疫病后的北欧为背景，取材于北欧和芬兰民间传说。",
+    "zh-Hant": "明娜·松德貝里創作的英語全彩末世網路漫畫，以疫病後的北歐為背景，取材於北歐和芬蘭民間傳說。",
+    "en": "Stand Still. Stay Silent is a full-color English-language webcomic by Minna Sundberg, set in post-pandemic Scandinavia and drawing on Norse and Finnish folklore.",
+    "ja": "『Stand Still. Stay Silent』はミンナ・スンドベリの英語フルカラーウェブ漫画。疫病後の北欧を舞台とし、北欧やフィンランドの伝承を題材とする。",
+    "ko": "《Stand Still. Stay Silent》는 미나 순드베리의 영어 컬러 웹코믹으로, 역병 이후의 북유럽을 배경으로 북유럽과 핀란드의 민간 설화를 소재로 삼는다."
   },
   "id": "com.standstillstaysilent.en.koma",
   "sourceId": "com.standstillstaysilent.en.koma",
   "name": "Stand Still. Stay Silent",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "language": "en",
   "homepage": "https://www.sssscomic.com/?id=archive",
   "author": "Koma source contributors",
@@ -46,11 +46,11 @@
         "ko": "Stand Still. Stay Silent"
       },
       "description": {
-        "zh-Hans": "瘟疫摧毁旧世界九十年后，西格伦和拉利等人随一支准备不足的小队，走进北欧聚居地之外的寂静废土。明娜·松德贝里把怪物、魔法和北欧民间传说画进两部已完结的全彩冒险，其中有恐怖情节。",
-        "zh-Hant": "瘟疫摧毀舊世界九十年後，西格倫和拉利等人跟著準備不足的小隊，走進北歐聚落以外的寂靜廢土。明娜・松德貝里把怪物、魔法與北歐民間傳說畫進兩部已完結的全彩冒險，其中有恐怖情節。",
-        "en": "Ninety years after a plague brought down the old world, Sigrun and Lalli join an ill-prepared crew exploring the silent ruins beyond the surviving Nordic settlements. Minna Sundberg draws on Nordic folklore across two finished adventures in full color, with monsters, magic, and moments of horror.",
-        "ja": "疫病で旧世界が滅びてから90年。シグルンやラリたちは準備もろくにない探検隊で、北欧の生存者の集落を離れ、静まり返った廃墟へ向かう。ミンナ・スンドベリが北欧の伝承を織り込んだフルカラーの冒険譚で、完結済みの二編には怪物や恐怖描写もある。",
-        "ko": "전염병으로 옛 세계가 무너진 지 90년. 시그룬과 랄리는 준비도 부족한 탐험대와 함께 북유럽 생존자들의 거주지 너머, 적막한 폐허로 향한다. 민나 순드베리가 북유럽 민담을 바탕으로 그린 두 편의 완결 컬러 모험담으로, 괴물과 마법, 공포 장면이 나온다."
+        "zh-Hans": "明娜·松德贝里创作的英文全彩末世网络漫画，以疫病后的北欧为背景，取材于北欧和芬兰民间传说。",
+        "zh-Hant": "明娜·松德貝里創作的英語全彩末世網路漫畫，以疫病後的北歐為背景，取材於北歐和芬蘭民間傳說。",
+        "en": "Stand Still. Stay Silent is a full-color English-language webcomic by Minna Sundberg, set in post-pandemic Scandinavia and drawing on Norse and Finnish folklore.",
+        "ja": "『Stand Still. Stay Silent』はミンナ・スンドベリの英語フルカラーウェブ漫画。疫病後の北欧を舞台とし、北欧やフィンランドの伝承を題材とする。",
+        "ko": "《Stand Still. Stay Silent》는 미나 순드베리의 영어 컬러 웹코믹으로, 역병 이후의 북유럽을 배경으로 북유럽과 핀란드의 민간 설화를 소재로 삼는다."
       }
     }
   },
@@ -248,11 +248,11 @@
         "ko": "최신순"
       },
       "source.description": {
-        "zh-Hans": "瘟疫摧毁旧世界九十年后，西格伦和拉利等人随一支准备不足的小队，走进北欧聚居地之外的寂静废土。明娜·松德贝里把怪物、魔法和北欧民间传说画进两部已完结的全彩冒险，其中有恐怖情节。",
-        "zh-Hant": "瘟疫摧毀舊世界九十年後，西格倫和拉利等人跟著準備不足的小隊，走進北歐聚落以外的寂靜廢土。明娜・松德貝里把怪物、魔法與北歐民間傳說畫進兩部已完結的全彩冒險，其中有恐怖情節。",
-        "en": "Ninety years after a plague brought down the old world, Sigrun and Lalli join an ill-prepared crew exploring the silent ruins beyond the surviving Nordic settlements. Minna Sundberg draws on Nordic folklore across two finished adventures in full color, with monsters, magic, and moments of horror.",
-        "ja": "疫病で旧世界が滅びてから90年。シグルンやラリたちは準備もろくにない探検隊で、北欧の生存者の集落を離れ、静まり返った廃墟へ向かう。ミンナ・スンドベリが北欧の伝承を織り込んだフルカラーの冒険譚で、完結済みの二編には怪物や恐怖描写もある。",
-        "ko": "전염병으로 옛 세계가 무너진 지 90년. 시그룬과 랄리는 준비도 부족한 탐험대와 함께 북유럽 생존자들의 거주지 너머, 적막한 폐허로 향한다. 민나 순드베리가 북유럽 민담을 바탕으로 그린 두 편의 완결 컬러 모험담으로, 괴물과 마법, 공포 장면이 나온다."
+        "zh-Hans": "明娜·松德贝里创作的英文全彩末世网络漫画，以疫病后的北欧为背景，取材于北欧和芬兰民间传说。",
+        "zh-Hant": "明娜·松德貝里創作的英語全彩末世網路漫畫，以疫病後的北歐為背景，取材於北歐和芬蘭民間傳說。",
+        "en": "Stand Still. Stay Silent is a full-color English-language webcomic by Minna Sundberg, set in post-pandemic Scandinavia and drawing on Norse and Finnish folklore.",
+        "ja": "『Stand Still. Stay Silent』はミンナ・スンドベリの英語フルカラーウェブ漫画。疫病後の北欧を舞台とし、北欧やフィンランドの伝承を題材とする。",
+        "ko": "《Stand Still. Stay Silent》는 미나 순드베리의 영어 컬러 웹코믹으로, 역병 이후의 북유럽을 배경으로 북유럽과 핀란드의 민간 설화를 소재로 삼는다."
       },
       "status.ongoing": {
         "zh-Hans": "连载中",

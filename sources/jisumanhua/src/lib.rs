@@ -30,7 +30,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     language: "zh",
     author: "Koma",
     description:
-        "日漫長篇有繁體中文譯本，港漫則能看到傳統武俠和功夫故事。書庫含成人向作品，部分章節由原站鎖定。",
+        "極速漫畫的繁體中文目錄收錄日本長篇漫畫譯本及香港武俠、功夫漫畫，含成人向作品，部分章節在原站鎖定。",
     content_rating: "nsfw",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

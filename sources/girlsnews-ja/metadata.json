@@ -4,7 +4,7 @@
   "homepage": "https://www.girlsnews.tv/",
   "language": "ja",
   "author": "Koma source contributors",
-  "version": "0.1.3",
+  "version": "0.1.4",
   "minAppVersion": "1.5.5",
   "icon": "icon.png",
   "nsfw": false,
@@ -221,31 +221,31 @@
         "ko": "GirlsNews"
       },
       "source.description": {
-        "zh-Hans": "偶像团体在小剧场亮相、新曲发布，或声优带着新写真集和读者见面。GirlsNews 用现场照片和报道记录这些演艺活动，也刊载泳装写真。",
-        "zh-Hant": "偶像團體在小劇場亮相、發表新歌，或聲優帶著新寫真集與讀者見面。GirlsNews 用現場照片和報導記錄這些演藝活動，也刊載泳裝寫真。",
-        "en": "Idol groups take to small theater stages and release new singles, while voice actors meet fans to present their latest photo books. GirlsNews covers these events in words and pictures and also publishes swimsuit photography.",
-        "ja": "小劇場でのお披露目や新曲発表、声優の写真集発売イベント。GirlsNewsはアイドルや声優の活動を現場の写真と記事で伝える。水着グラビアも掲載する。",
-        "ko": "소극장 무대에 오르는 아이돌과 신곡 발표 현장, 새 사진집을 들고 팬들을 만나는 성우까지. GirlsNews는 현장 사진과 기사로 이들의 활동을 담으며 수영복 화보도 싣는다."
+        "zh-Hans": "日本娱乐新闻网站，以偶像团体和声优为主要报道对象，刊载演出现场照片及写真集资讯。",
+        "zh-Hant": "日本娛樂新聞網站，以偶像團體和聲優為主要報導對象，刊載演出現場照片及寫真集資訊。",
+        "en": "GirlsNews is a Japanese entertainment news site covering idol groups and voice actors through event photography and photobook reporting.",
+        "ja": "GirlsNews はアイドルグループや声優を主に扱う日本の芸能ニュースサイトで、公演写真や写真集に関する記事を掲載する。",
+        "ko": "걸스뉴스는 아이돌 그룹과 성우를 주로 다루는 일본 연예 뉴스 사이트로, 공연 현장 사진과 화보집 소식을 게재한다."
       }
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "偶像团体在小剧场亮相、新曲发布，或声优带着新写真集和读者见面。GirlsNews 用现场照片和报道记录这些演艺活动，也刊载泳装写真。",
-    "zh-Hant": "偶像團體在小劇場亮相、發表新歌，或聲優帶著新寫真集與讀者見面。GirlsNews 用現場照片和報導記錄這些演藝活動，也刊載泳裝寫真。",
-    "en": "Idol groups take to small theater stages and release new singles, while voice actors meet fans to present their latest photo books. GirlsNews covers these events in words and pictures and also publishes swimsuit photography.",
-    "ja": "小劇場でのお披露目や新曲発表、声優の写真集発売イベント。GirlsNewsはアイドルや声優の活動を現場の写真と記事で伝える。水着グラビアも掲載する。",
-    "ko": "소극장 무대에 오르는 아이돌과 신곡 발표 현장, 새 사진집을 들고 팬들을 만나는 성우까지. GirlsNews는 현장 사진과 기사로 이들의 활동을 담으며 수영복 화보도 싣는다."
+    "zh-Hans": "日本娱乐新闻网站，以偶像团体和声优为主要报道对象，刊载演出现场照片及写真集资讯。",
+    "zh-Hant": "日本娛樂新聞網站，以偶像團體和聲優為主要報導對象，刊載演出現場照片及寫真集資訊。",
+    "en": "GirlsNews is a Japanese entertainment news site covering idol groups and voice actors through event photography and photobook reporting.",
+    "ja": "GirlsNews はアイドルグループや声優を主に扱う日本の芸能ニュースサイトで、公演写真や写真集に関する記事を掲載する。",
+    "ko": "걸스뉴스는 아이돌 그룹과 성우를 주로 다루는 일본 연예 뉴스 사이트로, 공연 현장 사진과 화보집 소식을 게재한다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "en",
     "texts": {
       "description": {
-        "zh-Hans": "偶像团体在小剧场亮相、新曲发布，或声优带着新写真集和读者见面。GirlsNews 用现场照片和报道记录这些演艺活动，也刊载泳装写真。",
-        "zh-Hant": "偶像團體在小劇場亮相、發表新歌，或聲優帶著新寫真集與讀者見面。GirlsNews 用現場照片和報導記錄這些演藝活動，也刊載泳裝寫真。",
-        "en": "Idol groups take to small theater stages and release new singles, while voice actors meet fans to present their latest photo books. GirlsNews covers these events in words and pictures and also publishes swimsuit photography.",
-        "ja": "小劇場でのお披露目や新曲発表、声優の写真集発売イベント。GirlsNewsはアイドルや声優の活動を現場の写真と記事で伝える。水着グラビアも掲載する。",
-        "ko": "소극장 무대에 오르는 아이돌과 신곡 발표 현장, 새 사진집을 들고 팬들을 만나는 성우까지. GirlsNews는 현장 사진과 기사로 이들의 활동을 담으며 수영복 화보도 싣는다."
+        "zh-Hans": "日本娱乐新闻网站，以偶像团体和声优为主要报道对象，刊载演出现场照片及写真集资讯。",
+        "zh-Hant": "日本娛樂新聞網站，以偶像團體和聲優為主要報導對象，刊載演出現場照片及寫真集資訊。",
+        "en": "GirlsNews is a Japanese entertainment news site covering idol groups and voice actors through event photography and photobook reporting.",
+        "ja": "GirlsNews はアイドルグループや声優を主に扱う日本の芸能ニュースサイトで、公演写真や写真集に関する記事を掲載する。",
+        "ko": "걸스뉴스는 아이돌 그룹과 성우를 주로 다루는 일본 연예 뉴스 사이트로, 공연 현장 사진과 화보집 소식을 게재한다."
       }
     }
   }

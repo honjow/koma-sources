@@ -37,7 +37,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     language: "ja",
     version: env!("CARGO_PKG_VERSION"),
     api_version: "0.2",
-    description: "初恋や再会、ファンタジーの世界で少しずつ近づくふたり。文藝春秋が恋愛と人の関係を軸に、オリジナル連載や『ぼくは青くて透明で』のような青春小説のコミカライズを掲載する。",
+    description: "Seasonsは文藝春秋のウェブ漫画誌で、現代やファンタジーの世界を舞台に、恋愛や親密な関係を描いた作品を掲載する。",
     author: "Koma source contributors",
     content_rating: "safe",
 };

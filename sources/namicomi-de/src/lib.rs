@@ -19,7 +19,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "de",
     author: "Koma source contributors",
-    description: "Offbeat romance and supernatural slice of life feature among the indie comics in NamiComi’s German catalogue. Public chapters are readable in German, including translations. Some early releases are reserved for paying supporters.",
+    description: "The German catalog of NamiComi, a platform for self-published comics. It lists works published by their creators, some of which also have editions in other languages.",
     content_rating: "safe",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

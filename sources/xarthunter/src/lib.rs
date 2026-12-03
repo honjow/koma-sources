@@ -6,7 +6,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     version: env!("CARGO_PKG_VERSION"),
     api_version: "0.2",
     author: "Koma source contributors",
-    description: "X-Art’s public adult photo sets follow one model or shoot through a series of still images, often using indoor settings and soft lighting. Album titles are generally in English. For adults only.",
+    description: "X-Art Hunter indexes English still photography galleries from the adult studio X-Art, organized by model and indoor/outdoor shoot series.",
     content_rating: "nsfw",
 };
 const BASE: &str = "https://www.xarthunter.com";

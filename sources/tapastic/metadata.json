@@ -16,32 +16,32 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "英文彩色条漫里，独立作者自刊的故事和签约连载并排，有恋爱奇幻，也有小说改编的长篇。公开话可以直接读，已解锁的章节随 Tapas 账号，其他锁定话须在原站解锁。成人专区另需通过 Tapas 的年龄验证。",
-        "zh-Hant": "英語彩色條漫有獨立作者自刊的故事，也有簽約連載，從戀愛奇幻到小說改編長篇都找得到。公開話數可直接讀，已解鎖的章節跟著 Tapas 帳號，其餘鎖定話須回原站解鎖。成人專區另須通過 Tapas 的年齡驗證。",
-        "en": "English-language color webcomics range from creator-published serials to premium romance, fantasy, and adaptations of novels. Public episodes are open to read. Episodes you’ve unlocked are tied to your Tapas account, and other locked episodes must be unlocked on Tapas. Tapas requires age verification for its Mature section.",
-        "ja": "英語のカラー縦読み漫画には、個人作家の自主連載から恋愛ファンタジーや小説原作の商業連載まで揃う。公開話はそのまま読める。解放済みの話はTapasのアカウントにひもづき、未解放の話はTapasで開放する。成人向けコーナーはTapasでの年齢確認が必要。",
-        "ko": "영어 컬러 웹툰에는 창작자가 직접 연재하는 작품과 로맨스 판타지, 소설을 원작으로 한 유료 연재가 함께 있다. 공개 회차는 바로 읽을 수 있다. 열어 둔 회차는 Tapas 계정에 귀속되며, 잠긴 회차는 Tapas에서 해금해야 한다. 성인 코너는 Tapas의 연령 인증이 필요하다."
+        "zh-Hans": "Tapas 是以英语为主的数字漫画与小说平台，刊载独立创作者投稿、平台原创及小说改编条漫。",
+        "zh-Hant": "Tapas 是以英語為主的數位漫畫與小說平台，刊載獨立創作者投稿、平台原創及小說改編條漫。",
+        "en": "Tapas is a primarily English-language digital comics and fiction platform that publishes community submissions, Tapas Originals and webcomic adaptations of novels.",
+        "ja": "Tapasは英語を主とするデジタル漫画・小説プラットフォームで、個人作家の投稿作品、独自の連載、小説を原作とする縦読み漫画を掲載する。",
+        "ko": "Tapas는 영어를 주로 사용하는 디지털 만화·소설 플랫폼으로, 독립 창작자의 투고작과 자체 오리지널, 소설을 각색한 웹툰을 싣는다."
       }
     }
   },
-  "version": "0.1.8",
+  "version": "0.1.9",
   "localizedDescriptions": {
-    "zh-Hans": "英文彩色条漫里，独立作者自刊的故事和签约连载并排，有恋爱奇幻，也有小说改编的长篇。公开话可以直接读，已解锁的章节随 Tapas 账号，其他锁定话须在原站解锁。成人专区另需通过 Tapas 的年龄验证。",
-    "zh-Hant": "英語彩色條漫有獨立作者自刊的故事，也有簽約連載，從戀愛奇幻到小說改編長篇都找得到。公開話數可直接讀，已解鎖的章節跟著 Tapas 帳號，其餘鎖定話須回原站解鎖。成人專區另須通過 Tapas 的年齡驗證。",
-    "en": "English-language color webcomics range from creator-published serials to premium romance, fantasy, and adaptations of novels. Public episodes are open to read. Episodes you’ve unlocked are tied to your Tapas account, and other locked episodes must be unlocked on Tapas. Tapas requires age verification for its Mature section.",
-    "ja": "英語のカラー縦読み漫画には、個人作家の自主連載から恋愛ファンタジーや小説原作の商業連載まで揃う。公開話はそのまま読める。解放済みの話はTapasのアカウントにひもづき、未解放の話はTapasで開放する。成人向けコーナーはTapasでの年齢確認が必要。",
-    "ko": "영어 컬러 웹툰에는 창작자가 직접 연재하는 작품과 로맨스 판타지, 소설을 원작으로 한 유료 연재가 함께 있다. 공개 회차는 바로 읽을 수 있다. 열어 둔 회차는 Tapas 계정에 귀속되며, 잠긴 회차는 Tapas에서 해금해야 한다. 성인 코너는 Tapas의 연령 인증이 필요하다."
+    "zh-Hans": "Tapas 是以英语为主的数字漫画与小说平台，刊载独立创作者投稿、平台原创及小说改编条漫。",
+    "zh-Hant": "Tapas 是以英語為主的數位漫畫與小說平台，刊載獨立創作者投稿、平台原創及小說改編條漫。",
+    "en": "Tapas is a primarily English-language digital comics and fiction platform that publishes community submissions, Tapas Originals and webcomic adaptations of novels.",
+    "ja": "Tapasは英語を主とするデジタル漫画・小説プラットフォームで、個人作家の投稿作品、独自の連載、小説を原作とする縦読み漫画を掲載する。",
+    "ko": "Tapas는 영어를 주로 사용하는 디지털 만화·소설 플랫폼으로, 독립 창작자의 투고작과 자체 오리지널, 소설을 각색한 웹툰을 싣는다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hant",
     "texts": {
       "description": {
-        "zh-Hans": "英文彩色条漫里，独立作者自刊的故事和签约连载并排，有恋爱奇幻，也有小说改编的长篇。公开话可以直接读，已解锁的章节随 Tapas 账号，其他锁定话须在原站解锁。成人专区另需通过 Tapas 的年龄验证。",
-        "zh-Hant": "英語彩色條漫有獨立作者自刊的故事，也有簽約連載，從戀愛奇幻到小說改編長篇都找得到。公開話數可直接讀，已解鎖的章節跟著 Tapas 帳號，其餘鎖定話須回原站解鎖。成人專區另須通過 Tapas 的年齡驗證。",
-        "en": "English-language color webcomics range from creator-published serials to premium romance, fantasy, and adaptations of novels. Public episodes are open to read. Episodes you’ve unlocked are tied to your Tapas account, and other locked episodes must be unlocked on Tapas. Tapas requires age verification for its Mature section.",
-        "ja": "英語のカラー縦読み漫画には、個人作家の自主連載から恋愛ファンタジーや小説原作の商業連載まで揃う。公開話はそのまま読める。解放済みの話はTapasのアカウントにひもづき、未解放の話はTapasで開放する。成人向けコーナーはTapasでの年齢確認が必要。",
-        "ko": "영어 컬러 웹툰에는 창작자가 직접 연재하는 작품과 로맨스 판타지, 소설을 원작으로 한 유료 연재가 함께 있다. 공개 회차는 바로 읽을 수 있다. 열어 둔 회차는 Tapas 계정에 귀속되며, 잠긴 회차는 Tapas에서 해금해야 한다. 성인 코너는 Tapas의 연령 인증이 필요하다."
+        "zh-Hans": "Tapas 是以英语为主的数字漫画与小说平台，刊载独立创作者投稿、平台原创及小说改编条漫。",
+        "zh-Hant": "Tapas 是以英語為主的數位漫畫與小說平台，刊載獨立創作者投稿、平台原創及小說改編條漫。",
+        "en": "Tapas is a primarily English-language digital comics and fiction platform that publishes community submissions, Tapas Originals and webcomic adaptations of novels.",
+        "ja": "Tapasは英語を主とするデジタル漫画・小説プラットフォームで、個人作家の投稿作品、独自の連載、小説を原作とする縦読み漫画を掲載する。",
+        "ko": "Tapas는 영어를 주로 사용하는 디지털 만화·소설 플랫폼으로, 독립 창작자의 투고작과 자체 오리지널, 소설을 각색한 웹툰을 싣는다."
       }
     }
   }

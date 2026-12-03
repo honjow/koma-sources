@@ -1,7 +1,7 @@
 #![no_std]
 const SOURCE_INFO: SourceInfo = SourceInfo {
  id:"com.globalcomix.nl.koma",name:"GlobalComix",version:env!("CARGO_PKG_VERSION"),api_version:"0.2",
- language:"nl",author:"Koma source contributors",description:"The Dutch catalogue includes self-published short comics and comics issued in volumes. Publishers also release digital editions on GlobalComix, which carries both page-format and vertical comics. Reading here is limited to public pages and previews. Paid volumes follow the platform’s access terms.",content_rating:"nsfw",
+ language:"nl",author:"Koma source contributors",description:"The Dutch-language catalogue of the digital comics platform GlobalComix includes works published by independent creators.",content_rating:"nsfw",
 };
 const METADATA: &[u8] = include_bytes!("../metadata.json");
 const LANG: &[u8] = b"nl";

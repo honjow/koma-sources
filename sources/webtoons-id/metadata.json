@@ -1,5 +1,5 @@
 {
-  "version": "0.1.3",
+  "version": "0.1.4",
   "localizedNames": {
     "zh-Hans": "WEBTOON（印尼语）",
     "zh-Hant": "WEBTOON（印尼語）",
@@ -20,11 +20,11 @@
     "defaultLocale": "en",
     "messages": {
       "source.description": {
-        "zh-Hans": "校园里的青春恋爱和生活笑料，在印尼语 CANVAS 常出自本地作者之手。WEBTOON 的签约连载还有译成印尼语的韩漫。正文限网页公开的条漫章节。",
-        "zh-Hant": "校園戀愛和生活笑料，在印尼語 CANVAS 上常由本地作者畫成條漫。WEBTOON 的簽約連載也有韓漫印尼語譯本。可讀網頁已公開的話數。",
-        "en": "On Indonesian CANVAS, local creators turn school romance and the small absurdities of everyday life into webtoons. WEBTOON Originals also carries Korean series in Indonesian translation. Reading is limited to public web episodes.",
-        "ja": "インドネシア語のCANVASでは、地元の作家が学校での恋や日常の笑いを縦読み漫画にする。WEBTOONの公式連載には韓国作品のインドネシア語訳も並ぶ。ウェブで公開されている話を読める。",
-        "ko": "인도네시아어 CANVAS에서는 현지 작가들이 학교에서의 풋사랑과 일상 속 웃음을 웹툰으로 그린다. WEBTOON 정식 연재에는 한국 만화의 인도네시아어 번역도 있다. 웹에 공개된 회차만 읽을 수 있다."
+        "zh-Hans": "WEBTOON 的印度尼西亚语网络漫画分区，刊载平台签约连载和翻译作品，并收录 CANVAS 的作者投稿。",
+        "zh-Hant": "WEBTOON 的印尼語網路漫畫分區，刊載平台簽約連載和翻譯作品，並收錄 CANVAS 的創作者投稿。",
+        "en": "WEBTOON's Indonesian edition carries contracted and translated webcomic series, alongside creator-published works on CANVAS.",
+        "ja": "WEBTOONのインドネシア語版。契約作家の連載や翻訳作品に加え、CANVASで作家が自主公開する作品を掲載する。",
+        "ko": "WEBTOON의 인도네시아어판으로, 계약 연재작과 번역 웹툰을 싣고 CANVAS에 창작자가 직접 공개한 작품도 수록한다."
       },
       "error.locked": {
         "zh-Hans": "该章节当前未公开。",
@@ -532,11 +532,11 @@
         "ko": "WEBTOON (인도네시아어)"
       },
       "description": {
-        "zh-Hans": "校园里的青春恋爱和生活笑料，在印尼语 CANVAS 常出自本地作者之手。WEBTOON 的签约连载还有译成印尼语的韩漫。正文限网页公开的条漫章节。",
-        "zh-Hant": "校園戀愛和生活笑料，在印尼語 CANVAS 上常由本地作者畫成條漫。WEBTOON 的簽約連載也有韓漫印尼語譯本。可讀網頁已公開的話數。",
-        "en": "On Indonesian CANVAS, local creators turn school romance and the small absurdities of everyday life into webtoons. WEBTOON Originals also carries Korean series in Indonesian translation. Reading is limited to public web episodes.",
-        "ja": "インドネシア語のCANVASでは、地元の作家が学校での恋や日常の笑いを縦読み漫画にする。WEBTOONの公式連載には韓国作品のインドネシア語訳も並ぶ。ウェブで公開されている話を読める。",
-        "ko": "인도네시아어 CANVAS에서는 현지 작가들이 학교에서의 풋사랑과 일상 속 웃음을 웹툰으로 그린다. WEBTOON 정식 연재에는 한국 만화의 인도네시아어 번역도 있다. 웹에 공개된 회차만 읽을 수 있다."
+        "zh-Hans": "WEBTOON 的印度尼西亚语网络漫画分区，刊载平台签约连载和翻译作品，并收录 CANVAS 的作者投稿。",
+        "zh-Hant": "WEBTOON 的印尼語網路漫畫分區，刊載平台簽約連載和翻譯作品，並收錄 CANVAS 的創作者投稿。",
+        "en": "WEBTOON's Indonesian edition carries contracted and translated webcomic series, alongside creator-published works on CANVAS.",
+        "ja": "WEBTOONのインドネシア語版。契約作家の連載や翻訳作品に加え、CANVASで作家が自主公開する作品を掲載する。",
+        "ko": "WEBTOON의 인도네시아어판으로, 계약 연재작과 번역 웹툰을 싣고 CANVAS에 창작자가 직접 공개한 작품도 수록한다."
       },
       "author": {
         "zh-Hans": "Koma 书源贡献者",
@@ -563,10 +563,10 @@
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "校园里的青春恋爱和生活笑料，在印尼语 CANVAS 常出自本地作者之手。WEBTOON 的签约连载还有译成印尼语的韩漫。正文限网页公开的条漫章节。",
-    "zh-Hant": "校園戀愛和生活笑料，在印尼語 CANVAS 上常由本地作者畫成條漫。WEBTOON 的簽約連載也有韓漫印尼語譯本。可讀網頁已公開的話數。",
-    "en": "On Indonesian CANVAS, local creators turn school romance and the small absurdities of everyday life into webtoons. WEBTOON Originals also carries Korean series in Indonesian translation. Reading is limited to public web episodes.",
-    "ja": "インドネシア語のCANVASでは、地元の作家が学校での恋や日常の笑いを縦読み漫画にする。WEBTOONの公式連載には韓国作品のインドネシア語訳も並ぶ。ウェブで公開されている話を読める。",
-    "ko": "인도네시아어 CANVAS에서는 현지 작가들이 학교에서의 풋사랑과 일상 속 웃음을 웹툰으로 그린다. WEBTOON 정식 연재에는 한국 만화의 인도네시아어 번역도 있다. 웹에 공개된 회차만 읽을 수 있다."
+    "zh-Hans": "WEBTOON 的印度尼西亚语网络漫画分区，刊载平台签约连载和翻译作品，并收录 CANVAS 的作者投稿。",
+    "zh-Hant": "WEBTOON 的印尼語網路漫畫分區，刊載平台簽約連載和翻譯作品，並收錄 CANVAS 的創作者投稿。",
+    "en": "WEBTOON's Indonesian edition carries contracted and translated webcomic series, alongside creator-published works on CANVAS.",
+    "ja": "WEBTOONのインドネシア語版。契約作家の連載や翻訳作品に加え、CANVASで作家が自主公開する作品を掲載する。",
+    "ko": "WEBTOON의 인도네시아어판으로, 계약 연재작과 번역 웹툰을 싣고 CANVAS에 창작자가 직접 공개한 작품도 수록한다."
   }
 }

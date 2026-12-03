@@ -43,7 +43,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "收錄中國原創網漫，也有日漫及韓漫的中文譯本。部分章節須符合原站的閱讀資格。",
+    description: "再漫畫收錄中國網路連載及日語、韓語漫畫中文譯作並設有章節評論，部分章節受原站閱讀權限限制。",
     content_rating: "unknown",
 };
 

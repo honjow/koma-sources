@@ -2,14 +2,14 @@
   "id": "com.sofiaeotto.pt-br.koma",
   "sourceId": "com.sofiaeotto.pt-br.koma",
   "name": "Sofia e Otto",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "language": "pt-BR",
   "homepage": "https://sofiaeotto2.blogspot.com/",
   "nsfw": false,
   "contentRating": "safe",
   "minAppVersion": "1.5.5",
   "icon": "icon.png",
-  "description": "A trip to the supermarket gives siblings Sofia and Otto plenty to say about what people buy, just as a book or a lost internet connection gives their family and cat room for another joke. Pedro Leite began the series in July 2017, and some strips made it into textbooks in Brazil’s Rio Grande do Sul, with 250 posts in the archive spanning strips, illustrations and convention notes.",
+  "description": "Brazilian Portuguese gag comic started in July 2017 by Pedro Leite, featuring siblings Sofia and Otto, their parents, and their cat commenting on books, shopping, and internet life. Several strips appeared in Rio Grande do Sul school textbooks, with 250 strips, illustrations, and event notes archived.",
   "capabilities": {
     "filters": false
   },
@@ -19,11 +19,11 @@
     "defaultLocale": "en",
     "messages": {
       "source.description": {
-        "zh-Hans": "超市广告能逗起一场家庭辩论，连家里的猫都有戏。Pedro Leite 从 2017 年 7 月起用姐弟 Sofia、Otto 一家的日常调侃消费、阅读与上网，部分条漫入选巴西南里奥格兰德州中小学教材，作者归档收录 250 篇条漫、插画和漫展记录。",
-        "zh-Hant": "一本書、一次斷網，或超市貨架上的廣告，都能讓姊姊 Sofia 和弟弟 Otto 在家裡聊上幾句，連家中的貓也有戲。Pedro Leite 自 2017 年 7 月起透過一家人的日常打趣消費、閱讀與網路生活，部分條漫入選巴西南里奧格蘭德州中小學教材，作者彙整了 250 篇條漫、插畫與漫展紀錄。",
-        "en": "A trip to the supermarket gives siblings Sofia and Otto plenty to say about what people buy, just as a book or a lost internet connection gives their family and cat room for another joke. Pedro Leite began the series in July 2017, and some strips made it into textbooks in Brazil’s Rio Grande do Sul, with 250 posts in the archive spanning strips, illustrations and convention notes.",
-        "ja": "読書の話もネットがつながらない日も、姉のソフィアと弟のオットー、家族と猫がそろえば、買い物や広告まで笑いの種になる。ペドロ・レイテが2017年7月に始めた連載は一部がブラジルのリオグランデ・ド・スル州の学校教科書に採用され、作者のアーカイブには短編漫画やイラスト、コミックイベントの記録が計250件並ぶ。",
-        "ko": "브라질 히우그란지두술주의 학교 교과서에도 실린 만화에는 누나 소피아와 동생 오토, 그리고 가족과 고양이가 등장해 장보기와 독서, 인터넷 생활을 가볍게 비튼다. 페드루 레이치가 2017년 7월부터 그려 왔으며, 연재 만화와 삽화, 만화 행사 기록을 합쳐 250편이 모여 있다."
+        "zh-Hans": "巴西漫画家 Pedro Leite 自 2017 年 7 月起创作的葡萄牙语日常条漫，以姐弟 Sofia 和 Otto 一家围绕阅读、消费与网络生活的幽默对话为主，部分篇目曾入选南里奥格兰德州中小学教材，归档含 250 篇条漫、插画与展会记录。",
+        "zh-Hant": "巴西漫畫家 Pedro Leite 自 2017 年 7 月起創作的葡萄牙語日常條漫，以姊弟 Sofia 和 Otto 一家圍繞閱讀、消費與網路生活的幽默對話為主，部分篇目曾入選南大河州中小學教材，歸檔含 250 篇條漫、插畫與展會記錄。",
+        "en": "Brazilian Portuguese gag comic started in July 2017 by Pedro Leite, featuring siblings Sofia and Otto, their parents, and their cat commenting on books, shopping, and internet life. Several strips appeared in Rio Grande do Sul school textbooks, with 250 strips, illustrations, and event notes archived.",
+        "ja": "ブラジルの漫画家ペドロ・レイテが2017年7月から連載するポルトガル語の日常4コマ漫画。姉弟ソフィアとオット一家が読書や買い物、ネット生活をテーマに会話する作品で、一部は現地教材にも採用され、計250本の漫画・イラスト・イベント記録を収録。",
+        "ko": "브라질 만화가 페드루 레이치가 2017년 7월부터 연재한 포르투갈어 일상 만화. 소피아·오토 남매와 가족이 독서·소비·인터넷 문화를 유머러스하게 다루며, 일부 작품은 현지 교과서에도 실렸다. 만화와 일러스트 등 총 250편이 아카이브되어 있다."
       },
       "listing.popular": {
         "zh-Hans": "作品",

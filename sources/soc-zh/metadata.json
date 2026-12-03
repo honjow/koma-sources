@@ -1,22 +1,22 @@
 {
-  "version": "0.1.5",
+  "version": "0.1.6",
   "localizedDescriptions": {
-    "zh-Hans": "《铃兰之剑》里熟悉的伙伴走出战局，在《伊利亚没问题！》里过起日子。特别篇还跟着当上行动小组组长的科尔走一程，看看她在任务之外留意到什么。这些简体中文漫画由游戏官方在 TapTap 连载。",
-    "zh-Hant": "《鈴蘭之劍》的夥伴走出戰局，在《伊利亞沒問題！》裡過起日子。特別篇跟著當上行動小組組長的科爾走一程，看看她在任務之外留意到什麼。漫畫由遊戲官方於 TapTap 連載，原文為簡體中文。",
-    "en": "The familiar faces of Sword of Convallaria get some time away from battle in the official comic 《伊利亚没问题！》. One special follows Col after she takes charge of an operations team and begins to notice things she used to pass by. The series runs on TapTap in Simplified Chinese.",
-    "ja": "『鈴蘭の剣』の仲間たちが戦いの合間に見せる素顔を描いた公式漫画『伊利亚没问题！』。特別編では、行動チームを率いることになったコルが、任務の先でこれまで見過ごしていたものに気づく。TapTapで連載された簡体字中国語版。",
-    "ko": "《소드 오브 콘발라리아》의 동료들이 전투 밖에서 보내는 시간을 그린 공식 만화 《伊利亚没问题！》. 특별편은 작전팀을 맡게 된 콜을 따라가며, 그동안 지나쳤던 풍경과 사람들을 돌아본다. TapTap에 연재된 중국어 간체판이다."
+    "zh-Hans": "《伊利亚没问题！》是游戏《铃兰之剑》的官方中文连载漫画，在 TapTap 刊载，内容以游戏角色的日常为主。",
+    "zh-Hant": "《伊利亞沒問題！》是遊戲《鈴蘭之劍》的官方中文連載漫畫，於 TapTap 刊載，內容以遊戲角色的日常為主。",
+    "en": "《伊利亚没问题！》 is the official Chinese-language comic serial for Sword of Convallaria. It runs on TapTap and focuses on the characters’ daily lives.",
+    "ja": "『伊利亚没问题！』はゲーム『鈴蘭の剣』の公式中国語連載漫画で、TapTapで公開され、ゲームの登場人物の日常を描く。",
+    "ko": "《伊利亚没问题！》는 게임 《소드 오브 콘발라리아》의 공식 중국어 연재 만화로, TapTap에서 게임 캐릭터들의 일상을 다룬다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hans",
     "texts": {
       "description": {
-        "zh-Hans": "《铃兰之剑》里熟悉的伙伴走出战局，在《伊利亚没问题！》里过起日子。特别篇还跟着当上行动小组组长的科尔走一程，看看她在任务之外留意到什么。这些简体中文漫画由游戏官方在 TapTap 连载。",
-        "zh-Hant": "《鈴蘭之劍》的夥伴走出戰局，在《伊利亞沒問題！》裡過起日子。特別篇跟著當上行動小組組長的科爾走一程，看看她在任務之外留意到什麼。漫畫由遊戲官方於 TapTap 連載，原文為簡體中文。",
-        "en": "The familiar faces of Sword of Convallaria get some time away from battle in the official comic 《伊利亚没问题！》. One special follows Col after she takes charge of an operations team and begins to notice things she used to pass by. The series runs on TapTap in Simplified Chinese.",
-        "ja": "『鈴蘭の剣』の仲間たちが戦いの合間に見せる素顔を描いた公式漫画『伊利亚没问题！』。特別編では、行動チームを率いることになったコルが、任務の先でこれまで見過ごしていたものに気づく。TapTapで連載された簡体字中国語版。",
-        "ko": "《소드 오브 콘발라리아》의 동료들이 전투 밖에서 보내는 시간을 그린 공식 만화 《伊利亚没问题！》. 특별편은 작전팀을 맡게 된 콜을 따라가며, 그동안 지나쳤던 풍경과 사람들을 돌아본다. TapTap에 연재된 중국어 간체판이다."
+        "zh-Hans": "《伊利亚没问题！》是游戏《铃兰之剑》的官方中文连载漫画，在 TapTap 刊载，内容以游戏角色的日常为主。",
+        "zh-Hant": "《伊利亞沒問題！》是遊戲《鈴蘭之劍》的官方中文連載漫畫，於 TapTap 刊載，內容以遊戲角色的日常為主。",
+        "en": "《伊利亚没问题！》 is the official Chinese-language comic serial for Sword of Convallaria. It runs on TapTap and focuses on the characters’ daily lives.",
+        "ja": "『伊利亚没问题！』はゲーム『鈴蘭の剣』の公式中国語連載漫画で、TapTapで公開され、ゲームの登場人物の日常を描く。",
+        "ko": "《伊利亚没问题！》는 게임 《소드 오브 콘발라리아》의 공식 중국어 연재 만화로, TapTap에서 게임 캐릭터들의 일상을 다룬다."
       }
     }
   },
@@ -26,11 +26,11 @@
     "defaultLocale": "zh-Hans",
     "messages": {
       "source.description": {
-        "zh-Hans": "《铃兰之剑》里熟悉的伙伴走出战局，在《伊利亚没问题！》里过起日子。特别篇还跟着当上行动小组组长的科尔走一程，看看她在任务之外留意到什么。这些简体中文漫画由游戏官方在 TapTap 连载。",
-        "zh-Hant": "《鈴蘭之劍》的夥伴走出戰局，在《伊利亞沒問題！》裡過起日子。特別篇跟著當上行動小組組長的科爾走一程，看看她在任務之外留意到什麼。漫畫由遊戲官方於 TapTap 連載，原文為簡體中文。",
-        "en": "The familiar faces of Sword of Convallaria get some time away from battle in the official comic 《伊利亚没问题！》. One special follows Col after she takes charge of an operations team and begins to notice things she used to pass by. The series runs on TapTap in Simplified Chinese.",
-        "ja": "『鈴蘭の剣』の仲間たちが戦いの合間に見せる素顔を描いた公式漫画『伊利亚没问题！』。特別編では、行動チームを率いることになったコルが、任務の先でこれまで見過ごしていたものに気づく。TapTapで連載された簡体字中国語版。",
-        "ko": "《소드 오브 콘발라리아》의 동료들이 전투 밖에서 보내는 시간을 그린 공식 만화 《伊利亚没问题！》. 특별편은 작전팀을 맡게 된 콜을 따라가며, 그동안 지나쳤던 풍경과 사람들을 돌아본다. TapTap에 연재된 중국어 간체판이다."
+        "zh-Hans": "《伊利亚没问题！》是游戏《铃兰之剑》的官方中文连载漫画，在 TapTap 刊载，内容以游戏角色的日常为主。",
+        "zh-Hant": "《伊利亞沒問題！》是遊戲《鈴蘭之劍》的官方中文連載漫畫，於 TapTap 刊載，內容以遊戲角色的日常為主。",
+        "en": "《伊利亚没问题！》 is the official Chinese-language comic serial for Sword of Convallaria. It runs on TapTap and focuses on the characters’ daily lives.",
+        "ja": "『伊利亚没问题！』はゲーム『鈴蘭の剣』の公式中国語連載漫画で、TapTapで公開され、ゲームの登場人物の日常を描く。",
+        "ko": "《伊利亚没问题！》는 게임 《소드 오브 콘발라리아》의 공식 중국어 연재 만화로, TapTap에서 게임 캐릭터들의 일상을 다룬다."
       }
     }
   }

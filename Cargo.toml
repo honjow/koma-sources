@@ -434,5 +434,8 @@ members = [
   "sources/citytoon-fr",
   "sources/islieb-de",
   "sources/elsistemad13-es",
+  "sources/grisebouille-fr-en",
+  "sources/mentirinhas-pt-br",
+  "sources/amphibian-en",
   "image-processors/coronaex-tiles",
 ]

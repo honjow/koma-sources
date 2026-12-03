@@ -33,32 +33,32 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "除常规连载外，还收录不少单行本、四格漫画与插画集。",
-        "zh-Hant": "除常規連載外，還收錄不少單行本、四格漫畫與插畫集。",
-        "en": "Alongside regular serials, gathers collected volumes, four-panel comics, and illustration artbooks.",
-        "ja": "通常の連載作品に加えて、単行本、4コマ漫画、イラスト集などもまとめられている。",
-        "ko": "일반 연재작 외에도 단행본과 4컷 만화, 일러스트 화집을 함께 수록하고 있다."
+        "zh-Hans": "动漫戏说的繁体中文书库涵盖连载漫画、高清单行本专栏，以及插画集与四格漫画，题材包括冒险、科幻、恋爱及推理。",
+        "zh-Hant": "動漫戲說的繁體中文書庫涵蓋連載漫畫、高畫質單行本專欄，以及插畫集與四格漫畫，題材包括冒險、科幻、戀愛及推理。",
+        "en": "ACGN is a Traditional Chinese manga archive featuring serialized comics, HD tankōbon collections, four-panel strips, and artbooks across adventure, sci-fi, romance, and mystery.",
+        "ja": "動漫戯説（ACGN）は、連載漫画や高画質単行本コーナーのほか、画集や4コマ漫画も扱う繁体字中国語漫画アーカイブ。冒険・SF・恋愛・ミステリーなどのジャンルを掲載。",
+        "ko": "ACGN은 연재 만화와 고화질 단행본 코너를 비롯해 화집과 네 컷 만화도 수록한 번체 중국어 만화 아카이브로, 모험·SF·로맨스·추리 등 다양한 장르를 다룬다."
       }
     }
   },
-  "version": "0.1.8",
+  "version": "0.1.9",
   "localizedDescriptions": {
-    "zh-Hans": "除常规连载外，还收录不少单行本、四格漫画与插画集。",
-    "zh-Hant": "除常規連載外，還收錄不少單行本、四格漫畫與插畫集。",
-    "en": "Alongside regular serials, gathers collected volumes, four-panel comics, and illustration artbooks.",
-    "ja": "通常の連載作品に加えて、単行本、4コマ漫画、イラスト集などもまとめられている。",
-    "ko": "일반 연재작 외에도 단행본과 4컷 만화, 일러스트 화집을 함께 수록하고 있다."
+    "zh-Hans": "动漫戏说的繁体中文书库涵盖连载漫画、高清单行本专栏，以及插画集与四格漫画，题材包括冒险、科幻、恋爱及推理。",
+    "zh-Hant": "動漫戲說的繁體中文書庫涵蓋連載漫畫、高畫質單行本專欄，以及插畫集與四格漫畫，題材包括冒險、科幻、戀愛及推理。",
+    "en": "ACGN is a Traditional Chinese manga archive featuring serialized comics, HD tankōbon collections, four-panel strips, and artbooks across adventure, sci-fi, romance, and mystery.",
+    "ja": "動漫戯説（ACGN）は、連載漫画や高画質単行本コーナーのほか、画集や4コマ漫画も扱う繁体字中国語漫画アーカイブ。冒険・SF・恋愛・ミステリーなどのジャンルを掲載。",
+    "ko": "ACGN은 연재 만화와 고화질 단행본 코너를 비롯해 화집과 네 컷 만화도 수록한 번체 중국어 만화 아카이브로, 모험·SF·로맨스·추리 등 다양한 장르를 다룬다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hant",
     "texts": {
       "description": {
-        "zh-Hans": "除常规连载外，还收录不少单行本、四格漫画与插画集。",
-        "zh-Hant": "除常規連載外，還收錄不少單行本、四格漫畫與插畫集。",
-        "en": "Alongside regular serials, gathers collected volumes, four-panel comics, and illustration artbooks.",
-        "ja": "通常の連載作品に加えて、単行本、4コマ漫画、イラスト集などもまとめられている。",
-        "ko": "일반 연재작 외에도 단행본과 4컷 만화, 일러스트 화집을 함께 수록하고 있다."
+        "zh-Hans": "动漫戏说的繁体中文书库涵盖连载漫画、高清单行本专栏，以及插画集与四格漫画，题材包括冒险、科幻、恋爱及推理。",
+        "zh-Hant": "動漫戲說的繁體中文書庫涵蓋連載漫畫、高畫質單行本專欄，以及插畫集與四格漫畫，題材包括冒險、科幻、戀愛及推理。",
+        "en": "ACGN is a Traditional Chinese manga archive featuring serialized comics, HD tankōbon collections, four-panel strips, and artbooks across adventure, sci-fi, romance, and mystery.",
+        "ja": "動漫戯説（ACGN）は、連載漫画や高画質単行本コーナーのほか、画集や4コマ漫画も扱う繁体字中国語漫画アーカイブ。冒険・SF・恋愛・ミステリーなどのジャンルを掲載。",
+        "ko": "ACGN은 연재 만화와 고화질 단행본 코너를 비롯해 화집과 네 컷 만화도 수록한 번체 중국어 만화 아카이브로, 모험·SF·로맨스·추리 등 다양한 장르를 다룬다."
       }
     }
   }

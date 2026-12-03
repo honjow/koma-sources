@@ -33,7 +33,7 @@ const LIST_SIZE: usize = 24;
 const SOURCE_INFO: SourceInfo = SourceInfo {
     id:"org.archive.texts.koma",name:"Internet Archive",language:"all",
     version:env!("CARGO_PKG_VERSION"),api_version:"0.2",
-    description:"Vintage comics, public-domain picture books, and historic magazines preserve the original covers, layouts, and sometimes even the ads. You can read complete scans that Internet Archive makes available to guests.",
+    description:"The Internet Archive is a U.S. nonprofit digital library whose print collections include publicly accessible scans of historical comics, illustrated books and magazines.",
     author:"Koma source contributors",content_rating:"mixed",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

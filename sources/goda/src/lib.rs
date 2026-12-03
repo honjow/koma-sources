@@ -22,7 +22,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     language: "zh",
     author: "Koma",
     description:
-        "国产网漫与日漫、韩漫的中文译本按话更新。日漫里有校园喜剧和恋爱连载，国产与韩漫书目也收录玄幻和热血动作。",
+        "G站漫画收录国产网络漫画及日本、韩国漫画的中文译本，题材涵盖校园喜剧、恋爱、玄幻与热血动作。",
     content_rating: "safe",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

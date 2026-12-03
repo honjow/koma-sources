@@ -4,23 +4,23 @@
     "defaultLocale": "en",
     "texts": {
       "description": {
-        "zh-Hans": "物理定律、哲学难题和日常里令人困惑的小事，到了扎克·韦纳史密斯笔下，常会被一个意想不到的推论带偏。这些英文漫画每篇独立，有些还藏着红按钮彩蛋。",
-        "zh-Hant": "物理定律、哲學難題和生活中讓人想不透的小事，到了札克・韋納史密斯筆下，往往會被一個出乎意料的推論帶往奇怪的方向。英語短漫各自獨立，有些還藏著紅按鈕彩蛋。",
-        "en": "Zach Weinersmith takes physics, philosophy, or a small everyday frustration and follows its logic somewhere ridiculous. The English-language strips stand on their own, and some have a bonus gag tucked behind a red button.",
-        "ja": "物理法則や哲学の難問、日常のちょっとした違和感。ザック・ワイナースミスが理屈を突き詰めると、話は妙な方向へ転がっていく。英語の一話完結漫画で、赤いボタンの先におまけがある回も。",
-        "ko": "물리 법칙이나 철학의 난제, 일상의 사소한 의문도 잭 와이너스미스가 끝까지 따져 보면 엉뚱한 결론에 닿는다. 한 편씩 읽는 영어 단편으로, 빨간 버튼 뒤에 보너스 농담이 숨은 회차도 있다."
+        "zh-Hans": "扎克·韦纳史密斯创作的英文网络漫画，以独立短篇为主，常以物理学、哲学和社会观念为题材。",
+        "zh-Hant": "札克·韋納史密斯創作的英語網路漫畫，以獨立短篇為主，常以物理學、哲學和社會觀念為題材。",
+        "en": "Saturday Morning Breakfast Cereal is an English-language webcomic by Zach Weinersmith. Its standalone strips often deal with physics, philosophy and social ideas.",
+        "ja": "『Saturday Morning Breakfast Cereal』はザック・ワイナースミスの英語ウェブ漫画で、物理学、哲学、社会的な考え方などを一話完結の短編で扱う。",
+        "ko": "《Saturday Morning Breakfast Cereal》은 잭 와이너스미스의 영어 웹코믹이다. 물리학, 철학, 사회적 관념을 소재로 한 단편이 주를 이룬다."
       }
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "物理定律、哲学难题和日常里令人困惑的小事，到了扎克·韦纳史密斯笔下，常会被一个意想不到的推论带偏。这些英文漫画每篇独立，有些还藏着红按钮彩蛋。",
-    "zh-Hant": "物理定律、哲學難題和生活中讓人想不透的小事，到了札克・韋納史密斯筆下，往往會被一個出乎意料的推論帶往奇怪的方向。英語短漫各自獨立，有些還藏著紅按鈕彩蛋。",
-    "en": "Zach Weinersmith takes physics, philosophy, or a small everyday frustration and follows its logic somewhere ridiculous. The English-language strips stand on their own, and some have a bonus gag tucked behind a red button.",
-    "ja": "物理法則や哲学の難問、日常のちょっとした違和感。ザック・ワイナースミスが理屈を突き詰めると、話は妙な方向へ転がっていく。英語の一話完結漫画で、赤いボタンの先におまけがある回も。",
-    "ko": "물리 법칙이나 철학의 난제, 일상의 사소한 의문도 잭 와이너스미스가 끝까지 따져 보면 엉뚱한 결론에 닿는다. 한 편씩 읽는 영어 단편으로, 빨간 버튼 뒤에 보너스 농담이 숨은 회차도 있다."
+    "zh-Hans": "扎克·韦纳史密斯创作的英文网络漫画，以独立短篇为主，常以物理学、哲学和社会观念为题材。",
+    "zh-Hant": "札克·韋納史密斯創作的英語網路漫畫，以獨立短篇為主，常以物理學、哲學和社會觀念為題材。",
+    "en": "Saturday Morning Breakfast Cereal is an English-language webcomic by Zach Weinersmith. Its standalone strips often deal with physics, philosophy and social ideas.",
+    "ja": "『Saturday Morning Breakfast Cereal』はザック・ワイナースミスの英語ウェブ漫画で、物理学、哲学、社会的な考え方などを一話完結の短編で扱う。",
+    "ko": "《Saturday Morning Breakfast Cereal》은 잭 와이너스미스의 영어 웹코믹이다. 물리학, 철학, 사회적 관념을 소재로 한 단편이 주를 이룬다."
   },
   "useSearchForFilters": false,
-  "version": "0.1.3",
+  "version": "0.1.4",
   "icon": "icon.png",
   "localizedNames": {
     "zh-Hans": "SMBC",
@@ -35,11 +35,11 @@
     "defaultLocale": "en",
     "messages": {
       "source.description": {
-        "zh-Hans": "物理定律、哲学难题和日常里令人困惑的小事，到了扎克·韦纳史密斯笔下，常会被一个意想不到的推论带偏。这些英文漫画每篇独立，有些还藏着红按钮彩蛋。",
-        "zh-Hant": "物理定律、哲學難題和生活中讓人想不透的小事，到了札克・韋納史密斯筆下，往往會被一個出乎意料的推論帶往奇怪的方向。英語短漫各自獨立，有些還藏著紅按鈕彩蛋。",
-        "en": "Zach Weinersmith takes physics, philosophy, or a small everyday frustration and follows its logic somewhere ridiculous. The English-language strips stand on their own, and some have a bonus gag tucked behind a red button.",
-        "ja": "物理法則や哲学の難問、日常のちょっとした違和感。ザック・ワイナースミスが理屈を突き詰めると、話は妙な方向へ転がっていく。英語の一話完結漫画で、赤いボタンの先におまけがある回も。",
-        "ko": "물리 법칙이나 철학의 난제, 일상의 사소한 의문도 잭 와이너스미스가 끝까지 따져 보면 엉뚱한 결론에 닿는다. 한 편씩 읽는 영어 단편으로, 빨간 버튼 뒤에 보너스 농담이 숨은 회차도 있다."
+        "zh-Hans": "扎克·韦纳史密斯创作的英文网络漫画，以独立短篇为主，常以物理学、哲学和社会观念为题材。",
+        "zh-Hant": "札克·韋納史密斯創作的英語網路漫畫，以獨立短篇為主，常以物理學、哲學和社會觀念為題材。",
+        "en": "Saturday Morning Breakfast Cereal is an English-language webcomic by Zach Weinersmith. Its standalone strips often deal with physics, philosophy and social ideas.",
+        "ja": "『Saturday Morning Breakfast Cereal』はザック・ワイナースミスの英語ウェブ漫画で、物理学、哲学、社会的な考え方などを一話完結の短編で扱う。",
+        "ko": "《Saturday Morning Breakfast Cereal》은 잭 와이너스미스의 영어 웹코믹이다. 물리학, 철학, 사회적 관념을 소재로 한 단편이 주를 이룬다."
       },
       "listing.popular": {
         "zh-Hans": "SMBC 漫画",

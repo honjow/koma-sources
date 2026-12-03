@@ -5,32 +5,32 @@
     "defaultLocale": "zh-Hans",
     "messages": {
       "source.description": {
-        "zh-Hans": "召唤从者、御主带队这些游戏里的正经事，到了莉优笔下尽是笑话。收录哔哩哔哩国服发布的《Fate/Grand Order》官方四格第一系列。",
-        "zh-Hant": "召喚從者、御主帶隊這些遊戲裡的正經事，到了莉優筆下盡是笑話。收錄嗶哩嗶哩在中國大陸發行的《Fate/Grand Order》官方四格第一系列。",
-        "en": "Summoning Servants and leading them as a Master are serious business in the game and ripe for jokes in Riyo’s strips. This is the mainland Chinese edition of the first official Fate/Grand Order four-panel series, published by Bilibili.",
-        "ja": "サーヴァント召喚やマスターの指揮といったゲームのおなじみの要素を、リヨがギャグにする。ビリビリが中国本土向けに配信した『Fate/Grand Order』の公式4コマ第1シリーズ。",
-        "ko": "서번트 소환과 마스터의 지휘처럼 게임에선 진지한 일도 리요의 손을 거치면 웃음이 된다. 빌리빌리가 중국 본토에 공개한 《페이트/그랜드 오더》 공식 4컷 만화 첫 시리즈다."
+        "zh-Hans": "哔哩哔哩《FGO》国服官网刊载的莉优四格漫画第一系列中文版，以御主、从者和召唤机制为题材。",
+        "zh-Hant": "嗶哩嗶哩《FGO》中國大陸官網刊載的莉優四格漫畫第一系列中文版，以御主、從者和召喚機制為題材。",
+        "en": "The Chinese Fate/Grand Order site run by Bilibili publishes the first series of Riyo’s four-panel manga in Chinese, covering Masters, Servants and summoning.",
+        "ja": "ビリビリが運営する中国版『Fate/Grand Order』の公式サイトに掲載された、リヨの四コマ漫画の第1シリーズ中国語版。マスター、サーヴァント、召喚を題材とする。",
+        "ko": "빌리빌리가 운영하는 《페이트/그랜드 오더》 중국 공식 사이트에 실린 리요의 네 컷 만화 첫 시리즈 중국어판으로, 마스터와 서번트, 소환을 다룬다."
       }
     }
   },
-  "version": "0.1.8",
+  "version": "0.1.9",
   "localizedDescriptions": {
-    "zh-Hans": "召唤从者、御主带队这些游戏里的正经事，到了莉优笔下尽是笑话。收录哔哩哔哩国服发布的《Fate/Grand Order》官方四格第一系列。",
-    "zh-Hant": "召喚從者、御主帶隊這些遊戲裡的正經事，到了莉優筆下盡是笑話。收錄嗶哩嗶哩在中國大陸發行的《Fate/Grand Order》官方四格第一系列。",
-    "en": "Summoning Servants and leading them as a Master are serious business in the game and ripe for jokes in Riyo’s strips. This is the mainland Chinese edition of the first official Fate/Grand Order four-panel series, published by Bilibili.",
-    "ja": "サーヴァント召喚やマスターの指揮といったゲームのおなじみの要素を、リヨがギャグにする。ビリビリが中国本土向けに配信した『Fate/Grand Order』の公式4コマ第1シリーズ。",
-    "ko": "서번트 소환과 마스터의 지휘처럼 게임에선 진지한 일도 리요의 손을 거치면 웃음이 된다. 빌리빌리가 중국 본토에 공개한 《페이트/그랜드 오더》 공식 4컷 만화 첫 시리즈다."
+    "zh-Hans": "哔哩哔哩《FGO》国服官网刊载的莉优四格漫画第一系列中文版，以御主、从者和召唤机制为题材。",
+    "zh-Hant": "嗶哩嗶哩《FGO》中國大陸官網刊載的莉優四格漫畫第一系列中文版，以御主、從者和召喚機制為題材。",
+    "en": "The Chinese Fate/Grand Order site run by Bilibili publishes the first series of Riyo’s four-panel manga in Chinese, covering Masters, Servants and summoning.",
+    "ja": "ビリビリが運営する中国版『Fate/Grand Order』の公式サイトに掲載された、リヨの四コマ漫画の第1シリーズ中国語版。マスター、サーヴァント、召喚を題材とする。",
+    "ko": "빌리빌리가 운영하는 《페이트/그랜드 오더》 중국 공식 사이트에 실린 리요의 네 컷 만화 첫 시리즈 중국어판으로, 마스터와 서번트, 소환을 다룬다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hans",
     "texts": {
       "description": {
-        "zh-Hans": "召唤从者、御主带队这些游戏里的正经事，到了莉优笔下尽是笑话。收录哔哩哔哩国服发布的《Fate/Grand Order》官方四格第一系列。",
-        "zh-Hant": "召喚從者、御主帶隊這些遊戲裡的正經事，到了莉優筆下盡是笑話。收錄嗶哩嗶哩在中國大陸發行的《Fate/Grand Order》官方四格第一系列。",
-        "en": "Summoning Servants and leading them as a Master are serious business in the game and ripe for jokes in Riyo’s strips. This is the mainland Chinese edition of the first official Fate/Grand Order four-panel series, published by Bilibili.",
-        "ja": "サーヴァント召喚やマスターの指揮といったゲームのおなじみの要素を、リヨがギャグにする。ビリビリが中国本土向けに配信した『Fate/Grand Order』の公式4コマ第1シリーズ。",
-        "ko": "서번트 소환과 마스터의 지휘처럼 게임에선 진지한 일도 리요의 손을 거치면 웃음이 된다. 빌리빌리가 중국 본토에 공개한 《페이트/그랜드 오더》 공식 4컷 만화 첫 시리즈다."
+        "zh-Hans": "哔哩哔哩《FGO》国服官网刊载的莉优四格漫画第一系列中文版，以御主、从者和召唤机制为题材。",
+        "zh-Hant": "嗶哩嗶哩《FGO》中國大陸官網刊載的莉優四格漫畫第一系列中文版，以御主、從者和召喚機制為題材。",
+        "en": "The Chinese Fate/Grand Order site run by Bilibili publishes the first series of Riyo’s four-panel manga in Chinese, covering Masters, Servants and summoning.",
+        "ja": "ビリビリが運営する中国版『Fate/Grand Order』の公式サイトに掲載された、リヨの四コマ漫画の第1シリーズ中国語版。マスター、サーヴァント、召喚を題材とする。",
+        "ko": "빌리빌리가 운영하는 《페이트/그랜드 오더》 중국 공식 사이트에 실린 리요의 네 컷 만화 첫 시리즈 중국어판으로, 마스터와 서번트, 소환을 다룬다."
       }
     }
   }

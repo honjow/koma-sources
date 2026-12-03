@@ -21,32 +21,32 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "韩国的彩色条漫以繁体中文连载，都市情感和职场故事中既有全年龄作品，也有成人版。这里可读原站开放的试阅和章节，点券解锁、赠券或等待解锁须在顶通办理。",
-        "zh-Hant": "韓國彩色條漫以繁體中文連載，都市情感和職場故事中有全年齡作品，也有成人版。可讀原站開放的試閱與章節，點券、贈券和等候解鎖依頂通的閱讀條件。",
-        "en": "Korean color webtoons run in Traditional Chinese, with stories about relationships and workplace life in both all-ages and adult editions. Public previews and episodes are readable here. Coin, ticket, and timed unlocks are handled on TOPTOON.",
-        "ja": "恋愛や職場を描いた韓国のカラー縦読み漫画を、繁体字中国語で読める。全年齢向けと成人版があり、公開中の試し読みや話が対象。コインやチケット、待って開放する話はTOPTOONで手続きする。",
-        "ko": "한국 컬러 웹툰이 번체 중국어로 연재된다. 도시의 연애와 직장 생활을 다룬 작품 가운데 전 연령판과 성인판이 있다. 공개된 미리보기와 회차를 읽을 수 있으며 코인, 이용권, 기다리면 열리는 회차는 탑툰의 조건을 따른다."
+        "zh-Hans": "韩国网络漫画品牌顶通的官方繁体中文版，刊载韩国彩色条漫译作，书目涵盖一般向与成人向连载。",
+        "zh-Hant": "韓國網路漫畫品牌頂通的官方繁體中文版，刊載韓國彩色條漫譯作，書目涵蓋一般向與成人向連載。",
+        "en": "TOPTOON's official Traditional Chinese edition publishes translated Korean color webtoons for general and adult audiences.",
+        "ja": "韓国のウェブ漫画ブランドTOPTOONの公式繁体字中国語版。韓国のカラー縦読み漫画を翻訳し、一般向けと成人向けの連載を掲載する。",
+        "ko": "한국 웹툰 브랜드 탑툰의 공식 번체 중국어판으로, 일반 및 성인 대상 한국 컬러 웹툰을 번역해 연재한다."
       }
     }
   },
-  "version": "0.1.4",
+  "version": "0.1.5",
   "localizedDescriptions": {
-    "zh-Hans": "韩国的彩色条漫以繁体中文连载，都市情感和职场故事中既有全年龄作品，也有成人版。这里可读原站开放的试阅和章节，点券解锁、赠券或等待解锁须在顶通办理。",
-    "zh-Hant": "韓國彩色條漫以繁體中文連載，都市情感和職場故事中有全年齡作品，也有成人版。可讀原站開放的試閱與章節，點券、贈券和等候解鎖依頂通的閱讀條件。",
-    "en": "Korean color webtoons run in Traditional Chinese, with stories about relationships and workplace life in both all-ages and adult editions. Public previews and episodes are readable here. Coin, ticket, and timed unlocks are handled on TOPTOON.",
-    "ja": "恋愛や職場を描いた韓国のカラー縦読み漫画を、繁体字中国語で読める。全年齢向けと成人版があり、公開中の試し読みや話が対象。コインやチケット、待って開放する話はTOPTOONで手続きする。",
-    "ko": "한국 컬러 웹툰이 번체 중국어로 연재된다. 도시의 연애와 직장 생활을 다룬 작품 가운데 전 연령판과 성인판이 있다. 공개된 미리보기와 회차를 읽을 수 있으며 코인, 이용권, 기다리면 열리는 회차는 탑툰의 조건을 따른다."
+    "zh-Hans": "韩国网络漫画品牌顶通的官方繁体中文版，刊载韩国彩色条漫译作，书目涵盖一般向与成人向连载。",
+    "zh-Hant": "韓國網路漫畫品牌頂通的官方繁體中文版，刊載韓國彩色條漫譯作，書目涵蓋一般向與成人向連載。",
+    "en": "TOPTOON's official Traditional Chinese edition publishes translated Korean color webtoons for general and adult audiences.",
+    "ja": "韓国のウェブ漫画ブランドTOPTOONの公式繁体字中国語版。韓国のカラー縦読み漫画を翻訳し、一般向けと成人向けの連載を掲載する。",
+    "ko": "한국 웹툰 브랜드 탑툰의 공식 번체 중국어판으로, 일반 및 성인 대상 한국 컬러 웹툰을 번역해 연재한다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hant",
     "texts": {
       "description": {
-        "zh-Hans": "韩国的彩色条漫以繁体中文连载，都市情感和职场故事中既有全年龄作品，也有成人版。这里可读原站开放的试阅和章节，点券解锁、赠券或等待解锁须在顶通办理。",
-        "zh-Hant": "韓國彩色條漫以繁體中文連載，都市情感和職場故事中有全年齡作品，也有成人版。可讀原站開放的試閱與章節，點券、贈券和等候解鎖依頂通的閱讀條件。",
-        "en": "Korean color webtoons run in Traditional Chinese, with stories about relationships and workplace life in both all-ages and adult editions. Public previews and episodes are readable here. Coin, ticket, and timed unlocks are handled on TOPTOON.",
-        "ja": "恋愛や職場を描いた韓国のカラー縦読み漫画を、繁体字中国語で読める。全年齢向けと成人版があり、公開中の試し読みや話が対象。コインやチケット、待って開放する話はTOPTOONで手続きする。",
-        "ko": "한국 컬러 웹툰이 번체 중국어로 연재된다. 도시의 연애와 직장 생활을 다룬 작품 가운데 전 연령판과 성인판이 있다. 공개된 미리보기와 회차를 읽을 수 있으며 코인, 이용권, 기다리면 열리는 회차는 탑툰의 조건을 따른다."
+        "zh-Hans": "韩国网络漫画品牌顶通的官方繁体中文版，刊载韩国彩色条漫译作，书目涵盖一般向与成人向连载。",
+        "zh-Hant": "韓國網路漫畫品牌頂通的官方繁體中文版，刊載韓國彩色條漫譯作，書目涵蓋一般向與成人向連載。",
+        "en": "TOPTOON's official Traditional Chinese edition publishes translated Korean color webtoons for general and adult audiences.",
+        "ja": "韓国のウェブ漫画ブランドTOPTOONの公式繁体字中国語版。韓国のカラー縦読み漫画を翻訳し、一般向けと成人向けの連載を掲載する。",
+        "ko": "한국 웹툰 브랜드 탑툰의 공식 번체 중국어판으로, 일반 및 성인 대상 한국 컬러 웹툰을 번역해 연재한다."
       }
     }
   }

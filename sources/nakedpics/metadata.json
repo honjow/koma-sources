@@ -198,11 +198,11 @@
         "ko": "응답이 너무 커서 전체를 불러올 수 없습니다."
       },
       "source.description": {
-        "zh-Hans": "不同摄影厂牌的人体写真和角色扮演摄影以整组照片刊载，有棚内人像，也有外景与主题造型。图集多用英文标题，内容仅限成年人。",
-        "zh-Hant": "不同攝影品牌的人體寫真與角色扮演攝影以組照刊載，有棚內人像，也有外景與主題造型。圖輯多用英文標題，內容僅供成人瀏覽。",
-        "en": "Nude portraiture and cosplay photography from several studios appear as full photo sets, from studio portraits to location and themed shoots. Titles are mostly in English. Adults only.",
-        "ja": "複数の写真レーベルのヌードポートレートやコスプレ写真が、スタジオ撮影からロケ、テーマ衣装の組写真まで並ぶ。ギャラリー名は主に英語。成人向け。",
-        "ko": "여러 사진 브랜드의 누드 인물 사진과 코스프레 사진을 세트로 볼 수 있다. 스튜디오 인물 사진, 야외 촬영, 테마 의상 화보가 있으며 제목은 대체로 영어다. 성인용."
+        "zh-Hans": "NakedPics 是英文成人摄影图库，收录多个摄影机构制作的人体写真和角色扮演图集。",
+        "zh-Hant": "NakedPics 是英文成人攝影圖庫，收錄多家攝影機構製作的人體寫真與角色扮演圖集。",
+        "en": "NakedPics is an English-language adult photography archive featuring nude and cosplay photo sets from multiple studios.",
+        "ja": "NakedPicsは、複数の撮影スタジオによるヌード写真やコスプレ写真を収録する英語の成人向け写真アーカイブである。",
+        "ko": "NakedPics는 여러 촬영 스튜디오의 누드 및 코스프레 화보를 수록하는 영어 성인 사진 자료실이다."
       },
       "source.name": {
         "zh-Hans": "NakedPics",
@@ -268,11 +268,11 @@
         "ko": "NakedPics"
       },
       "description": {
-        "zh-Hans": "不同摄影厂牌的人体写真和角色扮演摄影以整组照片刊载，有棚内人像，也有外景与主题造型。图集多用英文标题，内容仅限成年人。",
-        "zh-Hant": "不同攝影品牌的人體寫真與角色扮演攝影以組照刊載，有棚內人像，也有外景與主題造型。圖輯多用英文標題，內容僅供成人瀏覽。",
-        "en": "Nude portraiture and cosplay photography from several studios appear as full photo sets, from studio portraits to location and themed shoots. Titles are mostly in English. Adults only.",
-        "ja": "複数の写真レーベルのヌードポートレートやコスプレ写真が、スタジオ撮影からロケ、テーマ衣装の組写真まで並ぶ。ギャラリー名は主に英語。成人向け。",
-        "ko": "여러 사진 브랜드의 누드 인물 사진과 코스프레 사진을 세트로 볼 수 있다. 스튜디오 인물 사진, 야외 촬영, 테마 의상 화보가 있으며 제목은 대체로 영어다. 성인용."
+        "zh-Hans": "NakedPics 是英文成人摄影图库，收录多个摄影机构制作的人体写真和角色扮演图集。",
+        "zh-Hant": "NakedPics 是英文成人攝影圖庫，收錄多家攝影機構製作的人體寫真與角色扮演圖集。",
+        "en": "NakedPics is an English-language adult photography archive featuring nude and cosplay photo sets from multiple studios.",
+        "ja": "NakedPicsは、複数の撮影スタジオによるヌード写真やコスプレ写真を収録する英語の成人向け写真アーカイブである。",
+        "ko": "NakedPics는 여러 촬영 스튜디오의 누드 및 코스프레 화보를 수록하는 영어 성인 사진 자료실이다."
       }
     }
   },
@@ -287,10 +287,10 @@
     }
   ],
   "localizedDescriptions": {
-    "zh-Hans": "不同摄影厂牌的人体写真和角色扮演摄影以整组照片刊载，有棚内人像，也有外景与主题造型。图集多用英文标题，内容仅限成年人。",
-    "zh-Hant": "不同攝影品牌的人體寫真與角色扮演攝影以組照刊載，有棚內人像，也有外景與主題造型。圖輯多用英文標題，內容僅供成人瀏覽。",
-    "en": "Nude portraiture and cosplay photography from several studios appear as full photo sets, from studio portraits to location and themed shoots. Titles are mostly in English. Adults only.",
-    "ja": "複数の写真レーベルのヌードポートレートやコスプレ写真が、スタジオ撮影からロケ、テーマ衣装の組写真まで並ぶ。ギャラリー名は主に英語。成人向け。",
-    "ko": "여러 사진 브랜드의 누드 인물 사진과 코스프레 사진을 세트로 볼 수 있다. 스튜디오 인물 사진, 야외 촬영, 테마 의상 화보가 있으며 제목은 대체로 영어다. 성인용."
+    "zh-Hans": "NakedPics 是英文成人摄影图库，收录多个摄影机构制作的人体写真和角色扮演图集。",
+    "zh-Hant": "NakedPics 是英文成人攝影圖庫，收錄多家攝影機構製作的人體寫真與角色扮演圖集。",
+    "en": "NakedPics is an English-language adult photography archive featuring nude and cosplay photo sets from multiple studios.",
+    "ja": "NakedPicsは、複数の撮影スタジオによるヌード写真やコスプレ写真を収録する英語の成人向け写真アーカイブである。",
+    "ko": "NakedPics는 여러 촬영 스튜디오의 누드 및 코스프레 화보를 수록하는 영어 성인 사진 자료실이다."
   }
 }

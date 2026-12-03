@@ -45,32 +45,32 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "以国产长篇网漫为主，修真和末世题材里有不少网文改编，既有连载也有完结作品。书库含成人向内容。",
-        "zh-Hant": "以中國長篇網漫為主，修真和末世題材裡有不少網路小說改編，連載與完結作品都有。書庫含成人向內容。",
-        "en": "Long-form Chinese webcomics, including cultivation and post-apocalyptic stories adapted from web novels. Both ongoing and completed series are represented, and the collection includes adult content.",
-        "ja": "中国の長編ウェブ漫画が中心。修真ものや終末世界を描く作品にはウェブ小説原作も多く、連載中の作品と完結作がそろう。成人向けの内容も含む。",
-        "ko": "중국 장편 웹만화가 중심으로, 수련을 다루는 수진물과 종말 세계를 그린 작품 중에는 웹소설 원작이 많다. 연재작과 완결작이 모두 있으며 성인향 콘텐츠도 포함한다."
+        "zh-Hans": "漫画社以国产长篇网络漫画为主打，收录网络小说改编的修真、末世题材连载及完结作品，含成人向内容。",
+        "zh-Hant": "漫畫社以國產長篇網路漫畫為主打，收錄網路小說改編的修真、末世題材連載及完結作品，含成人向內容。",
+        "en": "ManhuaShe centers on long Chinese webcomics—especially web-novel adaptations in cultivation and apocalypse genres across ongoing and completed titles, including adult material.",
+        "ja": "漫画社（ManhuaShe）は中国長編ウェブ連載を主体とし、ネット小説原作の修真・終末ものや完結作品を収録しており、成人向け作品を含む。",
+        "ko": "만화사(ManhuaShe)는 중국 장편 웹코믹을 중심으로 웹소설 각색 수선·아포칼립스 연재작과 완결작을 수록하며 성인용 콘텐츠를 포함한다."
       }
     }
   },
-  "version": "0.1.21",
+  "version": "0.1.22",
   "localizedDescriptions": {
-    "zh-Hans": "以国产长篇网漫为主，修真和末世题材里有不少网文改编，既有连载也有完结作品。书库含成人向内容。",
-    "zh-Hant": "以中國長篇網漫為主，修真和末世題材裡有不少網路小說改編，連載與完結作品都有。書庫含成人向內容。",
-    "en": "Long-form Chinese webcomics, including cultivation and post-apocalyptic stories adapted from web novels. Both ongoing and completed series are represented, and the collection includes adult content.",
-    "ja": "中国の長編ウェブ漫画が中心。修真ものや終末世界を描く作品にはウェブ小説原作も多く、連載中の作品と完結作がそろう。成人向けの内容も含む。",
-    "ko": "중국 장편 웹만화가 중심으로, 수련을 다루는 수진물과 종말 세계를 그린 작품 중에는 웹소설 원작이 많다. 연재작과 완결작이 모두 있으며 성인향 콘텐츠도 포함한다."
+    "zh-Hans": "漫画社以国产长篇网络漫画为主打，收录网络小说改编的修真、末世题材连载及完结作品，含成人向内容。",
+    "zh-Hant": "漫畫社以國產長篇網路漫畫為主打，收錄網路小說改編的修真、末世題材連載及完結作品，含成人向內容。",
+    "en": "ManhuaShe centers on long Chinese webcomics—especially web-novel adaptations in cultivation and apocalypse genres across ongoing and completed titles, including adult material.",
+    "ja": "漫画社（ManhuaShe）は中国長編ウェブ連載を主体とし、ネット小説原作の修真・終末ものや完結作品を収録しており、成人向け作品を含む。",
+    "ko": "만화사(ManhuaShe)는 중국 장편 웹코믹을 중심으로 웹소설 각색 수선·아포칼립스 연재작과 완결작을 수록하며 성인용 콘텐츠를 포함한다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hant",
     "texts": {
       "description": {
-        "zh-Hans": "以国产长篇网漫为主，修真和末世题材里有不少网文改编，既有连载也有完结作品。书库含成人向内容。",
-        "zh-Hant": "以中國長篇網漫為主，修真和末世題材裡有不少網路小說改編，連載與完結作品都有。書庫含成人向內容。",
-        "en": "Long-form Chinese webcomics, including cultivation and post-apocalyptic stories adapted from web novels. Both ongoing and completed series are represented, and the collection includes adult content.",
-        "ja": "中国の長編ウェブ漫画が中心。修真ものや終末世界を描く作品にはウェブ小説原作も多く、連載中の作品と完結作がそろう。成人向けの内容も含む。",
-        "ko": "중국 장편 웹만화가 중심으로, 수련을 다루는 수진물과 종말 세계를 그린 작품 중에는 웹소설 원작이 많다. 연재작과 완결작이 모두 있으며 성인향 콘텐츠도 포함한다."
+        "zh-Hans": "漫画社以国产长篇网络漫画为主打，收录网络小说改编的修真、末世题材连载及完结作品，含成人向内容。",
+        "zh-Hant": "漫畫社以國產長篇網路漫畫為主打，收錄網路小說改編的修真、末世題材連載及完結作品，含成人向內容。",
+        "en": "ManhuaShe centers on long Chinese webcomics—especially web-novel adaptations in cultivation and apocalypse genres across ongoing and completed titles, including adult material.",
+        "ja": "漫画社（ManhuaShe）は中国長編ウェブ連載を主体とし、ネット小説原作の修真・終末ものや完結作品を収録しており、成人向け作品を含む。",
+        "ko": "만화사(ManhuaShe)는 중국 장편 웹코믹을 중심으로 웹소설 각색 수선·아포칼립스 연재작과 완결작을 수록하며 성인용 콘텐츠를 포함한다."
       }
     }
   }

@@ -1,5 +1,5 @@
 {
-  "version": "0.1.3",
+  "version": "0.1.4",
   "icon": "icon.png",
   "homepage": "https://www.theduckwebcomics.com",
   "nsfw": false,
@@ -14,11 +14,11 @@
     "ko": "The Duck (전체 이용가 만화)"
   },
   "localizedDescriptions": {
-    "zh-Hans": "老牌英语网漫社区 The Duck 里，独立作者的科幻冒险可以一画多年，也有人几格就讲完一个笑话。这里收录作者自行连载的作品，限原站标为全年龄的漫画。",
-    "zh-Hant": "老牌英語網漫社群 The Duck 裡，有獨立作者花多年畫一場科幻冒險，也有人用幾格就說完一個笑話。這裡收錄作者自行連載的作品，限原站標為全年齡的漫畫。",
-    "en": "On the long-running English-language community The Duck, an indie sci-fi adventure can take years to tell, while a gag may need only a few panels. This selection of creator-published comics is limited to titles rated Everyone by The Duck.",
-    "ja": "老舗の英語圏の投稿コミュニティThe Duckでは、何年も続くSF冒険譚と、数コマでオチがつく漫画が隣り合う。作家が自ら発表する作品のうち、The Duckが全年齢に指定した漫画を読める。",
-    "ko": "오래된 영어권 웹툰 커뮤니티 The Duck에는 몇 년씩 이어지는 독립 SF 모험물과 몇 컷 만에 웃음을 주는 단편이 공존한다. 작가가 직접 올린 작품 중 The Duck에서 전 연령으로 분류한 만화를 읽을 수 있다."
+    "zh-Hans": "The Duck 是原名 DrunkDuck 的英语独立网漫社区，为创作者托管原创连载和短篇漫画。",
+    "zh-Hant": "The Duck 是原名 DrunkDuck 的英語獨立網漫社群，為創作者託管原創連載與短篇漫畫。",
+    "en": "The Duck, formerly DrunkDuck, is an English-language webcomics community that hosts independent creators’ original serials and short comics.",
+    "ja": "The Duckは旧称DrunkDuckの英語圏ウェブ漫画コミュニティで、独立系作家のオリジナル連載や短編漫画を掲載する。",
+    "ko": "The Duck은 DrunkDuck이라는 이름으로 출범한 영어 웹코믹 커뮤니티로, 독립 창작자의 오리지널 연재작과 단편을 호스팅한다."
   },
   "localization": {
     "version": 1,
@@ -144,11 +144,11 @@
         "ko": "이 콘텐츠를 이용할 수 없습니다."
       },
       "source.description": {
-        "zh-Hans": "老牌英语网漫社区 The Duck 里，独立作者的科幻冒险可以一画多年，也有人几格就讲完一个笑话。这里收录作者自行连载的作品，限原站标为全年龄的漫画。",
-        "zh-Hant": "老牌英語網漫社群 The Duck 裡，有獨立作者花多年畫一場科幻冒險，也有人用幾格就說完一個笑話。這裡收錄作者自行連載的作品，限原站標為全年齡的漫畫。",
-        "en": "On the long-running English-language community The Duck, an indie sci-fi adventure can take years to tell, while a gag may need only a few panels. This selection of creator-published comics is limited to titles rated Everyone by The Duck.",
-        "ja": "老舗の英語圏の投稿コミュニティThe Duckでは、何年も続くSF冒険譚と、数コマでオチがつく漫画が隣り合う。作家が自ら発表する作品のうち、The Duckが全年齢に指定した漫画を読める。",
-        "ko": "오래된 영어권 웹툰 커뮤니티 The Duck에는 몇 년씩 이어지는 독립 SF 모험물과 몇 컷 만에 웃음을 주는 단편이 공존한다. 작가가 직접 올린 작품 중 The Duck에서 전 연령으로 분류한 만화를 읽을 수 있다."
+        "zh-Hans": "The Duck 是原名 DrunkDuck 的英语独立网漫社区，为创作者托管原创连载和短篇漫画。",
+        "zh-Hant": "The Duck 是原名 DrunkDuck 的英語獨立網漫社群，為創作者託管原創連載與短篇漫畫。",
+        "en": "The Duck, formerly DrunkDuck, is an English-language webcomics community that hosts independent creators’ original serials and short comics.",
+        "ja": "The Duckは旧称DrunkDuckの英語圏ウェブ漫画コミュニティで、独立系作家のオリジナル連載や短編漫画を掲載する。",
+        "ko": "The Duck은 DrunkDuck이라는 이름으로 출범한 영어 웹코믹 커뮤니티로, 독립 창작자의 오리지널 연재작과 단편을 호스팅한다."
       },
       "listing.popular": {
         "zh-Hans": "作品目录",
@@ -457,11 +457,11 @@
         "ko": "The Duck (전체 이용가 만화)"
       },
       "description": {
-        "zh-Hans": "老牌英语网漫社区 The Duck 里，独立作者的科幻冒险可以一画多年，也有人几格就讲完一个笑话。这里收录作者自行连载的作品，限原站标为全年龄的漫画。",
-        "zh-Hant": "老牌英語網漫社群 The Duck 裡，有獨立作者花多年畫一場科幻冒險，也有人用幾格就說完一個笑話。這裡收錄作者自行連載的作品，限原站標為全年齡的漫畫。",
-        "en": "On the long-running English-language community The Duck, an indie sci-fi adventure can take years to tell, while a gag may need only a few panels. This selection of creator-published comics is limited to titles rated Everyone by The Duck.",
-        "ja": "老舗の英語圏の投稿コミュニティThe Duckでは、何年も続くSF冒険譚と、数コマでオチがつく漫画が隣り合う。作家が自ら発表する作品のうち、The Duckが全年齢に指定した漫画を読める。",
-        "ko": "오래된 영어권 웹툰 커뮤니티 The Duck에는 몇 년씩 이어지는 독립 SF 모험물과 몇 컷 만에 웃음을 주는 단편이 공존한다. 작가가 직접 올린 작품 중 The Duck에서 전 연령으로 분류한 만화를 읽을 수 있다."
+        "zh-Hans": "The Duck 是原名 DrunkDuck 的英语独立网漫社区，为创作者托管原创连载和短篇漫画。",
+        "zh-Hant": "The Duck 是原名 DrunkDuck 的英語獨立網漫社群，為創作者託管原創連載與短篇漫畫。",
+        "en": "The Duck, formerly DrunkDuck, is an English-language webcomics community that hosts independent creators’ original serials and short comics.",
+        "ja": "The Duckは旧称DrunkDuckの英語圏ウェブ漫画コミュニティで、独立系作家のオリジナル連載や短編漫画を掲載する。",
+        "ko": "The Duck은 DrunkDuck이라는 이름으로 출범한 영어 웹코믹 커뮤니티로, 독립 창작자의 오리지널 연재작과 단편을 호스팅한다."
       }
     }
   },

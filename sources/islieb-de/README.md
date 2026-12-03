@@ -4,7 +4,7 @@
 
 ## 书源简介
 
-- **zh-Hans**　Eylou 用针管笔画下大脑袋的火柴人，讲恋爱、社交和生活里那些有点荒唐的小事。羊驼、猫和饼干也常来客串。
+德国创作者 Eylou 绘制的德语简洁火柴人漫画博客《islieb》，以大头火柴人主角与常驻动物角色（羊驼、猫咪与饼干）讲述恋爱、社交与生活中的荒诞趣事。
 - **zh-Hant**　Eylou 用代針筆畫出大頭火柴人，談戀愛、人際關係，還有日常生活裡那些有點荒唐的小事。羊駝、貓和餅乾也常來串場。
 - **en**　Eylou draws big-headed stick figures in fineliner for short German comics about love and everyday absurdities. Alpacas, cats and cookies make regular appearances.
 - **ja**　エイルーが細いペンで描く、大きな頭の棒人間たちのドイツ語短編。恋や日常の妙な出来事を描き、アルパカや猫、クッキーもたびたび登場する。

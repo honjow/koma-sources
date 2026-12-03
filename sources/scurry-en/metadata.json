@@ -2,7 +2,7 @@
   "id": "com.scurry.en.koma",
   "sourceId": "com.scurry.en.koma",
   "name": "Scurry",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "language": "en",
   "homepage": "https://www.scurrycomic.com/scurryoriginalhome",
   "author": "Koma source contributors",
@@ -40,11 +40,11 @@
         "ko": "Scurry"
       },
       "description": {
-        "zh-Hans": "人类消失后，鼠群的存粮快见底了。小老鼠威克斯出门找粮，一路闯进危机四伏的森林。麦克·史密斯把这场求生画成细密的全彩长篇，这里收录已完结的原始正篇。",
-        "zh-Hant": "人類消失後，鼠群的存糧快見底了。小老鼠威克斯出門覓食，卻闖進危機四伏的森林。麥克・史密斯以細膩的全彩畫面描繪這場求生，收錄的是已完結的原始正篇。",
-        "en": "With the humans gone and his colony running out of food, a tiny mouse named Wix ventures into a forest full of dangers. Mac Smith paints the fight for survival in intricate full color. The completed original story is collected here.",
-        "ja": "人間が姿を消し、ネズミたちの蓄えが底をつきかける。食料を探す小さなウィックスが足を踏み入れたのは、危険だらけの森だった。マック・スミスが緻密なフルカラーで描いた、完結済みの本編を読める。",
-        "ko": "인간이 사라진 뒤 쥐 무리의 식량이 바닥나자, 작은 생쥐 윅스는 먹이를 찾아 위험한 숲으로 향한다. 맥 스미스가 세밀한 컬러 그림으로 그려 낸 생존담의 완결 본편을 읽을 수 있다."
+        "zh-Hans": "麦克·史密斯创作的英文全彩长篇网络漫画，描写人类消失后鼠群在食物短缺中的生存。",
+        "zh-Hant": "麥克·史密斯創作的英語全彩長篇網路漫畫，描寫人類消失後鼠群在食物短缺中的生存。",
+        "en": "Scurry is a full-color English-language webcomic by Mac Smith about a colony of mice facing a food shortage after humans disappear.",
+        "ja": "『Scurry』はマック・スミスによる英語のフルカラー長編ウェブ漫画で、人間が消えた後、食料不足に直面するネズミの群れを描く。",
+        "ko": "《Scurry》는 맥 스미스의 영어 장편 컬러 웹코믹으로, 인간이 사라진 뒤 식량 부족에 직면한 생쥐 무리의 생존을 다룬다."
       }
     }
   },
@@ -242,11 +242,11 @@
         "ko": "최신순"
       },
       "source.description": {
-        "zh-Hans": "人类消失后，鼠群的存粮快见底了。小老鼠威克斯出门找粮，一路闯进危机四伏的森林。麦克·史密斯把这场求生画成细密的全彩长篇，这里收录已完结的原始正篇。",
-        "zh-Hant": "人類消失後，鼠群的存糧快見底了。小老鼠威克斯出門覓食，卻闖進危機四伏的森林。麥克・史密斯以細膩的全彩畫面描繪這場求生，收錄的是已完結的原始正篇。",
-        "en": "With the humans gone and his colony running out of food, a tiny mouse named Wix ventures into a forest full of dangers. Mac Smith paints the fight for survival in intricate full color. The completed original story is collected here.",
-        "ja": "人間が姿を消し、ネズミたちの蓄えが底をつきかける。食料を探す小さなウィックスが足を踏み入れたのは、危険だらけの森だった。マック・スミスが緻密なフルカラーで描いた、完結済みの本編を読める。",
-        "ko": "인간이 사라진 뒤 쥐 무리의 식량이 바닥나자, 작은 생쥐 윅스는 먹이를 찾아 위험한 숲으로 향한다. 맥 스미스가 세밀한 컬러 그림으로 그려 낸 생존담의 완결 본편을 읽을 수 있다."
+        "zh-Hans": "麦克·史密斯创作的英文全彩长篇网络漫画，描写人类消失后鼠群在食物短缺中的生存。",
+        "zh-Hant": "麥克·史密斯創作的英語全彩長篇網路漫畫，描寫人類消失後鼠群在食物短缺中的生存。",
+        "en": "Scurry is a full-color English-language webcomic by Mac Smith about a colony of mice facing a food shortage after humans disappear.",
+        "ja": "『Scurry』はマック・スミスによる英語のフルカラー長編ウェブ漫画で、人間が消えた後、食料不足に直面するネズミの群れを描く。",
+        "ko": "《Scurry》는 맥 스미스의 영어 장편 컬러 웹코믹으로, 인간이 사라진 뒤 식량 부족에 직면한 생쥐 무리의 생존을 다룬다."
       },
       "status.unknown": {
         "zh-Hans": "未标明",
@@ -274,10 +274,10 @@
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "人类消失后，鼠群的存粮快见底了。小老鼠威克斯出门找粮，一路闯进危机四伏的森林。麦克·史密斯把这场求生画成细密的全彩长篇，这里收录已完结的原始正篇。",
-    "zh-Hant": "人類消失後，鼠群的存糧快見底了。小老鼠威克斯出門覓食，卻闖進危機四伏的森林。麥克・史密斯以細膩的全彩畫面描繪這場求生，收錄的是已完結的原始正篇。",
-    "en": "With the humans gone and his colony running out of food, a tiny mouse named Wix ventures into a forest full of dangers. Mac Smith paints the fight for survival in intricate full color. The completed original story is collected here.",
-    "ja": "人間が姿を消し、ネズミたちの蓄えが底をつきかける。食料を探す小さなウィックスが足を踏み入れたのは、危険だらけの森だった。マック・スミスが緻密なフルカラーで描いた、完結済みの本編を読める。",
-    "ko": "인간이 사라진 뒤 쥐 무리의 식량이 바닥나자, 작은 생쥐 윅스는 먹이를 찾아 위험한 숲으로 향한다. 맥 스미스가 세밀한 컬러 그림으로 그려 낸 생존담의 완결 본편을 읽을 수 있다."
+    "zh-Hans": "麦克·史密斯创作的英文全彩长篇网络漫画，描写人类消失后鼠群在食物短缺中的生存。",
+    "zh-Hant": "麥克·史密斯創作的英語全彩長篇網路漫畫，描寫人類消失後鼠群在食物短缺中的生存。",
+    "en": "Scurry is a full-color English-language webcomic by Mac Smith about a colony of mice facing a food shortage after humans disappear.",
+    "ja": "『Scurry』はマック・スミスによる英語のフルカラー長編ウェブ漫画で、人間が消えた後、食料不足に直面するネズミの群れを描く。",
+    "ko": "《Scurry》는 맥 스미스의 영어 장편 컬러 웹코믹으로, 인간이 사라진 뒤 식량 부족에 직면한 생쥐 무리의 생존을 다룬다."
   }
 }

@@ -4,22 +4,22 @@
     "defaultLocale": "zh-Hans",
     "texts": {
       "description": {
-        "zh-Hans": "汇集日漫与韩国条漫汉化，也收录轻小说改编漫画和同人短篇。",
-        "zh-Hant": "匯集日漫與韓國條漫漢化，也收錄輕小說改編漫畫和同人短篇。",
-        "en": "Collects Chinese translations of Japanese manga and Korean webtoons, alongside light novel adaptations and short fan comics.",
-        "ja": "日本の漫画や韓国ウェブトゥーンの中国語訳を中心に、ライトノベルのコミカライズや二次創作短編も収録する。",
-        "ko": "일본 만화와 한국 웹툰 중국어 번역본과 함께 라이트노벨 코믹스 및 동인 단편을 모아 두었다."
+        "zh-Hans": "漫画堆提供日本漫画与韩国条漫的中文译本，并收录轻小说改编漫画及同人短篇。",
+        "zh-Hant": "漫畫堆提供日本漫畫與韓國條漫的中文譯本，並收錄輕小說改編漫畫及同人短篇。",
+        "en": "ManhuaDui collects Chinese translations of Japanese manga and Korean webtoons alongside light-novel manga adaptations and dōjin one-shots.",
+        "ja": "漫画堆（ManhuaDui）は日本漫画と韓国ウェブトゥーンの中国語訳に加え、ライトノベルのコミカライズや同人短編を収録している。",
+        "ko": "만화퇴(ManhuaDui)는 일본 만화와 한국 웹툰의 중국어 번역본과 함께 라이트 노벨 각색 만화 및 동인 단편을 수록한다."
       }
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "汇集日漫与韩国条漫汉化，也收录轻小说改编漫画和同人短篇。",
-    "zh-Hant": "匯集日漫與韓國條漫漢化，也收錄輕小說改編漫畫和同人短篇。",
-    "en": "Collects Chinese translations of Japanese manga and Korean webtoons, alongside light novel adaptations and short fan comics.",
-    "ja": "日本の漫画や韓国ウェブトゥーンの中国語訳を中心に、ライトノベルのコミカライズや二次創作短編も収録する。",
-    "ko": "일본 만화와 한국 웹툰 중국어 번역본과 함께 라이트노벨 코믹스 및 동인 단편을 모아 두었다."
+    "zh-Hans": "漫画堆提供日本漫画与韩国条漫的中文译本，并收录轻小说改编漫画及同人短篇。",
+    "zh-Hant": "漫畫堆提供日本漫畫與韓國條漫的中文譯本，並收錄輕小說改編漫畫及同人短篇。",
+    "en": "ManhuaDui collects Chinese translations of Japanese manga and Korean webtoons alongside light-novel manga adaptations and dōjin one-shots.",
+    "ja": "漫画堆（ManhuaDui）は日本漫画と韓国ウェブトゥーンの中国語訳に加え、ライトノベルのコミカライズや同人短編を収録している。",
+    "ko": "만화퇴(ManhuaDui)는 일본 만화와 한국 웹툰의 중국어 번역본과 함께 라이트 노벨 각색 만화 및 동인 단편을 수록한다."
   },
-  "version": "0.1.11",
+  "version": "0.1.12",
   "localizedNames": {
     "zh-Hans": "优酷漫画",
     "zh-Hant": "優酷漫畫",
@@ -53,11 +53,11 @@
     "defaultLocale": "zh-Hans",
     "messages": {
       "source.description": {
-        "zh-Hans": "汇集日漫与韩国条漫汉化，也收录轻小说改编漫画和同人短篇。",
-        "zh-Hant": "匯集日漫與韓國條漫漢化，也收錄輕小說改編漫畫和同人短篇。",
-        "en": "Collects Chinese translations of Japanese manga and Korean webtoons, alongside light novel adaptations and short fan comics.",
-        "ja": "日本の漫画や韓国ウェブトゥーンの中国語訳を中心に、ライトノベルのコミカライズや二次創作短編も収録する。",
-        "ko": "일본 만화와 한국 웹툰 중국어 번역본과 함께 라이트노벨 코믹스 및 동인 단편을 모아 두었다."
+        "zh-Hans": "漫画堆提供日本漫画与韩国条漫的中文译本，并收录轻小说改编漫画及同人短篇。",
+        "zh-Hant": "漫畫堆提供日本漫畫與韓國條漫的中文譯本，並收錄輕小說改編漫畫及同人短篇。",
+        "en": "ManhuaDui collects Chinese translations of Japanese manga and Korean webtoons alongside light-novel manga adaptations and dōjin one-shots.",
+        "ja": "漫画堆（ManhuaDui）は日本漫画と韓国ウェブトゥーンの中国語訳に加え、ライトノベルのコミカライズや同人短編を収録している。",
+        "ko": "만화퇴(ManhuaDui)는 일본 만화와 한국 웹툰의 중국어 번역본과 함께 라이트 노벨 각색 만화 및 동인 단편을 수록한다."
       }
     }
   }

@@ -5,7 +5,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     language: "ja",
     version: env!("CARGO_PKG_VERSION"),
     api_version: "0.2",
-    description: "Comic Fury’s Japanese-language catalogue includes indie originals, fan comics, and translations. Each comic has its own site, and some creators leave notes alongside their pages.",
+    description: "The Japanese section of Comic Fury, an independent webcomic hosting community, lists comics published in Japanese on sites run by their creators.",
     author: "Koma source contributors",
     content_rating: "unknown",
 };

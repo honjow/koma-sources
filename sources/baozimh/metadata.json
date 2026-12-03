@@ -135,32 +135,32 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "收录国漫长篇、日漫与韩漫条漫，涵盖大量连载与完结作品。",
-        "zh-Hant": "收錄中國長篇漫畫、日漫與韓漫條漫，涵蓋大量連載與完結作品。",
-        "en": "Carries long-form Chinese comics alongside Japanese manga and Korean webtoons across ongoing and completed series.",
-        "ja": "中国の長編漫画をはじめ、日本の漫画や韓国ウェブトゥーンの連載・完結作品を幅広く揃えている。",
-        "ko": "중국 장편 만화를 비롯해 일본 만화와 한국 웹툰의 연재·완결 작품을 폭넓게 모아 두었다."
+        "zh-Hans": "包子漫画的繁体中文目录收录中国长篇网络漫画、韩国连载条漫与日本漫画单行本，涵盖连载及完结作品。",
+        "zh-Hant": "包子漫畫的繁體中文目錄收錄中國長篇網路漫畫、韓國連載條漫與日本漫畫單行本，涵蓋連載及完結作品。",
+        "en": "BaoziMH offers a Traditional Chinese manga library spanning long-form Chinese webcomics, Korean serialized webtoons, and Japanese manga tankōbon across ongoing and completed series.",
+        "ja": "包子漫画（BaoziMH）は中国の長期連載ウェブコミック、韓国ウェブトゥーン、日本の漫画単行本を収録する繁体字中国語ライブラリで、連載中および完結済み作品を扱う。",
+        "ko": "바오즈만화(BaoziMH)는 중국 장편 웹코믹, 한국 연재 웹툰, 일본 만화 단행본을 아우르는 번체 중국어 만화 라이브러리로 연재작과 완결작을 모두 수록한다."
       }
     }
   },
-  "version": "0.1.40",
+  "version": "0.1.41",
   "localizedDescriptions": {
-    "zh-Hans": "收录国漫长篇、日漫与韩漫条漫，涵盖大量连载与完结作品。",
-    "zh-Hant": "收錄中國長篇漫畫、日漫與韓漫條漫，涵蓋大量連載與完結作品。",
-    "en": "Carries long-form Chinese comics alongside Japanese manga and Korean webtoons across ongoing and completed series.",
-    "ja": "中国の長編漫画をはじめ、日本の漫画や韓国ウェブトゥーンの連載・完結作品を幅広く揃えている。",
-    "ko": "중국 장편 만화를 비롯해 일본 만화와 한국 웹툰의 연재·완결 작품을 폭넓게 모아 두었다."
+    "zh-Hans": "包子漫画的繁体中文目录收录中国长篇网络漫画、韩国连载条漫与日本漫画单行本，涵盖连载及完结作品。",
+    "zh-Hant": "包子漫畫的繁體中文目錄收錄中國長篇網路漫畫、韓國連載條漫與日本漫畫單行本，涵蓋連載及完結作品。",
+    "en": "BaoziMH offers a Traditional Chinese manga library spanning long-form Chinese webcomics, Korean serialized webtoons, and Japanese manga tankōbon across ongoing and completed series.",
+    "ja": "包子漫画（BaoziMH）は中国の長期連載ウェブコミック、韓国ウェブトゥーン、日本の漫画単行本を収録する繁体字中国語ライブラリで、連載中および完結済み作品を扱う。",
+    "ko": "바오즈만화(BaoziMH)는 중국 장편 웹코믹, 한국 연재 웹툰, 일본 만화 단행본을 아우르는 번체 중국어 만화 라이브러리로 연재작과 완결작을 모두 수록한다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hant",
     "texts": {
       "description": {
-        "zh-Hans": "收录国漫长篇、日漫与韩漫条漫，涵盖大量连载与完结作品。",
-        "zh-Hant": "收錄中國長篇漫畫、日漫與韓漫條漫，涵蓋大量連載與完結作品。",
-        "en": "Carries long-form Chinese comics alongside Japanese manga and Korean webtoons across ongoing and completed series.",
-        "ja": "中国の長編漫画をはじめ、日本の漫画や韓国ウェブトゥーンの連載・完結作品を幅広く揃えている。",
-        "ko": "중국 장편 만화를 비롯해 일본 만화와 한국 웹툰의 연재·완결 작품을 폭넓게 모아 두었다."
+        "zh-Hans": "包子漫画的繁体中文目录收录中国长篇网络漫画、韩国连载条漫与日本漫画单行本，涵盖连载及完结作品。",
+        "zh-Hant": "包子漫畫的繁體中文目錄收錄中國長篇網路漫畫、韓國連載條漫與日本漫畫單行本，涵蓋連載及完結作品。",
+        "en": "BaoziMH offers a Traditional Chinese manga library spanning long-form Chinese webcomics, Korean serialized webtoons, and Japanese manga tankōbon across ongoing and completed series.",
+        "ja": "包子漫画（BaoziMH）は中国の長期連載ウェブコミック、韓国ウェブトゥーン、日本の漫画単行本を収録する繁体字中国語ライブラリで、連載中および完結済み作品を扱う。",
+        "ko": "바오즈만화(BaoziMH)는 중국 장편 웹코믹, 한국 연재 웹툰, 일본 만화 단행본을 아우르는 번체 중국어 만화 라이브러리로 연재작과 완결작을 모두 수록한다."
       }
     }
   }

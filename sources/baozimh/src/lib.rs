@@ -116,7 +116,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh-Hant",
     author: "Koma",
-    description: "收錄中國長篇漫畫、日漫與韓漫條漫，涵蓋大量連載與完結作品。",
+    description: "包子漫畫的繁體中文目錄收錄中國長篇網路漫畫、韓國連載條漫與日本漫畫單行本，涵蓋連載及完結作品。",
     content_rating: "unknown",
 };
 

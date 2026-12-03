@@ -64,11 +64,11 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "以繁中日漫译本为主，也收录国漫原创连载，有些作品还附单行本和番外篇。",
-        "zh-Hant": "以繁體中文翻譯的日漫為主，也收錄中國原創連載，有些作品還附單行本和番外篇。",
-        "en": "Mostly Japanese manga in Traditional Chinese translation, alongside original Chinese serials. Some series also include collected volumes and side stories.",
-        "ja": "繁体字中国語に翻訳された日本漫画が中心で、中国のオリジナル連載もある。単行本や番外編を収録している作品もある。",
-        "ko": "번체 중국어로 번역된 일본 만화가 중심이고, 중국 창작 연재작도 있다. 일부 작품은 단행본과 번외편까지 수록한다."
+        "zh-Hans": "拷贝漫画的繁体中文书库收录日本漫画译本及中国原创连载，部分作品同时提供连载分话、单行本与番外篇。",
+        "zh-Hant": "拷貝漫畫的繁體中文書庫收錄日本漫畫譯本及中國原創連載，部分作品同時提供連載分話、單行本與番外篇。",
+        "en": "CopyManga maintains a Traditional Chinese library of Japanese manga translations and original Chinese serials, frequently listing separate tankōbon volumes and side chapters.",
+        "ja": "コピー漫画（CopyManga）は日本の漫画翻訳版や中国オリジナル連載を扱う繁体字中国語書庫で、連載話に加えて単行本や番外編も個別に収録する。",
+        "ko": "카피망가(CopyManga)는 일본 만화 번역본과 중국 오리지널 연재작을 제공하는 번체 중국어 서고로, 일부 작품은 단행본과 번외편도 별도로 제공한다."
       }
     }
   },
@@ -79,24 +79,24 @@
       "chapter"
     ]
   },
-  "version": "0.1.14",
+  "version": "0.1.15",
   "localizedDescriptions": {
-    "zh-Hans": "以繁中日漫译本为主，也收录国漫原创连载，有些作品还附单行本和番外篇。",
-    "zh-Hant": "以繁體中文翻譯的日漫為主，也收錄中國原創連載，有些作品還附單行本和番外篇。",
-    "en": "Mostly Japanese manga in Traditional Chinese translation, alongside original Chinese serials. Some series also include collected volumes and side stories.",
-    "ja": "繁体字中国語に翻訳された日本漫画が中心で、中国のオリジナル連載もある。単行本や番外編を収録している作品もある。",
-    "ko": "번체 중국어로 번역된 일본 만화가 중심이고, 중국 창작 연재작도 있다. 일부 작품은 단행본과 번외편까지 수록한다."
+    "zh-Hans": "拷贝漫画的繁体中文书库收录日本漫画译本及中国原创连载，部分作品同时提供连载分话、单行本与番外篇。",
+    "zh-Hant": "拷貝漫畫的繁體中文書庫收錄日本漫畫譯本及中國原創連載，部分作品同時提供連載分話、單行本與番外篇。",
+    "en": "CopyManga maintains a Traditional Chinese library of Japanese manga translations and original Chinese serials, frequently listing separate tankōbon volumes and side chapters.",
+    "ja": "コピー漫画（CopyManga）は日本の漫画翻訳版や中国オリジナル連載を扱う繁体字中国語書庫で、連載話に加えて単行本や番外編も個別に収録する。",
+    "ko": "카피망가(CopyManga)는 일본 만화 번역본과 중국 오리지널 연재작을 제공하는 번체 중국어 서고로, 일부 작품은 단행본과 번외편도 별도로 제공한다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hant",
     "texts": {
       "description": {
-        "zh-Hans": "以繁中日漫译本为主，也收录国漫原创连载，有些作品还附单行本和番外篇。",
-        "zh-Hant": "以繁體中文翻譯的日漫為主，也收錄中國原創連載，有些作品還附單行本和番外篇。",
-        "en": "Mostly Japanese manga in Traditional Chinese translation, alongside original Chinese serials. Some series also include collected volumes and side stories.",
-        "ja": "繁体字中国語に翻訳された日本漫画が中心で、中国のオリジナル連載もある。単行本や番外編を収録している作品もある。",
-        "ko": "번체 중국어로 번역된 일본 만화가 중심이고, 중국 창작 연재작도 있다. 일부 작품은 단행본과 번외편까지 수록한다."
+        "zh-Hans": "拷贝漫画的繁体中文书库收录日本漫画译本及中国原创连载，部分作品同时提供连载分话、单行本与番外篇。",
+        "zh-Hant": "拷貝漫畫的繁體中文書庫收錄日本漫畫譯本及中國原創連載，部分作品同時提供連載分話、單行本與番外篇。",
+        "en": "CopyManga maintains a Traditional Chinese library of Japanese manga translations and original Chinese serials, frequently listing separate tankōbon volumes and side chapters.",
+        "ja": "コピー漫画（CopyManga）は日本の漫画翻訳版や中国オリジナル連載を扱う繁体字中国語書庫で、連載話に加えて単行本や番外編も個別に収録する。",
+        "ko": "카피망가(CopyManga)는 일본 만화 번역본과 중국 오리지널 연재작을 제공하는 번체 중국어 서고로, 일부 작품은 단행본과 번외편도 별도로 제공한다."
       }
     }
   }

@@ -2,9 +2,9 @@ pub(crate) const DESCRIPTION: &str = TRANSLATIONS[2].1;
 pub(crate) const METADATA: &[u8] = include_bytes!("../metadata.json");
 
 const TRANSLATIONS: &[(&str, &str)] = &[
-    ("zh-Hans", "Linux、开源硬件和程序员的日常麻烦，在丹尼尔·加西亚笔下常常几格就有一个包袱。从 2004 年的导读到 2026 年的告别篇《EOF》，共收录 1,144 则。"),
-    ("zh-Hant", "Linux、開源硬體和程式設計師的日常麻煩，在丹尼爾・加西亞筆下往往幾格就能抖出一個笑點。從 2004 年的導讀到 2026 年的告別篇《EOF》，共收錄 1,144 則。"),
-    ("en", "Daniel García finds punchlines in Linux, open hardware and the everyday frustrations of programming. There are 1,144 strips and entries, from the 2004 introduction to the 2026 farewell, “EOF.”"),
-    ("ja", "Linuxやオープンハードウェア、プログラマーのちょっとした苦労を、ダニエル・ガルシアが数コマで笑いに変える。2004年の導入編から2026年の最終話「EOF」まで、全1,144本。"),
-    ("ko", "다니엘 가르시아는 리눅스와 오픈 하드웨어, 프로그래머가 일상에서 맞닥뜨리는 골칫거리를 몇 컷 만화로 풀어낸다. 2004년의 소개 편부터 2026년의 마지막 편 〈EOF〉까지 총 1,144편을 담았다."),
+    ("zh-Hans", "西班牙作者 Daniel García 创作的技术幽默条漫《Tiras LinuxHispano》，聚焦 Linux、开源硬件与程序员日常，完整归档 2004 年开篇至 2026 年终篇《EOF》共 1,144 则作品。"),
+    ("zh-Hant", "西班牙作者 Daniel García 創作的技術幽默條漫《Tiras LinuxHispano》，聚焦 Linux、開源硬體與程式設計師日常，完整歸檔 2004 年開篇至 2026 年終篇《EOF》共 1,144 則作品。"),
+    ("en", "Spanish tech humor comic Tiras LinuxHispano by Daniel García focusing on Linux, open-source hardware, and programming life, archiving all 1,144 strips from the 2004 debut through the 2026 finale “EOF”."),
+    ("ja", "スペインの作者ダニエル・ガルシアが手掛けたスペイン語のIT系ユーモア漫画『Tiras LinuxHispano』。Linuxやオープンハードウェア、開発者の日常を題材に、2004年の開始から2026年の最終話『EOF』まで全1,144話を収録。"),
+    ("ko", "스페인 작가 다니엘 가르시아가 그린 스페인어 IT 유머 만화 《Tiras LinuxHispano》. 리눅스, 오픈 하드웨어, 개발자 일상을 주제로 2004년 첫 화부터 2026년 완결 《EOF》까지 총 1,144편을 아카이브했다."),
 ];

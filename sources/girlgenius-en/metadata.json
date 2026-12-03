@@ -2,14 +2,14 @@
   "id": "com.girlgenius.en.koma",
   "sourceId": "com.girlgenius.en.koma",
   "name": "Girl Genius",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "language": "en",
   "homepage": "https://www.girlgeniusonline.com/comic.php",
   "nsfw": false,
   "contentRating": "suggestive",
   "minAppVersion": "1.5.5",
   "icon": "icon.png",
-  "description": "Airships, clockwork contraptions, and mad science drive this gaslamp fantasy where young inventor Agatha Heterodyne is swept into her family’s hidden past. Created by Phil and Kaja Foglio (recommended for teens and up).",
+  "description": "Girl Genius is an English-language fantasy comic by Phil and Kaja Foglio. Originally published as a periodical, it continued online and follows Agatha Heterodyne in a world of airships, elaborate machinery, and experimental science.",
   "localization": {
     "version": 1,
     "defaultLocale": "en",
@@ -162,11 +162,11 @@
         "ko": "권별"
       },
       "source.description": {
-        "zh-Hans": "飞艇、齿轮机械与疯狂科学交织的维多利亚风奇幻长篇：年轻发明家阿加莎·赫特罗戴恩被卷入家族尘封往事。由菲尔与卡娅·福格利奥共创（适合青少年及以上读者）。",
-        "zh-Hant": "飛艇、齒輪機械與瘋狂科學交織的維多利亞風奇幻長篇：年輕發明家阿加莎·赫特羅戴恩被捲入家族塵封往事。由菲爾與卡婭·福格利奧共創（適合青少年及以上讀者）。",
-        "en": "Airships, clockwork contraptions, and mad science drive this gaslamp fantasy where young inventor Agatha Heterodyne is swept into her family’s hidden past. Created by Phil and Kaja Foglio (recommended for teens and up).",
-        "ja": "飛行船や精密機械、マッドサイエンスが交差するヴィクトリア調ファンタジー長編。若き発明家アガサが自らの血筋にまつわる過去へと巻き込まれていく、フィル＆カヤ・フォグリオ夫妻の共作（ティーン以上推奨）。",
-        "ko": "비행선과 정교한 기계, 미치광이 과학이 어우러진 개스램프 판타지 장편. 젊은 발명가 아가사가 가문에 얽힌 비밀 속으로 휘말려 드는 필·카야 포글리오 부부의 합작이다(청소년 이상 권장)."
+        "zh-Hans": "《Girl Genius》是菲尔·福格利奥和卡娅·福格利奥创作的英语奇幻漫画。作品由纸本期刊发展为网络连载，以阿加莎·赫特罗戴恩为主角，描绘一个拥有飞艇、复杂机械和实验科学的世界。",
+        "zh-Hant": "《Girl Genius》是菲爾・福格利奧與卡婭・福格利奧創作的英語奇幻漫畫。作品由紙本期刊發展為網路連載，以阿加莎・赫特羅戴恩為主角，描繪一個擁有飛船、複雜機械與實驗科學的世界。",
+        "en": "Girl Genius is an English-language fantasy comic by Phil and Kaja Foglio. Originally published as a periodical, it continued online and follows Agatha Heterodyne in a world of airships, elaborate machinery, and experimental science.",
+        "ja": "『Girl Genius』は、フィル・フォグリオとカジャ・フォグリオによる英語のファンタジー漫画。冊子形式で刊行された後にウェブ連載となり、飛行船や精巧な機械、実験科学が登場する世界でアガサ・ヘテロダインを描く。",
+        "ko": "《Girl Genius》는 필 폴리오와 카야 폴리오가 창작한 영어 판타지 만화다. 정기간행물로 처음 출간된 뒤 웹 연재로 이어졌으며, 비행선과 정교한 기계, 실험 과학이 등장하는 세계에서 아가사 헤테로다인의 이야기를 그린다."
       },
       "source.name": {
         "zh-Hans": "Girl Genius",
@@ -185,11 +185,11 @@
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "飞艇、齿轮机械与疯狂科学交织的维多利亚风奇幻长篇：年轻发明家阿加莎·赫特罗戴恩被卷入家族尘封往事。由菲尔与卡娅·福格利奥共创（适合青少年及以上读者）。",
-    "zh-Hant": "飛艇、齒輪機械與瘋狂科學交織的維多利亞風奇幻長篇：年輕發明家阿加莎·赫特羅戴恩被捲入家族塵封往事。由菲爾與卡婭·福格利奧共創（適合青少年及以上讀者）。",
-    "en": "Airships, clockwork contraptions, and mad science drive this gaslamp fantasy where young inventor Agatha Heterodyne is swept into her family’s hidden past. Created by Phil and Kaja Foglio (recommended for teens and up).",
-    "ja": "飛行船や精密機械、マッドサイエンスが交差するヴィクトリア調ファンタジー長編。若き発明家アガサが自らの血筋にまつわる過去へと巻き込まれていく、フィル＆カヤ・フォグリオ夫妻の共作（ティーン以上推奨）。",
-    "ko": "비행선과 정교한 기계, 미치광이 과학이 어우러진 개스램프 판타지 장편. 젊은 발명가 아가사가 가문에 얽힌 비밀 속으로 휘말려 드는 필·카야 포글리오 부부의 합작이다(청소년 이상 권장)."
+    "zh-Hans": "《Girl Genius》是菲尔·福格利奥和卡娅·福格利奥创作的英语奇幻漫画。作品由纸本期刊发展为网络连载，以阿加莎·赫特罗戴恩为主角，描绘一个拥有飞艇、复杂机械和实验科学的世界。",
+    "zh-Hant": "《Girl Genius》是菲爾・福格利奧與卡婭・福格利奧創作的英語奇幻漫畫。作品由紙本期刊發展為網路連載，以阿加莎・赫特羅戴恩為主角，描繪一個擁有飛船、複雜機械與實驗科學的世界。",
+    "en": "Girl Genius is an English-language fantasy comic by Phil and Kaja Foglio. Originally published as a periodical, it continued online and follows Agatha Heterodyne in a world of airships, elaborate machinery, and experimental science.",
+    "ja": "『Girl Genius』は、フィル・フォグリオとカジャ・フォグリオによる英語のファンタジー漫画。冊子形式で刊行された後にウェブ連載となり、飛行船や精巧な機械、実験科学が登場する世界でアガサ・ヘテロダインを描く。",
+    "ko": "《Girl Genius》는 필 폴리오와 카야 폴리오가 창작한 영어 판타지 만화다. 정기간행물로 처음 출간된 뒤 웹 연재로 이어졌으며, 비행선과 정교한 기계, 실험 과학이 등장하는 세계에서 아가사 헤테로다인의 이야기를 그린다."
   },
   "useSearchForFilters": false,
   "contentRatingReason": "Studio Foglio recommends the comic for teens and up and notes violence, mild sexual innuendo, and occasional bad language.",

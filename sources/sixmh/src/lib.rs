@@ -12,7 +12,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "都市异能和玄幻长篇占了不少篇幅，日式异世界冒险也有中文译本。连载逐话更新，已下架的作品可能还看得到书名，正文已经撤下。书目整体标为成人向。",
+    description: "六漫画刊载中国都市异能与玄幻网络连载，以及日本异世界漫画中文译本（部分下架作品仅余标题，整体标为成人向）。",
     content_rating: "nsfw",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

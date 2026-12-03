@@ -14,7 +14,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh-Hans",
     author: "Koma",
-    description: "NamiComi 有些獨立漫畫也發行簡體中文版。這裡可讀作者或譯者已公開的簡中回次，後續依各作品自己的節奏更新。",
+    description: "獨立漫畫自出版平台 NamiComi 的簡體中文書目，收錄創作者發表的作品，部分作品另有其他語言版本。",
     content_rating: "safe",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

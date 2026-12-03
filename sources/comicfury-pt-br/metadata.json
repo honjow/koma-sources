@@ -1,11 +1,11 @@
 {
-  "version": "0.1.3",
+  "version": "0.1.4",
   "localizedDescriptions": {
-    "zh-Hans": "巴西葡语的原创和同人网漫在 Comic Fury 的作者小站连载，既有贴近日常的题材，也有奇幻冒险。",
-    "zh-Hant": "巴西葡語的原創與同人網漫在 Comic Fury 的作者小站連載，既有貼近日常的題材，也有奇幻冒險。",
-    "en": "Creators serialize Brazilian Portuguese originals and fan comics on their own Comic Fury sites, with stories ranging from everyday life to fantasy adventures.",
-    "ja": "ブラジル・ポルトガル語のオリジナル漫画とファン漫画を、作家がComic Furyの個別サイトで連載する。身近な日常を描く作品からファンタジー冒険ものまである。",
-    "ko": "브라질 포르투갈어 창작 만화와 팬 만화가 Comic Fury의 작가별 사이트에서 연재된다. 일상을 그린 작품부터 판타지 모험물까지 만날 수 있다."
+    "zh-Hans": "独立网络漫画托管社区 Comic Fury 的巴西葡萄牙语分区，收录创作者在自建站点发布的巴西葡萄牙语网络漫画。",
+    "zh-Hant": "獨立網路漫畫代管社群 Comic Fury 的巴西葡萄牙語分區，收錄創作者在自建站點發表的巴西葡萄牙語網路漫畫。",
+    "en": "The Brazilian Portuguese section of Comic Fury, an independent webcomic hosting community, lists comics published in Brazilian Portuguese on sites run by their creators.",
+    "ja": "独立系ウェブ漫画のホスティングコミュニティComic Furyのブラジルポルトガル語部門。作者が個別のサイトで公開するブラジルポルトガル語のウェブ漫画を収録する。",
+    "ko": "독립 웹 만화 호스팅 커뮤니티 코믹 퓨리의 브라질 포르투갈어 분류로, 창작자가 각자의 사이트에 공개한 브라질 포르투갈어 웹 만화를 수록한다."
   },
   "icon": "icon.png",
   "localizedNames": {
@@ -21,11 +21,11 @@
     "defaultLocale": "en",
     "messages": {
       "source.description": {
-        "zh-Hans": "巴西葡语的原创和同人网漫在 Comic Fury 的作者小站连载，既有贴近日常的题材，也有奇幻冒险。",
-        "zh-Hant": "巴西葡語的原創與同人網漫在 Comic Fury 的作者小站連載，既有貼近日常的題材，也有奇幻冒險。",
-        "en": "Creators serialize Brazilian Portuguese originals and fan comics on their own Comic Fury sites, with stories ranging from everyday life to fantasy adventures.",
-        "ja": "ブラジル・ポルトガル語のオリジナル漫画とファン漫画を、作家がComic Furyの個別サイトで連載する。身近な日常を描く作品からファンタジー冒険ものまである。",
-        "ko": "브라질 포르투갈어 창작 만화와 팬 만화가 Comic Fury의 작가별 사이트에서 연재된다. 일상을 그린 작품부터 판타지 모험물까지 만날 수 있다."
+        "zh-Hans": "独立网络漫画托管社区 Comic Fury 的巴西葡萄牙语分区，收录创作者在自建站点发布的巴西葡萄牙语网络漫画。",
+        "zh-Hant": "獨立網路漫畫代管社群 Comic Fury 的巴西葡萄牙語分區，收錄創作者在自建站點發表的巴西葡萄牙語網路漫畫。",
+        "en": "The Brazilian Portuguese section of Comic Fury, an independent webcomic hosting community, lists comics published in Brazilian Portuguese on sites run by their creators.",
+        "ja": "独立系ウェブ漫画のホスティングコミュニティComic Furyのブラジルポルトガル語部門。作者が個別のサイトで公開するブラジルポルトガル語のウェブ漫画を収録する。",
+        "ko": "독립 웹 만화 호스팅 커뮤니티 코믹 퓨리의 브라질 포르투갈어 분류로, 창작자가 각자의 사이트에 공개한 브라질 포르투갈어 웹 만화를 수록한다."
       },
       "listing.popular": {
         "zh-Hans": "热门",
@@ -367,11 +367,11 @@
         "ko": "Comic Fury (브라질 포르투갈어)"
       },
       "description": {
-        "zh-Hans": "巴西葡语的原创和同人网漫在 Comic Fury 的作者小站连载，既有贴近日常的题材，也有奇幻冒险。",
-        "zh-Hant": "巴西葡語的原創與同人網漫在 Comic Fury 的作者小站連載，既有貼近日常的題材，也有奇幻冒險。",
-        "en": "Creators serialize Brazilian Portuguese originals and fan comics on their own Comic Fury sites, with stories ranging from everyday life to fantasy adventures.",
-        "ja": "ブラジル・ポルトガル語のオリジナル漫画とファン漫画を、作家がComic Furyの個別サイトで連載する。身近な日常を描く作品からファンタジー冒険ものまである。",
-        "ko": "브라질 포르투갈어 창작 만화와 팬 만화가 Comic Fury의 작가별 사이트에서 연재된다. 일상을 그린 작품부터 판타지 모험물까지 만날 수 있다."
+        "zh-Hans": "独立网络漫画托管社区 Comic Fury 的巴西葡萄牙语分区，收录创作者在自建站点发布的巴西葡萄牙语网络漫画。",
+        "zh-Hant": "獨立網路漫畫代管社群 Comic Fury 的巴西葡萄牙語分區，收錄創作者在自建站點發表的巴西葡萄牙語網路漫畫。",
+        "en": "The Brazilian Portuguese section of Comic Fury, an independent webcomic hosting community, lists comics published in Brazilian Portuguese on sites run by their creators.",
+        "ja": "独立系ウェブ漫画のホスティングコミュニティComic Furyのブラジルポルトガル語部門。作者が個別のサイトで公開するブラジルポルトガル語のウェブ漫画を収録する。",
+        "ko": "독립 웹 만화 호스팅 커뮤니티 코믹 퓨리의 브라질 포르투갈어 분류로, 창작자가 각자의 사이트에 공개한 브라질 포르투갈어 웹 만화를 수록한다."
       }
     }
   }

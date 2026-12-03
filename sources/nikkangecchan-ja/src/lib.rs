@@ -7,7 +7,7 @@ const BASE: &str = "https://nikkangecchan.jp";
 const CLIENT: &str = "Koma-Source-nikkangecchan-ja/0.1.0";
 const HAS_FILTERS: bool = false;
 const DESCRIPTION: &str =
-    "John the armadillo from The Vampire Dies in No Time gets a full-color series of his own. In Saeki-san’s Black Cat, an overworked owner comes home to find the cat has turned human. Both are part of Akita Shoten’s Japanese-language short-comics project from Monthly Shōnen Champion.";
+    "Nikkan Gecchan is Akita Shoten’s Japanese-language comics site associated with Monthly Shōnen Champion. It publishes original and spin-off four-panel manga.";
 const RATING: &str = "safe";
 const METADATA: &[u8] = include_bytes!("../metadata.json");
 const SOURCE_INFO: SourceInfo = SourceInfo {

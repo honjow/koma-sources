@@ -19,7 +19,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "id",
     author: "Koma source contributors",
-    description: "Indonesian creators draw school life, friendships, and would-be superheroes in their own language. Indonesian translations of indie comics from abroad share the catalogue. Reading follows the chapters the site has made public.",
+    description: "The Indonesian catalog of NamiComi, a platform for self-published comics. It lists works published by their creators, some of which also have editions in other languages.",
     content_rating: "safe",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

@@ -10,11 +10,11 @@
     "ko": "Questionable Content"
   },
   "localizedDescriptions": {
-    "zh-Hans": "杰夫·雅克斯的日常长篇。马萨诸塞州北安普敦的咖啡馆和公寓里，人和机器人一起交朋友、谈恋爱，也为同居的小事拌嘴。",
-    "zh-Hant": "傑夫·雅克斯的日常長篇。麻薩諸塞州北安普敦的咖啡館和公寓裡，人和機器人一起交朋友、談戀愛，也為一起生活的小事鬥嘴。",
-    "en": "Jeph Jacques’s long-running slice-of-life comic follows humans and robots through friendships, romances, and roommate squabbles in the coffee shop and apartments of Northampton, Massachusetts.",
-    "ja": "ジェフ・ジャックスが描く日常ものの長編。マサチューセッツ州ノーサンプトンのカフェやアパートを舞台に、人間とロボットが友達になり、恋をして、同居のささいなことで言い合う。",
-    "ko": "제프 잭스의 일상 장편 만화. 매사추세츠주 노샘프턴의 카페와 아파트에서 인간과 로봇이 친구를 사귀고, 연애하고, 함께 사는 소소한 일로 다투기도 한다."
+    "zh-Hans": "杰夫·雅克斯创作的英文网络漫画，以咖啡馆及其熟客为中心，描写人类与机器人共处的日常。",
+    "zh-Hant": "傑夫·雅克斯創作的英語網路漫畫，以咖啡館及其熟客為中心，描寫人類與機器人共處的日常。",
+    "en": "Questionable Content is an English-language webcomic by Jeph Jacques about the lives of humans and robots in a community centered on a café.",
+    "ja": "『Questionable Content』はジェフ・ジャックスによる英語のウェブ漫画で、カフェの常連を中心に、人間とロボットが共に暮らす日常を描く。",
+    "ko": "《Questionable Content》는 제프 잭스의 영어 웹코믹으로, 카페 단골을 중심으로 인간과 로봇이 함께 사는 일상을 그린다."
   },
   "requestLimits": [],
   "localization": {
@@ -29,11 +29,11 @@
         "ko": "Questionable Content"
       },
       "source.description": {
-        "zh-Hans": "杰夫·雅克斯的日常长篇。马萨诸塞州北安普敦的咖啡馆和公寓里，人和机器人一起交朋友、谈恋爱，也为同居的小事拌嘴。",
-        "zh-Hant": "傑夫·雅克斯的日常長篇。麻薩諸塞州北安普敦的咖啡館和公寓裡，人和機器人一起交朋友、談戀愛，也為一起生活的小事鬥嘴。",
-        "en": "Jeph Jacques’s long-running slice-of-life comic follows humans and robots through friendships, romances, and roommate squabbles in the coffee shop and apartments of Northampton, Massachusetts.",
-        "ja": "ジェフ・ジャックスが描く日常ものの長編。マサチューセッツ州ノーサンプトンのカフェやアパートを舞台に、人間とロボットが友達になり、恋をして、同居のささいなことで言い合う。",
-        "ko": "제프 잭스의 일상 장편 만화. 매사추세츠주 노샘프턴의 카페와 아파트에서 인간과 로봇이 친구를 사귀고, 연애하고, 함께 사는 소소한 일로 다투기도 한다."
+        "zh-Hans": "杰夫·雅克斯创作的英文网络漫画，以咖啡馆及其熟客为中心，描写人类与机器人共处的日常。",
+        "zh-Hant": "傑夫·雅克斯創作的英語網路漫畫，以咖啡館及其熟客為中心，描寫人類與機器人共處的日常。",
+        "en": "Questionable Content is an English-language webcomic by Jeph Jacques about the lives of humans and robots in a community centered on a café.",
+        "ja": "『Questionable Content』はジェフ・ジャックスによる英語のウェブ漫画で、カフェの常連を中心に、人間とロボットが共に暮らす日常を描く。",
+        "ko": "《Questionable Content》는 제프 잭스의 영어 웹코믹으로, 카페 단골을 중심으로 인간과 로봇이 함께 사는 일상을 그린다."
       },
       "listing.popular": {
         "zh-Hans": "漫画归档",
@@ -105,13 +105,13 @@
     "defaultLocale": "en",
     "texts": {
       "description": {
-        "zh-Hans": "杰夫·雅克斯的日常长篇。马萨诸塞州北安普敦的咖啡馆和公寓里，人和机器人一起交朋友、谈恋爱，也为同居的小事拌嘴。",
-        "zh-Hant": "傑夫·雅克斯的日常長篇。麻薩諸塞州北安普敦的咖啡館和公寓裡，人和機器人一起交朋友、談戀愛，也為一起生活的小事鬥嘴。",
-        "en": "Jeph Jacques’s long-running slice-of-life comic follows humans and robots through friendships, romances, and roommate squabbles in the coffee shop and apartments of Northampton, Massachusetts.",
-        "ja": "ジェフ・ジャックスが描く日常ものの長編。マサチューセッツ州ノーサンプトンのカフェやアパートを舞台に、人間とロボットが友達になり、恋をして、同居のささいなことで言い合う。",
-        "ko": "제프 잭스의 일상 장편 만화. 매사추세츠주 노샘프턴의 카페와 아파트에서 인간과 로봇이 친구를 사귀고, 연애하고, 함께 사는 소소한 일로 다투기도 한다."
+        "zh-Hans": "杰夫·雅克斯创作的英文网络漫画，以咖啡馆及其熟客为中心，描写人类与机器人共处的日常。",
+        "zh-Hant": "傑夫·雅克斯創作的英語網路漫畫，以咖啡館及其熟客為中心，描寫人類與機器人共處的日常。",
+        "en": "Questionable Content is an English-language webcomic by Jeph Jacques about the lives of humans and robots in a community centered on a café.",
+        "ja": "『Questionable Content』はジェフ・ジャックスによる英語のウェブ漫画で、カフェの常連を中心に、人間とロボットが共に暮らす日常を描く。",
+        "ko": "《Questionable Content》는 제프 잭스의 영어 웹코믹으로, 카페 단골을 중심으로 인간과 로봇이 함께 사는 일상을 그린다."
       }
     }
   },
-  "version": "0.1.4"
+  "version": "0.1.5"
 }

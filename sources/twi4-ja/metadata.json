@@ -4,23 +4,23 @@
     "defaultLocale": "zh-Hans",
     "texts": {
       "description": {
-        "zh-Hans": "相泽智喜欢竹马淳一郎，可对方一直把她当哥们。柳田史太把这段错位的暗恋画进《小智是女孩啦！》。星海社「最前线」还刊登各式原创日语四格，一格格读也能追成长篇。",
-        "zh-Hant": "相澤智喜歡青梅竹馬淳一郎，對方卻一直把她當哥們。柳田史太把這份兜不攏的暗戀畫進《小智是女孩啦！》。星海社「最前線」也刊登各式原創日文四格，短短一回能慢慢追成長篇。",
-        "en": "Tomo Aizawa has a crush on her childhood friend Junichiro, who still treats her as one of the guys. Fumita Yanagida plays out the misunderstanding in Tomo-chan Is a Girl!, one of the original Japanese four-panel serials published by Seikaisha’s Saizensen.",
-        "ja": "幼なじみの淳一郎が好きな相沢智。でも、相手は智をずっと男友達のように扱う。柳田史太の『トモちゃんは女の子！』をはじめ、星海社の「最前線」で発表されたオリジナル4コマの連載を日本語で読める。",
-        "ko": "아이자와 토모는 소꿉친구 준이치로를 좋아하지만, 준이치로는 여전히 토모를 친한 남자애들 대하듯 한다. 야나기다 후미타의 《토모 짱은 여자아이!》를 비롯해 세이카이샤의 ‘사이젠센’에 실린 일본어 창작 네 컷 연재를 읽을 수 있다."
+        "zh-Hans": "日本星海社运营的网络漫画栏目，连载日语原创四格漫画，并在社交媒体与出版社网站刊载。",
+        "zh-Hant": "日本星海社營運的網路漫畫欄目，連載日語原創四格漫畫，並在社群媒體與出版社網站刊載。",
+        "en": "Twi4 is a four-panel manga service from Japanese publisher Seikaisha, which runs original series on its website and social media.",
+        "ja": "ツイ4は星海社のウェブ漫画レーベル。オリジナルの4コマ漫画をSNSと出版社のウェブサイトで連載する。",
+        "ko": "트위4는 일본 세이카이샤의 웹 만화 코너로, 창작 네 컷 만화를 소셜 미디어와 출판사 웹사이트에서 연재한다."
       }
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "相泽智喜欢竹马淳一郎，可对方一直把她当哥们。柳田史太把这段错位的暗恋画进《小智是女孩啦！》。星海社「最前线」还刊登各式原创日语四格，一格格读也能追成长篇。",
-    "zh-Hant": "相澤智喜歡青梅竹馬淳一郎，對方卻一直把她當哥們。柳田史太把這份兜不攏的暗戀畫進《小智是女孩啦！》。星海社「最前線」也刊登各式原創日文四格，短短一回能慢慢追成長篇。",
-    "en": "Tomo Aizawa has a crush on her childhood friend Junichiro, who still treats her as one of the guys. Fumita Yanagida plays out the misunderstanding in Tomo-chan Is a Girl!, one of the original Japanese four-panel serials published by Seikaisha’s Saizensen.",
-    "ja": "幼なじみの淳一郎が好きな相沢智。でも、相手は智をずっと男友達のように扱う。柳田史太の『トモちゃんは女の子！』をはじめ、星海社の「最前線」で発表されたオリジナル4コマの連載を日本語で読める。",
-    "ko": "아이자와 토모는 소꿉친구 준이치로를 좋아하지만, 준이치로는 여전히 토모를 친한 남자애들 대하듯 한다. 야나기다 후미타의 《토모 짱은 여자아이!》를 비롯해 세이카이샤의 ‘사이젠센’에 실린 일본어 창작 네 컷 연재를 읽을 수 있다."
+    "zh-Hans": "日本星海社运营的网络漫画栏目，连载日语原创四格漫画，并在社交媒体与出版社网站刊载。",
+    "zh-Hant": "日本星海社營運的網路漫畫欄目，連載日語原創四格漫畫，並在社群媒體與出版社網站刊載。",
+    "en": "Twi4 is a four-panel manga service from Japanese publisher Seikaisha, which runs original series on its website and social media.",
+    "ja": "ツイ4は星海社のウェブ漫画レーベル。オリジナルの4コマ漫画をSNSと出版社のウェブサイトで連載する。",
+    "ko": "트위4는 일본 세이카이샤의 웹 만화 코너로, 창작 네 컷 만화를 소셜 미디어와 출판사 웹사이트에서 연재한다."
   },
   "useSearchForFilters": false,
-  "version": "0.1.4",
+  "version": "0.1.5",
   "homepage": "https://sai-zen-sen.jp/comics/twi4/",
   "localizedNames": {
     "zh-Hans": "Twi4（星海社四格）",
@@ -51,11 +51,11 @@
     "defaultLocale": "zh-Hans",
     "messages": {
       "source.description": {
-        "zh-Hans": "相泽智喜欢竹马淳一郎，可对方一直把她当哥们。柳田史太把这段错位的暗恋画进《小智是女孩啦！》。星海社「最前线」还刊登各式原创日语四格，一格格读也能追成长篇。",
-        "zh-Hant": "相澤智喜歡青梅竹馬淳一郎，對方卻一直把她當哥們。柳田史太把這份兜不攏的暗戀畫進《小智是女孩啦！》。星海社「最前線」也刊登各式原創日文四格，短短一回能慢慢追成長篇。",
-        "en": "Tomo Aizawa has a crush on her childhood friend Junichiro, who still treats her as one of the guys. Fumita Yanagida plays out the misunderstanding in Tomo-chan Is a Girl!, one of the original Japanese four-panel serials published by Seikaisha’s Saizensen.",
-        "ja": "幼なじみの淳一郎が好きな相沢智。でも、相手は智をずっと男友達のように扱う。柳田史太の『トモちゃんは女の子！』をはじめ、星海社の「最前線」で発表されたオリジナル4コマの連載を日本語で読める。",
-        "ko": "아이자와 토모는 소꿉친구 준이치로를 좋아하지만, 준이치로는 여전히 토모를 친한 남자애들 대하듯 한다. 야나기다 후미타의 《토모 짱은 여자아이!》를 비롯해 세이카이샤의 ‘사이젠센’에 실린 일본어 창작 네 컷 연재를 읽을 수 있다."
+        "zh-Hans": "日本星海社运营的网络漫画栏目，连载日语原创四格漫画，并在社交媒体与出版社网站刊载。",
+        "zh-Hant": "日本星海社營運的網路漫畫欄目，連載日語原創四格漫畫，並在社群媒體與出版社網站刊載。",
+        "en": "Twi4 is a four-panel manga service from Japanese publisher Seikaisha, which runs original series on its website and social media.",
+        "ja": "ツイ4は星海社のウェブ漫画レーベル。オリジナルの4コマ漫画をSNSと出版社のウェブサイトで連載する。",
+        "ko": "트위4는 일본 세이카이샤의 웹 만화 코너로, 창작 네 컷 만화를 소셜 미디어와 출판사 웹사이트에서 연재한다."
       },
       "listing.popular": {
         "zh-Hans": "作品目录",

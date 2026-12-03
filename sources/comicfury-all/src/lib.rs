@@ -5,7 +5,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     language: "all",
     version: env!("CARGO_PKG_VERSION"),
     api_version: "0.2",
-    description: "Comic Fury hosts individual comic sites run by their creators. Its all-language catalogue includes indie originals, fan comics, translations, and wordless works. Individual comics carry warnings for mature content.",
+    description: "The all-languages directory of Comic Fury, an independent webcomic hosting community, lists creator-run sites for original comics in multiple languages, including wordless works.",
     author: "Koma source contributors",
     content_rating: "unknown",
 };

@@ -9,7 +9,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "完美世界游戏发布的《幻塔》官方四格。《赦免天使在身边》里奈美西斯为玩偶闹出笑话，《艾达星探测日志》里希尔把拓荒者的武器试了个遍。",
+    description: "《幻塔》官网漫画栏目由完美世界游戏发布，刊载以艾达星为背景、以游戏人物日常为主题的中文短篇。",
     content_rating: "unknown",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

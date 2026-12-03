@@ -1,0 +1,90 @@
+{
+  "id": "net.grisebouille.koma",
+  "sourceId": "net.grisebouille.koma",
+  "name": "Grise Bouille",
+  "version": "0.1.0",
+  "language": "all",
+  "homepage": "https://grisebouille.net/",
+  "nsfw": false,
+  "contentRating": "safe",
+  "minAppVersion": "1.5.5",
+  "icon": "icon.png",
+  "description": "French-English webcomic blog updated by Simon \"Gee\" Giraudot since 2015, collecting over 440 CC BY-SA strips across French series and English editions (such as Tu sais quoi ?, Cases noisette, and Frying Panels) on math puzzles, science, Greek myths, and politics.",
+  "capabilities": {
+    "filters": true
+  },
+  "useSearchForFilters": false,
+  "chapterOrder": "newest_first",
+  "localization": {
+    "version": 1,
+    "defaultLocale": "en",
+    "messages": {
+      "source.description": {
+        "zh-Hans": "法国创作者 Gee（Simon Giraudot）自 2015 年起更新的双语条漫站，包含法语与英语系列（如《Tu sais quoi ?》《Cases noisette》《Frying Panels》等），内容多涉及数学科普、逻辑趣题、希腊神话和时政随想，共 440 余篇 CC BY-SA 作品。",
+        "zh-Hant": "法國創作者 Gee（Simon Giraudot）自 2015 年起更新的雙語條漫站，包含法語與英語系列（如《Tu sais quoi ?》《Cases noisette》《Frying Panels》等），內容涵蓋數學科普、邏輯趣題、希臘神話與時政隨想，共 440 餘篇 CC BY-SA 作品。",
+        "en": "French-English webcomic blog updated by Gee (Simon Giraudot) since 2015, collecting over 440 CC BY-SA strips across French series and English editions (such as Tu sais quoi ?, Cases noisette, and Frying Panels) on math puzzles, science, Greek myths, and politics.",
+        "ja": "フランスの作者 Gee（Simon Giraudot）が2015年から更新している仏英バイリンガルのウェブコミック。数学や科学の小ネタ、論理パズル、ギリシャ神話、時事風刺など、CC BY-SA で公開された440本以上の作品（『Tu sais quoi ?』『Cases noisette』『Frying Panels』など）を収録。",
+        "ko": "프랑스 작가 Gee(Simon Giraudot)가 2015년부터 연재하는 프랑스어·영어 웹코믹 블로그. 수학·과학 상식, 논리 퍼즐, 그리스 신화, 시사 풍자를 다룬 《Tu sais quoi ?》《Cases noisette》《Frying Panels》 등 CC BY-SA 공개작 440여 편이 수록되어 있다."
+      },
+      "listing.series": {
+        "zh-Hans": "漫画系列",
+        "zh-Hant": "漫畫系列",
+        "en": "Comic series",
+        "ja": "漫画シリーズ",
+        "ko": "만화 시리즈"
+      },
+      "listing.archive": {
+        "zh-Hans": "漫画档案",
+        "zh-Hant": "漫畫檔案",
+        "en": "Comic archive",
+        "ja": "漫画アーカイブ",
+        "ko": "만화 아카이브"
+      },
+      "filter.language": {
+        "zh-Hans": "漫画语言",
+        "zh-Hant": "漫畫語言",
+        "en": "Comic language",
+        "ja": "漫画の言語",
+        "ko": "만화 언어"
+      },
+      "filter.all": {
+        "zh-Hans": "法语和英语",
+        "zh-Hant": "法語和英語",
+        "en": "French and English",
+        "ja": "フランス語と英語",
+        "ko": "프랑스어와 영어"
+      },
+      "filter.fr": {
+        "zh-Hans": "法语",
+        "zh-Hant": "法語",
+        "en": "French",
+        "ja": "フランス語",
+        "ko": "프랑스어"
+      },
+      "filter.en": {
+        "zh-Hans": "英语",
+        "zh-Hant": "英語",
+        "en": "English",
+        "ja": "英語",
+        "ko": "영어"
+      }
+    }
+  },
+  "assetProvenance": {
+    "icon": {
+      "sourceUrl": "https://grisebouille.net/content/img/logo-big.png",
+      "originalFile": "assets/logo-big.png",
+      "originalDimensions": [
+        360,
+        360
+      ],
+      "originalSha256": "3bca487030d32f01e6740412ecc66c8cba2c07daae3fd4867ea36121cbf70310",
+      "processing": "保留 360 × 360 原比例、原色与透明轮廓，转为 RGBA。",
+      "outputDimensions": [
+        360,
+        360
+      ],
+      "outputSha256": "2296bab9ecbbe8f3f88c0788fa79bf3c7a1c79307166ce508e54325448319944"
+    }
+  }
+}

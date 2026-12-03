@@ -2,7 +2,7 @@
   "id": "com.egscomics.en.koma",
   "sourceId": "com.egscomics.en.koma",
   "name": "El Goonish Shive",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "language": "en",
   "homepage": "https://www.egscomics.com",
   "nsfw": false,
@@ -17,11 +17,11 @@
     "ko": "El Goonish Shive"
   },
   "localizedDescriptions": {
-    "zh-Hans": "高中生的友情与烦恼里突然闯进魔法和变身。丹·夏夫从 2002 年开始画这部长篇，也留下《EGS:NP》的短故事和《Sketchbook》里的速写。作者建议 13 岁以上阅读。",
-    "zh-Hant": "高中生的友情與煩惱裡突然闖進魔法和變身。丹・夏夫從 2002 年開始畫這部長篇，也留下《EGS:NP》的短故事和《Sketchbook》裡的速寫。作者建議 13 歲以上閱讀。",
-    "en": "High school friendships and growing pains take a turn when magic and transformations enter the picture. Dan Shive started the main comic in 2002 and also publishes EGS:NP side stories and Sketchbook drawings. The creator recommends it for ages 13 and up.",
-    "ja": "高校生の友情や悩みに、魔法や変身が入り込む。ダン・シャイヴが2002年から描く長編に加え、『EGS:NP』の短編や『Sketchbook』のスケッチもある。作者の推奨は13歳以上。",
-    "ko": "고등학생들의 우정과 고민 사이로 마법과 변신이 끼어든다. 댄 샤이브가 2002년에 시작한 장편과 함께 《EGS:NP》의 짧은 이야기와 《Sketchbook》의 스케치도 있다. 작가는 13세 이상을 권한다."
+    "zh-Hans": "《El Goonish Shive》是 Dan Shive 于 2002 年开始发表的英语网络漫画，讲述一群青少年的日常生活与超自然经历。作者官网还收录短篇栏目 EGS:NP 和以独立漫画、速写为主的 Sketchbook。",
+    "zh-Hant": "《El Goonish Shive》是 Dan Shive 自 2002 年開始發表的英語網路漫畫，描寫一群青少年的日常生活與超自然經歷。作者官網另收錄短篇欄目 EGS:NP，以及以獨立漫畫、速寫為主的 Sketchbook。",
+    "en": "El Goonish Shive is an English-language webcomic that Dan Shive began publishing in 2002. It follows a group of teenagers through everyday life and supernatural events. The author's site also hosts EGS:NP short stories and a Sketchbook section of one-off comics and sketches.",
+    "ja": "『El Goonish Shive』は、Dan Shiveが2002年に発表を始めた英語のウェブ漫画。十代の若者たちの日常と超常現象を描く。作者のサイトには短編の「EGS:NP」と、読み切り漫画やスケッチを収めた「Sketchbook」もある。",
+    "ko": "《El Goonish Shive》는 댄 샤이브가 2002년부터 발표한 영어 웹 만화다. 십 대 청소년들의 일상과 초자연적 사건을 그린다. 작가의 웹사이트에는 단편 코너 EGS:NP와 독립된 만화와 스케치를 모은 Sketchbook도 있다."
   },
   "presentation": {
     "version": 1,
@@ -34,11 +34,11 @@
         "ko": "El Goonish Shive"
       },
       "description": {
-        "zh-Hans": "高中生的友情与烦恼里突然闯进魔法和变身。丹·夏夫从 2002 年开始画这部长篇，也留下《EGS:NP》的短故事和《Sketchbook》里的速写。作者建议 13 岁以上阅读。",
-        "zh-Hant": "高中生的友情與煩惱裡突然闖進魔法和變身。丹・夏夫從 2002 年開始畫這部長篇，也留下《EGS:NP》的短故事和《Sketchbook》裡的速寫。作者建議 13 歲以上閱讀。",
-        "en": "High school friendships and growing pains take a turn when magic and transformations enter the picture. Dan Shive started the main comic in 2002 and also publishes EGS:NP side stories and Sketchbook drawings. The creator recommends it for ages 13 and up.",
-        "ja": "高校生の友情や悩みに、魔法や変身が入り込む。ダン・シャイヴが2002年から描く長編に加え、『EGS:NP』の短編や『Sketchbook』のスケッチもある。作者の推奨は13歳以上。",
-        "ko": "고등학생들의 우정과 고민 사이로 마법과 변신이 끼어든다. 댄 샤이브가 2002년에 시작한 장편과 함께 《EGS:NP》의 짧은 이야기와 《Sketchbook》의 스케치도 있다. 작가는 13세 이상을 권한다."
+        "zh-Hans": "《El Goonish Shive》是 Dan Shive 于 2002 年开始发表的英语网络漫画，讲述一群青少年的日常生活与超自然经历。作者官网还收录短篇栏目 EGS:NP 和以独立漫画、速写为主的 Sketchbook。",
+        "zh-Hant": "《El Goonish Shive》是 Dan Shive 自 2002 年開始發表的英語網路漫畫，描寫一群青少年的日常生活與超自然經歷。作者官網另收錄短篇欄目 EGS:NP，以及以獨立漫畫、速寫為主的 Sketchbook。",
+        "en": "El Goonish Shive is an English-language webcomic that Dan Shive began publishing in 2002. It follows a group of teenagers through everyday life and supernatural events. The author's site also hosts EGS:NP short stories and a Sketchbook section of one-off comics and sketches.",
+        "ja": "『El Goonish Shive』は、Dan Shiveが2002年に発表を始めた英語のウェブ漫画。十代の若者たちの日常と超常現象を描く。作者のサイトには短編の「EGS:NP」と、読み切り漫画やスケッチを収めた「Sketchbook」もある。",
+        "ko": "《El Goonish Shive》는 댄 샤이브가 2002년부터 발표한 영어 웹 만화다. 십 대 청소년들의 일상과 초자연적 사건을 그린다. 작가의 웹사이트에는 단편 코너 EGS:NP와 독립된 만화와 스케치를 모은 Sketchbook도 있다."
       }
     }
   },
@@ -54,11 +54,11 @@
         "ko": "El Goonish Shive"
       },
       "source.description": {
-        "zh-Hans": "高中生的友情与烦恼里突然闯进魔法和变身。丹·夏夫从 2002 年开始画这部长篇，也留下《EGS:NP》的短故事和《Sketchbook》里的速写。作者建议 13 岁以上阅读。",
-        "zh-Hant": "高中生的友情與煩惱裡突然闖進魔法和變身。丹・夏夫從 2002 年開始畫這部長篇，也留下《EGS:NP》的短故事和《Sketchbook》裡的速寫。作者建議 13 歲以上閱讀。",
-        "en": "High school friendships and growing pains take a turn when magic and transformations enter the picture. Dan Shive started the main comic in 2002 and also publishes EGS:NP side stories and Sketchbook drawings. The creator recommends it for ages 13 and up.",
-        "ja": "高校生の友情や悩みに、魔法や変身が入り込む。ダン・シャイヴが2002年から描く長編に加え、『EGS:NP』の短編や『Sketchbook』のスケッチもある。作者の推奨は13歳以上。",
-        "ko": "고등학생들의 우정과 고민 사이로 마법과 변신이 끼어든다. 댄 샤이브가 2002년에 시작한 장편과 함께 《EGS:NP》의 짧은 이야기와 《Sketchbook》의 스케치도 있다. 작가는 13세 이상을 권한다."
+        "zh-Hans": "《El Goonish Shive》是 Dan Shive 于 2002 年开始发表的英语网络漫画，讲述一群青少年的日常生活与超自然经历。作者官网还收录短篇栏目 EGS:NP 和以独立漫画、速写为主的 Sketchbook。",
+        "zh-Hant": "《El Goonish Shive》是 Dan Shive 自 2002 年開始發表的英語網路漫畫，描寫一群青少年的日常生活與超自然經歷。作者官網另收錄短篇欄目 EGS:NP，以及以獨立漫畫、速寫為主的 Sketchbook。",
+        "en": "El Goonish Shive is an English-language webcomic that Dan Shive began publishing in 2002. It follows a group of teenagers through everyday life and supernatural events. The author's site also hosts EGS:NP short stories and a Sketchbook section of one-off comics and sketches.",
+        "ja": "『El Goonish Shive』は、Dan Shiveが2002年に発表を始めた英語のウェブ漫画。十代の若者たちの日常と超常現象を描く。作者のサイトには短編の「EGS:NP」と、読み切り漫画やスケッチを収めた「Sketchbook」もある。",
+        "ko": "《El Goonish Shive》는 댄 샤이브가 2002년부터 발표한 영어 웹 만화다. 십 대 청소년들의 일상과 초자연적 사건을 그린다. 작가의 웹사이트에는 단편 코너 EGS:NP와 독립된 만화와 스케치를 모은 Sketchbook도 있다."
       }
     }
   },

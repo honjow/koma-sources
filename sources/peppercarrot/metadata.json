@@ -25,11 +25,11 @@
     "defaultLocale": "zh-Hans",
     "messages": {
       "source.description": {
-        "zh-Hans": "小女巫佩珀带着橘猫卡萝特调魔药、试咒语，法术一出岔子就成了新故事。大卫·勒瓦的彩绘奇幻漫画以知识共享署名许可发布，各地志愿者译成多种语言。",
-        "zh-Hant": "小女巫佩珀帶著橘貓卡蘿特調魔藥、試咒語，法術一出岔子就成了新故事。大衛・勒瓦的彩繪奇幻漫畫採創用 CC 姓名標示授權，由各地志工譯成多種語言。",
-        "en": "Pepper and her ginger cat Carrot brew potions and try spells that have a way of going sideways. David Revoy’s painted fantasy comic is published under a Creative Commons Attribution license and translated into many languages by volunteers.",
-        "ja": "見習い魔女ペッパーと茶トラ猫キャロットは、薬を調合し呪文を試すたびに思わぬ騒ぎを起こす。ダヴィッド・ルヴォワの彩色ファンタジー漫画。クリエイティブ・コモンズ表示ライセンスで公開され、有志による多言語訳がある。",
-        "ko": "어린 마녀 페퍼와 주황색 고양이 캐럿이 마법약을 만들고 주문을 시험한다. 마법이 빗나갈 때마다 새로운 이야기가 시작된다. 다비드 르부아의 채색 판타지 만화는 크리에이티브 커먼즈 저작자표시 조건으로 공개되며 자원봉사자들이 여러 언어로 옮겼다."
+        "zh-Hans": "《Pepper & Carrot》是以女巫与猫为主角的奇幻网络漫画，采用知识共享署名许可，由志愿者制作多语种译本。",
+        "zh-Hant": "《Pepper & Carrot》是以女巫與貓為主角的奇幻網路漫畫，採用創用 CC 姓名標示授權，由志工製作多語種譯本。",
+        "en": "Pepper & Carrot is a fantasy webcomic about a witch and her cat. It is published under a Creative Commons Attribution license and translated into multiple languages by volunteers.",
+        "ja": "『Pepper & Carrot』は魔女と猫を主人公とするファンタジーウェブ漫画で、クリエイティブ・コモンズの表示ライセンスで公開され、有志による多言語訳がある。",
+        "ko": "《Pepper & Carrot》은 마녀와 고양이를 주인공으로 한 판타지 웹만화다. 크리에이티브 커먼즈 저작자표시 라이선스로 공개되며 자원봉사자가 여러 언어로 번역한다."
       },
       "listing.comics": {
         "zh-Hans": "主线漫画",
@@ -98,24 +98,24 @@
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "小女巫佩珀带着橘猫卡萝特调魔药、试咒语，法术一出岔子就成了新故事。大卫·勒瓦的彩绘奇幻漫画以知识共享署名许可发布，各地志愿者译成多种语言。",
-    "zh-Hant": "小女巫佩珀帶著橘貓卡蘿特調魔藥、試咒語，法術一出岔子就成了新故事。大衛・勒瓦的彩繪奇幻漫畫採創用 CC 姓名標示授權，由各地志工譯成多種語言。",
-    "en": "Pepper and her ginger cat Carrot brew potions and try spells that have a way of going sideways. David Revoy’s painted fantasy comic is published under a Creative Commons Attribution license and translated into many languages by volunteers.",
-    "ja": "見習い魔女ペッパーと茶トラ猫キャロットは、薬を調合し呪文を試すたびに思わぬ騒ぎを起こす。ダヴィッド・ルヴォワの彩色ファンタジー漫画。クリエイティブ・コモンズ表示ライセンスで公開され、有志による多言語訳がある。",
-    "ko": "어린 마녀 페퍼와 주황색 고양이 캐럿이 마법약을 만들고 주문을 시험한다. 마법이 빗나갈 때마다 새로운 이야기가 시작된다. 다비드 르부아의 채색 판타지 만화는 크리에이티브 커먼즈 저작자표시 조건으로 공개되며 자원봉사자들이 여러 언어로 옮겼다."
+    "zh-Hans": "《Pepper & Carrot》是以女巫与猫为主角的奇幻网络漫画，采用知识共享署名许可，由志愿者制作多语种译本。",
+    "zh-Hant": "《Pepper & Carrot》是以女巫與貓為主角的奇幻網路漫畫，採用創用 CC 姓名標示授權，由志工製作多語種譯本。",
+    "en": "Pepper & Carrot is a fantasy webcomic about a witch and her cat. It is published under a Creative Commons Attribution license and translated into multiple languages by volunteers.",
+    "ja": "『Pepper & Carrot』は魔女と猫を主人公とするファンタジーウェブ漫画で、クリエイティブ・コモンズの表示ライセンスで公開され、有志による多言語訳がある。",
+    "ko": "《Pepper & Carrot》은 마녀와 고양이를 주인공으로 한 판타지 웹만화다. 크리에이티브 커먼즈 저작자표시 라이선스로 공개되며 자원봉사자가 여러 언어로 번역한다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hans",
     "texts": {
       "description": {
-        "zh-Hans": "小女巫佩珀带着橘猫卡萝特调魔药、试咒语，法术一出岔子就成了新故事。大卫·勒瓦的彩绘奇幻漫画以知识共享署名许可发布，各地志愿者译成多种语言。",
-        "zh-Hant": "小女巫佩珀帶著橘貓卡蘿特調魔藥、試咒語，法術一出岔子就成了新故事。大衛・勒瓦的彩繪奇幻漫畫採創用 CC 姓名標示授權，由各地志工譯成多種語言。",
-        "en": "Pepper and her ginger cat Carrot brew potions and try spells that have a way of going sideways. David Revoy’s painted fantasy comic is published under a Creative Commons Attribution license and translated into many languages by volunteers.",
-        "ja": "見習い魔女ペッパーと茶トラ猫キャロットは、薬を調合し呪文を試すたびに思わぬ騒ぎを起こす。ダヴィッド・ルヴォワの彩色ファンタジー漫画。クリエイティブ・コモンズ表示ライセンスで公開され、有志による多言語訳がある。",
-        "ko": "어린 마녀 페퍼와 주황색 고양이 캐럿이 마법약을 만들고 주문을 시험한다. 마법이 빗나갈 때마다 새로운 이야기가 시작된다. 다비드 르부아의 채색 판타지 만화는 크리에이티브 커먼즈 저작자표시 조건으로 공개되며 자원봉사자들이 여러 언어로 옮겼다."
+        "zh-Hans": "《Pepper & Carrot》是以女巫与猫为主角的奇幻网络漫画，采用知识共享署名许可，由志愿者制作多语种译本。",
+        "zh-Hant": "《Pepper & Carrot》是以女巫與貓為主角的奇幻網路漫畫，採用創用 CC 姓名標示授權，由志工製作多語種譯本。",
+        "en": "Pepper & Carrot is a fantasy webcomic about a witch and her cat. It is published under a Creative Commons Attribution license and translated into multiple languages by volunteers.",
+        "ja": "『Pepper & Carrot』は魔女と猫を主人公とするファンタジーウェブ漫画で、クリエイティブ・コモンズの表示ライセンスで公開され、有志による多言語訳がある。",
+        "ko": "《Pepper & Carrot》은 마녀와 고양이를 주인공으로 한 판타지 웹만화다. 크리에이티브 커먼즈 저작자표시 라이선스로 공개되며 자원봉사자가 여러 언어로 번역한다."
       }
     }
   },
-  "version": "0.1.4"
+  "version": "0.1.5"
 }

@@ -18,11 +18,11 @@
     "defaultLocale": "en",
     "messages": {
       "source.description": {
-        "zh-Hans": "本土原创、改编漫画和海外作品的泰语版，都能在泰语书目找到。GlobalComix 发行出版社与独立作者的分页漫画和竖向条漫。可读原站公开的章节和试读页，付费章节以原站规则为准。",
-        "zh-Hant": "在泰語書目可找到當地原創、改編漫畫，以及海外作品的泰語版。GlobalComix 匯集出版社與獨立作者發行的分頁漫畫和直式條漫。可讀原站公開的章節與試閱頁，付費章節依原站規則。",
-        "en": "The Thai catalogue includes local originals, adaptations, and Thai editions of comics from abroad. GlobalComix carries traditional page comics and vertical webcomics from publishers and independent creators. Read the chapters and previews made public on the platform. Paid chapters follow its access rules.",
-        "ja": "タイ語カタログには、地元作家のオリジナルやコミカライズ、海外漫画のタイ語版が並ぶ。GlobalComixでは出版社と個人作家がページ形式や縦読み形式で配信する。読めるのは公開話と試し読みで、有料話は配信元の閲覧条件に従う。",
-        "ko": "태국어 목록에는 현지 창작 만화와 각색작, 해외 만화의 태국어판이 함께 있다. GlobalComix에서는 출판사와 독립 작가가 페이지형 만화와 세로 스크롤 만화를 발행한다. 공개 회차와 미리보기만 읽을 수 있으며 유료 회차는 원 사이트의 열람 조건을 따른다."
+        "zh-Hans": "数字漫画发行平台 GlobalComix 的泰语目录，收录独立创作者以该语言发表的作品。",
+        "zh-Hant": "數位漫畫發行平台 GlobalComix 的泰語目錄，收錄獨立創作者以該語言發表的作品。",
+        "en": "The Thai-language catalogue of the digital comics platform GlobalComix includes works published by independent creators.",
+        "ja": "デジタル漫画配信プラットフォーム GlobalComix のタイ語カタログ。独立系の作家が発表した漫画を収録する。",
+        "ko": "디지털 만화 출판 플랫폼 글로벌코믹스의 태국어 카탈로그로, 독립 창작자가 발표한 만화를 수록한다."
       },
       "listing.popular": {
         "zh-Hans": "热门漫画",
@@ -190,11 +190,11 @@
         "ko": "GlobalComix"
       },
       "description": {
-        "zh-Hans": "本土原创、改编漫画和海外作品的泰语版，都能在泰语书目找到。GlobalComix 发行出版社与独立作者的分页漫画和竖向条漫。可读原站公开的章节和试读页，付费章节以原站规则为准。",
-        "zh-Hant": "在泰語書目可找到當地原創、改編漫畫，以及海外作品的泰語版。GlobalComix 匯集出版社與獨立作者發行的分頁漫畫和直式條漫。可讀原站公開的章節與試閱頁，付費章節依原站規則。",
-        "en": "The Thai catalogue includes local originals, adaptations, and Thai editions of comics from abroad. GlobalComix carries traditional page comics and vertical webcomics from publishers and independent creators. Read the chapters and previews made public on the platform. Paid chapters follow its access rules.",
-        "ja": "タイ語カタログには、地元作家のオリジナルやコミカライズ、海外漫画のタイ語版が並ぶ。GlobalComixでは出版社と個人作家がページ形式や縦読み形式で配信する。読めるのは公開話と試し読みで、有料話は配信元の閲覧条件に従う。",
-        "ko": "태국어 목록에는 현지 창작 만화와 각색작, 해외 만화의 태국어판이 함께 있다. GlobalComix에서는 출판사와 독립 작가가 페이지형 만화와 세로 스크롤 만화를 발행한다. 공개 회차와 미리보기만 읽을 수 있으며 유료 회차는 원 사이트의 열람 조건을 따른다."
+        "zh-Hans": "数字漫画发行平台 GlobalComix 的泰语目录，收录独立创作者以该语言发表的作品。",
+        "zh-Hant": "數位漫畫發行平台 GlobalComix 的泰語目錄，收錄獨立創作者以該語言發表的作品。",
+        "en": "The Thai-language catalogue of the digital comics platform GlobalComix includes works published by independent creators.",
+        "ja": "デジタル漫画配信プラットフォーム GlobalComix のタイ語カタログ。独立系の作家が発表した漫画を収録する。",
+        "ko": "디지털 만화 출판 플랫폼 글로벌코믹스의 태국어 카탈로그로, 독립 창작자가 발표한 만화를 수록한다."
       },
       "author": {
         "zh-Hans": "Koma 书源贡献者",
@@ -208,12 +208,12 @@
   "id": "com.globalcomix.th.koma",
   "nsfw": true,
   "contentRating": "nsfw",
-  "version": "0.1.3",
+  "version": "0.1.4",
   "localizedDescriptions": {
-    "zh-Hans": "本土原创、改编漫画和海外作品的泰语版，都能在泰语书目找到。GlobalComix 发行出版社与独立作者的分页漫画和竖向条漫。可读原站公开的章节和试读页，付费章节以原站规则为准。",
-    "zh-Hant": "在泰語書目可找到當地原創、改編漫畫，以及海外作品的泰語版。GlobalComix 匯集出版社與獨立作者發行的分頁漫畫和直式條漫。可讀原站公開的章節與試閱頁，付費章節依原站規則。",
-    "en": "The Thai catalogue includes local originals, adaptations, and Thai editions of comics from abroad. GlobalComix carries traditional page comics and vertical webcomics from publishers and independent creators. Read the chapters and previews made public on the platform. Paid chapters follow its access rules.",
-    "ja": "タイ語カタログには、地元作家のオリジナルやコミカライズ、海外漫画のタイ語版が並ぶ。GlobalComixでは出版社と個人作家がページ形式や縦読み形式で配信する。読めるのは公開話と試し読みで、有料話は配信元の閲覧条件に従う。",
-    "ko": "태국어 목록에는 현지 창작 만화와 각색작, 해외 만화의 태국어판이 함께 있다. GlobalComix에서는 출판사와 독립 작가가 페이지형 만화와 세로 스크롤 만화를 발행한다. 공개 회차와 미리보기만 읽을 수 있으며 유료 회차는 원 사이트의 열람 조건을 따른다."
+    "zh-Hans": "数字漫画发行平台 GlobalComix 的泰语目录，收录独立创作者以该语言发表的作品。",
+    "zh-Hant": "數位漫畫發行平台 GlobalComix 的泰語目錄，收錄獨立創作者以該語言發表的作品。",
+    "en": "The Thai-language catalogue of the digital comics platform GlobalComix includes works published by independent creators.",
+    "ja": "デジタル漫画配信プラットフォーム GlobalComix のタイ語カタログ。独立系の作家が発表した漫画を収録する。",
+    "ko": "디지털 만화 출판 플랫폼 글로벌코믹스의 태국어 카탈로그로, 독립 창작자가 발표한 만화를 수록한다."
   }
 }

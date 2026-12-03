@@ -14,32 +14,32 @@
     "defaultLocale": "zh-Hans",
     "messages": {
       "source.description": {
-        "zh-Hans": "从早期国产杂志漫画到网文改编连载，也有日漫和韩国条漫的中文译本。",
-        "zh-Hant": "從早期刊於中國漫畫雜誌的作品到網路小說改編連載，也有日漫和韓國條漫的中文譯本。",
-        "en": "Chinese comics from older print magazines and web novel adaptations sit alongside Chinese translations of Japanese manga and Korean webtoons.",
-        "ja": "中国の漫画雑誌に載った昔の作品やウェブ小説のコミカライズに加え、日本漫画や韓国ウェブトゥーンの中国語訳も収録。",
-        "ko": "예전 중국 만화 잡지에 실렸던 작품부터 웹소설을 바탕으로 한 연재작까지 모았다. 일본 만화와 한국 웹툰의 중국어 번역본도 있다."
+        "zh-Hans": "嗨皮漫画的中文书库涵盖中国早期杂志漫画与网络小说改编连载，以及日本漫画和韩国条漫译本。",
+        "zh-Hant": "嗨皮漫畫的中文書庫涵蓋中國早期雜誌漫畫與網路小說改編連載，以及日本漫畫和韓國條漫譯本。",
+        "en": "HappyMH archives early Chinese magazine comics and web-novel adaptations alongside Chinese translations of Japanese manga and Korean webtoons.",
+        "ja": "嗨皮漫画（HappyMH）は中国の初期雑誌漫画やネット小説原作連載に加え、日本漫画と韓国ウェブトゥーンの中国語訳を収めている。",
+        "ko": "하이피만화(HappyMH)는 중국 초기 잡지 만화와 웹소설 각색 연재물, 일본 만화 및 한국 웹툰의 중국어 번역본을 수록한다."
       }
     }
   },
-  "version": "0.1.12",
+  "version": "0.1.13",
   "localizedDescriptions": {
-    "zh-Hans": "从早期国产杂志漫画到网文改编连载，也有日漫和韩国条漫的中文译本。",
-    "zh-Hant": "從早期刊於中國漫畫雜誌的作品到網路小說改編連載，也有日漫和韓國條漫的中文譯本。",
-    "en": "Chinese comics from older print magazines and web novel adaptations sit alongside Chinese translations of Japanese manga and Korean webtoons.",
-    "ja": "中国の漫画雑誌に載った昔の作品やウェブ小説のコミカライズに加え、日本漫画や韓国ウェブトゥーンの中国語訳も収録。",
-    "ko": "예전 중국 만화 잡지에 실렸던 작품부터 웹소설을 바탕으로 한 연재작까지 모았다. 일본 만화와 한국 웹툰의 중국어 번역본도 있다."
+    "zh-Hans": "嗨皮漫画的中文书库涵盖中国早期杂志漫画与网络小说改编连载，以及日本漫画和韩国条漫译本。",
+    "zh-Hant": "嗨皮漫畫的中文書庫涵蓋中國早期雜誌漫畫與網路小說改編連載，以及日本漫畫和韓國條漫譯本。",
+    "en": "HappyMH archives early Chinese magazine comics and web-novel adaptations alongside Chinese translations of Japanese manga and Korean webtoons.",
+    "ja": "嗨皮漫画（HappyMH）は中国の初期雑誌漫画やネット小説原作連載に加え、日本漫画と韓国ウェブトゥーンの中国語訳を収めている。",
+    "ko": "하이피만화(HappyMH)는 중국 초기 잡지 만화와 웹소설 각색 연재물, 일본 만화 및 한국 웹툰의 중국어 번역본을 수록한다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hans",
     "texts": {
       "description": {
-        "zh-Hans": "从早期国产杂志漫画到网文改编连载，也有日漫和韩国条漫的中文译本。",
-        "zh-Hant": "從早期刊於中國漫畫雜誌的作品到網路小說改編連載，也有日漫和韓國條漫的中文譯本。",
-        "en": "Chinese comics from older print magazines and web novel adaptations sit alongside Chinese translations of Japanese manga and Korean webtoons.",
-        "ja": "中国の漫画雑誌に載った昔の作品やウェブ小説のコミカライズに加え、日本漫画や韓国ウェブトゥーンの中国語訳も収録。",
-        "ko": "예전 중국 만화 잡지에 실렸던 작품부터 웹소설을 바탕으로 한 연재작까지 모았다. 일본 만화와 한국 웹툰의 중국어 번역본도 있다."
+        "zh-Hans": "嗨皮漫画的中文书库涵盖中国早期杂志漫画与网络小说改编连载，以及日本漫画和韩国条漫译本。",
+        "zh-Hant": "嗨皮漫畫的中文書庫涵蓋中國早期雜誌漫畫與網路小說改編連載，以及日本漫畫和韓國條漫譯本。",
+        "en": "HappyMH archives early Chinese magazine comics and web-novel adaptations alongside Chinese translations of Japanese manga and Korean webtoons.",
+        "ja": "嗨皮漫画（HappyMH）は中国の初期雑誌漫画やネット小説原作連載に加え、日本漫画と韓国ウェブトゥーンの中国語訳を収めている。",
+        "ko": "하이피만화(HappyMH)는 중국 초기 잡지 만화와 웹소설 각색 연재물, 일본 만화 및 한국 웹툰의 중국어 번역본을 수록한다."
       }
     }
   }

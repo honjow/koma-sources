@@ -19,7 +19,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "fr",
     author: "Koma source contributors",
-    description: "The French catalogue gathers indie shorts and serials in French, plus French editions of work originally published in other languages. GlobalComix carries page-format comics and vertical webcomics from publishers and independent creators. Public chapters and previews are readable here. Paid chapters follow the platform’s access terms.",
+    description: "The French-language catalogue of the digital comics platform GlobalComix includes works published by independent creators.",
     content_rating: "nsfw",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

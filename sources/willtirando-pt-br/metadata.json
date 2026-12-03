@@ -2,25 +2,25 @@
   "id": "com.willtirando.pt-br.koma",
   "sourceId": "com.willtirando.pt-br.koma",
   "name": "WillTirando",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "language": "pt-BR",
   "homepage": "https://www.willtirando.com.br/",
   "nsfw": false,
   "contentRating": "suggestive",
   "minAppVersion": "1.5.5",
   "icon": "icon.png",
-  "description": "Dona Anésia brings the sharp remarks, Astolfo the cat has his own troubles, and Viva Intensamente! finds jokes in everyday life. These three series by Brazilian cartoonist Willian Leite are told in short strips in Brazilian Portuguese.",
+  "description": "WillTirando is the Brazilian Portuguese webcomic site of Willian Leite, publishing Dona Anésia, Viva Intensamente!, and the cat strip Astolfo: Um gato num mundo cão.",
   "useSearchForFilters": false,
   "localization": {
     "version": 1,
     "defaultLocale": "en",
     "messages": {
       "source.description": {
-        "zh-Hans": "安内西亚的尖刻笑话、小猫阿斯托尔福的日子，还有《Viva Intensamente!》里的生活小插曲。巴西漫画家威廉·莱特把三组故事画成巴西葡语短漫，大多几格就能读完。",
-        "zh-Hant": "安內西亞的毒舌笑話、貓咪阿斯托爾福的日常，還有《Viva Intensamente!》裡的生活插曲。巴西漫畫家威廉・萊特把這三組故事畫成巴西葡語短漫，多半幾格就能讀完。",
-        "en": "Dona Anésia brings the sharp remarks, Astolfo the cat has his own troubles, and Viva Intensamente! finds jokes in everyday life. These three series by Brazilian cartoonist Willian Leite are told in short strips in Brazilian Portuguese.",
-        "ja": "口の悪いアネジアさん、猫のアストルフォの日々、暮らしのひとこまを切り取る『Viva Intensamente!』。ブラジルの漫画家ウィリアン・レイチがブラジルポルトガル語で描く、短いコマ漫画の三シリーズ。",
-        "ko": "독설을 던지는 아네지아 아주머니, 고양이 아스토우푸의 일상, 그리고 《Viva Intensamente!》의 소소한 에피소드. 브라질 만화가 윌리앙 레이치가 브라질 포르투갈어로 그린 세 편의 짧은 만화 연재를 읽을 수 있다."
+        "zh-Hans": "巴西漫画家 Willian Leite 的葡萄牙语条漫站 WillTirando，连载《Dona Anésia》《Viva Intensamente!》及《Astolfo: Um gato num mundo cão》等日常与讽刺短漫。",
+        "zh-Hant": "巴西漫畫家 Willian Leite 的葡萄牙語條漫站 WillTirando，連載《Dona Anésia》《Viva Intensamente!》及《Astolfo: Um gato num mundo cão》等日常與諷刺短漫。",
+        "en": "WillTirando is the Brazilian Portuguese webcomic site of Willian Leite, publishing Dona Anésia, Viva Intensamente!, and the cat strip Astolfo: Um gato num mundo cão.",
+        "ja": "ブラジルの漫画家ウィリアン・レイテによるポルトガル語ウェブコミック『WillTirando』。『Dona Anésia』『Viva Intensamente!』『Astolfo: Um gato num mundo cão』などを連載。",
+        "ko": "브라질 만화가 윌리안 레이치의 포르투갈어 웹코믹 사이트 WillTirando. 《Dona Anésia》《Viva Intensamente!》《Astolfo: Um gato num mundo cão》 등을 연재한다."
       },
       "listing.popular": {
         "zh-Hans": "作品",

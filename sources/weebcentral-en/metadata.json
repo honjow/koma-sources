@@ -1,5 +1,5 @@
 {
-  "version": "0.1.3",
+  "version": "0.1.4",
   "icon": "icon.png",
   "homepage": "https://weebcentral.com",
   "requestLimits": [
@@ -25,11 +25,11 @@
         "ko": "Weeb Central (영어)"
       },
       "source.description": {
-        "zh-Hans": "少年冒险、历史战记和校园喜剧可以用英文一路追读，书目以日漫英译本为主，也有中韩全彩网漫译本。逐话更新的长篇和已完结的单行本并列，部分作品标为成人向。",
-        "zh-Hant": "從少年冒險、歷史戰記到校園喜劇，都能一路讀英文版。書目以日漫英譯本為主，也有中韓全彩網漫譯本。逐話更新的長篇和已完結作品都有，部分標為成人向。",
-        "en": "English translations of Japanese manga lead the catalogue, from shōnen adventures and historical epics to school comedies. There are also full-color Chinese and Korean comics in English, both ongoing and complete. Some titles are marked adult.",
-        "ja": "少年冒険ものや歴史もの、学園コメディなど、日本の漫画の英訳が中心。中国・韓国のカラー漫画の英訳もあり、一話ずつ更新される長編と完結作が並ぶ。成人向けに指定された作品もある。",
-        "ko": "소년 모험물, 역사 전기물, 학원 코미디 등 일본 만화의 영어 번역이 중심이다. 중국과 한국의 컬러 웹툰 번역도 있다. 한 회씩 갱신되는 장편과 완결작이 함께 있으며 일부는 성인용으로 표시된다."
+        "zh-Hans": "Weeb Central 提供英语漫画目录，以日本漫画英译本为主，并收录中国与韩国的全彩网络漫画译作，含部分成人向作品。",
+        "zh-Hant": "Weeb Central 提供英語漫畫目錄，以日本漫畫英譯本為主，並收錄中國與韓國的全彩網路漫畫譯作，含部分成人向作品。",
+        "en": "Weeb Central is an English manga library focused on translated Japanese manga alongside full-color Chinese and Korean webtoons, including adult titles.",
+        "ja": "Weeb Central は日本漫画の英語翻訳版を主力とし、中国・韓国のフルカラーウェブトゥーン訳も掲載しており、成人向け作品を含む。",
+        "ko": "Weeb Central은 일본 만화 영어 번역본을 중심으로 중국·한국 풀컬러 웹툰 번역작도 수록하며 일부 성인용 작품을 포함한다."
       },
       "listing.popular": {
         "zh-Hans": "热门",
@@ -563,19 +563,19 @@
     "defaultLocale": "en",
     "texts": {
       "description": {
-        "zh-Hans": "少年冒险、历史战记和校园喜剧可以用英文一路追读，书目以日漫英译本为主，也有中韩全彩网漫译本。逐话更新的长篇和已完结的单行本并列，部分作品标为成人向。",
-        "zh-Hant": "從少年冒險、歷史戰記到校園喜劇，都能一路讀英文版。書目以日漫英譯本為主，也有中韓全彩網漫譯本。逐話更新的長篇和已完結作品都有，部分標為成人向。",
-        "en": "English translations of Japanese manga lead the catalogue, from shōnen adventures and historical epics to school comedies. There are also full-color Chinese and Korean comics in English, both ongoing and complete. Some titles are marked adult.",
-        "ja": "少年冒険ものや歴史もの、学園コメディなど、日本の漫画の英訳が中心。中国・韓国のカラー漫画の英訳もあり、一話ずつ更新される長編と完結作が並ぶ。成人向けに指定された作品もある。",
-        "ko": "소년 모험물, 역사 전기물, 학원 코미디 등 일본 만화의 영어 번역이 중심이다. 중국과 한국의 컬러 웹툰 번역도 있다. 한 회씩 갱신되는 장편과 완결작이 함께 있으며 일부는 성인용으로 표시된다."
+        "zh-Hans": "Weeb Central 提供英语漫画目录，以日本漫画英译本为主，并收录中国与韩国的全彩网络漫画译作，含部分成人向作品。",
+        "zh-Hant": "Weeb Central 提供英語漫畫目錄，以日本漫畫英譯本為主，並收錄中國與韓國的全彩網路漫畫譯作，含部分成人向作品。",
+        "en": "Weeb Central is an English manga library focused on translated Japanese manga alongside full-color Chinese and Korean webtoons, including adult titles.",
+        "ja": "Weeb Central は日本漫画の英語翻訳版を主力とし、中国・韓国のフルカラーウェブトゥーン訳も掲載しており、成人向け作品を含む。",
+        "ko": "Weeb Central은 일본 만화 영어 번역본을 중심으로 중국·한국 풀컬러 웹툰 번역작도 수록하며 일부 성인용 작품을 포함한다."
       }
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "少年冒险、历史战记和校园喜剧可以用英文一路追读，书目以日漫英译本为主，也有中韩全彩网漫译本。逐话更新的长篇和已完结的单行本并列，部分作品标为成人向。",
-    "zh-Hant": "從少年冒險、歷史戰記到校園喜劇，都能一路讀英文版。書目以日漫英譯本為主，也有中韓全彩網漫譯本。逐話更新的長篇和已完結作品都有，部分標為成人向。",
-    "en": "English translations of Japanese manga lead the catalogue, from shōnen adventures and historical epics to school comedies. There are also full-color Chinese and Korean comics in English, both ongoing and complete. Some titles are marked adult.",
-    "ja": "少年冒険ものや歴史もの、学園コメディなど、日本の漫画の英訳が中心。中国・韓国のカラー漫画の英訳もあり、一話ずつ更新される長編と完結作が並ぶ。成人向けに指定された作品もある。",
-    "ko": "소년 모험물, 역사 전기물, 학원 코미디 등 일본 만화의 영어 번역이 중심이다. 중국과 한국의 컬러 웹툰 번역도 있다. 한 회씩 갱신되는 장편과 완결작이 함께 있으며 일부는 성인용으로 표시된다."
+    "zh-Hans": "Weeb Central 提供英语漫画目录，以日本漫画英译本为主，并收录中国与韩国的全彩网络漫画译作，含部分成人向作品。",
+    "zh-Hant": "Weeb Central 提供英語漫畫目錄，以日本漫畫英譯本為主，並收錄中國與韓國的全彩網路漫畫譯作，含部分成人向作品。",
+    "en": "Weeb Central is an English manga library focused on translated Japanese manga alongside full-color Chinese and Korean webtoons, including adult titles.",
+    "ja": "Weeb Central は日本漫画の英語翻訳版を主力とし、中国・韓国のフルカラーウェブトゥーン訳も掲載しており、成人向け作品を含む。",
+    "ko": "Weeb Central은 일본 만화 영어 번역본을 중심으로 중국·한국 풀컬러 웹툰 번역작도 수록하며 일부 성인용 작품을 포함한다."
   }
 }

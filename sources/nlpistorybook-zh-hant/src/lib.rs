@@ -9,7 +9,7 @@ const CLIENT: &str = concat!(
     env!("CARGO_PKG_VERSION")
 );
 const HAS_FILTERS: bool = true;
-const DESCRIPTION: &str = "朱靜容在《會說話的洞》裡，讓冬冬在一次次嘗試中找自己的夢想。國立公共資訊圖書館的「圓夢繪本」選讀還有學生創作與地方故事，繁中圖文可以一起閱讀。";
+const DESCRIPTION: &str = "圓夢繪本是臺灣國立公共資訊圖書館的繪本資料庫，收錄學生創作、地方題材及評選獲獎作品。";
 const RATING: &str = "safe";
 const METADATA: &[u8] = include_bytes!("../metadata.json");
 const SOURCE_INFO: SourceInfo = SourceInfo {

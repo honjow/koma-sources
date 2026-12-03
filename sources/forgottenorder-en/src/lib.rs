@@ -5,7 +5,7 @@ const LANG: &str = "en";
 const LANG_BYTES: &[u8] = b"en";
 const BASE: &str = "https://www.forgottenordercomic.com";
 const CLIENT: &str = "Koma-Source-forgottenorder-en/0.1.0";
-const DESCRIPTION: &str = "Trystan is a young witch whose spells rarely go to plan. When she rescues a cursed bonedoll, the two unlikely companions begin to unravel the past. Christie started work on this fantasy serial in 2011.";
+const DESCRIPTION: &str = "The Forgotten Order is an English-language fantasy webcomic begun by Christy in 2011. Told in books and chapters, it follows the witch Trystan and a cursed bone doll as they investigate their past.";
 const METADATA: &[u8] = include_bytes!("../metadata.json");
 const SOURCE_INFO: SourceInfo = SourceInfo {
     id: ID,

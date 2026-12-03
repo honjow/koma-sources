@@ -131,11 +131,11 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "成人同人志和漫画汉化本占大半，另有插画集与真人角色扮演写真。单册画页按图集刊载，同一系列也可能收成多册合集。阅读限公开内容，仅供成年人。",
-        "zh-Hant": "成人向同人誌與漫畫漢化本是大宗，另有插畫集和真人角色扮演寫真。單冊以圖集刊出，同一系列也可能合成多冊。這裡只讀公開內容，僅供成年人。",
-        "en": "Adult dōjinshi and Chinese translations of adult manga make up most of the catalogue, alongside illustration collections and cosplay photography. A gallery may be a standalone release or one volume in a collection. Public material only, for adults.",
-        "ja": "成人向け同人誌や成人漫画の中国語訳が中心で、イラスト集や実写コスプレ写真もある。単独のギャラリーで読める作品も、複数冊をまとめたシリーズもある。公開分のみで、成人向け。",
-        "ko": "성인 동인지와 성인 만화의 중국어 번역이 중심이며 일러스트 모음과 코스프레 사진도 있다. 한 권씩 묶인 화보나 여러 권을 모은 시리즈 형태로 올라온다. 성인용 공개 자료만 볼 수 있다."
+        "zh-Hans": "绅士漫画（WNACG）收录中文汉化成人同人志、成人漫画及多册合集，另有插画集与真人角色扮演摄影。",
+        "zh-Hant": "紳士漫畫（WNACG）收錄中文漢化成人同人誌、成人漫畫及多冊合集，另有插畫集與真人角色扮演攝影。",
+        "en": "WNACG indexes Chinese-translated adult dōjinshi and manga collections alongside artbooks and live-action cosplay photography galleries.",
+        "ja": "紳士漫画（WNACG）は中国語に翻訳された成人向け同人誌や漫画合本を中心に、イラスト集やコスプレ写真集も収録している。",
+        "ko": "신사만화(WNACG)는 중국어로 번역된 성인 동인지와 단편·합본 만화를 중심으로 일러스트집과 코스프레 화보집도 수록한다."
       }
     }
   },
@@ -146,24 +146,24 @@
     ]
   },
   "localizedDescriptions": {
-    "zh-Hans": "成人同人志和漫画汉化本占大半，另有插画集与真人角色扮演写真。单册画页按图集刊载，同一系列也可能收成多册合集。阅读限公开内容，仅供成年人。",
-    "zh-Hant": "成人向同人誌與漫畫漢化本是大宗，另有插畫集和真人角色扮演寫真。單冊以圖集刊出，同一系列也可能合成多冊。這裡只讀公開內容，僅供成年人。",
-    "en": "Adult dōjinshi and Chinese translations of adult manga make up most of the catalogue, alongside illustration collections and cosplay photography. A gallery may be a standalone release or one volume in a collection. Public material only, for adults.",
-    "ja": "成人向け同人誌や成人漫画の中国語訳が中心で、イラスト集や実写コスプレ写真もある。単独のギャラリーで読める作品も、複数冊をまとめたシリーズもある。公開分のみで、成人向け。",
-    "ko": "성인 동인지와 성인 만화의 중국어 번역이 중심이며 일러스트 모음과 코스프레 사진도 있다. 한 권씩 묶인 화보나 여러 권을 모은 시리즈 형태로 올라온다. 성인용 공개 자료만 볼 수 있다."
+    "zh-Hans": "绅士漫画（WNACG）收录中文汉化成人同人志、成人漫画及多册合集，另有插画集与真人角色扮演摄影。",
+    "zh-Hant": "紳士漫畫（WNACG）收錄中文漢化成人同人誌、成人漫畫及多冊合集，另有插畫集與真人角色扮演攝影。",
+    "en": "WNACG indexes Chinese-translated adult dōjinshi and manga collections alongside artbooks and live-action cosplay photography galleries.",
+    "ja": "紳士漫画（WNACG）は中国語に翻訳された成人向け同人誌や漫画合本を中心に、イラスト集やコスプレ写真集も収録している。",
+    "ko": "신사만화(WNACG)는 중국어로 번역된 성인 동인지와 단편·합본 만화를 중심으로 일러스트집과 코스프레 화보집도 수록한다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hant",
     "texts": {
       "description": {
-        "zh-Hans": "成人同人志和漫画汉化本占大半，另有插画集与真人角色扮演写真。单册画页按图集刊载，同一系列也可能收成多册合集。阅读限公开内容，仅供成年人。",
-        "zh-Hant": "成人向同人誌與漫畫漢化本是大宗，另有插畫集和真人角色扮演寫真。單冊以圖集刊出，同一系列也可能合成多冊。這裡只讀公開內容，僅供成年人。",
-        "en": "Adult dōjinshi and Chinese translations of adult manga make up most of the catalogue, alongside illustration collections and cosplay photography. A gallery may be a standalone release or one volume in a collection. Public material only, for adults.",
-        "ja": "成人向け同人誌や成人漫画の中国語訳が中心で、イラスト集や実写コスプレ写真もある。単独のギャラリーで読める作品も、複数冊をまとめたシリーズもある。公開分のみで、成人向け。",
-        "ko": "성인 동인지와 성인 만화의 중국어 번역이 중심이며 일러스트 모음과 코스프레 사진도 있다. 한 권씩 묶인 화보나 여러 권을 모은 시리즈 형태로 올라온다. 성인용 공개 자료만 볼 수 있다."
+        "zh-Hans": "绅士漫画（WNACG）收录中文汉化成人同人志、成人漫画及多册合集，另有插画集与真人角色扮演摄影。",
+        "zh-Hant": "紳士漫畫（WNACG）收錄中文漢化成人同人誌、成人漫畫及多冊合集，另有插畫集與真人角色扮演攝影。",
+        "en": "WNACG indexes Chinese-translated adult dōjinshi and manga collections alongside artbooks and live-action cosplay photography galleries.",
+        "ja": "紳士漫画（WNACG）は中国語に翻訳された成人向け同人誌や漫画合本を中心に、イラスト集やコスプレ写真集も収録している。",
+        "ko": "신사만화(WNACG)는 중국어로 번역된 성인 동인지와 단편·합본 만화를 중심으로 일러스트집과 코스프레 화보집도 수록한다."
       }
     }
   },
-  "version": "0.1.15"
+  "version": "0.1.16"
 }

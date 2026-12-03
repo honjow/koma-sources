@@ -1,5 +1,5 @@
 {
-  "version": "0.1.7",
+  "version": "0.1.8",
   "homepage": "https://comic.tibiu.net",
   "requestLimits": [
     {
@@ -32,31 +32,31 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "韩国全彩 BL 条漫多以中文译本逐话更新，也能读到中国作者的原创耽美连载。书目含成人向作品，正文限原站开放的章节。",
-        "zh-Hant": "韓國全彩 BL 條漫多以中文譯本逐話更新，也有中國作者的原創耽美連載。書目含成人向作品，正文限原站開放的章節。",
-        "en": "Full-color Korean BL webtoons appear chapter by chapter in Chinese translation, alongside original BL serials by Chinese creators. The catalogue includes adult titles, and reading is limited to chapters the site makes public.",
-        "ja": "韓国のカラーBLウェブトゥーンを中国語訳で一話ずつ追えるほか、中国の作家によるオリジナルBLの連載もある。成人向け作品を含み、閲覧できるのは公開話に限られる。",
-        "ko": "한국 컬러 BL 웹툰을 중국어 번역으로 한 회씩 따라갈 수 있고 중국 작가의 창작 BL 연재도 있다. 성인용 작품이 포함되며 원래 공개된 회차만 읽을 수 있다."
+        "zh-Hans": "TIBIU 的中文耽美漫画库以韩国全彩耽美条漫译本为主，兼收中国作者原创耽美连载，包含成人向内容。",
+        "zh-Hant": "TIBIU 的中文耽美漫畫庫以韓國全彩耽美條漫譯本為主，兼收中國作者原創耽美連載，包含成人向內容。",
+        "en": "TIBIU is a Chinese BL webtoon archive combining translated Korean full-color serials with original Chinese BL comics, including adult entries.",
+        "ja": "TIBIU は韓国フルカラーBLウェブトゥーンの中国語翻訳版と中国オリジナルBL連載を収めるライブラリで、成人向け作品を含む。",
+        "ko": "TIBIU는 한국 풀컬러 BL 웹툰의 중국어 번역본과 중국 오리지널 BL 연재작을 함께 수록하며 성인용 작품을 포함한다."
       }
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "韩国全彩 BL 条漫多以中文译本逐话更新，也能读到中国作者的原创耽美连载。书目含成人向作品，正文限原站开放的章节。",
-    "zh-Hant": "韓國全彩 BL 條漫多以中文譯本逐話更新，也有中國作者的原創耽美連載。書目含成人向作品，正文限原站開放的章節。",
-    "en": "Full-color Korean BL webtoons appear chapter by chapter in Chinese translation, alongside original BL serials by Chinese creators. The catalogue includes adult titles, and reading is limited to chapters the site makes public.",
-    "ja": "韓国のカラーBLウェブトゥーンを中国語訳で一話ずつ追えるほか、中国の作家によるオリジナルBLの連載もある。成人向け作品を含み、閲覧できるのは公開話に限られる。",
-    "ko": "한국 컬러 BL 웹툰을 중국어 번역으로 한 회씩 따라갈 수 있고 중국 작가의 창작 BL 연재도 있다. 성인용 작품이 포함되며 원래 공개된 회차만 읽을 수 있다."
+    "zh-Hans": "TIBIU 的中文耽美漫画库以韩国全彩耽美条漫译本为主，兼收中国作者原创耽美连载，包含成人向内容。",
+    "zh-Hant": "TIBIU 的中文耽美漫畫庫以韓國全彩耽美條漫譯本為主，兼收中國作者原創耽美連載，包含成人向內容。",
+    "en": "TIBIU is a Chinese BL webtoon archive combining translated Korean full-color serials with original Chinese BL comics, including adult entries.",
+    "ja": "TIBIU は韓国フルカラーBLウェブトゥーンの中国語翻訳版と中国オリジナルBL連載を収めるライブラリで、成人向け作品を含む。",
+    "ko": "TIBIU는 한국 풀컬러 BL 웹툰의 중국어 번역본과 중국 오리지널 BL 연재작을 함께 수록하며 성인용 작품을 포함한다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hant",
     "texts": {
       "description": {
-        "zh-Hans": "韩国全彩 BL 条漫多以中文译本逐话更新，也能读到中国作者的原创耽美连载。书目含成人向作品，正文限原站开放的章节。",
-        "zh-Hant": "韓國全彩 BL 條漫多以中文譯本逐話更新，也有中國作者的原創耽美連載。書目含成人向作品，正文限原站開放的章節。",
-        "en": "Full-color Korean BL webtoons appear chapter by chapter in Chinese translation, alongside original BL serials by Chinese creators. The catalogue includes adult titles, and reading is limited to chapters the site makes public.",
-        "ja": "韓国のカラーBLウェブトゥーンを中国語訳で一話ずつ追えるほか、中国の作家によるオリジナルBLの連載もある。成人向け作品を含み、閲覧できるのは公開話に限られる。",
-        "ko": "한국 컬러 BL 웹툰을 중국어 번역으로 한 회씩 따라갈 수 있고 중국 작가의 창작 BL 연재도 있다. 성인용 작품이 포함되며 원래 공개된 회차만 읽을 수 있다."
+        "zh-Hans": "TIBIU 的中文耽美漫画库以韩国全彩耽美条漫译本为主，兼收中国作者原创耽美连载，包含成人向内容。",
+        "zh-Hant": "TIBIU 的中文耽美漫畫庫以韓國全彩耽美條漫譯本為主，兼收中國作者原創耽美連載，包含成人向內容。",
+        "en": "TIBIU is a Chinese BL webtoon archive combining translated Korean full-color serials with original Chinese BL comics, including adult entries.",
+        "ja": "TIBIU は韓国フルカラーBLウェブトゥーンの中国語翻訳版と中国オリジナルBL連載を収めるライブラリで、成人向け作品を含む。",
+        "ko": "TIBIU는 한국 풀컬러 BL 웹툰의 중국어 번역본과 중국 오리지널 BL 연재작을 함께 수록하며 성인용 작품을 포함한다."
       }
     }
   }

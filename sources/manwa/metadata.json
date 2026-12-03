@@ -4,11 +4,11 @@
     "defaultLocale": "zh-Hans",
     "texts": {
       "description": {
-        "zh-Hans": "韩漫汉译里的 BL、GL 和女性向恋爱多是分话连载，既有可以慢慢追的长篇，也夹着一些日漫短作。目录与正文以原站公开内容为准。",
-        "zh-Hant": "韓漫中文譯本裡，BL、GL 和女性向戀愛多以單話連載。除了能慢慢追的長篇，也有一些日漫短作，可讀內容以原站公開範圍為準。",
-        "en": "Chinese translations of Korean BL, GL, and romance aimed at women are often serialized. There are long stories to follow and shorter Japanese manga in the mix. Reading follows what the original site makes public.",
-        "ja": "韓国漫画の中国語訳のうち、BL・GL・女性向け恋愛は分話連載が中心。長く追える作品の合間に、日本漫画の短編も読める。対象は配信元の公開作品。",
-        "ko": "한국 만화의 중국어 번역본 가운데 BL, GL, 여성향 로맨스는 회차별 연재가 많다. 오래 따라갈 장편 사이에 일본 만화 단편도 있으며, 원래 사이트에 공개된 내용을 읽을 수 있다."
+        "zh-Hans": "漫蛙（Manwa）的中文书库收录韩国耽美、百合与女性向恋爱条漫译本，并刊载部分日本短篇漫画。",
+        "zh-Hant": "漫蛙（Manwa）的中文書庫收錄韓國耽美、百合與女性向戀愛條漫譯本，並刊載部分日本短篇漫畫。",
+        "en": "Manwa offers a Chinese catalogue of translated Korean BL, GL, and josei romance webtoons alongside selected Japanese short manga.",
+        "ja": "漫蛙（Manwa）は韓国のBL・GL・女性向け恋愛ウェブトゥーンの中国語翻訳版を中心に、日本の短編漫画も掲載している。",
+        "ko": "만와(Manwa)는 한국 BL·GL·여성향 로맨스 웹툰의 중국어 번역본과 일부 일본 단편 만화를 수록한 중국어 서고다."
       }
     }
   },
@@ -17,22 +17,22 @@
     "defaultLocale": "zh-Hans",
     "messages": {
       "source.description": {
-        "zh-Hans": "韩漫汉译里的 BL、GL 和女性向恋爱多是分话连载，既有可以慢慢追的长篇，也夹着一些日漫短作。目录与正文以原站公开内容为准。",
-        "zh-Hant": "韓漫中文譯本裡，BL、GL 和女性向戀愛多以單話連載。除了能慢慢追的長篇，也有一些日漫短作，可讀內容以原站公開範圍為準。",
-        "en": "Chinese translations of Korean BL, GL, and romance aimed at women are often serialized. There are long stories to follow and shorter Japanese manga in the mix. Reading follows what the original site makes public.",
-        "ja": "韓国漫画の中国語訳のうち、BL・GL・女性向け恋愛は分話連載が中心。長く追える作品の合間に、日本漫画の短編も読める。対象は配信元の公開作品。",
-        "ko": "한국 만화의 중국어 번역본 가운데 BL, GL, 여성향 로맨스는 회차별 연재가 많다. 오래 따라갈 장편 사이에 일본 만화 단편도 있으며, 원래 사이트에 공개된 내용을 읽을 수 있다."
+        "zh-Hans": "漫蛙（Manwa）的中文书库收录韩国耽美、百合与女性向恋爱条漫译本，并刊载部分日本短篇漫画。",
+        "zh-Hant": "漫蛙（Manwa）的中文書庫收錄韓國耽美、百合與女性向戀愛條漫譯本，並刊載部分日本短篇漫畫。",
+        "en": "Manwa offers a Chinese catalogue of translated Korean BL, GL, and josei romance webtoons alongside selected Japanese short manga.",
+        "ja": "漫蛙（Manwa）は韓国のBL・GL・女性向け恋愛ウェブトゥーンの中国語翻訳版を中心に、日本の短編漫画も掲載している。",
+        "ko": "만와(Manwa)는 한국 BL·GL·여성향 로맨스 웹툰의 중국어 번역본과 일부 일본 단편 만화를 수록한 중국어 서고다."
       }
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "韩漫汉译里的 BL、GL 和女性向恋爱多是分话连载，既有可以慢慢追的长篇，也夹着一些日漫短作。目录与正文以原站公开内容为准。",
-    "zh-Hant": "韓漫中文譯本裡，BL、GL 和女性向戀愛多以單話連載。除了能慢慢追的長篇，也有一些日漫短作，可讀內容以原站公開範圍為準。",
-    "en": "Chinese translations of Korean BL, GL, and romance aimed at women are often serialized. There are long stories to follow and shorter Japanese manga in the mix. Reading follows what the original site makes public.",
-    "ja": "韓国漫画の中国語訳のうち、BL・GL・女性向け恋愛は分話連載が中心。長く追える作品の合間に、日本漫画の短編も読める。対象は配信元の公開作品。",
-    "ko": "한국 만화의 중국어 번역본 가운데 BL, GL, 여성향 로맨스는 회차별 연재가 많다. 오래 따라갈 장편 사이에 일본 만화 단편도 있으며, 원래 사이트에 공개된 내용을 읽을 수 있다."
+    "zh-Hans": "漫蛙（Manwa）的中文书库收录韩国耽美、百合与女性向恋爱条漫译本，并刊载部分日本短篇漫画。",
+    "zh-Hant": "漫蛙（Manwa）的中文書庫收錄韓國耽美、百合與女性向戀愛條漫譯本，並刊載部分日本短篇漫畫。",
+    "en": "Manwa offers a Chinese catalogue of translated Korean BL, GL, and josei romance webtoons alongside selected Japanese short manga.",
+    "ja": "漫蛙（Manwa）は韓国のBL・GL・女性向け恋愛ウェブトゥーンの中国語翻訳版を中心に、日本の短編漫画も掲載している。",
+    "ko": "만와(Manwa)는 한국 BL·GL·여성향 로맨스 웹툰의 중국어 번역본과 일부 일본 단편 만화를 수록한 중국어 서고다."
   },
-  "version": "0.1.3",
+  "version": "0.1.4",
   "homepage": "https://manwa.me",
   "chapterOrder": "newest_first",
   "requiredImageDecodes": [
