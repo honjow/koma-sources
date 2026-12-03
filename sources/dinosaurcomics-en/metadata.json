@@ -1,0 +1,62 @@
+{
+  "id": "com.qwantz.dinosaurcomics.en.koma",
+  "sourceId": "com.qwantz.dinosaurcomics.en.koma",
+  "name": "Dinosaur Comics",
+  "version": "0.1.0",
+  "language": "en",
+  "homepage": "https://www.qwantz.com/",
+  "nsfw": false,
+  "contentRating": "safe",
+  "minAppVersion": "1.5.5",
+  "icon": "icon.png",
+  "description": "Dinosaur Comics is an English-language comic strip that Canadian cartoonist Ryan North began publishing in 2003. It reuses the same panels of dinosaurs, with changing dialogue about language, popular culture, and other subjects.",
+  "useSearchForFilters": false,
+  "localization": {
+    "version": 1,
+    "defaultLocale": "en",
+    "messages": {
+      "source.description": {
+        "zh-Hans": "《Dinosaur Comics》是加拿大漫画家 Ryan North 自 2003 年起发表的英语条漫。作品反复使用同一组恐龙分镜，通过改变对白讨论语言、流行文化及其他话题。",
+        "zh-Hant": "《Dinosaur Comics》是加拿大漫畫家 Ryan North 自 2003 年起發表的英語條漫。作品反覆使用同一組恐龍分鏡，藉由變換對白談論語言、流行文化及其他主題。",
+        "en": "Dinosaur Comics is an English-language comic strip that Canadian cartoonist Ryan North began publishing in 2003. It reuses the same panels of dinosaurs, with changing dialogue about language, popular culture, and other subjects.",
+        "ja": "『Dinosaur Comics』は、カナダの漫画家ライアン・ノースが2003年に発表を始めた英語のコミック・ストリップ。恐竜が登場する同じコマを繰り返し使い、せりふを変えながら言葉や大衆文化などを題材にしている。",
+        "ko": "《Dinosaur Comics》는 캐나다 만화가 라이언 노스가 2003년부터 발표한 영어 연재 만화다. 공룡들이 등장하는 같은 그림 칸을 반복해서 사용하고, 대사를 바꾸어 언어와 대중문화 등 여러 주제를 다룬다."
+      },
+      "listing.popular": {
+        "zh-Hans": "热门",
+        "zh-Hant": "熱門",
+        "en": "Popular",
+        "es": "Popular",
+        "fr": "Populaire",
+        "ja": "人気",
+        "ko": "인기"
+      },
+      "listing.latest": {
+        "zh-Hans": "最近更新",
+        "zh-Hant": "最近更新",
+        "en": "Latest updates",
+        "es": "Últimas actualizaciones",
+        "fr": "Dernières mises à jour",
+        "ja": "最新更新",
+        "ko": "최근 업데이트"
+      }
+    }
+  },
+  "assetProvenance": {
+    "icon": {
+      "sourceUrl": "https://www.qwantz.com/apple-touch-icon.png",
+      "originalFile": "assets/apple-touch-icon.png",
+      "originalDimensions": [
+        57,
+        57
+      ],
+      "originalSha256": "1f9a1dbe16f1bb000ca83148761bcd16d4721e7bde963c8db10cbda060df41c9",
+      "processing": "官网 57×57 Apple Touch Icon 原件逐字节保留，自带白底，包含同一只绿色霸王龙及彩球。",
+      "outputDimensions": [
+        57,
+        57
+      ],
+      "outputSha256": "1f9a1dbe16f1bb000ca83148761bcd16d4721e7bde963c8db10cbda060df41c9"
+    }
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "id": "com.bouletcorp.fr.koma",
+  "sourceId": "com.bouletcorp.fr.koma",
+  "name": "Bouletcorp",
+  "version": "0.1.0",
+  "language": "fr",
+  "homepage": "https://www.bouletcorp.com/",
+  "nsfw": false,
+  "contentRating": "suggestive",
+  "minAppVersion": "1.5.5",
+  "icon": "icon.png",
+  "description": "Bouletcorp is a French-language comics blog launched in 2004 by the French cartoonist Boulet. It publishes the comics series Notes and the short strips Rogatons.",
+  "useSearchForFilters": false,
+  "localization": {
+    "version": 1,
+    "defaultLocale": "en",
+    "messages": {
+      "source.description": {
+        "zh-Hans": "Bouletcorp 是法国漫画家 Boulet 于 2004 年创办的法语漫画博客。站内收录图文漫画《Notes》和短篇条漫《Rogatons》。",
+        "zh-Hant": "Bouletcorp 是法國漫畫家 Boulet 於 2004 年創辦的法語漫畫部落格。站內收錄圖文漫畫《Notes》與短篇條漫《Rogatons》。",
+        "en": "Bouletcorp is a French-language comics blog launched in 2004 by the French cartoonist Boulet. It publishes the comics series Notes and the short strips Rogatons.",
+        "ja": "Bouletcorpは、フランスの漫画家Bouletが2004年に開設したフランス語の漫画ブログ。漫画シリーズ『Notes』と短編ストリップ『Rogatons』を掲載している。",
+        "ko": "Bouletcorp는 프랑스 만화가 Boulet가 2004년에 개설한 프랑스어 만화 블로그다. 만화 연작 《Notes》와 짧은 스트립 만화 《Rogatons》를 연재한다."
+      },
+      "listing.popular": {
+        "zh-Hans": "热门",
+        "zh-Hant": "熱門",
+        "en": "Popular",
+        "es": "Popular",
+        "fr": "Populaire",
+        "ja": "人気",
+        "ko": "인기"
+      },
+      "listing.latest": {
+        "zh-Hans": "最近更新",
+        "zh-Hant": "最近更新",
+        "en": "Latest updates",
+        "es": "Últimas actualizaciones",
+        "fr": "Dernières mises à jour",
+        "ja": "最新更新",
+        "ko": "최근 업데이트"
+      }
+    }
+  },
+  "assetProvenance": {
+    "icon": {
+      "sourceUrl": "https://www.bouletcorp.com/favicon.ico",
+      "originalFile": "assets/bouletcorp.ico",
+      "originalDimensions": [
+        48,
+        48
+      ],
+      "originalSha256": "b953bc5e868a9ffca110865fb09f440d0df8d34127857acb86b917c0de69f3bc",
+      "processing": "取官方 ICO 最大 48×48 帧，无损转存 PNG，保留色彩和透明度。",
+      "outputDimensions": [
+        48,
+        48
+      ],
+      "outputSha256": "deb4266430e16c47c9f8a1a1031ebecafc84837f9da01d9a863ae17fcbe3c953"
+    }
+  },
+  "chapterOrder": "newest_first"
+}

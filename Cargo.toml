@@ -410,5 +410,8 @@ members = [
   "sources/orderofthestick-en",
   "sources/elgoonishshive-en",
   "sources/theglassscientists-en",
+  "sources/gcomics-es",
+  "sources/bouletcorp-fr",
+  "sources/dinosaurcomics-en",
   "image-processors/coronaex-tiles",
 ]
