@@ -1,0 +1,2 @@
+const METADATA: &[u8] = include_bytes!("../metadata.json");
+const DESCRIPTION: &str = "A trip to the supermarket gives siblings Sofia and Otto plenty to say about what people buy, just as a book or a lost internet connection gives their family and cat room for another joke. Pedro Leite began the series in July 2017, and some strips made it into textbooks in Brazil’s Rio Grande do Sul, with 250 posts in the archive spanning strips, illustrations and convention notes.";

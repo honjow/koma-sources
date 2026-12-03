@@ -1,0 +1,54 @@
+{
+  "id": "com.breakingcatnews.en.koma",
+  "sourceId": "com.breakingcatnews.en.koma",
+  "name": "Breaking Cat News",
+  "version": "0.1.0",
+  "language": "en",
+  "homepage": "https://www.breakingcatnews.com/",
+  "nsfw": false,
+  "contentRating": "safe",
+  "minAppVersion": "1.5.5",
+  "icon": "icon.png",
+  "description": "Live from the living room, three real cats named Elvis, Puck and Lupin give their own takes on an empty bowl, a bug in the house or everything getting swept off the nightstand. Georgia Dunn pencils, inks and watercolors the broadcasts, and the ten news desks in the site archive hold 249 early reports and specials from 2014 to 2017.",
+  "capabilities": {
+    "filters": false
+  },
+  "useSearchForFilters": false,
+  "localization": {
+    "version": 1,
+    "defaultLocale": "en",
+    "messages": {
+      "source.description": {
+        "zh-Hans": "猫把床头柜上的东西扫落，客厅电视台马上插播，食碗见底或虫子闯进屋也能上头条，由 Elvis、Puck 和 Lupin 三只真猫各自出镜报道。Georgia Dunn 用铅笔起稿、针管笔勾线、水彩上色，站内十个新闻栏目留有 2014 至 2017 年的 249 篇早期报道和特辑。",
+        "zh-Hant": "三位貓主播 Elvis、Puck 和 Lupin 都有真貓原型，餐碗見底、床頭櫃上的東西被掃落，或客廳裡冒出一隻蟲，都有牠們各自的現場連線。Georgia Dunn 以鉛筆打稿、針管筆描線，再用水彩上色，站內十個新聞節目收錄 2014 至 2017 年共 249 則早期報導與特輯。",
+        "en": "Live from the living room, three real cats named Elvis, Puck and Lupin give their own takes on an empty bowl, a bug in the house or everything getting swept off the nightstand. Georgia Dunn pencils, inks and watercolors the broadcasts, and the ten news desks in the site archive hold 249 early reports and specials from 2014 to 2017.",
+        "ja": "水彩のニュース画面で、実在の猫エルヴィス、パック、ルーピンが生中継するのは、空になったごはん皿や、居間に入った虫、ベッド脇の台から落とされた小物の一件だ。ジョージア・ダンが鉛筆で下描きし、ペンで線を引いて水彩で仕上げた2014年から2017年までの初期報道と特別編が、サイトの10番組に計249本残っている。",
+        "ko": "밥그릇이 비는 순간 속보가 뜨고, 거실에 벌레가 들어오거나 침대 옆 탁자에서 물건이 쓸려 내려가면 실존 고양이 엘비스, 퍽, 루핀이 저마다의 시선으로 생중계한다. 조지아 던이 연필로 밑그림을 그리고 펜으로 선을 따 수채로 채색한 2014~2017년 초기 보도와 특집 249편이 사이트의 뉴스 코너 10곳에 실려 있다."
+      },
+      "listing.popular": {
+        "zh-Hans": "作品",
+        "zh-Hant": "作品",
+        "en": "Comic",
+        "ja": "作品",
+        "ko": "작품"
+      }
+    }
+  },
+  "assetProvenance": {
+    "icon": {
+      "sourceUrl": "https://www.breakingcatnews.com/wp-content/uploads/2014/03/cn-logo-23.png",
+      "originalFile": "assets/cn-logo-23.png",
+      "originalDimensions": [
+        32,
+        32
+      ],
+      "originalSha256": "973bd6dd9f317eca24d458bd6e9533c244ce021af0a8f6e7a7d4e896b95820d5",
+      "processing": "官网 PNG 原件逐字节保留。",
+      "outputDimensions": [
+        32,
+        32
+      ],
+      "outputSha256": "973bd6dd9f317eca24d458bd6e9533c244ce021af0a8f6e7a7d4e896b95820d5"
+    }
+  }
+}

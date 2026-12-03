@@ -1,0 +1,54 @@
+{
+  "id": "com.sofiaeotto.pt-br.koma",
+  "sourceId": "com.sofiaeotto.pt-br.koma",
+  "name": "Sofia e Otto",
+  "version": "0.1.0",
+  "language": "pt-BR",
+  "homepage": "https://sofiaeotto2.blogspot.com/",
+  "nsfw": false,
+  "contentRating": "safe",
+  "minAppVersion": "1.5.5",
+  "icon": "icon.png",
+  "description": "A trip to the supermarket gives siblings Sofia and Otto plenty to say about what people buy, just as a book or a lost internet connection gives their family and cat room for another joke. Pedro Leite began the series in July 2017, and some strips made it into textbooks in Brazil’s Rio Grande do Sul, with 250 posts in the archive spanning strips, illustrations and convention notes.",
+  "capabilities": {
+    "filters": false
+  },
+  "useSearchForFilters": false,
+  "localization": {
+    "version": 1,
+    "defaultLocale": "en",
+    "messages": {
+      "source.description": {
+        "zh-Hans": "超市广告能逗起一场家庭辩论，连家里的猫都有戏。Pedro Leite 从 2017 年 7 月起用姐弟 Sofia、Otto 一家的日常调侃消费、阅读与上网，部分条漫入选巴西南里奥格兰德州中小学教材，作者归档收录 250 篇条漫、插画和漫展记录。",
+        "zh-Hant": "一本書、一次斷網，或超市貨架上的廣告，都能讓姊姊 Sofia 和弟弟 Otto 在家裡聊上幾句，連家中的貓也有戲。Pedro Leite 自 2017 年 7 月起透過一家人的日常打趣消費、閱讀與網路生活，部分條漫入選巴西南里奧格蘭德州中小學教材，作者彙整了 250 篇條漫、插畫與漫展紀錄。",
+        "en": "A trip to the supermarket gives siblings Sofia and Otto plenty to say about what people buy, just as a book or a lost internet connection gives their family and cat room for another joke. Pedro Leite began the series in July 2017, and some strips made it into textbooks in Brazil’s Rio Grande do Sul, with 250 posts in the archive spanning strips, illustrations and convention notes.",
+        "ja": "読書の話もネットがつながらない日も、姉のソフィアと弟のオットー、家族と猫がそろえば、買い物や広告まで笑いの種になる。ペドロ・レイテが2017年7月に始めた連載は一部がブラジルのリオグランデ・ド・スル州の学校教科書に採用され、作者のアーカイブには短編漫画やイラスト、コミックイベントの記録が計250件並ぶ。",
+        "ko": "브라질 히우그란지두술주의 학교 교과서에도 실린 만화에는 누나 소피아와 동생 오토, 그리고 가족과 고양이가 등장해 장보기와 독서, 인터넷 생활을 가볍게 비튼다. 페드루 레이치가 2017년 7월부터 그려 왔으며, 연재 만화와 삽화, 만화 행사 기록을 합쳐 250편이 모여 있다."
+      },
+      "listing.popular": {
+        "zh-Hans": "作品",
+        "zh-Hant": "作品",
+        "en": "Comic",
+        "ja": "作品",
+        "ko": "작품"
+      }
+    }
+  },
+  "assetProvenance": {
+    "icon": {
+      "sourceUrl": "https://static.wixstatic.com/media/e38578_1e2fec3d1a4547ae8f71b770ff058812%7Emv2.png",
+      "originalFile": "assets/sofiaeotto-original.png",
+      "originalDimensions": [
+        327,
+        327
+      ],
+      "originalSha256": "4befb3bd85b4eafea455a0133eb5515eb4b6e48ccc34720ee64300c0140b8a4c",
+      "processing": "官网 PNG 原件逐字节保留。",
+      "outputDimensions": [
+        327,
+        327
+      ],
+      "outputSha256": "4befb3bd85b4eafea455a0133eb5515eb4b6e48ccc34720ee64300c0140b8a4c"
+    }
+  }
+}

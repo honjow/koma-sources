@@ -1,0 +1,2 @@
+const METADATA: &[u8] = include_bytes!("../metadata.json");
+const DESCRIPTION: &str = "Live from the living room, three real cats named Elvis, Puck and Lupin give their own takes on an empty bowl, a bug in the house or everything getting swept off the nightstand. Georgia Dunn pencils, inks and watercolors the broadcasts, and the ten news desks in the site archive hold 249 early reports and specials from 2014 to 2017.";

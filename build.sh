@@ -437,6 +437,9 @@ bichinhosdejardim-pt-br|bichinhosdejardim-pt-br|false|1.5.5
 tamberlane-en|tamberlane-en|false|1.5.5
 wondermark-en|wondermark-en|false|1.5.5
 skindeep-en|skindeep-en|false|1.5.5
+sofiaeotto-pt-br|sofiaeotto-pt-br|false|1.5.5
+hatopop-ja|hatopop-ja|false|1.5.5
+breakingcatnews-en|breakingcatnews-en|false|1.5.5
 '
 
 SOURCE_APP_VERSION_RE='^(0|[1-9][0-9]{0,8})\.(0|[1-9][0-9]{0,8})\.(0|[1-9][0-9]{0,8})$'

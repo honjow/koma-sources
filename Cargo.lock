@@ -1589,6 +1589,16 @@ dependencies = [
 ]
 
 [[package]]
+name = "koma_breakingcatnews_en_source"
+version = "0.1.0"
+dependencies = [
+ "dlmalloc",
+ "koma_source_sdk",
+ "serde_json",
+ "url",
+]
+
+[[package]]
 name = "koma_budingmanhua_source"
 version = "0.1.5"
 dependencies = [
@@ -2806,6 +2816,16 @@ dependencies = [
 [[package]]
 name = "koma_harpygee_en_source"
 version = "0.1.2"
+dependencies = [
+ "dlmalloc",
+ "koma_source_sdk",
+ "serde_json",
+ "url",
+]
+
+[[package]]
+name = "koma_hatopop_ja_source"
+version = "0.1.0"
 dependencies = [
  "dlmalloc",
  "koma_source_sdk",
@@ -4443,6 +4463,16 @@ dependencies = [
 [[package]]
 name = "koma_socalcosplayphotog_en_source"
 version = "0.1.2"
+dependencies = [
+ "dlmalloc",
+ "koma_source_sdk",
+ "serde_json",
+ "url",
+]
+
+[[package]]
+name = "koma_sofiaeotto_pt_br_source"
+version = "0.1.0"
 dependencies = [
  "dlmalloc",
  "koma_source_sdk",

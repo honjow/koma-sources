@@ -422,5 +422,8 @@ members = [
   "sources/tamberlane-en",
   "sources/wondermark-en",
   "sources/skindeep-en",
+  "sources/sofiaeotto-pt-br",
+  "sources/hatopop-ja",
+  "sources/breakingcatnews-en",
   "image-processors/coronaex-tiles",
 ]
