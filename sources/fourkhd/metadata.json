@@ -16,6 +16,17 @@
     "ja": "4KHD は韓国の雑誌グラビアとモデル写真を中心に、中国語圏のポートレートやコスプレ写真も収録するアジアの写真アーカイブ。",
     "ko": "4KHD는 한국 잡지와 모델 화보를 중심으로 중화권 인물 사진과 코스프레 사진도 수록하는 아시아 사진 아카이브다."
   },
+  "websitePolicy": {
+    "imageQueryFallbacks": [
+      {
+        "origin": "https://i0.wp.com",
+        "pathPrefix": "/pic.4khd.com/",
+        "status": 429,
+        "parameter": "w",
+        "value": "1300"
+      }
+    ]
+  },
   "requestLimits": [
     {
       "group": "fourkhd-site",
