@@ -234,10 +234,9 @@ fn image_body(image: &Url, referer: &str, context: &Context<'_>) -> Result<BodyR
         let wire = serde_json::to_vec(&envelope).map_err(|_| "internal_error")?;
         Client::<CallError>::new(&[&RequireSuccess])
             .send(Request::from_json(&wire), http_out())
-            .map_err(|error| match error {
-                CallError::Rejected("forbidden") if !cdn => "challenge_required",
-                _ => image_http_error(error),
-            })?
+            // The SDK distinguishes a confirmed challenge from an ordinary 403.
+            // Promoting plain denials would open a verification window with nothing to solve.
+            .map_err(image_http_error)?
     };
     let body = response.body_ref()?;
     let result = (|| {
