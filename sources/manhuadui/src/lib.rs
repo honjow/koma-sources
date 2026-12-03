@@ -59,7 +59,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "漫画堆提供日本漫画与韩国条漫的中文译本，并收录轻小说改编漫画及同人短篇。",
+    description: "中文综合漫画站点（ykmh.net，整体标为成人向），收录日本漫画与韩国条漫译本、轻小说改编漫画及同人短篇。",
     content_rating: "nsfw",
 };
 

@@ -4,32 +4,28 @@
     "defaultLocale": "zh-Hans",
     "texts": {
       "description": {
-        "zh-Hans": "漫画堆提供日本漫画与韩国条漫的中文译本，并收录轻小说改编漫画及同人短篇。",
-        "zh-Hant": "漫畫堆提供日本漫畫與韓國條漫的中文譯本，並收錄輕小說改編漫畫及同人短篇。",
-        "en": "ManhuaDui collects Chinese translations of Japanese manga and Korean webtoons alongside light-novel manga adaptations and dōjin one-shots.",
-        "ja": "漫画堆（ManhuaDui）は日本漫画と韓国ウェブトゥーンの中国語訳に加え、ライトノベルのコミカライズや同人短編を収録している。",
-        "ko": "만화퇴(ManhuaDui)는 일본 만화와 한국 웹툰의 중국어 번역본과 함께 라이트 노벨 각색 만화 및 동인 단편을 수록한다."
+        "zh-Hans": "中文综合漫画站点（ykmh.net，整体标为成人向），收录日本漫画与韩国条漫译本、轻小说改编漫画及同人短篇。",
+        "zh-Hant": "中文綜合漫畫站點（ykmh.net，整體標為成人向），收錄日本漫畫與韓國條漫譯本、輕小說改編漫畫及同人短篇。",
+        "en": "Chinese manga site (ykmh.net, rated adult) indexing Chinese translations of Japanese manga and Korean webtoons alongside light-novel adaptations and dōjin shorts.",
+        "ja": "日本漫画と韓国ウェブトゥーンの中国語翻訳版に加え、ライトノベルのコミカライズや同人短編を収録する総合サイト（ykmh.net、成人向け区分）。",
+        "ko": "일본 만화와 한국 웹툰의 중국어 번역본과 함께 라이트 노벨 각색 만화 및 동인 단편을 수록하는 종합 사이트(ykmh.net, 성인 등급)다."
       }
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "漫画堆提供日本漫画与韩国条漫的中文译本，并收录轻小说改编漫画及同人短篇。",
-    "zh-Hant": "漫畫堆提供日本漫畫與韓國條漫的中文譯本，並收錄輕小說改編漫畫及同人短篇。",
-    "en": "ManhuaDui collects Chinese translations of Japanese manga and Korean webtoons alongside light-novel manga adaptations and dōjin one-shots.",
-    "ja": "漫画堆（ManhuaDui）は日本漫画と韓国ウェブトゥーンの中国語訳に加え、ライトノベルのコミカライズや同人短編を収録している。",
-    "ko": "만화퇴(ManhuaDui)는 일본 만화와 한국 웹툰의 중국어 번역본과 함께 라이트 노벨 각색 만화 및 동인 단편을 수록한다."
+    "zh-Hans": "中文综合漫画站点（ykmh.net，整体标为成人向），收录日本漫画与韩国条漫译本、轻小说改编漫画及同人短篇。",
+    "zh-Hant": "中文綜合漫畫站點（ykmh.net，整體標為成人向），收錄日本漫畫與韓國條漫譯本、輕小說改編漫畫及同人短篇。",
+    "en": "Chinese manga site (ykmh.net, rated adult) indexing Chinese translations of Japanese manga and Korean webtoons alongside light-novel adaptations and dōjin shorts.",
+    "ja": "日本漫画と韓国ウェブトゥーンの中国語翻訳版に加え、ライトノベルのコミカライズや同人短編を収録する総合サイト（ykmh.net、成人向け区分）。",
+    "ko": "일본 만화와 한국 웹툰의 중국어 번역본과 함께 라이트 노벨 각색 만화 및 동인 단편을 수록하는 종합 사이트(ykmh.net, 성인 등급)다."
   },
-  "version": "0.1.12",
+  "version": "0.1.13",
   "localizedNames": {
     "zh-Hans": "优酷漫画",
     "zh-Hant": "優酷漫畫",
     "en": "YKMH"
   },
   "homepage": "https://www.ykmh.net",
-  "distribution": {
-    "available": false,
-    "reason": "依赖尚未正式发布的 Koma 1.6.1；公开安装入口暂保留正式 0.1.7。"
-  },
   "websitePolicy": {
     "webFetchBridge": true,
     "renderedDocumentFallback": {
@@ -53,11 +49,11 @@
     "defaultLocale": "zh-Hans",
     "messages": {
       "source.description": {
-        "zh-Hans": "漫画堆提供日本漫画与韩国条漫的中文译本，并收录轻小说改编漫画及同人短篇。",
-        "zh-Hant": "漫畫堆提供日本漫畫與韓國條漫的中文譯本，並收錄輕小說改編漫畫及同人短篇。",
-        "en": "ManhuaDui collects Chinese translations of Japanese manga and Korean webtoons alongside light-novel manga adaptations and dōjin one-shots.",
-        "ja": "漫画堆（ManhuaDui）は日本漫画と韓国ウェブトゥーンの中国語訳に加え、ライトノベルのコミカライズや同人短編を収録している。",
-        "ko": "만화퇴(ManhuaDui)는 일본 만화와 한국 웹툰의 중국어 번역본과 함께 라이트 노벨 각색 만화 및 동인 단편을 수록한다."
+        "zh-Hans": "中文综合漫画站点（ykmh.net，整体标为成人向），收录日本漫画与韩国条漫译本、轻小说改编漫画及同人短篇。",
+        "zh-Hant": "中文綜合漫畫站點（ykmh.net，整體標為成人向），收錄日本漫畫與韓國條漫譯本、輕小說改編漫畫及同人短篇。",
+        "en": "Chinese manga site (ykmh.net, rated adult) indexing Chinese translations of Japanese manga and Korean webtoons alongside light-novel adaptations and dōjin shorts.",
+        "ja": "日本漫画と韓国ウェブトゥーンの中国語翻訳版に加え、ライトノベルのコミカライズや同人短編を収録する総合サイト（ykmh.net、成人向け区分）。",
+        "ko": "일본 만화와 한국 웹툰의 중국어 번역본과 함께 라이트 노벨 각색 만화 및 동인 단편을 수록하는 종합 사이트(ykmh.net, 성인 등급)다."
       }
     }
   }
