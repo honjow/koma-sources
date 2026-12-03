@@ -1,0 +1,69 @@
+{
+  "id": "com.elsistemad13.es.koma",
+  "sourceId": "com.elsistemad13.es.koma",
+  "name": "El Sistema D13",
+  "version": "0.1.0",
+  "language": "es",
+  "homepage": "https://www.elsistemad13.com/",
+  "nsfw": false,
+  "contentRating": "safe",
+  "minAppVersion": "1.5.5",
+  "icon": "icon.png",
+  "description": "Joan Tretze has drawn himself into this Spanish comic strip since 2009. Tabletop role-playing, life online and relationships fuel the jokes, and the characters sometimes realize they are in a comic.",
+  "capabilities": {
+    "filters": true
+  },
+  "useSearchForFilters": false,
+  "localization": {
+    "version": 1,
+    "defaultLocale": "en",
+    "messages": {
+      "source.description": {
+        "zh-Hans": "Joan Tretze 自 2009 年起把自己也画进这部西班牙语短篇连载。桌面跑团、网上生活和人情往来都能变成笑料，角色偶尔还会想起自己活在漫画里。",
+        "zh-Hant": "Joan Tretze 自 2009 年起把自己也畫進這部西班牙語短篇連載。桌上角色扮演、網路生活和人情往來都能變成笑料，角色偶爾還會想起自己活在漫畫裡。",
+        "en": "Joan Tretze has drawn himself into this Spanish comic strip since 2009. Tabletop role-playing, life online and relationships fuel the jokes, and the characters sometimes realize they are in a comic.",
+        "ja": "ジョアン・トレッツェが2009年から自分自身も登場人物として描いてきたスペイン語の短編連載。TRPGやネット、人付き合いを笑いに変え、登場人物が自分たちは漫画の中にいると気づくことも。",
+        "ko": "조안 트레체가 2009년부터 자기 자신도 등장시켜 온 스페인어 연재만화다. 테이블 롤플레잉과 인터넷 생활, 인간관계에서 웃음을 끌어내며, 등장인물들이 자신이 만화 속에 있다는 사실을 깨닫기도 한다."
+      },
+      "listing.comics": {
+        "zh-Hans": "连载",
+        "zh-Hant": "連載",
+        "en": "Series",
+        "ja": "連載",
+        "ko": "연재"
+      },
+      "filter.year": {
+        "zh-Hans": "年份",
+        "zh-Hant": "年份",
+        "en": "Year",
+        "ja": "年",
+        "ko": "연도"
+      },
+      "filter.all": {
+        "zh-Hans": "全部年份",
+        "zh-Hant": "全部年份",
+        "en": "All years",
+        "ja": "すべての年",
+        "ko": "전체 연도"
+      }
+    }
+  },
+  "assetProvenance": {
+    "icon": {
+      "sourceUrl": "https://www.elsistemad13.com/wp-content/uploads/2012/04/BioRedux.png",
+      "originalFile": "assets/BioRedux.png",
+      "originalDimensions": [
+        400,
+        397
+      ],
+      "originalSha256": "0f95d3f0691cd42d2cf83e4a46303f11e7b8ed42f6d43a46a2001c5a3a9d9b15",
+      "processing": "不缩放，居中透明留边至 424 × 424",
+      "outputDimensions": [
+        424,
+        424
+      ],
+      "outputSha256": "87a3008b759e501b3363c1def23736788f496fe320a5f604a0a81a89535d1321"
+    }
+  },
+  "chapterOrder": "newest_first"
+}

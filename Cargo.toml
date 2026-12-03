@@ -431,5 +431,8 @@ members = [
   "sources/zerocalcare-it",
   "sources/linuxhispano-tira-es",
   "sources/beetlebum-de",
+  "sources/citytoon-fr",
+  "sources/islieb-de",
+  "sources/elsistemad13-es",
   "image-processors/coronaex-tiles",
 ]

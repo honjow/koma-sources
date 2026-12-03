@@ -1683,6 +1683,17 @@ dependencies = [
 ]
 
 [[package]]
+name = "koma_citytoon_fr_source"
+version = "0.1.0"
+dependencies = [
+ "dlmalloc",
+ "koma_source_sdk",
+ "scraper",
+ "serde_json",
+ "url",
+]
+
+[[package]]
 name = "koma_cmanhua_source"
 version = "0.1.15"
 dependencies = [
@@ -2350,6 +2361,17 @@ version = "0.1.2"
 dependencies = [
  "dlmalloc",
  "koma_source_sdk",
+ "serde_json",
+ "url",
+]
+
+[[package]]
+name = "koma_elsistemad13_es_source"
+version = "0.1.0"
+dependencies = [
+ "dlmalloc",
+ "koma_source_sdk",
+ "scraper",
  "serde_json",
  "url",
 ]
@@ -3079,6 +3101,17 @@ name = "koma_iqiyi_source"
 version = "0.1.10"
 dependencies = [
  "koma_source_sdk",
+]
+
+[[package]]
+name = "koma_islieb_de_source"
+version = "0.1.0"
+dependencies = [
+ "dlmalloc",
+ "koma_source_sdk",
+ "scraper",
+ "serde_json",
+ "url",
 ]
 
 [[package]]

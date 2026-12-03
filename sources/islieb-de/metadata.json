@@ -1,0 +1,68 @@
+{
+  "id": "de.islieb.koma",
+  "sourceId": "de.islieb.koma",
+  "name": "islieb",
+  "version": "0.1.0",
+  "language": "de",
+  "homepage": "https://islieb.de/",
+  "nsfw": false,
+  "contentRating": "safe",
+  "minAppVersion": "1.5.5",
+  "icon": "icon.png",
+  "description": "Eylou draws big-headed stick figures in fineliner for short German comics about love and everyday absurdities. Alpacas, cats and cookies make regular appearances.",
+  "capabilities": {
+    "filters": true
+  },
+  "useSearchForFilters": false,
+  "localization": {
+    "version": 1,
+    "defaultLocale": "en",
+    "messages": {
+      "source.description": {
+        "zh-Hans": "Eylou 用针管笔画下大脑袋的火柴人，讲恋爱、社交和生活里那些有点荒唐的小事。羊驼、猫和饼干也常来客串。",
+        "zh-Hant": "Eylou 用代針筆畫出大頭火柴人，談戀愛、人際關係，還有日常生活裡那些有點荒唐的小事。羊駝、貓和餅乾也常來串場。",
+        "en": "Eylou draws big-headed stick figures in fineliner for short German comics about love and everyday absurdities. Alpacas, cats and cookies make regular appearances.",
+        "ja": "エイルーが細いペンで描く、大きな頭の棒人間たちのドイツ語短編。恋や日常の妙な出来事を描き、アルパカや猫、クッキーもたびたび登場する。",
+        "ko": "에일루가 가는 펜으로 그린 머리 큰 막대인간들이 사랑과 일상의 엉뚱한 순간을 이야기한다. 독일어 단편마다 알파카와 고양이, 쿠키가 종종 얼굴을 내민다."
+      },
+      "listing.latest": {
+        "zh-Hans": "最新漫画",
+        "zh-Hant": "最新漫畫",
+        "en": "Latest comics",
+        "ja": "新着漫画",
+        "ko": "최신 만화"
+      },
+      "filter.category": {
+        "zh-Hans": "栏目",
+        "zh-Hant": "欄目",
+        "en": "Category",
+        "ja": "カテゴリ",
+        "ko": "분류"
+      },
+      "filter.latest": {
+        "zh-Hans": "首页最新",
+        "zh-Hant": "首頁最新",
+        "en": "Latest",
+        "ja": "最新",
+        "ko": "최신"
+      }
+    }
+  },
+  "assetProvenance": {
+    "icon": {
+      "sourceUrl": "https://islieb.de/blog/wp-content/uploads/2022/10/islieb-comics.jpg",
+      "originalFile": "assets/islieb-comics.jpg",
+      "originalDimensions": [
+        300,
+        300
+      ],
+      "originalSha256": "bcf747096e878a14088abef5d75a8117e51692da409e543241ea662f35ed340e",
+      "processing": "原尺寸转 RGBA PNG",
+      "outputDimensions": [
+        300,
+        300
+      ],
+      "outputSha256": "03c0ff7049da9e19373e8bd4588ad354f7dcfca68ebc1b27062949f684e1a185"
+    }
+  }
+}
