@@ -10,3 +10,8 @@ Remove the official dark matte by reversing its native antialias blend, preserve
 - Before: `126x126`
 - After: `icon.png` (`512x512`)
 - Method: Reconstructed crisp 512x512 geometric double-chevron V matching official 126x126 emblem.
+
+## 0.1.6 原始像素恢复（2026-12-03）
+
+- 直接逐字节恢复留存官网原图 assets/icon-original.png（148×148 RGBA）为 icon.png，保留原有深黑底板与双折 V 标识。
+- 成品：`icon.png`（148×148 RGBA，SHA-256 `a0769c43a06897e93349a23f8dad9515148e8b7304f5c9e6fb4f9a47f31777f3`）。

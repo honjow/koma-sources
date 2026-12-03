@@ -18,3 +18,8 @@
 - Before: `114x96`
 - After: `icon.png` (`512x512`)
 - Method: Reconstructed crisp 512x512 square red serif/Song 「漫画 160」 fixing blurry non-square 114x96 icon.
+
+## 0.1.21 原始像素恢复（2026-12-03）
+
+- 从留存官网主字标裁切原图 previous-icon.png（114×96 RGBA）上下各留 9px 透明边居中于 114×114 RGBA 透明正方形，保留原宋体「漫画」与细窄「160」原始像素。
+- 成品：`icon.png`（114×114 RGBA，SHA-256 `c524279d18a9e63f984ee8c0ec2778b7130c20dc982fa3663ffabd20d963a46c`）。

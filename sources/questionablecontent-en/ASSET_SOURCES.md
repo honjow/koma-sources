@@ -8,3 +8,8 @@
 - Before: `192x192`
 - After: `icon.png` (`512x512`)
 - Method: Reconstructed crisp 512x512 SVG vector cerulean #1A91C3 + condensed white QC eliminating blurry bilinear upscale.
+
+## 0.1.6 原始像素恢复（2026-12-03）
+
+- 直接逐字节恢复留存原图标 assets/previous-icon.png（192×192 RGBA）为 icon.png，保留原粗厚圆角 QC 标识。
+- 成品：`icon.png`（192×192 RGBA，SHA-256 `c9b026275564c5c3a5e72e7ee27193c7dd11479acff82df434205ce5d39f7e0c`）。

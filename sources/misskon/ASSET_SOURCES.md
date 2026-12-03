@@ -8,3 +8,8 @@
 - Before: `192x192`
 - After: `icon.png` (`512x512`)
 - Method: Reconstructed crisp 512x512 vector bold white MissKON on official #B83200 square.
+
+## 0.1.4 原始像素恢复（2026-12-03）
+
+- 直接逐字节恢复留存原图标 assets/previous-icon.png（192×192 RGB）为 icon.png，保留原紧凑加粗 MissKON 字标。
+- 成品：`icon.png`（192×192 RGB，SHA-256 `420b8aaccf5ae5bd2e952e56d43fc52b4450b5997ffbe11b49680818deff30ff`）。

@@ -8,3 +8,8 @@
 - Before: `32x32`
 - After: `icon.png` (`512x512`)
 - Method: Reconstructed crisp 512x512 SVG vector diagonal gradient + italic serif UC matching official 32x32 icon.
+
+## 0.1.6 原始像素恢复（2026-12-03）
+
+- 直接逐字节恢复官网 32×32 原图 assets/official.png 为 icon.png，保留原斜连笔花体 UC 像素与斜对角渐变底。
+- 成品：`icon.png`（32×32 RGB，SHA-256 `bcebc791c279cff833eb64ac1e64e5946ecf58d7ce21176d7b14f714cc071b21`）。

@@ -8,3 +8,8 @@
 - Before: `200x200`
 - After: `icon.png` (`512x512`)
 - Method: Reconstructed crisp 512x512 vector COSPI + translucent overlapping X matching official #00C9E3 200x200 branding.
+
+## 0.1.6 原始像素恢复（2026-12-03）
+
+- 直接逐字节恢复官网 200×200 原图 assets/official.png 为 icon.png，保留原饱满 COSPI 与双色 X 字标。
+- 成品：`icon.png`（200×200 RGB，SHA-256 `2d3f3ccbe5e38776b789fff122f4bfc0a353f0eb03cf89a44d6e94dd9b1a97ce`）。

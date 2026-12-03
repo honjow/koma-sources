@@ -8,3 +8,8 @@
 - Before: `32x32`
 - After: `icon.png` (`512x512`)
 - Method: Redrew official 32x32 favicon faithfully at HD (512x512) preserving exact orange (#F7931C) calligraphic 「愛」 with centered heart on pure white square.
+
+## 0.1.6 原始像素恢复（2026-12-03）
+
+- 从官网 32×32 原件 assets/official.ico 提取原帧无损保存为 32×32 RGBA PNG，保留原书法体「愛」原始像素。
+- 成品：`icon.png`（32×32 RGBA，SHA-256 `8b15e159a6d61d5373b285ce805149c7f1e89dcf105882a1370897d047d21b59`）。

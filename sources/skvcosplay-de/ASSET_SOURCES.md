@@ -8,3 +8,8 @@
 - Before: `16x16`
 - After: `icon.png` (`512x512`)
 - Method: Reconstructed crisp 512x512 SVG vector typography matching exact 16x16 official favicon geometry and #199726 green background.
+
+## 0.1.4 原始像素恢复（2026-12-03）
+
+- 从官网 16×16 原件 assets/official.ico 提取原帧无损保存为 16×16 PNG，保留紧凑 skV 原始像素。
+- 成品：`icon.png`（16×16 RGB，SHA-256 `b1fbb7b3bb4e4a516607bdcb20415473e6f743cb730d16610474a09626e8d803`）。
