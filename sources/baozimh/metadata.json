@@ -135,32 +135,32 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "包子漫画是繁体中文漫画网站，书目包括中国长篇网络漫画、韩国连载条漫和日本漫画单行本。",
-        "zh-Hant": "包子漫畫是繁體中文漫畫網站，書目包括中國長篇網路漫畫、韓國連載條漫與日本漫畫單行本。",
-        "en": "Baozi Manhua is a Traditional Chinese comics site whose catalog includes long-running Chinese webcomics, serialized Korean webtoons, and collected volumes of Japanese manga.",
-        "ja": "包子漫画は繁体字中国語の漫画サイト。中国の長編ウェブ漫画、韓国の連載ウェブトゥーン、日本の漫画単行本を収録する。",
-        "ko": "바오쯔 만화는 번체 중국어 만화 사이트로, 중국 장편 웹만화와 한국 연재 웹툰, 일본 만화 단행본을 수록한다."
+        "zh-Hans": "收录国漫长篇、日漫与韩漫条漫，涵盖大量连载与完结作品。",
+        "zh-Hant": "收錄中國長篇漫畫、日漫與韓漫條漫，涵蓋大量連載與完結作品。",
+        "en": "Carries long-form Chinese comics alongside Japanese manga and Korean webtoons across ongoing and completed series.",
+        "ja": "中国の長編漫画をはじめ、日本の漫画や韓国ウェブトゥーンの連載・完結作品を幅広く揃えている。",
+        "ko": "중국 장편 만화를 비롯해 일본 만화와 한국 웹툰의 연재·완결 작품을 폭넓게 모아 두었다."
       }
     }
   },
-  "version": "0.1.39",
+  "version": "0.1.40",
   "localizedDescriptions": {
-    "zh-Hans": "包子漫画是繁体中文漫画网站，书目包括中国长篇网络漫画、韩国连载条漫和日本漫画单行本。",
-    "zh-Hant": "包子漫畫是繁體中文漫畫網站，書目包括中國長篇網路漫畫、韓國連載條漫與日本漫畫單行本。",
-    "en": "Baozi Manhua is a Traditional Chinese comics site whose catalog includes long-running Chinese webcomics, serialized Korean webtoons, and collected volumes of Japanese manga.",
-    "ja": "包子漫画は繁体字中国語の漫画サイト。中国の長編ウェブ漫画、韓国の連載ウェブトゥーン、日本の漫画単行本を収録する。",
-    "ko": "바오쯔 만화는 번체 중국어 만화 사이트로, 중국 장편 웹만화와 한국 연재 웹툰, 일본 만화 단행본을 수록한다."
+    "zh-Hans": "收录国漫长篇、日漫与韩漫条漫，涵盖大量连载与完结作品。",
+    "zh-Hant": "收錄中國長篇漫畫、日漫與韓漫條漫，涵蓋大量連載與完結作品。",
+    "en": "Carries long-form Chinese comics alongside Japanese manga and Korean webtoons across ongoing and completed series.",
+    "ja": "中国の長編漫画をはじめ、日本の漫画や韓国ウェブトゥーンの連載・完結作品を幅広く揃えている。",
+    "ko": "중국 장편 만화를 비롯해 일본 만화와 한국 웹툰의 연재·완결 작품을 폭넓게 모아 두었다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hant",
     "texts": {
       "description": {
-        "zh-Hans": "包子漫画是繁体中文漫画网站，书目包括中国长篇网络漫画、韩国连载条漫和日本漫画单行本。",
-        "zh-Hant": "包子漫畫是繁體中文漫畫網站，書目包括中國長篇網路漫畫、韓國連載條漫與日本漫畫單行本。",
-        "en": "Baozi Manhua is a Traditional Chinese comics site whose catalog includes long-running Chinese webcomics, serialized Korean webtoons, and collected volumes of Japanese manga.",
-        "ja": "包子漫画は繁体字中国語の漫画サイト。中国の長編ウェブ漫画、韓国の連載ウェブトゥーン、日本の漫画単行本を収録する。",
-        "ko": "바오쯔 만화는 번체 중국어 만화 사이트로, 중국 장편 웹만화와 한국 연재 웹툰, 일본 만화 단행본을 수록한다."
+        "zh-Hans": "收录国漫长篇、日漫与韩漫条漫，涵盖大量连载与完结作品。",
+        "zh-Hant": "收錄中國長篇漫畫、日漫與韓漫條漫，涵蓋大量連載與完結作品。",
+        "en": "Carries long-form Chinese comics alongside Japanese manga and Korean webtoons across ongoing and completed series.",
+        "ja": "中国の長編漫画をはじめ、日本の漫画や韓国ウェブトゥーンの連載・完結作品を幅広く揃えている。",
+        "ko": "중국 장편 만화를 비롯해 일본 만화와 한국 웹툰의 연재·완결 작품을 폭넓게 모아 두었다."
       }
     }
   }

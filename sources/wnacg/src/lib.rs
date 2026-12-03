@@ -53,7 +53,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "紳士漫畫是中文成人漫畫與圖集網站，以同人誌和成人漫畫中文譯本為主，也收錄插畫集與角色扮演攝影。",
+    description: "成人向同人誌與漫畫漢化本是大宗，另有插畫集和真人角色扮演寫真。單冊以圖集刊出，同一系列也可能合成多冊。這裡只讀公開內容，僅供成年人。",
     content_rating: "nsfw",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

@@ -18,7 +18,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     language: "zh",
     author: "Koma",
     description:
-        "漫画160是中文漫画网站，收录中国网络小说改编的长篇漫画及日本少年漫画的中文译本。",
+        "国产网文改编的修真长篇有时一追就是几季，日本少年漫画则以中文译本按话刊载。部分章节能否打开取决于原站的访问限制。",
     content_rating: "unknown",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

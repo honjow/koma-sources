@@ -1,11 +1,11 @@
 {
-  "version": "0.1.2",
+  "version": "0.1.3",
   "localizedDescriptions": {
-    "zh-Hans": "日本集英社集团旗下 Home社开设的日语漫画平台，刊载原创连载与独立短篇。",
-    "zh-Hant": "日本集英社集團旗下 Home社開設的日語漫畫平台，刊載原創連載與單篇漫畫。",
-    "en": "COMIC OGYAAA!! is a Japanese web manga platform run by Home-sha, part of the Shueisha group. It publishes original serials and one-shots.",
-    "ja": "COMIC OGYAAA!!は集英社グループのホーム社が運営するウェブ漫画サイトで、オリジナル連載や読み切りを掲載する。",
-    "ko": "코믹 오갸아!!는 슈에이샤 그룹의 홈샤가 운영하는 일본 웹 만화 사이트로, 오리지널 연재작과 단편을 싣는다."
+    "zh-Hans": "爱看日本电影的高中女生能把社团活动变成一场电影推介会。集英社集团的 Home 社刊载《邦画プレゼン女子高生 邦キチ！映子さん》这样的原创连载，也发表独立短篇。",
+    "zh-Hant": "愛看日本電影的高中女生，能把社團活動變成一場電影推介會。集英社集團的 Home 社刊登《邦画プレゼン女子高生 邦キチ！映子さん》這樣的原創連載，也發表獨立短篇。",
+    "en": "A high school film buff turns club meetings into a showcase for Japanese cinema in Hokichi! Eiko-san. Home-sha, part of the Shueisha group, publishes original serials like this alongside one-shots.",
+    "ja": "邦画好きの女子高生が部活で映画の魅力をまくしたてる『邦画プレゼン女子高生 邦キチ！ 映子さん』。集英社グループのホーム社が、こうしたオリジナル連載と読み切りを掲載する。",
+    "ko": "일본 영화에 푹 빠진 여고생이 동아리에서 좋아하는 영화를 열변으로 소개한다. 슈에이샤 그룹의 홈샤는 《邦画プレゼン女子高生 邦キチ！ 映子さん》 같은 창작 연재작과 단편을 함께 싣는다."
   },
   "icon": "icon.png",
   "homepage": "https://comic-ogyaaa.com",
@@ -140,11 +140,11 @@
         "ko": "COMIC OGYAAA!!"
       },
       "source.description": {
-        "zh-Hans": "日本集英社集团旗下 Home社开设的日语漫画平台，刊载原创连载与独立短篇。",
-        "zh-Hant": "日本集英社集團旗下 Home社開設的日語漫畫平台，刊載原創連載與單篇漫畫。",
-        "en": "COMIC OGYAAA!! is a Japanese web manga platform run by Home-sha, part of the Shueisha group. It publishes original serials and one-shots.",
-        "ja": "COMIC OGYAAA!!は集英社グループのホーム社が運営するウェブ漫画サイトで、オリジナル連載や読み切りを掲載する。",
-        "ko": "코믹 오갸아!!는 슈에이샤 그룹의 홈샤가 운영하는 일본 웹 만화 사이트로, 오리지널 연재작과 단편을 싣는다."
+        "zh-Hans": "爱看日本电影的高中女生能把社团活动变成一场电影推介会。集英社集团的 Home 社刊载《邦画プレゼン女子高生 邦キチ！映子さん》这样的原创连载，也发表独立短篇。",
+        "zh-Hant": "愛看日本電影的高中女生，能把社團活動變成一場電影推介會。集英社集團的 Home 社刊登《邦画プレゼン女子高生 邦キチ！映子さん》這樣的原創連載，也發表獨立短篇。",
+        "en": "A high school film buff turns club meetings into a showcase for Japanese cinema in Hokichi! Eiko-san. Home-sha, part of the Shueisha group, publishes original serials like this alongside one-shots.",
+        "ja": "邦画好きの女子高生が部活で映画の魅力をまくしたてる『邦画プレゼン女子高生 邦キチ！ 映子さん』。集英社グループのホーム社が、こうしたオリジナル連載と読み切りを掲載する。",
+        "ko": "일본 영화에 푹 빠진 여고생이 동아리에서 좋아하는 영화를 열변으로 소개한다. 슈에이샤 그룹의 홈샤는 《邦画プレゼン女子高生 邦キチ！ 映子さん》 같은 창작 연재작과 단편을 함께 싣는다."
       },
       "collection.all": {
         "zh-Hans": "全部作品",
@@ -233,11 +233,11 @@
         "ko": "COMIC OGYAAA!!"
       },
       "description": {
-        "zh-Hans": "日本集英社集团旗下 Home社开设的日语漫画平台，刊载原创连载与独立短篇。",
-        "zh-Hant": "日本集英社集團旗下 Home社開設的日語漫畫平台，刊載原創連載與單篇漫畫。",
-        "en": "COMIC OGYAAA!! is a Japanese web manga platform run by Home-sha, part of the Shueisha group. It publishes original serials and one-shots.",
-        "ja": "COMIC OGYAAA!!は集英社グループのホーム社が運営するウェブ漫画サイトで、オリジナル連載や読み切りを掲載する。",
-        "ko": "코믹 오갸아!!는 슈에이샤 그룹의 홈샤가 운영하는 일본 웹 만화 사이트로, 오리지널 연재작과 단편을 싣는다."
+        "zh-Hans": "爱看日本电影的高中女生能把社团活动变成一场电影推介会。集英社集团的 Home 社刊载《邦画プレゼン女子高生 邦キチ！映子さん》这样的原创连载，也发表独立短篇。",
+        "zh-Hant": "愛看日本電影的高中女生，能把社團活動變成一場電影推介會。集英社集團的 Home 社刊登《邦画プレゼン女子高生 邦キチ！映子さん》這樣的原創連載，也發表獨立短篇。",
+        "en": "A high school film buff turns club meetings into a showcase for Japanese cinema in Hokichi! Eiko-san. Home-sha, part of the Shueisha group, publishes original serials like this alongside one-shots.",
+        "ja": "邦画好きの女子高生が部活で映画の魅力をまくしたてる『邦画プレゼン女子高生 邦キチ！ 映子さん』。集英社グループのホーム社が、こうしたオリジナル連載と読み切りを掲載する。",
+        "ko": "일본 영화에 푹 빠진 여고생이 동아리에서 좋아하는 영화를 열변으로 소개한다. 슈에이샤 그룹의 홈샤는 《邦画プレゼン女子高生 邦キチ！ 映子さん》 같은 창작 연재작과 단편을 함께 싣는다."
       },
       "author": {
         "zh-Hans": "Koma 书源贡献者",

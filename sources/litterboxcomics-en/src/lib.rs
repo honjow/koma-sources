@@ -8,7 +8,7 @@ const CLIENT: &str = "Koma-Source-litterboxcomics-en/0.1.0";
 const HAS_SETTINGS: bool = false;
 const HAS_FILTERS: bool = true;
 const ORDER_KEY: &str = "chapterOrder_lb";
-const DESCRIPTION: &str = "Litterbox Comics is an English-language comic strip by Chesca Hause about an anthropomorphic cat family raising two children.";
+const DESCRIPTION: &str = "Dinner-table standoffs, baffling kid logic, and exhausted parents turn up in Chesca Hause’s strips about a cat family raising two boys. The self-contained comics draw on her own life as a parent.";
 const METADATA: &[u8] = include_bytes!("../metadata.json");
 const SOURCE_INFO: SourceInfo = SourceInfo {
     id: ID,

@@ -1,5 +1,5 @@
 {
-  "version": "0.1.2",
+  "version": "0.1.3",
   "localizedNames": {
     "zh-Hans": "WEBTOON（德语）",
     "zh-Hant": "WEBTOON（德語）",
@@ -20,11 +20,11 @@
     "defaultLocale": "en",
     "messages": {
       "source.description": {
-        "zh-Hans": "WEBTOON 的德语网络漫画分区，刊载平台签约连载和翻译作品，并收录 CANVAS 的作者投稿。",
-        "zh-Hant": "WEBTOON 的德語網路漫畫分區，刊載平台簽約連載和翻譯作品，並收錄 CANVAS 的創作者投稿。",
-        "en": "WEBTOON's German edition carries contracted and translated webcomic series, alongside creator-published works on CANVAS.",
-        "ja": "WEBTOONのドイツ語版。契約作家の連載や翻訳作品に加え、CANVASで作家が自主公開する作品を掲載する。",
-        "ko": "WEBTOON의 독일어판으로, 계약 연재작과 번역 웹툰을 싣고 CANVAS에 창작자가 직접 공개한 작품도 수록한다."
+        "zh-Hans": "想用德语追宫廷奇幻或恋爱长篇，有韩漫译作在 WEBTOON Originals 逐话更新。CANVAS 也能读到德语作者自己连载的故事。这里限网页公开章节。",
+        "zh-Hant": "想用德語追宮廷奇幻或戀愛長篇，可以在 WEBTOON Originals 讀到逐話更新的韓漫譯本。CANVAS 也有德語創作者自行連載的故事。閱讀範圍限網頁公開章節。",
+        "en": "German translations of Korean court fantasies and romance serials run on WEBTOON Originals. On CANVAS, German-language creators publish their own series. Reading here covers episodes publicly available on the web.",
+        "ja": "宮廷ファンタジーや恋愛ものの韓国ウェブトゥーンを、WEBTOON Originalsでドイツ語訳の連載として追える。CANVASではドイツ語で活動する作家が作品を自主連載。ウェブで公開中の話が読める。",
+        "ko": "한국 웹툰의 궁정 판타지와 로맨스 장편을 WEBTOON Originals에서 독일어 번역으로 따라갈 수 있다. CANVAS에는 독일어 창작자가 직접 연재하는 만화도 있다. 웹에 공개된 회차만 읽을 수 있다."
       },
       "error.locked": {
         "zh-Hans": "该章节当前未公开。",
@@ -525,11 +525,11 @@
         "ko": "WEBTOON (독일어)"
       },
       "description": {
-        "zh-Hans": "WEBTOON 的德语网络漫画分区，刊载平台签约连载和翻译作品，并收录 CANVAS 的作者投稿。",
-        "zh-Hant": "WEBTOON 的德語網路漫畫分區，刊載平台簽約連載和翻譯作品，並收錄 CANVAS 的創作者投稿。",
-        "en": "WEBTOON's German edition carries contracted and translated webcomic series, alongside creator-published works on CANVAS.",
-        "ja": "WEBTOONのドイツ語版。契約作家の連載や翻訳作品に加え、CANVASで作家が自主公開する作品を掲載する。",
-        "ko": "WEBTOON의 독일어판으로, 계약 연재작과 번역 웹툰을 싣고 CANVAS에 창작자가 직접 공개한 작품도 수록한다."
+        "zh-Hans": "想用德语追宫廷奇幻或恋爱长篇，有韩漫译作在 WEBTOON Originals 逐话更新。CANVAS 也能读到德语作者自己连载的故事。这里限网页公开章节。",
+        "zh-Hant": "想用德語追宮廷奇幻或戀愛長篇，可以在 WEBTOON Originals 讀到逐話更新的韓漫譯本。CANVAS 也有德語創作者自行連載的故事。閱讀範圍限網頁公開章節。",
+        "en": "German translations of Korean court fantasies and romance serials run on WEBTOON Originals. On CANVAS, German-language creators publish their own series. Reading here covers episodes publicly available on the web.",
+        "ja": "宮廷ファンタジーや恋愛ものの韓国ウェブトゥーンを、WEBTOON Originalsでドイツ語訳の連載として追える。CANVASではドイツ語で活動する作家が作品を自主連載。ウェブで公開中の話が読める。",
+        "ko": "한국 웹툰의 궁정 판타지와 로맨스 장편을 WEBTOON Originals에서 독일어 번역으로 따라갈 수 있다. CANVAS에는 독일어 창작자가 직접 연재하는 만화도 있다. 웹에 공개된 회차만 읽을 수 있다."
       },
       "author": {
         "zh-Hans": "Koma 书源贡献者",
@@ -556,10 +556,10 @@
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "WEBTOON 的德语网络漫画分区，刊载平台签约连载和翻译作品，并收录 CANVAS 的作者投稿。",
-    "zh-Hant": "WEBTOON 的德語網路漫畫分區，刊載平台簽約連載和翻譯作品，並收錄 CANVAS 的創作者投稿。",
-    "en": "WEBTOON's German edition carries contracted and translated webcomic series, alongside creator-published works on CANVAS.",
-    "ja": "WEBTOONのドイツ語版。契約作家の連載や翻訳作品に加え、CANVASで作家が自主公開する作品を掲載する。",
-    "ko": "WEBTOON의 독일어판으로, 계약 연재작과 번역 웹툰을 싣고 CANVAS에 창작자가 직접 공개한 작품도 수록한다."
+    "zh-Hans": "想用德语追宫廷奇幻或恋爱长篇，有韩漫译作在 WEBTOON Originals 逐话更新。CANVAS 也能读到德语作者自己连载的故事。这里限网页公开章节。",
+    "zh-Hant": "想用德語追宮廷奇幻或戀愛長篇，可以在 WEBTOON Originals 讀到逐話更新的韓漫譯本。CANVAS 也有德語創作者自行連載的故事。閱讀範圍限網頁公開章節。",
+    "en": "German translations of Korean court fantasies and romance serials run on WEBTOON Originals. On CANVAS, German-language creators publish their own series. Reading here covers episodes publicly available on the web.",
+    "ja": "宮廷ファンタジーや恋愛ものの韓国ウェブトゥーンを、WEBTOON Originalsでドイツ語訳の連載として追える。CANVASではドイツ語で活動する作家が作品を自主連載。ウェブで公開中の話が読める。",
+    "ko": "한국 웹툰의 궁정 판타지와 로맨스 장편을 WEBTOON Originals에서 독일어 번역으로 따라갈 수 있다. CANVAS에는 독일어 창작자가 직접 연재하는 만화도 있다. 웹에 공개된 회차만 읽을 수 있다."
   }
 }

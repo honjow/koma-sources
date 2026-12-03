@@ -4,7 +4,7 @@ use koma_source_sdk::source::{SourceCapabilities, SourceInfo};
 use koma_source_sdk::{build_get_request, decode_json_body_into, host};
 const SOURCE_INFO: SourceInfo = SourceInfo {
  id:"com.immark.pixnet.zh-hant.koma", name:"我是馬克・圖文並靠《今周刊》", version:env!("CARGO_PKG_VERSION"), api_version:"0.2", language:"zh-Hant", author:"Koma",
- description:"我是馬克是台灣漫畫家馬克的繁體中文圖文部落格，收錄《今周刊》專欄「圖文並靠」等職場漫畫。", content_rating:"unknown",
+ description:"老闆臨時改口、同事互踢皮球，台灣圖文作家馬克用自嘲和黑色幽默畫出上班族的心聲。這裡是《五斗米靠腰》作者為《今周刊》畫的「圖文並靠」。", content_rating:"unknown",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {
     search: true,

@@ -1,38 +1,42 @@
 {
-  "version": "0.1.4",
+  "version": "0.1.5",
   "supportsFilters": false,
   "localizedDescriptions": {
-    "zh-Hans": "读漫屋是中文漫画网站，收录连载及完结国漫，内容包括网络小说改编的玄幻与修仙长篇。",
-    "zh-Hant": "讀漫屋是中文漫畫網站，收錄連載及完結的中國漫畫，包括網路小說改編的玄幻與修仙長篇。",
-    "en": "Dumanwu is a Chinese-language comics site with ongoing and completed Chinese series, including fantasy and cultivation comics adapted from web novels.",
-    "ja": "讀漫屋は中国語の漫画サイトで、ウェブ小説を原作とする玄幻・修仙漫画など、中国の連載作品や完結作品を掲載する。",
-    "ko": "두만우는 중국어 만화 사이트로, 웹소설을 각색한 판타지와 수선물 등 중국 만화의 연재작과 완결작을 수록한다."
+    "zh-Hans": "以国产长篇网漫为主，网文改编的玄幻和修仙漫画尤其多。既有还在逐话更新的系列，也有可以从头读到结局的完结作品。",
+    "zh-Hant": "以中國長篇網漫為主，網路小說改編的玄幻和修仙漫畫尤其多。既有還在逐話更新的系列，也有能從頭讀到結局的完結作品。",
+    "en": "Long Chinese webcomics make up most of the catalogue, especially cultivation fantasy and other Chinese fantasy adapted from web novels. Some are still updating chapter by chapter, while completed series can be read through to the end.",
+    "ja": "中国の長編ウェブ漫画が中心で、ウェブ小説を漫画化した中華ファンタジーや修仙ものが特に多い。話ごとに更新中の連載も、結末まで読める完結作も揃う。",
+    "ko": "중국 장편 웹만화가 중심이며, 웹소설에서 옮긴 중국 판타지와 선협물이 특히 많다. 한 회씩 새로 올라오는 연재작과 결말까지 읽을 수 있는 완결작이 함께 실린다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hant",
     "texts": {
       "description": {
-        "zh-Hans": "读漫屋是中文漫画网站，收录连载及完结国漫，内容包括网络小说改编的玄幻与修仙长篇。",
-        "zh-Hant": "讀漫屋是中文漫畫網站，收錄連載及完結的中國漫畫，包括網路小說改編的玄幻與修仙長篇。",
-        "en": "Dumanwu is a Chinese-language comics site with ongoing and completed Chinese series, including fantasy and cultivation comics adapted from web novels.",
-        "ja": "讀漫屋は中国語の漫画サイトで、ウェブ小説を原作とする玄幻・修仙漫画など、中国の連載作品や完結作品を掲載する。",
-        "ko": "두만우는 중국어 만화 사이트로, 웹소설을 각색한 판타지와 수선물 등 중국 만화의 연재작과 완결작을 수록한다."
+        "zh-Hans": "以国产长篇网漫为主，网文改编的玄幻和修仙漫画尤其多。既有还在逐话更新的系列，也有可以从头读到结局的完结作品。",
+        "zh-Hant": "以中國長篇網漫為主，網路小說改編的玄幻和修仙漫畫尤其多。既有還在逐話更新的系列，也有能從頭讀到結局的完結作品。",
+        "en": "Long Chinese webcomics make up most of the catalogue, especially cultivation fantasy and other Chinese fantasy adapted from web novels. Some are still updating chapter by chapter, while completed series can be read through to the end.",
+        "ja": "中国の長編ウェブ漫画が中心で、ウェブ小説を漫画化した中華ファンタジーや修仙ものが特に多い。話ごとに更新中の連載も、結末まで読める完結作も揃う。",
+        "ko": "중국 장편 웹만화가 중심이며, 웹소설에서 옮긴 중국 판타지와 선협물이 특히 많다. 한 회씩 새로 올라오는 연재작과 결말까지 읽을 수 있는 완결작이 함께 실린다."
       }
     }
   },
   "homepage": "http://www.dumanwu1.com",
-  "localizedNames": {"zh-Hans":"读漫屋","zh-Hant":"讀漫屋","en":"Dumanwu"},
+  "localizedNames": {
+    "zh-Hans": "读漫屋",
+    "zh-Hant": "讀漫屋",
+    "en": "Dumanwu"
+  },
   "localization": {
     "version": 1,
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "读漫屋是中文漫画网站，收录连载及完结国漫，内容包括网络小说改编的玄幻与修仙长篇。",
-        "zh-Hant": "讀漫屋是中文漫畫網站，收錄連載及完結的中國漫畫，包括網路小說改編的玄幻與修仙長篇。",
-        "en": "Dumanwu is a Chinese-language comics site with ongoing and completed Chinese series, including fantasy and cultivation comics adapted from web novels.",
-        "ja": "讀漫屋は中国語の漫画サイトで、ウェブ小説を原作とする玄幻・修仙漫画など、中国の連載作品や完結作品を掲載する。",
-        "ko": "두만우는 중국어 만화 사이트로, 웹소설을 각색한 판타지와 수선물 등 중국 만화의 연재작과 완결작을 수록한다."
+        "zh-Hans": "以国产长篇网漫为主，网文改编的玄幻和修仙漫画尤其多。既有还在逐话更新的系列，也有可以从头读到结局的完结作品。",
+        "zh-Hant": "以中國長篇網漫為主，網路小說改編的玄幻和修仙漫畫尤其多。既有還在逐話更新的系列，也有能從頭讀到結局的完結作品。",
+        "en": "Long Chinese webcomics make up most of the catalogue, especially cultivation fantasy and other Chinese fantasy adapted from web novels. Some are still updating chapter by chapter, while completed series can be read through to the end.",
+        "ja": "中国の長編ウェブ漫画が中心で、ウェブ小説を漫画化した中華ファンタジーや修仙ものが特に多い。話ごとに更新中の連載も、結末まで読める完結作も揃う。",
+        "ko": "중국 장편 웹만화가 중심이며, 웹소설에서 옮긴 중국 판타지와 선협물이 특히 많다. 한 회씩 새로 올라오는 연재작과 결말까지 읽을 수 있는 완결작이 함께 실린다."
       }
     }
   }

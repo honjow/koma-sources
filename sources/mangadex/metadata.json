@@ -21,32 +21,32 @@
     "defaultLocale": "en",
     "messages": {
       "source.description": {
-        "zh-Hans": "以社区投稿为基础的多语言漫画平台，收录各地漫画及其多语种译本，同一作品下按语言与译组标注章节。",
-        "zh-Hant": "以社群投稿為基礎的多語言漫畫平台，收錄各地漫畫及其多語種譯本，同一作品下按語言與譯組標註章節。",
-        "en": "MangaDex is a multilingual comics platform built around community submissions. It groups originals and translations under the same title and labels chapters by language and translation group.",
-        "ja": "MangaDexは、コミュニティの投稿で成り立つ多言語漫画プラットフォーム。各地の漫画と翻訳版を作品ごとにまとめ、各話に言語と翻訳グループを記載する。",
-        "ko": "MangaDex는 커뮤니티의 투고를 바탕으로 운영되는 다국어 만화 플랫폼으로, 여러 지역의 만화와 번역본을 작품별로 묶고 회차마다 언어와 번역팀을 표기한다."
+        "zh-Hans": "同一部漫画常能看到不同语言、不同译组的社区译本。默认读英语章节，其他语种的收录进度由各译组决定，可读内容限 MangaDex 站内章节。",
+        "zh-Hant": "同一部漫畫常能看到社群翻成不同語言，也可能有不同翻譯組的版本。預設閱讀英語章節，各語種進度依翻譯組而異，可讀內容以 MangaDex 站內章節為限。",
+        "en": "The same comic can have community translations in several languages, sometimes with different versions from different groups. English is the default, and each translation progresses at its own pace. Only chapters hosted on MangaDex are included.",
+        "ja": "ひとつの作品に複数の言語や翻訳グループの版が並ぶことがある。既定は英語で、有志翻訳の進み具合は言語やグループによって異なる。読めるのはMangaDex内の掲載話。",
+        "ko": "한 작품에 여러 언어의 커뮤니티 번역본이 올라오고, 번역팀에 따라 같은 언어로도 판본이 여러 개일 수 있다. 기본은 영어이며 번역 진도는 팀마다 다르다. MangaDex에 직접 올라온 회차를 읽을 수 있다."
       }
     }
   },
-  "version": "0.1.34",
+  "version": "0.1.35",
   "localizedDescriptions": {
-    "zh-Hans": "以社区投稿为基础的多语言漫画平台，收录各地漫画及其多语种译本，同一作品下按语言与译组标注章节。",
-    "zh-Hant": "以社群投稿為基礎的多語言漫畫平台，收錄各地漫畫及其多語種譯本，同一作品下按語言與譯組標註章節。",
-    "en": "MangaDex is a multilingual comics platform built around community submissions. It groups originals and translations under the same title and labels chapters by language and translation group.",
-    "ja": "MangaDexは、コミュニティの投稿で成り立つ多言語漫画プラットフォーム。各地の漫画と翻訳版を作品ごとにまとめ、各話に言語と翻訳グループを記載する。",
-    "ko": "MangaDex는 커뮤니티의 투고를 바탕으로 운영되는 다국어 만화 플랫폼으로, 여러 지역의 만화와 번역본을 작품별로 묶고 회차마다 언어와 번역팀을 표기한다."
+    "zh-Hans": "同一部漫画常能看到不同语言、不同译组的社区译本。默认读英语章节，其他语种的收录进度由各译组决定，可读内容限 MangaDex 站内章节。",
+    "zh-Hant": "同一部漫畫常能看到社群翻成不同語言，也可能有不同翻譯組的版本。預設閱讀英語章節，各語種進度依翻譯組而異，可讀內容以 MangaDex 站內章節為限。",
+    "en": "The same comic can have community translations in several languages, sometimes with different versions from different groups. English is the default, and each translation progresses at its own pace. Only chapters hosted on MangaDex are included.",
+    "ja": "ひとつの作品に複数の言語や翻訳グループの版が並ぶことがある。既定は英語で、有志翻訳の進み具合は言語やグループによって異なる。読めるのはMangaDex内の掲載話。",
+    "ko": "한 작품에 여러 언어의 커뮤니티 번역본이 올라오고, 번역팀에 따라 같은 언어로도 판본이 여러 개일 수 있다. 기본은 영어이며 번역 진도는 팀마다 다르다. MangaDex에 직접 올라온 회차를 읽을 수 있다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "en",
     "texts": {
       "description": {
-        "zh-Hans": "以社区投稿为基础的多语言漫画平台，收录各地漫画及其多语种译本，同一作品下按语言与译组标注章节。",
-        "zh-Hant": "以社群投稿為基礎的多語言漫畫平台，收錄各地漫畫及其多語種譯本，同一作品下按語言與譯組標註章節。",
-        "en": "MangaDex is a multilingual comics platform built around community submissions. It groups originals and translations under the same title and labels chapters by language and translation group.",
-        "ja": "MangaDexは、コミュニティの投稿で成り立つ多言語漫画プラットフォーム。各地の漫画と翻訳版を作品ごとにまとめ、各話に言語と翻訳グループを記載する。",
-        "ko": "MangaDex는 커뮤니티의 투고를 바탕으로 운영되는 다국어 만화 플랫폼으로, 여러 지역의 만화와 번역본을 작품별로 묶고 회차마다 언어와 번역팀을 표기한다."
+        "zh-Hans": "同一部漫画常能看到不同语言、不同译组的社区译本。默认读英语章节，其他语种的收录进度由各译组决定，可读内容限 MangaDex 站内章节。",
+        "zh-Hant": "同一部漫畫常能看到社群翻成不同語言，也可能有不同翻譯組的版本。預設閱讀英語章節，各語種進度依翻譯組而異，可讀內容以 MangaDex 站內章節為限。",
+        "en": "The same comic can have community translations in several languages, sometimes with different versions from different groups. English is the default, and each translation progresses at its own pace. Only chapters hosted on MangaDex are included.",
+        "ja": "ひとつの作品に複数の言語や翻訳グループの版が並ぶことがある。既定は英語で、有志翻訳の進み具合は言語やグループによって異なる。読めるのはMangaDex内の掲載話。",
+        "ko": "한 작품에 여러 언어의 커뮤니티 번역본이 올라오고, 번역팀에 따라 같은 언어로도 판본이 여러 개일 수 있다. 기본은 영어이며 번역 진도는 팀마다 다르다. MangaDex에 직접 올라온 회차를 읽을 수 있다."
       }
     }
   }

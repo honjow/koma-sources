@@ -39,7 +39,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "NOYACG 是繁體中文漫畫與同人誌社群，收錄獨立原創作品和以動漫、遊戲為題材的二次創作。",
+    description: "繁中原創連載、動漫與遊戲同人誌都能在 NOYACG 讀到，獨立短篇與多回作品並列。書目有全年齡與成人作品，受保護內容須登入原站。",
     content_rating: "nsfw",
 };
 

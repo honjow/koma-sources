@@ -2,7 +2,7 @@
   "id": "com.namesake.en.koma",
   "sourceId": "com.namesake.en.koma",
   "name": "Namesake",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "language": "en",
   "homepage": "https://www.namesakecomic.com",
   "nsfw": false,
@@ -27,11 +27,11 @@
         "ko": "Namesake"
       },
       "description": {
-        "zh-Hans": "《Namesake》是以奥兹国等童话世界为背景的英文奇幻网络漫画，围绕两姐妹与童话人物展开。",
-        "zh-Hant": "《Namesake》是以奧茲國等童話世界為背景的英文奇幻網路漫畫，圍繞兩姊妹與童話人物展開。",
-        "en": "Namesake is an English-language fantasy webcomic about two sisters and fairy-tale characters, set in literary worlds including Oz.",
-        "ja": "『Namesake』は、オズの国などの童話世界を舞台に、姉妹と童話の登場人物を描く英語のファンタジーウェブ漫画である。",
-        "ko": "《Namesake》는 오즈를 비롯한 동화 속 세계를 배경으로 두 자매와 동화 인물들을 그린 영어 판타지 웹만화다."
+        "zh-Hans": "艾玛·克鲁意外来到奥兹国，人们却在等一个叫桃乐丝的人。妹妹伊莱恩有让笔下故事成真的力量。伊莎贝尔·梅兰松与梅根·莱维-希顿让这对姐妹在英文连载里改写童话的结局。",
+        "zh-Hant": "艾瑪・克魯意外來到奧茲國，那裡的人卻在等一個叫桃樂絲的人。妹妹伊蓮能讓筆下的故事成真。伊莎貝爾・梅蘭松與梅根・萊維-希頓在這部英文連載中，讓姊妹倆改寫童話的結局。",
+        "en": "Emma Crewe lands in Oz, where everyone is expecting a Dorothy. Her sister Elaine can make stories come true by writing them. In Isabelle Melançon and Megan Lavey-Heaton’s English-language serial, the sisters set out to change how their fairy tale ends.",
+        "ja": "エマ・クルーが迷い込んだオズの国では、みんながドロシーの到来を待っていた。妹のエレインは書いた物語を現実にできる。イザベル・メランソンとメーガン・レイヴィ＝ヒートンが、姉妹の手でおとぎ話の結末を書き換える英語連載。",
+        "ko": "엠마 크루가 뜻밖에 도착한 오즈에서는 모두가 도로시를 기다린다. 동생 일레인은 자신이 쓴 이야기를 현실로 만들 수 있다. 이자벨 멜랑송과 메건 레이비히턴의 영어 연재작에서 두 자매는 동화의 결말을 바꾸려 한다."
       }
     }
   },
@@ -264,11 +264,11 @@
         "ko": "Namesake"
       },
       "source.description": {
-        "zh-Hans": "《Namesake》是以奥兹国等童话世界为背景的英文奇幻网络漫画，围绕两姐妹与童话人物展开。",
-        "zh-Hant": "《Namesake》是以奧茲國等童話世界為背景的英文奇幻網路漫畫，圍繞兩姊妹與童話人物展開。",
-        "en": "Namesake is an English-language fantasy webcomic about two sisters and fairy-tale characters, set in literary worlds including Oz.",
-        "ja": "『Namesake』は、オズの国などの童話世界を舞台に、姉妹と童話の登場人物を描く英語のファンタジーウェブ漫画である。",
-        "ko": "《Namesake》는 오즈를 비롯한 동화 속 세계를 배경으로 두 자매와 동화 인물들을 그린 영어 판타지 웹만화다."
+        "zh-Hans": "艾玛·克鲁意外来到奥兹国，人们却在等一个叫桃乐丝的人。妹妹伊莱恩有让笔下故事成真的力量。伊莎贝尔·梅兰松与梅根·莱维-希顿让这对姐妹在英文连载里改写童话的结局。",
+        "zh-Hant": "艾瑪・克魯意外來到奧茲國，那裡的人卻在等一個叫桃樂絲的人。妹妹伊蓮能讓筆下的故事成真。伊莎貝爾・梅蘭松與梅根・萊維-希頓在這部英文連載中，讓姊妹倆改寫童話的結局。",
+        "en": "Emma Crewe lands in Oz, where everyone is expecting a Dorothy. Her sister Elaine can make stories come true by writing them. In Isabelle Melançon and Megan Lavey-Heaton’s English-language serial, the sisters set out to change how their fairy tale ends.",
+        "ja": "エマ・クルーが迷い込んだオズの国では、みんながドロシーの到来を待っていた。妹のエレインは書いた物語を現実にできる。イザベル・メランソンとメーガン・レイヴィ＝ヒートンが、姉妹の手でおとぎ話の結末を書き換える英語連載。",
+        "ko": "엠마 크루가 뜻밖에 도착한 오즈에서는 모두가 도로시를 기다린다. 동생 일레인은 자신이 쓴 이야기를 현실로 만들 수 있다. 이자벨 멜랑송과 메건 레이비히턴의 영어 연재작에서 두 자매는 동화의 결말을 바꾸려 한다."
       }
     }
   },
@@ -301,10 +301,10 @@
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "《Namesake》是以奥兹国等童话世界为背景的英文奇幻网络漫画，围绕两姐妹与童话人物展开。",
-    "zh-Hant": "《Namesake》是以奧茲國等童話世界為背景的英文奇幻網路漫畫，圍繞兩姊妹與童話人物展開。",
-    "en": "Namesake is an English-language fantasy webcomic about two sisters and fairy-tale characters, set in literary worlds including Oz.",
-    "ja": "『Namesake』は、オズの国などの童話世界を舞台に、姉妹と童話の登場人物を描く英語のファンタジーウェブ漫画である。",
-    "ko": "《Namesake》는 오즈를 비롯한 동화 속 세계를 배경으로 두 자매와 동화 인물들을 그린 영어 판타지 웹만화다."
+    "zh-Hans": "艾玛·克鲁意外来到奥兹国，人们却在等一个叫桃乐丝的人。妹妹伊莱恩有让笔下故事成真的力量。伊莎贝尔·梅兰松与梅根·莱维-希顿让这对姐妹在英文连载里改写童话的结局。",
+    "zh-Hant": "艾瑪・克魯意外來到奧茲國，那裡的人卻在等一個叫桃樂絲的人。妹妹伊蓮能讓筆下的故事成真。伊莎貝爾・梅蘭松與梅根・萊維-希頓在這部英文連載中，讓姊妹倆改寫童話的結局。",
+    "en": "Emma Crewe lands in Oz, where everyone is expecting a Dorothy. Her sister Elaine can make stories come true by writing them. In Isabelle Melançon and Megan Lavey-Heaton’s English-language serial, the sisters set out to change how their fairy tale ends.",
+    "ja": "エマ・クルーが迷い込んだオズの国では、みんながドロシーの到来を待っていた。妹のエレインは書いた物語を現実にできる。イザベル・メランソンとメーガン・レイヴィ＝ヒートンが、姉妹の手でおとぎ話の結末を書き換える英語連載。",
+    "ko": "엠마 크루가 뜻밖에 도착한 오즈에서는 모두가 도로시를 기다린다. 동생 일레인은 자신이 쓴 이야기를 현실로 만들 수 있다. 이자벨 멜랑송과 메건 레이비히턴의 영어 연재작에서 두 자매는 동화의 결말을 바꾸려 한다."
   }
 }

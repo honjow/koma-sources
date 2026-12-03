@@ -4,11 +4,11 @@
     "defaultLocale": "zh-Hans",
     "texts": {
       "description": {
-        "zh-Hans": "《英雄联盟》宇宙的官方简体中文漫画栏目，收录以符文之地英雄及星之守护者等衍生设定为题材的漫画。",
-        "zh-Hant": "《英雄聯盟》宇宙的官方簡體中文漫畫專欄，收錄以符文大地英雄及星光戰士等衍生設定為題材的漫畫。",
-        "en": "The official Simplified Chinese comics section of League of Legends Universe features stories about the champions of Runeterra and alternate settings such as Star Guardian.",
-        "ja": "『リーグ・オブ・レジェンド』ユニバースの公式簡体字中国語コミック欄。ルーンテラのチャンピオンやスターガーディアンなどの派生世界を扱う。",
-        "ko": "《리그 오브 레전드》 유니버스의 공식 중국어 간체 만화 코너로, 룬테라의 챔피언과 별 수호자 등 파생 세계관을 다룬다."
+        "zh-Hans": "Riot 的官方衍生漫画，从艾希成为战母、拉克丝藏起魔法的故事写到符文之地以外的星之守护者与 K/DA。",
+        "zh-Hant": "Riot 的官方衍生漫畫，從艾希成為戰母、拉克絲隱藏魔法的故事，寫到符文大地之外的星光戰士與 K/DA。",
+        "en": "Riot’s official tie-in comics follow Ashe’s rise as warmother and Lux’s struggle to hide her magic, and also visit the worlds of Star Guardian and K/DA beyond Runeterra.",
+        "ja": "ライアットの公式スピンオフ漫画。アッシュが戦母となる物語や魔法を隠すラックスの葛藤に加え、ルーンテラとは別の世界を描くスターガーディアンやK/DAの作品もある。",
+        "ko": "라이엇의 공식 외전 만화. 애쉬가 전쟁 어머니가 되는 과정과 마법을 숨기는 럭스의 이야기를 비롯해, 룬테라 밖의 별 수호자와 K/DA 세계관도 다룬다."
       }
     }
   },
@@ -17,21 +17,21 @@
     "defaultLocale": "zh-Hans",
     "messages": {
       "source.description": {
-        "zh-Hans": "《英雄联盟》宇宙的官方简体中文漫画栏目，收录以符文之地英雄及星之守护者等衍生设定为题材的漫画。",
-        "zh-Hant": "《英雄聯盟》宇宙的官方簡體中文漫畫專欄，收錄以符文大地英雄及星光戰士等衍生設定為題材的漫畫。",
-        "en": "The official Simplified Chinese comics section of League of Legends Universe features stories about the champions of Runeterra and alternate settings such as Star Guardian.",
-        "ja": "『リーグ・オブ・レジェンド』ユニバースの公式簡体字中国語コミック欄。ルーンテラのチャンピオンやスターガーディアンなどの派生世界を扱う。",
-        "ko": "《리그 오브 레전드》 유니버스의 공식 중국어 간체 만화 코너로, 룬테라의 챔피언과 별 수호자 등 파생 세계관을 다룬다."
+        "zh-Hans": "Riot 的官方衍生漫画，从艾希成为战母、拉克丝藏起魔法的故事写到符文之地以外的星之守护者与 K/DA。",
+        "zh-Hant": "Riot 的官方衍生漫畫，從艾希成為戰母、拉克絲隱藏魔法的故事，寫到符文大地之外的星光戰士與 K/DA。",
+        "en": "Riot’s official tie-in comics follow Ashe’s rise as warmother and Lux’s struggle to hide her magic, and also visit the worlds of Star Guardian and K/DA beyond Runeterra.",
+        "ja": "ライアットの公式スピンオフ漫画。アッシュが戦母となる物語や魔法を隠すラックスの葛藤に加え、ルーンテラとは別の世界を描くスターガーディアンやK/DAの作品もある。",
+        "ko": "라이엇의 공식 외전 만화. 애쉬가 전쟁 어머니가 되는 과정과 마법을 숨기는 럭스의 이야기를 비롯해, 룬테라 밖의 별 수호자와 K/DA 세계관도 다룬다."
       }
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "《英雄联盟》宇宙的官方简体中文漫画栏目，收录以符文之地英雄及星之守护者等衍生设定为题材的漫画。",
-    "zh-Hant": "《英雄聯盟》宇宙的官方簡體中文漫畫專欄，收錄以符文大地英雄及星光戰士等衍生設定為題材的漫畫。",
-    "en": "The official Simplified Chinese comics section of League of Legends Universe features stories about the champions of Runeterra and alternate settings such as Star Guardian.",
-    "ja": "『リーグ・オブ・レジェンド』ユニバースの公式簡体字中国語コミック欄。ルーンテラのチャンピオンやスターガーディアンなどの派生世界を扱う。",
-    "ko": "《리그 오브 레전드》 유니버스의 공식 중국어 간체 만화 코너로, 룬테라의 챔피언과 별 수호자 등 파생 세계관을 다룬다."
+    "zh-Hans": "Riot 的官方衍生漫画，从艾希成为战母、拉克丝藏起魔法的故事写到符文之地以外的星之守护者与 K/DA。",
+    "zh-Hant": "Riot 的官方衍生漫畫，從艾希成為戰母、拉克絲隱藏魔法的故事，寫到符文大地之外的星光戰士與 K/DA。",
+    "en": "Riot’s official tie-in comics follow Ashe’s rise as warmother and Lux’s struggle to hide her magic, and also visit the worlds of Star Guardian and K/DA beyond Runeterra.",
+    "ja": "ライアットの公式スピンオフ漫画。アッシュが戦母となる物語や魔法を隠すラックスの葛藤に加え、ルーンテラとは別の世界を描くスターガーディアンやK/DAの作品もある。",
+    "ko": "라이엇의 공식 외전 만화. 애쉬가 전쟁 어머니가 되는 과정과 마법을 숨기는 럭스의 이야기를 비롯해, 룬테라 밖의 별 수호자와 K/DA 세계관도 다룬다."
   },
-  "version": "0.1.4",
+  "version": "0.1.5",
   "homepage": "https://yz.lol.qq.com/zh_CN/comic/"
 }

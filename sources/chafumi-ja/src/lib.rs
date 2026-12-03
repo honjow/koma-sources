@@ -7,7 +7,7 @@ const BASE: &str = "https://chafumi.com";
 const CLIENT: &str = "Koma-Source-chafumi-ja/0.1.0";
 const HAS_FILTERS: bool = false;
 const DESCRIPTION: &str =
-    "The official site of independent Japanese cartoonist Chafumi Tōji publishes original Japanese-language fantasy comics for all ages, including Shii no Ki Monogatari.";
+    "A girl who wants to paint and a household spirit who moves to Tokyo are among Chafumi Touji’s characters. The solo creator draws long-form fantasy for teens as well as tales with a touch of Japanese folklore.";
 const RATING: &str = "safe";
 const METADATA: &[u8] = include_bytes!("../metadata.json");
 const SOURCE_INFO: SourceInfo = SourceInfo {

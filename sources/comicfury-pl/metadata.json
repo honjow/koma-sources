@@ -1,11 +1,11 @@
 {
-  "version": "0.1.2",
+  "version": "0.1.3",
   "localizedDescriptions": {
-    "zh-Hans": "独立网络漫画托管社区 Comic Fury 的波兰语分区，收录创作者在自建站点发布的波兰语网络漫画。",
-    "zh-Hant": "獨立網路漫畫代管社群 Comic Fury 的波蘭語分區，收錄創作者在自建站點發表的波蘭語網路漫畫。",
-    "en": "The Polish section of Comic Fury, an independent webcomic hosting community, lists comics published in Polish on sites run by their creators.",
-    "ja": "独立系ウェブ漫画のホスティングコミュニティComic Furyのポーランド語部門。作者が個別のサイトで公開するポーランド語のウェブ漫画を収録する。",
-    "ko": "독립 웹 만화 호스팅 커뮤니티 코믹 퓨리의 폴란드어 분류로, 창작자가 각자의 사이트에 공개한 폴란드어 웹 만화를 수록한다."
+    "zh-Hans": "Comic Fury 的波兰语分区汇集作者自行发表的网漫，奇幻连载也在其中。每部作品各有主页和章节编排。",
+    "zh-Hant": "Comic Fury 的波蘭語分區匯集作者自行發表的網漫，奇幻連載也在其中。每部作品各有首頁與章節編排。",
+    "en": "Comic Fury’s Polish-language catalogue brings together webcomics published by their creators, including fantasy serials. Each title has its own homepage and chapter arrangement.",
+    "ja": "Comic Furyのポーランド語カタログには、ファンタジー連載など作家が自主公開するウェブ漫画が集まる。作品ごとにトップページがあり、話の構成もそれぞれ異なる。",
+    "ko": "Comic Fury의 폴란드어 목록에는 판타지 연재작을 비롯해 작가가 직접 공개하는 웹만화가 모여 있다. 작품마다 첫 화면이 따로 있고 회차를 나누는 방식도 다르다."
   },
   "icon": "icon.png",
   "localizedNames": {
@@ -21,11 +21,11 @@
     "defaultLocale": "en",
     "messages": {
       "source.description": {
-        "zh-Hans": "独立网络漫画托管社区 Comic Fury 的波兰语分区，收录创作者在自建站点发布的波兰语网络漫画。",
-        "zh-Hant": "獨立網路漫畫代管社群 Comic Fury 的波蘭語分區，收錄創作者在自建站點發表的波蘭語網路漫畫。",
-        "en": "The Polish section of Comic Fury, an independent webcomic hosting community, lists comics published in Polish on sites run by their creators.",
-        "ja": "独立系ウェブ漫画のホスティングコミュニティComic Furyのポーランド語部門。作者が個別のサイトで公開するポーランド語のウェブ漫画を収録する。",
-        "ko": "독립 웹 만화 호스팅 커뮤니티 코믹 퓨리의 폴란드어 분류로, 창작자가 각자의 사이트에 공개한 폴란드어 웹 만화를 수록한다."
+        "zh-Hans": "Comic Fury 的波兰语分区汇集作者自行发表的网漫，奇幻连载也在其中。每部作品各有主页和章节编排。",
+        "zh-Hant": "Comic Fury 的波蘭語分區匯集作者自行發表的網漫，奇幻連載也在其中。每部作品各有首頁與章節編排。",
+        "en": "Comic Fury’s Polish-language catalogue brings together webcomics published by their creators, including fantasy serials. Each title has its own homepage and chapter arrangement.",
+        "ja": "Comic Furyのポーランド語カタログには、ファンタジー連載など作家が自主公開するウェブ漫画が集まる。作品ごとにトップページがあり、話の構成もそれぞれ異なる。",
+        "ko": "Comic Fury의 폴란드어 목록에는 판타지 연재작을 비롯해 작가가 직접 공개하는 웹만화가 모여 있다. 작품마다 첫 화면이 따로 있고 회차를 나누는 방식도 다르다."
       },
       "listing.popular": {
         "zh-Hans": "热门",
@@ -366,11 +366,11 @@
         "ko": "Comic Fury (폴란드어)"
       },
       "description": {
-        "zh-Hans": "独立网络漫画托管社区 Comic Fury 的波兰语分区，收录创作者在自建站点发布的波兰语网络漫画。",
-        "zh-Hant": "獨立網路漫畫代管社群 Comic Fury 的波蘭語分區，收錄創作者在自建站點發表的波蘭語網路漫畫。",
-        "en": "The Polish section of Comic Fury, an independent webcomic hosting community, lists comics published in Polish on sites run by their creators.",
-        "ja": "独立系ウェブ漫画のホスティングコミュニティComic Furyのポーランド語部門。作者が個別のサイトで公開するポーランド語のウェブ漫画を収録する。",
-        "ko": "독립 웹 만화 호스팅 커뮤니티 코믹 퓨리의 폴란드어 분류로, 창작자가 각자의 사이트에 공개한 폴란드어 웹 만화를 수록한다."
+        "zh-Hans": "Comic Fury 的波兰语分区汇集作者自行发表的网漫，奇幻连载也在其中。每部作品各有主页和章节编排。",
+        "zh-Hant": "Comic Fury 的波蘭語分區匯集作者自行發表的網漫，奇幻連載也在其中。每部作品各有首頁與章節編排。",
+        "en": "Comic Fury’s Polish-language catalogue brings together webcomics published by their creators, including fantasy serials. Each title has its own homepage and chapter arrangement.",
+        "ja": "Comic Furyのポーランド語カタログには、ファンタジー連載など作家が自主公開するウェブ漫画が集まる。作品ごとにトップページがあり、話の構成もそれぞれ異なる。",
+        "ko": "Comic Fury의 폴란드어 목록에는 판타지 연재작을 비롯해 작가가 직접 공개하는 웹만화가 모여 있다. 작품마다 첫 화면이 따로 있고 회차를 나누는 방식도 다르다."
       }
     }
   }

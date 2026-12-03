@@ -63,7 +63,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "九二漫畫是中文漫畫網站，主要收錄日本漫畫譯本，書目涵蓋單行本、連載分話和番外篇。",
+    description: "追日漫的中文連載時，有時也能找到同一部作品的單行本或番外篇。少年、少女和青年漫畫都有，書庫含成人向作品。",
     content_rating: "nsfw",
 };
 

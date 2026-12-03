@@ -1,18 +1,31 @@
 {
-  "version": "0.1.7",
+  "version": "0.1.8",
   "homepage": "https://m.hipmh.com",
-  "localizedNames": {"zh-Hans":"嬉皮漫画","zh-Hant":"嬉皮漫畫","en":"Xipi Manhua"},
-  "requestLimits": [{"group":"xipi-api","hosts":["hipapi1.s3file.top"],"permits":4,"periodMs":1000}],
+  "localizedNames": {
+    "zh-Hans": "嬉皮漫画",
+    "zh-Hant": "嬉皮漫畫",
+    "en": "Xipi Manhua"
+  },
+  "requestLimits": [
+    {
+      "group": "xipi-api",
+      "hosts": [
+        "hipapi1.s3file.top"
+      ],
+      "permits": 4,
+      "periodMs": 1000
+    }
+  ],
   "localization": {
     "version": 1,
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "嬉皮漫画是中文网络漫画网站，主要收录中国原创玄幻连载和韩国武侠条漫的中文译作。",
-        "zh-Hant": "嬉皮漫畫是中文網路漫畫網站，主要收錄中國原創玄幻連載和韓國武俠條漫的中文譯作。",
-        "en": "Xipi Manhua is a Chinese-language comics site focused on Chinese fantasy serials and translations of Korean martial arts webtoons.",
-        "ja": "嬉皮漫畫は中国語のウェブ漫画サイト。中国のオリジナル玄幻漫画と韓国の武侠ウェブ漫画の中国語訳を主に掲載する。",
-        "ko": "시피만화는 중국어 웹 만화 사이트로, 중국 창작 판타지 연재작과 한국 무협 웹툰의 중국어 번역본을 주로 싣는다."
+        "zh-Hans": "穿越重来、修炼复仇和江湖对决贯穿不少长篇。中文书目既有国产玄幻连载，也有韩国武侠条漫和日漫的译本，长篇连载逐话更新。书目整体标为成人向。",
+        "zh-Hant": "穿越重來、修煉復仇和江湖對決，是不少長篇的主線。中文書目有中國原創玄幻，也有韓國武俠條漫及日漫譯本，連載逐話更新。書目整體標為成人向。",
+        "en": "Second chances in another world, cultivation, revenge, and martial arts duels run through many of the longer series. Chinese fantasy serials appear alongside Korean martial arts webtoons and Japanese manga in Chinese translation. The catalogue is marked adult.",
+        "ja": "異世界への転移、修行を重ねた末の復讐、武侠ものの対決を描く長編が多い。中国の玄幻連載に加え、韓国の武侠ウェブトゥーンや日本の漫画も中国語訳で読める。書目全体は成人向け扱い。",
+        "ko": "다른 세계에서 다시 시작하는 이야기, 수련과 복수, 무림의 대결이 장편에 자주 등장한다. 중국 현환 연재와 함께 한국 무협 웹툰, 일본 만화의 중국어 번역이 올라온다. 전체 목록은 성인용으로 표시된다."
       }
     }
   },
@@ -21,19 +34,19 @@
     "defaultLocale": "zh-Hant",
     "texts": {
       "description": {
-        "zh-Hans": "嬉皮漫画是中文网络漫画网站，主要收录中国原创玄幻连载和韩国武侠条漫的中文译作。",
-        "zh-Hant": "嬉皮漫畫是中文網路漫畫網站，主要收錄中國原創玄幻連載和韓國武俠條漫的中文譯作。",
-        "en": "Xipi Manhua is a Chinese-language comics site focused on Chinese fantasy serials and translations of Korean martial arts webtoons.",
-        "ja": "嬉皮漫畫は中国語のウェブ漫画サイト。中国のオリジナル玄幻漫画と韓国の武侠ウェブ漫画の中国語訳を主に掲載する。",
-        "ko": "시피만화는 중국어 웹 만화 사이트로, 중국 창작 판타지 연재작과 한국 무협 웹툰의 중국어 번역본을 주로 싣는다."
+        "zh-Hans": "穿越重来、修炼复仇和江湖对决贯穿不少长篇。中文书目既有国产玄幻连载，也有韩国武侠条漫和日漫的译本，长篇连载逐话更新。书目整体标为成人向。",
+        "zh-Hant": "穿越重來、修煉復仇和江湖對決，是不少長篇的主線。中文書目有中國原創玄幻，也有韓國武俠條漫及日漫譯本，連載逐話更新。書目整體標為成人向。",
+        "en": "Second chances in another world, cultivation, revenge, and martial arts duels run through many of the longer series. Chinese fantasy serials appear alongside Korean martial arts webtoons and Japanese manga in Chinese translation. The catalogue is marked adult.",
+        "ja": "異世界への転移、修行を重ねた末の復讐、武侠ものの対決を描く長編が多い。中国の玄幻連載に加え、韓国の武侠ウェブトゥーンや日本の漫画も中国語訳で読める。書目全体は成人向け扱い。",
+        "ko": "다른 세계에서 다시 시작하는 이야기, 수련과 복수, 무림의 대결이 장편에 자주 등장한다. 중국 현환 연재와 함께 한국 무협 웹툰, 일본 만화의 중국어 번역이 올라온다. 전체 목록은 성인용으로 표시된다."
       }
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "嬉皮漫画是中文网络漫画网站，主要收录中国原创玄幻连载和韩国武侠条漫的中文译作。",
-    "zh-Hant": "嬉皮漫畫是中文網路漫畫網站，主要收錄中國原創玄幻連載和韓國武俠條漫的中文譯作。",
-    "en": "Xipi Manhua is a Chinese-language comics site focused on Chinese fantasy serials and translations of Korean martial arts webtoons.",
-    "ja": "嬉皮漫畫は中国語のウェブ漫画サイト。中国のオリジナル玄幻漫画と韓国の武侠ウェブ漫画の中国語訳を主に掲載する。",
-    "ko": "시피만화는 중국어 웹 만화 사이트로, 중국 창작 판타지 연재작과 한국 무협 웹툰의 중국어 번역본을 주로 싣는다."
+    "zh-Hans": "穿越重来、修炼复仇和江湖对决贯穿不少长篇。中文书目既有国产玄幻连载，也有韩国武侠条漫和日漫的译本，长篇连载逐话更新。书目整体标为成人向。",
+    "zh-Hant": "穿越重來、修煉復仇和江湖對決，是不少長篇的主線。中文書目有中國原創玄幻，也有韓國武俠條漫及日漫譯本，連載逐話更新。書目整體標為成人向。",
+    "en": "Second chances in another world, cultivation, revenge, and martial arts duels run through many of the longer series. Chinese fantasy serials appear alongside Korean martial arts webtoons and Japanese manga in Chinese translation. The catalogue is marked adult.",
+    "ja": "異世界への転移、修行を重ねた末の復讐、武侠ものの対決を描く長編が多い。中国の玄幻連載に加え、韓国の武侠ウェブトゥーンや日本の漫画も中国語訳で読める。書目全体は成人向け扱い。",
+    "ko": "다른 세계에서 다시 시작하는 이야기, 수련과 복수, 무림의 대결이 장편에 자주 등장한다. 중국 현환 연재와 함께 한국 무협 웹툰, 일본 만화의 중국어 번역이 올라온다. 전체 목록은 성인용으로 표시된다."
   }
 }

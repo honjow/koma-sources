@@ -2,7 +2,7 @@
   "id": "com.kiwiblitz.en.koma",
   "sourceId": "com.kiwiblitz.en.koma",
   "name": "Kiwi Blitz",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "language": "en",
   "homepage": "https://www.kiwiblitz.com",
   "author": "Koma source contributors",
@@ -39,11 +39,11 @@
         "ko": "Kiwi Blitz"
       },
       "description": {
-        "zh-Hans": "《Kiwi Blitz》是玛丽·卡格尔创作的英文科幻网络漫画，讲述近未来的青少年借助机甲打击犯罪的故事。",
-        "zh-Hant": "《Kiwi Blitz》是瑪麗·卡格爾創作的英文科幻網路漫畫，講述近未來的青少年借助機甲打擊犯罪的故事。",
-        "en": "Kiwi Blitz is an English-language science fiction webcomic by Mary Cagle about teenagers using mecha to fight crime in the near future.",
-        "ja": "『Kiwi Blitz』はメアリー・ケイグルによる英語のSFウェブ漫画で、近未来を舞台に、少年少女がロボットを使って犯罪に立ち向かう姿を描く。",
-        "ko": "《Kiwi Blitz》는 메리 케이글의 영어 SF 웹만화로, 가까운 미래에 청소년들이 로봇을 이용해 범죄에 맞서는 이야기를 다룬다."
+        "zh-Hans": "斯特菲开着奇异鸟造型的机甲，在近未来纽约和朋友一起打击犯罪。玛丽·卡格尔把美式超级英雄和日式机甲揉进这部英语长篇，作者目前标为休刊。",
+        "zh-Hant": "史蒂菲開著奇異鳥造型的機甲，在近未來紐約和朋友一起打擊犯罪。瑪麗・卡格爾在這部英語長篇裡揉合美式超級英雄和日式機甲，作者目前標示為停更。",
+        "en": "Steffi takes a kiwi-shaped mech onto the streets of near-future New York to fight crime with her friends. Mary Cagle’s long-form comic mixes American superheroes with Japanese mecha and is currently on hiatus.",
+        "ja": "近未来のニューヨークで、ステフィはキーウィ型のメカに乗り、仲間と犯罪に立ち向かう。アメコミのヒーローと日本のロボットアニメが出会うメアリー・ケイグルの英語長編。現在は休載中。",
+        "ko": "가까운 미래의 뉴욕에서 스테피는 키위새 모양의 로봇에 올라 친구들과 범죄에 맞선다. 미국식 슈퍼히어로와 일본 메카물이 만나는 메리 케이글의 영어 장편으로, 현재 휴재 중이다."
       }
     }
   },
@@ -255,11 +255,11 @@
         "ko": "연재 상태 미표기"
       },
       "source.description": {
-        "zh-Hans": "《Kiwi Blitz》是玛丽·卡格尔创作的英文科幻网络漫画，讲述近未来的青少年借助机甲打击犯罪的故事。",
-        "zh-Hant": "《Kiwi Blitz》是瑪麗·卡格爾創作的英文科幻網路漫畫，講述近未來的青少年借助機甲打擊犯罪的故事。",
-        "en": "Kiwi Blitz is an English-language science fiction webcomic by Mary Cagle about teenagers using mecha to fight crime in the near future.",
-        "ja": "『Kiwi Blitz』はメアリー・ケイグルによる英語のSFウェブ漫画で、近未来を舞台に、少年少女がロボットを使って犯罪に立ち向かう姿を描く。",
-        "ko": "《Kiwi Blitz》는 메리 케이글의 영어 SF 웹만화로, 가까운 미래에 청소년들이 로봇을 이용해 범죄에 맞서는 이야기를 다룬다."
+        "zh-Hans": "斯特菲开着奇异鸟造型的机甲，在近未来纽约和朋友一起打击犯罪。玛丽·卡格尔把美式超级英雄和日式机甲揉进这部英语长篇，作者目前标为休刊。",
+        "zh-Hant": "史蒂菲開著奇異鳥造型的機甲，在近未來紐約和朋友一起打擊犯罪。瑪麗・卡格爾在這部英語長篇裡揉合美式超級英雄和日式機甲，作者目前標示為停更。",
+        "en": "Steffi takes a kiwi-shaped mech onto the streets of near-future New York to fight crime with her friends. Mary Cagle’s long-form comic mixes American superheroes with Japanese mecha and is currently on hiatus.",
+        "ja": "近未来のニューヨークで、ステフィはキーウィ型のメカに乗り、仲間と犯罪に立ち向かう。アメコミのヒーローと日本のロボットアニメが出会うメアリー・ケイグルの英語長編。現在は休載中。",
+        "ko": "가까운 미래의 뉴욕에서 스테피는 키위새 모양의 로봇에 올라 친구들과 범죄에 맞선다. 미국식 슈퍼히어로와 일본 메카물이 만나는 메리 케이글의 영어 장편으로, 현재 휴재 중이다."
       }
     }
   },
@@ -280,10 +280,10 @@
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "《Kiwi Blitz》是玛丽·卡格尔创作的英文科幻网络漫画，讲述近未来的青少年借助机甲打击犯罪的故事。",
-    "zh-Hant": "《Kiwi Blitz》是瑪麗·卡格爾創作的英文科幻網路漫畫，講述近未來的青少年借助機甲打擊犯罪的故事。",
-    "en": "Kiwi Blitz is an English-language science fiction webcomic by Mary Cagle about teenagers using mecha to fight crime in the near future.",
-    "ja": "『Kiwi Blitz』はメアリー・ケイグルによる英語のSFウェブ漫画で、近未来を舞台に、少年少女がロボットを使って犯罪に立ち向かう姿を描く。",
-    "ko": "《Kiwi Blitz》는 메리 케이글의 영어 SF 웹만화로, 가까운 미래에 청소년들이 로봇을 이용해 범죄에 맞서는 이야기를 다룬다."
+    "zh-Hans": "斯特菲开着奇异鸟造型的机甲，在近未来纽约和朋友一起打击犯罪。玛丽·卡格尔把美式超级英雄和日式机甲揉进这部英语长篇，作者目前标为休刊。",
+    "zh-Hant": "史蒂菲開著奇異鳥造型的機甲，在近未來紐約和朋友一起打擊犯罪。瑪麗・卡格爾在這部英語長篇裡揉合美式超級英雄和日式機甲，作者目前標示為停更。",
+    "en": "Steffi takes a kiwi-shaped mech onto the streets of near-future New York to fight crime with her friends. Mary Cagle’s long-form comic mixes American superheroes with Japanese mecha and is currently on hiatus.",
+    "ja": "近未来のニューヨークで、ステフィはキーウィ型のメカに乗り、仲間と犯罪に立ち向かう。アメコミのヒーローと日本のロボットアニメが出会うメアリー・ケイグルの英語長編。現在は休載中。",
+    "ko": "가까운 미래의 뉴욕에서 스테피는 키위새 모양의 로봇에 올라 친구들과 범죄에 맞선다. 미국식 슈퍼히어로와 일본 메카물이 만나는 메리 케이글의 영어 장편으로, 현재 휴재 중이다."
   }
 }

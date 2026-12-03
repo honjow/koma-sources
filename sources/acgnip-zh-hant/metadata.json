@@ -1,6 +1,6 @@
 {
   "id": "com.acgnip.zh.hant.koma",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "author": "Koma source contributors",
   "name": "ACGNIP",
   "language": "zh-Hant",
@@ -197,11 +197,11 @@
         "ko": "ACGNIP 홍콩 만화"
       },
       "source.description": {
-        "zh-Hans": "ACGNIP是香港动漫资讯与漫画平台，刊载繁体中文香港漫画连载，并发布本地漫画家访谈及行业新闻。",
-        "zh-Hant": "ACGNIP是香港動漫資訊與漫畫平台，刊載繁體中文香港漫畫連載，並發布本地漫畫家訪談及業界新聞。",
-        "en": "ACGNIP is a Hong Kong comics and news platform that publishes Hong Kong comics in Traditional Chinese, interviews with local cartoonists, and industry news.",
-        "ja": "ACGNIPは香港の漫画・情報プラットフォーム。繁体字中国語による香港漫画の連載、地元漫画家へのインタビュー、業界ニュースを掲載する。",
-        "ko": "ACGNIP는 홍콩의 만화·뉴스 플랫폼으로, 번체 중국어 홍콩 만화 연재작과 현지 만화가 인터뷰, 업계 소식을 게재한다."
+        "zh-Hans": "香港动漫资讯与港漫平台，既有《封神纪》《拳皇14》等繁体中文连载，也发布本地漫画家访谈与行业新闻。",
+        "zh-Hant": "香港動漫資訊與港漫平台，既有《封神紀》《拳皇14》等繁體中文連載，也發布本地漫畫家訪談與業界新聞。",
+        "en": "Hong Kong comic and ACG hub serializing local titles like Feng Shen Ji and The King of Fighters XIV alongside creator interviews and industry news.",
+        "ja": "香港の漫画・アニメ情報サイト。『封神紀』『拳皇14』などの香港漫画連載に加え、地元漫画家のインタビューや業界ニュースも掲載する。",
+        "ko": "홍콩 만화·애니메이션 정보 사이트로, 《봉신기》《킹 오브 파이터즈 14》 등 현지 연재작과 작가 인터뷰·업계 소식을 함께 전한다."
       },
       "source.author": {
         "zh-Hans": "Koma source contributors",
@@ -225,22 +225,22 @@
     }
   ],
   "localizedDescriptions": {
-    "zh-Hans": "ACGNIP是香港动漫资讯与漫画平台，刊载繁体中文香港漫画连载，并发布本地漫画家访谈及行业新闻。",
-    "zh-Hant": "ACGNIP是香港動漫資訊與漫畫平台，刊載繁體中文香港漫畫連載，並發布本地漫畫家訪談及業界新聞。",
-    "en": "ACGNIP is a Hong Kong comics and news platform that publishes Hong Kong comics in Traditional Chinese, interviews with local cartoonists, and industry news.",
-    "ja": "ACGNIPは香港の漫画・情報プラットフォーム。繁体字中国語による香港漫画の連載、地元漫画家へのインタビュー、業界ニュースを掲載する。",
-    "ko": "ACGNIP는 홍콩의 만화·뉴스 플랫폼으로, 번체 중국어 홍콩 만화 연재작과 현지 만화가 인터뷰, 업계 소식을 게재한다."
+    "zh-Hans": "香港动漫资讯与港漫平台，既有《封神纪》《拳皇14》等繁体中文连载，也发布本地漫画家访谈与行业新闻。",
+    "zh-Hant": "香港動漫資訊與港漫平台，既有《封神紀》《拳皇14》等繁體中文連載，也發布本地漫畫家訪談與業界新聞。",
+    "en": "Hong Kong comic and ACG hub serializing local titles like Feng Shen Ji and The King of Fighters XIV alongside creator interviews and industry news.",
+    "ja": "香港の漫画・アニメ情報サイト。『封神紀』『拳皇14』などの香港漫画連載に加え、地元漫画家のインタビューや業界ニュースも掲載する。",
+    "ko": "홍콩 만화·애니메이션 정보 사이트로, 《봉신기》《킹 오브 파이터즈 14》 등 현지 연재작과 작가 인터뷰·업계 소식을 함께 전한다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hant",
     "texts": {
       "description": {
-        "zh-Hans": "ACGNIP是香港动漫资讯与漫画平台，刊载繁体中文香港漫画连载，并发布本地漫画家访谈及行业新闻。",
-        "zh-Hant": "ACGNIP是香港動漫資訊與漫畫平台，刊載繁體中文香港漫畫連載，並發布本地漫畫家訪談及業界新聞。",
-        "en": "ACGNIP is a Hong Kong comics and news platform that publishes Hong Kong comics in Traditional Chinese, interviews with local cartoonists, and industry news.",
-        "ja": "ACGNIPは香港の漫画・情報プラットフォーム。繁体字中国語による香港漫画の連載、地元漫画家へのインタビュー、業界ニュースを掲載する。",
-        "ko": "ACGNIP는 홍콩의 만화·뉴스 플랫폼으로, 번체 중국어 홍콩 만화 연재작과 현지 만화가 인터뷰, 업계 소식을 게재한다."
+        "zh-Hans": "香港动漫资讯与港漫平台，既有《封神纪》《拳皇14》等繁体中文连载，也发布本地漫画家访谈与行业新闻。",
+        "zh-Hant": "香港動漫資訊與港漫平台，既有《封神紀》《拳皇14》等繁體中文連載，也發布本地漫畫家訪談與業界新聞。",
+        "en": "Hong Kong comic and ACG hub serializing local titles like Feng Shen Ji and The King of Fighters XIV alongside creator interviews and industry news.",
+        "ja": "香港の漫画・アニメ情報サイト。『封神紀』『拳皇14』などの香港漫画連載に加え、地元漫画家のインタビューや業界ニュースも掲載する。",
+        "ko": "홍콩 만화·애니메이션 정보 사이트로, 《봉신기》《킹 오브 파이터즈 14》 등 현지 연재작과 작가 인터뷰·업계 소식을 함께 전한다."
       }
     }
   }

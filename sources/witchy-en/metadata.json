@@ -1,15 +1,15 @@
 {
   "localizedDescriptions": {
-    "zh-Hans": "澳大利亚漫画家阿里尔·里斯创作的英文奇幻网络漫画，描绘魔力由头发长度决定的女巫王国。",
-    "zh-Hant": "澳洲漫畫家阿里爾·里斯創作的英文奇幻網路漫畫，描繪魔力由頭髮長度決定的女巫王國。",
-    "en": "Witchy is an English-language fantasy webcomic by Australian cartoonist Ariel Ries, set in a kingdom where hair length determines magical power.",
-    "ja": "『Witchy』はオーストラリアの漫画家アリエル・リースによる英語のファンタジー漫画。髪の長さで魔力が決まる魔女の王国を舞台とする。",
-    "ko": "《Witchy》는 호주 만화가 에리얼 리스의 영어 판타지 웹코믹으로, 머리카락의 길이가 마력을 결정하는 마녀 왕국을 배경으로 한다."
+    "zh-Hans": "在海亚林王国，头发越长，魔力越强，长到被王国视为威胁却会招来追捕。征召令下来，年轻女巫妮妮芙得决定要不要加入牵涉父亲之死的卫队。阿里尔·斯拉梅特·里斯创作的英文奇幻，这里收录作者公开的编号正篇。",
+    "zh-Hant": "在海亞林王國，頭髮越長，魔力越強，長到讓王國忌憚卻會招來追捕。徵召令一下，年輕女巫妮妮芙得決定是否加入牽涉父親之死的衛隊。阿里爾・斯拉梅特・里斯創作的英語奇幻，收錄作者公開的編號正篇。",
+    "en": "In Hyalin, longer hair means stronger magic, and hair judged too long can make you an enemy of the kingdom. When conscription comes around, young witch Nyneve has to decide whether to join the guard implicated in her father’s death. Reading covers the publicly posted, numbered story pages of Ariel Slamet Ries’s English-language fantasy.",
+    "ja": "魔女の国ハイアリンでは髪が長いほど魔力が強いが、長すぎれば国の敵と見なされる。徴兵を前に、若い魔女ナイニーヴは父の死に関わった衛兵隊に入るかどうかを迫られる。アリエル・スラメット・リースによる英語のファンタジーで、番号付きの公開本編を読める。",
+    "ko": "하이알린 왕국에서는 머리카락이 길수록 마력이 강해진다. 하지만 너무 길다고 판단되면 왕국의 적이 된다. 징집을 앞둔 젊은 마녀 나이니브는 아버지의 죽음에 연루된 마녀 경비대에 들어갈지 결정해야 한다. 에리얼 슬라메트 리스의 영어 판타지로, 번호가 붙은 공개 본편을 읽을 수 있다."
   },
   "id": "com.witchy.en.koma",
   "sourceId": "com.witchy.en.koma",
   "name": "Witchy",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "language": "en",
   "homepage": "https://www.witchycomic.com/comic/archive",
   "author": "Koma source contributors",
@@ -46,11 +46,11 @@
         "ko": "Witchy"
       },
       "description": {
-        "zh-Hans": "澳大利亚漫画家阿里尔·里斯创作的英文奇幻网络漫画，描绘魔力由头发长度决定的女巫王国。",
-        "zh-Hant": "澳洲漫畫家阿里爾·里斯創作的英文奇幻網路漫畫，描繪魔力由頭髮長度決定的女巫王國。",
-        "en": "Witchy is an English-language fantasy webcomic by Australian cartoonist Ariel Ries, set in a kingdom where hair length determines magical power.",
-        "ja": "『Witchy』はオーストラリアの漫画家アリエル・リースによる英語のファンタジー漫画。髪の長さで魔力が決まる魔女の王国を舞台とする。",
-        "ko": "《Witchy》는 호주 만화가 에리얼 리스의 영어 판타지 웹코믹으로, 머리카락의 길이가 마력을 결정하는 마녀 왕국을 배경으로 한다."
+        "zh-Hans": "在海亚林王国，头发越长，魔力越强，长到被王国视为威胁却会招来追捕。征召令下来，年轻女巫妮妮芙得决定要不要加入牵涉父亲之死的卫队。阿里尔·斯拉梅特·里斯创作的英文奇幻，这里收录作者公开的编号正篇。",
+        "zh-Hant": "在海亞林王國，頭髮越長，魔力越強，長到讓王國忌憚卻會招來追捕。徵召令一下，年輕女巫妮妮芙得決定是否加入牽涉父親之死的衛隊。阿里爾・斯拉梅特・里斯創作的英語奇幻，收錄作者公開的編號正篇。",
+        "en": "In Hyalin, longer hair means stronger magic, and hair judged too long can make you an enemy of the kingdom. When conscription comes around, young witch Nyneve has to decide whether to join the guard implicated in her father’s death. Reading covers the publicly posted, numbered story pages of Ariel Slamet Ries’s English-language fantasy.",
+        "ja": "魔女の国ハイアリンでは髪が長いほど魔力が強いが、長すぎれば国の敵と見なされる。徴兵を前に、若い魔女ナイニーヴは父の死に関わった衛兵隊に入るかどうかを迫られる。アリエル・スラメット・リースによる英語のファンタジーで、番号付きの公開本編を読める。",
+        "ko": "하이알린 왕국에서는 머리카락이 길수록 마력이 강해진다. 하지만 너무 길다고 판단되면 왕국의 적이 된다. 징집을 앞둔 젊은 마녀 나이니브는 아버지의 죽음에 연루된 마녀 경비대에 들어갈지 결정해야 한다. 에리얼 슬라메트 리스의 영어 판타지로, 번호가 붙은 공개 본편을 읽을 수 있다."
       }
     }
   },
@@ -248,11 +248,11 @@
         "ko": "최신순"
       },
       "source.description": {
-        "zh-Hans": "澳大利亚漫画家阿里尔·里斯创作的英文奇幻网络漫画，描绘魔力由头发长度决定的女巫王国。",
-        "zh-Hant": "澳洲漫畫家阿里爾·里斯創作的英文奇幻網路漫畫，描繪魔力由頭髮長度決定的女巫王國。",
-        "en": "Witchy is an English-language fantasy webcomic by Australian cartoonist Ariel Ries, set in a kingdom where hair length determines magical power.",
-        "ja": "『Witchy』はオーストラリアの漫画家アリエル・リースによる英語のファンタジー漫画。髪の長さで魔力が決まる魔女の王国を舞台とする。",
-        "ko": "《Witchy》는 호주 만화가 에리얼 리스의 영어 판타지 웹코믹으로, 머리카락의 길이가 마력을 결정하는 마녀 왕국을 배경으로 한다."
+        "zh-Hans": "在海亚林王国，头发越长，魔力越强，长到被王国视为威胁却会招来追捕。征召令下来，年轻女巫妮妮芙得决定要不要加入牵涉父亲之死的卫队。阿里尔·斯拉梅特·里斯创作的英文奇幻，这里收录作者公开的编号正篇。",
+        "zh-Hant": "在海亞林王國，頭髮越長，魔力越強，長到讓王國忌憚卻會招來追捕。徵召令一下，年輕女巫妮妮芙得決定是否加入牽涉父親之死的衛隊。阿里爾・斯拉梅特・里斯創作的英語奇幻，收錄作者公開的編號正篇。",
+        "en": "In Hyalin, longer hair means stronger magic, and hair judged too long can make you an enemy of the kingdom. When conscription comes around, young witch Nyneve has to decide whether to join the guard implicated in her father’s death. Reading covers the publicly posted, numbered story pages of Ariel Slamet Ries’s English-language fantasy.",
+        "ja": "魔女の国ハイアリンでは髪が長いほど魔力が強いが、長すぎれば国の敵と見なされる。徴兵を前に、若い魔女ナイニーヴは父の死に関わった衛兵隊に入るかどうかを迫られる。アリエル・スラメット・リースによる英語のファンタジーで、番号付きの公開本編を読める。",
+        "ko": "하이알린 왕국에서는 머리카락이 길수록 마력이 강해진다. 하지만 너무 길다고 판단되면 왕국의 적이 된다. 징집을 앞둔 젊은 마녀 나이니브는 아버지의 죽음에 연루된 마녀 경비대에 들어갈지 결정해야 한다. 에리얼 슬라메트 리스의 영어 판타지로, 번호가 붙은 공개 본편을 읽을 수 있다."
       },
       "status.ongoing": {
         "zh-Hans": "连载中",

@@ -5,7 +5,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     language: "fi",
     version: env!("CARGO_PKG_VERSION"),
     api_version: "0.2",
-    description: "The Finnish section of Comic Fury, an independent webcomic hosting community, lists comics published in Finnish on sites run by their creators.",
+    description: "Creators publishing in Finnish run their own comic sites on Comic Fury. Animal fantasy appears in both original and fan-made serials, with each creator setting their own update pace.",
     author: "Koma source contributors",
     content_rating: "unknown",
 };

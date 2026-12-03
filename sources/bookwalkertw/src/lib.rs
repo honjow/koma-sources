@@ -34,7 +34,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh-Hant",
     author: "Koma",
-    description: "臺灣電子書店BOOK☆WALKER的漫畫書目，涵蓋日本漫畫的繁體中文版及臺灣原創漫畫，並刊載部分試閱章節。",
+    description: "台灣角川旗下的正版電子書店，匯集台版日漫與台灣原創單行本；部分冊次支援試閱，完整閱讀需綁定已購帳號。",
     content_rating: "unknown",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

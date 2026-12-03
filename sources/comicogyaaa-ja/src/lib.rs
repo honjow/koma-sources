@@ -62,7 +62,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     language: "ja",
     version: env!("CARGO_PKG_VERSION"),
     api_version: "0.2",
-    description: "COMIC OGYAAA!!は集英社グループのホーム社が運営するウェブ漫画サイトで、オリジナル連載や読み切りを掲載する。",
+    description: "邦画好きの女子高生が部活で映画の魅力をまくしたてる『邦画プレゼン女子高生 邦キチ！ 映子さん』。集英社グループのホーム社が、こうしたオリジナル連載と読み切りを掲載する。",
     author: "Koma source contributors",
     content_rating: "safe",
 };

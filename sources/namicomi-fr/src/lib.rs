@@ -19,7 +19,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "fr",
     author: "Koma source contributors",
-    description: "The French catalog of NamiComi, a platform for self-published comics. It lists works published by their creators, some of which also have editions in other languages.",
+    description: "An offbeat joke told in a few panels, a low-key romance, a full fantasy adventure: all turn up among NamiComi’s indie comics in French. Read the public chapters of French originals and translations.",
     content_rating: "safe",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

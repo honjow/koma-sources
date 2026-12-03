@@ -18,11 +18,11 @@
     "defaultLocale": "en",
     "messages": {
       "source.description": {
-        "zh-Hans": "数字漫画发行平台 GlobalComix 的德语目录，收录独立创作者以该语言发表的作品。",
-        "zh-Hant": "數位漫畫發行平台 GlobalComix 的德語目錄，收錄獨立創作者以該語言發表的作品。",
-        "en": "The German-language catalogue of the digital comics platform GlobalComix includes works published by independent creators.",
-        "ja": "デジタル漫画配信プラットフォーム GlobalComix のドイツ語カタログ。独立系の作家が発表した漫画を収録する。",
-        "ko": "디지털 만화 출판 플랫폼 글로벌코믹스의 독일어 카탈로그로, 독립 창작자가 발표한 만화를 수록한다."
+        "zh-Hans": "GlobalComix 的德语书目收录独立漫画，包括科幻作品，也有海外漫画的德语译本。平台汇集出版社与个人作者发行的分页漫画和竖向条漫。可读公开章节与试读，付费部分须在原站解锁。",
+        "zh-Hant": "GlobalComix 的德語書目收錄獨立漫畫，包括科幻作品，也有海外漫畫的德語譯本。平台匯集出版社與個人作者發行的分頁漫畫和直式條漫。可讀公開章節與試閱，付費部分須在原站解鎖。",
+        "en": "GlobalComix’s German catalogue includes independent comics such as science fiction and German translations of work from abroad. The platform carries page-format and vertical comics from publishers and independent creators. Public chapters and previews are readable here. Paid releases must be unlocked on the platform.",
+        "ja": "GlobalComixのドイツ語カタログには、SFなどのインディー漫画と海外作品のドイツ語訳が並ぶ。出版社や個人作家がページ形式と縦読み形式で配信する。公開話と試し読みが読め、有料分は配信元での解放が必要。",
+        "ko": "GlobalComix의 독일어 목록에는 SF를 비롯한 독립 만화와 해외 작품의 독일어 번역본이 있다. 플랫폼에는 출판사와 개인 작가가 발행하는 페이지형 만화와 세로 스크롤 만화가 실린다. 공개 회차와 미리보기만 읽을 수 있으며 유료분은 원 사이트에서 잠금 해제해야 한다."
       },
       "listing.popular": {
         "zh-Hans": "热门漫画",
@@ -190,11 +190,11 @@
         "ko": "GlobalComix"
       },
       "description": {
-        "zh-Hans": "数字漫画发行平台 GlobalComix 的德语目录，收录独立创作者以该语言发表的作品。",
-        "zh-Hant": "數位漫畫發行平台 GlobalComix 的德語目錄，收錄獨立創作者以該語言發表的作品。",
-        "en": "The German-language catalogue of the digital comics platform GlobalComix includes works published by independent creators.",
-        "ja": "デジタル漫画配信プラットフォーム GlobalComix のドイツ語カタログ。独立系の作家が発表した漫画を収録する。",
-        "ko": "디지털 만화 출판 플랫폼 글로벌코믹스의 독일어 카탈로그로, 독립 창작자가 발표한 만화를 수록한다."
+        "zh-Hans": "GlobalComix 的德语书目收录独立漫画，包括科幻作品，也有海外漫画的德语译本。平台汇集出版社与个人作者发行的分页漫画和竖向条漫。可读公开章节与试读，付费部分须在原站解锁。",
+        "zh-Hant": "GlobalComix 的德語書目收錄獨立漫畫，包括科幻作品，也有海外漫畫的德語譯本。平台匯集出版社與個人作者發行的分頁漫畫和直式條漫。可讀公開章節與試閱，付費部分須在原站解鎖。",
+        "en": "GlobalComix’s German catalogue includes independent comics such as science fiction and German translations of work from abroad. The platform carries page-format and vertical comics from publishers and independent creators. Public chapters and previews are readable here. Paid releases must be unlocked on the platform.",
+        "ja": "GlobalComixのドイツ語カタログには、SFなどのインディー漫画と海外作品のドイツ語訳が並ぶ。出版社や個人作家がページ形式と縦読み形式で配信する。公開話と試し読みが読め、有料分は配信元での解放が必要。",
+        "ko": "GlobalComix의 독일어 목록에는 SF를 비롯한 독립 만화와 해외 작품의 독일어 번역본이 있다. 플랫폼에는 출판사와 개인 작가가 발행하는 페이지형 만화와 세로 스크롤 만화가 실린다. 공개 회차와 미리보기만 읽을 수 있으며 유료분은 원 사이트에서 잠금 해제해야 한다."
       },
       "author": {
         "zh-Hans": "Koma 书源贡献者",
@@ -208,12 +208,12 @@
   "id": "com.globalcomix.de.koma",
   "nsfw": true,
   "contentRating": "nsfw",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "localizedDescriptions": {
-    "zh-Hans": "数字漫画发行平台 GlobalComix 的德语目录，收录独立创作者以该语言发表的作品。",
-    "zh-Hant": "數位漫畫發行平台 GlobalComix 的德語目錄，收錄獨立創作者以該語言發表的作品。",
-    "en": "The German-language catalogue of the digital comics platform GlobalComix includes works published by independent creators.",
-    "ja": "デジタル漫画配信プラットフォーム GlobalComix のドイツ語カタログ。独立系の作家が発表した漫画を収録する。",
-    "ko": "디지털 만화 출판 플랫폼 글로벌코믹스의 독일어 카탈로그로, 독립 창작자가 발표한 만화를 수록한다."
+    "zh-Hans": "GlobalComix 的德语书目收录独立漫画，包括科幻作品，也有海外漫画的德语译本。平台汇集出版社与个人作者发行的分页漫画和竖向条漫。可读公开章节与试读，付费部分须在原站解锁。",
+    "zh-Hant": "GlobalComix 的德語書目收錄獨立漫畫，包括科幻作品，也有海外漫畫的德語譯本。平台匯集出版社與個人作者發行的分頁漫畫和直式條漫。可讀公開章節與試閱，付費部分須在原站解鎖。",
+    "en": "GlobalComix’s German catalogue includes independent comics such as science fiction and German translations of work from abroad. The platform carries page-format and vertical comics from publishers and independent creators. Public chapters and previews are readable here. Paid releases must be unlocked on the platform.",
+    "ja": "GlobalComixのドイツ語カタログには、SFなどのインディー漫画と海外作品のドイツ語訳が並ぶ。出版社や個人作家がページ形式と縦読み形式で配信する。公開話と試し読みが読め、有料分は配信元での解放が必要。",
+    "ko": "GlobalComix의 독일어 목록에는 SF를 비롯한 독립 만화와 해외 작품의 독일어 번역본이 있다. 플랫폼에는 출판사와 개인 작가가 발행하는 페이지형 만화와 세로 스크롤 만화가 실린다. 공개 회차와 미리보기만 읽을 수 있으며 유료분은 원 사이트에서 잠금 해제해야 한다."
   }
 }

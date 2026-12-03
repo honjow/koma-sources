@@ -9,7 +9,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "米哈游在《原神》官网发布的中文漫画，以游戏主线前的蒙德为背景，讲述安柏与柯莱的故事。",
+    description: "米哈游创作的《原神》前传。游戏主线开始前，柯莱来到蒙德，与侦察骑士安柏相遇，她的往事也随之揭开。",
     content_rating: "unknown",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

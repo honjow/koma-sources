@@ -2,7 +2,7 @@
   "id": "com.namicomi.hu.koma",
   "sourceId": "com.namicomi.hu.koma",
   "name": "NamiComi",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "language": "hu",
   "homepage": "https://namicomi.com/hu",
   "nsfw": false,
@@ -623,11 +623,11 @@
         "ko": "4컷 만화"
       },
       "source.description": {
-        "zh-Hans": "独立漫画自出版平台 NamiComi 的匈牙利语书目，收录创作者发布的作品，部分作品另有其他语种版本。",
-        "zh-Hant": "獨立漫畫自出版平台 NamiComi 的匈牙利語書目，收錄創作者發表的作品，部分作品另有其他語言版本。",
-        "en": "The Hungarian catalog of NamiComi, a platform for self-published comics. It lists works published by their creators, some of which also have editions in other languages.",
-        "ja": "漫画の自主出版プラットフォームNamiComiのハンガリー語作品一覧。作者が公開した漫画を収録し、一部の作品には他言語版もある。",
-        "ko": "만화 자가 출판 플랫폼 NamiComi의 헝가리어 작품 목록이다. 창작자가 직접 공개한 만화를 수록하며, 일부 작품은 다른 언어로도 발행된다."
+        "zh-Hans": "时间错乱的青春奇幻、动物开口说话的短漫，都能用匈牙利语读到。既有独立作者的匈语原创，也有译本，可读公开章节。",
+        "zh-Hant": "時間錯亂的青春奇幻與擬人短漫，讓這份匈牙利語書目有了不同的閱讀節奏。獨立作者的匈語原創和譯本都能讀到公開回次。",
+        "en": "Time-bending teen fantasy sits alongside oddball cartoons about talking animals in NamiComi’s Hungarian catalogue. Public chapters are available from both Hungarian originals and indie comics in translation.",
+        "ja": "時間が歪む青春ファンタジーと、動物がしゃべる風変わりな短編。NamiComiのハンガリー語には、自主制作のオリジナルと翻訳の両方があり、公開話を読める。",
+        "ko": "시간이 뒤틀리는 청춘 판타지와 동물이 말을 하는 엉뚱한 단편이 헝가리어 목록에 함께 실린다. 헝가리어 창작 만화와 독립 만화 번역본 중 공개 회차를 읽을 수 있다."
       },
       "source.name": {
         "zh-Hans": "NamiComi",
@@ -796,11 +796,11 @@
         "ko": "NamiComi"
       },
       "description": {
-        "zh-Hans": "独立漫画自出版平台 NamiComi 的匈牙利语书目，收录创作者发布的作品，部分作品另有其他语种版本。",
-        "zh-Hant": "獨立漫畫自出版平台 NamiComi 的匈牙利語書目，收錄創作者發表的作品，部分作品另有其他語言版本。",
-        "en": "The Hungarian catalog of NamiComi, a platform for self-published comics. It lists works published by their creators, some of which also have editions in other languages.",
-        "ja": "漫画の自主出版プラットフォームNamiComiのハンガリー語作品一覧。作者が公開した漫画を収録し、一部の作品には他言語版もある。",
-        "ko": "만화 자가 출판 플랫폼 NamiComi의 헝가리어 작품 목록이다. 창작자가 직접 공개한 만화를 수록하며, 일부 작품은 다른 언어로도 발행된다."
+        "zh-Hans": "时间错乱的青春奇幻、动物开口说话的短漫，都能用匈牙利语读到。既有独立作者的匈语原创，也有译本，可读公开章节。",
+        "zh-Hant": "時間錯亂的青春奇幻與擬人短漫，讓這份匈牙利語書目有了不同的閱讀節奏。獨立作者的匈語原創和譯本都能讀到公開回次。",
+        "en": "Time-bending teen fantasy sits alongside oddball cartoons about talking animals in NamiComi’s Hungarian catalogue. Public chapters are available from both Hungarian originals and indie comics in translation.",
+        "ja": "時間が歪む青春ファンタジーと、動物がしゃべる風変わりな短編。NamiComiのハンガリー語には、自主制作のオリジナルと翻訳の両方があり、公開話を読める。",
+        "ko": "시간이 뒤틀리는 청춘 판타지와 동물이 말을 하는 엉뚱한 단편이 헝가리어 목록에 함께 실린다. 헝가리어 창작 만화와 독립 만화 번역본 중 공개 회차를 읽을 수 있다."
       },
       "author": {
         "zh-Hans": "Koma 书源贡献者",
@@ -855,10 +855,10 @@
     }
   ],
   "localizedDescriptions": {
-    "zh-Hans": "独立漫画自出版平台 NamiComi 的匈牙利语书目，收录创作者发布的作品，部分作品另有其他语种版本。",
-    "zh-Hant": "獨立漫畫自出版平台 NamiComi 的匈牙利語書目，收錄創作者發表的作品，部分作品另有其他語言版本。",
-    "en": "The Hungarian catalog of NamiComi, a platform for self-published comics. It lists works published by their creators, some of which also have editions in other languages.",
-    "ja": "漫画の自主出版プラットフォームNamiComiのハンガリー語作品一覧。作者が公開した漫画を収録し、一部の作品には他言語版もある。",
-    "ko": "만화 자가 출판 플랫폼 NamiComi의 헝가리어 작품 목록이다. 창작자가 직접 공개한 만화를 수록하며, 일부 작품은 다른 언어로도 발행된다."
+    "zh-Hans": "时间错乱的青春奇幻、动物开口说话的短漫，都能用匈牙利语读到。既有独立作者的匈语原创，也有译本，可读公开章节。",
+    "zh-Hant": "時間錯亂的青春奇幻與擬人短漫，讓這份匈牙利語書目有了不同的閱讀節奏。獨立作者的匈語原創和譯本都能讀到公開回次。",
+    "en": "Time-bending teen fantasy sits alongside oddball cartoons about talking animals in NamiComi’s Hungarian catalogue. Public chapters are available from both Hungarian originals and indie comics in translation.",
+    "ja": "時間が歪む青春ファンタジーと、動物がしゃべる風変わりな短編。NamiComiのハンガリー語には、自主制作のオリジナルと翻訳の両方があり、公開話を読める。",
+    "ko": "시간이 뒤틀리는 청춘 판타지와 동물이 말을 하는 엉뚱한 단편이 헝가리어 목록에 함께 실린다. 헝가리어 창작 만화와 독립 만화 번역본 중 공개 회차를 읽을 수 있다."
   }
 }

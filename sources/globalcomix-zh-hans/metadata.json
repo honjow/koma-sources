@@ -1,22 +1,22 @@
 {
-  "version": "0.1.11",
+  "version": "0.1.12",
   "localizedDescriptions": {
-    "zh-Hans": "数字漫画平台 GlobalComix 的简体中文目录，收录独立创作者发布的分页漫画和纵向条漫。",
-    "zh-Hant": "數位漫畫平台 GlobalComix 的簡體中文目錄，收錄獨立創作者發布的分頁漫畫和直式條漫。",
-    "en": "The Simplified Chinese catalogue of GlobalComix includes paginated and vertical-scroll comics published by independent creators.",
-    "ja": "GlobalComix の簡体字中国語カタログ。独立系の作家が発表したページ形式の漫画や縦読み漫画を収録する。",
-    "ko": "글로벌코믹스의 간체 중국어 카탈로그로, 독립 창작자가 발표한 페이지형 만화와 세로형 웹툰을 수록한다."
+    "zh-Hans": "简体中文书目并列独立作者的原创与出版社发行的中文版，从传统分页漫画到竖向条漫都能看到。阅读限于 GlobalComix 公开的正文和试读，付费章节须在原站解锁。",
+    "zh-Hant": "簡體中文書目並列獨立作者的原創與出版社發行的中文版，從傳統分頁漫畫到直式條漫都有。閱讀限於 GlobalComix 公開的正文與試閱，付費章節須在原站解鎖。",
+    "en": "The Simplified Chinese catalogue pairs indie originals with Chinese editions released by publishers, from traditional page comics to vertical webcomics. Reading here is limited to chapters and previews made public by GlobalComix. Paid chapters must be unlocked on the platform.",
+    "ja": "簡体字中国語のカタログには、インディー作家のオリジナルと出版社が配信する中国語版が並ぶ。ページ形式の漫画も縦読み漫画もあり、閲覧はGlobalComixの公開話と試し読みまで。有料話は配信元での解放が必要。",
+    "ko": "중국어 간체 목록에는 독립 작가의 창작 만화와 출판사에서 발행한 중국어판이 나란히 있다. 일반 페이지형 만화부터 세로 스크롤 만화까지 있으며, GlobalComix가 공개한 회차와 미리보기만 읽을 수 있다. 유료 회차는 원 사이트에서 잠금 해제해야 한다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hant",
     "texts": {
       "description": {
-        "zh-Hans": "数字漫画平台 GlobalComix 的简体中文目录，收录独立创作者发布的分页漫画和纵向条漫。",
-        "zh-Hant": "數位漫畫平台 GlobalComix 的簡體中文目錄，收錄獨立創作者發布的分頁漫畫和直式條漫。",
-        "en": "The Simplified Chinese catalogue of GlobalComix includes paginated and vertical-scroll comics published by independent creators.",
-        "ja": "GlobalComix の簡体字中国語カタログ。独立系の作家が発表したページ形式の漫画や縦読み漫画を収録する。",
-        "ko": "글로벌코믹스의 간체 중국어 카탈로그로, 독립 창작자가 발표한 페이지형 만화와 세로형 웹툰을 수록한다."
+        "zh-Hans": "简体中文书目并列独立作者的原创与出版社发行的中文版，从传统分页漫画到竖向条漫都能看到。阅读限于 GlobalComix 公开的正文和试读，付费章节须在原站解锁。",
+        "zh-Hant": "簡體中文書目並列獨立作者的原創與出版社發行的中文版，從傳統分頁漫畫到直式條漫都有。閱讀限於 GlobalComix 公開的正文與試閱，付費章節須在原站解鎖。",
+        "en": "The Simplified Chinese catalogue pairs indie originals with Chinese editions released by publishers, from traditional page comics to vertical webcomics. Reading here is limited to chapters and previews made public by GlobalComix. Paid chapters must be unlocked on the platform.",
+        "ja": "簡体字中国語のカタログには、インディー作家のオリジナルと出版社が配信する中国語版が並ぶ。ページ形式の漫画も縦読み漫画もあり、閲覧はGlobalComixの公開話と試し読みまで。有料話は配信元での解放が必要。",
+        "ko": "중국어 간체 목록에는 독립 작가의 창작 만화와 출판사에서 발행한 중국어판이 나란히 있다. 일반 페이지형 만화부터 세로 스크롤 만화까지 있으며, GlobalComix가 공개한 회차와 미리보기만 읽을 수 있다. 유료 회차는 원 사이트에서 잠금 해제해야 한다."
       }
     }
   },
@@ -25,18 +25,23 @@
     "zh-Hant": "GlobalComix",
     "en": "GlobalComix"
   },
-  "comments": {"version": 1, "scopes": ["chapter"]},
+  "comments": {
+    "version": 1,
+    "scopes": [
+      "chapter"
+    ]
+  },
   "homepage": "https://globalcomix.com",
   "localization": {
     "version": 1,
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "数字漫画平台 GlobalComix 的简体中文目录，收录独立创作者发布的分页漫画和纵向条漫。",
-        "zh-Hant": "數位漫畫平台 GlobalComix 的簡體中文目錄，收錄獨立創作者發布的分頁漫畫和直式條漫。",
-        "en": "The Simplified Chinese catalogue of GlobalComix includes paginated and vertical-scroll comics published by independent creators.",
-        "ja": "GlobalComix の簡体字中国語カタログ。独立系の作家が発表したページ形式の漫画や縦読み漫画を収録する。",
-        "ko": "글로벌코믹스의 간체 중국어 카탈로그로, 독립 창작자가 발표한 페이지형 만화와 세로형 웹툰을 수록한다."
+        "zh-Hans": "简体中文书目并列独立作者的原创与出版社发行的中文版，从传统分页漫画到竖向条漫都能看到。阅读限于 GlobalComix 公开的正文和试读，付费章节须在原站解锁。",
+        "zh-Hant": "簡體中文書目並列獨立作者的原創與出版社發行的中文版，從傳統分頁漫畫到直式條漫都有。閱讀限於 GlobalComix 公開的正文與試閱，付費章節須在原站解鎖。",
+        "en": "The Simplified Chinese catalogue pairs indie originals with Chinese editions released by publishers, from traditional page comics to vertical webcomics. Reading here is limited to chapters and previews made public by GlobalComix. Paid chapters must be unlocked on the platform.",
+        "ja": "簡体字中国語のカタログには、インディー作家のオリジナルと出版社が配信する中国語版が並ぶ。ページ形式の漫画も縦読み漫画もあり、閲覧はGlobalComixの公開話と試し読みまで。有料話は配信元での解放が必要。",
+        "ko": "중국어 간체 목록에는 독립 작가의 창작 만화와 출판사에서 발행한 중국어판이 나란히 있다. 일반 페이지형 만화부터 세로 스크롤 만화까지 있으며, GlobalComix가 공개한 회차와 미리보기만 읽을 수 있다. 유료 회차는 원 사이트에서 잠금 해제해야 한다."
       }
     }
   }

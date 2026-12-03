@@ -2,7 +2,7 @@
   "id": "com.comicnettai.ja.koma",
   "sourceId": "com.comicnettai.ja.koma",
   "name": "COMIC熱帯",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "language": "ja",
   "homepage": "https://www.comicnettai.com",
   "nsfw": false,
@@ -203,11 +203,11 @@
         "ko": "COMIC熱帯"
       },
       "source.description": {
-        "zh-Hans": "日本光文社创办的日语网络漫画杂志，刊载原创连载及改编漫画，并出版漫画单行本。",
-        "zh-Hant": "日本光文社創辦的日語網路漫畫雜誌，刊載原創連載及改編漫畫，並出版漫畫單行本。",
-        "en": "COMIC Nettai is a Japanese web manga magazine from Kobunsha. It publishes original serials and adaptations, with some titles issued in collected volumes.",
-        "ja": "COMIC熱帯は光文社のウェブ漫画誌で、オリジナル連載やコミカライズ作品を掲載し、一部を単行本として刊行する。",
-        "ko": "코믹 넷타이는 일본 고분샤의 웹 만화 잡지로, 오리지널 만화와 각색 만화를 연재하며 일부 작품을 단행본으로 출간한다."
+        "zh-Hans": "辣妹和上班族结伴吃立食荞麦面，一对姐妹踏遍日本的冷门景点。光文社的原创连载里，这些小爱好也能撑起一整部漫画。",
+        "zh-Hant": "辣妹和上班族結伴吃立食蕎麥麵，一對姊妹則走訪日本的冷門景點。光文社的原創連載裡，這些小嗜好也能撐起一整部漫畫。",
+        "en": "A fashion-loving young woman and a salaryman make the rounds of stand-up soba shops, while two sisters visit Japan’s overlooked sights. Kobunsha’s originals make whole series out of small passions like these.",
+        "ja": "ギャルと会社員が立ち食いそば屋を巡り、姉妹が日本各地の穴場を旅する。光文社のオリジナル連載には、身近な趣味を一作まるごと描いた漫画がある。",
+        "ko": "갸루와 회사원이 서서 먹는 소바집을 찾아다니고, 자매는 일본 곳곳의 숨은 명소를 여행한다. 고분샤의 창작 연재작은 이런 소소한 취미도 한 편의 긴 만화로 풀어낸다."
       },
       "listing.popular": {
         "zh-Hans": "作品目录",
@@ -418,11 +418,11 @@
         "ko": "COMIC熱帯"
       },
       "description": {
-        "zh-Hans": "日本光文社创办的日语网络漫画杂志，刊载原创连载及改编漫画，并出版漫画单行本。",
-        "zh-Hant": "日本光文社創辦的日語網路漫畫雜誌，刊載原創連載及改編漫畫，並出版漫畫單行本。",
-        "en": "COMIC Nettai is a Japanese web manga magazine from Kobunsha. It publishes original serials and adaptations, with some titles issued in collected volumes.",
-        "ja": "COMIC熱帯は光文社のウェブ漫画誌で、オリジナル連載やコミカライズ作品を掲載し、一部を単行本として刊行する。",
-        "ko": "코믹 넷타이는 일본 고분샤의 웹 만화 잡지로, 오리지널 만화와 각색 만화를 연재하며 일부 작품을 단행본으로 출간한다."
+        "zh-Hans": "辣妹和上班族结伴吃立食荞麦面，一对姐妹踏遍日本的冷门景点。光文社的原创连载里，这些小爱好也能撑起一整部漫画。",
+        "zh-Hant": "辣妹和上班族結伴吃立食蕎麥麵，一對姊妹則走訪日本的冷門景點。光文社的原創連載裡，這些小嗜好也能撐起一整部漫畫。",
+        "en": "A fashion-loving young woman and a salaryman make the rounds of stand-up soba shops, while two sisters visit Japan’s overlooked sights. Kobunsha’s originals make whole series out of small passions like these.",
+        "ja": "ギャルと会社員が立ち食いそば屋を巡り、姉妹が日本各地の穴場を旅する。光文社のオリジナル連載には、身近な趣味を一作まるごと描いた漫画がある。",
+        "ko": "갸루와 회사원이 서서 먹는 소바집을 찾아다니고, 자매는 일본 곳곳의 숨은 명소를 여행한다. 고분샤의 창작 연재작은 이런 소소한 취미도 한 편의 긴 만화로 풀어낸다."
       }
     }
   },
@@ -473,10 +473,10 @@
     "imageProcessorCrate": "koma_bookwalker_publus_processor"
   },
   "localizedDescriptions": {
-    "zh-Hans": "日本光文社创办的日语网络漫画杂志，刊载原创连载及改编漫画，并出版漫画单行本。",
-    "zh-Hant": "日本光文社創辦的日語網路漫畫雜誌，刊載原創連載及改編漫畫，並出版漫畫單行本。",
-    "en": "COMIC Nettai is a Japanese web manga magazine from Kobunsha. It publishes original serials and adaptations, with some titles issued in collected volumes.",
-    "ja": "COMIC熱帯は光文社のウェブ漫画誌で、オリジナル連載やコミカライズ作品を掲載し、一部を単行本として刊行する。",
-    "ko": "코믹 넷타이는 일본 고분샤의 웹 만화 잡지로, 오리지널 만화와 각색 만화를 연재하며 일부 작품을 단행본으로 출간한다."
+    "zh-Hans": "辣妹和上班族结伴吃立食荞麦面，一对姐妹踏遍日本的冷门景点。光文社的原创连载里，这些小爱好也能撑起一整部漫画。",
+    "zh-Hant": "辣妹和上班族結伴吃立食蕎麥麵，一對姊妹則走訪日本的冷門景點。光文社的原創連載裡，這些小嗜好也能撐起一整部漫畫。",
+    "en": "A fashion-loving young woman and a salaryman make the rounds of stand-up soba shops, while two sisters visit Japan’s overlooked sights. Kobunsha’s originals make whole series out of small passions like these.",
+    "ja": "ギャルと会社員が立ち食いそば屋を巡り、姉妹が日本各地の穴場を旅する。光文社のオリジナル連載には、身近な趣味を一作まるごと描いた漫画がある。",
+    "ko": "갸루와 회사원이 서서 먹는 소바집을 찾아다니고, 자매는 일본 곳곳의 숨은 명소를 여행한다. 고분샤의 창작 연재작은 이런 소소한 취미도 한 편의 긴 만화로 풀어낸다."
   }
 }

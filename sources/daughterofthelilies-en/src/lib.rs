@@ -8,7 +8,7 @@ const CLIENT: &str = "Koma-Source-daughterofthelilies-en/0.1.0";
 const HAS_SETTINGS: bool = true;
 const HAS_FILTERS: bool = false;
 const ORDER_KEY: &str = "chapterOrder_daughterofthelilies";
-const DESCRIPTION: &str = "Daughter of the Lilies is an English-language fantasy webcomic created by Meg Syverud. It follows a masked mage named Thistle and the band of monster hunters she joins.";
+const DESCRIPTION: &str = "On the run, the masked mage Thistle joins a band of monster hunters. Their loyalty takes her by surprise and helps her learn to trust the people around her. Meg Syverud’s fantasy serial is rated PG-13 by the creator.";
 const METADATA: &[u8] = include_bytes!("../metadata.json");
 const SOURCE_INFO: SourceInfo = SourceInfo {
     id: ID,

@@ -1,17 +1,21 @@
 {
-  "version": "0.1.5",
- "homepage":"https://m.xsnvshen.com",
- "localizedNames":{"zh-Hans":"秀色女神","zh-Hant":"秀色女神","en":"Xsnvshen"},
+  "version": "0.1.6",
+  "homepage": "https://m.xsnvshen.com",
+  "localizedNames": {
+    "zh-Hans": "秀色女神",
+    "zh-Hant": "秀色女神",
+    "en": "Xsnvshen"
+  },
   "localization": {
     "version": 1,
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "秀色女神是中文写真图集网站，收录亚洲模特的成套摄影，包括中港台影棚写真及日本杂志编号特辑。",
-        "zh-Hant": "秀色女神是中文寫真圖集網站，收錄亞洲模特兒的成套攝影，包括中港臺棚拍寫真及日本雜誌編號特輯。",
-        "en": "Xiu Se Nv Shen catalogs Asian model galleries in Chinese, including Chinese studio portraits and numbered Japanese magazine features.",
-        "ja": "秀色女神は中国語の写真サイト。中国本土、香港、台湾のスタジオ撮影や日本の雑誌の番号付き特集など、アジアのモデルの写真集を掲載する。",
-        "ko": "슈써뉘선은 아시아 모델의 화보를 모은 중국어 사이트로, 중국 본토와 홍콩, 대만의 스튜디오 화보 및 일본 잡지의 번호가 매겨진 특집을 수록한다."
+        "zh-Hans": "亚洲模特的肖像成套刊出，从中港台摄影机构的棚拍写真到日本杂志编号特辑都有。相册标题与说明多用中文，书目标为成人向。",
+        "zh-Hant": "亞洲模特兒的肖像成套刊出，從中港臺攝影機構的棚拍寫真，到日本雜誌的編號特輯都有。相簿名稱和說明多用中文，書目標為成人向。",
+        "en": "Photo sets featuring Asian models range from studio shoots by studios in mainland China, Hong Kong, and Taiwan to numbered sets from Japanese magazines. Album titles and descriptions are mostly in Chinese. The catalogue is rated adult.",
+        "ja": "アジアのモデルの写真がセット単位でまとまっている。中国本土・香港・台湾のスタジオ撮影や、日本の雑誌の番号付き特集などがあり、題名や説明は主に中国語。成人向け。",
+        "ko": "아시아 모델의 사진이 화보 단위로 실린다. 중국 본토, 홍콩, 대만의 스튜디오 화보부터 일본 잡지의 번호가 붙은 사진 특집까지 있다. 제목과 설명은 주로 중국어이며 성인용으로 분류된다."
       }
     }
   },
@@ -20,19 +24,19 @@
     "defaultLocale": "zh-Hant",
     "texts": {
       "description": {
-        "zh-Hans": "秀色女神是中文写真图集网站，收录亚洲模特的成套摄影，包括中港台影棚写真及日本杂志编号特辑。",
-        "zh-Hant": "秀色女神是中文寫真圖集網站，收錄亞洲模特兒的成套攝影，包括中港臺棚拍寫真及日本雜誌編號特輯。",
-        "en": "Xiu Se Nv Shen catalogs Asian model galleries in Chinese, including Chinese studio portraits and numbered Japanese magazine features.",
-        "ja": "秀色女神は中国語の写真サイト。中国本土、香港、台湾のスタジオ撮影や日本の雑誌の番号付き特集など、アジアのモデルの写真集を掲載する。",
-        "ko": "슈써뉘선은 아시아 모델의 화보를 모은 중국어 사이트로, 중국 본토와 홍콩, 대만의 스튜디오 화보 및 일본 잡지의 번호가 매겨진 특집을 수록한다."
+        "zh-Hans": "亚洲模特的肖像成套刊出，从中港台摄影机构的棚拍写真到日本杂志编号特辑都有。相册标题与说明多用中文，书目标为成人向。",
+        "zh-Hant": "亞洲模特兒的肖像成套刊出，從中港臺攝影機構的棚拍寫真，到日本雜誌的編號特輯都有。相簿名稱和說明多用中文，書目標為成人向。",
+        "en": "Photo sets featuring Asian models range from studio shoots by studios in mainland China, Hong Kong, and Taiwan to numbered sets from Japanese magazines. Album titles and descriptions are mostly in Chinese. The catalogue is rated adult.",
+        "ja": "アジアのモデルの写真がセット単位でまとまっている。中国本土・香港・台湾のスタジオ撮影や、日本の雑誌の番号付き特集などがあり、題名や説明は主に中国語。成人向け。",
+        "ko": "아시아 모델의 사진이 화보 단위로 실린다. 중국 본토, 홍콩, 대만의 스튜디오 화보부터 일본 잡지의 번호가 붙은 사진 특집까지 있다. 제목과 설명은 주로 중국어이며 성인용으로 분류된다."
       }
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "秀色女神是中文写真图集网站，收录亚洲模特的成套摄影，包括中港台影棚写真及日本杂志编号特辑。",
-    "zh-Hant": "秀色女神是中文寫真圖集網站，收錄亞洲模特兒的成套攝影，包括中港臺棚拍寫真及日本雜誌編號特輯。",
-    "en": "Xiu Se Nv Shen catalogs Asian model galleries in Chinese, including Chinese studio portraits and numbered Japanese magazine features.",
-    "ja": "秀色女神は中国語の写真サイト。中国本土、香港、台湾のスタジオ撮影や日本の雑誌の番号付き特集など、アジアのモデルの写真集を掲載する。",
-    "ko": "슈써뉘선은 아시아 모델의 화보를 모은 중국어 사이트로, 중국 본토와 홍콩, 대만의 스튜디오 화보 및 일본 잡지의 번호가 매겨진 특집을 수록한다."
+    "zh-Hans": "亚洲模特的肖像成套刊出，从中港台摄影机构的棚拍写真到日本杂志编号特辑都有。相册标题与说明多用中文，书目标为成人向。",
+    "zh-Hant": "亞洲模特兒的肖像成套刊出，從中港臺攝影機構的棚拍寫真，到日本雜誌的編號特輯都有。相簿名稱和說明多用中文，書目標為成人向。",
+    "en": "Photo sets featuring Asian models range from studio shoots by studios in mainland China, Hong Kong, and Taiwan to numbered sets from Japanese magazines. Album titles and descriptions are mostly in Chinese. The catalogue is rated adult.",
+    "ja": "アジアのモデルの写真がセット単位でまとまっている。中国本土・香港・台湾のスタジオ撮影や、日本の雑誌の番号付き特集などがあり、題名や説明は主に中国語。成人向け。",
+    "ko": "아시아 모델의 사진이 화보 단위로 실린다. 중국 본토, 홍콩, 대만의 스튜디오 화보부터 일본 잡지의 번호가 붙은 사진 특집까지 있다. 제목과 설명은 주로 중국어이며 성인용으로 분류된다."
   }
 }

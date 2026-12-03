@@ -50,7 +50,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "如漫畫是中文漫畫網站，收錄長篇網路連載與短篇漫畫，內容包括中國玄幻及都會題材作品。",
+    description: "中國玄幻與都市故事多是逐話刊載的中文長篇。想在兩部長篇之間歇一歇，書目裡也有幾話就能看完的短漫畫。",
     content_rating: "safe",
 };
 

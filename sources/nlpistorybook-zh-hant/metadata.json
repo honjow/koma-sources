@@ -4,7 +4,7 @@
   "homepage": "https://storybook.nlpi.edu.tw/",
   "language": "zh-Hant",
   "author": "Koma source contributors",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "nsfw": false,
   "contentRating": "safe",
   "minAppVersion": "1.5.5",
@@ -212,11 +212,11 @@
         "ko": "위안멍 그림책"
       },
       "source.description": {
-        "zh-Hans": "圆梦绘本是台湾国立公共资讯图书馆的绘本数据库，收录学生创作、地方题材及评选获奖作品。",
-        "zh-Hant": "圓夢繪本是臺灣國立公共資訊圖書館的繪本資料庫，收錄學生創作、地方題材及評選獲獎作品。",
-        "en": "Dream Picture Books is a database run by Taiwan’s National Library of Public Information. It collects student work, picture books on local themes, and award-winning titles.",
-        "ja": "圓夢繪本は台湾の国立公共資訊図書館が運営する絵本データベースで、学生の創作絵本、地域を題材とした絵本、受賞作を収録する。",
-        "ko": "위안멍 그림책은 대만 국립공공정보도서관의 그림책 데이터베이스로, 학생 창작물과 지역 소재 그림책, 수상작을 수록한다."
+        "zh-Hans": "朱静容在《会说话的洞》里，让冬冬在一次次尝试中找自己的梦想。台湾国立公共资讯图书馆的「圆梦绘本」选读还有学生创作和地方故事，繁中正文与插图同页呈现。",
+        "zh-Hant": "朱靜容在《會說話的洞》裡，讓冬冬在一次次嘗試中找自己的夢想。國立公共資訊圖書館的「圓夢繪本」選讀還有學生創作與地方故事，繁中圖文可以一起閱讀。",
+        "en": "In Chu Ching-jung’s 會說話的洞, Dongdong tries different things to find a dream of his own. Taiwan’s National Library of Public Information also brings student work and local stories into this picture-book selection, with Traditional Chinese text alongside the illustrations.",
+        "ja": "朱靜容の『會說話的洞』では、冬冬がいろいろなことに挑戦しながら自分の夢を探す。台湾の国立公共資訊図書館「圓夢繪本」の選集には、学生の創作や地域の物語もあり、挿絵と繁体字中国語の本文を一緒に読める。",
+        "ko": "주징룽의 《會說話的洞》에서 둥둥은 여러 가지 일에 도전하며 자기만의 꿈을 찾는다. 대만 국립공공정보도서관의 그림책 선집 ‘圓夢繪本’에는 학생 작품과 지역 이야기도 있으며 그림과 번체 중국어 글을 함께 볼 수 있다."
       },
       "source.author": {
         "zh-Hans": "Koma source contributors",
@@ -235,22 +235,22 @@
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "圆梦绘本是台湾国立公共资讯图书馆的绘本数据库，收录学生创作、地方题材及评选获奖作品。",
-    "zh-Hant": "圓夢繪本是臺灣國立公共資訊圖書館的繪本資料庫，收錄學生創作、地方題材及評選獲獎作品。",
-    "en": "Dream Picture Books is a database run by Taiwan’s National Library of Public Information. It collects student work, picture books on local themes, and award-winning titles.",
-    "ja": "圓夢繪本は台湾の国立公共資訊図書館が運営する絵本データベースで、学生の創作絵本、地域を題材とした絵本、受賞作を収録する。",
-    "ko": "위안멍 그림책은 대만 국립공공정보도서관의 그림책 데이터베이스로, 학생 창작물과 지역 소재 그림책, 수상작을 수록한다."
+    "zh-Hans": "朱静容在《会说话的洞》里，让冬冬在一次次尝试中找自己的梦想。台湾国立公共资讯图书馆的「圆梦绘本」选读还有学生创作和地方故事，繁中正文与插图同页呈现。",
+    "zh-Hant": "朱靜容在《會說話的洞》裡，讓冬冬在一次次嘗試中找自己的夢想。國立公共資訊圖書館的「圓夢繪本」選讀還有學生創作與地方故事，繁中圖文可以一起閱讀。",
+    "en": "In Chu Ching-jung’s 會說話的洞, Dongdong tries different things to find a dream of his own. Taiwan’s National Library of Public Information also brings student work and local stories into this picture-book selection, with Traditional Chinese text alongside the illustrations.",
+    "ja": "朱靜容の『會說話的洞』では、冬冬がいろいろなことに挑戦しながら自分の夢を探す。台湾の国立公共資訊図書館「圓夢繪本」の選集には、学生の創作や地域の物語もあり、挿絵と繁体字中国語の本文を一緒に読める。",
+    "ko": "주징룽의 《會說話的洞》에서 둥둥은 여러 가지 일에 도전하며 자기만의 꿈을 찾는다. 대만 국립공공정보도서관의 그림책 선집 ‘圓夢繪本’에는 학생 작품과 지역 이야기도 있으며 그림과 번체 중국어 글을 함께 볼 수 있다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hant",
     "texts": {
       "description": {
-        "zh-Hans": "圆梦绘本是台湾国立公共资讯图书馆的绘本数据库，收录学生创作、地方题材及评选获奖作品。",
-        "zh-Hant": "圓夢繪本是臺灣國立公共資訊圖書館的繪本資料庫，收錄學生創作、地方題材及評選獲獎作品。",
-        "en": "Dream Picture Books is a database run by Taiwan’s National Library of Public Information. It collects student work, picture books on local themes, and award-winning titles.",
-        "ja": "圓夢繪本は台湾の国立公共資訊図書館が運営する絵本データベースで、学生の創作絵本、地域を題材とした絵本、受賞作を収録する。",
-        "ko": "위안멍 그림책은 대만 국립공공정보도서관의 그림책 데이터베이스로, 학생 창작물과 지역 소재 그림책, 수상작을 수록한다."
+        "zh-Hans": "朱静容在《会说话的洞》里，让冬冬在一次次尝试中找自己的梦想。台湾国立公共资讯图书馆的「圆梦绘本」选读还有学生创作和地方故事，繁中正文与插图同页呈现。",
+        "zh-Hant": "朱靜容在《會說話的洞》裡，讓冬冬在一次次嘗試中找自己的夢想。國立公共資訊圖書館的「圓夢繪本」選讀還有學生創作與地方故事，繁中圖文可以一起閱讀。",
+        "en": "In Chu Ching-jung’s 會說話的洞, Dongdong tries different things to find a dream of his own. Taiwan’s National Library of Public Information also brings student work and local stories into this picture-book selection, with Traditional Chinese text alongside the illustrations.",
+        "ja": "朱靜容の『會說話的洞』では、冬冬がいろいろなことに挑戦しながら自分の夢を探す。台湾の国立公共資訊図書館「圓夢繪本」の選集には、学生の創作や地域の物語もあり、挿絵と繁体字中国語の本文を一緒に読める。",
+        "ko": "주징룽의 《會說話的洞》에서 둥둥은 여러 가지 일에 도전하며 자기만의 꿈을 찾는다. 대만 국립공공정보도서관의 그림책 선집 ‘圓夢繪本’에는 학생 작품과 지역 이야기도 있으며 그림과 번체 중국어 글을 함께 볼 수 있다."
       }
     }
   }

@@ -2,25 +2,25 @@
   "id": "com.bouletcorp.fr.koma",
   "sourceId": "com.bouletcorp.fr.koma",
   "name": "Bouletcorp",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "language": "fr",
   "homepage": "https://www.bouletcorp.com/",
   "nsfw": false,
   "contentRating": "suggestive",
   "minAppVersion": "1.5.5",
   "icon": "icon.png",
-  "description": "Bouletcorp is a French-language comics blog launched in 2004 by the French cartoonist Boulet. It publishes the comics series Notes and the short strips Rogatons.",
+  "description": "Boulet began posting comics on his blog in 2004. Delcourt collected them as Notes, while Rogatons brings together shorter strips he originally shared on Instagram.",
   "useSearchForFilters": false,
   "localization": {
     "version": 1,
     "defaultLocale": "en",
     "messages": {
       "source.description": {
-        "zh-Hans": "Bouletcorp 是法国漫画家 Boulet 于 2004 年创办的法语漫画博客。站内收录图文漫画《Notes》和短篇条漫《Rogatons》。",
-        "zh-Hant": "Bouletcorp 是法國漫畫家 Boulet 於 2004 年創辦的法語漫畫部落格。站內收錄圖文漫畫《Notes》與短篇條漫《Rogatons》。",
-        "en": "Bouletcorp is a French-language comics blog launched in 2004 by the French cartoonist Boulet. It publishes the comics series Notes and the short strips Rogatons.",
-        "ja": "Bouletcorpは、フランスの漫画家Bouletが2004年に開設したフランス語の漫画ブログ。漫画シリーズ『Notes』と短編ストリップ『Rogatons』を掲載している。",
-        "ko": "Bouletcorp는 프랑스 만화가 Boulet가 2004년에 개설한 프랑스어 만화 블로그다. 만화 연작 《Notes》와 짧은 스트립 만화 《Rogatons》를 연재한다."
+        "zh-Hans": "Boulet 从 2004 年开始画的博客漫画，后来由 Delcourt 结集为《Notes》。《Rogatons》则收录他曾在 Instagram 发表的短篇。",
+        "zh-Hant": "Boulet 從 2004 年開始畫的部落格漫畫，後來由 Delcourt 結集為《Notes》。《Rogatons》則收錄他曾在 Instagram 發表的短篇。",
+        "en": "Boulet began posting comics on his blog in 2004. Delcourt collected them as Notes, while Rogatons brings together shorter strips he originally shared on Instagram.",
+        "ja": "ブレが2004年からブログで発表した漫画は、デルクール社から『Notes』として刊行された。短編集『Rogatons』には、Instagramで発表した作品がまとまっている。",
+        "ko": "불레가 2004년부터 블로그에 그려 올린 만화는 델쿠르에서 《Notes》로 묶어 냈다. 《Rogatons》에는 그가 인스타그램에 올렸던 짧은 만화가 실려 있다."
       },
       "listing.popular": {
         "zh-Hans": "热门",

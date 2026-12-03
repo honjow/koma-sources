@@ -1,57 +1,91 @@
 {
   "homepage": "https://boylove.cc",
   "chapterOrder": "newest_first",
-  "requiredImageDecodes": ["wasm_image_v1"],
-  "wasmBuild": {"imageProcessorCrate": "koma_reversed_strips_processor"},
-  "authentication": {"kind": "web", "loginUrl": "https://boylove.cc/"},
+  "requiredImageDecodes": [
+    "wasm_image_v1"
+  ],
+  "wasmBuild": {
+    "imageProcessorCrate": "koma_reversed_strips_processor"
+  },
+  "authentication": {
+    "kind": "web",
+    "loginUrl": "https://boylove.cc/"
+  },
   "identity": {
     "mihon": {
-      "sourceIds": ["1471112097704477289"],
-      "work": {"pathPrefix": "", "idPrefix": ""},
-      "chapter": {"pathPrefix": "/home/book/capter/id/", "idPrefix": "/home/book/capter/id/"}
+      "sourceIds": [
+        "1471112097704477289"
+      ],
+      "work": {
+        "pathPrefix": "",
+        "idPrefix": ""
+      },
+      "chapter": {
+        "pathPrefix": "/home/book/capter/id/",
+        "idPrefix": "/home/book/capter/id/"
+      }
     }
   },
   "websitePolicy": {
     "homepageChoices": {
       "setting": "preferredMirror",
       "options": [
-        {"value": "https://boylove.cc", "url": "https://boylove.cc/"},
-        {"value": "https://boylove4.xyz", "url": "https://boylove4.xyz/"}
+        {
+          "value": "https://boylove.cc",
+          "url": "https://boylove.cc/"
+        },
+        {
+          "value": "https://boylove4.xyz",
+          "url": "https://boylove4.xyz/"
+        }
       ]
     }
   },
-  "requestLimits": [{"group": "boylove", "hosts": ["boylove.cc", "boylove4.xyz", "img.boylove.cc", "img.boylove4.xyz", "blcnimghost2.cc"], "permits": 2, "periodMs": 1000}],
+  "requestLimits": [
+    {
+      "group": "boylove",
+      "hosts": [
+        "boylove.cc",
+        "boylove4.xyz",
+        "img.boylove.cc",
+        "img.boylove4.xyz",
+        "blcnimghost2.cc"
+      ],
+      "permits": 2,
+      "periodMs": 1000
+    }
+  ],
   "localization": {
     "version": 1,
     "defaultLocale": "zh-Hans",
     "messages": {
       "source.description": {
-        "zh-Hans": "香香腐宅是中文耽美漫画网站，以韩国彩色条漫译本为主要内容，部分作品面向成人。",
-        "zh-Hant": "香香腐宅是中文耽美漫畫網站，以韓國彩色條漫譯本為主要內容，部分作品面向成人。",
-        "en": "Boylove is a Chinese-language boys’ love comics site centered on translations of full-color Korean webtoons. Some titles are intended for adults.",
-        "ja": "香香腐宅は中国語のボーイズラブ漫画サイト。韓国のフルカラー縦読み漫画の翻訳作品を中心に扱い、一部に成人向け作品を含む。",
-        "ko": "향향부택은 중국어 BL 만화 사이트로 한국 컬러 웹툰의 번역본을 주로 수록한다. 일부 작품은 성인 대상이다."
+        "zh-Hans": "主打韩国彩色耽美条漫汉化，包含一般向与成人向作品（部分内容需站内 VIP）。",
+        "zh-Hant": "主打韓國彩色耽美條漫漢化，包含一般向與成人向作品（部分內容需站內 VIP）。",
+        "en": "Focuses on Chinese translations of Korean BL webtoons in color across both all-ages and adult titles (some content requires site VIP).",
+        "ja": "韓国のカラーBLウェブトゥーンの中国語訳を中心に、全年齢向けから成人向けまで扱う（一部はサイト内VIPが必要）。",
+        "ko": "한국 컬러 BL 웹툰의 중국어 번역본을 중심으로 전 연령대부터 성인향 작품까지 수록한다(일부 콘텐츠는 사이트 내 VIP 필요)."
       }
     }
   },
-  "version": "0.1.6",
+  "version": "0.1.7",
   "localizedDescriptions": {
-    "zh-Hans": "香香腐宅是中文耽美漫画网站，以韩国彩色条漫译本为主要内容，部分作品面向成人。",
-    "zh-Hant": "香香腐宅是中文耽美漫畫網站，以韓國彩色條漫譯本為主要內容，部分作品面向成人。",
-    "en": "Boylove is a Chinese-language boys’ love comics site centered on translations of full-color Korean webtoons. Some titles are intended for adults.",
-    "ja": "香香腐宅は中国語のボーイズラブ漫画サイト。韓国のフルカラー縦読み漫画の翻訳作品を中心に扱い、一部に成人向け作品を含む。",
-    "ko": "향향부택은 중국어 BL 만화 사이트로 한국 컬러 웹툰의 번역본을 주로 수록한다. 일부 작품은 성인 대상이다."
+    "zh-Hans": "主打韩国彩色耽美条漫汉化，包含一般向与成人向作品（部分内容需站内 VIP）。",
+    "zh-Hant": "主打韓國彩色耽美條漫漢化，包含一般向與成人向作品（部分內容需站內 VIP）。",
+    "en": "Focuses on Chinese translations of Korean BL webtoons in color across both all-ages and adult titles (some content requires site VIP).",
+    "ja": "韓国のカラーBLウェブトゥーンの中国語訳を中心に、全年齢向けから成人向けまで扱う（一部はサイト内VIPが必要）。",
+    "ko": "한국 컬러 BL 웹툰의 중국어 번역본을 중심으로 전 연령대부터 성인향 작품까지 수록한다(일부 콘텐츠는 사이트 내 VIP 필요)."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hans",
     "texts": {
       "description": {
-        "zh-Hans": "香香腐宅是中文耽美漫画网站，以韩国彩色条漫译本为主要内容，部分作品面向成人。",
-        "zh-Hant": "香香腐宅是中文耽美漫畫網站，以韓國彩色條漫譯本為主要內容，部分作品面向成人。",
-        "en": "Boylove is a Chinese-language boys’ love comics site centered on translations of full-color Korean webtoons. Some titles are intended for adults.",
-        "ja": "香香腐宅は中国語のボーイズラブ漫画サイト。韓国のフルカラー縦読み漫画の翻訳作品を中心に扱い、一部に成人向け作品を含む。",
-        "ko": "향향부택은 중국어 BL 만화 사이트로 한국 컬러 웹툰의 번역본을 주로 수록한다. 일부 작품은 성인 대상이다."
+        "zh-Hans": "主打韩国彩色耽美条漫汉化，包含一般向与成人向作品（部分内容需站内 VIP）。",
+        "zh-Hant": "主打韓國彩色耽美條漫漢化，包含一般向與成人向作品（部分內容需站內 VIP）。",
+        "en": "Focuses on Chinese translations of Korean BL webtoons in color across both all-ages and adult titles (some content requires site VIP).",
+        "ja": "韓国のカラーBLウェブトゥーンの中国語訳を中心に、全年齢向けから成人向けまで扱う（一部はサイト内VIPが必要）。",
+        "ko": "한국 컬러 BL 웹툰의 중국어 번역본을 중심으로 전 연령대부터 성인향 작품까지 수록한다(일부 콘텐츠는 사이트 내 VIP 필요)."
       }
     }
   }

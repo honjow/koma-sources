@@ -62,7 +62,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     language: "ja",
     version: env!("CARGO_PKG_VERSION"),
     api_version: "0.2",
-    description: "コミックY-oursは少年画報社のウェブ漫画誌で、オリジナル連載や同社の漫画誌に掲載された過去の作品を収録する。",
+    description: "『HELLSING』の吸血鬼たちの戦いから『それでも町は廻っている』の商店街の日常まで。少年画報社の歴代の雑誌作品とウェブの新連載が並ぶ。",
     author: "Koma source contributors",
     content_rating: "safe",
 };

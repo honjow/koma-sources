@@ -48,7 +48,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "讀漫屋是中文漫畫網站，收錄連載及完結的中國漫畫，包括網路小說改編的玄幻與修仙長篇。",
+    description: "以中國長篇網漫為主，網路小說改編的玄幻和修仙漫畫尤其多。既有還在逐話更新的系列，也有能從頭讀到結局的完結作品。",
     content_rating: "safe",
 };
 

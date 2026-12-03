@@ -52,7 +52,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "我愛漫畫是中文網路漫畫網站，主要收錄韓國彩色條漫譯作，書目包括奇幻愛情與宮廷題材連載。",
+    description: "韓國全彩條漫多以中文逐話更新，不少故事從女主角的眼光看宮廷裡的感情與奇幻冒險。部分章節限會員閱讀。",
     content_rating: "safe",
 };
 const SOURCE_CAPS: SourceCapabilities = book_site::CAPABILITIES;

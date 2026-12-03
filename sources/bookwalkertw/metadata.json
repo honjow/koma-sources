@@ -1,7 +1,9 @@
 {
   "homepage": "https://www.bookwalker.com.tw",
   "chapterOrder": "newest_first",
-  "requiredImageDecodes": ["wasm_image_v1"],
+  "requiredImageDecodes": [
+    "wasm_image_v1"
+  ],
   "wasmBuild": {
     "imageProcessorCrate": "koma_bookwalker_publus_processor"
   },
@@ -51,32 +53,32 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "台湾电子书店BOOK☆WALKER的漫画书目，涵盖日本漫画的繁体中文版及台湾原创漫画，并刊载部分试读章节。",
-        "zh-Hant": "臺灣電子書店BOOK☆WALKER的漫畫書目，涵蓋日本漫畫的繁體中文版及臺灣原創漫畫，並刊載部分試閱章節。",
-        "en": "The comics catalog of BOOK☆WALKER Taiwan includes Traditional Chinese editions of Japanese manga and original Taiwanese comics. Selected titles have preview chapters.",
-        "ja": "台湾の電子書籍ストアBOOK☆WALKERの漫画部門。日本の漫画の繁体字中国語版や台湾のオリジナル漫画を扱い、一部の作品に試し読みを掲載する。",
-        "ko": "대만 전자책 서점 BOOK☆WALKER의 만화 부문으로, 일본 만화의 번체 중국어판과 대만 창작 만화를 취급하며 일부 작품의 미리보기를 게재한다."
+        "zh-Hans": "台湾角川旗下的正版电子书城，汇集台版日漫与台湾原创单行本；部分卷册支持试读，完整阅读需绑定已购账号。",
+        "zh-Hant": "台灣角川旗下的正版電子書店，匯集台版日漫與台灣原創單行本；部分冊次支援試閱，完整閱讀需綁定已購帳號。",
+        "en": "Official ebook storefront operated by Kadokawa Taiwan featuring licensed Japanese manga and Taiwanese originals; selected volumes offer previews, while full reading requires an account with purchased titles.",
+        "ja": "台湾角川が運営する公式電子書店で、日本漫画の正規翻訳版や台湾オリジナル単行本を配信する。一部巻は試し読みに対応し、全編の閲覧には購入済みアカウントの連携が必要。",
+        "ko": "대만 카도카와가 운영하는 공식 전자책 스토어로, 정식 번역 일본 만화와 대만 창작 단행본을 제공한다. 일부 권은 미리보기를 지원하며 전체 열람은 구매 이력이 있는 계정 연동이 필요하다."
       }
     }
   },
-  "version": "0.1.6",
+  "version": "0.1.7",
   "localizedDescriptions": {
-    "zh-Hans": "台湾电子书店BOOK☆WALKER的漫画书目，涵盖日本漫画的繁体中文版及台湾原创漫画，并刊载部分试读章节。",
-    "zh-Hant": "臺灣電子書店BOOK☆WALKER的漫畫書目，涵蓋日本漫畫的繁體中文版及臺灣原創漫畫，並刊載部分試閱章節。",
-    "en": "The comics catalog of BOOK☆WALKER Taiwan includes Traditional Chinese editions of Japanese manga and original Taiwanese comics. Selected titles have preview chapters.",
-    "ja": "台湾の電子書籍ストアBOOK☆WALKERの漫画部門。日本の漫画の繁体字中国語版や台湾のオリジナル漫画を扱い、一部の作品に試し読みを掲載する。",
-    "ko": "대만 전자책 서점 BOOK☆WALKER의 만화 부문으로, 일본 만화의 번체 중국어판과 대만 창작 만화를 취급하며 일부 작품의 미리보기를 게재한다."
+    "zh-Hans": "台湾角川旗下的正版电子书城，汇集台版日漫与台湾原创单行本；部分卷册支持试读，完整阅读需绑定已购账号。",
+    "zh-Hant": "台灣角川旗下的正版電子書店，匯集台版日漫與台灣原創單行本；部分冊次支援試閱，完整閱讀需綁定已購帳號。",
+    "en": "Official ebook storefront operated by Kadokawa Taiwan featuring licensed Japanese manga and Taiwanese originals; selected volumes offer previews, while full reading requires an account with purchased titles.",
+    "ja": "台湾角川が運営する公式電子書店で、日本漫画の正規翻訳版や台湾オリジナル単行本を配信する。一部巻は試し読みに対応し、全編の閲覧には購入済みアカウントの連携が必要。",
+    "ko": "대만 카도카와가 운영하는 공식 전자책 스토어로, 정식 번역 일본 만화와 대만 창작 단행본을 제공한다. 일부 권은 미리보기를 지원하며 전체 열람은 구매 이력이 있는 계정 연동이 필요하다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hant",
     "texts": {
       "description": {
-        "zh-Hans": "台湾电子书店BOOK☆WALKER的漫画书目，涵盖日本漫画的繁体中文版及台湾原创漫画，并刊载部分试读章节。",
-        "zh-Hant": "臺灣電子書店BOOK☆WALKER的漫畫書目，涵蓋日本漫畫的繁體中文版及臺灣原創漫畫，並刊載部分試閱章節。",
-        "en": "The comics catalog of BOOK☆WALKER Taiwan includes Traditional Chinese editions of Japanese manga and original Taiwanese comics. Selected titles have preview chapters.",
-        "ja": "台湾の電子書籍ストアBOOK☆WALKERの漫画部門。日本の漫画の繁体字中国語版や台湾のオリジナル漫画を扱い、一部の作品に試し読みを掲載する。",
-        "ko": "대만 전자책 서점 BOOK☆WALKER의 만화 부문으로, 일본 만화의 번체 중국어판과 대만 창작 만화를 취급하며 일부 작품의 미리보기를 게재한다."
+        "zh-Hans": "台湾角川旗下的正版电子书城，汇集台版日漫与台湾原创单行本；部分卷册支持试读，完整阅读需绑定已购账号。",
+        "zh-Hant": "台灣角川旗下的正版電子書店，匯集台版日漫與台灣原創單行本；部分冊次支援試閱，完整閱讀需綁定已購帳號。",
+        "en": "Official ebook storefront operated by Kadokawa Taiwan featuring licensed Japanese manga and Taiwanese originals; selected volumes offer previews, while full reading requires an account with purchased titles.",
+        "ja": "台湾角川が運営する公式電子書店で、日本漫画の正規翻訳版や台湾オリジナル単行本を配信する。一部巻は試し読みに対応し、全編の閲覧には購入済みアカウントの連携が必要。",
+        "ko": "대만 카도카와가 운영하는 공식 전자책 스토어로, 정식 번역 일본 만화와 대만 창작 단행본을 제공한다. 일부 권은 미리보기를 지원하며 전체 열람은 구매 이력이 있는 계정 연동이 필요하다."
       }
     }
   }

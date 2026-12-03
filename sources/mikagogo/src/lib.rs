@@ -51,7 +51,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "米卡插畫是次元小鎮的中文圖集網站，收錄插畫家專題、動漫與遊戲角色同人圖，以及角色扮演攝影。",
+    description: "次元小鎮的中文圖輯有繪師專題、動漫及遊戲同人插畫，也有桌布與 Cosplay 攝影。可瀏覽公開相簿，部分高解析原檔須在原站憑會員資格或點數下載。",
     content_rating: "nsfw",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

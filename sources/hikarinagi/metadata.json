@@ -1,14 +1,29 @@
 {
   "homepage": "https://www.hikarinagi.org/mangas",
   "chapterOrder": "newest_first",
-  "requiredImageDecodes": ["wasm_image_v1"],
-  "wasmBuild": {"imageProcessorCrate": "koma_hikarinagi_page_processor"},
-  "authentication": {"kind": "web", "loginUrl": "https://www.hikarinagi.org/login"},
+  "requiredImageDecodes": [
+    "wasm_image_v1"
+  ],
+  "wasmBuild": {
+    "imageProcessorCrate": "koma_hikarinagi_page_processor"
+  },
+  "authentication": {
+    "kind": "web",
+    "loginUrl": "https://www.hikarinagi.org/login"
+  },
   "identity": {
     "mihon": {
-      "sourceIds": ["3266193817034354049"],
-      "work": {"pathPrefix": "", "idPrefix": ""},
-      "chapter": {"pathPrefix": "", "idPrefix": ""}
+      "sourceIds": [
+        "3266193817034354049"
+      ],
+      "work": {
+        "pathPrefix": "",
+        "idPrefix": ""
+      },
+      "chapter": {
+        "pathPrefix": "",
+        "idPrefix": ""
+      }
     }
   },
   "localization": {
@@ -16,32 +31,32 @@
     "defaultLocale": "zh-Hans",
     "messages": {
       "source.description": {
-        "zh-Hans": "Hikarinagi 是日本漫画中文书目网站，作品条目记录日文原名、连载刊物和出版社等出版资料。",
-        "zh-Hant": "Hikarinagi 是日本漫畫中文書目網站，作品條目記錄日文原名、連載刊物和出版社等出版資料。",
-        "en": "Hikarinagi is a Chinese-language catalogue of Japanese manga. Its entries list publication details such as original Japanese titles, serialization magazines and publishers.",
-        "ja": "Hikarinagiは日本漫画を扱う中国語の書誌サイトで、各作品の日本語原題、連載誌、出版社などの出版情報を掲載する。",
-        "ko": "Hikarinagi는 일본 만화를 다루는 중국어 서지 사이트로, 작품별 일본어 원제와 연재지, 출판사 등의 출판 정보를 기록한다."
+        "zh-Hans": "日漫条目除了中文书名，还会标注日文原名、连载刊物和出版社。连载作品和完结作品都能找到这些出版资料。",
+        "zh-Hant": "日漫條目除了中文書名，還會標註日文原名、連載刊物和出版社。連載作品和完結作品都能找到這些出版資料。",
+        "en": "Japanese manga entries list the original Japanese title, the publication that serialized it, and the publisher alongside the Chinese title. These details accompany both ongoing and completed series.",
+        "ja": "日本漫画の項目には、中国語の題名に加えて日本語の原題、連載誌、出版社が載る。連載中の作品にも完結作にも、こうした出版情報が添えられている。",
+        "ko": "일본 만화 항목에는 중국어 제목과 함께 일본어 원제, 연재 간행물, 출판사가 적혀 있다. 연재 중인 작품과 완결작 모두에서 이런 출판 정보를 볼 수 있다."
       }
     }
   },
-  "version": "0.1.6",
+  "version": "0.1.7",
   "localizedDescriptions": {
-    "zh-Hans": "Hikarinagi 是日本漫画中文书目网站，作品条目记录日文原名、连载刊物和出版社等出版资料。",
-    "zh-Hant": "Hikarinagi 是日本漫畫中文書目網站，作品條目記錄日文原名、連載刊物和出版社等出版資料。",
-    "en": "Hikarinagi is a Chinese-language catalogue of Japanese manga. Its entries list publication details such as original Japanese titles, serialization magazines and publishers.",
-    "ja": "Hikarinagiは日本漫画を扱う中国語の書誌サイトで、各作品の日本語原題、連載誌、出版社などの出版情報を掲載する。",
-    "ko": "Hikarinagi는 일본 만화를 다루는 중국어 서지 사이트로, 작품별 일본어 원제와 연재지, 출판사 등의 출판 정보를 기록한다."
+    "zh-Hans": "日漫条目除了中文书名，还会标注日文原名、连载刊物和出版社。连载作品和完结作品都能找到这些出版资料。",
+    "zh-Hant": "日漫條目除了中文書名，還會標註日文原名、連載刊物和出版社。連載作品和完結作品都能找到這些出版資料。",
+    "en": "Japanese manga entries list the original Japanese title, the publication that serialized it, and the publisher alongside the Chinese title. These details accompany both ongoing and completed series.",
+    "ja": "日本漫画の項目には、中国語の題名に加えて日本語の原題、連載誌、出版社が載る。連載中の作品にも完結作にも、こうした出版情報が添えられている。",
+    "ko": "일본 만화 항목에는 중국어 제목과 함께 일본어 원제, 연재 간행물, 출판사가 적혀 있다. 연재 중인 작품과 완결작 모두에서 이런 출판 정보를 볼 수 있다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hans",
     "texts": {
       "description": {
-        "zh-Hans": "Hikarinagi 是日本漫画中文书目网站，作品条目记录日文原名、连载刊物和出版社等出版资料。",
-        "zh-Hant": "Hikarinagi 是日本漫畫中文書目網站，作品條目記錄日文原名、連載刊物和出版社等出版資料。",
-        "en": "Hikarinagi is a Chinese-language catalogue of Japanese manga. Its entries list publication details such as original Japanese titles, serialization magazines and publishers.",
-        "ja": "Hikarinagiは日本漫画を扱う中国語の書誌サイトで、各作品の日本語原題、連載誌、出版社などの出版情報を掲載する。",
-        "ko": "Hikarinagi는 일본 만화를 다루는 중국어 서지 사이트로, 작품별 일본어 원제와 연재지, 출판사 등의 출판 정보를 기록한다."
+        "zh-Hans": "日漫条目除了中文书名，还会标注日文原名、连载刊物和出版社。连载作品和完结作品都能找到这些出版资料。",
+        "zh-Hant": "日漫條目除了中文書名，還會標註日文原名、連載刊物和出版社。連載作品和完結作品都能找到這些出版資料。",
+        "en": "Japanese manga entries list the original Japanese title, the publication that serialized it, and the publisher alongside the Chinese title. These details accompany both ongoing and completed series.",
+        "ja": "日本漫画の項目には、中国語の題名に加えて日本語の原題、連載誌、出版社が載る。連載中の作品にも完結作にも、こうした出版情報が添えられている。",
+        "ko": "일본 만화 항목에는 중국어 제목과 함께 일본어 원제, 연재 간행물, 출판사가 적혀 있다. 연재 중인 작품과 완결작 모두에서 이런 출판 정보를 볼 수 있다."
       }
     }
   }

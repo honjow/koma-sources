@@ -4,7 +4,7 @@
   "homepage": "https://shezi.org.tw/science/",
   "language": "zh-Hant",
   "author": "Koma source contributors",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "nsfw": false,
   "contentRating": "safe",
   "minAppVersion": "1.5.5",
@@ -200,11 +200,11 @@
         "ko": "서쯔 과학 만화"
       },
       "source.description": {
-        "zh-Hans": "台北社子文教基金会的儿童科普漫画栏目，以繁体中文短篇介绍物理、天文与生物知识。",
-        "zh-Hant": "臺北社子文教基金會的兒童科普漫畫專欄，以繁體中文短篇介紹物理、天文與生物知識。",
-        "en": "Taipei’s Shezi Culture and Education Foundation publishes short science comics for children in Traditional Chinese, covering physics, astronomy and biology.",
-        "ja": "台北の社子文教基金会による子ども向け科学漫画コーナー。物理、天文、生物を題材とした繁体字中国語の短編を掲載する。",
-        "ko": "타이베이 서쯔문화교육재단의 어린이 과학 만화 코너다. 물리학, 천문학, 생물학을 다룬 번체 중국어 단편을 싣는다."
+        "zh-Hans": "月亮怎么挡住太阳？蝴蝶长大要经过几次变化？台北社子文教基金会把这些问题和浮力等自然现象画成繁体中文短漫，孩子可以顺着画格找到答案。",
+        "zh-Hant": "月亮怎麼遮住太陽？毛毛蟲又是怎麼變成蝴蝶的？臺北社子文教基金會把日食、浮力和蝴蝶的生命週期畫成繁體中文短漫，帶孩子順著畫格找答案。",
+        "en": "How does the Moon block the Sun, and what happens before a caterpillar becomes a butterfly? In short Traditional Chinese comics, Taipei’s Shezi Culture and Education Foundation takes children from questions like these to the science behind them.",
+        "ja": "月はどうやって太陽を隠すの？　イモムシがチョウになるまでに何が起きるの？　台北の社子文教基金会が、日食や浮力などの身近な科学を子ども向けの繁体字中国語の短編漫画で描く。",
+        "ko": "달은 어떻게 해를 가리고, 애벌레는 어떻게 나비가 될까? 타이베이 서쯔문화교육재단이 일식과 부력, 나비의 한살이 같은 과학 이야기를 어린이용 번체 중국어 단편 만화로 풀어낸다."
       }
     }
   },
@@ -216,22 +216,22 @@
     "ko": "서쯔 과학 만화"
   },
   "localizedDescriptions": {
-    "zh-Hans": "台北社子文教基金会的儿童科普漫画栏目，以繁体中文短篇介绍物理、天文与生物知识。",
-    "zh-Hant": "臺北社子文教基金會的兒童科普漫畫專欄，以繁體中文短篇介紹物理、天文與生物知識。",
-    "en": "Taipei’s Shezi Culture and Education Foundation publishes short science comics for children in Traditional Chinese, covering physics, astronomy and biology.",
-    "ja": "台北の社子文教基金会による子ども向け科学漫画コーナー。物理、天文、生物を題材とした繁体字中国語の短編を掲載する。",
-    "ko": "타이베이 서쯔문화교육재단의 어린이 과학 만화 코너다. 물리학, 천문학, 생물학을 다룬 번체 중국어 단편을 싣는다."
+    "zh-Hans": "月亮怎么挡住太阳？蝴蝶长大要经过几次变化？台北社子文教基金会把这些问题和浮力等自然现象画成繁体中文短漫，孩子可以顺着画格找到答案。",
+    "zh-Hant": "月亮怎麼遮住太陽？毛毛蟲又是怎麼變成蝴蝶的？臺北社子文教基金會把日食、浮力和蝴蝶的生命週期畫成繁體中文短漫，帶孩子順著畫格找答案。",
+    "en": "How does the Moon block the Sun, and what happens before a caterpillar becomes a butterfly? In short Traditional Chinese comics, Taipei’s Shezi Culture and Education Foundation takes children from questions like these to the science behind them.",
+    "ja": "月はどうやって太陽を隠すの？　イモムシがチョウになるまでに何が起きるの？　台北の社子文教基金会が、日食や浮力などの身近な科学を子ども向けの繁体字中国語の短編漫画で描く。",
+    "ko": "달은 어떻게 해를 가리고, 애벌레는 어떻게 나비가 될까? 타이베이 서쯔문화교육재단이 일식과 부력, 나비의 한살이 같은 과학 이야기를 어린이용 번체 중국어 단편 만화로 풀어낸다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "en",
     "texts": {
       "description": {
-        "zh-Hans": "台北社子文教基金会的儿童科普漫画栏目，以繁体中文短篇介绍物理、天文与生物知识。",
-        "zh-Hant": "臺北社子文教基金會的兒童科普漫畫專欄，以繁體中文短篇介紹物理、天文與生物知識。",
-        "en": "Taipei’s Shezi Culture and Education Foundation publishes short science comics for children in Traditional Chinese, covering physics, astronomy and biology.",
-        "ja": "台北の社子文教基金会による子ども向け科学漫画コーナー。物理、天文、生物を題材とした繁体字中国語の短編を掲載する。",
-        "ko": "타이베이 서쯔문화교육재단의 어린이 과학 만화 코너다. 물리학, 천문학, 생물학을 다룬 번체 중국어 단편을 싣는다."
+        "zh-Hans": "月亮怎么挡住太阳？蝴蝶长大要经过几次变化？台北社子文教基金会把这些问题和浮力等自然现象画成繁体中文短漫，孩子可以顺着画格找到答案。",
+        "zh-Hant": "月亮怎麼遮住太陽？毛毛蟲又是怎麼變成蝴蝶的？臺北社子文教基金會把日食、浮力和蝴蝶的生命週期畫成繁體中文短漫，帶孩子順著畫格找答案。",
+        "en": "How does the Moon block the Sun, and what happens before a caterpillar becomes a butterfly? In short Traditional Chinese comics, Taipei’s Shezi Culture and Education Foundation takes children from questions like these to the science behind them.",
+        "ja": "月はどうやって太陽を隠すの？　イモムシがチョウになるまでに何が起きるの？　台北の社子文教基金会が、日食や浮力などの身近な科学を子ども向けの繁体字中国語の短編漫画で描く。",
+        "ko": "달은 어떻게 해를 가리고, 애벌레는 어떻게 나비가 될까? 타이베이 서쯔문화교육재단이 일식과 부력, 나비의 한살이 같은 과학 이야기를 어린이용 번체 중국어 단편 만화로 풀어낸다."
       }
     }
   }

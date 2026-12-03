@@ -8,7 +8,7 @@ const CLIENT: &str = "Koma-Source-standstillstaysilent-en/0.1.0";
 const HAS_SETTINGS: bool = true;
 const HAS_FILTERS: bool = true;
 const ORDER_KEY: &str = "chapterOrder_ssss";
-const DESCRIPTION: &str = "Stand Still. Stay Silent is a full-color English-language webcomic by Minna Sundberg, set in post-pandemic Scandinavia and drawing on Norse and Finnish folklore.";
+const DESCRIPTION: &str = "Ninety years after a plague brought down the old world, Sigrun and Lalli join an ill-prepared crew exploring the silent ruins beyond the surviving Nordic settlements. Minna Sundberg draws on Nordic folklore across two finished adventures in full color, with monsters, magic, and moments of horror.";
 const METADATA: &[u8] = include_bytes!("../metadata.json");
 const SOURCE_INFO: SourceInfo = SourceInfo {
     id: ID,

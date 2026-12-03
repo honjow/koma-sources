@@ -8,7 +8,7 @@ const CLIENT: &str = "Koma-Source-sakana-en/0.1.0";
 const HAS_SETTINGS: bool = true;
 const HAS_FILTERS: bool = true;
 const ORDER_KEY: &str = "chapterOrder_sak";
-const DESCRIPTION: &str = "Sakana is an English-language webcomic by Madeline Rupert about the work and romantic lives of two brothers and their coworkers at Tokyo’s Tsukiji fish market.";
+const DESCRIPTION: &str = "Jiro and Taro work at their uncle’s stall in Tokyo’s Tsukiji fish market, where friends, coworkers, and would-be dates are always around the next corner. Mad Rupert’s English-language workplace rom-com is aimed at teens and older readers.";
 const METADATA: &[u8] = include_bytes!("../metadata.json");
 const SOURCE_INFO: SourceInfo = SourceInfo {
     id: ID,

@@ -4,7 +4,7 @@
   "homepage": "https://to-ti.in/",
   "language": "ja",
   "author": "Koma source contributors",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "nsfw": false,
   "contentRating": "safe",
   "minAppVersion": "1.5.5",
@@ -172,11 +172,11 @@
         "ko": "업데이트 작품"
       },
       "source.description": {
-        "zh-Hans": "日本里德社创办的网络漫画杂志，刊载日语原创连载与短篇，以独立创作和实验性漫画为特色。",
-        "zh-Hant": "日本里德社創辦的網路漫畫雜誌，刊載日語原創連載與短篇，以獨立創作和實驗性漫畫為特色。",
-        "en": "Torch Web is a Japanese online manga magazine from LEED Publishing that features independent and experimental serials and one-shots.",
-        "ja": "トーチwebはリイド社のウェブ漫画誌。独立性の高い作品や実験的な漫画を中心に、オリジナルの連載と読み切りを掲載する。",
-        "ko": "토치 웹은 일본 리이드사의 온라인 만화 잡지로, 독립 창작과 실험적 성격의 연재 만화 및 단편을 싣는다."
+        "zh-Hans": "道草晴子在《みちくさ日記》里画自己的住院经历，苦日子里也能找出荒诞的笑点。里德社的 Torch 还有民俗故事和尝试不同画法的日文连载、短篇，可读编辑部公开的篇章。",
+        "zh-Hant": "道草晴子在《みちくさ日記》裡畫下自己的住院歲月，苦日子裡仍找得到荒誕的笑點。里德社的 Torch 也刊登民俗故事及嘗試不同畫法的日文連載與短篇，可讀編輯部公開的篇章。",
+        "en": "Haruko Michikusa finds a wry sort of humor in her experience of psychiatric hospitalization in Michikusa Nikki. LEED Publishing’s Torch also makes room for folklore and formal experimentation in Japanese serials and one-shots. Reading covers the episodes the editors have made public.",
+        "ja": "道草晴子の『みちくさ日記』には、精神科病院への入院を経た日々のつらさも、そこで見つけたユーモアもにじむ。リイド社のトーチwebには、民俗を題材にした作品や表現を模索する連載・読み切りもあり、編集部が公開中の話を読める。",
+        "ko": "미치쿠사 하루코는 《みちくさ日記》에서 정신과 병원에 입원한 경험과 그 속에서 발견한 유머를 함께 그린다. 리이드사의 토치에는 민속을 다룬 이야기와 형식을 실험하는 일본어 연재·단편도 있다. 편집부에서 공개한 회차를 읽을 수 있다."
       },
       "source.name": {
         "zh-Hans": "トーチweb",
@@ -215,19 +215,19 @@
     "defaultLocale": "en",
     "texts": {
       "description": {
-        "zh-Hans": "日本里德社创办的网络漫画杂志，刊载日语原创连载与短篇，以独立创作和实验性漫画为特色。",
-        "zh-Hant": "日本里德社創辦的網路漫畫雜誌，刊載日語原創連載與短篇，以獨立創作和實驗性漫畫為特色。",
-        "en": "Torch Web is a Japanese online manga magazine from LEED Publishing that features independent and experimental serials and one-shots.",
-        "ja": "トーチwebはリイド社のウェブ漫画誌。独立性の高い作品や実験的な漫画を中心に、オリジナルの連載と読み切りを掲載する。",
-        "ko": "토치 웹은 일본 리이드사의 온라인 만화 잡지로, 독립 창작과 실험적 성격의 연재 만화 및 단편을 싣는다."
+        "zh-Hans": "道草晴子在《みちくさ日記》里画自己的住院经历，苦日子里也能找出荒诞的笑点。里德社的 Torch 还有民俗故事和尝试不同画法的日文连载、短篇，可读编辑部公开的篇章。",
+        "zh-Hant": "道草晴子在《みちくさ日記》裡畫下自己的住院歲月，苦日子裡仍找得到荒誕的笑點。里德社的 Torch 也刊登民俗故事及嘗試不同畫法的日文連載與短篇，可讀編輯部公開的篇章。",
+        "en": "Haruko Michikusa finds a wry sort of humor in her experience of psychiatric hospitalization in Michikusa Nikki. LEED Publishing’s Torch also makes room for folklore and formal experimentation in Japanese serials and one-shots. Reading covers the episodes the editors have made public.",
+        "ja": "道草晴子の『みちくさ日記』には、精神科病院への入院を経た日々のつらさも、そこで見つけたユーモアもにじむ。リイド社のトーチwebには、民俗を題材にした作品や表現を模索する連載・読み切りもあり、編集部が公開中の話を読める。",
+        "ko": "미치쿠사 하루코는 《みちくさ日記》에서 정신과 병원에 입원한 경험과 그 속에서 발견한 유머를 함께 그린다. 리이드사의 토치에는 민속을 다룬 이야기와 형식을 실험하는 일본어 연재·단편도 있다. 편집부에서 공개한 회차를 읽을 수 있다."
       }
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "日本里德社创办的网络漫画杂志，刊载日语原创连载与短篇，以独立创作和实验性漫画为特色。",
-    "zh-Hant": "日本里德社創辦的網路漫畫雜誌，刊載日語原創連載與短篇，以獨立創作和實驗性漫畫為特色。",
-    "en": "Torch Web is a Japanese online manga magazine from LEED Publishing that features independent and experimental serials and one-shots.",
-    "ja": "トーチwebはリイド社のウェブ漫画誌。独立性の高い作品や実験的な漫画を中心に、オリジナルの連載と読み切りを掲載する。",
-    "ko": "토치 웹은 일본 리이드사의 온라인 만화 잡지로, 독립 창작과 실험적 성격의 연재 만화 및 단편을 싣는다."
+    "zh-Hans": "道草晴子在《みちくさ日記》里画自己的住院经历，苦日子里也能找出荒诞的笑点。里德社的 Torch 还有民俗故事和尝试不同画法的日文连载、短篇，可读编辑部公开的篇章。",
+    "zh-Hant": "道草晴子在《みちくさ日記》裡畫下自己的住院歲月，苦日子裡仍找得到荒誕的笑點。里德社的 Torch 也刊登民俗故事及嘗試不同畫法的日文連載與短篇，可讀編輯部公開的篇章。",
+    "en": "Haruko Michikusa finds a wry sort of humor in her experience of psychiatric hospitalization in Michikusa Nikki. LEED Publishing’s Torch also makes room for folklore and formal experimentation in Japanese serials and one-shots. Reading covers the episodes the editors have made public.",
+    "ja": "道草晴子の『みちくさ日記』には、精神科病院への入院を経た日々のつらさも、そこで見つけたユーモアもにじむ。リイド社のトーチwebには、民俗を題材にした作品や表現を模索する連載・読み切りもあり、編集部が公開中の話を読める。",
+    "ko": "미치쿠사 하루코는 《みちくさ日記》에서 정신과 병원에 입원한 경험과 그 속에서 발견한 유머를 함께 그린다. 리이드사의 토치에는 민속을 다룬 이야기와 형식을 실험하는 일본어 연재·단편도 있다. 편집부에서 공개한 회차를 읽을 수 있다."
   }
 }

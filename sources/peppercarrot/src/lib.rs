@@ -49,7 +49,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "all",
     author: "Koma",
-    description: "《Pepper & Carrot》是以女巫与猫为主角的奇幻网络漫画，采用知识共享署名许可，由志愿者制作多语种译本。",
+    description: "小女巫佩珀带着橘猫卡萝特调魔药、试咒语，法术一出岔子就成了新故事。大卫·勒瓦的彩绘奇幻漫画以知识共享署名许可发布，各地志愿者译成多种语言。",
     content_rating: "safe",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

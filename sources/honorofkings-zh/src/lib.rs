@@ -9,7 +9,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "《王者荣耀》世界观体验站是腾讯的官方中文设定网站，刊载以游戏角色及其背景为主题的漫画短篇与连载。",
+    description: "李信和镜等英雄离开对战场，在漫画里有了自己的往事与冒险。短篇和连载均出自腾讯《王者荣耀》官方世界观企划。",
     content_rating: "unknown",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

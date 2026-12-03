@@ -2,7 +2,7 @@
   "id": "com.comicessay.ja.koma",
   "sourceId": "com.comicessay.ja.koma",
   "name": "コミックエッセイ劇場",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "language": "ja",
   "homepage": "https://www.comic-essay.com",
   "nsfw": false,
@@ -203,11 +203,11 @@
         "ko": "코믹 에세이 극장"
       },
       "source.description": {
-        "zh-Hans": "日本角川旗下的漫画随笔网站，刊载以作者亲身经历为基础的日语漫画，涵盖家庭、照护和饮食。",
-        "zh-Hant": "日本角川旗下的漫畫隨筆網站，刊載以作者親身經歷為基礎的日語漫畫，涵蓋家庭、照護和飲食。",
-        "en": "KADOKAWA’s Comic Essay Theater publishes Japanese-language autobiographical comics on subjects such as family life, caregiving, and food.",
-        "ja": "コミックエッセイ劇場はKADOKAWAの漫画サイト。家族、介護、食などを題材に、作者自身の体験をもとにしたコミックエッセイを掲載する。",
-        "ko": "코믹 에세이 극장은 일본 가도카와의 만화 사이트로, 가족과 돌봄, 음식 등을 소재로 작가의 실제 경험을 그린 일본어 만화 에세이를 게재한다."
+        "zh-Hans": "和九十岁的父亲重新住到一起，三餐和照护都成了故事。角川刊载的漫画随笔常从这些具体的生活经验写起，也有从日常中长出来的虚构短篇。",
+        "zh-Hant": "和九十歲的父親重新住在一起，照顧父親、一起吃飯，都是可以入畫的日常。角川刊載的漫畫隨筆常從這些具體的生活經驗寫起，也有從日常生活發想的虛構短篇。",
+        "en": "Moving back in with a ninety-year-old father makes everyday meals and caregiving part of the story. Kadokawa’s comics draw on lived experience as well as fiction inspired by ordinary life.",
+        "ja": "90歳の父との二人暮らしでは、日々の食事や世話も漫画になる。KADOKAWAが掲載する作品には、実体験を綴ったコミックエッセイも、日常から発想したフィクションもある。",
+        "ko": "아흔 살 아버지와 다시 한집에 살면서 끼니를 챙기고 돌보는 일도 만화가 된다. 카도카와는 작가의 실제 경험을 담은 만화 에세이와 일상에서 착안한 창작 만화를 함께 싣는다."
       },
       "listing.popular": {
         "zh-Hans": "作品目录",
@@ -376,11 +376,11 @@
         "ko": "코믹 에세이 극장"
       },
       "description": {
-        "zh-Hans": "日本角川旗下的漫画随笔网站，刊载以作者亲身经历为基础的日语漫画，涵盖家庭、照护和饮食。",
-        "zh-Hant": "日本角川旗下的漫畫隨筆網站，刊載以作者親身經歷為基礎的日語漫畫，涵蓋家庭、照護和飲食。",
-        "en": "KADOKAWA’s Comic Essay Theater publishes Japanese-language autobiographical comics on subjects such as family life, caregiving, and food.",
-        "ja": "コミックエッセイ劇場はKADOKAWAの漫画サイト。家族、介護、食などを題材に、作者自身の体験をもとにしたコミックエッセイを掲載する。",
-        "ko": "코믹 에세이 극장은 일본 가도카와의 만화 사이트로, 가족과 돌봄, 음식 등을 소재로 작가의 실제 경험을 그린 일본어 만화 에세이를 게재한다."
+        "zh-Hans": "和九十岁的父亲重新住到一起，三餐和照护都成了故事。角川刊载的漫画随笔常从这些具体的生活经验写起，也有从日常中长出来的虚构短篇。",
+        "zh-Hant": "和九十歲的父親重新住在一起，照顧父親、一起吃飯，都是可以入畫的日常。角川刊載的漫畫隨筆常從這些具體的生活經驗寫起，也有從日常生活發想的虛構短篇。",
+        "en": "Moving back in with a ninety-year-old father makes everyday meals and caregiving part of the story. Kadokawa’s comics draw on lived experience as well as fiction inspired by ordinary life.",
+        "ja": "90歳の父との二人暮らしでは、日々の食事や世話も漫画になる。KADOKAWAが掲載する作品には、実体験を綴ったコミックエッセイも、日常から発想したフィクションもある。",
+        "ko": "아흔 살 아버지와 다시 한집에 살면서 끼니를 챙기고 돌보는 일도 만화가 된다. 카도카와는 작가의 실제 경험을 담은 만화 에세이와 일상에서 착안한 창작 만화를 함께 싣는다."
       },
       "author": {
         "zh-Hans": "Koma 书源贡献者",
@@ -419,10 +419,10 @@
     }
   ],
   "localizedDescriptions": {
-    "zh-Hans": "日本角川旗下的漫画随笔网站，刊载以作者亲身经历为基础的日语漫画，涵盖家庭、照护和饮食。",
-    "zh-Hant": "日本角川旗下的漫畫隨筆網站，刊載以作者親身經歷為基礎的日語漫畫，涵蓋家庭、照護和飲食。",
-    "en": "KADOKAWA’s Comic Essay Theater publishes Japanese-language autobiographical comics on subjects such as family life, caregiving, and food.",
-    "ja": "コミックエッセイ劇場はKADOKAWAの漫画サイト。家族、介護、食などを題材に、作者自身の体験をもとにしたコミックエッセイを掲載する。",
-    "ko": "코믹 에세이 극장은 일본 가도카와의 만화 사이트로, 가족과 돌봄, 음식 등을 소재로 작가의 실제 경험을 그린 일본어 만화 에세이를 게재한다."
+    "zh-Hans": "和九十岁的父亲重新住到一起，三餐和照护都成了故事。角川刊载的漫画随笔常从这些具体的生活经验写起，也有从日常中长出来的虚构短篇。",
+    "zh-Hant": "和九十歲的父親重新住在一起，照顧父親、一起吃飯，都是可以入畫的日常。角川刊載的漫畫隨筆常從這些具體的生活經驗寫起，也有從日常生活發想的虛構短篇。",
+    "en": "Moving back in with a ninety-year-old father makes everyday meals and caregiving part of the story. Kadokawa’s comics draw on lived experience as well as fiction inspired by ordinary life.",
+    "ja": "90歳の父との二人暮らしでは、日々の食事や世話も漫画になる。KADOKAWAが掲載する作品には、実体験を綴ったコミックエッセイも、日常から発想したフィクションもある。",
+    "ko": "아흔 살 아버지와 다시 한집에 살면서 끼니를 챙기고 돌보는 일도 만화가 된다. 카도카와는 작가의 실제 경험을 담은 만화 에세이와 일상에서 착안한 창작 만화를 함께 싣는다."
   }
 }

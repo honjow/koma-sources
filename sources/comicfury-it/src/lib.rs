@@ -5,7 +5,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     language: "it",
     version: env!("CARGO_PKG_VERSION"),
     api_version: "0.2",
-    description: "The Italian section of Comic Fury, an independent webcomic hosting community, lists comics published in Italian on sites run by their creators.",
+    description: "Comic Fury brings together independent Italian-language serials and Italian editions of webcomics from abroad. Each runs on a creator-managed site with its own way of arranging the serial.",
     author: "Koma source contributors",
     content_rating: "unknown",
 };

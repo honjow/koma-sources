@@ -2,7 +2,7 @@
   "id": "com.phdcomics.en.koma",
   "sourceId": "com.phdcomics.en.koma",
   "name": "PHD Comics",
-  "version": "0.1.3",
+  "version": "0.1.4",
   "language": "en",
   "homepage": "https://phdcomics.com",
   "author": "Koma source contributors",
@@ -39,11 +39,11 @@
         "ko": "PHD Comics"
       },
       "description": {
-        "zh-Hans": "PHD Comics 是豪尔赫·陈创作的英文讽刺漫画，以研究生生活、科研工作和学术机构为题材。",
-        "zh-Hant": "PHD Comics 是豪爾赫・陳創作的英文諷刺漫畫，以研究生生活、科研工作和學術機構為題材。",
-        "en": "PHD Comics is an English-language comic strip by Jorge Cham that satirizes graduate student life, research, and academic institutions.",
-        "ja": "PHD Comicsはホルヘ・チャンによる英語の風刺漫画で、大学院生活や研究活動、学術機関を題材とする。",
-        "ko": "PHD Comics는 호르헤 챔이 그린 영어 풍자 만화로, 대학원생의 생활과 연구 활동, 학술 기관을 소재로 한다."
+        "zh-Hans": "无名研究生一边改论文一边等咖啡，资深同学迈克早就练会了怎么装忙。豪尔赫·陈把导师会议、实验室政治和迟迟毕不了业的日子画成英文讽刺短篇。这里收录截至 2018 年底的公开归档。",
+        "zh-Hant": "無名研究生一邊改論文一邊等咖啡，資深同學麥克早就練會了怎麼裝忙。豪爾赫・陳把指導教授會議、實驗室政治和遲遲畢不了業的日子畫成英文諷刺短篇。這裡收錄截至 2018 年底的公開歸檔。",
+        "en": "An unnamed grad student lives on revisions and coffee, while veteran Mike Slackenerny has mastered the art of looking busy. Jorge Cham takes aim at adviser meetings, lab politics, and degrees that never seem to end. The public English archive runs through 2018.",
+        "ja": "名前のない大学院生は論文の直しとコーヒーに追われ、古株のマイクは忙しいふりが板についている。ホルヘ・チャンが指導教員との面談や研究室の力関係、なかなか卒業できない日々を皮肉る。英語の公開アーカイブは2018年末まで。",
+        "ko": "이름 없는 대학원생이 논문 수정과 커피로 하루를 버티는 동안, 고참 마이크는 바쁜 척하는 법을 터득했다. 호르헤 챔이 지도교수 미팅과 연구실 정치, 좀처럼 끝나지 않는 대학원 생활을 풍자한다. 영어 공개 아카이브는 2018년 말까지다."
       }
     }
   },
@@ -255,11 +255,11 @@
         "ko": "연재 상태 미표기"
       },
       "source.description": {
-        "zh-Hans": "PHD Comics 是豪尔赫·陈创作的英文讽刺漫画，以研究生生活、科研工作和学术机构为题材。",
-        "zh-Hant": "PHD Comics 是豪爾赫・陳創作的英文諷刺漫畫，以研究生生活、科研工作和學術機構為題材。",
-        "en": "PHD Comics is an English-language comic strip by Jorge Cham that satirizes graduate student life, research, and academic institutions.",
-        "ja": "PHD Comicsはホルヘ・チャンによる英語の風刺漫画で、大学院生活や研究活動、学術機関を題材とする。",
-        "ko": "PHD Comics는 호르헤 챔이 그린 영어 풍자 만화로, 대학원생의 생활과 연구 활동, 학술 기관을 소재로 한다."
+        "zh-Hans": "无名研究生一边改论文一边等咖啡，资深同学迈克早就练会了怎么装忙。豪尔赫·陈把导师会议、实验室政治和迟迟毕不了业的日子画成英文讽刺短篇。这里收录截至 2018 年底的公开归档。",
+        "zh-Hant": "無名研究生一邊改論文一邊等咖啡，資深同學麥克早就練會了怎麼裝忙。豪爾赫・陳把指導教授會議、實驗室政治和遲遲畢不了業的日子畫成英文諷刺短篇。這裡收錄截至 2018 年底的公開歸檔。",
+        "en": "An unnamed grad student lives on revisions and coffee, while veteran Mike Slackenerny has mastered the art of looking busy. Jorge Cham takes aim at adviser meetings, lab politics, and degrees that never seem to end. The public English archive runs through 2018.",
+        "ja": "名前のない大学院生は論文の直しとコーヒーに追われ、古株のマイクは忙しいふりが板についている。ホルヘ・チャンが指導教員との面談や研究室の力関係、なかなか卒業できない日々を皮肉る。英語の公開アーカイブは2018年末まで。",
+        "ko": "이름 없는 대학원생이 논문 수정과 커피로 하루를 버티는 동안, 고참 마이크는 바쁜 척하는 법을 터득했다. 호르헤 챔이 지도교수 미팅과 연구실 정치, 좀처럼 끝나지 않는 대학원 생활을 풍자한다. 영어 공개 아카이브는 2018년 말까지다."
       }
     }
   },
@@ -280,10 +280,10 @@
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "PHD Comics 是豪尔赫·陈创作的英文讽刺漫画，以研究生生活、科研工作和学术机构为题材。",
-    "zh-Hant": "PHD Comics 是豪爾赫・陳創作的英文諷刺漫畫，以研究生生活、科研工作和學術機構為題材。",
-    "en": "PHD Comics is an English-language comic strip by Jorge Cham that satirizes graduate student life, research, and academic institutions.",
-    "ja": "PHD Comicsはホルヘ・チャンによる英語の風刺漫画で、大学院生活や研究活動、学術機関を題材とする。",
-    "ko": "PHD Comics는 호르헤 챔이 그린 영어 풍자 만화로, 대학원생의 생활과 연구 활동, 학술 기관을 소재로 한다."
+    "zh-Hans": "无名研究生一边改论文一边等咖啡，资深同学迈克早就练会了怎么装忙。豪尔赫·陈把导师会议、实验室政治和迟迟毕不了业的日子画成英文讽刺短篇。这里收录截至 2018 年底的公开归档。",
+    "zh-Hant": "無名研究生一邊改論文一邊等咖啡，資深同學麥克早就練會了怎麼裝忙。豪爾赫・陳把指導教授會議、實驗室政治和遲遲畢不了業的日子畫成英文諷刺短篇。這裡收錄截至 2018 年底的公開歸檔。",
+    "en": "An unnamed grad student lives on revisions and coffee, while veteran Mike Slackenerny has mastered the art of looking busy. Jorge Cham takes aim at adviser meetings, lab politics, and degrees that never seem to end. The public English archive runs through 2018.",
+    "ja": "名前のない大学院生は論文の直しとコーヒーに追われ、古株のマイクは忙しいふりが板についている。ホルヘ・チャンが指導教員との面談や研究室の力関係、なかなか卒業できない日々を皮肉る。英語の公開アーカイブは2018年末まで。",
+    "ko": "이름 없는 대학원생이 논문 수정과 커피로 하루를 버티는 동안, 고참 마이크는 바쁜 척하는 법을 터득했다. 호르헤 챔이 지도교수 미팅과 연구실 정치, 좀처럼 끝나지 않는 대학원 생활을 풍자한다. 영어 공개 아카이브는 2018년 말까지다."
   }
 }

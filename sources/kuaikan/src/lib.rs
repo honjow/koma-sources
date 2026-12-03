@@ -13,7 +13,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "快看是中國大陸的中文漫畫平台，主要刊載原創全彩直式條漫，題材包括青春戀愛、懸疑和民俗奇幻。",
+    description: "以原創全彩條漫為主，涵蓋青春戀愛、懸疑與民俗奇幻等題材，支援閱讀原站公開發布的章節。",
     content_rating: "safe",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

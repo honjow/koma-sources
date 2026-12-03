@@ -1,7 +1,7 @@
 #![no_std]
 const SOURCE_INFO:SourceInfo=SourceInfo {
  id:"com.globalcomix.es.koma",name:"GlobalComix",version:env!("CARGO_PKG_VERSION"),api_version:"0.2",
- language:"es",author:"Koma source contributors",description:"The Spanish-language catalogue of the digital comics platform GlobalComix includes works published by independent creators.",content_rating:"nsfw",
+ language:"es",author:"Koma source contributors",description:"Spanish-language originals share GlobalComix with Spanish editions of graphic novels from abroad. Publishers and independent creators release both page-based and vertical comics on the platform. Reading is limited to public chapters and previews. GlobalComix sets the terms for unlocking paid chapters.",content_rating:"nsfw",
 };
 const METADATA: &[u8] = include_bytes!("../metadata.json");
 const LANG: &[u8] = b"es";

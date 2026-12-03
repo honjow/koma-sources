@@ -1,6 +1,6 @@
 #![no_std]
 const SOURCE_INFO: SourceInfo = SourceInfo {
- id: "com.nakedpics.koma", name: "NakedPics", language: "all", version: env!("CARGO_PKG_VERSION"), api_version: "0.2", author: "Koma source contributors", description: "NakedPics is an English-language adult photography archive featuring nude and cosplay photo sets from multiple studios.", content_rating: "nsfw",
+ id: "com.nakedpics.koma", name: "NakedPics", language: "all", version: env!("CARGO_PKG_VERSION"), api_version: "0.2", author: "Koma source contributors", description: "Nude portraiture and cosplay photography from several studios appear as full photo sets, from studio portraits to location and themed shoots. Titles are mostly in English. Adults only.", content_rating: "nsfw",
 };
 const BASE: &str = "https://hotnakedwomen.com";
 const IMAGE_HOST: &str = "cdni.hotnakedwomen.com";

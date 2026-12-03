@@ -1,5 +1,10 @@
 {
-  "comments": {"version": 1, "scopes": ["chapter"]},
+  "comments": {
+    "version": 1,
+    "scopes": [
+      "chapter"
+    ]
+  },
   "identity": {
     "mihon": {
       "sourceIds": [
@@ -26,32 +31,32 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "再漫画是中文网络漫画网站，收录国产网络连载与日语、韩语漫画的中文译作，并设有章节评论。",
-        "zh-Hant": "再漫畫是中文網路漫畫網站，收錄中國原創網路連載與日語、韓語漫畫的中文譯作，並設有章節留言。",
-        "en": "Zai Manhua is a Chinese-language comics site with Chinese web serials, translated Japanese and Korean comics, and chapter comments.",
-        "ja": "再漫畫は中国語のウェブ漫画サイト。中国の連載漫画や日本・韓国漫画の中国語訳を掲載し、話ごとにコメント欄を設けている。",
-        "ko": "자이만화는 중국 창작 연재작과 일본 및 한국 만화의 중국어 번역본을 수록하고 회차별 댓글을 운영하는 중국어 만화 사이트다."
+        "zh-Hans": "收录国产网漫连载，也有日漫和韩漫的中文译本。部分章节受原站阅读权限限制。",
+        "zh-Hant": "收錄中國原創網漫，也有日漫及韓漫的中文譯本。部分章節須符合原站的閱讀資格。",
+        "en": "Original Chinese webcomics run alongside Chinese translations of Japanese manga and Korean comics. Some chapters have access restrictions set by the site.",
+        "ja": "中国のオリジナルウェブ漫画に加え、日本・韓国漫画の中国語訳も収録。一部の話には配信元の閲覧制限がある。",
+        "ko": "중국 창작 웹만화와 일본·한국 만화의 중국어 번역본을 함께 볼 수 있다. 일부 회차는 원래 사이트의 열람 조건을 충족해야 한다."
       }
     }
   },
-  "version": "0.1.17",
+  "version": "0.1.18",
   "localizedDescriptions": {
-    "zh-Hans": "再漫画是中文网络漫画网站，收录国产网络连载与日语、韩语漫画的中文译作，并设有章节评论。",
-    "zh-Hant": "再漫畫是中文網路漫畫網站，收錄中國原創網路連載與日語、韓語漫畫的中文譯作，並設有章節留言。",
-    "en": "Zai Manhua is a Chinese-language comics site with Chinese web serials, translated Japanese and Korean comics, and chapter comments.",
-    "ja": "再漫畫は中国語のウェブ漫画サイト。中国の連載漫画や日本・韓国漫画の中国語訳を掲載し、話ごとにコメント欄を設けている。",
-    "ko": "자이만화는 중국 창작 연재작과 일본 및 한국 만화의 중국어 번역본을 수록하고 회차별 댓글을 운영하는 중국어 만화 사이트다."
+    "zh-Hans": "收录国产网漫连载，也有日漫和韩漫的中文译本。部分章节受原站阅读权限限制。",
+    "zh-Hant": "收錄中國原創網漫，也有日漫及韓漫的中文譯本。部分章節須符合原站的閱讀資格。",
+    "en": "Original Chinese webcomics run alongside Chinese translations of Japanese manga and Korean comics. Some chapters have access restrictions set by the site.",
+    "ja": "中国のオリジナルウェブ漫画に加え、日本・韓国漫画の中国語訳も収録。一部の話には配信元の閲覧制限がある。",
+    "ko": "중국 창작 웹만화와 일본·한국 만화의 중국어 번역본을 함께 볼 수 있다. 일부 회차는 원래 사이트의 열람 조건을 충족해야 한다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hant",
     "texts": {
       "description": {
-        "zh-Hans": "再漫画是中文网络漫画网站，收录国产网络连载与日语、韩语漫画的中文译作，并设有章节评论。",
-        "zh-Hant": "再漫畫是中文網路漫畫網站，收錄中國原創網路連載與日語、韓語漫畫的中文譯作，並設有章節留言。",
-        "en": "Zai Manhua is a Chinese-language comics site with Chinese web serials, translated Japanese and Korean comics, and chapter comments.",
-        "ja": "再漫畫は中国語のウェブ漫画サイト。中国の連載漫画や日本・韓国漫画の中国語訳を掲載し、話ごとにコメント欄を設けている。",
-        "ko": "자이만화는 중국 창작 연재작과 일본 및 한국 만화의 중국어 번역본을 수록하고 회차별 댓글을 운영하는 중국어 만화 사이트다."
+        "zh-Hans": "收录国产网漫连载，也有日漫和韩漫的中文译本。部分章节受原站阅读权限限制。",
+        "zh-Hant": "收錄中國原創網漫，也有日漫及韓漫的中文譯本。部分章節須符合原站的閱讀資格。",
+        "en": "Original Chinese webcomics run alongside Chinese translations of Japanese manga and Korean comics. Some chapters have access restrictions set by the site.",
+        "ja": "中国のオリジナルウェブ漫画に加え、日本・韓国漫画の中国語訳も収録。一部の話には配信元の閲覧制限がある。",
+        "ko": "중국 창작 웹만화와 일본·한국 만화의 중국어 번역본을 함께 볼 수 있다. 일부 회차는 원래 사이트의 열람 조건을 충족해야 한다."
       }
     }
   }

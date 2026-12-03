@@ -36,7 +36,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     language: "ja",
     version: env!("CARGO_PKG_VERSION"),
     api_version: "0.2",
-    description: "コミックボーダーはリイド社が発行するウェブ漫画誌。神話を題材とした作品やファンタジー、アクションなどのオリジナル漫画を連載する。",
+    description: "『カムヤライド』では日本の古代神話がアクション活劇に。リイド社のウェブ漫画誌で、ダークファンタジーのオリジナル連載も読める。",
     author: "Koma source contributors",
     content_rating: "safe",
 };

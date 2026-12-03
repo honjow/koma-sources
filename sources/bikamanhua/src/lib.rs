@@ -43,7 +43,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "嗶咔漫畫是中文漫畫網站，收錄中國原創及日韓漫畫譯本，題材包括修真、奇幻與戀愛。",
+    description: "以中國長篇網漫為主，常見修真、奇幻和戀愛連載，也收錄日漫與韓漫的中文譯本，可逐話追更。",
     content_rating: "safe",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

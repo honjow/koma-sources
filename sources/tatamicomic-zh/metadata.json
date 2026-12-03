@@ -3,7 +3,7 @@
   "name": "四畳半漫画馆",
   "language": "zh-Hans",
   "homepage": "https://tatamicomic.org/",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "author": "Koma source contributors",
   "contentRating": "suggestive",
   "nsfw": false,
@@ -190,11 +190,11 @@
         "ko": "다다미 만화관"
       },
       "source.description": {
-        "zh-Hans": "四畳半汉化组维护的简体中文漫画档案，收录该组翻译发布的日本漫画连载、完结作品和短篇。",
-        "zh-Hant": "四畳半漢化組維護的簡體中文漫畫檔案，收錄該組翻譯發表的日本漫畫連載、完結作品和短篇。",
-        "en": "Tatami Comic is a Simplified Chinese archive maintained by the Tatami translation group for its translations of Japanese manga serials, completed series and one-shots.",
-        "ja": "四畳半漫画館は翻訳グループ「四畳半漢化組」が運営する簡体字中国語の漫画アーカイブ。グループが翻訳した日本の連載漫画、完結作、読み切りを収録する。",
-        "ko": "다다미 만화관은 번역 그룹 사첩반한화조(四畳半漢化組)의 간체 중국어 만화 아카이브로, 이들이 번역한 일본 만화 연재작과 완결작, 단편을 수록한다."
+        "zh-Hans": "四畳半汉化组译过的日漫，从独立短篇到仍在逐话更新的连载，都能在这里读到简体中文版，也有已经完结的作品。部分故事含打斗或成熟题材。",
+        "zh-Hant": "四畳半漢化組翻譯的日漫，有一回讀完的短篇，也有逐話更新的連載和已完結的作品，均為簡體中文譯本。部分故事含打鬥或較成熟的題材。",
+        "en": "Tatami’s fan translators publish Japanese manga in Simplified Chinese, from stand-alone shorts to ongoing and completed series. Some stories feature violence or mature themes.",
+        "ja": "四畳半翻訳グループが手がけた日本の漫画を簡体字中国語で読める。読み切りから更新中の連載、完結作まであり、戦闘や大人向けの題材を扱う作品も含む。",
+        "ko": "다다미 넉 장 반 번역팀이 옮긴 일본 만화를 중국어 간체로 읽을 수 있다. 한 편으로 끝나는 단편부터 연재 중인 작품과 완결작까지 있으며, 싸움이나 다소 무거운 소재를 다룬 작품도 있다."
       },
       "source.author": {
         "zh-Hans": "Koma source contributors",
@@ -223,22 +223,22 @@
     }
   ],
   "localizedDescriptions": {
-    "zh-Hans": "四畳半汉化组维护的简体中文漫画档案，收录该组翻译发布的日本漫画连载、完结作品和短篇。",
-    "zh-Hant": "四畳半漢化組維護的簡體中文漫畫檔案，收錄該組翻譯發表的日本漫畫連載、完結作品和短篇。",
-    "en": "Tatami Comic is a Simplified Chinese archive maintained by the Tatami translation group for its translations of Japanese manga serials, completed series and one-shots.",
-    "ja": "四畳半漫画館は翻訳グループ「四畳半漢化組」が運営する簡体字中国語の漫画アーカイブ。グループが翻訳した日本の連載漫画、完結作、読み切りを収録する。",
-    "ko": "다다미 만화관은 번역 그룹 사첩반한화조(四畳半漢化組)의 간체 중국어 만화 아카이브로, 이들이 번역한 일본 만화 연재작과 완결작, 단편을 수록한다."
+    "zh-Hans": "四畳半汉化组译过的日漫，从独立短篇到仍在逐话更新的连载，都能在这里读到简体中文版，也有已经完结的作品。部分故事含打斗或成熟题材。",
+    "zh-Hant": "四畳半漢化組翻譯的日漫，有一回讀完的短篇，也有逐話更新的連載和已完結的作品，均為簡體中文譯本。部分故事含打鬥或較成熟的題材。",
+    "en": "Tatami’s fan translators publish Japanese manga in Simplified Chinese, from stand-alone shorts to ongoing and completed series. Some stories feature violence or mature themes.",
+    "ja": "四畳半翻訳グループが手がけた日本の漫画を簡体字中国語で読める。読み切りから更新中の連載、完結作まであり、戦闘や大人向けの題材を扱う作品も含む。",
+    "ko": "다다미 넉 장 반 번역팀이 옮긴 일본 만화를 중국어 간체로 읽을 수 있다. 한 편으로 끝나는 단편부터 연재 중인 작품과 완결작까지 있으며, 싸움이나 다소 무거운 소재를 다룬 작품도 있다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hans",
     "texts": {
       "description": {
-        "zh-Hans": "四畳半汉化组维护的简体中文漫画档案，收录该组翻译发布的日本漫画连载、完结作品和短篇。",
-        "zh-Hant": "四畳半漢化組維護的簡體中文漫畫檔案，收錄該組翻譯發表的日本漫畫連載、完結作品和短篇。",
-        "en": "Tatami Comic is a Simplified Chinese archive maintained by the Tatami translation group for its translations of Japanese manga serials, completed series and one-shots.",
-        "ja": "四畳半漫画館は翻訳グループ「四畳半漢化組」が運営する簡体字中国語の漫画アーカイブ。グループが翻訳した日本の連載漫画、完結作、読み切りを収録する。",
-        "ko": "다다미 만화관은 번역 그룹 사첩반한화조(四畳半漢化組)의 간체 중국어 만화 아카이브로, 이들이 번역한 일본 만화 연재작과 완결작, 단편을 수록한다."
+        "zh-Hans": "四畳半汉化组译过的日漫，从独立短篇到仍在逐话更新的连载，都能在这里读到简体中文版，也有已经完结的作品。部分故事含打斗或成熟题材。",
+        "zh-Hant": "四畳半漢化組翻譯的日漫，有一回讀完的短篇，也有逐話更新的連載和已完結的作品，均為簡體中文譯本。部分故事含打鬥或較成熟的題材。",
+        "en": "Tatami’s fan translators publish Japanese manga in Simplified Chinese, from stand-alone shorts to ongoing and completed series. Some stories feature violence or mature themes.",
+        "ja": "四畳半翻訳グループが手がけた日本の漫画を簡体字中国語で読める。読み切りから更新中の連載、完結作まであり、戦闘や大人向けの題材を扱う作品も含む。",
+        "ko": "다다미 넉 장 반 번역팀이 옮긴 일본 만화를 중국어 간체로 읽을 수 있다. 한 편으로 끝나는 단편부터 연재 중인 작품과 완결작까지 있으며, 싸움이나 다소 무거운 소재를 다룬 작품도 있다."
       }
     }
   }

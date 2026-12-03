@@ -29,32 +29,32 @@
     "defaultLocale": "zh-Hans",
     "messages": {
       "source.description": {
-        "zh-Hans": "漫画人是中文漫画网站，设有港台漫画栏目，收录香港武侠、格斗漫画及部分作品的单行本与番外。",
-        "zh-Hant": "漫畫人是中文漫畫網站，設有港臺漫畫專區，收錄香港武俠、格鬥漫畫及部分作品的單行本與番外。",
-        "en": "Manhuaren is a Chinese-language comics site with a section for Hong Kong and Taiwanese comics. It includes martial arts and fighting comics, as well as collected volumes and side stories for some series.",
-        "ja": "漫画人は、中国語の漫画サイト。香港・台湾の作品を扱う部門があり、香港の武侠や格闘漫画のほか、一部作品の単行本や番外編も収録する。",
-        "ko": "만화런은 홍콩과 대만 만화 코너를 둔 중국어 만화 사이트로, 홍콩 무협과 격투 만화, 일부 작품의 단행본과 외전을 수록한다."
+        "zh-Hans": "港台作品中，香港武侠和格斗漫画是特色，有些连载还收录单行本与番外。部分章节需要付费。",
+        "zh-Hant": "港台漫畫裡有不少香港武俠與格鬥作品，部分連載也收錄單行本和番外篇。有些章節需付費。",
+        "en": "Among the comics from Hong Kong and Taiwan are plenty of Hong Kong martial-arts and fighting stories. Some series include collected volumes and side stories, and some chapters are paid.",
+        "ja": "香港・台湾漫画の中でも香港の武侠・格闘ものが目を引く。単行本や番外編までそろう連載もあり、一部の話は有料。",
+        "ko": "홍콩·대만 만화 가운데 홍콩의 무협·격투물이 눈에 띈다. 일부 연재작은 단행본과 번외편도 있으며, 유료 회차도 있다."
       }
     }
   },
-  "version": "0.1.16",
+  "version": "0.1.17",
   "localizedDescriptions": {
-    "zh-Hans": "漫画人是中文漫画网站，设有港台漫画栏目，收录香港武侠、格斗漫画及部分作品的单行本与番外。",
-    "zh-Hant": "漫畫人是中文漫畫網站，設有港臺漫畫專區，收錄香港武俠、格鬥漫畫及部分作品的單行本與番外。",
-    "en": "Manhuaren is a Chinese-language comics site with a section for Hong Kong and Taiwanese comics. It includes martial arts and fighting comics, as well as collected volumes and side stories for some series.",
-    "ja": "漫画人は、中国語の漫画サイト。香港・台湾の作品を扱う部門があり、香港の武侠や格闘漫画のほか、一部作品の単行本や番外編も収録する。",
-    "ko": "만화런은 홍콩과 대만 만화 코너를 둔 중국어 만화 사이트로, 홍콩 무협과 격투 만화, 일부 작품의 단행본과 외전을 수록한다."
+    "zh-Hans": "港台作品中，香港武侠和格斗漫画是特色，有些连载还收录单行本与番外。部分章节需要付费。",
+    "zh-Hant": "港台漫畫裡有不少香港武俠與格鬥作品，部分連載也收錄單行本和番外篇。有些章節需付費。",
+    "en": "Among the comics from Hong Kong and Taiwan are plenty of Hong Kong martial-arts and fighting stories. Some series include collected volumes and side stories, and some chapters are paid.",
+    "ja": "香港・台湾漫画の中でも香港の武侠・格闘ものが目を引く。単行本や番外編までそろう連載もあり、一部の話は有料。",
+    "ko": "홍콩·대만 만화 가운데 홍콩의 무협·격투물이 눈에 띈다. 일부 연재작은 단행본과 번외편도 있으며, 유료 회차도 있다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hans",
     "texts": {
       "description": {
-        "zh-Hans": "漫画人是中文漫画网站，设有港台漫画栏目，收录香港武侠、格斗漫画及部分作品的单行本与番外。",
-        "zh-Hant": "漫畫人是中文漫畫網站，設有港臺漫畫專區，收錄香港武俠、格鬥漫畫及部分作品的單行本與番外。",
-        "en": "Manhuaren is a Chinese-language comics site with a section for Hong Kong and Taiwanese comics. It includes martial arts and fighting comics, as well as collected volumes and side stories for some series.",
-        "ja": "漫画人は、中国語の漫画サイト。香港・台湾の作品を扱う部門があり、香港の武侠や格闘漫画のほか、一部作品の単行本や番外編も収録する。",
-        "ko": "만화런은 홍콩과 대만 만화 코너를 둔 중국어 만화 사이트로, 홍콩 무협과 격투 만화, 일부 작품의 단행본과 외전을 수록한다."
+        "zh-Hans": "港台作品中，香港武侠和格斗漫画是特色，有些连载还收录单行本与番外。部分章节需要付费。",
+        "zh-Hant": "港台漫畫裡有不少香港武俠與格鬥作品，部分連載也收錄單行本和番外篇。有些章節需付費。",
+        "en": "Among the comics from Hong Kong and Taiwan are plenty of Hong Kong martial-arts and fighting stories. Some series include collected volumes and side stories, and some chapters are paid.",
+        "ja": "香港・台湾漫画の中でも香港の武侠・格闘ものが目を引く。単行本や番外編までそろう連載もあり、一部の話は有料。",
+        "ko": "홍콩·대만 만화 가운데 홍콩의 무협·격투물이 눈에 띈다. 일부 연재작은 단행본과 번외편도 있으며, 유료 회차도 있다."
       }
     }
   }

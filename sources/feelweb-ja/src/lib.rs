@@ -62,7 +62,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     language: "ja",
     version: env!("CARGO_PKG_VERSION"),
     api_version: "0.2",
-    description: "FEEL web は祥伝社の漫画サイトで、女性向け漫画誌『FEEL YOUNG』や onBLUE、マンガJam などの作品を掲載する。",
+    description: "女子校の日常をとぼけたユーモアで描く『女の園の星』と、小説家が姪と暮らし始める『違国日記』。祥伝社のFEEL webには、『FEEL YOUNG』の作品とonBLUEのBL漫画が並ぶ。一部の話は有料。",
     author: "Koma source contributors",
     content_rating: "safe",
 };

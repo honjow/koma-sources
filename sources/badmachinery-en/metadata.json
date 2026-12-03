@@ -2,7 +2,7 @@
   "id": "com.badmachinery.en.koma",
   "sourceId": "com.badmachinery.en.koma",
   "name": "Bad Machinery",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "language": "en",
   "homepage": "https://badmachinery.com",
   "nsfw": false,
@@ -27,11 +27,11 @@
         "ko": "Bad Machinery"
       },
       "description": {
-        "zh-Hans": "英国漫画家约翰·艾利森的个人漫画网站，刊载以小镇生活和悬疑事件为主题的英语网络漫画。",
-        "zh-Hant": "英國漫畫家約翰・艾利森的個人漫畫網站，刊載以小鎮生活和懸疑事件為主題的英語網路漫畫。",
-        "en": "British cartoonist John Allison’s personal comics site publishes English-language webcomics about small-town life and mysteries.",
-        "ja": "英国の漫画家ジョン・アリソンの個人サイト。小さな町での生活や謎の事件を題材にした英語のウェブコミックを掲載する。",
-        "ko": "영국 만화가 존 앨리슨의 개인 사이트로, 소도시의 일상과 미스터리 사건을 소재로 한 영어 웹만화를 게재한다."
+        "zh-Hans": "英国漫画家 John Allison 的连载作品归档，收录《Circus Windows》《Solver》等多部带英式幽默的小镇悬疑与探案故事。",
+        "zh-Hant": "英國漫畫家 John Allison 的連載作品檔案，收錄《Circus Windows》《Solver》等多部帶英式幽默的小鎮懸疑與探案故事。",
+        "en": "Serialized comic archive by British cartoonist John Allison, collecting British-humored small-town mystery and detective stories including Circus Windows and Solver.",
+        "ja": "英国の漫画家ジョン・アリソンの連載アーカイブ。『Circus Windows』や『Solver』など、イギリスらしいユーモアを交えた町のミステリーや探偵物語を収録する。",
+        "ko": "영국 만화가 존 앨리슨의 연재작 아카이브. 《Circus Windows》, 《Solver》 등 영국식 유머가 담긴 작은 마을의 미스터리·탐정 이야기를 수록했다."
       }
     }
   },
@@ -264,11 +264,11 @@
         "ko": "Bad Machinery"
       },
       "source.description": {
-        "zh-Hans": "英国漫画家约翰·艾利森的个人漫画网站，刊载以小镇生活和悬疑事件为主题的英语网络漫画。",
-        "zh-Hant": "英國漫畫家約翰・艾利森的個人漫畫網站，刊載以小鎮生活和懸疑事件為主題的英語網路漫畫。",
-        "en": "British cartoonist John Allison’s personal comics site publishes English-language webcomics about small-town life and mysteries.",
-        "ja": "英国の漫画家ジョン・アリソンの個人サイト。小さな町での生活や謎の事件を題材にした英語のウェブコミックを掲載する。",
-        "ko": "영국 만화가 존 앨리슨의 개인 사이트로, 소도시의 일상과 미스터리 사건을 소재로 한 영어 웹만화를 게재한다."
+        "zh-Hans": "英国漫画家 John Allison 的连载作品归档，收录《Circus Windows》《Solver》等多部带英式幽默的小镇悬疑与探案故事。",
+        "zh-Hant": "英國漫畫家 John Allison 的連載作品檔案，收錄《Circus Windows》《Solver》等多部帶英式幽默的小鎮懸疑與探案故事。",
+        "en": "Serialized comic archive by British cartoonist John Allison, collecting British-humored small-town mystery and detective stories including Circus Windows and Solver.",
+        "ja": "英国の漫画家ジョン・アリソンの連載アーカイブ。『Circus Windows』や『Solver』など、イギリスらしいユーモアを交えた町のミステリーや探偵物語を収録する。",
+        "ko": "영국 만화가 존 앨리슨의 연재작 아카이브. 《Circus Windows》, 《Solver》 등 영국식 유머가 담긴 작은 마을의 미스터리·탐정 이야기를 수록했다."
       },
       "listing.ongoing": {
         "zh-Hans": "连载中",
@@ -357,10 +357,10 @@
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "英国漫画家约翰·艾利森的个人漫画网站，刊载以小镇生活和悬疑事件为主题的英语网络漫画。",
-    "zh-Hant": "英國漫畫家約翰・艾利森的個人漫畫網站，刊載以小鎮生活和懸疑事件為主題的英語網路漫畫。",
-    "en": "British cartoonist John Allison’s personal comics site publishes English-language webcomics about small-town life and mysteries.",
-    "ja": "英国の漫画家ジョン・アリソンの個人サイト。小さな町での生活や謎の事件を題材にした英語のウェブコミックを掲載する。",
-    "ko": "영국 만화가 존 앨리슨의 개인 사이트로, 소도시의 일상과 미스터리 사건을 소재로 한 영어 웹만화를 게재한다."
+    "zh-Hans": "英国漫画家 John Allison 的连载作品归档，收录《Circus Windows》《Solver》等多部带英式幽默的小镇悬疑与探案故事。",
+    "zh-Hant": "英國漫畫家 John Allison 的連載作品檔案，收錄《Circus Windows》《Solver》等多部帶英式幽默的小鎮懸疑與探案故事。",
+    "en": "Serialized comic archive by British cartoonist John Allison, collecting British-humored small-town mystery and detective stories including Circus Windows and Solver.",
+    "ja": "英国の漫画家ジョン・アリソンの連載アーカイブ。『Circus Windows』や『Solver』など、イギリスらしいユーモアを交えた町のミステリーや探偵物語を収録する。",
+    "ko": "영국 만화가 존 앨리슨의 연재작 아카이브. 《Circus Windows》, 《Solver》 등 영국식 유머가 담긴 작은 마을의 미스터리·탐정 이야기를 수록했다."
   }
 }

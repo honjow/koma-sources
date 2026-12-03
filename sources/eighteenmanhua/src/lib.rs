@@ -23,7 +23,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "18漫画是韩国成人漫画的繁体中文译本网站，收录都市情感题材及分季连载。",
+    description: "《秘密教学》《美丽新世界》等韩国成人连载以繁体中文译本刊载。长篇按季展开，有些作品在正篇之外还收了外传和作者后记。",
     content_rating: "unknown",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

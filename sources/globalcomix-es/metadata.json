@@ -18,11 +18,11 @@
     "defaultLocale": "en",
     "messages": {
       "source.description": {
-        "zh-Hans": "数字漫画发行平台 GlobalComix 的西班牙语目录，收录独立创作者以该语言发表的作品。",
-        "zh-Hant": "數位漫畫發行平台 GlobalComix 的西班牙語目錄，收錄獨立創作者以該語言發表的作品。",
-        "en": "The Spanish-language catalogue of the digital comics platform GlobalComix includes works published by independent creators.",
-        "ja": "デジタル漫画配信プラットフォーム GlobalComix のスペイン語カタログ。独立系の作家が発表した漫画を収録する。",
-        "ko": "디지털 만화 출판 플랫폼 글로벌코믹스의 스페인어 카탈로그로, 독립 창작자가 발표한 만화를 수록한다."
+        "zh-Hans": "西语原创和海外图像小说的西语版同在 GlobalComix。出版社与独立创作者在平台发行分页漫画和竖向条漫。阅读范围以原站公开的正篇和试读为限，付费章节按原站条件解锁。",
+        "zh-Hant": "西語原創和海外圖像小說的西語版同在 GlobalComix。出版社與獨立創作者在平台發行分頁漫畫和直式條漫。閱讀範圍以原站公開的正篇和試閱為限，付費章節依原站條件解鎖。",
+        "en": "Spanish-language originals share GlobalComix with Spanish editions of graphic novels from abroad. Publishers and independent creators release both page-based and vertical comics on the platform. Reading is limited to public chapters and previews. GlobalComix sets the terms for unlocking paid chapters.",
+        "ja": "スペイン語のオリジナルと海外グラフィックノベルのスペイン語版がGlobalComixに並ぶ。出版社やインディー作家がページ形式や縦読み形式で配信する。閲覧は公開話と試し読みまでで、有料話は配信元の条件で解放される。",
+        "ko": "스페인어 창작 만화와 해외 그래픽노블의 스페인어판을 GlobalComix에서 함께 볼 수 있다. 출판사와 독립 작가가 페이지형 또는 세로 스크롤형으로 발행한다. 공개 회차와 미리보기까지만 읽을 수 있고 유료 회차는 원 사이트의 조건에 따라 열 수 있다."
       },
       "listing.popular": {
         "zh-Hans": "热门漫画",
@@ -190,11 +190,11 @@
         "ko": "GlobalComix"
       },
       "description": {
-        "zh-Hans": "数字漫画发行平台 GlobalComix 的西班牙语目录，收录独立创作者以该语言发表的作品。",
-        "zh-Hant": "數位漫畫發行平台 GlobalComix 的西班牙語目錄，收錄獨立創作者以該語言發表的作品。",
-        "en": "The Spanish-language catalogue of the digital comics platform GlobalComix includes works published by independent creators.",
-        "ja": "デジタル漫画配信プラットフォーム GlobalComix のスペイン語カタログ。独立系の作家が発表した漫画を収録する。",
-        "ko": "디지털 만화 출판 플랫폼 글로벌코믹스의 스페인어 카탈로그로, 독립 창작자가 발표한 만화를 수록한다."
+        "zh-Hans": "西语原创和海外图像小说的西语版同在 GlobalComix。出版社与独立创作者在平台发行分页漫画和竖向条漫。阅读范围以原站公开的正篇和试读为限，付费章节按原站条件解锁。",
+        "zh-Hant": "西語原創和海外圖像小說的西語版同在 GlobalComix。出版社與獨立創作者在平台發行分頁漫畫和直式條漫。閱讀範圍以原站公開的正篇和試閱為限，付費章節依原站條件解鎖。",
+        "en": "Spanish-language originals share GlobalComix with Spanish editions of graphic novels from abroad. Publishers and independent creators release both page-based and vertical comics on the platform. Reading is limited to public chapters and previews. GlobalComix sets the terms for unlocking paid chapters.",
+        "ja": "スペイン語のオリジナルと海外グラフィックノベルのスペイン語版がGlobalComixに並ぶ。出版社やインディー作家がページ形式や縦読み形式で配信する。閲覧は公開話と試し読みまでで、有料話は配信元の条件で解放される。",
+        "ko": "스페인어 창작 만화와 해외 그래픽노블의 스페인어판을 GlobalComix에서 함께 볼 수 있다. 출판사와 독립 작가가 페이지형 또는 세로 스크롤형으로 발행한다. 공개 회차와 미리보기까지만 읽을 수 있고 유료 회차는 원 사이트의 조건에 따라 열 수 있다."
       },
       "author": {
         "zh-Hans": "Koma 书源贡献者",
@@ -205,12 +205,12 @@
       }
     }
   },
-  "version": "0.1.2",
+  "version": "0.1.3",
   "localizedDescriptions": {
-    "zh-Hans": "数字漫画发行平台 GlobalComix 的西班牙语目录，收录独立创作者以该语言发表的作品。",
-    "zh-Hant": "數位漫畫發行平台 GlobalComix 的西班牙語目錄，收錄獨立創作者以該語言發表的作品。",
-    "en": "The Spanish-language catalogue of the digital comics platform GlobalComix includes works published by independent creators.",
-    "ja": "デジタル漫画配信プラットフォーム GlobalComix のスペイン語カタログ。独立系の作家が発表した漫画を収録する。",
-    "ko": "디지털 만화 출판 플랫폼 글로벌코믹스의 스페인어 카탈로그로, 독립 창작자가 발표한 만화를 수록한다."
+    "zh-Hans": "西语原创和海外图像小说的西语版同在 GlobalComix。出版社与独立创作者在平台发行分页漫画和竖向条漫。阅读范围以原站公开的正篇和试读为限，付费章节按原站条件解锁。",
+    "zh-Hant": "西語原創和海外圖像小說的西語版同在 GlobalComix。出版社與獨立創作者在平台發行分頁漫畫和直式條漫。閱讀範圍以原站公開的正篇和試閱為限，付費章節依原站條件解鎖。",
+    "en": "Spanish-language originals share GlobalComix with Spanish editions of graphic novels from abroad. Publishers and independent creators release both page-based and vertical comics on the platform. Reading is limited to public chapters and previews. GlobalComix sets the terms for unlocking paid chapters.",
+    "ja": "スペイン語のオリジナルと海外グラフィックノベルのスペイン語版がGlobalComixに並ぶ。出版社やインディー作家がページ形式や縦読み形式で配信する。閲覧は公開話と試し読みまでで、有料話は配信元の条件で解放される。",
+    "ko": "스페인어 창작 만화와 해외 그래픽노블의 스페인어판을 GlobalComix에서 함께 볼 수 있다. 출판사와 독립 작가가 페이지형 또는 세로 스크롤형으로 발행한다. 공개 회차와 미리보기까지만 읽을 수 있고 유료 회차는 원 사이트의 조건에 따라 열 수 있다."
   }
 }

@@ -2,14 +2,14 @@
   "id": "com.drivecomic.en.koma",
   "sourceId": "com.drivecomic.en.koma",
   "name": "Drive",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "language": "en",
   "homepage": "https://www.drivecomic.com/",
   "nsfw": false,
   "contentRating": "safe",
   "minAppVersion": "1.5.5",
   "icon": "icon.png",
-  "description": "Drive is an English-language science fiction webcomic by Dave Kellett. It follows the crew of the scout ship Machito on a mission amid conflict between the Second Spanish Empire and an alien civilization.",
+  "description": "The Second Spanish Empire depends on stolen technology, and its makers are ready to go to war to get it back. Dave Kellett’s space opera follows the scout ship Machito as it searches for a species that can pilot starships in a remarkable way.",
   "useSearchForFilters": false,
   "chapterOrder": "oldest_first",
   "assetProvenance": {
@@ -34,11 +34,11 @@
     "defaultLocale": "en",
     "messages": {
       "source.description": {
-        "zh-Hans": "《Drive》是 Dave Kellett 创作的英语科幻网络漫画。故事讲述侦察舰 Machito 的船员在第二西班牙帝国与外星文明的冲突中执行任务。",
-        "zh-Hant": "《Drive》是 Dave Kellett 創作的英語科幻網路漫畫。故事描寫偵察艦 Machito 的船員在第二西班牙帝國與外星文明的衝突中執行任務。",
-        "en": "Drive is an English-language science fiction webcomic by Dave Kellett. It follows the crew of the scout ship Machito on a mission amid conflict between the Second Spanish Empire and an alien civilization.",
-        "ja": "『Drive』は、Dave Kellettによる英語のSFウェブ漫画。第二スペイン帝国と異星文明が対立するなか、偵察艦マチートの乗組員が任務に就く姿を描く。",
-        "ko": "《Drive》는 데이브 켈렛이 창작한 영어 SF 웹 만화다. 제2 스페인 제국과 외계 문명이 대립하는 가운데 정찰함 마치토의 승무원들이 임무를 수행하는 이야기를 그린다."
+        "zh-Hans": "第二西班牙帝国正靠偷来的技术维持星际版图，原主已经准备开战。戴夫·凯利特的科幻连载跟随侦察舰 Machito，寻找能以特殊方式驾驶星舰的外星族群。",
+        "zh-Hant": "第二西班牙帝國靠偷來的技術維持星際版圖，技術的原主已經準備開戰。戴夫・凱利特的科幻連載跟著偵察艦 Machito，尋找能用特殊方式駕駛星艦的外星族群。",
+        "en": "The Second Spanish Empire depends on stolen technology, and its makers are ready to go to war to get it back. Dave Kellett’s space opera follows the scout ship Machito as it searches for a species that can pilot starships in a remarkable way.",
+        "ja": "盗んだ技術で星々を支配する第二スペイン帝国に、その技術の持ち主が戦いを挑もうとしている。デイブ・ケレットのSF連載は、特別な操縦能力を持つ異星種族を探す偵察船マチートを追う。",
+        "ko": "제2 스페인 제국은 훔친 기술로 우주 영토를 지탱하고, 기술의 주인은 전쟁을 준비한다. 데이브 켈릿의 SF 연재작은 특별한 방식으로 우주선을 조종할 수 있는 외계 종족을 찾아 나선 정찰선 마치토를 따라간다."
       }
     }
   }

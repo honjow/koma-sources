@@ -4,27 +4,27 @@
     "defaultLocale": "en",
     "texts": {
       "description": {
-        "zh-Hans": "The Variant 的英语角色扮演摄影专栏，按月发布扮演者肖像特辑，收录不同角色的主题组照。",
-        "zh-Hant": "The Variant 的英語角色扮演攝影專欄，按月發表扮演者肖像專題，收錄不同角色的主題組照。",
-        "en": "The Variant’s English-language cosplay photography column publishes monthly portrait features and character-themed photo sets.",
-        "ja": "The Variantの英語コスプレ写真コラム。コスプレイヤーのポートレート特集を毎月掲載し、キャラクターを題材にした写真シリーズを収録する。",
-        "ko": "The Variant의 영어 코스프레 사진 코너로, 매월 코스플레이어 인물 특집과 캐릭터를 주제로 한 사진 시리즈를 싣는다."
+        "zh-Hans": "同一位扮演者的服装、妆容和姿态，在一整组肖像里慢慢展开。The Variant 历月的公开人物特辑附英文介绍，既有恐怖造型，也有露肤较多的服装。",
+        "zh-Hant": "一位扮演者的服裝、妝容與姿態，透過一整組肖像慢慢展開。The Variant 的歷月公開人物特輯附英語介紹，部分造型偏恐怖，或使用較為清涼的服裝。",
+        "en": "A costume, its makeup, and the person’s way of inhabiting a character come through over a whole set of portraits. The Variant’s public archive gathers monthly cosplay spotlights with English write-ups. Some feature horror looks or revealing outfits.",
+        "ja": "一人のコスプレイヤーを何枚ものポートレートで追うと、衣装やメイク、ポーズの細部まで見えてくる。The Variantの月ごとの公開特集には英語の紹介が付き、ホラー風の造形や露出の多い衣装もある。",
+        "ko": "한 코스플레이어를 여러 장의 사진으로 따라가다 보면 의상과 분장, 포즈의 디테일이 드러난다. The Variant가 매달 공개한 인물 특집에는 영어 소개가 붙으며, 공포 분장이나 노출이 있는 의상도 나온다."
       }
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "The Variant 的英语角色扮演摄影专栏，按月发布扮演者肖像特辑，收录不同角色的主题组照。",
-    "zh-Hant": "The Variant 的英語角色扮演攝影專欄，按月發表扮演者肖像專題，收錄不同角色的主題組照。",
-    "en": "The Variant’s English-language cosplay photography column publishes monthly portrait features and character-themed photo sets.",
-    "ja": "The Variantの英語コスプレ写真コラム。コスプレイヤーのポートレート特集を毎月掲載し、キャラクターを題材にした写真シリーズを収録する。",
-    "ko": "The Variant의 영어 코스프레 사진 코너로, 매월 코스플레이어 인물 특집과 캐릭터를 주제로 한 사진 시리즈를 싣는다."
+    "zh-Hans": "同一位扮演者的服装、妆容和姿态，在一整组肖像里慢慢展开。The Variant 历月的公开人物特辑附英文介绍，既有恐怖造型，也有露肤较多的服装。",
+    "zh-Hant": "一位扮演者的服裝、妝容與姿態，透過一整組肖像慢慢展開。The Variant 的歷月公開人物特輯附英語介紹，部分造型偏恐怖，或使用較為清涼的服裝。",
+    "en": "A costume, its makeup, and the person’s way of inhabiting a character come through over a whole set of portraits. The Variant’s public archive gathers monthly cosplay spotlights with English write-ups. Some feature horror looks or revealing outfits.",
+    "ja": "一人のコスプレイヤーを何枚ものポートレートで追うと、衣装やメイク、ポーズの細部まで見えてくる。The Variantの月ごとの公開特集には英語の紹介が付き、ホラー風の造形や露出の多い衣装もある。",
+    "ko": "한 코스플레이어를 여러 장의 사진으로 따라가다 보면 의상과 분장, 포즈의 디테일이 드러난다. The Variant가 매달 공개한 인물 특집에는 영어 소개가 붙으며, 공포 분장이나 노출이 있는 의상도 나온다."
   },
   "id": "com.thevariant.en.koma",
   "name": "The Variant",
   "homepage": "https://www.the-variant.com/previous-spotlights/",
   "language": "en",
   "author": "Koma source contributors",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "nsfw": false,
   "contentRating": "suggestive",
   "minAppVersion": "1.5.5",
@@ -214,11 +214,11 @@
         "ko": "The Variant 코스프레 사진"
       },
       "source.description": {
-        "zh-Hans": "The Variant 的英语角色扮演摄影专栏，按月发布扮演者肖像特辑，收录不同角色的主题组照。",
-        "zh-Hant": "The Variant 的英語角色扮演攝影專欄，按月發表扮演者肖像專題，收錄不同角色的主題組照。",
-        "en": "The Variant’s English-language cosplay photography column publishes monthly portrait features and character-themed photo sets.",
-        "ja": "The Variantの英語コスプレ写真コラム。コスプレイヤーのポートレート特集を毎月掲載し、キャラクターを題材にした写真シリーズを収録する。",
-        "ko": "The Variant의 영어 코스프레 사진 코너로, 매월 코스플레이어 인물 특집과 캐릭터를 주제로 한 사진 시리즈를 싣는다."
+        "zh-Hans": "同一位扮演者的服装、妆容和姿态，在一整组肖像里慢慢展开。The Variant 历月的公开人物特辑附英文介绍，既有恐怖造型，也有露肤较多的服装。",
+        "zh-Hant": "一位扮演者的服裝、妝容與姿態，透過一整組肖像慢慢展開。The Variant 的歷月公開人物特輯附英語介紹，部分造型偏恐怖，或使用較為清涼的服裝。",
+        "en": "A costume, its makeup, and the person’s way of inhabiting a character come through over a whole set of portraits. The Variant’s public archive gathers monthly cosplay spotlights with English write-ups. Some feature horror looks or revealing outfits.",
+        "ja": "一人のコスプレイヤーを何枚ものポートレートで追うと、衣装やメイク、ポーズの細部まで見えてくる。The Variantの月ごとの公開特集には英語の紹介が付き、ホラー風の造形や露出の多い衣装もある。",
+        "ko": "한 코스플레이어를 여러 장의 사진으로 따라가다 보면 의상과 분장, 포즈의 디테일이 드러난다. The Variant가 매달 공개한 인물 특집에는 영어 소개가 붙으며, 공포 분장이나 노출이 있는 의상도 나온다."
       }
     }
   },

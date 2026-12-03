@@ -34,7 +34,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "秀色女神是中文寫真圖集網站，收錄亞洲模特兒的成套攝影，包括中港臺棚拍寫真及日本雜誌編號特輯。",
+    description: "亞洲模特兒的肖像成套刊出，從中港臺攝影機構的棚拍寫真，到日本雜誌的編號特輯都有。相簿名稱和說明多用中文，書目標為成人向。",
     content_rating: "nsfw",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

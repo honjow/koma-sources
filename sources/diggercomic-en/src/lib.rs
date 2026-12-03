@@ -8,7 +8,7 @@ const CLIENT: &str = "Koma-Source-diggercomic-en/0.1.0";
 const HAS_SETTINGS: bool = true;
 const HAS_FILTERS: bool = false;
 const ORDER_KEY: &str = "chapterOrder_dg";
-const DESCRIPTION: &str = "Digger is a black-and-white English-language fantasy webcomic by Ursula Vernon, starring a wombat. It won the Hugo Award for Best Graphic Story.";
+const DESCRIPTION: &str = "A practical wombat digs into an unfamiliar temple and gets tangled up with gods and shadows. Ursula Vernon tells the finished story in black and white with a dry wit. It won the Hugo Award for Best Graphic Story.";
 const METADATA: &[u8] = include_bytes!("../metadata.json");
 const SOURCE_INFO: SourceInfo = SourceInfo {
     id: ID,

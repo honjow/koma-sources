@@ -174,11 +174,11 @@
         "ko": "코믹 가르도"
       },
       "source.description": {
-        "zh-Hans": "日本出版社 Overlap 旗下的网络漫画杂志，刊载轻小说改编漫画与日语原创连载。",
-        "zh-Hant": "日本出版社 Overlap 旗下的網路漫畫雜誌，刊載輕小說改編漫畫與日語原創連載。",
-        "en": "Comic Gardo is a Japanese web manga magazine published by Overlap. It publishes light novel adaptations and original serials.",
-        "ja": "コミックガルドはオーバーラップのウェブ漫画誌で、ライトノベルの漫画化作品やオリジナル連載を掲載する。",
-        "ko": "코믹 가르도는 일본 출판사 오버랩의 웹 만화 잡지로, 라이트노벨을 각색한 만화와 오리지널 연재작을 싣는다."
+        "zh-Hans": "《平凡职业造就世界最强》等轻小说在 Overlap 旗下这份漫画志里有了漫画版，也有专为漫画创作的连载。部分章节需付费。",
+        "zh-Hant": "《平凡職業造就世界最強》等輕小說在 Overlap 旗下這份漫畫誌推出漫畫版，也有原創連載。部分章節需付費。",
+        "en": "Overlap’s magazine adapts light novels such as Arifureta: From Commonplace to World’s Strongest and runs original series. Some chapters are paid.",
+        "ja": "オーバーラップの漫画誌。『ありふれた職業で世界最強』などのライトノベルのコミカライズとオリジナル連載を掲載する。一部の話は有料。",
+        "ko": "오버랩의 만화지로, 《흔해빠진 직업으로 세계최강》 같은 라이트노벨을 만화로 옮기고 창작 연재작도 싣는다. 일부 회차는 유료다."
       }
     }
   },
@@ -193,24 +193,24 @@
     }
   ],
   "localizedDescriptions": {
-    "zh-Hans": "日本出版社 Overlap 旗下的网络漫画杂志，刊载轻小说改编漫画与日语原创连载。",
-    "zh-Hant": "日本出版社 Overlap 旗下的網路漫畫雜誌，刊載輕小說改編漫畫與日語原創連載。",
-    "en": "Comic Gardo is a Japanese web manga magazine published by Overlap. It publishes light novel adaptations and original serials.",
-    "ja": "コミックガルドはオーバーラップのウェブ漫画誌で、ライトノベルの漫画化作品やオリジナル連載を掲載する。",
-    "ko": "코믹 가르도는 일본 출판사 오버랩의 웹 만화 잡지로, 라이트노벨을 각색한 만화와 오리지널 연재작을 싣는다."
+    "zh-Hans": "《平凡职业造就世界最强》等轻小说在 Overlap 旗下这份漫画志里有了漫画版，也有专为漫画创作的连载。部分章节需付费。",
+    "zh-Hant": "《平凡職業造就世界最強》等輕小說在 Overlap 旗下這份漫畫誌推出漫畫版，也有原創連載。部分章節需付費。",
+    "en": "Overlap’s magazine adapts light novels such as Arifureta: From Commonplace to World’s Strongest and runs original series. Some chapters are paid.",
+    "ja": "オーバーラップの漫画誌。『ありふれた職業で世界最強』などのライトノベルのコミカライズとオリジナル連載を掲載する。一部の話は有料。",
+    "ko": "오버랩의 만화지로, 《흔해빠진 직업으로 세계최강》 같은 라이트노벨을 만화로 옮기고 창작 연재작도 싣는다. 일부 회차는 유료다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "ja",
     "texts": {
       "description": {
-        "zh-Hans": "日本出版社 Overlap 旗下的网络漫画杂志，刊载轻小说改编漫画与日语原创连载。",
-        "zh-Hant": "日本出版社 Overlap 旗下的網路漫畫雜誌，刊載輕小說改編漫畫與日語原創連載。",
-        "en": "Comic Gardo is a Japanese web manga magazine published by Overlap. It publishes light novel adaptations and original serials.",
-        "ja": "コミックガルドはオーバーラップのウェブ漫画誌で、ライトノベルの漫画化作品やオリジナル連載を掲載する。",
-        "ko": "코믹 가르도는 일본 출판사 오버랩의 웹 만화 잡지로, 라이트노벨을 각색한 만화와 오리지널 연재작을 싣는다."
+        "zh-Hans": "《平凡职业造就世界最强》等轻小说在 Overlap 旗下这份漫画志里有了漫画版，也有专为漫画创作的连载。部分章节需付费。",
+        "zh-Hant": "《平凡職業造就世界最強》等輕小說在 Overlap 旗下這份漫畫誌推出漫畫版，也有原創連載。部分章節需付費。",
+        "en": "Overlap’s magazine adapts light novels such as Arifureta: From Commonplace to World’s Strongest and runs original series. Some chapters are paid.",
+        "ja": "オーバーラップの漫画誌。『ありふれた職業で世界最強』などのライトノベルのコミカライズとオリジナル連載を掲載する。一部の話は有料。",
+        "ko": "오버랩의 만화지로, 《흔해빠진 직업으로 세계최강》 같은 라이트노벨을 만화로 옮기고 창작 연재작도 싣는다. 일부 회차는 유료다."
       }
     }
   },
-  "version": "0.1.2"
+  "version": "0.1.3"
 }

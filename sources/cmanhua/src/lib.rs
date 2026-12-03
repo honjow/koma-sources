@@ -17,7 +17,7 @@ const INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "CManhua是中文漫畫網站，書目包括日本及歐美漫畫，部分中文譯本由讀者翻譯。",
+    description: "華語連載與日漫、歐美漫畫的中文譯本同在一份書庫，部分譯本出自讀者。長篇的章節目錄會依話數範圍分段整理。",
     content_rating: "nsfw",
 };
 const SOURCE_INFO: SourceInfo = INFO;

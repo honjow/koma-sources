@@ -1,15 +1,15 @@
 {
   "localizedDescriptions": {
-    "zh-Hans": "费丝·艾琳·希克斯创作的英文黑白网络漫画，描写一名年轻超级英雄的工作与日常，同名合集获艾斯纳奖。",
-    "zh-Hant": "費絲·艾琳·希克斯創作的英語黑白網路漫畫，描寫一名年輕超級英雄的工作與日常，同名合集獲艾斯納獎。",
-    "en": "The Adventures of Superhero Girl is Faith Erin Hicks’s black-and-white English-language webcomic about a young superhero’s daily life. Its collected edition won an Eisner Award.",
-    "ja": "『The Adventures of Superhero Girl』はフェイス・エリン・ヒックスによる英語のモノクロウェブ漫画。若いスーパーヒーローの日常を描き、単行本はアイズナー賞を受賞した。",
-    "ko": "《The Adventures of Superhero Girl》은 페이스 에린 힉스의 영어 흑백 웹코믹이다. 젊은 슈퍼히어로의 일상을 그리며, 단행본은 아이스너상을 받았다."
+    "zh-Hans": "打怪能救人，可救完人还是得交房租。费丝·艾琳·希克斯用黑白画格讲这位年轻超级英雄怎么应付两种麻烦，同名纸本合集获得过艾斯纳奖。",
+    "zh-Hant": "打完怪救了人，房租還是得繳。費絲・艾琳・希克斯以黑白畫格描寫這位年輕超級英雄如何應付兩頭的麻煩，同名紙本合集曾獲艾斯納獎。",
+    "en": "Beating up monsters is one thing. Paying rent is another. Faith Erin Hicks draws both sides of a young superhero’s life in black and white, and the print collection won an Eisner Award.",
+    "ja": "怪物を倒して人を助けても、家賃は払わなければならない。フェイス・エリン・ヒックスが若いスーパーヒーローの二つの顔をモノクロで描く。書籍版はアイズナー賞を受賞。",
+    "ko": "괴물을 물리치고 사람들을 구해도 월세는 내야 한다. 페이스 에린 힉스가 젊은 슈퍼히어로의 두 가지 일상을 흑백 만화로 그렸다. 단행본은 아이스너상을 받았다."
   },
   "id": "com.superherogirl.en.koma",
   "sourceId": "com.superherogirl.en.koma",
   "name": "The Adventures of Superhero Girl",
-  "version": "0.1.3",
+  "version": "0.1.4",
   "language": "en",
   "homepage": "https://www.adventuresofsuperherogirl.com/archive/",
   "author": "Koma source contributors",
@@ -46,11 +46,11 @@
         "ko": "The Adventures of Superhero Girl"
       },
       "description": {
-        "zh-Hans": "费丝·艾琳·希克斯创作的英文黑白网络漫画，描写一名年轻超级英雄的工作与日常，同名合集获艾斯纳奖。",
-        "zh-Hant": "費絲·艾琳·希克斯創作的英語黑白網路漫畫，描寫一名年輕超級英雄的工作與日常，同名合集獲艾斯納獎。",
-        "en": "The Adventures of Superhero Girl is Faith Erin Hicks’s black-and-white English-language webcomic about a young superhero’s daily life. Its collected edition won an Eisner Award.",
-        "ja": "『The Adventures of Superhero Girl』はフェイス・エリン・ヒックスによる英語のモノクロウェブ漫画。若いスーパーヒーローの日常を描き、単行本はアイズナー賞を受賞した。",
-        "ko": "《The Adventures of Superhero Girl》은 페이스 에린 힉스의 영어 흑백 웹코믹이다. 젊은 슈퍼히어로의 일상을 그리며, 단행본은 아이스너상을 받았다."
+        "zh-Hans": "打怪能救人，可救完人还是得交房租。费丝·艾琳·希克斯用黑白画格讲这位年轻超级英雄怎么应付两种麻烦，同名纸本合集获得过艾斯纳奖。",
+        "zh-Hant": "打完怪救了人，房租還是得繳。費絲・艾琳・希克斯以黑白畫格描寫這位年輕超級英雄如何應付兩頭的麻煩，同名紙本合集曾獲艾斯納獎。",
+        "en": "Beating up monsters is one thing. Paying rent is another. Faith Erin Hicks draws both sides of a young superhero’s life in black and white, and the print collection won an Eisner Award.",
+        "ja": "怪物を倒して人を助けても、家賃は払わなければならない。フェイス・エリン・ヒックスが若いスーパーヒーローの二つの顔をモノクロで描く。書籍版はアイズナー賞を受賞。",
+        "ko": "괴물을 물리치고 사람들을 구해도 월세는 내야 한다. 페이스 에린 힉스가 젊은 슈퍼히어로의 두 가지 일상을 흑백 만화로 그렸다. 단행본은 아이스너상을 받았다."
       }
     }
   },
@@ -248,11 +248,11 @@
         "ko": "최신순"
       },
       "source.description": {
-        "zh-Hans": "费丝·艾琳·希克斯创作的英文黑白网络漫画，描写一名年轻超级英雄的工作与日常，同名合集获艾斯纳奖。",
-        "zh-Hant": "費絲·艾琳·希克斯創作的英語黑白網路漫畫，描寫一名年輕超級英雄的工作與日常，同名合集獲艾斯納獎。",
-        "en": "The Adventures of Superhero Girl is Faith Erin Hicks’s black-and-white English-language webcomic about a young superhero’s daily life. Its collected edition won an Eisner Award.",
-        "ja": "『The Adventures of Superhero Girl』はフェイス・エリン・ヒックスによる英語のモノクロウェブ漫画。若いスーパーヒーローの日常を描き、単行本はアイズナー賞を受賞した。",
-        "ko": "《The Adventures of Superhero Girl》은 페이스 에린 힉스의 영어 흑백 웹코믹이다. 젊은 슈퍼히어로의 일상을 그리며, 단행본은 아이스너상을 받았다."
+        "zh-Hans": "打怪能救人，可救完人还是得交房租。费丝·艾琳·希克斯用黑白画格讲这位年轻超级英雄怎么应付两种麻烦，同名纸本合集获得过艾斯纳奖。",
+        "zh-Hant": "打完怪救了人，房租還是得繳。費絲・艾琳・希克斯以黑白畫格描寫這位年輕超級英雄如何應付兩頭的麻煩，同名紙本合集曾獲艾斯納獎。",
+        "en": "Beating up monsters is one thing. Paying rent is another. Faith Erin Hicks draws both sides of a young superhero’s life in black and white, and the print collection won an Eisner Award.",
+        "ja": "怪物を倒して人を助けても、家賃は払わなければならない。フェイス・エリン・ヒックスが若いスーパーヒーローの二つの顔をモノクロで描く。書籍版はアイズナー賞を受賞。",
+        "ko": "괴물을 물리치고 사람들을 구해도 월세는 내야 한다. 페이스 에린 힉스가 젊은 슈퍼히어로의 두 가지 일상을 흑백 만화로 그렸다. 단행본은 아이스너상을 받았다."
       },
       "status.unknown": {
         "zh-Hans": "未标明",

@@ -62,7 +62,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     language: "ja",
     version: env!("CARGO_PKG_VERSION"),
     api_version: "0.2",
-    description: "一迅プラスは一迅社の公式漫画サイトで、『コミック百合姫』『月刊Comic REX』や同社のウェブ漫画レーベルの作品を掲載する。",
+    description: "一迅社の『ささやくように恋を唄う』（コミック百合姫）、『アズールレーン びそくぜんしんっ！』（Comic REX）に加え、comic HOWLの怪談も読める。一部の話は配信元での購入が必要。",
     author: "Koma source contributors",
     content_rating: "safe",
 };

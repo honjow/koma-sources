@@ -139,11 +139,11 @@
         "ko": "코믹 데이즈"
       },
       "source.description": {
-        "zh-Hans": "讲谈社旗下的官方漫画平台，刊载《Morning》《Afternoon》等杂志的连载及平台原创作品。",
-        "zh-Hant": "講談社旗下的官方漫畫平台，刊載《Morning》《Afternoon》等雜誌的連載及平台原創作品。",
-        "en": "Comic Days is an official Japanese manga platform from Kodansha. It publishes serials from magazines such as Morning and Afternoon, as well as original titles.",
-        "ja": "コミックDAYSは講談社の公式漫画配信サイト。『モーニング』『アフタヌーン』などの雑誌連載と、サイト独自のオリジナル作品を掲載する。",
-        "ko": "코믹 데이즈는 일본 고단샤의 공식 만화 플랫폼으로, 《모닝》과 《애프터눈》 등의 잡지 연재작과 플랫폼 오리지널 작품을 게재한다."
+        "zh-Hans": "讲谈社汇集《Morning》《Afternoon》等杂志的连载，也刊登自家的网络原创。部分章节限时免费，付费章节和订阅刊物由原站提供。",
+        "zh-Hant": "講談社匯集《Morning》《Afternoon》等雜誌連載，也刊登自家的網路原創。部分話數限時免費，付費章節與訂閱刊物由原站提供。",
+        "en": "Kodansha brings together serials from magazines such as Morning and Afternoon, along with original web manga. Some chapters are free for a limited time. Paid chapters and magazine subscriptions are available on the publisher’s site.",
+        "ja": "講談社の『モーニング』『アフタヌーン』などの雑誌連載に加え、ウェブオリジナル作品も掲載。期間限定で無料の話があり、有料話や雑誌の定期購読は公式サイトで提供される。",
+        "ko": "고단샤의 《모닝》, 《애프터눈》 등 잡지 연재작에 웹 오리지널 작품을 더했다. 일부 회차는 기간 한정 무료이며, 유료 회차와 잡지 구독은 출판사 사이트에서 제공한다."
       },
       "listing.ranking": {
         "zh-Hans": "综合排行",
@@ -379,24 +379,24 @@
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "讲谈社旗下的官方漫画平台，刊载《Morning》《Afternoon》等杂志的连载及平台原创作品。",
-    "zh-Hant": "講談社旗下的官方漫畫平台，刊載《Morning》《Afternoon》等雜誌的連載及平台原創作品。",
-    "en": "Comic Days is an official Japanese manga platform from Kodansha. It publishes serials from magazines such as Morning and Afternoon, as well as original titles.",
-    "ja": "コミックDAYSは講談社の公式漫画配信サイト。『モーニング』『アフタヌーン』などの雑誌連載と、サイト独自のオリジナル作品を掲載する。",
-    "ko": "코믹 데이즈는 일본 고단샤의 공식 만화 플랫폼으로, 《모닝》과 《애프터눈》 등의 잡지 연재작과 플랫폼 오리지널 작품을 게재한다."
+    "zh-Hans": "讲谈社汇集《Morning》《Afternoon》等杂志的连载，也刊登自家的网络原创。部分章节限时免费，付费章节和订阅刊物由原站提供。",
+    "zh-Hant": "講談社匯集《Morning》《Afternoon》等雜誌連載，也刊登自家的網路原創。部分話數限時免費，付費章節與訂閱刊物由原站提供。",
+    "en": "Kodansha brings together serials from magazines such as Morning and Afternoon, along with original web manga. Some chapters are free for a limited time. Paid chapters and magazine subscriptions are available on the publisher’s site.",
+    "ja": "講談社の『モーニング』『アフタヌーン』などの雑誌連載に加え、ウェブオリジナル作品も掲載。期間限定で無料の話があり、有料話や雑誌の定期購読は公式サイトで提供される。",
+    "ko": "고단샤의 《모닝》, 《애프터눈》 등 잡지 연재작에 웹 오리지널 작품을 더했다. 일부 회차는 기간 한정 무료이며, 유료 회차와 잡지 구독은 출판사 사이트에서 제공한다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "ja",
     "texts": {
       "description": {
-        "zh-Hans": "讲谈社旗下的官方漫画平台，刊载《Morning》《Afternoon》等杂志的连载及平台原创作品。",
-        "zh-Hant": "講談社旗下的官方漫畫平台，刊載《Morning》《Afternoon》等雜誌的連載及平台原創作品。",
-        "en": "Comic Days is an official Japanese manga platform from Kodansha. It publishes serials from magazines such as Morning and Afternoon, as well as original titles.",
-        "ja": "コミックDAYSは講談社の公式漫画配信サイト。『モーニング』『アフタヌーン』などの雑誌連載と、サイト独自のオリジナル作品を掲載する。",
-        "ko": "코믹 데이즈는 일본 고단샤의 공식 만화 플랫폼으로, 《모닝》과 《애프터눈》 등의 잡지 연재작과 플랫폼 오리지널 작품을 게재한다."
+        "zh-Hans": "讲谈社汇集《Morning》《Afternoon》等杂志的连载，也刊登自家的网络原创。部分章节限时免费，付费章节和订阅刊物由原站提供。",
+        "zh-Hant": "講談社匯集《Morning》《Afternoon》等雜誌連載，也刊登自家的網路原創。部分話數限時免費，付費章節與訂閱刊物由原站提供。",
+        "en": "Kodansha brings together serials from magazines such as Morning and Afternoon, along with original web manga. Some chapters are free for a limited time. Paid chapters and magazine subscriptions are available on the publisher’s site.",
+        "ja": "講談社の『モーニング』『アフタヌーン』などの雑誌連載に加え、ウェブオリジナル作品も掲載。期間限定で無料の話があり、有料話や雑誌の定期購読は公式サイトで提供される。",
+        "ko": "고단샤의 《모닝》, 《애프터눈》 등 잡지 연재작에 웹 오리지널 작품을 더했다. 일부 회차는 기간 한정 무료이며, 유료 회차와 잡지 구독은 출판사 사이트에서 제공한다."
       }
     }
   },
-  "version": "0.1.2"
+  "version": "0.1.3"
 }

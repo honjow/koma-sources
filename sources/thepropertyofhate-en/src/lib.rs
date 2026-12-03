@@ -8,7 +8,7 @@ const CLIENT: &str = "Koma-Source-thepropertyofhate-en/0.1.0";
 const HAS_SETTINGS: bool = true;
 const HAS_FILTERS: bool = true;
 const ORDER_KEY: &str = "chapterOrder_tpoh";
-const DESCRIPTION: &str = "The Property of Hate is an English-language fantasy webcomic by Sarah Jolley about a girl and a television-headed character traveling through a world where emotions and ideas take physical form.";
+const DESCRIPTION: &str = "A girl called Hero sets off with RGB, who has a television for a head, and discovers that feelings like fear can take on a shape of their own. Sarah Jolley’s strange, occasionally eerie adventure is collected here in its public English-language main story.";
 const METADATA: &[u8] = include_bytes!("../metadata.json");
 const SOURCE_INFO: SourceInfo = SourceInfo {
     id: ID,

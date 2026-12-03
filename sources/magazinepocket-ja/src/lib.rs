@@ -44,7 +44,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     version: env!("CARGO_PKG_VERSION"),
     api_version: "0.2",
     language: "ja",
-    description: "マガポケは講談社の漫画配信サービス。オリジナル連載のほか、『週刊少年マガジン』『別冊少年マガジン』などの掲載作品を配信する。",
+    description: "『ブルーロック』などの週刊少年マガジン連載、別冊少年マガジンの作品、『薫る花は凛と咲く』などのマガポケオリジナルが揃う。読めるのは講談社がログインなしで公開している話。",
     author: "Koma source contributors",
     content_rating: "sfw",
 };

@@ -5,32 +5,32 @@
     "defaultLocale": "zh-Hans",
     "messages": {
       "source.description": {
-        "zh-Hans": "《魔法纪录》官方四格漫画《魔法报告》第一季的简体中文版，由漫画家帕帕创作，以游戏角色和玩法为题材。",
-        "zh-Hant": "《魔法紀錄》官方四格漫畫《魔法報告》第一季的簡體中文版，由漫畫家帕帕創作，以遊戲角色和玩法為題材。",
-        "en": "The Simplified Chinese edition of the first season of Papa’s Magia Report, an official four-panel comic about the characters and mechanics of Magia Record.",
-        "ja": "漫画家PAPAによる『マギアレコード』の公式4コマ漫画『マギア☆レポート』第1部の簡体字中国語版。ゲームの登場人物やシステムを題材とする。",
-        "ko": "만화가 PAPA가 그린 《마기아 레코드》 공식 네 컷 만화 《마기아☆레포트》 제1부의 중국어 간체판으로, 게임의 캐릭터와 시스템을 소재로 삼는다."
+        "zh-Hans": "鹿目圆和环彩羽带着玩家认识魔法少女，也拿游戏玩法开玩笑。这里是 PAPA 绘制的《魔法纪录》官方四格《魔法报告》第一季，由哔哩哔哩游戏刊出简中版。",
+        "zh-Hant": "鹿目圓和環彩羽帶著玩家認識魔法少女，也拿遊戲玩法開玩笑。這裡是 PAPA 繪製的《魔法紀錄》官方四格《魔法報告》第一季，由嗶哩嗶哩遊戲刊出簡中版。",
+        "en": "Madoka Kaname and Iroha Tamaki introduce the magical girls and find plenty to joke about in the game’s mechanics. This is Bilibili Games’ Simplified Chinese edition of the first season of PAPA’s official Magia☆Report strips.",
+        "ja": "鹿目まどかと環いろはが魔法少女たちを紹介し、ゲームのシステムもネタにする。PAPAが描く『マギアレコード』公式4コマ『マギア☆レポート』第1期の簡体字中国語版。bilibiliゲームが公開。",
+        "ko": "카나메 마도카와 타마키 이로하가 마법소녀들을 소개하고 게임 시스템을 개그 소재로 삼는다. PAPA가 그린 《마기아 레코드》 공식 4컷 《마기아☆리포트》 시즌 1의 간체 중국어판으로, 빌리빌리 게임즈에서 공개했다."
       }
     }
   },
-  "version": "0.1.5",
+  "version": "0.1.6",
   "localizedDescriptions": {
-    "zh-Hans": "《魔法纪录》官方四格漫画《魔法报告》第一季的简体中文版，由漫画家帕帕创作，以游戏角色和玩法为题材。",
-    "zh-Hant": "《魔法紀錄》官方四格漫畫《魔法報告》第一季的簡體中文版，由漫畫家帕帕創作，以遊戲角色和玩法為題材。",
-    "en": "The Simplified Chinese edition of the first season of Papa’s Magia Report, an official four-panel comic about the characters and mechanics of Magia Record.",
-    "ja": "漫画家PAPAによる『マギアレコード』の公式4コマ漫画『マギア☆レポート』第1部の簡体字中国語版。ゲームの登場人物やシステムを題材とする。",
-    "ko": "만화가 PAPA가 그린 《마기아 레코드》 공식 네 컷 만화 《마기아☆레포트》 제1부의 중국어 간체판으로, 게임의 캐릭터와 시스템을 소재로 삼는다."
+    "zh-Hans": "鹿目圆和环彩羽带着玩家认识魔法少女，也拿游戏玩法开玩笑。这里是 PAPA 绘制的《魔法纪录》官方四格《魔法报告》第一季，由哔哩哔哩游戏刊出简中版。",
+    "zh-Hant": "鹿目圓和環彩羽帶著玩家認識魔法少女，也拿遊戲玩法開玩笑。這裡是 PAPA 繪製的《魔法紀錄》官方四格《魔法報告》第一季，由嗶哩嗶哩遊戲刊出簡中版。",
+    "en": "Madoka Kaname and Iroha Tamaki introduce the magical girls and find plenty to joke about in the game’s mechanics. This is Bilibili Games’ Simplified Chinese edition of the first season of PAPA’s official Magia☆Report strips.",
+    "ja": "鹿目まどかと環いろはが魔法少女たちを紹介し、ゲームのシステムもネタにする。PAPAが描く『マギアレコード』公式4コマ『マギア☆レポート』第1期の簡体字中国語版。bilibiliゲームが公開。",
+    "ko": "카나메 마도카와 타마키 이로하가 마법소녀들을 소개하고 게임 시스템을 개그 소재로 삼는다. PAPA가 그린 《마기아 레코드》 공식 4컷 《마기아☆리포트》 시즌 1의 간체 중국어판으로, 빌리빌리 게임즈에서 공개했다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hans",
     "texts": {
       "description": {
-        "zh-Hans": "《魔法纪录》官方四格漫画《魔法报告》第一季的简体中文版，由漫画家帕帕创作，以游戏角色和玩法为题材。",
-        "zh-Hant": "《魔法紀錄》官方四格漫畫《魔法報告》第一季的簡體中文版，由漫畫家帕帕創作，以遊戲角色和玩法為題材。",
-        "en": "The Simplified Chinese edition of the first season of Papa’s Magia Report, an official four-panel comic about the characters and mechanics of Magia Record.",
-        "ja": "漫画家PAPAによる『マギアレコード』の公式4コマ漫画『マギア☆レポート』第1部の簡体字中国語版。ゲームの登場人物やシステムを題材とする。",
-        "ko": "만화가 PAPA가 그린 《마기아 레코드》 공식 네 컷 만화 《마기아☆레포트》 제1부의 중국어 간체판으로, 게임의 캐릭터와 시스템을 소재로 삼는다."
+        "zh-Hans": "鹿目圆和环彩羽带着玩家认识魔法少女，也拿游戏玩法开玩笑。这里是 PAPA 绘制的《魔法纪录》官方四格《魔法报告》第一季，由哔哩哔哩游戏刊出简中版。",
+        "zh-Hant": "鹿目圓和環彩羽帶著玩家認識魔法少女，也拿遊戲玩法開玩笑。這裡是 PAPA 繪製的《魔法紀錄》官方四格《魔法報告》第一季，由嗶哩嗶哩遊戲刊出簡中版。",
+        "en": "Madoka Kaname and Iroha Tamaki introduce the magical girls and find plenty to joke about in the game’s mechanics. This is Bilibili Games’ Simplified Chinese edition of the first season of PAPA’s official Magia☆Report strips.",
+        "ja": "鹿目まどかと環いろはが魔法少女たちを紹介し、ゲームのシステムもネタにする。PAPAが描く『マギアレコード』公式4コマ『マギア☆レポート』第1期の簡体字中国語版。bilibiliゲームが公開。",
+        "ko": "카나메 마도카와 타마키 이로하가 마법소녀들을 소개하고 게임 시스템을 개그 소재로 삼는다. PAPA가 그린 《마기아 레코드》 공식 4컷 《마기아☆리포트》 시즌 1의 간체 중국어판으로, 빌리빌리 게임즈에서 공개했다."
       }
     }
   }

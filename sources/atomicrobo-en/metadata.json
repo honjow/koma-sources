@@ -2,7 +2,7 @@
   "id": "com.atomicrobo.en.koma",
   "sourceId": "com.atomicrobo.en.koma",
   "name": "Atomic Robo",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "language": "en",
   "homepage": "https://www.atomic-robo.com",
   "author": "Koma source contributors",
@@ -39,11 +39,11 @@
         "ko": "Atomic Robo"
       },
       "description": {
-        "zh-Hans": "美国英语科幻网络漫画《阿托米克·罗博》的官网，作品以特斯拉制造的机器人及其历险为主线。",
-        "zh-Hant": "美國英語科幻網路漫畫《阿托米克・羅博》的官網，作品以特斯拉製造的機器人及其歷險為主線。",
-        "en": "The official site of Atomic Robo, an American science-fiction webcomic in English about the adventures of a robot built by Nikola Tesla.",
-        "ja": "米国の英語SFウェブコミック『Atomic Robo』の公式サイト。ニコラ・テスラが製作したロボットの冒険を描く。",
-        "ko": "미국의 영어 SF 웹만화 《아토믹 로보》의 공식 사이트로, 니콜라 테슬라가 만든 로봇의 모험을 그린다."
+        "zh-Hans": "布莱恩·克莱文杰与斯科特·韦格纳共创的科幻冒险：特斯拉制造的机器人与一群科学家搭档，调查跨越数十年的奇异事件，正传全篇已在作者官网公开。",
+        "zh-Hant": "布萊恩·克萊文傑與斯科特·韋格納共創的科幻冒險：特斯拉製造的機器人與一群科學家搭檔，調查跨越數十年的奇異事件，正傳全篇已在作者官網公開。",
+        "en": "Sci-fi adventure by Brian Clevinger and Scott Wegener: a robot built by Nikola Tesla teams up with action scientists to investigate strange events across decades, with the full main series published on the creators’ site.",
+        "ja": "ブライアン・クレヴィンジャーとスコット・ウェグナーによるSFアドベンチャー。ニコラ・テスラが生んだロボットが科学者たちと組んで数十年にわたる怪異に挑む本編全話を公式サイトで公開中。",
+        "ko": "브라이언 클레빈저와 스콧 웨그너가 만든 SF 모험극. 니콜라 테슬라가 만든 로봇이 과학자들과 손잡고 수십 년에 걸친 기이한 사건을 파헤치며, 본편 전편이 공식 사이트에 공개되어 있다."
       }
     }
   },
@@ -234,11 +234,11 @@
         "ko": "최신순"
       },
       "source.description": {
-        "zh-Hans": "美国英语科幻网络漫画《阿托米克·罗博》的官网，作品以特斯拉制造的机器人及其历险为主线。",
-        "zh-Hant": "美國英語科幻網路漫畫《阿托米克・羅博》的官網，作品以特斯拉製造的機器人及其歷險為主線。",
-        "en": "The official site of Atomic Robo, an American science-fiction webcomic in English about the adventures of a robot built by Nikola Tesla.",
-        "ja": "米国の英語SFウェブコミック『Atomic Robo』の公式サイト。ニコラ・テスラが製作したロボットの冒険を描く。",
-        "ko": "미국의 영어 SF 웹만화 《아토믹 로보》의 공식 사이트로, 니콜라 테슬라가 만든 로봇의 모험을 그린다."
+        "zh-Hans": "布莱恩·克莱文杰与斯科特·韦格纳共创的科幻冒险：特斯拉制造的机器人与一群科学家搭档，调查跨越数十年的奇异事件，正传全篇已在作者官网公开。",
+        "zh-Hant": "布萊恩·克萊文傑與斯科特·韋格納共創的科幻冒險：特斯拉製造的機器人與一群科學家搭檔，調查跨越數十年的奇異事件，正傳全篇已在作者官網公開。",
+        "en": "Sci-fi adventure by Brian Clevinger and Scott Wegener: a robot built by Nikola Tesla teams up with action scientists to investigate strange events across decades, with the full main series published on the creators’ site.",
+        "ja": "ブライアン・クレヴィンジャーとスコット・ウェグナーによるSFアドベンチャー。ニコラ・テスラが生んだロボットが科学者たちと組んで数十年にわたる怪異に挑む本編全話を公式サイトで公開中。",
+        "ko": "브라이언 클레빈저와 스콧 웨그너가 만든 SF 모험극. 니콜라 테슬라가 만든 로봇이 과학자들과 손잡고 수십 년에 걸친 기이한 사건을 파헤치며, 본편 전편이 공식 사이트에 공개되어 있다."
       },
       "status.ongoing": {
         "zh-Hans": "连载中",
@@ -287,10 +287,10 @@
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "美国英语科幻网络漫画《阿托米克·罗博》的官网，作品以特斯拉制造的机器人及其历险为主线。",
-    "zh-Hant": "美國英語科幻網路漫畫《阿托米克・羅博》的官網，作品以特斯拉製造的機器人及其歷險為主線。",
-    "en": "The official site of Atomic Robo, an American science-fiction webcomic in English about the adventures of a robot built by Nikola Tesla.",
-    "ja": "米国の英語SFウェブコミック『Atomic Robo』の公式サイト。ニコラ・テスラが製作したロボットの冒険を描く。",
-    "ko": "미국의 영어 SF 웹만화 《아토믹 로보》의 공식 사이트로, 니콜라 테슬라가 만든 로봇의 모험을 그린다."
+    "zh-Hans": "布莱恩·克莱文杰与斯科特·韦格纳共创的科幻冒险：特斯拉制造的机器人与一群科学家搭档，调查跨越数十年的奇异事件，正传全篇已在作者官网公开。",
+    "zh-Hant": "布萊恩·克萊文傑與斯科特·韋格納共創的科幻冒險：特斯拉製造的機器人與一群科學家搭檔，調查跨越數十年的奇異事件，正傳全篇已在作者官網公開。",
+    "en": "Sci-fi adventure by Brian Clevinger and Scott Wegener: a robot built by Nikola Tesla teams up with action scientists to investigate strange events across decades, with the full main series published on the creators’ site.",
+    "ja": "ブライアン・クレヴィンジャーとスコット・ウェグナーによるSFアドベンチャー。ニコラ・テスラが生んだロボットが科学者たちと組んで数十年にわたる怪異に挑む本編全話を公式サイトで公開中。",
+    "ko": "브라이언 클레빈저와 스콧 웨그너가 만든 SF 모험극. 니콜라 테슬라가 만든 로봇이 과학자들과 손잡고 수십 년에 걸친 기이한 사건을 파헤치며, 본편 전편이 공식 사이트에 공개되어 있다."
   }
 }

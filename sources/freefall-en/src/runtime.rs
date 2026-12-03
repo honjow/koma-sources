@@ -20,7 +20,7 @@ static ALLOCATOR: dlmalloc::GlobalDlmalloc = dlmalloc::GlobalDlmalloc;
 
 const SITE: &str = "https://freefall.purrsia.com/";
 const RATING: &str = "suggestive";
-const DESCRIPTION: &str = "Freefall is an English-language science fiction strip that Mark Stanley began publishing in 1998. It follows a spaceship crew that includes Florence, a wolf engineer, Sam, an alien, and Helix, a robot.";
+const DESCRIPTION: &str = "Florence the wolf engineer shares a spaceship with Sam the alien and Helix the robot. Mark Stanley has been drawing the crew’s everyday life in space in short comic strips since 1998.";
 const SOURCE_INFO: SourceInfo = SourceInfo {
     id: "com.purrsia.freefall.en.koma",
     name: "Freefall",

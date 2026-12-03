@@ -29,7 +29,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "嗶哩漫畫是以日本漫畫中文譯本為主的網站，書目包括輕小說改編漫畫及已有動畫改編的作品。",
+    description: "以日漫漢化為主，輕小說改編漫畫和動畫原作向作品較為集中。",
     content_rating: "suggestive",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

@@ -1,22 +1,22 @@
 {
-  "version": "0.1.18",
+  "version": "0.1.19",
   "localizedDescriptions": {
-    "zh-Hans": "台湾东立出版社的繁体中文电子书城，发行旗下漫画单行本及《新少年快报》等连载杂志。",
-    "zh-Hant": "臺灣東立出版社的繁體中文電子書城，發行旗下漫畫單行本及《新少年快報》等連載雜誌。",
-    "en": "Taiwanese publisher Tong Li's Traditional Chinese ebook store carries manga volumes and serial magazines such as New Youth Express.",
-    "ja": "台湾の東立出版社が運営する繁体字中国語の電子書店。漫画単行本や『新少年快報』などの連載誌を扱う。",
-    "ko": "대만 둥리출판사의 번체 중국어 전자책 서점으로, 만화 단행본과 《신소년쾌보》 등 연재 잡지를 취급한다."
+    "zh-Hans": "在东立的繁体中文书目里，《胆大党》这类漫画可以按话追，《新少年快报》等连载杂志和漫画单行本也能按期、按卷翻阅。部分卷册和章节需付费，有些内容限指定地区阅读。",
+    "zh-Hant": "東立的繁中書目裡，《膽大黨》這類漫畫可以逐話追讀，也有《新少年快報》等連載雜誌和漫畫單行本。部分卷冊和章節須付費，有些內容僅在指定地區開放。",
+    "en": "Tong Li’s Traditional Chinese catalogue includes chapter-by-chapter releases such as Dandadan, manga volumes, and issues of serial magazines such as New Youth Express. Some volumes and chapters require a purchase, and regional restrictions can apply.",
+    "ja": "東立の繁体字中国語版で『ダンダダン』などを話ごとに追えるほか、単行本や『新少年快報』などの連載誌も並ぶ。一部の巻や話は有料で、配信地域が限られる作品もある。",
+    "ko": "둥리출판사의 번체 중국어판으로 《단다단》 같은 연재작을 한 회씩 볼 수 있고, 만화 단행본과 《新少年快報》 같은 연재 잡지도 만날 수 있다. 일부 권과 회차는 구매가 필요하며 지역 제한이 적용되는 작품도 있다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hans",
     "texts": {
       "description": {
-        "zh-Hans": "台湾东立出版社的繁体中文电子书城，发行旗下漫画单行本及《新少年快报》等连载杂志。",
-        "zh-Hant": "臺灣東立出版社的繁體中文電子書城，發行旗下漫畫單行本及《新少年快報》等連載雜誌。",
-        "en": "Taiwanese publisher Tong Li's Traditional Chinese ebook store carries manga volumes and serial magazines such as New Youth Express.",
-        "ja": "台湾の東立出版社が運営する繁体字中国語の電子書店。漫画単行本や『新少年快報』などの連載誌を扱う。",
-        "ko": "대만 둥리출판사의 번체 중국어 전자책 서점으로, 만화 단행본과 《신소년쾌보》 등 연재 잡지를 취급한다."
+        "zh-Hans": "在东立的繁体中文书目里，《胆大党》这类漫画可以按话追，《新少年快报》等连载杂志和漫画单行本也能按期、按卷翻阅。部分卷册和章节需付费，有些内容限指定地区阅读。",
+        "zh-Hant": "東立的繁中書目裡，《膽大黨》這類漫畫可以逐話追讀，也有《新少年快報》等連載雜誌和漫畫單行本。部分卷冊和章節須付費，有些內容僅在指定地區開放。",
+        "en": "Tong Li’s Traditional Chinese catalogue includes chapter-by-chapter releases such as Dandadan, manga volumes, and issues of serial magazines such as New Youth Express. Some volumes and chapters require a purchase, and regional restrictions can apply.",
+        "ja": "東立の繁体字中国語版で『ダンダダン』などを話ごとに追えるほか、単行本や『新少年快報』などの連載誌も並ぶ。一部の巻や話は有料で、配信地域が限られる作品もある。",
+        "ko": "둥리출판사의 번체 중국어판으로 《단다단》 같은 연재작을 한 회씩 볼 수 있고, 만화 단행본과 《新少年快報》 같은 연재 잡지도 만날 수 있다. 일부 권과 회차는 구매가 필요하며 지역 제한이 적용되는 작품도 있다."
       }
     }
   },
@@ -47,11 +47,11 @@
     "defaultLocale": "zh-Hans",
     "messages": {
       "source.description": {
-        "zh-Hans": "台湾东立出版社的繁体中文电子书城，发行旗下漫画单行本及《新少年快报》等连载杂志。",
-        "zh-Hant": "臺灣東立出版社的繁體中文電子書城，發行旗下漫畫單行本及《新少年快報》等連載雜誌。",
-        "en": "Taiwanese publisher Tong Li's Traditional Chinese ebook store carries manga volumes and serial magazines such as New Youth Express.",
-        "ja": "台湾の東立出版社が運営する繁体字中国語の電子書店。漫画単行本や『新少年快報』などの連載誌を扱う。",
-        "ko": "대만 둥리출판사의 번체 중국어 전자책 서점으로, 만화 단행본과 《신소년쾌보》 등 연재 잡지를 취급한다."
+        "zh-Hans": "在东立的繁体中文书目里，《胆大党》这类漫画可以按话追，《新少年快报》等连载杂志和漫画单行本也能按期、按卷翻阅。部分卷册和章节需付费，有些内容限指定地区阅读。",
+        "zh-Hant": "東立的繁中書目裡，《膽大黨》這類漫畫可以逐話追讀，也有《新少年快報》等連載雜誌和漫畫單行本。部分卷冊和章節須付費，有些內容僅在指定地區開放。",
+        "en": "Tong Li’s Traditional Chinese catalogue includes chapter-by-chapter releases such as Dandadan, manga volumes, and issues of serial magazines such as New Youth Express. Some volumes and chapters require a purchase, and regional restrictions can apply.",
+        "ja": "東立の繁体字中国語版で『ダンダダン』などを話ごとに追えるほか、単行本や『新少年快報』などの連載誌も並ぶ。一部の巻や話は有料で、配信地域が限られる作品もある。",
+        "ko": "둥리출판사의 번체 중국어판으로 《단다단》 같은 연재작을 한 회씩 볼 수 있고, 만화 단행본과 《新少年快報》 같은 연재 잡지도 만날 수 있다. 일부 권과 회차는 구매가 필요하며 지역 제한이 적용되는 작품도 있다."
       }
     }
   }

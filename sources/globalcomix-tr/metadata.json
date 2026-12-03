@@ -18,11 +18,11 @@
     "defaultLocale": "en",
     "messages": {
       "source.description": {
-        "zh-Hans": "数字漫画发行平台 GlobalComix 的土耳其语目录，收录独立创作者以该语言发表的作品。",
-        "zh-Hant": "數位漫畫發行平台 GlobalComix 的土耳其語目錄，收錄獨立創作者以該語言發表的作品。",
-        "en": "The Turkish-language catalogue of the digital comics platform GlobalComix includes works published by independent creators.",
-        "ja": "デジタル漫画配信プラットフォーム GlobalComix のトルコ語カタログ。独立系の作家が発表した漫画を収録する。",
-        "ko": "디지털 만화 출판 플랫폼 글로벌코믹스의 튀르키예어 카탈로그로, 독립 창작자가 발표한 만화를 수록한다."
+        "zh-Hans": "土耳其语书目的独立原创中，有奇幻与动作连载。GlobalComix 也汇集出版社发行的漫画，平台上既有分页作品，也有竖向条漫。正文限原站公开部分与试读，付费章节依原站权限。",
+        "zh-Hant": "土耳其語書目裡，獨立作者的原創連載包括奇幻與動作漫畫。GlobalComix 也匯集出版社發行的漫畫，平台上既有分頁作品，也有直式條漫。正文限原站公開部分與試閱，付費章節依原站權限。",
+        "en": "Fantasy and action are among the independently created serials in the Turkish catalogue. GlobalComix also carries releases from publishers, in both page and vertical formats. Only public pages and previews are readable here. Paid chapters are governed by the platform’s access terms.",
+        "ja": "トルコ語カタログには、ファンタジーやアクションなどインディー作家のオリジナル連載がある。GlobalComixは出版社の漫画も扱い、ページ形式と縦読み形式が揃う。閲覧は公開本文と試し読みまでで、有料話は配信元の条件に従う。",
+        "ko": "튀르키예어 목록에는 판타지와 액션을 비롯한 독립 작가의 창작 연재작이 있다. GlobalComix에는 출판사가 발행하는 만화도 있으며 페이지형과 세로 스크롤형을 모두 볼 수 있다. 공개 본문과 미리보기까지만 읽을 수 있고 유료 회차는 원 사이트의 열람 조건을 따른다."
       },
       "listing.popular": {
         "zh-Hans": "热门漫画",
@@ -190,11 +190,11 @@
         "ko": "GlobalComix"
       },
       "description": {
-        "zh-Hans": "数字漫画发行平台 GlobalComix 的土耳其语目录，收录独立创作者以该语言发表的作品。",
-        "zh-Hant": "數位漫畫發行平台 GlobalComix 的土耳其語目錄，收錄獨立創作者以該語言發表的作品。",
-        "en": "The Turkish-language catalogue of the digital comics platform GlobalComix includes works published by independent creators.",
-        "ja": "デジタル漫画配信プラットフォーム GlobalComix のトルコ語カタログ。独立系の作家が発表した漫画を収録する。",
-        "ko": "디지털 만화 출판 플랫폼 글로벌코믹스의 튀르키예어 카탈로그로, 독립 창작자가 발표한 만화를 수록한다."
+        "zh-Hans": "土耳其语书目的独立原创中，有奇幻与动作连载。GlobalComix 也汇集出版社发行的漫画，平台上既有分页作品，也有竖向条漫。正文限原站公开部分与试读，付费章节依原站权限。",
+        "zh-Hant": "土耳其語書目裡，獨立作者的原創連載包括奇幻與動作漫畫。GlobalComix 也匯集出版社發行的漫畫，平台上既有分頁作品，也有直式條漫。正文限原站公開部分與試閱，付費章節依原站權限。",
+        "en": "Fantasy and action are among the independently created serials in the Turkish catalogue. GlobalComix also carries releases from publishers, in both page and vertical formats. Only public pages and previews are readable here. Paid chapters are governed by the platform’s access terms.",
+        "ja": "トルコ語カタログには、ファンタジーやアクションなどインディー作家のオリジナル連載がある。GlobalComixは出版社の漫画も扱い、ページ形式と縦読み形式が揃う。閲覧は公開本文と試し読みまでで、有料話は配信元の条件に従う。",
+        "ko": "튀르키예어 목록에는 판타지와 액션을 비롯한 독립 작가의 창작 연재작이 있다. GlobalComix에는 출판사가 발행하는 만화도 있으며 페이지형과 세로 스크롤형을 모두 볼 수 있다. 공개 본문과 미리보기까지만 읽을 수 있고 유료 회차는 원 사이트의 열람 조건을 따른다."
       },
       "author": {
         "zh-Hans": "Koma 书源贡献者",
@@ -208,12 +208,12 @@
   "id": "com.globalcomix.tr.koma",
   "nsfw": true,
   "contentRating": "nsfw",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "localizedDescriptions": {
-    "zh-Hans": "数字漫画发行平台 GlobalComix 的土耳其语目录，收录独立创作者以该语言发表的作品。",
-    "zh-Hant": "數位漫畫發行平台 GlobalComix 的土耳其語目錄，收錄獨立創作者以該語言發表的作品。",
-    "en": "The Turkish-language catalogue of the digital comics platform GlobalComix includes works published by independent creators.",
-    "ja": "デジタル漫画配信プラットフォーム GlobalComix のトルコ語カタログ。独立系の作家が発表した漫画を収録する。",
-    "ko": "디지털 만화 출판 플랫폼 글로벌코믹스의 튀르키예어 카탈로그로, 독립 창작자가 발표한 만화를 수록한다."
+    "zh-Hans": "土耳其语书目的独立原创中，有奇幻与动作连载。GlobalComix 也汇集出版社发行的漫画，平台上既有分页作品，也有竖向条漫。正文限原站公开部分与试读，付费章节依原站权限。",
+    "zh-Hant": "土耳其語書目裡，獨立作者的原創連載包括奇幻與動作漫畫。GlobalComix 也匯集出版社發行的漫畫，平台上既有分頁作品，也有直式條漫。正文限原站公開部分與試閱，付費章節依原站權限。",
+    "en": "Fantasy and action are among the independently created serials in the Turkish catalogue. GlobalComix also carries releases from publishers, in both page and vertical formats. Only public pages and previews are readable here. Paid chapters are governed by the platform’s access terms.",
+    "ja": "トルコ語カタログには、ファンタジーやアクションなどインディー作家のオリジナル連載がある。GlobalComixは出版社の漫画も扱い、ページ形式と縦読み形式が揃う。閲覧は公開本文と試し読みまでで、有料話は配信元の条件に従う。",
+    "ko": "튀르키예어 목록에는 판타지와 액션을 비롯한 독립 작가의 창작 연재작이 있다. GlobalComix에는 출판사가 발행하는 만화도 있으며 페이지형과 세로 스크롤형을 모두 볼 수 있다. 공개 본문과 미리보기까지만 읽을 수 있고 유료 회차는 원 사이트의 열람 조건을 따른다."
   }
 }

@@ -40,33 +40,33 @@
     "defaultLocale": "zh-Hans",
     "messages": {
       "source.description": {
-        "zh-Hans": "漫画屋是以中国网络漫画为主的中文网站，收录修仙、玄幻和穿越等题材的连载作品。",
-        "zh-Hant": "漫畫屋是以中國網路漫畫為主的中文網站，收錄修仙、玄幻和穿越等題材的連載作品。",
-        "en": "Manhuawu is a Chinese-language site focused on Chinese webcomic serials, including cultivation fantasy, xuanhuan and stories about traveling across time or worlds.",
-        "ja": "漫画屋は中国のウェブ漫画を中心とする中国語サイト。修仙、玄幻、時空や世界を越える転移ものなどの連載を掲載する。",
-        "ko": "만화우는 중국 웹 만화 중심의 중국어 사이트로, 수선과 현환, 시대나 세계를 넘나드는 이야기 등 여러 장르의 연재작을 수록한다."
+        "zh-Hans": "收录国产网漫连载，常见的是修仙、玄幻和穿越故事。",
+        "zh-Hant": "收錄中國原創網漫連載，常見題材有修仙、玄幻與穿越。",
+        "en": "Serialized Chinese webcomics, with plenty of cultivation fantasy, otherworldly adventures, and stories about crossing into another era or world.",
+        "ja": "中国のウェブ連載漫画を収録。修仙や中華ファンタジー、時代や世界を越える転移ものが多い。",
+        "ko": "중국 웹만화 연재작을 모았다. 수련을 통해 신선이 되는 이야기나 현환 판타지, 다른 시대나 세계로 건너가는 이야기가 많다."
       }
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "漫画屋是以中国网络漫画为主的中文网站，收录修仙、玄幻和穿越等题材的连载作品。",
-    "zh-Hant": "漫畫屋是以中國網路漫畫為主的中文網站，收錄修仙、玄幻和穿越等題材的連載作品。",
-    "en": "Manhuawu is a Chinese-language site focused on Chinese webcomic serials, including cultivation fantasy, xuanhuan and stories about traveling across time or worlds.",
-    "ja": "漫画屋は中国のウェブ漫画を中心とする中国語サイト。修仙、玄幻、時空や世界を越える転移ものなどの連載を掲載する。",
-    "ko": "만화우는 중국 웹 만화 중심의 중국어 사이트로, 수선과 현환, 시대나 세계를 넘나드는 이야기 등 여러 장르의 연재작을 수록한다."
+    "zh-Hans": "收录国产网漫连载，常见的是修仙、玄幻和穿越故事。",
+    "zh-Hant": "收錄中國原創網漫連載，常見題材有修仙、玄幻與穿越。",
+    "en": "Serialized Chinese webcomics, with plenty of cultivation fantasy, otherworldly adventures, and stories about crossing into another era or world.",
+    "ja": "中国のウェブ連載漫画を収録。修仙や中華ファンタジー、時代や世界を越える転移ものが多い。",
+    "ko": "중국 웹만화 연재작을 모았다. 수련을 통해 신선이 되는 이야기나 현환 판타지, 다른 시대나 세계로 건너가는 이야기가 많다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hans",
     "texts": {
       "description": {
-        "zh-Hans": "漫画屋是以中国网络漫画为主的中文网站，收录修仙、玄幻和穿越等题材的连载作品。",
-        "zh-Hant": "漫畫屋是以中國網路漫畫為主的中文網站，收錄修仙、玄幻和穿越等題材的連載作品。",
-        "en": "Manhuawu is a Chinese-language site focused on Chinese webcomic serials, including cultivation fantasy, xuanhuan and stories about traveling across time or worlds.",
-        "ja": "漫画屋は中国のウェブ漫画を中心とする中国語サイト。修仙、玄幻、時空や世界を越える転移ものなどの連載を掲載する。",
-        "ko": "만화우는 중국 웹 만화 중심의 중국어 사이트로, 수선과 현환, 시대나 세계를 넘나드는 이야기 등 여러 장르의 연재작을 수록한다."
+        "zh-Hans": "收录国产网漫连载，常见的是修仙、玄幻和穿越故事。",
+        "zh-Hant": "收錄中國原創網漫連載，常見題材有修仙、玄幻與穿越。",
+        "en": "Serialized Chinese webcomics, with plenty of cultivation fantasy, otherworldly adventures, and stories about crossing into another era or world.",
+        "ja": "中国のウェブ連載漫画を収録。修仙や中華ファンタジー、時代や世界を越える転移ものが多い。",
+        "ko": "중국 웹만화 연재작을 모았다. 수련을 통해 신선이 되는 이야기나 현환 판타지, 다른 시대나 세계로 건너가는 이야기가 많다."
       }
     }
   },
-  "version": "0.1.21"
+  "version": "0.1.22"
 }

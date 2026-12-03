@@ -26,7 +26,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "漫畫狗是以繁體中文為主的漫畫網站，收錄亞洲漫畫及其譯本，部分作品同時收錄連載章節和單行本。",
+    description: "繁體中文書目以亞洲漫畫及譯本為主。同一部作品有時既收逐話連載，也收分冊單行本，部分作品還保留不同版本。",
     content_rating: "nsfw",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

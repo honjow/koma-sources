@@ -2,7 +2,7 @@
   "id": "com.namicomi.es-419.koma",
   "sourceId": "com.namicomi.es-419.koma",
   "name": "NamiComi",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "language": "es-419",
   "homepage": "https://namicomi.com/es-419",
   "nsfw": false,
@@ -623,11 +623,11 @@
         "ko": "4컷 만화"
       },
       "source.description": {
-        "zh-Hans": "独立漫画自出版平台 NamiComi 的拉丁美洲西班牙语书目，收录创作者发布的作品，部分作品另有其他语种版本。",
-        "zh-Hant": "獨立漫畫自出版平台 NamiComi 的拉丁美洲西班牙語書目，收錄創作者發表的作品，部分作品另有其他語言版本。",
-        "en": "The Latin American Spanish catalog of NamiComi, a platform for self-published comics. It lists works published by their creators, some of which also have editions in other languages.",
-        "ja": "漫画の自主出版プラットフォームNamiComiの中南米スペイン語作品一覧。作者が公開した漫画を収録し、一部の作品には他言語版もある。",
-        "ko": "만화 자가 출판 플랫폼 NamiComi의 라틴아메리카 스페인어 작품 목록이다. 창작자가 직접 공개한 만화를 수록하며, 일부 작품은 다른 언어로도 발행된다."
+        "zh-Hans": "拉美西语原创从都市除魔画到改写童话的恋爱故事，也有其他语种独立漫画的拉美西语版。收录可供访客阅读的公开章节。",
+        "zh-Hant": "拉美西語原創從都市除魔畫到改寫童話的戀愛故事，也有其他語言獨立漫畫的拉美西語版。可讀對訪客開放的回次。",
+        "en": "Latin American Spanish originals range from urban demon-hunting to romances that rework fairy tales. Indie comics from other languages also appear in Latin American Spanish. Read the chapters open to guests.",
+        "ja": "街で悪魔と戦うアクションから、おとぎ話を書き換えた恋愛ものまで。中南米スペイン語のオリジナルと、他言語のインディー漫画の翻訳があり、ゲストに公開された話を読める。",
+        "ko": "도시의 악마 퇴치물부터 동화를 새롭게 풀어낸 로맨스까지 중남미 스페인어 창작 만화가 이어진다. 다른 언어권 독립 만화의 중남미 스페인어판도 있으며 비회원에게 공개된 회차를 읽을 수 있다."
       },
       "source.name": {
         "zh-Hans": "NamiComi",
@@ -796,11 +796,11 @@
         "ko": "NamiComi"
       },
       "description": {
-        "zh-Hans": "独立漫画自出版平台 NamiComi 的拉丁美洲西班牙语书目，收录创作者发布的作品，部分作品另有其他语种版本。",
-        "zh-Hant": "獨立漫畫自出版平台 NamiComi 的拉丁美洲西班牙語書目，收錄創作者發表的作品，部分作品另有其他語言版本。",
-        "en": "The Latin American Spanish catalog of NamiComi, a platform for self-published comics. It lists works published by their creators, some of which also have editions in other languages.",
-        "ja": "漫画の自主出版プラットフォームNamiComiの中南米スペイン語作品一覧。作者が公開した漫画を収録し、一部の作品には他言語版もある。",
-        "ko": "만화 자가 출판 플랫폼 NamiComi의 라틴아메리카 스페인어 작품 목록이다. 창작자가 직접 공개한 만화를 수록하며, 일부 작품은 다른 언어로도 발행된다."
+        "zh-Hans": "拉美西语原创从都市除魔画到改写童话的恋爱故事，也有其他语种独立漫画的拉美西语版。收录可供访客阅读的公开章节。",
+        "zh-Hant": "拉美西語原創從都市除魔畫到改寫童話的戀愛故事，也有其他語言獨立漫畫的拉美西語版。可讀對訪客開放的回次。",
+        "en": "Latin American Spanish originals range from urban demon-hunting to romances that rework fairy tales. Indie comics from other languages also appear in Latin American Spanish. Read the chapters open to guests.",
+        "ja": "街で悪魔と戦うアクションから、おとぎ話を書き換えた恋愛ものまで。中南米スペイン語のオリジナルと、他言語のインディー漫画の翻訳があり、ゲストに公開された話を読める。",
+        "ko": "도시의 악마 퇴치물부터 동화를 새롭게 풀어낸 로맨스까지 중남미 스페인어 창작 만화가 이어진다. 다른 언어권 독립 만화의 중남미 스페인어판도 있으며 비회원에게 공개된 회차를 읽을 수 있다."
       }
     }
   },
@@ -849,10 +849,10 @@
     }
   ],
   "localizedDescriptions": {
-    "zh-Hans": "独立漫画自出版平台 NamiComi 的拉丁美洲西班牙语书目，收录创作者发布的作品，部分作品另有其他语种版本。",
-    "zh-Hant": "獨立漫畫自出版平台 NamiComi 的拉丁美洲西班牙語書目，收錄創作者發表的作品，部分作品另有其他語言版本。",
-    "en": "The Latin American Spanish catalog of NamiComi, a platform for self-published comics. It lists works published by their creators, some of which also have editions in other languages.",
-    "ja": "漫画の自主出版プラットフォームNamiComiの中南米スペイン語作品一覧。作者が公開した漫画を収録し、一部の作品には他言語版もある。",
-    "ko": "만화 자가 출판 플랫폼 NamiComi의 라틴아메리카 스페인어 작품 목록이다. 창작자가 직접 공개한 만화를 수록하며, 일부 작품은 다른 언어로도 발행된다."
+    "zh-Hans": "拉美西语原创从都市除魔画到改写童话的恋爱故事，也有其他语种独立漫画的拉美西语版。收录可供访客阅读的公开章节。",
+    "zh-Hant": "拉美西語原創從都市除魔畫到改寫童話的戀愛故事，也有其他語言獨立漫畫的拉美西語版。可讀對訪客開放的回次。",
+    "en": "Latin American Spanish originals range from urban demon-hunting to romances that rework fairy tales. Indie comics from other languages also appear in Latin American Spanish. Read the chapters open to guests.",
+    "ja": "街で悪魔と戦うアクションから、おとぎ話を書き換えた恋愛ものまで。中南米スペイン語のオリジナルと、他言語のインディー漫画の翻訳があり、ゲストに公開された話を読める。",
+    "ko": "도시의 악마 퇴치물부터 동화를 새롭게 풀어낸 로맨스까지 중남미 스페인어 창작 만화가 이어진다. 다른 언어권 독립 만화의 중남미 스페인어판도 있으며 비회원에게 공개된 회차를 읽을 수 있다."
   }
 }

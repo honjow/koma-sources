@@ -1,41 +1,56 @@
 {
   "homepage": "https://m.rumanhua.org",
-  "localizedNames": { "zh-Hans": "如漫画（同名站）", "zh-Hant": "如漫畫（同名站）", "en": "Rumanhua (Namesake)" },
+  "localizedNames": {
+    "zh-Hans": "如漫画（同名站）",
+    "zh-Hant": "如漫畫（同名站）",
+    "en": "Rumanhua (Namesake)"
+  },
   "chapterOrder": "newest_first",
-  "identity": { "mihon": { "sourceIds": ["6075779468319464999"],
-    "work": { "pathPrefix": "/news/", "idPrefix": "/news/" },
-    "chapter": { "pathPrefix": "/show/", "idPrefix": "/show/" }
-  } },
+  "identity": {
+    "mihon": {
+      "sourceIds": [
+        "6075779468319464999"
+      ],
+      "work": {
+        "pathPrefix": "/news/",
+        "idPrefix": "/news/"
+      },
+      "chapter": {
+        "pathPrefix": "/show/",
+        "idPrefix": "/show/"
+      }
+    }
+  },
   "localization": {
     "version": 1,
     "defaultLocale": "zh-Hans",
     "messages": {
       "source.description": {
-        "zh-Hans": "如漫画同名站为中文漫画网站，收录国产网络连载、日本少年漫画及韩国网络漫画的中文译本。",
-        "zh-Hant": "如漫畫同名站為中文漫畫網站，收錄中國網路連載、日本少年漫畫及韓國網路漫畫的中文譯本。",
-        "en": "This separate site bearing the Rumanhua name catalogs Chinese web serials and Chinese translations of Japanese shōnen manga and Korean webcomics.",
-        "ja": "同名の如漫畫は、中国のウェブ連載、日本の少年漫画や韓国ウェブ漫画の中国語訳を収録する漫画サイトである。",
-        "ko": "동명의 여만화(如漫畫)는 중국 연재 만화와 일본 소년 만화 및 한국 웹툰의 중국어 번역본을 수록하는 만화 사이트다."
+        "zh-Hans": "国产历史和玄幻连载之外，日本少年漫画与韩国条漫也以中文译本按话刊载。这是 rumanhua.org 的书目，同名的如漫画各有自己的连载目录。",
+        "zh-Hant": "除了中國歷史與玄幻連載，也有日本少年漫畫和韓國條漫的中文譯本逐話刊載。這裡對應 rumanhua.org，同名的兩份書目各有自己的連載。",
+        "en": "Chinese historical and fantasy serials appear alongside Chinese translations of Japanese shōnen manga and Korean webtoons. This is the chapter-by-chapter catalogue from rumanhua.org, one of the two sources called Rumanhua.",
+        "ja": "中国の歴史ものや玄幻連載に、日本の少年漫画や韓国ウェブトゥーンの中国語訳も並ぶ。二つある同名の「如漫画」のうち、rumanhua.orgで話ごとに刊行される漫画を収録。",
+        "ko": "중국 역사물과 판타지 연재뿐 아니라 일본 소년 만화와 한국 웹툰의 중국어 번역본도 회차별로 실린다. 같은 이름의 두 ‘如漫画’ 가운데 rumanhua.org의 연재 목록이다."
       }
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "如漫画同名站为中文漫画网站，收录国产网络连载、日本少年漫画及韩国网络漫画的中文译本。",
-    "zh-Hant": "如漫畫同名站為中文漫畫網站，收錄中國網路連載、日本少年漫畫及韓國網路漫畫的中文譯本。",
-    "en": "This separate site bearing the Rumanhua name catalogs Chinese web serials and Chinese translations of Japanese shōnen manga and Korean webcomics.",
-    "ja": "同名の如漫畫は、中国のウェブ連載、日本の少年漫画や韓国ウェブ漫画の中国語訳を収録する漫画サイトである。",
-    "ko": "동명의 여만화(如漫畫)는 중국 연재 만화와 일본 소년 만화 및 한국 웹툰의 중국어 번역본을 수록하는 만화 사이트다."
+    "zh-Hans": "国产历史和玄幻连载之外，日本少年漫画与韩国条漫也以中文译本按话刊载。这是 rumanhua.org 的书目，同名的如漫画各有自己的连载目录。",
+    "zh-Hant": "除了中國歷史與玄幻連載，也有日本少年漫畫和韓國條漫的中文譯本逐話刊載。這裡對應 rumanhua.org，同名的兩份書目各有自己的連載。",
+    "en": "Chinese historical and fantasy serials appear alongside Chinese translations of Japanese shōnen manga and Korean webtoons. This is the chapter-by-chapter catalogue from rumanhua.org, one of the two sources called Rumanhua.",
+    "ja": "中国の歴史ものや玄幻連載に、日本の少年漫画や韓国ウェブトゥーンの中国語訳も並ぶ。二つある同名の「如漫画」のうち、rumanhua.orgで話ごとに刊行される漫画を収録。",
+    "ko": "중국 역사물과 판타지 연재뿐 아니라 일본 소년 만화와 한국 웹툰의 중국어 번역본도 회차별로 실린다. 같은 이름의 두 ‘如漫画’ 가운데 rumanhua.org의 연재 목록이다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hans",
     "texts": {
       "description": {
-        "zh-Hans": "如漫画同名站为中文漫画网站，收录国产网络连载、日本少年漫画及韩国网络漫画的中文译本。",
-        "zh-Hant": "如漫畫同名站為中文漫畫網站，收錄中國網路連載、日本少年漫畫及韓國網路漫畫的中文譯本。",
-        "en": "This separate site bearing the Rumanhua name catalogs Chinese web serials and Chinese translations of Japanese shōnen manga and Korean webcomics.",
-        "ja": "同名の如漫畫は、中国のウェブ連載、日本の少年漫画や韓国ウェブ漫画の中国語訳を収録する漫画サイトである。",
-        "ko": "동명의 여만화(如漫畫)는 중국 연재 만화와 일본 소년 만화 및 한국 웹툰의 중국어 번역본을 수록하는 만화 사이트다."
+        "zh-Hans": "国产历史和玄幻连载之外，日本少年漫画与韩国条漫也以中文译本按话刊载。这是 rumanhua.org 的书目，同名的如漫画各有自己的连载目录。",
+        "zh-Hant": "除了中國歷史與玄幻連載，也有日本少年漫畫和韓國條漫的中文譯本逐話刊載。這裡對應 rumanhua.org，同名的兩份書目各有自己的連載。",
+        "en": "Chinese historical and fantasy serials appear alongside Chinese translations of Japanese shōnen manga and Korean webtoons. This is the chapter-by-chapter catalogue from rumanhua.org, one of the two sources called Rumanhua.",
+        "ja": "中国の歴史ものや玄幻連載に、日本の少年漫画や韓国ウェブトゥーンの中国語訳も並ぶ。二つある同名の「如漫画」のうち、rumanhua.orgで話ごとに刊行される漫画を収録。",
+        "ko": "중국 역사물과 판타지 연재뿐 아니라 일본 소년 만화와 한국 웹툰의 중국어 번역본도 회차별로 실린다. 같은 이름의 두 ‘如漫画’ 가운데 rumanhua.org의 연재 목록이다."
       }
     }
   }

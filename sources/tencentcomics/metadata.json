@@ -1,5 +1,10 @@
 {
-  "comments": {"version": 1, "scopes": ["manga"]},
+  "comments": {
+    "version": 1,
+    "scopes": [
+      "manga"
+    ]
+  },
   "identity": {
     "mihon": {
       "sourceIds": [
@@ -22,32 +27,32 @@
     "defaultLocale": "zh-Hans",
     "messages": {
       "source.description": {
-        "zh-Hans": "腾讯旗下中文数字漫画发行平台，刊载《一人之下》《狐妖小红娘》等国产原创连载及引进的日本漫画。",
-        "zh-Hant": "騰訊旗下中文數位漫畫發行平台，刊載《一人之下》《狐妖小紅娘》等中國原創連載及引進的日本漫畫。",
-        "en": "Tencent Comics is Tencent’s Chinese-language digital comics platform, publishing original Chinese series such as The Outcast and Fox Spirit Matchmaker alongside licensed Japanese manga.",
-        "ja": "テンセント動漫はテンセントの中国語デジタル漫画プラットフォームで、『一人之下』『狐妖小紅娘』などの中国オリジナル連載や日本漫画の翻訳版を掲載する。",
-        "ko": "텐센트 만화는 텐센트의 중국어 디지털 만화 플랫폼으로, 《일인지하》와 《호요소홍랑》 등 중국 오리지널 연재작과 일본 수입 만화를 싣는다."
+        "zh-Hans": "腾讯发行的《一人之下》《狐妖小红娘》等国产原创连载与引进日漫，支持阅读原站公开发布的章节。",
+        "zh-Hant": "騰訊發行的《一人之下》《狐妖小紅娘》等中國原創連載與引進日漫，支援閱讀原站公開發布的章節。",
+        "en": "Original Chinese serials published by Tencent such as The Outcast and Fox Spirit Matchmaker alongside licensed Japanese manga; publicly released chapters are readable.",
+        "ja": "テンセントが配信する『一人之下』『縁結びの妖狐ちゃん』などの中国オリジナル連載と正規導入日本漫画を掲載し、一般公開されている話数を読める。",
+        "ko": "텐센트가 배급하는 《일인지하》《호요소홍랑》 등 중국 창작 연재작과 정식 수입 일본 만화를 실으며, 공개된 회차를 열람할 수 있다."
       }
     }
   },
-  "version": "0.1.11",
+  "version": "0.1.12",
   "localizedDescriptions": {
-    "zh-Hans": "腾讯旗下中文数字漫画发行平台，刊载《一人之下》《狐妖小红娘》等国产原创连载及引进的日本漫画。",
-    "zh-Hant": "騰訊旗下中文數位漫畫發行平台，刊載《一人之下》《狐妖小紅娘》等中國原創連載及引進的日本漫畫。",
-    "en": "Tencent Comics is Tencent’s Chinese-language digital comics platform, publishing original Chinese series such as The Outcast and Fox Spirit Matchmaker alongside licensed Japanese manga.",
-    "ja": "テンセント動漫はテンセントの中国語デジタル漫画プラットフォームで、『一人之下』『狐妖小紅娘』などの中国オリジナル連載や日本漫画の翻訳版を掲載する。",
-    "ko": "텐센트 만화는 텐센트의 중국어 디지털 만화 플랫폼으로, 《일인지하》와 《호요소홍랑》 등 중국 오리지널 연재작과 일본 수입 만화를 싣는다."
+    "zh-Hans": "腾讯发行的《一人之下》《狐妖小红娘》等国产原创连载与引进日漫，支持阅读原站公开发布的章节。",
+    "zh-Hant": "騰訊發行的《一人之下》《狐妖小紅娘》等中國原創連載與引進日漫，支援閱讀原站公開發布的章節。",
+    "en": "Original Chinese serials published by Tencent such as The Outcast and Fox Spirit Matchmaker alongside licensed Japanese manga; publicly released chapters are readable.",
+    "ja": "テンセントが配信する『一人之下』『縁結びの妖狐ちゃん』などの中国オリジナル連載と正規導入日本漫画を掲載し、一般公開されている話数を読める。",
+    "ko": "텐센트가 배급하는 《일인지하》《호요소홍랑》 등 중국 창작 연재작과 정식 수입 일본 만화를 실으며, 공개된 회차를 열람할 수 있다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hans",
     "texts": {
       "description": {
-        "zh-Hans": "腾讯旗下中文数字漫画发行平台，刊载《一人之下》《狐妖小红娘》等国产原创连载及引进的日本漫画。",
-        "zh-Hant": "騰訊旗下中文數位漫畫發行平台，刊載《一人之下》《狐妖小紅娘》等中國原創連載及引進的日本漫畫。",
-        "en": "Tencent Comics is Tencent’s Chinese-language digital comics platform, publishing original Chinese series such as The Outcast and Fox Spirit Matchmaker alongside licensed Japanese manga.",
-        "ja": "テンセント動漫はテンセントの中国語デジタル漫画プラットフォームで、『一人之下』『狐妖小紅娘』などの中国オリジナル連載や日本漫画の翻訳版を掲載する。",
-        "ko": "텐센트 만화는 텐센트의 중국어 디지털 만화 플랫폼으로, 《일인지하》와 《호요소홍랑》 등 중국 오리지널 연재작과 일본 수입 만화를 싣는다."
+        "zh-Hans": "腾讯发行的《一人之下》《狐妖小红娘》等国产原创连载与引进日漫，支持阅读原站公开发布的章节。",
+        "zh-Hant": "騰訊發行的《一人之下》《狐妖小紅娘》等中國原創連載與引進日漫，支援閱讀原站公開發布的章節。",
+        "en": "Original Chinese serials published by Tencent such as The Outcast and Fox Spirit Matchmaker alongside licensed Japanese manga; publicly released chapters are readable.",
+        "ja": "テンセントが配信する『一人之下』『縁結びの妖狐ちゃん』などの中国オリジナル連載と正規導入日本漫画を掲載し、一般公開されている話数を読める。",
+        "ko": "텐센트가 배급하는 《일인지하》《호요소홍랑》 등 중국 창작 연재작과 정식 수입 일본 만화를 실으며, 공개된 회차를 열람할 수 있다."
       }
     }
   }

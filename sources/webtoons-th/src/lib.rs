@@ -19,7 +19,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "th",
     author: "Koma source contributors",
-    description: "WEBTOON's Thai edition carries contracted and translated webcomic series, alongside creator-published works on CANVAS.",
+    description: "Thai creators turn local legends and ghost stories into vertical comics, and Korean action fantasy runs in Thai translation. Reading covers public web episodes from both WEBTOON Originals and self-published CANVAS series.",
     content_rating: "safe",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

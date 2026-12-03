@@ -15,7 +15,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh-Hant",
     author: "Koma source contributors",
-    description: "WEBTOON 的繁體中文網路漫畫分區，刊載平台簽約連載和翻譯作品，並收錄 CANVAS 的創作者投稿。",
+    description: "繁中條漫裡，韓漫譯本的校園故事和動作奇幻多半逐週連載，臺灣創作者也在簽約連載和 CANVAS 發表原創。這裡可讀網頁公開的靜態章節，鎖定話與動態漫畫須回原站。",
     content_rating: "safe",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

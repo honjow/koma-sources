@@ -4,23 +4,23 @@
     "defaultLocale": "zh-Hant",
     "texts": {
       "description": {
-        "zh-Hans": "香港独立漫画工作室的繁体中文作品目录，刊载三国与聊斋题材改编漫画及原创奇幻连载。",
-        "zh-Hant": "香港獨立漫畫工作室的繁體中文作品目錄，刊載三國與聊齋題材改編漫畫及原創奇幻連載。",
-        "en": "Hong Kong's independent 0% Studio publishes Traditional Chinese fantasy comics and adaptations of Three Kingdoms and Liaozhai stories.",
-        "ja": "香港の独立系漫画制作スタジオ0% Studioの作品サイト。三国志や聊斎志異を題材にした翻案漫画とオリジナルのファンタジー連載を繁体字中国語で掲載する。",
-        "ko": "홍콩 독립 만화 스튜디오 0% Studio의 번체 중국어 작품 목록으로, 삼국지와 요재지이 소재의 각색 만화와 창작 판타지 연재작을 싣는다."
+        "zh-Hans": "《三国演义》的沙场与谋略、《聊斋志异》的狐仙鬼怪，都被香港 0% Studio 改编成漫画。主创 YOUNG TIN YAN 也用十二星座宫写原创奇幻《星座宫神话》。可读书架公开的繁体中文篇章。",
+        "zh-Hant": "《三國演義》的沙場與謀略、《聊齋志異》的狐仙鬼怪，都由香港 0% Studio 改編成漫畫。主創 YOUNG TIN YAN 也以十二星座宮寫出原創奇幻《星座宮神話》。可讀書架公開的繁中篇章。",
+        "en": "The battles and intrigues of Romance of the Three Kingdoms and the fox spirits of Strange Tales from a Chinese Studio become comics at Hong Kong’s 0% Studio. Creator Young Tin Yan also sets an original fantasy, 《星座宮神話》, around the twelve zodiac houses. Reading covers public chapters in Traditional Chinese.",
+        "ja": "『三国志演義』の合戦と策略や、『聊斎志異』の狐仙や怪異を、香港の0% Studioが漫画にする。主宰のYOUNG TIN YANによる十二星座宮を舞台にしたオリジナル『星座宮神話』もあり、繁体字中国語の公開話を読める。",
+        "ko": "《삼국지연의》의 전투와 책략, 《요재지이》의 여우 요괴와 기이한 이야기를 홍콩의 0% Studio가 만화로 각색했다. 창작자 YOUNG TIN YAN이 황도 12궁을 무대로 그린 오리지널 판타지 《星座宮神話》도 있다. 번체 중국어 공개 회차를 읽을 수 있다."
       }
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "香港独立漫画工作室的繁体中文作品目录，刊载三国与聊斋题材改编漫画及原创奇幻连载。",
-    "zh-Hant": "香港獨立漫畫工作室的繁體中文作品目錄，刊載三國與聊齋題材改編漫畫及原創奇幻連載。",
-    "en": "Hong Kong's independent 0% Studio publishes Traditional Chinese fantasy comics and adaptations of Three Kingdoms and Liaozhai stories.",
-    "ja": "香港の独立系漫画制作スタジオ0% Studioの作品サイト。三国志や聊斎志異を題材にした翻案漫画とオリジナルのファンタジー連載を繁体字中国語で掲載する。",
-    "ko": "홍콩 독립 만화 스튜디오 0% Studio의 번체 중국어 작품 목록으로, 삼국지와 요재지이 소재의 각색 만화와 창작 판타지 연재작을 싣는다."
+    "zh-Hans": "《三国演义》的沙场与谋略、《聊斋志异》的狐仙鬼怪，都被香港 0% Studio 改编成漫画。主创 YOUNG TIN YAN 也用十二星座宫写原创奇幻《星座宫神话》。可读书架公开的繁体中文篇章。",
+    "zh-Hant": "《三國演義》的沙場與謀略、《聊齋志異》的狐仙鬼怪，都由香港 0% Studio 改編成漫畫。主創 YOUNG TIN YAN 也以十二星座宮寫出原創奇幻《星座宮神話》。可讀書架公開的繁中篇章。",
+    "en": "The battles and intrigues of Romance of the Three Kingdoms and the fox spirits of Strange Tales from a Chinese Studio become comics at Hong Kong’s 0% Studio. Creator Young Tin Yan also sets an original fantasy, 《星座宮神話》, around the twelve zodiac houses. Reading covers public chapters in Traditional Chinese.",
+    "ja": "『三国志演義』の合戦と策略や、『聊斎志異』の狐仙や怪異を、香港の0% Studioが漫画にする。主宰のYOUNG TIN YANによる十二星座宮を舞台にしたオリジナル『星座宮神話』もあり、繁体字中国語の公開話を読める。",
+    "ko": "《삼국지연의》의 전투와 책략, 《요재지이》의 여우 요괴와 기이한 이야기를 홍콩의 0% Studio가 만화로 각색했다. 창작자 YOUNG TIN YAN이 황도 12궁을 무대로 그린 오리지널 판타지 《星座宮神話》도 있다. 번체 중국어 공개 회차를 읽을 수 있다."
   },
   "id": "com.zerostudio.zh.hant.koma",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "author": "Koma source contributors",
   "name": "0% Studio 漫畫書架",
   "language": "zh-Hant",
@@ -224,11 +224,11 @@
         "ko": "0% Studio 만화 서가"
       },
       "source.description": {
-        "zh-Hans": "香港独立漫画工作室的繁体中文作品目录，刊载三国与聊斋题材改编漫画及原创奇幻连载。",
-        "zh-Hant": "香港獨立漫畫工作室的繁體中文作品目錄，刊載三國與聊齋題材改編漫畫及原創奇幻連載。",
-        "en": "Hong Kong's independent 0% Studio publishes Traditional Chinese fantasy comics and adaptations of Three Kingdoms and Liaozhai stories.",
-        "ja": "香港の独立系漫画制作スタジオ0% Studioの作品サイト。三国志や聊斎志異を題材にした翻案漫画とオリジナルのファンタジー連載を繁体字中国語で掲載する。",
-        "ko": "홍콩 독립 만화 스튜디오 0% Studio의 번체 중국어 작품 목록으로, 삼국지와 요재지이 소재의 각색 만화와 창작 판타지 연재작을 싣는다."
+        "zh-Hans": "《三国演义》的沙场与谋略、《聊斋志异》的狐仙鬼怪，都被香港 0% Studio 改编成漫画。主创 YOUNG TIN YAN 也用十二星座宫写原创奇幻《星座宫神话》。可读书架公开的繁体中文篇章。",
+        "zh-Hant": "《三國演義》的沙場與謀略、《聊齋志異》的狐仙鬼怪，都由香港 0% Studio 改編成漫畫。主創 YOUNG TIN YAN 也以十二星座宮寫出原創奇幻《星座宮神話》。可讀書架公開的繁中篇章。",
+        "en": "The battles and intrigues of Romance of the Three Kingdoms and the fox spirits of Strange Tales from a Chinese Studio become comics at Hong Kong’s 0% Studio. Creator Young Tin Yan also sets an original fantasy, 《星座宮神話》, around the twelve zodiac houses. Reading covers public chapters in Traditional Chinese.",
+        "ja": "『三国志演義』の合戦と策略や、『聊斎志異』の狐仙や怪異を、香港の0% Studioが漫画にする。主宰のYOUNG TIN YANによる十二星座宮を舞台にしたオリジナル『星座宮神話』もあり、繁体字中国語の公開話を読める。",
+        "ko": "《삼국지연의》의 전투와 책략, 《요재지이》의 여우 요괴와 기이한 이야기를 홍콩의 0% Studio가 만화로 각색했다. 창작자 YOUNG TIN YAN이 황도 12궁을 무대로 그린 오리지널 판타지 《星座宮神話》도 있다. 번체 중국어 공개 회차를 읽을 수 있다."
       },
       "source.author": {
         "zh-Hans": "Koma source contributors",

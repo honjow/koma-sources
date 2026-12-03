@@ -9,7 +9,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh-Hant",
     author: "Koma",
-    description: "網路遊戲《劍靈》臺灣官網的繁體中文外傳漫畫，以洪門弟子無塵的過往經歷為主線。",
+    description: "洪門弟子無塵還有一段遊戲主線之外的往事。《悲運的徒弟，無塵》和兩集《慟哭的星》出自《劍靈》台服官方漫畫。",
     content_rating: "unknown",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

@@ -132,11 +132,11 @@
         "ko": "이치진 플러스"
       },
       "source.description": {
-        "zh-Hans": "一迅Plus是一迅社的官方漫画平台，刊载《Comic百合姬》《Comic REX》及旗下网络漫画品牌的作品。",
-        "zh-Hant": "一迅Plus是一迅社的官方漫畫平台，刊載《Comic百合姬》《Comic REX》及旗下網路漫畫品牌的作品。",
-        "en": "Ichijin Plus is Ichijinsha’s official manga platform, publishing Japanese works from Comic Yuri Hime, Comic REX and the publisher’s web manga imprints.",
-        "ja": "一迅プラスは一迅社の公式漫画サイトで、『コミック百合姫』『月刊Comic REX』や同社のウェブ漫画レーベルの作品を掲載する。",
-        "ko": "이치진 플러스는 이치진샤의 공식 만화 플랫폼으로, 《코믹 유리히메》와 《코믹 REX》를 비롯해 자사 웹만화 레이블의 일본어 작품을 게재한다."
+        "zh-Hans": "一迅社汇集《Comic 百合姬》的《恰如细语般的恋歌》、Comic REX 的《碧蓝航线 微速前行！》，也刊登 comic HOWL 的怪谈。部分话需在原站购买。",
+        "zh-Hant": "一迅社匯集《Comic 百合姬》的《恰如細語般的戀歌》、Comic REX 的《碧藍航線 微速前進！》，也刊登 comic HOWL 的怪談。部分話數須在原站購買。",
+        "en": "Ichijinsha brings together Yuri Hime romances like Whisper Me a Love Song, Comic REX comedies like Azur Lane: Slow Ahead!, and horror from comic HOWL. Some chapters are paid on the original site.",
+        "ja": "一迅社の『ささやくように恋を唄う』（コミック百合姫）、『アズールレーン びそくぜんしんっ！』（Comic REX）に加え、comic HOWLの怪談も読める。一部の話は配信元での購入が必要。",
+        "ko": "이치진샤의 《속삭이듯 사랑을 노래하다》(코믹 유리히메), 《벽람항로 미속전진!》(코믹 REX)부터 comic HOWL의 괴담까지 읽을 수 있다. 일부 회차는 원래 사이트에서 구매해야 한다."
       },
       "collection.all": {
         "zh-Hans": "全部作品",
@@ -395,24 +395,24 @@
     "ja": "一迅プラス",
     "ko": "이치진 플러스"
   },
-  "version": "0.1.2",
+  "version": "0.1.3",
   "localizedDescriptions": {
-    "zh-Hans": "一迅Plus是一迅社的官方漫画平台，刊载《Comic百合姬》《Comic REX》及旗下网络漫画品牌的作品。",
-    "zh-Hant": "一迅Plus是一迅社的官方漫畫平台，刊載《Comic百合姬》《Comic REX》及旗下網路漫畫品牌的作品。",
-    "en": "Ichijin Plus is Ichijinsha’s official manga platform, publishing Japanese works from Comic Yuri Hime, Comic REX and the publisher’s web manga imprints.",
-    "ja": "一迅プラスは一迅社の公式漫画サイトで、『コミック百合姫』『月刊Comic REX』や同社のウェブ漫画レーベルの作品を掲載する。",
-    "ko": "이치진 플러스는 이치진샤의 공식 만화 플랫폼으로, 《코믹 유리히메》와 《코믹 REX》를 비롯해 자사 웹만화 레이블의 일본어 작품을 게재한다."
+    "zh-Hans": "一迅社汇集《Comic 百合姬》的《恰如细语般的恋歌》、Comic REX 的《碧蓝航线 微速前行！》，也刊登 comic HOWL 的怪谈。部分话需在原站购买。",
+    "zh-Hant": "一迅社匯集《Comic 百合姬》的《恰如細語般的戀歌》、Comic REX 的《碧藍航線 微速前進！》，也刊登 comic HOWL 的怪談。部分話數須在原站購買。",
+    "en": "Ichijinsha brings together Yuri Hime romances like Whisper Me a Love Song, Comic REX comedies like Azur Lane: Slow Ahead!, and horror from comic HOWL. Some chapters are paid on the original site.",
+    "ja": "一迅社の『ささやくように恋を唄う』（コミック百合姫）、『アズールレーン びそくぜんしんっ！』（Comic REX）に加え、comic HOWLの怪談も読める。一部の話は配信元での購入が必要。",
+    "ko": "이치진샤의 《속삭이듯 사랑을 노래하다》(코믹 유리히메), 《벽람항로 미속전진!》(코믹 REX)부터 comic HOWL의 괴담까지 읽을 수 있다. 일부 회차는 원래 사이트에서 구매해야 한다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "ja",
     "texts": {
       "description": {
-        "zh-Hans": "一迅Plus是一迅社的官方漫画平台，刊载《Comic百合姬》《Comic REX》及旗下网络漫画品牌的作品。",
-        "zh-Hant": "一迅Plus是一迅社的官方漫畫平台，刊載《Comic百合姬》《Comic REX》及旗下網路漫畫品牌的作品。",
-        "en": "Ichijin Plus is Ichijinsha’s official manga platform, publishing Japanese works from Comic Yuri Hime, Comic REX and the publisher’s web manga imprints.",
-        "ja": "一迅プラスは一迅社の公式漫画サイトで、『コミック百合姫』『月刊Comic REX』や同社のウェブ漫画レーベルの作品を掲載する。",
-        "ko": "이치진 플러스는 이치진샤의 공식 만화 플랫폼으로, 《코믹 유리히메》와 《코믹 REX》를 비롯해 자사 웹만화 레이블의 일본어 작품을 게재한다."
+        "zh-Hans": "一迅社汇集《Comic 百合姬》的《恰如细语般的恋歌》、Comic REX 的《碧蓝航线 微速前行！》，也刊登 comic HOWL 的怪谈。部分话需在原站购买。",
+        "zh-Hant": "一迅社匯集《Comic 百合姬》的《恰如細語般的戀歌》、Comic REX 的《碧藍航線 微速前進！》，也刊登 comic HOWL 的怪談。部分話數須在原站購買。",
+        "en": "Ichijinsha brings together Yuri Hime romances like Whisper Me a Love Song, Comic REX comedies like Azur Lane: Slow Ahead!, and horror from comic HOWL. Some chapters are paid on the original site.",
+        "ja": "一迅社の『ささやくように恋を唄う』（コミック百合姫）、『アズールレーン びそくぜんしんっ！』（Comic REX）に加え、comic HOWLの怪談も読める。一部の話は配信元での購入が必要。",
+        "ko": "이치진샤의 《속삭이듯 사랑을 노래하다》(코믹 유리히메), 《벽람항로 미속전진!》(코믹 REX)부터 comic HOWL의 괴담까지 읽을 수 있다. 일부 회차는 원래 사이트에서 구매해야 한다."
       }
     }
   }

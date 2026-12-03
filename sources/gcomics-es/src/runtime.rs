@@ -23,7 +23,7 @@ static ALLOCATOR: dlmalloc::GlobalDlmalloc = dlmalloc::GlobalDlmalloc;
 
 const SITE: &str = "https://gcomics.online/";
 const RATING: &str = "suggestive";
-const DESCRIPTION: &str = "Gcomics is an Argentine Spanish-language comics site that publishes serials and standalone works by Latin American creators. It also features Spanish editions of classic comics, including Winsor McCay’s Little Nemo.";
+const DESCRIPTION: &str = "Winsor McCay’s Little Nemo goes on adventure after adventure in his dreams. Argentina’s Gcomics publishes a Spanish version of the classic newspaper strip alongside newer serials and independent work by Latin American creators.";
 const SOURCE_INFO: SourceInfo = SourceInfo {
     id: "com.gcomics.online.es.koma",
     name: "Gcomics",

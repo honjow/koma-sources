@@ -49,7 +49,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "以日本漫畫中文譯本為主的漫畫網站，收錄仍在連載的長篇、已完結系列及單卷作品。",
+    description: "以日漫中文譯本為主，除了還在更新的長篇和已完結的系列，也有一冊就能讀完的作品。",
     content_rating: "safe",
 };
 

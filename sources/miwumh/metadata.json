@@ -6,43 +6,62 @@
     "en": "MIWU Manga"
   },
   "chapterOrder": "newest_first",
-  "authentication": { "kind": "web", "loginUrl": "https://miwumh.com/user-settings/?tab=account-settings" },
-  "websitePolicy": { "webFetchBridge": true },
+  "authentication": {
+    "kind": "web",
+    "loginUrl": "https://miwumh.com/user-settings/?tab=account-settings"
+  },
+  "websitePolicy": {
+    "webFetchBridge": true
+  },
   "requestLimits": [
-    { "group": "miwumh-images", "hosts": ["t1.bakamh.de"], "permits": 2, "periodMs": 1000, "oncePerRequest": true }
+    {
+      "group": "miwumh-images",
+      "hosts": [
+        "t1.bakamh.de"
+      ],
+      "permits": 2,
+      "periodMs": 1000,
+      "oncePerRequest": true
+    }
   ],
-  "comments": { "version": 1, "scopes": ["manga", "chapter"] },
+  "comments": {
+    "version": 1,
+    "scopes": [
+      "manga",
+      "chapter"
+    ]
+  },
   "localization": {
     "version": 1,
     "defaultLocale": "zh-Hans",
     "messages": {
       "source.description": {
-        "zh-Hans": "迷雾漫画是中文漫画网站，主要收录韩国条漫的中文译本，涵盖男男恋爱与女女恋爱题材。",
-        "zh-Hant": "迷霧漫畫是中文漫畫網站，主要收錄韓國條漫的中文譯本，涵蓋男男戀愛與女女戀愛題材。",
-        "en": "Miwu Manga is a Chinese-language comics site focused on translations of Korean webtoons, including boys’ love and girls’ love titles.",
-        "ja": "迷霧漫画は韓国の縦読み漫画の中国語訳を中心とする漫画サイトで、BLや百合作品を収録する。",
-        "ko": "미우만화는 한국 웹툰의 중국어 번역본을 주로 싣는 만화 사이트로, BL과 GL 작품을 수록한다."
+        "zh-Hans": "韩国 BL 和 GL 条漫以中文译本按话连载，有些作品还刊载番外和作者后记。浏览和阅读须先在原站登录，锁定话依原站权限开放。部分内容为成人向。",
+        "zh-Hant": "韓國 BL、GL 條漫以中文譯本逐話連載，有些作品另有番外篇與作者後記。瀏覽與閱讀須先在原站登入，鎖定回次依原站權限開放。部分內容為成人向。",
+        "en": "Korean BL and GL webtoons appear in Chinese translation, chapter by chapter. Some series continue with side stories or notes from the creator. Browsing and reading require a site login, and locked episodes follow the site’s access rules. Some content is for adults.",
+        "ja": "韓国のBL・GLウェブトゥーンを中国語訳で連載。番外編や作者のあとがきまで読める作品もある。閲覧には配信元へのログインが必要で、ロックされた話は配信元の条件に従う。一部は成人向け。",
+        "ko": "한국 BL·GL 웹툰이 중국어 번역본으로 회차별로 실린다. 외전이나 작가 후기가 붙는 작품도 있다. 작품을 보려면 원 사이트에 로그인해야 하며 잠긴 회차는 해당 사이트의 열람 조건을 따른다. 일부 작품에는 성인용 콘텐츠가 포함된다."
       }
     }
   },
-  "version": "0.1.11",
+  "version": "0.1.12",
   "localizedDescriptions": {
-    "zh-Hans": "迷雾漫画是中文漫画网站，主要收录韩国条漫的中文译本，涵盖男男恋爱与女女恋爱题材。",
-    "zh-Hant": "迷霧漫畫是中文漫畫網站，主要收錄韓國條漫的中文譯本，涵蓋男男戀愛與女女戀愛題材。",
-    "en": "Miwu Manga is a Chinese-language comics site focused on translations of Korean webtoons, including boys’ love and girls’ love titles.",
-    "ja": "迷霧漫画は韓国の縦読み漫画の中国語訳を中心とする漫画サイトで、BLや百合作品を収録する。",
-    "ko": "미우만화는 한국 웹툰의 중국어 번역본을 주로 싣는 만화 사이트로, BL과 GL 작품을 수록한다."
+    "zh-Hans": "韩国 BL 和 GL 条漫以中文译本按话连载，有些作品还刊载番外和作者后记。浏览和阅读须先在原站登录，锁定话依原站权限开放。部分内容为成人向。",
+    "zh-Hant": "韓國 BL、GL 條漫以中文譯本逐話連載，有些作品另有番外篇與作者後記。瀏覽與閱讀須先在原站登入，鎖定回次依原站權限開放。部分內容為成人向。",
+    "en": "Korean BL and GL webtoons appear in Chinese translation, chapter by chapter. Some series continue with side stories or notes from the creator. Browsing and reading require a site login, and locked episodes follow the site’s access rules. Some content is for adults.",
+    "ja": "韓国のBL・GLウェブトゥーンを中国語訳で連載。番外編や作者のあとがきまで読める作品もある。閲覧には配信元へのログインが必要で、ロックされた話は配信元の条件に従う。一部は成人向け。",
+    "ko": "한국 BL·GL 웹툰이 중국어 번역본으로 회차별로 실린다. 외전이나 작가 후기가 붙는 작품도 있다. 작품을 보려면 원 사이트에 로그인해야 하며 잠긴 회차는 해당 사이트의 열람 조건을 따른다. 일부 작품에는 성인용 콘텐츠가 포함된다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hans",
     "texts": {
       "description": {
-        "zh-Hans": "迷雾漫画是中文漫画网站，主要收录韩国条漫的中文译本，涵盖男男恋爱与女女恋爱题材。",
-        "zh-Hant": "迷霧漫畫是中文漫畫網站，主要收錄韓國條漫的中文譯本，涵蓋男男戀愛與女女戀愛題材。",
-        "en": "Miwu Manga is a Chinese-language comics site focused on translations of Korean webtoons, including boys’ love and girls’ love titles.",
-        "ja": "迷霧漫画は韓国の縦読み漫画の中国語訳を中心とする漫画サイトで、BLや百合作品を収録する。",
-        "ko": "미우만화는 한국 웹툰의 중국어 번역본을 주로 싣는 만화 사이트로, BL과 GL 작품을 수록한다."
+        "zh-Hans": "韩国 BL 和 GL 条漫以中文译本按话连载，有些作品还刊载番外和作者后记。浏览和阅读须先在原站登录，锁定话依原站权限开放。部分内容为成人向。",
+        "zh-Hant": "韓國 BL、GL 條漫以中文譯本逐話連載，有些作品另有番外篇與作者後記。瀏覽與閱讀須先在原站登入，鎖定回次依原站權限開放。部分內容為成人向。",
+        "en": "Korean BL and GL webtoons appear in Chinese translation, chapter by chapter. Some series continue with side stories or notes from the creator. Browsing and reading require a site login, and locked episodes follow the site’s access rules. Some content is for adults.",
+        "ja": "韓国のBL・GLウェブトゥーンを中国語訳で連載。番外編や作者のあとがきまで読める作品もある。閲覧には配信元へのログインが必要で、ロックされた話は配信元の条件に従う。一部は成人向け。",
+        "ko": "한국 BL·GL 웹툰이 중국어 번역본으로 회차별로 실린다. 외전이나 작가 후기가 붙는 작품도 있다. 작품을 보려면 원 사이트에 로그인해야 하며 잠긴 회차는 해당 사이트의 열람 조건을 따른다. 일부 작품에는 성인용 콘텐츠가 포함된다."
       }
     }
   }

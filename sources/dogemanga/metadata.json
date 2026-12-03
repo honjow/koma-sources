@@ -1,38 +1,51 @@
 {
-  "version": "0.1.6",
+  "version": "0.1.7",
   "localizedDescriptions": {
-    "zh-Hans": "漫画狗是以繁体中文为主的漫画网站，收录亚洲漫画及其译本，部分作品同时收录连载章节和单行本。",
-    "zh-Hant": "漫畫狗是以繁體中文為主的漫畫網站，收錄亞洲漫畫及其譯本，部分作品同時收錄連載章節和單行本。",
-    "en": "Doge Manga is a predominantly Traditional Chinese site for Asian comics and their translations. Some titles are cataloged both as individual chapters and as collected volumes.",
-    "ja": "漫畫狗は繁体字中国語を中心とした漫画サイトで、アジアの漫画とその翻訳版を収録する。一部の作品には連載各話と単行本版がある。",
-    "ko": "도지망가는 번체 중국어를 주로 사용하는 만화 사이트로, 아시아 만화와 그 번역본을 수록한다. 일부 작품은 연재 회차와 단행본을 함께 싣는다."
+    "zh-Hans": "繁体中文书目以亚洲漫画及译本为主。同一部作品有时既收逐话连载，也收分卷单行本，部分作品还保留不同版本。",
+    "zh-Hant": "繁體中文書目以亞洲漫畫及譯本為主。同一部作品有時既收逐話連載，也收分冊單行本，部分作品還保留不同版本。",
+    "en": "The mainly Traditional Chinese catalogue gathers Asian comics and translations. A series may be available chapter by chapter and in collected volumes, and some titles have multiple editions.",
+    "ja": "繁体字中国語を中心にアジアの漫画とその翻訳を収録。話ごとの連載版と単行本版が揃う作品や、異なる版が収録されている作品もある。",
+    "ko": "번체 중국어 위주로 아시아 만화와 번역본을 모았다. 같은 작품이 회차별 연재본과 단행본으로 함께 실리기도 하며, 판본이 여러 가지인 작품도 있다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hant",
     "texts": {
       "description": {
-        "zh-Hans": "漫画狗是以繁体中文为主的漫画网站，收录亚洲漫画及其译本，部分作品同时收录连载章节和单行本。",
-        "zh-Hant": "漫畫狗是以繁體中文為主的漫畫網站，收錄亞洲漫畫及其譯本，部分作品同時收錄連載章節和單行本。",
-        "en": "Doge Manga is a predominantly Traditional Chinese site for Asian comics and their translations. Some titles are cataloged both as individual chapters and as collected volumes.",
-        "ja": "漫畫狗は繁体字中国語を中心とした漫画サイトで、アジアの漫画とその翻訳版を収録する。一部の作品には連載各話と単行本版がある。",
-        "ko": "도지망가는 번체 중국어를 주로 사용하는 만화 사이트로, 아시아 만화와 그 번역본을 수록한다. 일부 작품은 연재 회차와 단행본을 함께 싣는다."
+        "zh-Hans": "繁体中文书目以亚洲漫画及译本为主。同一部作品有时既收逐话连载，也收分卷单行本，部分作品还保留不同版本。",
+        "zh-Hant": "繁體中文書目以亞洲漫畫及譯本為主。同一部作品有時既收逐話連載，也收分冊單行本，部分作品還保留不同版本。",
+        "en": "The mainly Traditional Chinese catalogue gathers Asian comics and translations. A series may be available chapter by chapter and in collected volumes, and some titles have multiple editions.",
+        "ja": "繁体字中国語を中心にアジアの漫画とその翻訳を収録。話ごとの連載版と単行本版が揃う作品や、異なる版が収録されている作品もある。",
+        "ko": "번체 중국어 위주로 아시아 만화와 번역본을 모았다. 같은 작품이 회차별 연재본과 단행본으로 함께 실리기도 하며, 판본이 여러 가지인 작품도 있다."
       }
     }
   },
   "homepage": "https://dogemanga.com",
-  "localizedNames": {"zh-Hans":"漫画狗","zh-Hant":"漫畫狗","en":"Doge Manga"},
-  "requestLimits": [{"group":"dogemanga-site","hosts":["dogemanga.com"],"permits":5,"periodMs":1000}],
+  "localizedNames": {
+    "zh-Hans": "漫画狗",
+    "zh-Hant": "漫畫狗",
+    "en": "Doge Manga"
+  },
+  "requestLimits": [
+    {
+      "group": "dogemanga-site",
+      "hosts": [
+        "dogemanga.com"
+      ],
+      "permits": 5,
+      "periodMs": 1000
+    }
+  ],
   "localization": {
     "version": 1,
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "漫画狗是以繁体中文为主的漫画网站，收录亚洲漫画及其译本，部分作品同时收录连载章节和单行本。",
-        "zh-Hant": "漫畫狗是以繁體中文為主的漫畫網站，收錄亞洲漫畫及其譯本，部分作品同時收錄連載章節和單行本。",
-        "en": "Doge Manga is a predominantly Traditional Chinese site for Asian comics and their translations. Some titles are cataloged both as individual chapters and as collected volumes.",
-        "ja": "漫畫狗は繁体字中国語を中心とした漫画サイトで、アジアの漫画とその翻訳版を収録する。一部の作品には連載各話と単行本版がある。",
-        "ko": "도지망가는 번체 중국어를 주로 사용하는 만화 사이트로, 아시아 만화와 그 번역본을 수록한다. 일부 작품은 연재 회차와 단행본을 함께 싣는다."
+        "zh-Hans": "繁体中文书目以亚洲漫画及译本为主。同一部作品有时既收逐话连载，也收分卷单行本，部分作品还保留不同版本。",
+        "zh-Hant": "繁體中文書目以亞洲漫畫及譯本為主。同一部作品有時既收逐話連載，也收分冊單行本，部分作品還保留不同版本。",
+        "en": "The mainly Traditional Chinese catalogue gathers Asian comics and translations. A series may be available chapter by chapter and in collected volumes, and some titles have multiple editions.",
+        "ja": "繁体字中国語を中心にアジアの漫画とその翻訳を収録。話ごとの連載版と単行本版が揃う作品や、異なる版が収録されている作品もある。",
+        "ko": "번체 중국어 위주로 아시아 만화와 번역본을 모았다. 같은 작품이 회차별 연재본과 단행본으로 함께 실리기도 하며, 판본이 여러 가지인 작품도 있다."
       }
     }
   }

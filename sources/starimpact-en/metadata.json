@@ -1,15 +1,15 @@
 {
   "localizedDescriptions": {
-    "zh-Hans": "杰克·麦基创作的英语拳击网络漫画，讲述阿斯特戴上失踪偶像的拳套参赛的故事，章节间穿插客座漫画。",
-    "zh-Hant": "傑克·麥基創作的英語拳擊網路漫畫，講述阿斯特戴上失蹤偶像的拳套參賽的故事，章節間穿插客座漫畫。",
-    "en": "Star Impact is an English-language boxing webcomic by Jack McGee. Aster competes with her missing idol’s gloves, in a serial whose chapters are interspersed with guest comics.",
-    "ja": "ジャック・マギーによる英語のボクシング漫画。アスターが行方不明の憧れの選手のグローブで試合に挑む物語で、本編の合間にゲスト漫画を掲載する。",
-    "ko": "잭 맥기가 그린 영어 복싱 웹코믹이다. 애스터가 실종된 우상의 글러브를 끼고 경기에 나서는 이야기를 연재하며, 본편 사이에 초대 작가의 만화를 싣는다."
+    "zh-Hans": "阿斯特戴上失踪偶像的拳套，终于踏进了超能力拳击的擂台。她要从新手打起，也想弄清那位传奇拳手究竟去了哪里。杰克·麦基的正篇之外，归档里还有客座漫画。",
+    "zh-Hant": "阿斯特戴上失蹤偶像的拳套，終於踏上超能力拳擊的擂臺。她得從新人打起，也想弄清那位傳奇拳手究竟去了哪裡。傑克・麥基的正篇之外，還能讀到客座漫畫。",
+    "en": "Wearing the gloves of her missing idol, Aster steps into the ring in a world of superpowered boxing. She wants to climb the ranks and find out what happened to the fighter who inspired her. Jack McGee’s archive includes guest strips alongside the main story.",
+    "ja": "憧れの選手が残したグローブを手に、アスターは超能力ボクシングのリングに立つ。新人からのし上がりながら、行方不明になったその伝説の選手を追う。ジャック・マギーの本編に加え、ゲスト漫画も読める。",
+    "ko": "실종된 우상의 글러브를 낀 애스터가 초능력 복싱의 링에 오른다. 신인으로 출발해 순위를 높여 가는 한편, 전설의 선수가 어디로 사라졌는지 쫓는다. 잭 맥기의 본편과 게스트 만화를 함께 볼 수 있다."
   },
   "id": "com.starimpact.en.koma",
   "sourceId": "com.starimpact.en.koma",
   "name": "Star Impact",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "language": "en",
   "homepage": "https://www.starimpactcomic.com/comic/archive",
   "author": "Koma source contributors",
@@ -46,11 +46,11 @@
         "ko": "Star Impact"
       },
       "description": {
-        "zh-Hans": "杰克·麦基创作的英语拳击网络漫画，讲述阿斯特戴上失踪偶像的拳套参赛的故事，章节间穿插客座漫画。",
-        "zh-Hant": "傑克·麥基創作的英語拳擊網路漫畫，講述阿斯特戴上失蹤偶像的拳套參賽的故事，章節間穿插客座漫畫。",
-        "en": "Star Impact is an English-language boxing webcomic by Jack McGee. Aster competes with her missing idol’s gloves, in a serial whose chapters are interspersed with guest comics.",
-        "ja": "ジャック・マギーによる英語のボクシング漫画。アスターが行方不明の憧れの選手のグローブで試合に挑む物語で、本編の合間にゲスト漫画を掲載する。",
-        "ko": "잭 맥기가 그린 영어 복싱 웹코믹이다. 애스터가 실종된 우상의 글러브를 끼고 경기에 나서는 이야기를 연재하며, 본편 사이에 초대 작가의 만화를 싣는다."
+        "zh-Hans": "阿斯特戴上失踪偶像的拳套，终于踏进了超能力拳击的擂台。她要从新手打起，也想弄清那位传奇拳手究竟去了哪里。杰克·麦基的正篇之外，归档里还有客座漫画。",
+        "zh-Hant": "阿斯特戴上失蹤偶像的拳套，終於踏上超能力拳擊的擂臺。她得從新人打起，也想弄清那位傳奇拳手究竟去了哪裡。傑克・麥基的正篇之外，還能讀到客座漫畫。",
+        "en": "Wearing the gloves of her missing idol, Aster steps into the ring in a world of superpowered boxing. She wants to climb the ranks and find out what happened to the fighter who inspired her. Jack McGee’s archive includes guest strips alongside the main story.",
+        "ja": "憧れの選手が残したグローブを手に、アスターは超能力ボクシングのリングに立つ。新人からのし上がりながら、行方不明になったその伝説の選手を追う。ジャック・マギーの本編に加え、ゲスト漫画も読める。",
+        "ko": "실종된 우상의 글러브를 낀 애스터가 초능력 복싱의 링에 오른다. 신인으로 출발해 순위를 높여 가는 한편, 전설의 선수가 어디로 사라졌는지 쫓는다. 잭 맥기의 본편과 게스트 만화를 함께 볼 수 있다."
       }
     }
   },
@@ -199,11 +199,11 @@
         "ko": "공개 접근이 허용되지 않은 콘텐츠입니다."
       },
       "source.description": {
-        "zh-Hans": "杰克·麦基创作的英语拳击网络漫画，讲述阿斯特戴上失踪偶像的拳套参赛的故事，章节间穿插客座漫画。",
-        "zh-Hant": "傑克·麥基創作的英語拳擊網路漫畫，講述阿斯特戴上失蹤偶像的拳套參賽的故事，章節間穿插客座漫畫。",
-        "en": "Star Impact is an English-language boxing webcomic by Jack McGee. Aster competes with her missing idol’s gloves, in a serial whose chapters are interspersed with guest comics.",
-        "ja": "ジャック・マギーによる英語のボクシング漫画。アスターが行方不明の憧れの選手のグローブで試合に挑む物語で、本編の合間にゲスト漫画を掲載する。",
-        "ko": "잭 맥기가 그린 영어 복싱 웹코믹이다. 애스터가 실종된 우상의 글러브를 끼고 경기에 나서는 이야기를 연재하며, 본편 사이에 초대 작가의 만화를 싣는다."
+        "zh-Hans": "阿斯特戴上失踪偶像的拳套，终于踏进了超能力拳击的擂台。她要从新手打起，也想弄清那位传奇拳手究竟去了哪里。杰克·麦基的正篇之外，归档里还有客座漫画。",
+        "zh-Hant": "阿斯特戴上失蹤偶像的拳套，終於踏上超能力拳擊的擂臺。她得從新人打起，也想弄清那位傳奇拳手究竟去了哪裡。傑克・麥基的正篇之外，還能讀到客座漫畫。",
+        "en": "Wearing the gloves of her missing idol, Aster steps into the ring in a world of superpowered boxing. She wants to climb the ranks and find out what happened to the fighter who inspired her. Jack McGee’s archive includes guest strips alongside the main story.",
+        "ja": "憧れの選手が残したグローブを手に、アスターは超能力ボクシングのリングに立つ。新人からのし上がりながら、行方不明になったその伝説の選手を追う。ジャック・マギーの本編に加え、ゲスト漫画も読める。",
+        "ko": "실종된 우상의 글러브를 낀 애스터가 초능력 복싱의 링에 오른다. 신인으로 출발해 순위를 높여 가는 한편, 전설의 선수가 어디로 사라졌는지 쫓는다. 잭 맥기의 본편과 게스트 만화를 함께 볼 수 있다."
       }
     }
   },

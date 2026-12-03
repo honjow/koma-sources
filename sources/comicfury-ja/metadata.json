@@ -1,11 +1,11 @@
 {
-  "version": "0.1.2",
+  "version": "0.1.3",
   "localizedDescriptions": {
-    "zh-Hans": "独立网络漫画托管社区 Comic Fury 的日语分区，收录创作者在自建站点发布的日语网络漫画。",
-    "zh-Hant": "獨立網路漫畫代管社群 Comic Fury 的日語分區，收錄創作者在自建站點發表的日語網路漫畫。",
-    "en": "The Japanese section of Comic Fury, an independent webcomic hosting community, lists comics published in Japanese on sites run by their creators.",
-    "ja": "独立系ウェブ漫画のホスティングコミュニティComic Furyの日本語部門。作者が個別のサイトで公開する日本語のウェブ漫画を収録する。",
-    "ko": "독립 웹 만화 호스팅 커뮤니티 코믹 퓨리의 일본어 분류로, 창작자가 각자의 사이트에 공개한 일본어 웹 만화를 수록한다."
+    "zh-Hans": "Comic Fury 的日语分区收录独立原创、同人和译作。作品各有小站，有的作者会在漫画页旁写几句创作手记。",
+    "zh-Hant": "Comic Fury 的日語分區收錄獨立原創、同人與譯作。作品各有小站，有些作者會在漫畫頁旁寫幾句創作手記。",
+    "en": "Comic Fury’s Japanese-language catalogue includes indie originals, fan comics, and translations. Each comic has its own site, and some creators leave notes alongside their pages.",
+    "ja": "Comic Furyの日本語カタログには、個人制作のオリジナル漫画、ファン漫画、翻訳作品が並ぶ。作品ごとにサイトがあり、漫画のページに制作メモを添える作家もいる。",
+    "ko": "Comic Fury의 일본어 목록에는 독립 창작 만화, 팬 만화, 번역작이 모여 있다. 작품마다 사이트가 있고, 만화 페이지 옆에 작업 노트를 덧붙이는 작가도 있다."
   },
   "icon": "icon.png",
   "localizedNames": {
@@ -21,11 +21,11 @@
     "defaultLocale": "en",
     "messages": {
       "source.description": {
-        "zh-Hans": "独立网络漫画托管社区 Comic Fury 的日语分区，收录创作者在自建站点发布的日语网络漫画。",
-        "zh-Hant": "獨立網路漫畫代管社群 Comic Fury 的日語分區，收錄創作者在自建站點發表的日語網路漫畫。",
-        "en": "The Japanese section of Comic Fury, an independent webcomic hosting community, lists comics published in Japanese on sites run by their creators.",
-        "ja": "独立系ウェブ漫画のホスティングコミュニティComic Furyの日本語部門。作者が個別のサイトで公開する日本語のウェブ漫画を収録する。",
-        "ko": "독립 웹 만화 호스팅 커뮤니티 코믹 퓨리의 일본어 분류로, 창작자가 각자의 사이트에 공개한 일본어 웹 만화를 수록한다."
+        "zh-Hans": "Comic Fury 的日语分区收录独立原创、同人和译作。作品各有小站，有的作者会在漫画页旁写几句创作手记。",
+        "zh-Hant": "Comic Fury 的日語分區收錄獨立原創、同人與譯作。作品各有小站，有些作者會在漫畫頁旁寫幾句創作手記。",
+        "en": "Comic Fury’s Japanese-language catalogue includes indie originals, fan comics, and translations. Each comic has its own site, and some creators leave notes alongside their pages.",
+        "ja": "Comic Furyの日本語カタログには、個人制作のオリジナル漫画、ファン漫画、翻訳作品が並ぶ。作品ごとにサイトがあり、漫画のページに制作メモを添える作家もいる。",
+        "ko": "Comic Fury의 일본어 목록에는 독립 창작 만화, 팬 만화, 번역작이 모여 있다. 작품마다 사이트가 있고, 만화 페이지 옆에 작업 노트를 덧붙이는 작가도 있다."
       },
       "listing.popular": {
         "zh-Hans": "热门",
@@ -366,11 +366,11 @@
         "ko": "Comic Fury (일본어)"
       },
       "description": {
-        "zh-Hans": "独立网络漫画托管社区 Comic Fury 的日语分区，收录创作者在自建站点发布的日语网络漫画。",
-        "zh-Hant": "獨立網路漫畫代管社群 Comic Fury 的日語分區，收錄創作者在自建站點發表的日語網路漫畫。",
-        "en": "The Japanese section of Comic Fury, an independent webcomic hosting community, lists comics published in Japanese on sites run by their creators.",
-        "ja": "独立系ウェブ漫画のホスティングコミュニティComic Furyの日本語部門。作者が個別のサイトで公開する日本語のウェブ漫画を収録する。",
-        "ko": "독립 웹 만화 호스팅 커뮤니티 코믹 퓨리의 일본어 분류로, 창작자가 각자의 사이트에 공개한 일본어 웹 만화를 수록한다."
+        "zh-Hans": "Comic Fury 的日语分区收录独立原创、同人和译作。作品各有小站，有的作者会在漫画页旁写几句创作手记。",
+        "zh-Hant": "Comic Fury 的日語分區收錄獨立原創、同人與譯作。作品各有小站，有些作者會在漫畫頁旁寫幾句創作手記。",
+        "en": "Comic Fury’s Japanese-language catalogue includes indie originals, fan comics, and translations. Each comic has its own site, and some creators leave notes alongside their pages.",
+        "ja": "Comic Furyの日本語カタログには、個人制作のオリジナル漫画、ファン漫画、翻訳作品が並ぶ。作品ごとにサイトがあり、漫画のページに制作メモを添える作家もいる。",
+        "ko": "Comic Fury의 일본어 목록에는 독립 창작 만화, 팬 만화, 번역작이 모여 있다. 작품마다 사이트가 있고, 만화 페이지 옆에 작업 노트를 덧붙이는 작가도 있다."
       }
     }
   }

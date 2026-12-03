@@ -1,23 +1,23 @@
 {
-  "version": "0.1.14",
+  "version": "0.1.15",
   "supportsFilters": false,
   "localizedDescriptions": {
-    "zh-Hans": "六漫画是中文漫画网站，收录国产都市异能与玄幻网络连载，也收录日本异世界漫画的中文译本。",
-    "zh-Hant": "六漫畫是中文漫畫網站，收錄中國都市異能與玄幻網路連載，也收錄日本異世界漫畫的中文譯本。",
-    "en": "Liumanhua is a Chinese-language comics site with Chinese fantasy and urban supernatural serials and translated Japanese isekai manga.",
-    "ja": "六漫畫は中国語の漫画サイトで、中国の都市異能ものや玄幻のウェブ連載、日本の異世界漫画の中国語訳を収録する。",
-    "ko": "육만화(六漫畫)는 중국의 도시 초능력물과 현환 연재작, 일본 이세계 만화의 중국어 번역본을 수록하는 만화 사이트다."
+    "zh-Hans": "都市异能和玄幻长篇占了不少篇幅，日式异世界冒险也有中文译本。连载逐话更新，已下架的作品可能还看得到书名，正文已经撤下。书目整体标为成人向。",
+    "zh-Hant": "想追都市異能或玄幻長篇，可以接著讀逐話更新的華語漫畫，也有日系異世界作品的中文譯本。已下架的作品可能仍顯示書名，正文無法閱讀。書目整體標為成人向。",
+    "en": "Urban supernatural stories and long-running Chinese fantasy share the catalogue with Japanese isekai manga in Chinese translation. Serials update chapter by chapter. A title can remain listed after its pages have been taken down. The catalogue is marked adult.",
+    "ja": "都市異能ものや玄幻の長編中国漫画に加え、日本の異世界漫画も中国語訳で読める。連載は話ごとに更新。配信終了後も作品名だけ残る場合がある。書目全体は成人向け扱い。",
+    "ko": "도시 초능력물과 중국 현환 장편이 꾸준히 이어지고, 일본 이세계 만화의 중국어 번역본도 만날 수 있다. 내려간 작품은 제목이 남아 있어도 본문을 읽을 수 없다. 전체 목록은 성인용으로 표시된다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hans",
     "texts": {
       "description": {
-        "zh-Hans": "六漫画是中文漫画网站，收录国产都市异能与玄幻网络连载，也收录日本异世界漫画的中文译本。",
-        "zh-Hant": "六漫畫是中文漫畫網站，收錄中國都市異能與玄幻網路連載，也收錄日本異世界漫畫的中文譯本。",
-        "en": "Liumanhua is a Chinese-language comics site with Chinese fantasy and urban supernatural serials and translated Japanese isekai manga.",
-        "ja": "六漫畫は中国語の漫画サイトで、中国の都市異能ものや玄幻のウェブ連載、日本の異世界漫画の中国語訳を収録する。",
-        "ko": "육만화(六漫畫)는 중국의 도시 초능력물과 현환 연재작, 일본 이세계 만화의 중국어 번역본을 수록하는 만화 사이트다."
+        "zh-Hans": "都市异能和玄幻长篇占了不少篇幅，日式异世界冒险也有中文译本。连载逐话更新，已下架的作品可能还看得到书名，正文已经撤下。书目整体标为成人向。",
+        "zh-Hant": "想追都市異能或玄幻長篇，可以接著讀逐話更新的華語漫畫，也有日系異世界作品的中文譯本。已下架的作品可能仍顯示書名，正文無法閱讀。書目整體標為成人向。",
+        "en": "Urban supernatural stories and long-running Chinese fantasy share the catalogue with Japanese isekai manga in Chinese translation. Serials update chapter by chapter. A title can remain listed after its pages have been taken down. The catalogue is marked adult.",
+        "ja": "都市異能ものや玄幻の長編中国漫画に加え、日本の異世界漫画も中国語訳で読める。連載は話ごとに更新。配信終了後も作品名だけ残る場合がある。書目全体は成人向け扱い。",
+        "ko": "도시 초능력물과 중국 현환 장편이 꾸준히 이어지고, 일본 이세계 만화의 중국어 번역본도 만날 수 있다. 내려간 작품은 제목이 남아 있어도 본문을 읽을 수 없다. 전체 목록은 성인용으로 표시된다."
       }
     }
   },
@@ -50,11 +50,11 @@
     "defaultLocale": "zh-Hans",
     "messages": {
       "source.description": {
-        "zh-Hans": "六漫画是中文漫画网站，收录国产都市异能与玄幻网络连载，也收录日本异世界漫画的中文译本。",
-        "zh-Hant": "六漫畫是中文漫畫網站，收錄中國都市異能與玄幻網路連載，也收錄日本異世界漫畫的中文譯本。",
-        "en": "Liumanhua is a Chinese-language comics site with Chinese fantasy and urban supernatural serials and translated Japanese isekai manga.",
-        "ja": "六漫畫は中国語の漫画サイトで、中国の都市異能ものや玄幻のウェブ連載、日本の異世界漫画の中国語訳を収録する。",
-        "ko": "육만화(六漫畫)는 중국의 도시 초능력물과 현환 연재작, 일본 이세계 만화의 중국어 번역본을 수록하는 만화 사이트다."
+        "zh-Hans": "都市异能和玄幻长篇占了不少篇幅，日式异世界冒险也有中文译本。连载逐话更新，已下架的作品可能还看得到书名，正文已经撤下。书目整体标为成人向。",
+        "zh-Hant": "想追都市異能或玄幻長篇，可以接著讀逐話更新的華語漫畫，也有日系異世界作品的中文譯本。已下架的作品可能仍顯示書名，正文無法閱讀。書目整體標為成人向。",
+        "en": "Urban supernatural stories and long-running Chinese fantasy share the catalogue with Japanese isekai manga in Chinese translation. Serials update chapter by chapter. A title can remain listed after its pages have been taken down. The catalogue is marked adult.",
+        "ja": "都市異能ものや玄幻の長編中国漫画に加え、日本の異世界漫画も中国語訳で読める。連載は話ごとに更新。配信終了後も作品名だけ残る場合がある。書目全体は成人向け扱い。",
+        "ko": "도시 초능력물과 중국 현환 장편이 꾸준히 이어지고, 일본 이세계 만화의 중국어 번역본도 만날 수 있다. 내려간 작품은 제목이 남아 있어도 본문을 읽을 수 없다. 전체 목록은 성인용으로 표시된다."
       }
     }
   }

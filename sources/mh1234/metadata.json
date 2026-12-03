@@ -42,32 +42,32 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "漫画一二三四是中文漫画网站，收录中国长篇漫画及韩国条漫、欧美漫画译本，另设同人漫画专区。",
-        "zh-Hant": "漫畫一二三四是中文漫畫網站，收錄中國長篇漫畫及韓國條漫、歐美漫畫譯本，另設同人漫畫專區。",
-        "en": "Manhua 1234 is a Chinese-language comics site listing long-running Chinese comics and translations of Korean webtoons and Western comics. It has a separate section for fan comics.",
-        "ja": "漫画一二三四は、中国の長編漫画と韓国のウェブトゥーン・欧米の漫画の中国語訳を掲載するサイト。同人漫画の専用部門も設けている。",
-        "ko": "만화1234는 중국 장편 만화와 한국 웹툰, 서구 만화의 중국어 번역본을 수록하는 사이트로, 팬 만화 전용 코너도 운영한다."
+        "zh-Hans": "国产长篇里有热血冒险和恋爱日常，日漫、韩国条漫和欧美漫画也有中文译本。想换个口味，还能翻到四格和同人短篇。",
+        "zh-Hant": "國產長篇有熱血冒險和戀愛日常，日漫、韓國條漫與歐美漫畫也有中文譯本。想換個口味，還能翻到四格和同人短篇。",
+        "en": "Long-running Chinese comics cover action, adventure, and everyday romance. Japanese manga, Korean webtoons, and Western comics appear in Chinese translation, with four-panel strips and fan comics in the mix.",
+        "ja": "熱血冒険や恋愛日常ものの中国長編に、日本漫画、韓国ウェブトゥーン、欧米コミックの中国語訳も並ぶ。四コマや同人短編も読める。",
+        "ko": "중국 장편 만화에는 열혈 모험과 일상 로맨스가 있다. 일본 만화, 한국 웹툰, 서구권 만화의 중국어 번역본과 함께 네 컷 만화나 팬 만화도 읽을 수 있다."
       }
     }
   },
-  "version": "0.1.19",
+  "version": "0.1.20",
   "localizedDescriptions": {
-    "zh-Hans": "漫画一二三四是中文漫画网站，收录中国长篇漫画及韩国条漫、欧美漫画译本，另设同人漫画专区。",
-    "zh-Hant": "漫畫一二三四是中文漫畫網站，收錄中國長篇漫畫及韓國條漫、歐美漫畫譯本，另設同人漫畫專區。",
-    "en": "Manhua 1234 is a Chinese-language comics site listing long-running Chinese comics and translations of Korean webtoons and Western comics. It has a separate section for fan comics.",
-    "ja": "漫画一二三四は、中国の長編漫画と韓国のウェブトゥーン・欧米の漫画の中国語訳を掲載するサイト。同人漫画の専用部門も設けている。",
-    "ko": "만화1234는 중국 장편 만화와 한국 웹툰, 서구 만화의 중국어 번역본을 수록하는 사이트로, 팬 만화 전용 코너도 운영한다."
+    "zh-Hans": "国产长篇里有热血冒险和恋爱日常，日漫、韩国条漫和欧美漫画也有中文译本。想换个口味，还能翻到四格和同人短篇。",
+    "zh-Hant": "國產長篇有熱血冒險和戀愛日常，日漫、韓國條漫與歐美漫畫也有中文譯本。想換個口味，還能翻到四格和同人短篇。",
+    "en": "Long-running Chinese comics cover action, adventure, and everyday romance. Japanese manga, Korean webtoons, and Western comics appear in Chinese translation, with four-panel strips and fan comics in the mix.",
+    "ja": "熱血冒険や恋愛日常ものの中国長編に、日本漫画、韓国ウェブトゥーン、欧米コミックの中国語訳も並ぶ。四コマや同人短編も読める。",
+    "ko": "중국 장편 만화에는 열혈 모험과 일상 로맨스가 있다. 일본 만화, 한국 웹툰, 서구권 만화의 중국어 번역본과 함께 네 컷 만화나 팬 만화도 읽을 수 있다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hant",
     "texts": {
       "description": {
-        "zh-Hans": "漫画一二三四是中文漫画网站，收录中国长篇漫画及韩国条漫、欧美漫画译本，另设同人漫画专区。",
-        "zh-Hant": "漫畫一二三四是中文漫畫網站，收錄中國長篇漫畫及韓國條漫、歐美漫畫譯本，另設同人漫畫專區。",
-        "en": "Manhua 1234 is a Chinese-language comics site listing long-running Chinese comics and translations of Korean webtoons and Western comics. It has a separate section for fan comics.",
-        "ja": "漫画一二三四は、中国の長編漫画と韓国のウェブトゥーン・欧米の漫画の中国語訳を掲載するサイト。同人漫画の専用部門も設けている。",
-        "ko": "만화1234는 중국 장편 만화와 한국 웹툰, 서구 만화의 중국어 번역본을 수록하는 사이트로, 팬 만화 전용 코너도 운영한다."
+        "zh-Hans": "国产长篇里有热血冒险和恋爱日常，日漫、韩国条漫和欧美漫画也有中文译本。想换个口味，还能翻到四格和同人短篇。",
+        "zh-Hant": "國產長篇有熱血冒險和戀愛日常，日漫、韓國條漫與歐美漫畫也有中文譯本。想換個口味，還能翻到四格和同人短篇。",
+        "en": "Long-running Chinese comics cover action, adventure, and everyday romance. Japanese manga, Korean webtoons, and Western comics appear in Chinese translation, with four-panel strips and fan comics in the mix.",
+        "ja": "熱血冒険や恋愛日常ものの中国長編に、日本漫画、韓国ウェブトゥーン、欧米コミックの中国語訳も並ぶ。四コマや同人短編も読める。",
+        "ko": "중국 장편 만화에는 열혈 모험과 일상 로맨스가 있다. 일본 만화, 한국 웹툰, 서구권 만화의 중국어 번역본과 함께 네 컷 만화나 팬 만화도 읽을 수 있다."
       }
     }
   }

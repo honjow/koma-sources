@@ -21,33 +21,33 @@
     "defaultLocale": "zh-Hans",
     "messages": {
       "source.description": {
-        "zh-Hans": "泰拉记事社是鹰角网络旗下中文漫画平台，刊载《明日方舟》世界观衍生的官方连载与短篇漫画。",
-        "zh-Hant": "泰拉記事社是鷹角網路旗下中文漫畫平台，刊載《明日方舟》世界觀衍生的官方連載與短篇漫畫。",
-        "en": "Terra Historicus is Hypergryph’s Chinese-language comics platform for official serials and short comics set in the Arknights universe.",
-        "ja": "「泰拉記事社」はHypergryphの中国語漫画プラットフォームで、『アークナイツ』の世界を舞台とした公式連載や短編漫画を掲載する。",
-        "ko": "테라 히스토리쿠스는 하이퍼그리프의 중국어 만화 플랫폼으로, 《명일방주》 세계관을 바탕으로 한 공식 연재작과 단편을 싣는다."
+        "zh-Hans": "鹰角网络的官方衍生漫画，既有《明日方舟》里莱茵生命的长篇和罗德岛干员的日常短篇，也有《明日方舟：终末地》的塔卫二故事。",
+        "zh-Hant": "鷹角網路的官方衍生漫畫，既有《明日方舟》裡萊茵生命的長篇和羅德島幹員的日常短篇，也有《明日方舟：終末地》的塔衛二故事。",
+        "en": "Hypergryph’s official tie-in comics range from the Rhine Lab saga and short stories about everyday life on Rhodes Island in Arknights to tales set on Talos-II in Arknights: Endfield.",
+        "ja": "Hypergryphの公式スピンオフ漫画。『アークナイツ』のライン生命を描く長編やロドスのオペレーターたちの日常短編に加え、『アークナイツ：エンドフィールド』のタロⅡを舞台にした物語も読める。",
+        "ko": "하이퍼그리프의 공식 외전 만화. 《명일방주》의 라인 랩 장편과 로도스 아일랜드 오퍼레이터들의 일상 단편은 물론, 《명일방주: 엔드필드》의 탈로스 II를 무대로 한 이야기도 담았다."
       }
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "泰拉记事社是鹰角网络旗下中文漫画平台，刊载《明日方舟》世界观衍生的官方连载与短篇漫画。",
-    "zh-Hant": "泰拉記事社是鷹角網路旗下中文漫畫平台，刊載《明日方舟》世界觀衍生的官方連載與短篇漫畫。",
-    "en": "Terra Historicus is Hypergryph’s Chinese-language comics platform for official serials and short comics set in the Arknights universe.",
-    "ja": "「泰拉記事社」はHypergryphの中国語漫画プラットフォームで、『アークナイツ』の世界を舞台とした公式連載や短編漫画を掲載する。",
-    "ko": "테라 히스토리쿠스는 하이퍼그리프의 중국어 만화 플랫폼으로, 《명일방주》 세계관을 바탕으로 한 공식 연재작과 단편을 싣는다."
+    "zh-Hans": "鹰角网络的官方衍生漫画，既有《明日方舟》里莱茵生命的长篇和罗德岛干员的日常短篇，也有《明日方舟：终末地》的塔卫二故事。",
+    "zh-Hant": "鷹角網路的官方衍生漫畫，既有《明日方舟》裡萊茵生命的長篇和羅德島幹員的日常短篇，也有《明日方舟：終末地》的塔衛二故事。",
+    "en": "Hypergryph’s official tie-in comics range from the Rhine Lab saga and short stories about everyday life on Rhodes Island in Arknights to tales set on Talos-II in Arknights: Endfield.",
+    "ja": "Hypergryphの公式スピンオフ漫画。『アークナイツ』のライン生命を描く長編やロドスのオペレーターたちの日常短編に加え、『アークナイツ：エンドフィールド』のタロⅡを舞台にした物語も読める。",
+    "ko": "하이퍼그리프의 공식 외전 만화. 《명일방주》의 라인 랩 장편과 로도스 아일랜드 오퍼레이터들의 일상 단편은 물론, 《명일방주: 엔드필드》의 탈로스 II를 무대로 한 이야기도 담았다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hans",
     "texts": {
       "description": {
-        "zh-Hans": "泰拉记事社是鹰角网络旗下中文漫画平台，刊载《明日方舟》世界观衍生的官方连载与短篇漫画。",
-        "zh-Hant": "泰拉記事社是鷹角網路旗下中文漫畫平台，刊載《明日方舟》世界觀衍生的官方連載與短篇漫畫。",
-        "en": "Terra Historicus is Hypergryph’s Chinese-language comics platform for official serials and short comics set in the Arknights universe.",
-        "ja": "「泰拉記事社」はHypergryphの中国語漫画プラットフォームで、『アークナイツ』の世界を舞台とした公式連載や短編漫画を掲載する。",
-        "ko": "테라 히스토리쿠스는 하이퍼그리프의 중국어 만화 플랫폼으로, 《명일방주》 세계관을 바탕으로 한 공식 연재작과 단편을 싣는다."
+        "zh-Hans": "鹰角网络的官方衍生漫画，既有《明日方舟》里莱茵生命的长篇和罗德岛干员的日常短篇，也有《明日方舟：终末地》的塔卫二故事。",
+        "zh-Hant": "鷹角網路的官方衍生漫畫，既有《明日方舟》裡萊茵生命的長篇和羅德島幹員的日常短篇，也有《明日方舟：終末地》的塔衛二故事。",
+        "en": "Hypergryph’s official tie-in comics range from the Rhine Lab saga and short stories about everyday life on Rhodes Island in Arknights to tales set on Talos-II in Arknights: Endfield.",
+        "ja": "Hypergryphの公式スピンオフ漫画。『アークナイツ』のライン生命を描く長編やロドスのオペレーターたちの日常短編に加え、『アークナイツ：エンドフィールド』のタロⅡを舞台にした物語も読める。",
+        "ko": "하이퍼그리프의 공식 외전 만화. 《명일방주》의 라인 랩 장편과 로도스 아일랜드 오퍼레이터들의 일상 단편은 물론, 《명일방주: 엔드필드》의 탈로스 II를 무대로 한 이야기도 담았다."
       }
     }
   },
-  "version": "0.1.13"
+  "version": "0.1.14"
 }

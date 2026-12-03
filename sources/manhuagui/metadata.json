@@ -61,33 +61,33 @@
     "defaultLocale": "zh-Hans",
     "messages": {
       "source.description": {
-        "zh-Hans": "漫画柜是中文漫画网站，收录中国原创漫画及日本、韩国和欧美漫画的中文译本，涵盖连载与完结作品。",
-        "zh-Hant": "漫畫櫃是中文漫畫網站，收錄中國原創漫畫及日本、韓國和歐美漫畫的中文譯本，涵蓋連載與完結作品。",
-        "en": "Manhuagui catalogs ongoing and completed series, including original Chinese comics and Chinese translations of Japanese, Korean, European and American comics.",
-        "ja": "漫画櫃は、中国のオリジナル漫画と、日本・韓国・欧米の漫画の中国語訳を掲載するサイト。連載中の作品と完結作を収録する。",
-        "ko": "만화구이는 중국 창작 만화와 일본, 한국, 유럽, 미국 만화의 중국어 번역본을 수록하며, 연재작과 완결작을 함께 다룬다."
+        "zh-Hans": "从早年的国产连载到近年的日韩漫画都有，也收录欧美漫画的中文译本。",
+        "zh-Hant": "從早期的中國原創連載到近年的日韓漫畫都有，也收錄歐美漫畫的中文譯本。",
+        "en": "Older Chinese originals sit alongside newer Japanese and Korean series, with Western comics in Chinese translation also in the mix.",
+        "ja": "昔の中国オリジナル連載から近年の日本・韓国漫画まで幅広く、欧米コミックの中国語訳もそろう。",
+        "ko": "오래된 중국 창작 연재작부터 최근 일본·한국 만화까지 볼 수 있으며, 서구 만화의 중국어 번역본도 있다."
       }
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "漫画柜是中文漫画网站，收录中国原创漫画及日本、韩国和欧美漫画的中文译本，涵盖连载与完结作品。",
-    "zh-Hant": "漫畫櫃是中文漫畫網站，收錄中國原創漫畫及日本、韓國和歐美漫畫的中文譯本，涵蓋連載與完結作品。",
-    "en": "Manhuagui catalogs ongoing and completed series, including original Chinese comics and Chinese translations of Japanese, Korean, European and American comics.",
-    "ja": "漫画櫃は、中国のオリジナル漫画と、日本・韓国・欧米の漫画の中国語訳を掲載するサイト。連載中の作品と完結作を収録する。",
-    "ko": "만화구이는 중국 창작 만화와 일본, 한국, 유럽, 미국 만화의 중국어 번역본을 수록하며, 연재작과 완결작을 함께 다룬다."
+    "zh-Hans": "从早年的国产连载到近年的日韩漫画都有，也收录欧美漫画的中文译本。",
+    "zh-Hant": "從早期的中國原創連載到近年的日韓漫畫都有，也收錄歐美漫畫的中文譯本。",
+    "en": "Older Chinese originals sit alongside newer Japanese and Korean series, with Western comics in Chinese translation also in the mix.",
+    "ja": "昔の中国オリジナル連載から近年の日本・韓国漫画まで幅広く、欧米コミックの中国語訳もそろう。",
+    "ko": "오래된 중국 창작 연재작부터 최근 일본·한국 만화까지 볼 수 있으며, 서구 만화의 중국어 번역본도 있다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hans",
     "texts": {
       "description": {
-        "zh-Hans": "漫画柜是中文漫画网站，收录中国原创漫画及日本、韩国和欧美漫画的中文译本，涵盖连载与完结作品。",
-        "zh-Hant": "漫畫櫃是中文漫畫網站，收錄中國原創漫畫及日本、韓國和歐美漫畫的中文譯本，涵蓋連載與完結作品。",
-        "en": "Manhuagui catalogs ongoing and completed series, including original Chinese comics and Chinese translations of Japanese, Korean, European and American comics.",
-        "ja": "漫画櫃は、中国のオリジナル漫画と、日本・韓国・欧米の漫画の中国語訳を掲載するサイト。連載中の作品と完結作を収録する。",
-        "ko": "만화구이는 중국 창작 만화와 일본, 한국, 유럽, 미국 만화의 중국어 번역본을 수록하며, 연재작과 완결작을 함께 다룬다."
+        "zh-Hans": "从早年的国产连载到近年的日韩漫画都有，也收录欧美漫画的中文译本。",
+        "zh-Hant": "從早期的中國原創連載到近年的日韓漫畫都有，也收錄歐美漫畫的中文譯本。",
+        "en": "Older Chinese originals sit alongside newer Japanese and Korean series, with Western comics in Chinese translation also in the mix.",
+        "ja": "昔の中国オリジナル連載から近年の日本・韓国漫画まで幅広く、欧米コミックの中国語訳もそろう。",
+        "ko": "오래된 중국 창작 연재작부터 최근 일본·한국 만화까지 볼 수 있으며, 서구 만화의 중국어 번역본도 있다."
       }
     }
   },
-  "version": "0.1.19"
+  "version": "0.1.20"
 }

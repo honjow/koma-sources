@@ -38,7 +38,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "以中文長篇網路漫畫為主的漫畫網站，收錄網路小說改編作品，題材包括民俗奇幻與古裝探案。",
+    description: "民俗傳說裡的異事、古裝探案和網路小說改編的成長故事，多以中文長篇呈現。既有還在更新的連載，也有能從頭讀到完結的系列。搜尋時偶爾會遇到原站驗證碼。",
     content_rating: "unknown",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

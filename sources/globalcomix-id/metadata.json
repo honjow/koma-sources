@@ -18,11 +18,11 @@
     "defaultLocale": "en",
     "messages": {
       "source.description": {
-        "zh-Hans": "数字漫画发行平台 GlobalComix 的印度尼西亚语目录，收录独立创作者以该语言发表的作品。",
-        "zh-Hant": "數位漫畫發行平台 GlobalComix 的印尼語目錄，收錄獨立創作者以該語言發表的作品。",
-        "en": "The Indonesian-language catalogue of the digital comics platform GlobalComix includes works published by independent creators.",
-        "ja": "デジタル漫画配信プラットフォーム GlobalComix のインドネシア語カタログ。独立系の作家が発表した漫画を収録する。",
-        "ko": "디지털 만화 출판 플랫폼 글로벌코믹스의 인도네시아어 카탈로그로, 독립 창작자가 발표한 만화를 수록한다."
+        "zh-Hans": "印尼本地作者的原创漫画与海外作品的印尼语版一同收录。出版社与独立作者在 GlobalComix 发行数字漫画，既有分页也有竖向条漫。能读到原站公开的章节与试读，付费部分依原站规则。",
+        "zh-Hant": "印尼在地作者的原創漫畫與海外作品的印尼語版一併收錄。GlobalComix 匯集出版社和獨立作者發行的數位漫畫，既有分頁也有直式條漫。可讀原站公開的章節與試閱，付費部分依原站規則。",
+        "en": "Original comics by Indonesian creators appear alongside Indonesian editions of work from abroad. Publishers and indie creators release digital comics on GlobalComix in both page and vertical formats. Reading here covers public chapters and previews. The platform sets access to paid releases.",
+        "ja": "インドネシアの作家によるオリジナルと、海外漫画のインドネシア語版が並ぶ。GlobalComixでは出版社とインディー作家がページ形式や縦読み形式で漫画を配信する。読めるのは公開話と試し読みで、有料分は配信元の条件に従う。",
+        "ko": "인도네시아 작가가 그린 창작 만화와 해외 작품의 인도네시아어판을 함께 실었다. GlobalComix에서는 출판사와 독립 작가가 페이지형과 세로 스크롤형으로 디지털 만화를 발행한다. 공개 회차와 미리보기까지 읽을 수 있으며 유료분은 원 사이트의 조건을 따른다."
       },
       "listing.popular": {
         "zh-Hans": "热门漫画",
@@ -190,11 +190,11 @@
         "ko": "GlobalComix"
       },
       "description": {
-        "zh-Hans": "数字漫画发行平台 GlobalComix 的印度尼西亚语目录，收录独立创作者以该语言发表的作品。",
-        "zh-Hant": "數位漫畫發行平台 GlobalComix 的印尼語目錄，收錄獨立創作者以該語言發表的作品。",
-        "en": "The Indonesian-language catalogue of the digital comics platform GlobalComix includes works published by independent creators.",
-        "ja": "デジタル漫画配信プラットフォーム GlobalComix のインドネシア語カタログ。独立系の作家が発表した漫画を収録する。",
-        "ko": "디지털 만화 출판 플랫폼 글로벌코믹스의 인도네시아어 카탈로그로, 독립 창작자가 발표한 만화를 수록한다."
+        "zh-Hans": "印尼本地作者的原创漫画与海外作品的印尼语版一同收录。出版社与独立作者在 GlobalComix 发行数字漫画，既有分页也有竖向条漫。能读到原站公开的章节与试读，付费部分依原站规则。",
+        "zh-Hant": "印尼在地作者的原創漫畫與海外作品的印尼語版一併收錄。GlobalComix 匯集出版社和獨立作者發行的數位漫畫，既有分頁也有直式條漫。可讀原站公開的章節與試閱，付費部分依原站規則。",
+        "en": "Original comics by Indonesian creators appear alongside Indonesian editions of work from abroad. Publishers and indie creators release digital comics on GlobalComix in both page and vertical formats. Reading here covers public chapters and previews. The platform sets access to paid releases.",
+        "ja": "インドネシアの作家によるオリジナルと、海外漫画のインドネシア語版が並ぶ。GlobalComixでは出版社とインディー作家がページ形式や縦読み形式で漫画を配信する。読めるのは公開話と試し読みで、有料分は配信元の条件に従う。",
+        "ko": "인도네시아 작가가 그린 창작 만화와 해외 작품의 인도네시아어판을 함께 실었다. GlobalComix에서는 출판사와 독립 작가가 페이지형과 세로 스크롤형으로 디지털 만화를 발행한다. 공개 회차와 미리보기까지 읽을 수 있으며 유료분은 원 사이트의 조건을 따른다."
       },
       "author": {
         "zh-Hans": "Koma 书源贡献者",
@@ -208,12 +208,12 @@
   "id": "com.globalcomix.id.koma",
   "nsfw": true,
   "contentRating": "nsfw",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "localizedDescriptions": {
-    "zh-Hans": "数字漫画发行平台 GlobalComix 的印度尼西亚语目录，收录独立创作者以该语言发表的作品。",
-    "zh-Hant": "數位漫畫發行平台 GlobalComix 的印尼語目錄，收錄獨立創作者以該語言發表的作品。",
-    "en": "The Indonesian-language catalogue of the digital comics platform GlobalComix includes works published by independent creators.",
-    "ja": "デジタル漫画配信プラットフォーム GlobalComix のインドネシア語カタログ。独立系の作家が発表した漫画を収録する。",
-    "ko": "디지털 만화 출판 플랫폼 글로벌코믹스의 인도네시아어 카탈로그로, 독립 창작자가 발표한 만화를 수록한다."
+    "zh-Hans": "印尼本地作者的原创漫画与海外作品的印尼语版一同收录。出版社与独立作者在 GlobalComix 发行数字漫画，既有分页也有竖向条漫。能读到原站公开的章节与试读，付费部分依原站规则。",
+    "zh-Hant": "印尼在地作者的原創漫畫與海外作品的印尼語版一併收錄。GlobalComix 匯集出版社和獨立作者發行的數位漫畫，既有分頁也有直式條漫。可讀原站公開的章節與試閱，付費部分依原站規則。",
+    "en": "Original comics by Indonesian creators appear alongside Indonesian editions of work from abroad. Publishers and indie creators release digital comics on GlobalComix in both page and vertical formats. Reading here covers public chapters and previews. The platform sets access to paid releases.",
+    "ja": "インドネシアの作家によるオリジナルと、海外漫画のインドネシア語版が並ぶ。GlobalComixでは出版社とインディー作家がページ形式や縦読み形式で漫画を配信する。読めるのは公開話と試し読みで、有料分は配信元の条件に従う。",
+    "ko": "인도네시아 작가가 그린 창작 만화와 해외 작품의 인도네시아어판을 함께 실었다. GlobalComix에서는 출판사와 독립 작가가 페이지형과 세로 스크롤형으로 디지털 만화를 발행한다. 공개 회차와 미리보기까지 읽을 수 있으며 유료분은 원 사이트의 조건을 따른다."
   }
 }

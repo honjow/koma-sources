@@ -1,37 +1,42 @@
 {
-  "comments": {"version": 1, "scopes": ["manga"]},
+  "comments": {
+    "version": 1,
+    "scopes": [
+      "manga"
+    ]
+  },
   "homepage": "https://fjumonkey.pixnet.net/blog",
   "localization": {
     "version": 1,
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "台湾漫画作者辅大猴在个人博客发表的繁体中文四格漫画，题材取自日常生活与人际互动。",
-        "zh-Hant": "臺灣漫畫作者輔大猴在個人部落格發表的繁體中文四格漫畫，題材取自日常生活與人際互動。",
-        "en": "Taiwanese cartoonist FJU Monkey’s blog publishes four-panel comics in Traditional Chinese about everyday life and social interactions.",
-        "ja": "台湾の漫画家・輔大猴が個人ブログで発表する繁体字中国語の四コマ漫画。日常生活や人付き合いを題材とする。",
-        "ko": "대만 만화가 푸다허우가 개인 블로그에 발표한 번체 중국어 네 컷 만화로, 일상생활과 인간관계를 소재로 한다."
+        "zh-Hans": "日常小尴尬和朋友间临时冒出来的怪点子，到了台湾作者辅大猴笔下，四格就能抖出一个包袱。这些短篇原先发表在他的个人博客。",
+        "zh-Hant": "日常的小尷尬、朋友之間突然冒出的怪點子，到了台灣作者輔大猴筆下，四格就能抖出一個包袱。這些短篇原先發表在他的個人部落格。",
+        "en": "Awkward little moments and strange ideas among friends are enough for FJU Monkey to build a four-panel joke. The Taiwanese cartoonist first shared these strips on his personal blog.",
+        "ja": "日常のちょっと気まずい瞬間や、友達同士でふと出た変な思いつきが、台湾の漫画家・輔大猴の手にかかると4コマのオチになる。もとは本人のブログに掲載された短編。",
+        "ko": "일상에서 마주치는 작은 민망함과 친구 사이에서 튀어나온 엉뚱한 생각이 네 컷짜리 웃음이 된다. 대만 만화가 푸다허우가 개인 블로그에 발표한 단편을 모았다."
       }
     }
   },
-  "version": "0.1.8",
+  "version": "0.1.9",
   "localizedDescriptions": {
-    "zh-Hans": "台湾漫画作者辅大猴在个人博客发表的繁体中文四格漫画，题材取自日常生活与人际互动。",
-    "zh-Hant": "臺灣漫畫作者輔大猴在個人部落格發表的繁體中文四格漫畫，題材取自日常生活與人際互動。",
-    "en": "Taiwanese cartoonist FJU Monkey’s blog publishes four-panel comics in Traditional Chinese about everyday life and social interactions.",
-    "ja": "台湾の漫画家・輔大猴が個人ブログで発表する繁体字中国語の四コマ漫画。日常生活や人付き合いを題材とする。",
-    "ko": "대만 만화가 푸다허우가 개인 블로그에 발표한 번체 중국어 네 컷 만화로, 일상생활과 인간관계를 소재로 한다."
+    "zh-Hans": "日常小尴尬和朋友间临时冒出来的怪点子，到了台湾作者辅大猴笔下，四格就能抖出一个包袱。这些短篇原先发表在他的个人博客。",
+    "zh-Hant": "日常的小尷尬、朋友之間突然冒出的怪點子，到了台灣作者輔大猴筆下，四格就能抖出一個包袱。這些短篇原先發表在他的個人部落格。",
+    "en": "Awkward little moments and strange ideas among friends are enough for FJU Monkey to build a four-panel joke. The Taiwanese cartoonist first shared these strips on his personal blog.",
+    "ja": "日常のちょっと気まずい瞬間や、友達同士でふと出た変な思いつきが、台湾の漫画家・輔大猴の手にかかると4コマのオチになる。もとは本人のブログに掲載された短編。",
+    "ko": "일상에서 마주치는 작은 민망함과 친구 사이에서 튀어나온 엉뚱한 생각이 네 컷짜리 웃음이 된다. 대만 만화가 푸다허우가 개인 블로그에 발표한 단편을 모았다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hant",
     "texts": {
       "description": {
-        "zh-Hans": "台湾漫画作者辅大猴在个人博客发表的繁体中文四格漫画，题材取自日常生活与人际互动。",
-        "zh-Hant": "臺灣漫畫作者輔大猴在個人部落格發表的繁體中文四格漫畫，題材取自日常生活與人際互動。",
-        "en": "Taiwanese cartoonist FJU Monkey’s blog publishes four-panel comics in Traditional Chinese about everyday life and social interactions.",
-        "ja": "台湾の漫画家・輔大猴が個人ブログで発表する繁体字中国語の四コマ漫画。日常生活や人付き合いを題材とする。",
-        "ko": "대만 만화가 푸다허우가 개인 블로그에 발표한 번체 중국어 네 컷 만화로, 일상생활과 인간관계를 소재로 한다."
+        "zh-Hans": "日常小尴尬和朋友间临时冒出来的怪点子，到了台湾作者辅大猴笔下，四格就能抖出一个包袱。这些短篇原先发表在他的个人博客。",
+        "zh-Hant": "日常的小尷尬、朋友之間突然冒出的怪點子，到了台灣作者輔大猴筆下，四格就能抖出一個包袱。這些短篇原先發表在他的個人部落格。",
+        "en": "Awkward little moments and strange ideas among friends are enough for FJU Monkey to build a four-panel joke. The Taiwanese cartoonist first shared these strips on his personal blog.",
+        "ja": "日常のちょっと気まずい瞬間や、友達同士でふと出た変な思いつきが、台湾の漫画家・輔大猴の手にかかると4コマのオチになる。もとは本人のブログに掲載された短編。",
+        "ko": "일상에서 마주치는 작은 민망함과 친구 사이에서 튀어나온 엉뚱한 생각이 네 컷짜리 웃음이 된다. 대만 만화가 푸다허우가 개인 블로그에 발표한 단편을 모았다."
       }
     }
   }

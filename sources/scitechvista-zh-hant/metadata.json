@@ -1,22 +1,22 @@
 {
-  "version": "0.1.7",
+  "version": "0.1.8",
   "localizedDescriptions": {
-    "zh-Hans": "台湾国科会科技大观园的科普漫画栏目，收录繁体中文科普漫画竞赛作品，涵盖自然科学与应用科技。",
-    "zh-Hant": "臺灣國科會科技大觀園的科普漫畫專欄，收錄繁體中文科普漫畫競賽作品，涵蓋自然科學與應用科技。",
-    "en": "Taiwan’s National Science and Technology Council publishes Traditional Chinese science comics from its SciTechVista competition, covering natural and applied sciences.",
-    "ja": "台湾の国家科学及技術委員会による「科技大観園」の科学漫画コーナー。自然科学や応用技術を題材とした繁体字中国語のコンテスト作品を収録する。",
-    "ko": "대만 국가과학기술위원회가 운영하는 과학대관원의 과학 만화 코너로, 자연과학과 응용 기술을 다룬 번체 중국어 공모전 작품을 수록한다."
+    "zh-Hans": "蚊子叮过为什么又肿又痒？农业废料怎么变成燃料？台湾国科会「科技大观园」刊出的科普漫画大赛作品，用繁中对白和分镜把这些生活里的科学讲明白。",
+    "zh-Hant": "被蚊子叮過為什麼又腫又癢？農業廢料怎麼變成燃料？台灣國科會「科技大觀園」刊出的科普漫畫大賽作品，用繁中對白和分鏡說明生活裡的科學。",
+    "en": "Why do mosquito bites swell and itch? How can agricultural waste become fuel? The science comics competition published by Taiwan’s National Science and Technology Council tackles everyday questions like these in Traditional Chinese.",
+    "ja": "蚊に刺されるとなぜ腫れてかゆくなる？ 農業廃棄物はどうやって燃料になる？ 台湾の国家科学及技術委員会「科技大觀園」が公開した科学漫画コンテストの作品が、身近な疑問に繁体字中国語の漫画で答える。",
+    "ko": "모기에 물리면 왜 붓고 가려울까? 농업 부산물은 어떻게 연료가 될까? 대만 국가과학기술위원회가 운영하는 ‘科技大觀園’에 실린 과학 만화 공모작이 일상 속 과학을 번체 중국어 만화로 설명한다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hant",
     "texts": {
       "description": {
-        "zh-Hans": "台湾国科会科技大观园的科普漫画栏目，收录繁体中文科普漫画竞赛作品，涵盖自然科学与应用科技。",
-        "zh-Hant": "臺灣國科會科技大觀園的科普漫畫專欄，收錄繁體中文科普漫畫競賽作品，涵蓋自然科學與應用科技。",
-        "en": "Taiwan’s National Science and Technology Council publishes Traditional Chinese science comics from its SciTechVista competition, covering natural and applied sciences.",
-        "ja": "台湾の国家科学及技術委員会による「科技大観園」の科学漫画コーナー。自然科学や応用技術を題材とした繁体字中国語のコンテスト作品を収録する。",
-        "ko": "대만 국가과학기술위원회가 운영하는 과학대관원의 과학 만화 코너로, 자연과학과 응용 기술을 다룬 번체 중국어 공모전 작품을 수록한다."
+        "zh-Hans": "蚊子叮过为什么又肿又痒？农业废料怎么变成燃料？台湾国科会「科技大观园」刊出的科普漫画大赛作品，用繁中对白和分镜把这些生活里的科学讲明白。",
+        "zh-Hant": "被蚊子叮過為什麼又腫又癢？農業廢料怎麼變成燃料？台灣國科會「科技大觀園」刊出的科普漫畫大賽作品，用繁中對白和分鏡說明生活裡的科學。",
+        "en": "Why do mosquito bites swell and itch? How can agricultural waste become fuel? The science comics competition published by Taiwan’s National Science and Technology Council tackles everyday questions like these in Traditional Chinese.",
+        "ja": "蚊に刺されるとなぜ腫れてかゆくなる？ 農業廃棄物はどうやって燃料になる？ 台湾の国家科学及技術委員会「科技大觀園」が公開した科学漫画コンテストの作品が、身近な疑問に繁体字中国語の漫画で答える。",
+        "ko": "모기에 물리면 왜 붓고 가려울까? 농업 부산물은 어떻게 연료가 될까? 대만 국가과학기술위원회가 운영하는 ‘科技大觀園’에 실린 과학 만화 공모작이 일상 속 과학을 번체 중국어 만화로 설명한다."
       }
     }
   },
@@ -26,11 +26,11 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "台湾国科会科技大观园的科普漫画栏目，收录繁体中文科普漫画竞赛作品，涵盖自然科学与应用科技。",
-        "zh-Hant": "臺灣國科會科技大觀園的科普漫畫專欄，收錄繁體中文科普漫畫競賽作品，涵蓋自然科學與應用科技。",
-        "en": "Taiwan’s National Science and Technology Council publishes Traditional Chinese science comics from its SciTechVista competition, covering natural and applied sciences.",
-        "ja": "台湾の国家科学及技術委員会による「科技大観園」の科学漫画コーナー。自然科学や応用技術を題材とした繁体字中国語のコンテスト作品を収録する。",
-        "ko": "대만 국가과학기술위원회가 운영하는 과학대관원의 과학 만화 코너로, 자연과학과 응용 기술을 다룬 번체 중국어 공모전 작품을 수록한다."
+        "zh-Hans": "蚊子叮过为什么又肿又痒？农业废料怎么变成燃料？台湾国科会「科技大观园」刊出的科普漫画大赛作品，用繁中对白和分镜把这些生活里的科学讲明白。",
+        "zh-Hant": "被蚊子叮過為什麼又腫又癢？農業廢料怎麼變成燃料？台灣國科會「科技大觀園」刊出的科普漫畫大賽作品，用繁中對白和分鏡說明生活裡的科學。",
+        "en": "Why do mosquito bites swell and itch? How can agricultural waste become fuel? The science comics competition published by Taiwan’s National Science and Technology Council tackles everyday questions like these in Traditional Chinese.",
+        "ja": "蚊に刺されるとなぜ腫れてかゆくなる？ 農業廃棄物はどうやって燃料になる？ 台湾の国家科学及技術委員会「科技大觀園」が公開した科学漫画コンテストの作品が、身近な疑問に繁体字中国語の漫画で答える。",
+        "ko": "모기에 물리면 왜 붓고 가려울까? 농업 부산물은 어떻게 연료가 될까? 대만 국가과학기술위원회가 운영하는 ‘科技大觀園’에 실린 과학 만화 공모작이 일상 속 과학을 번체 중국어 만화로 설명한다."
       }
     }
   }

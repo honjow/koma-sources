@@ -9,7 +9,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh-Hant",
     author: "Koma",
-    description: "《雀魂》官网发布的中文四格漫画，描绘一姬、二阶堂等游戏角色在魂天神社与麻将牌桌内外的日常。",
+    description: "一姬、二阶堂美树和魂天神社的小动物，到了牌桌内外都有笑话。猫粮工作室的《雀魂》官方繁中四格，把麻将胜负和雀士们的日常画在一起。",
     content_rating: "unknown",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

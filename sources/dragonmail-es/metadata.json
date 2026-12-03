@@ -2,14 +2,14 @@
   "id": "org.fadri.dragonmail.es.koma",
   "sourceId": "org.fadri.dragonmail.es.koma",
   "name": "Dragon Mail",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "language": "es",
   "homepage": "https://fadri.org/dragonmail/",
   "nsfw": false,
   "contentRating": "safe",
   "minAppVersion": "1.5.5",
   "icon": "icon.png",
-  "description": "Dragon Mail is a Spanish-language fantasy webcomic that Fadri began in 2005. It combines adventure and comedy, and the author's archive divides the main story into seven numbered installments and two interludes.",
+  "description": "From El Gran Héroe to Ecos de Guerra, Fadri fills his fantasy adventure with fights and comic mishaps. The story began in 2005, and the original archive holds seven main chapters and two interludes.",
   "useSearchForFilters": false,
   "chapterOrder": "oldest_first",
   "assetProvenance": {
@@ -34,11 +34,11 @@
     "defaultLocale": "en",
     "messages": {
       "source.description": {
-        "zh-Hans": "《Dragon Mail》是 Fadri 于 2005 年开始创作的西班牙语奇幻网络漫画。故事结合冒险和幽默，作者官网将正篇分为七个编号篇章和两个幕间。",
-        "zh-Hant": "《Dragon Mail》是 Fadri 自 2005 年開始創作的西班牙語奇幻網路漫畫。故事結合冒險與幽默，作者官網將正篇分為七個編號篇章與兩個幕間。",
-        "en": "Dragon Mail is a Spanish-language fantasy webcomic that Fadri began in 2005. It combines adventure and comedy, and the author's archive divides the main story into seven numbered installments and two interludes.",
-        "ja": "『Dragon Mail』は、Fadriが2005年に描き始めたスペイン語のファンタジーウェブ漫画。冒険とユーモアを織り交ぜた作品で、作者のサイトでは本編が七つの番号付きの章と二つの幕間に分かれている。",
-        "ko": "《Dragon Mail》은 Fadri가 2005년에 창작을 시작한 스페인어 판타지 웹 만화다. 모험과 유머를 결합한 작품으로, 작가의 웹사이트는 본편을 번호가 붙은 일곱 편과 두 막간으로 나눈다."
+        "zh-Hans": "从《大英雄》到《战争回声》，Fadri 把奇幻冒险画得有打斗也有笑料。故事始于 2005 年，原站留下七个正篇篇章和两段幕间故事。",
+        "zh-Hant": "從《大英雄》到《戰爭回聲》，Fadri 把奇幻冒險畫得有打鬥也有笑料。故事始於 2005 年，原站留下七個正篇篇章和兩段幕間故事。",
+        "en": "From El Gran Héroe to Ecos de Guerra, Fadri fills his fantasy adventure with fights and comic mishaps. The story began in 2005, and the original archive holds seven main chapters and two interludes.",
+        "ja": "「El Gran Héroe」から「Ecos de Guerra」まで、ファドリが戦いと笑いを交えて描くファンタジー冒険譚。2005年に始まり、作者のアーカイブには本編7章と幕間2編が残る。",
+        "ko": "〈El Gran Héroe〉에서 〈Ecos de Guerra〉까지, 파드리는 싸움과 웃음을 섞어 판타지 모험을 그린다. 2005년에 시작한 이야기로, 작가의 아카이브에 본편 일곱 장과 막간 이야기 두 편이 남아 있다."
       }
     }
   }

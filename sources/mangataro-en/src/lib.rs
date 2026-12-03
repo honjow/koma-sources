@@ -28,7 +28,7 @@ use port_catalog::Labels;
 static ALLOCATOR: dlmalloc::GlobalDlmalloc = dlmalloc::GlobalDlmalloc;
 const SITE: &str = "https://mangataro.org/";
 const METADATA: &[u8] = include_bytes!("../metadata.json");
-const SOURCE_INFO:SourceInfo=SourceInfo{id:"com.mangataro.en.koma",name:"MangaTaro",language:"en",version:env!("CARGO_PKG_VERSION"),api_version:"0.2",description:"MangaTaro is a comics site that hosts English translations of Japanese manga, Korean martial arts webtoons and Chinese cultivation comics.",author:"Koma source contributors",content_rating:"mixed"};
+const SOURCE_INFO:SourceInfo=SourceInfo{id:"com.mangataro.en.koma",name:"MangaTaro",language:"en",version:env!("CARGO_PKG_VERSION"),api_version:"0.2",description:"English translations span long Japanese shōnen adventures, Korean martial-arts webtoons, and Chinese cultivation serials. You’ll find fresh chapters alongside stories with a finished run.",author:"Koma source contributors",content_rating:"mixed"};
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {
     search: true,
     manga_detail: true,

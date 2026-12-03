@@ -25,7 +25,7 @@ static ALLOCATOR: dlmalloc::GlobalDlmalloc = dlmalloc::GlobalDlmalloc;
 
 const SITE: &str = "https://sarahburrini.com/";
 const RATING: &str = "suggestive";
-const DESCRIPTION: &str = "This is the personal website of German cartoonist Sarah Burrini. It publishes the semi-autobiographical strip Das Leben ist kein Ponyhof and the superhero comic Die nebenberuflichen Abenteuer von Nerd Girl.";
+const DESCRIPTION: &str = "Sarah Burrini shares her semi-autobiographical strip Das Leben ist kein Ponyhof with an elephant, a mushroom, and a pony. In Nerd Girl, superhero work is a side gig. Read the public German-language episodes of both.";
 const SOURCE_INFO: SourceInfo = SourceInfo {
     id: "com.sarahburrini.de.koma",
     name: "Sarah Burrini",
@@ -137,7 +137,7 @@ const WORKS: &[Work] = &[
         title: "Das Leben ist kein Ponyhof",
         search_terms: "Life Ain’t No Pony Farm, semi-autobiografisch, Alltag",
         cover: "https://sarahburrini.com/wp-content/uploads/2021/06/ponyhof_4_burrini_2020-05-22_cover-1024x1038.png",
-        description: "Sarah Burrinis semiautobiografischer Webcomic verbindet Beobachtungen aus ihrem Alltag mit Geschichten über erfundene Mitbewohner.",
+        description: "Sarah Burrini shares her semi-autobiographical strip Das Leben ist kein Ponyhof with an elephant, a mushroom, and a pony. In Nerd Girl, superhero work is a side gig. Read the public German-language episodes of both.",
     },
     Work {
         key: "mini-ponyhof",

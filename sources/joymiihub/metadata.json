@@ -198,11 +198,11 @@
         "ko": "응답이 너무 커서 전체를 불러올 수 없습니다."
       },
       "source.description": {
-        "zh-Hans": "Joymii Hub 是欧洲成人摄影厂牌 Joymii 的作品图库，收录采用暖色布光、室内布景和分镜式构图的人像。",
-        "zh-Hant": "Joymii Hub 是歐洲成人攝影品牌 Joymii 的作品圖庫，收錄採用暖色布光、室內布景和分鏡式構圖的人像。",
-        "en": "Joymii Hub is a gallery of work by the European adult photography label Joymii. Its portrait series use warm lighting, staged interiors and sequential framing.",
-        "ja": "Joymii Hubは欧州の成人向け写真レーベルJoymiiの作品ギャラリーで、暖色の照明、室内セット、連続カットを用いたポートレートを掲載する。",
-        "ko": "Joymii Hub는 유럽의 성인 사진 브랜드 Joymii의 작품 갤러리로, 따뜻한 색조의 조명과 실내 세트, 연속 구도를 사용한 인물 사진 시리즈를 수록한다."
+        "zh-Hans": "暖色室内光、人物特写和连续镜头，让 Joymii 的成人写真像一组电影剧照。同一套图常从全景拍到细节。",
+        "zh-Hant": "暖色室內光、人物特寫和一連串鏡頭，讓 Joymii 的成人寫真像一組電影劇照，同一套圖常從全景拍到細節。",
+        "en": "Warm interiors, close-ups, and sequences of carefully framed shots give Joymii’s adult photo sets the feel of film stills. A single set often moves from wide shots to small details.",
+        "ja": "暖色の室内照明と人物のクローズアップが、映画のスチルのように連なるJoymiiの成人向け写真集。同じセットの中で、引きの画から細部へと視点が移っていく。",
+        "ko": "따뜻한 실내 조명과 인물 클로즈업이 영화 스틸처럼 이어지는 Joymii의 성인용 화보다. 한 세트 안에서 공간 전체를 담은 컷과 세부를 보여 주는 컷이 교차한다."
       },
       "source.name": {
         "zh-Hans": "Joymii Hub",
@@ -240,20 +240,20 @@
         "ko": "Joymii Hub"
       },
       "description": {
-        "zh-Hans": "Joymii Hub 是欧洲成人摄影厂牌 Joymii 的作品图库，收录采用暖色布光、室内布景和分镜式构图的人像。",
-        "zh-Hant": "Joymii Hub 是歐洲成人攝影品牌 Joymii 的作品圖庫，收錄採用暖色布光、室內布景和分鏡式構圖的人像。",
-        "en": "Joymii Hub is a gallery of work by the European adult photography label Joymii. Its portrait series use warm lighting, staged interiors and sequential framing.",
-        "ja": "Joymii Hubは欧州の成人向け写真レーベルJoymiiの作品ギャラリーで、暖色の照明、室内セット、連続カットを用いたポートレートを掲載する。",
-        "ko": "Joymii Hub는 유럽의 성인 사진 브랜드 Joymii의 작품 갤러리로, 따뜻한 색조의 조명과 실내 세트, 연속 구도를 사용한 인물 사진 시리즈를 수록한다."
+        "zh-Hans": "暖色室内光、人物特写和连续镜头，让 Joymii 的成人写真像一组电影剧照。同一套图常从全景拍到细节。",
+        "zh-Hant": "暖色室內光、人物特寫和一連串鏡頭，讓 Joymii 的成人寫真像一組電影劇照，同一套圖常從全景拍到細節。",
+        "en": "Warm interiors, close-ups, and sequences of carefully framed shots give Joymii’s adult photo sets the feel of film stills. A single set often moves from wide shots to small details.",
+        "ja": "暖色の室内照明と人物のクローズアップが、映画のスチルのように連なるJoymiiの成人向け写真集。同じセットの中で、引きの画から細部へと視点が移っていく。",
+        "ko": "따뜻한 실내 조명과 인물 클로즈업이 영화 스틸처럼 이어지는 Joymii의 성인용 화보다. 한 세트 안에서 공간 전체를 담은 컷과 세부를 보여 주는 컷이 교차한다."
       }
     }
   },
-  "version": "0.1.2",
+  "version": "0.1.3",
   "localizedDescriptions": {
-    "zh-Hans": "Joymii Hub 是欧洲成人摄影厂牌 Joymii 的作品图库，收录采用暖色布光、室内布景和分镜式构图的人像。",
-    "zh-Hant": "Joymii Hub 是歐洲成人攝影品牌 Joymii 的作品圖庫，收錄採用暖色布光、室內布景和分鏡式構圖的人像。",
-    "en": "Joymii Hub is a gallery of work by the European adult photography label Joymii. Its portrait series use warm lighting, staged interiors and sequential framing.",
-    "ja": "Joymii Hubは欧州の成人向け写真レーベルJoymiiの作品ギャラリーで、暖色の照明、室内セット、連続カットを用いたポートレートを掲載する。",
-    "ko": "Joymii Hub는 유럽의 성인 사진 브랜드 Joymii의 작품 갤러리로, 따뜻한 색조의 조명과 실내 세트, 연속 구도를 사용한 인물 사진 시리즈를 수록한다."
+    "zh-Hans": "暖色室内光、人物特写和连续镜头，让 Joymii 的成人写真像一组电影剧照。同一套图常从全景拍到细节。",
+    "zh-Hant": "暖色室內光、人物特寫和一連串鏡頭，讓 Joymii 的成人寫真像一組電影劇照，同一套圖常從全景拍到細節。",
+    "en": "Warm interiors, close-ups, and sequences of carefully framed shots give Joymii’s adult photo sets the feel of film stills. A single set often moves from wide shots to small details.",
+    "ja": "暖色の室内照明と人物のクローズアップが、映画のスチルのように連なるJoymiiの成人向け写真集。同じセットの中で、引きの画から細部へと視点が移っていく。",
+    "ko": "따뜻한 실내 조명과 인물 클로즈업이 영화 스틸처럼 이어지는 Joymii의 성인용 화보다. 한 세트 안에서 공간 전체를 담은 컷과 세부를 보여 주는 컷이 교차한다."
   }
 }

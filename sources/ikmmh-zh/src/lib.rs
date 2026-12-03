@@ -18,7 +18,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     language: "zh",
     author: "Koma",
     description:
-        "爱看漫是中文网络漫画网站，收录中国大陆的玄幻连载和韩国奇幻条漫译本，常见主角成长题材。",
+        "从修炼升级的国产玄幻长篇，到画成彩色条漫的韩国奇幻译作，常见的是弱小主角一路逆袭的故事。含成人向作品，部分地区可能无法阅读。",
     content_rating: "nsfw",
 };
 #[allow(dead_code)]

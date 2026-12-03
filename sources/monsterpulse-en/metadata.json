@@ -2,7 +2,7 @@
   "id": "com.monsterpulse.en.koma",
   "sourceId": "com.monsterpulse.en.koma",
   "name": "Monster Pulse",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "language": "en",
   "homepage": "https://www.monster-pulse.com/comic/archive",
   "author": "Koma source contributors",
@@ -39,11 +39,11 @@
         "ko": "Monster Pulse"
       },
       "description": {
-        "zh-Hans": "《Monster Pulse》是以青春期与友谊为主题的英文奇幻网络漫画，设定为人体器官可化为独立生物。",
-        "zh-Hant": "《Monster Pulse》是以青春期與友誼為主題的英文奇幻網路漫畫，設定為人體器官可化為獨立生物。",
-        "en": "Monster Pulse is an English-language fantasy webcomic about adolescence and friendship in a world where human organs can become independent creatures.",
-        "ja": "『Monster Pulse』は、人体の器官が独立した生き物になる世界を舞台に、思春期と友情を描く英語のファンタジーウェブ漫画である。",
-        "ko": "《Monster Pulse》는 신체 기관이 독립된 생명체가 되는 세계를 배경으로 사춘기와 우정을 다룬 영어 판타지 웹만화다."
+        "zh-Hans": "比娜的心脏变成了叫阿约的小怪物，她也遇见了几个身体发生类似变化的孩子。玛格诺莉娅·波特·西德尔让他们在躲避追捕的路上慢慢成为朋友。英文正篇已完结。",
+        "zh-Hant": "比娜的心臟變成名叫阿約的小怪物，她也遇見幾個身體發生類似變化的孩子。瑪格諾莉亞・波特・西德爾筆下的他們一邊躲避追捕，一邊慢慢成為朋友。英文正篇已完結。",
+        "en": "Bina’s heart turns into a little monster she calls Ayo. Other kids have gone through the same thing, and they learn to stick together as people come looking for them. Magnolia Porter Siddell’s complete main story is in English.",
+        "ja": "ビナの心臓が、アヨと名づけた小さな怪物になった。同じような変化を経験した子どもたちと出会い、追っ手をかわすうちに友情が芽生えていく。マグノリア・ポーター・シデルによる英語の本編は完結済み。",
+        "ko": "비나의 심장이 아요라는 작은 괴물이 된다. 비나는 비슷한 일을 겪은 아이들을 만나고, 추적을 피해 다니며 조금씩 친구가 된다. 매그놀리아 포터 시델이 그린 영어 본편은 완결됐다."
       }
     }
   },
@@ -241,11 +241,11 @@
         "ko": "최신순"
       },
       "source.description": {
-        "zh-Hans": "《Monster Pulse》是以青春期与友谊为主题的英文奇幻网络漫画，设定为人体器官可化为独立生物。",
-        "zh-Hant": "《Monster Pulse》是以青春期與友誼為主題的英文奇幻網路漫畫，設定為人體器官可化為獨立生物。",
-        "en": "Monster Pulse is an English-language fantasy webcomic about adolescence and friendship in a world where human organs can become independent creatures.",
-        "ja": "『Monster Pulse』は、人体の器官が独立した生き物になる世界を舞台に、思春期と友情を描く英語のファンタジーウェブ漫画である。",
-        "ko": "《Monster Pulse》는 신체 기관이 독립된 생명체가 되는 세계를 배경으로 사춘기와 우정을 다룬 영어 판타지 웹만화다."
+        "zh-Hans": "比娜的心脏变成了叫阿约的小怪物，她也遇见了几个身体发生类似变化的孩子。玛格诺莉娅·波特·西德尔让他们在躲避追捕的路上慢慢成为朋友。英文正篇已完结。",
+        "zh-Hant": "比娜的心臟變成名叫阿約的小怪物，她也遇見幾個身體發生類似變化的孩子。瑪格諾莉亞・波特・西德爾筆下的他們一邊躲避追捕，一邊慢慢成為朋友。英文正篇已完結。",
+        "en": "Bina’s heart turns into a little monster she calls Ayo. Other kids have gone through the same thing, and they learn to stick together as people come looking for them. Magnolia Porter Siddell’s complete main story is in English.",
+        "ja": "ビナの心臓が、アヨと名づけた小さな怪物になった。同じような変化を経験した子どもたちと出会い、追っ手をかわすうちに友情が芽生えていく。マグノリア・ポーター・シデルによる英語の本編は完結済み。",
+        "ko": "비나의 심장이 아요라는 작은 괴물이 된다. 비나는 비슷한 일을 겪은 아이들을 만나고, 추적을 피해 다니며 조금씩 친구가 된다. 매그놀리아 포터 시델이 그린 영어 본편은 완결됐다."
       },
       "status.unknown": {
         "zh-Hans": "未标明",
@@ -273,10 +273,10 @@
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "《Monster Pulse》是以青春期与友谊为主题的英文奇幻网络漫画，设定为人体器官可化为独立生物。",
-    "zh-Hant": "《Monster Pulse》是以青春期與友誼為主題的英文奇幻網路漫畫，設定為人體器官可化為獨立生物。",
-    "en": "Monster Pulse is an English-language fantasy webcomic about adolescence and friendship in a world where human organs can become independent creatures.",
-    "ja": "『Monster Pulse』は、人体の器官が独立した生き物になる世界を舞台に、思春期と友情を描く英語のファンタジーウェブ漫画である。",
-    "ko": "《Monster Pulse》는 신체 기관이 독립된 생명체가 되는 세계를 배경으로 사춘기와 우정을 다룬 영어 판타지 웹만화다."
+    "zh-Hans": "比娜的心脏变成了叫阿约的小怪物，她也遇见了几个身体发生类似变化的孩子。玛格诺莉娅·波特·西德尔让他们在躲避追捕的路上慢慢成为朋友。英文正篇已完结。",
+    "zh-Hant": "比娜的心臟變成名叫阿約的小怪物，她也遇見幾個身體發生類似變化的孩子。瑪格諾莉亞・波特・西德爾筆下的他們一邊躲避追捕，一邊慢慢成為朋友。英文正篇已完結。",
+    "en": "Bina’s heart turns into a little monster she calls Ayo. Other kids have gone through the same thing, and they learn to stick together as people come looking for them. Magnolia Porter Siddell’s complete main story is in English.",
+    "ja": "ビナの心臓が、アヨと名づけた小さな怪物になった。同じような変化を経験した子どもたちと出会い、追っ手をかわすうちに友情が芽生えていく。マグノリア・ポーター・シデルによる英語の本編は完結済み。",
+    "ko": "비나의 심장이 아요라는 작은 괴물이 된다. 비나는 비슷한 일을 겪은 아이들을 만나고, 추적을 피해 다니며 조금씩 친구가 된다. 매그놀리아 포터 시델이 그린 영어 본편은 완결됐다."
   }
 }

@@ -782,7 +782,7 @@ fn run_get_settings(_: &[u8]) -> u32 {
     write_success_payload("get_settings", schema.len())
 }
 
-const INFO_JSON: &str = r#"{"sourceInfo":{"id":"com.simplyhentai.zh.koma","name":"Simply Hentai","version":"0.1.14","apiVersion":"0.2","language":"zh","author":"Koma","contentRating":"nsfw","description":"Simply Hentai 是成人漫画与插画图库，收录成人向同人志、漫画及角色题材插画图集。","localizedNames":{"zh-Hans":"Simply Hentai","zh-Hant":"Simply Hentai","en":"Simply Hentai"}},"capabilities":{"search":true,"mangaDetail":true,"chapters":true,"pages":true,"listings":true,"mangaList":true,"imageRequest":true,"home":false,"filters":true,"settings":true,"future":{"login":false,"auth":false,"process_page_image":false,"page_description":false,"base_url":false,"deeplink":false,"migration":false}}}"#;
+const INFO_JSON: &str = r#"{"sourceInfo":{"id":"com.simplyhentai.zh.koma","name":"Simply Hentai","version":"0.1.15","apiVersion":"0.2","language":"zh","author":"Koma","contentRating":"nsfw","description":"能读到中文成人漫画、同人志和以角色为主题的插画集。每次发布是一册图集，画页成组收在一起。内容仅供成年人。","localizedNames":{"zh-Hans":"Simply Hentai","zh-Hant":"Simply Hentai","en":"Simply Hentai"}},"capabilities":{"search":true,"mangaDetail":true,"chapters":true,"pages":true,"listings":true,"mangaList":true,"imageRequest":true,"home":false,"filters":true,"settings":true,"future":{"login":false,"auth":false,"process_page_image":false,"page_description":false,"base_url":false,"deeplink":false,"migration":false}}}"#;
 // Source-local ABI gate; SDK remains byte-identical. Check before helper forms a slice.
 fn checked_request(ptr: u32, len: u32) -> Option<&'static [u8]> {
     let cap = core::arch::wasm32::memory_size::<0>().checked_mul(65536)?;

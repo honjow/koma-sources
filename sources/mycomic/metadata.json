@@ -14,38 +14,56 @@
       }
     }
   },
-"localizedNames":{"zh-Hans":"MYCOMIC","zh-Hant":"MYCOMIC","en":"MYCOMIC"},"homepage":"https://mycomic.com","websitePolicy":{"renderedDocumentFallback":{"readySelector":"div.grid > div.group, div[data-flux-card]"},"httpProfiles":[{"origin":"https://mycomic.com","profile":"chrome145"}],"webSessionAndroidAgent":true,"webFetchBridge":true},
+  "localizedNames": {
+    "zh-Hans": "MYCOMIC",
+    "zh-Hant": "MYCOMIC",
+    "en": "MYCOMIC"
+  },
+  "homepage": "https://mycomic.com",
+  "websitePolicy": {
+    "renderedDocumentFallback": {
+      "readySelector": "div.grid > div.group, div[data-flux-card]"
+    },
+    "httpProfiles": [
+      {
+        "origin": "https://mycomic.com",
+        "profile": "chrome145"
+      }
+    ],
+    "webSessionAndroidAgent": true,
+    "webFetchBridge": true
+  },
   "localization": {
     "version": 1,
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "MYCOMIC 是收录日本漫画与韩国条漫的中文漫画网站，书目包括简体及繁体中文译本。",
-        "zh-Hant": "MYCOMIC 是收錄日本漫畫與韓國條漫的中文漫畫網站，書目包括簡體及繁體中文譯本。",
-        "en": "MYCOMIC is a Chinese-language comics site that catalogs Japanese manga and Korean webtoons in Simplified and Traditional Chinese translations.",
-        "ja": "MYCOMICは、日本の漫画や韓国の縦読み漫画の簡体字・繁体字中国語訳を収録する漫画サイトである。",
-        "ko": "MYCOMIC은 일본 만화와 한국 웹툰의 간체 및 번체 중국어 번역본을 수록하는 만화 사이트다."
+        "zh-Hans": "从日本少年漫画的单行本到韩国条漫的长篇连载，MYCOMIC 的中文书目兼有简体与繁体译本。部分日漫还能接着读卷末附篇或独立番外。书目含成人向内容。",
+        "zh-Hant": "從日本少年漫畫的單行本到韓國條漫的長篇連載，MYCOMIC 的中文書目兼有簡體與繁體譯本。有些日漫還能接著讀卷末附篇或獨立番外。書目含成人向內容。",
+        "en": "MYCOMIC brings Japanese manga volumes and long-running Korean webtoons together in Simplified and Traditional Chinese. Some manga listings include volume extras or separate side stories. The catalogue includes adult content.",
+        "ja": "日本の少年漫画の単行本から韓国ウェブトゥーンの長編まで、MYCOMICには簡体字・繁体字中国語の訳が並ぶ。巻末のおまけや独立した番外編まで読める日本漫画もある。成人向けの作品も含む。",
+        "ko": "MYCOMIC에서는 일본 소년 만화 단행본부터 한국 장편 웹툰까지 간체·번체 중국어 번역본을 만날 수 있다. 일부 일본 만화에는 단행본 부록이나 별도의 외전도 실린다. 성인용 작품도 포함된다."
       }
     }
   },
-  "version": "0.1.38",
+  "version": "0.1.39",
   "localizedDescriptions": {
-    "zh-Hans": "MYCOMIC 是收录日本漫画与韩国条漫的中文漫画网站，书目包括简体及繁体中文译本。",
-    "zh-Hant": "MYCOMIC 是收錄日本漫畫與韓國條漫的中文漫畫網站，書目包括簡體及繁體中文譯本。",
-    "en": "MYCOMIC is a Chinese-language comics site that catalogs Japanese manga and Korean webtoons in Simplified and Traditional Chinese translations.",
-    "ja": "MYCOMICは、日本の漫画や韓国の縦読み漫画の簡体字・繁体字中国語訳を収録する漫画サイトである。",
-    "ko": "MYCOMIC은 일본 만화와 한국 웹툰의 간체 및 번체 중국어 번역본을 수록하는 만화 사이트다."
+    "zh-Hans": "从日本少年漫画的单行本到韩国条漫的长篇连载，MYCOMIC 的中文书目兼有简体与繁体译本。部分日漫还能接着读卷末附篇或独立番外。书目含成人向内容。",
+    "zh-Hant": "從日本少年漫畫的單行本到韓國條漫的長篇連載，MYCOMIC 的中文書目兼有簡體與繁體譯本。有些日漫還能接著讀卷末附篇或獨立番外。書目含成人向內容。",
+    "en": "MYCOMIC brings Japanese manga volumes and long-running Korean webtoons together in Simplified and Traditional Chinese. Some manga listings include volume extras or separate side stories. The catalogue includes adult content.",
+    "ja": "日本の少年漫画の単行本から韓国ウェブトゥーンの長編まで、MYCOMICには簡体字・繁体字中国語の訳が並ぶ。巻末のおまけや独立した番外編まで読める日本漫画もある。成人向けの作品も含む。",
+    "ko": "MYCOMIC에서는 일본 소년 만화 단행본부터 한국 장편 웹툰까지 간체·번체 중국어 번역본을 만날 수 있다. 일부 일본 만화에는 단행본 부록이나 별도의 외전도 실린다. 성인용 작품도 포함된다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hant",
     "texts": {
       "description": {
-        "zh-Hans": "MYCOMIC 是收录日本漫画与韩国条漫的中文漫画网站，书目包括简体及繁体中文译本。",
-        "zh-Hant": "MYCOMIC 是收錄日本漫畫與韓國條漫的中文漫畫網站，書目包括簡體及繁體中文譯本。",
-        "en": "MYCOMIC is a Chinese-language comics site that catalogs Japanese manga and Korean webtoons in Simplified and Traditional Chinese translations.",
-        "ja": "MYCOMICは、日本の漫画や韓国の縦読み漫画の簡体字・繁体字中国語訳を収録する漫画サイトである。",
-        "ko": "MYCOMIC은 일본 만화와 한국 웹툰의 간체 및 번체 중국어 번역본을 수록하는 만화 사이트다."
+        "zh-Hans": "从日本少年漫画的单行本到韩国条漫的长篇连载，MYCOMIC 的中文书目兼有简体与繁体译本。部分日漫还能接着读卷末附篇或独立番外。书目含成人向内容。",
+        "zh-Hant": "從日本少年漫畫的單行本到韓國條漫的長篇連載，MYCOMIC 的中文書目兼有簡體與繁體譯本。有些日漫還能接著讀卷末附篇或獨立番外。書目含成人向內容。",
+        "en": "MYCOMIC brings Japanese manga volumes and long-running Korean webtoons together in Simplified and Traditional Chinese. Some manga listings include volume extras or separate side stories. The catalogue includes adult content.",
+        "ja": "日本の少年漫画の単行本から韓国ウェブトゥーンの長編まで、MYCOMICには簡体字・繁体字中国語の訳が並ぶ。巻末のおまけや独立した番外編まで読める日本漫画もある。成人向けの作品も含む。",
+        "ko": "MYCOMIC에서는 일본 소년 만화 단행본부터 한국 장편 웹툰까지 간체·번체 중국어 번역본을 만날 수 있다. 일부 일본 만화에는 단행본 부록이나 별도의 외전도 실린다. 성인용 작품도 포함된다."
       }
     }
   }

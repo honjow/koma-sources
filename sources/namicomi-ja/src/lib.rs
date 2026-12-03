@@ -19,7 +19,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "ja",
     author: "Koma source contributors",
-    description: "The Japanese catalog of NamiComi, a platform for self-published comics. It lists works published by their creators, some of which also have editions in other languages.",
+    description: "Japanese originals include short ghost stories and independently published fantasy serials. Some comics from abroad are available in both Japanese and English. This selection covers public chapters in Japanese.",
     content_rating: "safe",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

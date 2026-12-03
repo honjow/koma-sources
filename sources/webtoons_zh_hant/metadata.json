@@ -4,26 +4,31 @@
     "zh-Hant": "LINE WEBTOON（繁體中文）",
     "en": "LINE WEBTOON (Traditional Chinese)"
   },
-  "comments": {"version": 1, "scopes": ["chapter"]},
+  "comments": {
+    "version": 1,
+    "scopes": [
+      "chapter"
+    ]
+  },
   "homepage": "https://www.webtoons.com",
   "chapterOrder": "newest_first",
   "localizedDescriptions": {
-    "zh-Hans": "WEBTOON 的繁体中文网络漫画分区，刊载平台签约连载和翻译作品，并收录 CANVAS 的作者投稿。",
-    "zh-Hant": "WEBTOON 的繁體中文網路漫畫分區，刊載平台簽約連載和翻譯作品，並收錄 CANVAS 的創作者投稿。",
-    "en": "WEBTOON's Traditional Chinese edition carries contracted and translated webcomic series, alongside creator-published works on CANVAS.",
-    "ja": "WEBTOONの繁体字中国語版。契約作家の連載や翻訳作品に加え、CANVASで作家が自主公開する作品を掲載する。",
-    "ko": "WEBTOON의 번체 중국어판으로, 계약 연재작과 번역 웹툰을 싣고 CANVAS에 창작자가 직접 공개한 작품도 수록한다."
+    "zh-Hans": "繁体中文条漫里，韩漫译本的校园故事和动作奇幻以周连载为主，台湾创作者的原创作品也在签约连载和 CANVAS 里更新。可读网页公开的静态章节，锁定话和动态漫画须回原站。",
+    "zh-Hant": "繁中條漫裡，韓漫譯本的校園故事和動作奇幻多半逐週連載，臺灣創作者也在簽約連載和 CANVAS 發表原創。這裡可讀網頁公開的靜態章節，鎖定話與動態漫畫須回原站。",
+    "en": "Korean school dramas and action fantasies run in Traditional Chinese, often on a weekly schedule. Taiwanese creators also publish originals in both the official lineup and CANVAS. Only public still-image episodes are readable here. Locked episodes and MotionToon stay on WEBTOON.",
+    "ja": "韓国の学園ものやアクションファンタジーを繁体字中国語で追える。配信は週ごとの作品が多く、台湾の作家による公式連載やCANVASの自主連載もある。ウェブ公開の静止画の話を読める。ロック話やMotionToonはWEBTOONへ。",
+    "ko": "한국의 학원물과 액션 판타지가 번체 중국어로 주로 매주 연재되며, 대만 창작자의 작품도 정식 연재와 CANVAS에 올라온다. 웹에 공개된 정지 이미지 회차를 읽을 수 있다. 잠긴 회차와 MotionToon은 WEBTOON에서 봐야 한다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hant",
     "texts": {
       "description": {
-        "zh-Hans": "WEBTOON 的繁体中文网络漫画分区，刊载平台签约连载和翻译作品，并收录 CANVAS 的作者投稿。",
-        "zh-Hant": "WEBTOON 的繁體中文網路漫畫分區，刊載平台簽約連載和翻譯作品，並收錄 CANVAS 的創作者投稿。",
-        "en": "WEBTOON's Traditional Chinese edition carries contracted and translated webcomic series, alongside creator-published works on CANVAS.",
-        "ja": "WEBTOONの繁体字中国語版。契約作家の連載や翻訳作品に加え、CANVASで作家が自主公開する作品を掲載する。",
-        "ko": "WEBTOON의 번체 중국어판으로, 계약 연재작과 번역 웹툰을 싣고 CANVAS에 창작자가 직접 공개한 작품도 수록한다."
+        "zh-Hans": "繁体中文条漫里，韩漫译本的校园故事和动作奇幻以周连载为主，台湾创作者的原创作品也在签约连载和 CANVAS 里更新。可读网页公开的静态章节，锁定话和动态漫画须回原站。",
+        "zh-Hant": "繁中條漫裡，韓漫譯本的校園故事和動作奇幻多半逐週連載，臺灣創作者也在簽約連載和 CANVAS 發表原創。這裡可讀網頁公開的靜態章節，鎖定話與動態漫畫須回原站。",
+        "en": "Korean school dramas and action fantasies run in Traditional Chinese, often on a weekly schedule. Taiwanese creators also publish originals in both the official lineup and CANVAS. Only public still-image episodes are readable here. Locked episodes and MotionToon stay on WEBTOON.",
+        "ja": "韓国の学園ものやアクションファンタジーを繁体字中国語で追える。配信は週ごとの作品が多く、台湾の作家による公式連載やCANVASの自主連載もある。ウェブ公開の静止画の話を読める。ロック話やMotionToonはWEBTOONへ。",
+        "ko": "한국의 학원물과 액션 판타지가 번체 중국어로 주로 매주 연재되며, 대만 창작자의 작품도 정식 연재와 CANVAS에 올라온다. 웹에 공개된 정지 이미지 회차를 읽을 수 있다. 잠긴 회차와 MotionToon은 WEBTOON에서 봐야 한다."
       }
     }
   },
@@ -32,11 +37,11 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "WEBTOON 的繁体中文网络漫画分区，刊载平台签约连载和翻译作品，并收录 CANVAS 的作者投稿。",
-        "zh-Hant": "WEBTOON 的繁體中文網路漫畫分區，刊載平台簽約連載和翻譯作品，並收錄 CANVAS 的創作者投稿。",
-        "en": "WEBTOON's Traditional Chinese edition carries contracted and translated webcomic series, alongside creator-published works on CANVAS.",
-        "ja": "WEBTOONの繁体字中国語版。契約作家の連載や翻訳作品に加え、CANVASで作家が自主公開する作品を掲載する。",
-        "ko": "WEBTOON의 번체 중국어판으로, 계약 연재작과 번역 웹툰을 싣고 CANVAS에 창작자가 직접 공개한 작품도 수록한다."
+        "zh-Hans": "繁体中文条漫里，韩漫译本的校园故事和动作奇幻以周连载为主，台湾创作者的原创作品也在签约连载和 CANVAS 里更新。可读网页公开的静态章节，锁定话和动态漫画须回原站。",
+        "zh-Hant": "繁中條漫裡，韓漫譯本的校園故事和動作奇幻多半逐週連載，臺灣創作者也在簽約連載和 CANVAS 發表原創。這裡可讀網頁公開的靜態章節，鎖定話與動態漫畫須回原站。",
+        "en": "Korean school dramas and action fantasies run in Traditional Chinese, often on a weekly schedule. Taiwanese creators also publish originals in both the official lineup and CANVAS. Only public still-image episodes are readable here. Locked episodes and MotionToon stay on WEBTOON.",
+        "ja": "韓国の学園ものやアクションファンタジーを繁体字中国語で追える。配信は週ごとの作品が多く、台湾の作家による公式連載やCANVASの自主連載もある。ウェブ公開の静止画の話を読める。ロック話やMotionToonはWEBTOONへ。",
+        "ko": "한국의 학원물과 액션 판타지가 번체 중국어로 주로 매주 연재되며, 대만 창작자의 작품도 정식 연재와 CANVAS에 올라온다. 웹에 공개된 정지 이미지 회차를 읽을 수 있다. 잠긴 회차와 MotionToon은 WEBTOON에서 봐야 한다."
       }
     }
   }

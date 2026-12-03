@@ -2,7 +2,7 @@
   "id": "com.giantitp.oots.en.koma",
   "sourceId": "com.giantitp.oots.en.koma",
   "name": "The Order of the Stick",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "language": "en",
   "homepage": "https://www.giantitp.com",
   "nsfw": false,
@@ -17,11 +17,11 @@
     "ko": "The Order of the Stick"
   },
   "localizedDescriptions": {
-    "zh-Hans": "《The Order of the Stick》是 Rich Burlew 创作的英语奇幻网络漫画。作品以火柴人画风呈现一支冒险队伍的经历，并以《龙与地下城》的规则和惯例构成叙事与幽默。",
-    "zh-Hant": "《The Order of the Stick》是 Rich Burlew 創作的英語奇幻網路漫畫。作品以火柴人畫風呈現一支冒險隊伍的經歷，並以《龍與地下城》的規則和慣例構成敘事與幽默。",
-    "en": "The Order of the Stick is an English-language fantasy webcomic by Rich Burlew. It follows a party of adventurers drawn as stick figures and draws much of its humor from the rules and conventions of Dungeons & Dragons.",
-    "ja": "『The Order of the Stick』は、Rich Burlewによる英語のファンタジーウェブ漫画。棒人間で描かれた冒険者一行を主人公とし、『ダンジョンズ＆ドラゴンズ』のルールや慣習を題材にしている。",
-    "ko": "《The Order of the Stick》은 리치 벌루가 창작한 영어 판타지 웹 만화다. 막대인간으로 그린 모험가 일행을 주인공으로 삼고, 《던전 앤 드래곤》의 규칙과 관습을 이야기와 유머에 활용한다."
+    "zh-Hans": "罗伊带着一队火柴人冒险者下地城，对抗巫妖赛康，连规则升级都能当场闹出笑话。里奇·伯卢把《龙与地下城》的桌边梗一路写成英文奇幻长篇。",
+    "zh-Hant": "羅伊帶著一隊火柴人冒險者深入地城，對抗巫妖賽康，連規則改版都能當場鬧出笑話。里奇・伯盧把《龍與地下城》的跑團笑話一路寫成英文奇幻長篇。",
+    "en": "Roy leads a party of stick-figure adventurers into the dungeon against the lich Xykon, and even a change of rules can throw the party off. Rich Burlew builds an English-language fantasy epic out of the jokes and conventions of Dungeons & Dragons.",
+    "ja": "ロイ率いる棒人間の冒険者たちがダンジョンに潜り、リッチのザイコンに立ち向かう。ルールの改版すら笑いになる。リッチ・バールーが『ダンジョンズ＆ドラゴンズ』の卓上ネタを織り込んだ英語の長編ファンタジー。",
+    "ko": "로이는 막대 인간 모험가들을 이끌고 던전에 들어가 리치 자이콘에 맞선다. 규칙이 개정되는 순간마저 농담거리가 된다. 리치 벌루가 《던전 앤 드래곤》의 테이블 농담을 장편 영어 판타지로 풀어낸다."
   },
   "presentation": {
     "version": 1,
@@ -34,11 +34,11 @@
         "ko": "The Order of the Stick"
       },
       "description": {
-        "zh-Hans": "《The Order of the Stick》是 Rich Burlew 创作的英语奇幻网络漫画。作品以火柴人画风呈现一支冒险队伍的经历，并以《龙与地下城》的规则和惯例构成叙事与幽默。",
-        "zh-Hant": "《The Order of the Stick》是 Rich Burlew 創作的英語奇幻網路漫畫。作品以火柴人畫風呈現一支冒險隊伍的經歷，並以《龍與地下城》的規則和慣例構成敘事與幽默。",
-        "en": "The Order of the Stick is an English-language fantasy webcomic by Rich Burlew. It follows a party of adventurers drawn as stick figures and draws much of its humor from the rules and conventions of Dungeons & Dragons.",
-        "ja": "『The Order of the Stick』は、Rich Burlewによる英語のファンタジーウェブ漫画。棒人間で描かれた冒険者一行を主人公とし、『ダンジョンズ＆ドラゴンズ』のルールや慣習を題材にしている。",
-        "ko": "《The Order of the Stick》은 리치 벌루가 창작한 영어 판타지 웹 만화다. 막대인간으로 그린 모험가 일행을 주인공으로 삼고, 《던전 앤 드래곤》의 규칙과 관습을 이야기와 유머에 활용한다."
+        "zh-Hans": "罗伊带着一队火柴人冒险者下地城，对抗巫妖赛康，连规则升级都能当场闹出笑话。里奇·伯卢把《龙与地下城》的桌边梗一路写成英文奇幻长篇。",
+        "zh-Hant": "羅伊帶著一隊火柴人冒險者深入地城，對抗巫妖賽康，連規則改版都能當場鬧出笑話。里奇・伯盧把《龍與地下城》的跑團笑話一路寫成英文奇幻長篇。",
+        "en": "Roy leads a party of stick-figure adventurers into the dungeon against the lich Xykon, and even a change of rules can throw the party off. Rich Burlew builds an English-language fantasy epic out of the jokes and conventions of Dungeons & Dragons.",
+        "ja": "ロイ率いる棒人間の冒険者たちがダンジョンに潜り、リッチのザイコンに立ち向かう。ルールの改版すら笑いになる。リッチ・バールーが『ダンジョンズ＆ドラゴンズ』の卓上ネタを織り込んだ英語の長編ファンタジー。",
+        "ko": "로이는 막대 인간 모험가들을 이끌고 던전에 들어가 리치 자이콘에 맞선다. 규칙이 개정되는 순간마저 농담거리가 된다. 리치 벌루가 《던전 앤 드래곤》의 테이블 농담을 장편 영어 판타지로 풀어낸다."
       }
     }
   },
@@ -54,11 +54,11 @@
         "ko": "The Order of the Stick"
       },
       "source.description": {
-        "zh-Hans": "《The Order of the Stick》是 Rich Burlew 创作的英语奇幻网络漫画。作品以火柴人画风呈现一支冒险队伍的经历，并以《龙与地下城》的规则和惯例构成叙事与幽默。",
-        "zh-Hant": "《The Order of the Stick》是 Rich Burlew 創作的英語奇幻網路漫畫。作品以火柴人畫風呈現一支冒險隊伍的經歷，並以《龍與地下城》的規則和慣例構成敘事與幽默。",
-        "en": "The Order of the Stick is an English-language fantasy webcomic by Rich Burlew. It follows a party of adventurers drawn as stick figures and draws much of its humor from the rules and conventions of Dungeons & Dragons.",
-        "ja": "『The Order of the Stick』は、Rich Burlewによる英語のファンタジーウェブ漫画。棒人間で描かれた冒険者一行を主人公とし、『ダンジョンズ＆ドラゴンズ』のルールや慣習を題材にしている。",
-        "ko": "《The Order of the Stick》은 리치 벌루가 창작한 영어 판타지 웹 만화다. 막대인간으로 그린 모험가 일행을 주인공으로 삼고, 《던전 앤 드래곤》의 규칙과 관습을 이야기와 유머에 활용한다."
+        "zh-Hans": "罗伊带着一队火柴人冒险者下地城，对抗巫妖赛康，连规则升级都能当场闹出笑话。里奇·伯卢把《龙与地下城》的桌边梗一路写成英文奇幻长篇。",
+        "zh-Hant": "羅伊帶著一隊火柴人冒險者深入地城，對抗巫妖賽康，連規則改版都能當場鬧出笑話。里奇・伯盧把《龍與地下城》的跑團笑話一路寫成英文奇幻長篇。",
+        "en": "Roy leads a party of stick-figure adventurers into the dungeon against the lich Xykon, and even a change of rules can throw the party off. Rich Burlew builds an English-language fantasy epic out of the jokes and conventions of Dungeons & Dragons.",
+        "ja": "ロイ率いる棒人間の冒険者たちがダンジョンに潜り、リッチのザイコンに立ち向かう。ルールの改版すら笑いになる。リッチ・バールーが『ダンジョンズ＆ドラゴンズ』の卓上ネタを織り込んだ英語の長編ファンタジー。",
+        "ko": "로이는 막대 인간 모험가들을 이끌고 던전에 들어가 리치 자이콘에 맞선다. 규칙이 개정되는 순간마저 농담거리가 된다. 리치 벌루가 《던전 앤 드래곤》의 테이블 농담을 장편 영어 판타지로 풀어낸다."
       }
     }
   },

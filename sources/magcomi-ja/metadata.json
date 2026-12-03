@@ -293,11 +293,11 @@
         "ko": "MAGCOMI"
       },
       "source.description": {
-        "zh-Hans": "日本出版社玛格花园旗下的漫画平台，刊载原创连载、轻小说改编漫画与独立短篇。",
-        "zh-Hant": "日本出版社瑪格花園旗下的漫畫平台，刊載原創連載、輕小說改編漫畫與獨立短篇。",
-        "en": "MAGCOMI is a digital comics platform run by the Japanese publisher Mag Garden. It publishes original series, light novel adaptations and one-shots.",
-        "ja": "マグコミは日本の出版社マッグガーデンが運営するウェブ漫画サイト。オリジナル連載、ライトノベルの漫画化作品、読み切りを掲載する。",
-        "ko": "매그코미는 일본 출판사 매그가든이 운영하는 웹 만화 플랫폼으로, 오리지널 연재작과 라이트 노벨 각색 만화, 단편을 게재한다."
+        "zh-Hans": "《轮回的花瓣》让少年借来前世天才的才能，《转生贵族的异世界冒险录》则从贵族少年的新人生讲起。MAG Garden 还刊登新人奖短篇，部分话需在原站购买。",
+        "zh-Hant": "《輪迴的花瓣》讓少年借來前世天才的才能，《轉生貴族的異世界冒險錄》則從貴族少年的新人生說起。MAG Garden 也刊登新人獎短篇，部分話數須在原站購買。",
+        "en": "In Petals of Reincarnation, a boy taps the talents of his past lives. Chronicles of an Aristocrat Reborn in Another World follows a young noble starting over. MAG Garden also publishes prizewinning one-shots, and some chapters are paid on the original site.",
+        "ja": "前世の才能を引き出す『リィンカーネーションの花弁』や、貴族の少年として新たな人生を歩む『転生貴族の異世界冒険録』を掲載するマッグガーデンの漫画誌。新人賞の読み切りもあり、一部の話は配信元での購入が必要。",
+        "ko": "전생의 재능을 끌어내는 《리인카네이션의 꽃잎》과 귀족 소년으로 새 삶을 시작하는 《전생 귀족의 이세계 모험록》을 만날 수 있다. 매그가든은 신인상 수상 단편도 싣고, 일부 회차는 원래 사이트에서 구매해야 한다."
       },
       "listing.ongoing": {
         "zh-Hans": "连载中",
@@ -318,24 +318,24 @@
       ]
     }
   ],
-  "version": "0.1.2",
+  "version": "0.1.3",
   "localizedDescriptions": {
-    "zh-Hans": "日本出版社玛格花园旗下的漫画平台，刊载原创连载、轻小说改编漫画与独立短篇。",
-    "zh-Hant": "日本出版社瑪格花園旗下的漫畫平台，刊載原創連載、輕小說改編漫畫與獨立短篇。",
-    "en": "MAGCOMI is a digital comics platform run by the Japanese publisher Mag Garden. It publishes original series, light novel adaptations and one-shots.",
-    "ja": "マグコミは日本の出版社マッグガーデンが運営するウェブ漫画サイト。オリジナル連載、ライトノベルの漫画化作品、読み切りを掲載する。",
-    "ko": "매그코미는 일본 출판사 매그가든이 운영하는 웹 만화 플랫폼으로, 오리지널 연재작과 라이트 노벨 각색 만화, 단편을 게재한다."
+    "zh-Hans": "《轮回的花瓣》让少年借来前世天才的才能，《转生贵族的异世界冒险录》则从贵族少年的新人生讲起。MAG Garden 还刊登新人奖短篇，部分话需在原站购买。",
+    "zh-Hant": "《輪迴的花瓣》讓少年借來前世天才的才能，《轉生貴族的異世界冒險錄》則從貴族少年的新人生說起。MAG Garden 也刊登新人獎短篇，部分話數須在原站購買。",
+    "en": "In Petals of Reincarnation, a boy taps the talents of his past lives. Chronicles of an Aristocrat Reborn in Another World follows a young noble starting over. MAG Garden also publishes prizewinning one-shots, and some chapters are paid on the original site.",
+    "ja": "前世の才能を引き出す『リィンカーネーションの花弁』や、貴族の少年として新たな人生を歩む『転生貴族の異世界冒険録』を掲載するマッグガーデンの漫画誌。新人賞の読み切りもあり、一部の話は配信元での購入が必要。",
+    "ko": "전생의 재능을 끌어내는 《리인카네이션의 꽃잎》과 귀족 소년으로 새 삶을 시작하는 《전생 귀족의 이세계 모험록》을 만날 수 있다. 매그가든은 신인상 수상 단편도 싣고, 일부 회차는 원래 사이트에서 구매해야 한다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "ja",
     "texts": {
       "description": {
-        "zh-Hans": "日本出版社玛格花园旗下的漫画平台，刊载原创连载、轻小说改编漫画与独立短篇。",
-        "zh-Hant": "日本出版社瑪格花園旗下的漫畫平台，刊載原創連載、輕小說改編漫畫與獨立短篇。",
-        "en": "MAGCOMI is a digital comics platform run by the Japanese publisher Mag Garden. It publishes original series, light novel adaptations and one-shots.",
-        "ja": "マグコミは日本の出版社マッグガーデンが運営するウェブ漫画サイト。オリジナル連載、ライトノベルの漫画化作品、読み切りを掲載する。",
-        "ko": "매그코미는 일본 출판사 매그가든이 운영하는 웹 만화 플랫폼으로, 오리지널 연재작과 라이트 노벨 각색 만화, 단편을 게재한다."
+        "zh-Hans": "《轮回的花瓣》让少年借来前世天才的才能，《转生贵族的异世界冒险录》则从贵族少年的新人生讲起。MAG Garden 还刊登新人奖短篇，部分话需在原站购买。",
+        "zh-Hant": "《輪迴的花瓣》讓少年借來前世天才的才能，《轉生貴族的異世界冒險錄》則從貴族少年的新人生說起。MAG Garden 也刊登新人獎短篇，部分話數須在原站購買。",
+        "en": "In Petals of Reincarnation, a boy taps the talents of his past lives. Chronicles of an Aristocrat Reborn in Another World follows a young noble starting over. MAG Garden also publishes prizewinning one-shots, and some chapters are paid on the original site.",
+        "ja": "前世の才能を引き出す『リィンカーネーションの花弁』や、貴族の少年として新たな人生を歩む『転生貴族の異世界冒険録』を掲載するマッグガーデンの漫画誌。新人賞の読み切りもあり、一部の話は配信元での購入が必要。",
+        "ko": "전생의 재능을 끌어내는 《리인카네이션의 꽃잎》과 귀족 소년으로 새 삶을 시작하는 《전생 귀족의 이세계 모험록》을 만날 수 있다. 매그가든은 신인상 수상 단편도 싣고, 일부 회차는 원래 사이트에서 구매해야 한다."
       }
     }
   }

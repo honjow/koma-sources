@@ -27,7 +27,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "動漫戲說是繁體中文漫畫網站，設有高畫質單行本專欄，另收錄畫集與四格漫畫。",
+    description: "除常規連載外，還收錄不少單行本、四格漫畫與插畫集。",
     content_rating: "safe",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

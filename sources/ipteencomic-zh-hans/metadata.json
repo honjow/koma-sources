@@ -3,7 +3,7 @@
   "name": "知识产权Teen地・漫画系列",
   "language": "zh-Hans",
   "homepage": "https://www.ip-kids.gov.hk/sc/comics/index.html",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "author": "Koma source contributors",
   "contentRating": "safe",
   "nsfw": false,
@@ -162,11 +162,11 @@
         "ko": "IP 틴 시티 만화"
       },
       "source.description": {
-        "zh-Hans": "香港知识产权署发布的简体中文青少年漫画，以校园和网络生活为例，介绍版权、商标及专利知识。",
-        "zh-Hant": "香港知識產權署發布的簡體中文青少年漫畫，以校園和網路生活為例，介紹版權、商標及專利知識。",
-        "en": "Hong Kong’s Intellectual Property Department publishes these Simplified Chinese educational comics for young readers. They explain copyright, trademarks and patents through examples from school and online life.",
-        "ja": "香港知識産権署が青少年向けに公開する簡体字中国語の漫画で、学校やインターネットでの身近な事例を通じて著作権・商標・特許を解説する。",
-        "ko": "홍콩 지식재산권서가 청소년을 위해 공개한 중국어 간체 만화로, 학교생활과 인터넷 이용 사례를 통해 저작권·상표·특허를 설명한다."
+        "zh-Hans": "网图能不能随手转载，商标和专利有什么区别？香港知识产权署用简体中文短漫给青少年讲身边的知识产权问题，还有借《孙子兵法》谈策略的系列。",
+        "zh-Hant": "網路圖片能不能隨手轉載，商標和專利有什麼分別？香港知識產權署用簡體中文短漫向青少年介紹日常的知識產權問題，另有借《孫子兵法》談策略的系列。",
+        "en": "Can you repost a picture you found online? How is a trademark different from a patent? Hong Kong’s Intellectual Property Department tackles everyday questions in short comics for teens, alongside a series inspired by The Art of War. The comics are in Simplified Chinese.",
+        "ja": "ネットで見つけた画像は転載していい？ 商標と特許はどう違う？ 香港知識産権署が身近な疑問を10代向けの短い漫画で解説する。『孫子の兵法』を題材にしたシリーズもあり、本文は簡体字中国語。",
+        "ko": "인터넷에서 본 이미지를 그대로 퍼가도 될까? 상표와 특허는 어떻게 다를까? 홍콩 지식재산권국가 청소년을 위해 일상 속 궁금증을 짧은 만화로 풀고, 《손자병법》에서 착안한 시리즈도 실었다. 본문은 간체 중국어다."
       },
       "source.author": {
         "zh-Hans": "Koma source contributors",
@@ -252,22 +252,22 @@
     }
   ],
   "localizedDescriptions": {
-    "zh-Hans": "香港知识产权署发布的简体中文青少年漫画，以校园和网络生活为例，介绍版权、商标及专利知识。",
-    "zh-Hant": "香港知識產權署發布的簡體中文青少年漫畫，以校園和網路生活為例，介紹版權、商標及專利知識。",
-    "en": "Hong Kong’s Intellectual Property Department publishes these Simplified Chinese educational comics for young readers. They explain copyright, trademarks and patents through examples from school and online life.",
-    "ja": "香港知識産権署が青少年向けに公開する簡体字中国語の漫画で、学校やインターネットでの身近な事例を通じて著作権・商標・特許を解説する。",
-    "ko": "홍콩 지식재산권서가 청소년을 위해 공개한 중국어 간체 만화로, 학교생활과 인터넷 이용 사례를 통해 저작권·상표·특허를 설명한다."
+    "zh-Hans": "网图能不能随手转载，商标和专利有什么区别？香港知识产权署用简体中文短漫给青少年讲身边的知识产权问题，还有借《孙子兵法》谈策略的系列。",
+    "zh-Hant": "網路圖片能不能隨手轉載，商標和專利有什麼分別？香港知識產權署用簡體中文短漫向青少年介紹日常的知識產權問題，另有借《孫子兵法》談策略的系列。",
+    "en": "Can you repost a picture you found online? How is a trademark different from a patent? Hong Kong’s Intellectual Property Department tackles everyday questions in short comics for teens, alongside a series inspired by The Art of War. The comics are in Simplified Chinese.",
+    "ja": "ネットで見つけた画像は転載していい？ 商標と特許はどう違う？ 香港知識産権署が身近な疑問を10代向けの短い漫画で解説する。『孫子の兵法』を題材にしたシリーズもあり、本文は簡体字中国語。",
+    "ko": "인터넷에서 본 이미지를 그대로 퍼가도 될까? 상표와 특허는 어떻게 다를까? 홍콩 지식재산권국가 청소년을 위해 일상 속 궁금증을 짧은 만화로 풀고, 《손자병법》에서 착안한 시리즈도 실었다. 본문은 간체 중국어다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hans",
     "texts": {
       "description": {
-        "zh-Hans": "香港知识产权署发布的简体中文青少年漫画，以校园和网络生活为例，介绍版权、商标及专利知识。",
-        "zh-Hant": "香港知識產權署發布的簡體中文青少年漫畫，以校園和網路生活為例，介紹版權、商標及專利知識。",
-        "en": "Hong Kong’s Intellectual Property Department publishes these Simplified Chinese educational comics for young readers. They explain copyright, trademarks and patents through examples from school and online life.",
-        "ja": "香港知識産権署が青少年向けに公開する簡体字中国語の漫画で、学校やインターネットでの身近な事例を通じて著作権・商標・特許を解説する。",
-        "ko": "홍콩 지식재산권서가 청소년을 위해 공개한 중국어 간체 만화로, 학교생활과 인터넷 이용 사례를 통해 저작권·상표·특허를 설명한다."
+        "zh-Hans": "网图能不能随手转载，商标和专利有什么区别？香港知识产权署用简体中文短漫给青少年讲身边的知识产权问题，还有借《孙子兵法》谈策略的系列。",
+        "zh-Hant": "網路圖片能不能隨手轉載，商標和專利有什麼分別？香港知識產權署用簡體中文短漫向青少年介紹日常的知識產權問題，另有借《孫子兵法》談策略的系列。",
+        "en": "Can you repost a picture you found online? How is a trademark different from a patent? Hong Kong’s Intellectual Property Department tackles everyday questions in short comics for teens, alongside a series inspired by The Art of War. The comics are in Simplified Chinese.",
+        "ja": "ネットで見つけた画像は転載していい？ 商標と特許はどう違う？ 香港知識産権署が身近な疑問を10代向けの短い漫画で解説する。『孫子の兵法』を題材にしたシリーズもあり、本文は簡体字中国語。",
+        "ko": "인터넷에서 본 이미지를 그대로 퍼가도 될까? 상표와 특허는 어떻게 다를까? 홍콩 지식재산권국가 청소년을 위해 일상 속 궁금증을 짧은 만화로 풀고, 《손자병법》에서 착안한 시리즈도 실었다. 본문은 간체 중국어다."
       }
     }
   }

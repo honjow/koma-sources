@@ -30,11 +30,11 @@ const UA: &str = "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:121.0) Gecko/2010
 const SOURCE_INFO: SourceInfo = SourceInfo {
     id: "com.utifa.koma",
     name: "Utifa",
-    version: "0.1.4",
+    version: "0.1.5",
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "以卷為單位編排作品的中文漫畫網站，收錄漫畫單行本、完全版及部分作品的全彩版本。",
+    description: "想一口氣補完一套漫畫，可以從這一卷接著讀下一卷。中文書目以單行本和完全版為主，部分作品也有全彩版本，重讀時能換個版本看。",
     content_rating: "unknown",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

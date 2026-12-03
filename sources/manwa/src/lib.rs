@@ -75,7 +75,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "漫蛙是以韩国漫画中文译本为主的网站，收录耽美、百合与女性向恋爱连载，也刊载日本短篇漫画。",
+    description: "韩漫汉译里的 BL、GL 和女性向恋爱多是分话连载，既有可以慢慢追的长篇，也夹着一些日漫短作。目录与正文以原站公开内容为准。",
     content_rating: "unknown",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

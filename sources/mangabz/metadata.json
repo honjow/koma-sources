@@ -74,32 +74,32 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "以日本漫画中文译本为主的漫画网站，收录仍在连载的长篇、已完结系列及单卷作品。",
-        "zh-Hant": "以日本漫畫中文譯本為主的漫畫網站，收錄仍在連載的長篇、已完結系列及單卷作品。",
-        "en": "MangaBZ is a comics site focused on Chinese translations of Japanese manga, including ongoing serials, completed series and single-volume works.",
-        "ja": "MangaBZは、日本漫画の中国語訳を中心に掲載するサイト。連載中の長編、完結済みのシリーズ、単巻作品を収録する。",
-        "ko": "MangaBZ는 일본 만화의 중국어 번역본을 중심으로 연재 중인 장편, 완결 시리즈, 단권 작품을 수록하는 사이트다."
+        "zh-Hans": "日漫汉化为主，从还在更新的长篇到已经完结的系列，也能找到一册读完的作品。",
+        "zh-Hant": "以日漫中文譯本為主，除了還在更新的長篇和已完結的系列，也有一冊就能讀完的作品。",
+        "en": "Japanese manga in Chinese translation, including ongoing serials, completed series, and one-volume stories.",
+        "ja": "日本漫画の中国語訳が中心。連載中の長編や完結済みのシリーズに加え、1巻で読み切れる作品もある。",
+        "ko": "일본 만화의 중국어 번역본이 중심이다. 연재 중인 장편과 완결작은 물론 한 권으로 끝나는 작품도 있다."
       }
     }
   },
-  "version": "0.1.22",
+  "version": "0.1.23",
   "localizedDescriptions": {
-    "zh-Hans": "以日本漫画中文译本为主的漫画网站，收录仍在连载的长篇、已完结系列及单卷作品。",
-    "zh-Hant": "以日本漫畫中文譯本為主的漫畫網站，收錄仍在連載的長篇、已完結系列及單卷作品。",
-    "en": "MangaBZ is a comics site focused on Chinese translations of Japanese manga, including ongoing serials, completed series and single-volume works.",
-    "ja": "MangaBZは、日本漫画の中国語訳を中心に掲載するサイト。連載中の長編、完結済みのシリーズ、単巻作品を収録する。",
-    "ko": "MangaBZ는 일본 만화의 중국어 번역본을 중심으로 연재 중인 장편, 완결 시리즈, 단권 작품을 수록하는 사이트다."
+    "zh-Hans": "日漫汉化为主，从还在更新的长篇到已经完结的系列，也能找到一册读完的作品。",
+    "zh-Hant": "以日漫中文譯本為主，除了還在更新的長篇和已完結的系列，也有一冊就能讀完的作品。",
+    "en": "Japanese manga in Chinese translation, including ongoing serials, completed series, and one-volume stories.",
+    "ja": "日本漫画の中国語訳が中心。連載中の長編や完結済みのシリーズに加え、1巻で読み切れる作品もある。",
+    "ko": "일본 만화의 중국어 번역본이 중심이다. 연재 중인 장편과 완결작은 물론 한 권으로 끝나는 작품도 있다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hant",
     "texts": {
       "description": {
-        "zh-Hans": "以日本漫画中文译本为主的漫画网站，收录仍在连载的长篇、已完结系列及单卷作品。",
-        "zh-Hant": "以日本漫畫中文譯本為主的漫畫網站，收錄仍在連載的長篇、已完結系列及單卷作品。",
-        "en": "MangaBZ is a comics site focused on Chinese translations of Japanese manga, including ongoing serials, completed series and single-volume works.",
-        "ja": "MangaBZは、日本漫画の中国語訳を中心に掲載するサイト。連載中の長編、完結済みのシリーズ、単巻作品を収録する。",
-        "ko": "MangaBZ는 일본 만화의 중국어 번역본을 중심으로 연재 중인 장편, 완결 시리즈, 단권 작품을 수록하는 사이트다."
+        "zh-Hans": "日漫汉化为主，从还在更新的长篇到已经完结的系列，也能找到一册读完的作品。",
+        "zh-Hant": "以日漫中文譯本為主，除了還在更新的長篇和已完結的系列，也有一冊就能讀完的作品。",
+        "en": "Japanese manga in Chinese translation, including ongoing serials, completed series, and one-volume stories.",
+        "ja": "日本漫画の中国語訳が中心。連載中の長編や完結済みのシリーズに加え、1巻で読み切れる作品もある。",
+        "ko": "일본 만화의 중국어 번역본이 중심이다. 연재 중인 장편과 완결작은 물론 한 권으로 끝나는 작품도 있다."
       }
     }
   }

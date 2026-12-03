@@ -18,11 +18,11 @@
     "defaultLocale": "en",
     "messages": {
       "source.description": {
-        "zh-Hans": "数字漫画发行平台 GlobalComix 的英语目录，收录商业出版社与独立创作者发行的漫画。",
-        "zh-Hant": "數位漫畫發行平台 GlobalComix 的英語目錄，收錄商業出版社與獨立創作者發行的漫畫。",
-        "en": "The English-language catalogue of the digital comics platform GlobalComix includes works from commercial publishers and independent creators.",
-        "ja": "デジタル漫画配信プラットフォーム GlobalComix の英語カタログ。商業出版社と独立系の作家による漫画を収録する。",
-        "ko": "디지털 만화 출판 플랫폼 글로벌코믹스의 영어 카탈로그로, 상업 출판사와 독립 창작자가 발행한 만화를 수록한다."
+        "zh-Hans": "在 GlobalComix 的英语书目里，DC、Marvel 的超级英雄漫画与独立作者的图像小说并列。平台也发行竖向条漫。可读原站公开的正文与试读，付费卷册依原站的订阅或购买条件。",
+        "zh-Hant": "在 GlobalComix 的英語書目裡，DC、Marvel 的超級英雄漫畫與獨立作者的圖像小說並列。平台亦發行直式條漫。可讀原站公開的正文與試閱，付費冊次依原站的訂閱或購買條件。",
+        "en": "GlobalComix’s English catalogue puts DC and Marvel superhero comics alongside independent graphic novels. The platform also carries vertical webcomics. Only public pages and previews are readable here. Paid volumes follow GlobalComix’s subscription or purchase terms.",
+        "ja": "GlobalComixの英語カタログには、DCやマーベルのヒーロー漫画とインディー作家のグラフィックノベルが並ぶ。縦読み漫画も配信される。読めるのは公開本文と試し読みで、有料巻は配信元の購読・購入条件に従う。",
+        "ko": "GlobalComix의 영어 목록에는 DC와 마블의 슈퍼히어로 만화와 독립 작가의 그래픽노블이 나란히 있다. 플랫폼에는 세로 스크롤 만화도 실린다. 공개 본문과 미리보기만 읽을 수 있으며 유료 권은 원 사이트의 구독 또는 구매 조건을 따른다."
       },
       "listing.popular": {
         "zh-Hans": "热门漫画",
@@ -84,24 +84,24 @@
       }
     }
   },
-  "version": "0.1.2",
+  "version": "0.1.3",
   "localizedDescriptions": {
-    "zh-Hans": "数字漫画发行平台 GlobalComix 的英语目录，收录商业出版社与独立创作者发行的漫画。",
-    "zh-Hant": "數位漫畫發行平台 GlobalComix 的英語目錄，收錄商業出版社與獨立創作者發行的漫畫。",
-    "en": "The English-language catalogue of the digital comics platform GlobalComix includes works from commercial publishers and independent creators.",
-    "ja": "デジタル漫画配信プラットフォーム GlobalComix の英語カタログ。商業出版社と独立系の作家による漫画を収録する。",
-    "ko": "디지털 만화 출판 플랫폼 글로벌코믹스의 영어 카탈로그로, 상업 출판사와 독립 창작자가 발행한 만화를 수록한다."
+    "zh-Hans": "在 GlobalComix 的英语书目里，DC、Marvel 的超级英雄漫画与独立作者的图像小说并列。平台也发行竖向条漫。可读原站公开的正文与试读，付费卷册依原站的订阅或购买条件。",
+    "zh-Hant": "在 GlobalComix 的英語書目裡，DC、Marvel 的超級英雄漫畫與獨立作者的圖像小說並列。平台亦發行直式條漫。可讀原站公開的正文與試閱，付費冊次依原站的訂閱或購買條件。",
+    "en": "GlobalComix’s English catalogue puts DC and Marvel superhero comics alongside independent graphic novels. The platform also carries vertical webcomics. Only public pages and previews are readable here. Paid volumes follow GlobalComix’s subscription or purchase terms.",
+    "ja": "GlobalComixの英語カタログには、DCやマーベルのヒーロー漫画とインディー作家のグラフィックノベルが並ぶ。縦読み漫画も配信される。読めるのは公開本文と試し読みで、有料巻は配信元の購読・購入条件に従う。",
+    "ko": "GlobalComix의 영어 목록에는 DC와 마블의 슈퍼히어로 만화와 독립 작가의 그래픽노블이 나란히 있다. 플랫폼에는 세로 스크롤 만화도 실린다. 공개 본문과 미리보기만 읽을 수 있으며 유료 권은 원 사이트의 구독 또는 구매 조건을 따른다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "en",
     "texts": {
       "description": {
-        "zh-Hans": "数字漫画发行平台 GlobalComix 的英语目录，收录商业出版社与独立创作者发行的漫画。",
-        "zh-Hant": "數位漫畫發行平台 GlobalComix 的英語目錄，收錄商業出版社與獨立創作者發行的漫畫。",
-        "en": "The English-language catalogue of the digital comics platform GlobalComix includes works from commercial publishers and independent creators.",
-        "ja": "デジタル漫画配信プラットフォーム GlobalComix の英語カタログ。商業出版社と独立系の作家による漫画を収録する。",
-        "ko": "디지털 만화 출판 플랫폼 글로벌코믹스의 영어 카탈로그로, 상업 출판사와 독립 창작자가 발행한 만화를 수록한다."
+        "zh-Hans": "在 GlobalComix 的英语书目里，DC、Marvel 的超级英雄漫画与独立作者的图像小说并列。平台也发行竖向条漫。可读原站公开的正文与试读，付费卷册依原站的订阅或购买条件。",
+        "zh-Hant": "在 GlobalComix 的英語書目裡，DC、Marvel 的超級英雄漫畫與獨立作者的圖像小說並列。平台亦發行直式條漫。可讀原站公開的正文與試閱，付費冊次依原站的訂閱或購買條件。",
+        "en": "GlobalComix’s English catalogue puts DC and Marvel superhero comics alongside independent graphic novels. The platform also carries vertical webcomics. Only public pages and previews are readable here. Paid volumes follow GlobalComix’s subscription or purchase terms.",
+        "ja": "GlobalComixの英語カタログには、DCやマーベルのヒーロー漫画とインディー作家のグラフィックノベルが並ぶ。縦読み漫画も配信される。読めるのは公開本文と試し読みで、有料巻は配信元の購読・購入条件に従う。",
+        "ko": "GlobalComix의 영어 목록에는 DC와 마블의 슈퍼히어로 만화와 독립 작가의 그래픽노블이 나란히 있다. 플랫폼에는 세로 스크롤 만화도 실린다. 공개 본문과 미리보기만 읽을 수 있으며 유료 권은 원 사이트의 구독 또는 구매 조건을 따른다."
       }
     }
   }

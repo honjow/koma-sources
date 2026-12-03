@@ -4,22 +4,22 @@
     "defaultLocale": "zh-Hans",
     "texts": {
       "description": {
-        "zh-Hans": "漫画堆是中文漫画网站，收录日本漫画与韩国条漫的中文译本，另有轻小说改编漫画和同人短篇。",
-        "zh-Hant": "漫畫堆是中文漫畫網站，收錄日本漫畫與韓國條漫的中文譯本，另有輕小說改編漫畫和同人短篇。",
-        "en": "Manhuadui is a Chinese-language comics site featuring translations of Japanese manga and Korean webtoons, along with light novel adaptations and short fan comics.",
-        "ja": "漫画堆は、日本の漫画や韓国のウェブトゥーンの中国語訳を掲載する漫画サイト。ライトノベルの漫画化作品や短編同人漫画も扱う。",
-        "ko": "만화두이는 일본 만화와 한국 웹툰의 중국어 번역본을 수록하는 만화 사이트로, 라이트 노벨 각색 만화와 단편 팬 만화도 다룬다."
+        "zh-Hans": "汇集日漫与韩国条漫汉化，也收录轻小说改编漫画和同人短篇。",
+        "zh-Hant": "匯集日漫與韓國條漫漢化，也收錄輕小說改編漫畫和同人短篇。",
+        "en": "Collects Chinese translations of Japanese manga and Korean webtoons, alongside light novel adaptations and short fan comics.",
+        "ja": "日本の漫画や韓国ウェブトゥーンの中国語訳を中心に、ライトノベルのコミカライズや二次創作短編も収録する。",
+        "ko": "일본 만화와 한국 웹툰 중국어 번역본과 함께 라이트노벨 코믹스 및 동인 단편을 모아 두었다."
       }
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "漫画堆是中文漫画网站，收录日本漫画与韩国条漫的中文译本，另有轻小说改编漫画和同人短篇。",
-    "zh-Hant": "漫畫堆是中文漫畫網站，收錄日本漫畫與韓國條漫的中文譯本，另有輕小說改編漫畫和同人短篇。",
-    "en": "Manhuadui is a Chinese-language comics site featuring translations of Japanese manga and Korean webtoons, along with light novel adaptations and short fan comics.",
-    "ja": "漫画堆は、日本の漫画や韓国のウェブトゥーンの中国語訳を掲載する漫画サイト。ライトノベルの漫画化作品や短編同人漫画も扱う。",
-    "ko": "만화두이는 일본 만화와 한국 웹툰의 중국어 번역본을 수록하는 만화 사이트로, 라이트 노벨 각색 만화와 단편 팬 만화도 다룬다."
+    "zh-Hans": "汇集日漫与韩国条漫汉化，也收录轻小说改编漫画和同人短篇。",
+    "zh-Hant": "匯集日漫與韓國條漫漢化，也收錄輕小說改編漫畫和同人短篇。",
+    "en": "Collects Chinese translations of Japanese manga and Korean webtoons, alongside light novel adaptations and short fan comics.",
+    "ja": "日本の漫画や韓国ウェブトゥーンの中国語訳を中心に、ライトノベルのコミカライズや二次創作短編も収録する。",
+    "ko": "일본 만화와 한국 웹툰 중국어 번역본과 함께 라이트노벨 코믹스 및 동인 단편을 모아 두었다."
   },
-  "version": "0.1.10",
+  "version": "0.1.11",
   "localizedNames": {
     "zh-Hans": "优酷漫画",
     "zh-Hant": "優酷漫畫",
@@ -53,11 +53,11 @@
     "defaultLocale": "zh-Hans",
     "messages": {
       "source.description": {
-        "zh-Hans": "漫画堆是中文漫画网站，收录日本漫画与韩国条漫的中文译本，另有轻小说改编漫画和同人短篇。",
-        "zh-Hant": "漫畫堆是中文漫畫網站，收錄日本漫畫與韓國條漫的中文譯本，另有輕小說改編漫畫和同人短篇。",
-        "en": "Manhuadui is a Chinese-language comics site featuring translations of Japanese manga and Korean webtoons, along with light novel adaptations and short fan comics.",
-        "ja": "漫画堆は、日本の漫画や韓国のウェブトゥーンの中国語訳を掲載する漫画サイト。ライトノベルの漫画化作品や短編同人漫画も扱う。",
-        "ko": "만화두이는 일본 만화와 한국 웹툰의 중국어 번역본을 수록하는 만화 사이트로, 라이트 노벨 각색 만화와 단편 팬 만화도 다룬다."
+        "zh-Hans": "汇集日漫与韩国条漫汉化，也收录轻小说改编漫画和同人短篇。",
+        "zh-Hant": "匯集日漫與韓國條漫漢化，也收錄輕小說改編漫畫和同人短篇。",
+        "en": "Collects Chinese translations of Japanese manga and Korean webtoons, alongside light novel adaptations and short fan comics.",
+        "ja": "日本の漫画や韓国ウェブトゥーンの中国語訳を中心に、ライトノベルのコミカライズや二次創作短編も収録する。",
+        "ko": "일본 만화와 한국 웹툰 중국어 번역본과 함께 라이트노벨 코믹스 및 동인 단편을 모아 두었다."
       }
     }
   }

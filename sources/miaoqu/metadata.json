@@ -21,33 +21,33 @@
     "defaultLocale": "zh-Hans",
     "messages": {
       "source.description": {
-        "zh-Hans": "喵趣漫画是中文漫画网站，收录国产仙侠漫画、韩国条漫和日本连载漫画，部分作品包含番外与特别篇。",
-        "zh-Hant": "喵趣漫畫是中文漫畫網站，收錄中國仙俠漫畫、韓國條漫和日本連載漫畫，部分作品包含番外與特別篇。",
-        "en": "Miaoqu is a Chinese-language comics site listing Chinese xianxia comics, Korean webtoons and Japanese manga series, with side stories and specials for some titles.",
-        "ja": "喵趣は、中国の仙侠漫画、韓国のウェブトゥーン、日本の連載漫画を掲載する中国語サイト。一部作品には番外編や特別編もある。",
-        "ko": "먀오취는 중국 선협 만화, 한국 웹툰, 일본 연재 만화를 수록하는 중국어 사이트로, 일부 작품의 외전과 특별편도 게재한다."
+        "zh-Hans": "国产仙侠、韩国条漫和日本连载都能用中文追。部分长篇分季更新，主线读完一段，还有番外和特别篇可接着看。",
+        "zh-Hant": "中國仙俠、韓國條漫和日本連載都能用中文追。部分長篇分季更新，讀完一段主線，還有番外和特別篇可以接著看。",
+        "en": "Chinese xianxia, Korean webtoons, and Japanese manga share a Chinese-language catalogue. Some of the longer serials run in seasons, with side stories and specials alongside the main chapters.",
+        "ja": "中国の仙侠漫画、韓国のウェブトゥーン、日本の連載漫画を中国語で読める。長編にはシーズンに分かれて進むものもあり、本編の合間に番外編や特別編を楽しめる。",
+        "ko": "중국 선협 만화와 한국 웹툰, 일본 연재 만화를 중국어로 읽을 수 있다. 시즌제로 이어지는 장편 가운데는 본편 사이에 외전이나 특별편이 실리는 작품도 있다."
       }
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "喵趣漫画是中文漫画网站，收录国产仙侠漫画、韩国条漫和日本连载漫画，部分作品包含番外与特别篇。",
-    "zh-Hant": "喵趣漫畫是中文漫畫網站，收錄中國仙俠漫畫、韓國條漫和日本連載漫畫，部分作品包含番外與特別篇。",
-    "en": "Miaoqu is a Chinese-language comics site listing Chinese xianxia comics, Korean webtoons and Japanese manga series, with side stories and specials for some titles.",
-    "ja": "喵趣は、中国の仙侠漫画、韓国のウェブトゥーン、日本の連載漫画を掲載する中国語サイト。一部作品には番外編や特別編もある。",
-    "ko": "먀오취는 중국 선협 만화, 한국 웹툰, 일본 연재 만화를 수록하는 중국어 사이트로, 일부 작품의 외전과 특별편도 게재한다."
+    "zh-Hans": "国产仙侠、韩国条漫和日本连载都能用中文追。部分长篇分季更新，主线读完一段，还有番外和特别篇可接着看。",
+    "zh-Hant": "中國仙俠、韓國條漫和日本連載都能用中文追。部分長篇分季更新，讀完一段主線，還有番外和特別篇可以接著看。",
+    "en": "Chinese xianxia, Korean webtoons, and Japanese manga share a Chinese-language catalogue. Some of the longer serials run in seasons, with side stories and specials alongside the main chapters.",
+    "ja": "中国の仙侠漫画、韓国のウェブトゥーン、日本の連載漫画を中国語で読める。長編にはシーズンに分かれて進むものもあり、本編の合間に番外編や特別編を楽しめる。",
+    "ko": "중국 선협 만화와 한국 웹툰, 일본 연재 만화를 중국어로 읽을 수 있다. 시즌제로 이어지는 장편 가운데는 본편 사이에 외전이나 특별편이 실리는 작품도 있다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hans",
     "texts": {
       "description": {
-        "zh-Hans": "喵趣漫画是中文漫画网站，收录国产仙侠漫画、韩国条漫和日本连载漫画，部分作品包含番外与特别篇。",
-        "zh-Hant": "喵趣漫畫是中文漫畫網站，收錄中國仙俠漫畫、韓國條漫和日本連載漫畫，部分作品包含番外與特別篇。",
-        "en": "Miaoqu is a Chinese-language comics site listing Chinese xianxia comics, Korean webtoons and Japanese manga series, with side stories and specials for some titles.",
-        "ja": "喵趣は、中国の仙侠漫画、韓国のウェブトゥーン、日本の連載漫画を掲載する中国語サイト。一部作品には番外編や特別編もある。",
-        "ko": "먀오취는 중국 선협 만화, 한국 웹툰, 일본 연재 만화를 수록하는 중국어 사이트로, 일부 작품의 외전과 특별편도 게재한다."
+        "zh-Hans": "国产仙侠、韩国条漫和日本连载都能用中文追。部分长篇分季更新，主线读完一段，还有番外和特别篇可接着看。",
+        "zh-Hant": "中國仙俠、韓國條漫和日本連載都能用中文追。部分長篇分季更新，讀完一段主線，還有番外和特別篇可以接著看。",
+        "en": "Chinese xianxia, Korean webtoons, and Japanese manga share a Chinese-language catalogue. Some of the longer serials run in seasons, with side stories and specials alongside the main chapters.",
+        "ja": "中国の仙侠漫画、韓国のウェブトゥーン、日本の連載漫画を中国語で読める。長編にはシーズンに分かれて進むものもあり、本編の合間に番外編や特別編を楽しめる。",
+        "ko": "중국 선협 만화와 한국 웹툰, 일본 연재 만화를 중국어로 읽을 수 있다. 시즌제로 이어지는 장편 가운데는 본편 사이에 외전이나 특별편이 실리는 작품도 있다."
       }
     }
   },
-  "version": "0.1.12"
+  "version": "0.1.13"
 }

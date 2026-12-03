@@ -56,7 +56,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "布丁漫畫是繁體中文漫畫網站，收錄日本漫畫和韓國條漫譯本，題材包括異世界冒險與穿越戀愛。",
+    description: "以日漫中文譯本為主，也連載韓漫和中國漫畫。異世界冒險、穿越戀愛和校園日常都能逐話追更。",
     content_rating: "nsfw",
 };
 const SOURCE_CAPS: SourceCapabilities = book_site::CAPABILITIES;

@@ -37,7 +37,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "ja",
     author: "Koma",
-    description: "日本星海社运营的网络漫画栏目，连载日语原创四格漫画，并在社交媒体与出版社网站刊载。",
+    description: "相泽智喜欢竹马淳一郎，可对方一直把她当哥们。柳田史太把这段错位的暗恋画进《小智是女孩啦！》。星海社「最前线」还刊登各式原创日语四格，一格格读也能追成长篇。",
     content_rating: "safe",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

@@ -5,7 +5,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     language: "pl",
     version: env!("CARGO_PKG_VERSION"),
     api_version: "0.2",
-    description: "The Polish section of Comic Fury, an independent webcomic hosting community, lists comics published in Polish on sites run by their creators.",
+    description: "Comic Fury’s Polish-language catalogue brings together webcomics published by their creators, including fantasy serials. Each title has its own homepage and chapter arrangement.",
     author: "Koma source contributors",
     content_rating: "unknown",
 };

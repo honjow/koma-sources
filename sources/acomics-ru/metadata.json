@@ -1,5 +1,5 @@
 {
-  "version": "0.1.2",
+  "version": "0.1.3",
   "icon": "icon.png",
   "localizedNames": {
     "zh-Hans": "AComics（俄语）",
@@ -14,11 +14,11 @@
     "defaultLocale": "en",
     "messages": {
       "source.description": {
-        "zh-Hans": "俄语独立网络漫画社区，刊载俄语原创连载及爱好者翻译的海外漫画。",
-        "zh-Hant": "俄语独立网络漫画社区，刊载俄语原创连载及爱好者翻译的海外漫画。",
-        "en": "Acomics is a Russian-language community for independent webcomics. It hosts original Russian-language series and fan translations of international comics.",
-        "ja": "Acomicsはロシア語圏のインディーズウェブ漫画コミュニティ。ロシア語のオリジナル連載と、ファンがロシア語に翻訳した海外作品を掲載する。",
-        "ko": "Acomics는 러시아어권 독립 웹만화 커뮤니티로, 러시아어 창작 연재작과 팬들이 러시아어로 번역한 해외 만화를 게재한다."
+        "zh-Hans": "新人和独立作者在这里发表自己的连载，也有人把海外网漫译成俄语。部分作品有年龄限制。",
+        "zh-Hant": "新人和獨立作者在這裡發表自己的連載，也有人把海外網漫譯成俄語。部分作品有年齡限制。",
+        "en": "New and independent creators publish their own serials here, alongside fan translations of webcomics from abroad. Some titles are age-restricted.",
+        "ja": "新人やインディーズ作家のオリジナル連載と、有志がロシア語に翻訳した海外のウェブ漫画が並ぶ。一部作品には年齢制限がある。",
+        "ko": "신인과 독립 작가가 직접 연재하는 창작 만화와 팬들이 러시아어로 옮긴 해외 웹만화를 함께 볼 수 있다. 일부 작품에는 연령 제한이 있다."
       },
       "listing.popular": {
         "zh-Hans": "热门",
@@ -338,22 +338,22 @@
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "俄语独立网络漫画社区，刊载俄语原创连载及爱好者翻译的海外漫画。",
-    "zh-Hant": "俄语独立网络漫画社区，刊载俄语原创连载及爱好者翻译的海外漫画。",
-    "en": "Acomics is a Russian-language community for independent webcomics. It hosts original Russian-language series and fan translations of international comics.",
-    "ja": "Acomicsはロシア語圏のインディーズウェブ漫画コミュニティ。ロシア語のオリジナル連載と、ファンがロシア語に翻訳した海外作品を掲載する。",
-    "ko": "Acomics는 러시아어권 독립 웹만화 커뮤니티로, 러시아어 창작 연재작과 팬들이 러시아어로 번역한 해외 만화를 게재한다."
+    "zh-Hans": "新人和独立作者在这里发表自己的连载，也有人把海外网漫译成俄语。部分作品有年龄限制。",
+    "zh-Hant": "新人和獨立作者在這裡發表自己的連載，也有人把海外網漫譯成俄語。部分作品有年齡限制。",
+    "en": "New and independent creators publish their own serials here, alongside fan translations of webcomics from abroad. Some titles are age-restricted.",
+    "ja": "新人やインディーズ作家のオリジナル連載と、有志がロシア語に翻訳した海外のウェブ漫画が並ぶ。一部作品には年齢制限がある。",
+    "ko": "신인과 독립 작가가 직접 연재하는 창작 만화와 팬들이 러시아어로 옮긴 해외 웹만화를 함께 볼 수 있다. 일부 작품에는 연령 제한이 있다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "en",
     "texts": {
       "description": {
-        "zh-Hans": "俄语独立网络漫画社区，刊载俄语原创连载及爱好者翻译的海外漫画。",
-        "zh-Hant": "俄语独立网络漫画社区，刊载俄语原创连载及爱好者翻译的海外漫画。",
-        "en": "Acomics is a Russian-language community for independent webcomics. It hosts original Russian-language series and fan translations of international comics.",
-        "ja": "Acomicsはロシア語圏のインディーズウェブ漫画コミュニティ。ロシア語のオリジナル連載と、ファンがロシア語に翻訳した海外作品を掲載する。",
-        "ko": "Acomics는 러시아어권 독립 웹만화 커뮤니티로, 러시아어 창작 연재작과 팬들이 러시아어로 번역한 해외 만화를 게재한다."
+        "zh-Hans": "新人和独立作者在这里发表自己的连载，也有人把海外网漫译成俄语。部分作品有年龄限制。",
+        "zh-Hant": "新人和獨立作者在這裡發表自己的連載，也有人把海外網漫譯成俄語。部分作品有年齡限制。",
+        "en": "New and independent creators publish their own serials here, alongside fan translations of webcomics from abroad. Some titles are age-restricted.",
+        "ja": "新人やインディーズ作家のオリジナル連載と、有志がロシア語に翻訳した海外のウェブ漫画が並ぶ。一部作品には年齢制限がある。",
+        "ko": "신인과 독립 작가가 직접 연재하는 창작 만화와 팬들이 러시아어로 옮긴 해외 웹만화를 함께 볼 수 있다. 일부 작품에는 연령 제한이 있다."
       }
     }
   }

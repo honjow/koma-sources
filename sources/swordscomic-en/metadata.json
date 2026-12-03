@@ -1,16 +1,16 @@
 {
   "localizedDescriptions": {
-    "zh-Hans": "马修·威尔斯创作的英文奇幻短篇网络漫画，以剑及其持有者为主要题材，常运用双关和类型戏仿。",
-    "zh-Hant": "馬修·威爾斯創作的英語奇幻短篇網路漫畫，以劍及其持有者為主要題材，常運用雙關和類型戲仿。",
-    "en": "Swords is an English-language fantasy webcomic by Matthew Wills. Its short strips use sword-wielding characters, wordplay and genre parody.",
-    "ja": "『Swords』はマシュー・ウィルズによる英語の短編ファンタジーウェブ漫画で、剣とその持ち主を題材に、言葉遊びやジャンルのパロディーを用いる。",
-    "ko": "《Swords》는 매슈 윌스의 영어 판타지 단편 웹코믹으로, 검과 그 주인을 소재로 언어유희와 장르 패러디를 활용한다."
+    "zh-Hans": "勇者们郑重其事地拔剑，冒险却常被一句双关带跑。马修·威尔斯把持剑英雄和小小的 Quest Sprout 画进一连串奇幻短漫，专拿史诗冒险的老套路开玩笑。",
+    "zh-Hant": "勇者們煞有其事地拔劍，冒險卻常被一句雙關語帶偏。馬修・威爾斯把持劍英雄和小小的 Quest Sprout 畫進一連串奇幻短漫，拿史詩冒險的老套路開玩笑。",
+    "en": "Heroes draw their swords with great ceremony, only for a pun to send the quest off course. Matthew Wills gives sword-wielding adventurers and the tiny Quest Sprout their own short strips, poking fun at familiar fantasy traditions.",
+    "ja": "勇者が大まじめに剣を抜いた途端、ダジャレひとつで冒険が妙な方向へ。マシュー・ウィルズが剣士たちや小さなクエスト・スプラウトを描き、王道ファンタジーのお約束で遊ぶショート漫画。",
+    "ko": "용사가 비장하게 검을 뽑는 순간, 말장난 하나에 모험이 엉뚱한 방향으로 흐른다. 매슈 윌스가 검을 든 영웅들과 조그만 퀘스트 스프라우트를 주인공 삼아 판타지의 단골 설정을 비트는 단편 만화다."
   },
   "useSearchForFilters": false,
   "id": "com.swordscomic.en.koma",
   "sourceId": "com.swordscomic.en.koma",
   "name": "Swords Comic",
-  "version": "0.1.3",
+  "version": "0.1.4",
   "language": "en",
   "homepage": "https://swordscomic.com",
   "nsfw": false,
@@ -35,11 +35,11 @@
         "ko": "Swords Comic"
       },
       "description": {
-        "zh-Hans": "马修·威尔斯创作的英文奇幻短篇网络漫画，以剑及其持有者为主要题材，常运用双关和类型戏仿。",
-        "zh-Hant": "馬修·威爾斯創作的英語奇幻短篇網路漫畫，以劍及其持有者為主要題材，常運用雙關和類型戲仿。",
-        "en": "Swords is an English-language fantasy webcomic by Matthew Wills. Its short strips use sword-wielding characters, wordplay and genre parody.",
-        "ja": "『Swords』はマシュー・ウィルズによる英語の短編ファンタジーウェブ漫画で、剣とその持ち主を題材に、言葉遊びやジャンルのパロディーを用いる。",
-        "ko": "《Swords》는 매슈 윌스의 영어 판타지 단편 웹코믹으로, 검과 그 주인을 소재로 언어유희와 장르 패러디를 활용한다."
+        "zh-Hans": "勇者们郑重其事地拔剑，冒险却常被一句双关带跑。马修·威尔斯把持剑英雄和小小的 Quest Sprout 画进一连串奇幻短漫，专拿史诗冒险的老套路开玩笑。",
+        "zh-Hant": "勇者們煞有其事地拔劍，冒險卻常被一句雙關語帶偏。馬修・威爾斯把持劍英雄和小小的 Quest Sprout 畫進一連串奇幻短漫，拿史詩冒險的老套路開玩笑。",
+        "en": "Heroes draw their swords with great ceremony, only for a pun to send the quest off course. Matthew Wills gives sword-wielding adventurers and the tiny Quest Sprout their own short strips, poking fun at familiar fantasy traditions.",
+        "ja": "勇者が大まじめに剣を抜いた途端、ダジャレひとつで冒険が妙な方向へ。マシュー・ウィルズが剣士たちや小さなクエスト・スプラウトを描き、王道ファンタジーのお約束で遊ぶショート漫画。",
+        "ko": "용사가 비장하게 검을 뽑는 순간, 말장난 하나에 모험이 엉뚱한 방향으로 흐른다. 매슈 윌스가 검을 든 영웅들과 조그만 퀘스트 스프라우트를 주인공 삼아 판타지의 단골 설정을 비트는 단편 만화다."
       }
     }
   },
@@ -279,11 +279,11 @@
         "ko": "Swords Comic"
       },
       "source.description": {
-        "zh-Hans": "马修·威尔斯创作的英文奇幻短篇网络漫画，以剑及其持有者为主要题材，常运用双关和类型戏仿。",
-        "zh-Hant": "馬修·威爾斯創作的英語奇幻短篇網路漫畫，以劍及其持有者為主要題材，常運用雙關和類型戲仿。",
-        "en": "Swords is an English-language fantasy webcomic by Matthew Wills. Its short strips use sword-wielding characters, wordplay and genre parody.",
-        "ja": "『Swords』はマシュー・ウィルズによる英語の短編ファンタジーウェブ漫画で、剣とその持ち主を題材に、言葉遊びやジャンルのパロディーを用いる。",
-        "ko": "《Swords》는 매슈 윌스의 영어 판타지 단편 웹코믹으로, 검과 그 주인을 소재로 언어유희와 장르 패러디를 활용한다."
+        "zh-Hans": "勇者们郑重其事地拔剑，冒险却常被一句双关带跑。马修·威尔斯把持剑英雄和小小的 Quest Sprout 画进一连串奇幻短漫，专拿史诗冒险的老套路开玩笑。",
+        "zh-Hant": "勇者們煞有其事地拔劍，冒險卻常被一句雙關語帶偏。馬修・威爾斯把持劍英雄和小小的 Quest Sprout 畫進一連串奇幻短漫，拿史詩冒險的老套路開玩笑。",
+        "en": "Heroes draw their swords with great ceremony, only for a pun to send the quest off course. Matthew Wills gives sword-wielding adventurers and the tiny Quest Sprout their own short strips, poking fun at familiar fantasy traditions.",
+        "ja": "勇者が大まじめに剣を抜いた途端、ダジャレひとつで冒険が妙な方向へ。マシュー・ウィルズが剣士たちや小さなクエスト・スプラウトを描き、王道ファンタジーのお約束で遊ぶショート漫画。",
+        "ko": "용사가 비장하게 검을 뽑는 순간, 말장난 하나에 모험이 엉뚱한 방향으로 흐른다. 매슈 윌스가 검을 든 영웅들과 조그만 퀘스트 스프라우트를 주인공 삼아 판타지의 단골 설정을 비트는 단편 만화다."
       }
     }
   },

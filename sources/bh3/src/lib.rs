@@ -15,7 +15,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma source contributors",
-    description: "米哈游游戏《崩坏3》的官方简体中文漫画网站，刊载补充游戏世界观与角色背景的衍生作品。",
+    description: "米哈游《崩坏3》官方衍生漫画，涵盖主线前传、女武神背景故事与日常番外，补全游戏世界观。",
     content_rating: "safe",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

@@ -15,38 +15,39 @@
       }
     }
   },
-"homepage":"https://bx.yaimer.com","chapterOrder":"newest_first",
+  "homepage": "https://bx.yaimer.com",
+  "chapterOrder": "newest_first",
   "localization": {
     "version": 1,
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "以卷为单位编排作品的中文漫画网站，收录漫画单行本、完全版及部分作品的全彩版本。",
-        "zh-Hant": "以卷為單位編排作品的中文漫畫網站，收錄漫畫單行本、完全版及部分作品的全彩版本。",
-        "en": "Utifa is a Chinese-language comics site organized by volume, with collected editions, complete editions and selected full-color editions.",
-        "ja": "Utifaは中国語の漫画サイト。作品を巻単位で収録し、単行本、完全版、一部作品のフルカラー版を掲載する。",
-        "ko": "Utifa는 만화를 권 단위로 정리한 중국어 사이트로, 단행본과 완전판, 일부 작품의 컬러판을 수록한다."
+        "zh-Hans": "想一口气补漫画，可以从一卷接着读下一卷。这里的中文书目以单行本和完全版为主，部分作品还有全彩版本，重读时能换个版本看。",
+        "zh-Hant": "想一口氣補完一套漫畫，可以從這一卷接著讀下一卷。中文書目以單行本和完全版為主，部分作品也有全彩版本，重讀時能換個版本看。",
+        "en": "These Chinese-language comics are collected in volumes, so you can pick up the next book as soon as you finish one. The catalogue includes standard volumes and collected editions, with full-color versions of some series.",
+        "ja": "中国語の漫画は単行本や完全版の巻単位でまとまっている。長編を一巻ずつ続けて読むにも向いていて、一部の作品はフルカラー版でも楽しめる。",
+        "ko": "중국어 만화를 단행본이나 완전판의 권 단위로 읽을 수 있어 장편을 이어 보기 좋다. 일부 작품은 풀컬러판도 있어 다시 읽을 때 다른 판본을 고를 수 있다."
       }
     }
   },
-  "version": "0.1.4",
+  "version": "0.1.5",
   "localizedDescriptions": {
-    "zh-Hans": "以卷为单位编排作品的中文漫画网站，收录漫画单行本、完全版及部分作品的全彩版本。",
-    "zh-Hant": "以卷為單位編排作品的中文漫畫網站，收錄漫畫單行本、完全版及部分作品的全彩版本。",
-    "en": "Utifa is a Chinese-language comics site organized by volume, with collected editions, complete editions and selected full-color editions.",
-    "ja": "Utifaは中国語の漫画サイト。作品を巻単位で収録し、単行本、完全版、一部作品のフルカラー版を掲載する。",
-    "ko": "Utifa는 만화를 권 단위로 정리한 중국어 사이트로, 단행본과 완전판, 일부 작품의 컬러판을 수록한다."
+    "zh-Hans": "想一口气补漫画，可以从一卷接着读下一卷。这里的中文书目以单行本和完全版为主，部分作品还有全彩版本，重读时能换个版本看。",
+    "zh-Hant": "想一口氣補完一套漫畫，可以從這一卷接著讀下一卷。中文書目以單行本和完全版為主，部分作品也有全彩版本，重讀時能換個版本看。",
+    "en": "These Chinese-language comics are collected in volumes, so you can pick up the next book as soon as you finish one. The catalogue includes standard volumes and collected editions, with full-color versions of some series.",
+    "ja": "中国語の漫画は単行本や完全版の巻単位でまとまっている。長編を一巻ずつ続けて読むにも向いていて、一部の作品はフルカラー版でも楽しめる。",
+    "ko": "중국어 만화를 단행본이나 완전판의 권 단위로 읽을 수 있어 장편을 이어 보기 좋다. 일부 작품은 풀컬러판도 있어 다시 읽을 때 다른 판본을 고를 수 있다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hant",
     "texts": {
       "description": {
-        "zh-Hans": "以卷为单位编排作品的中文漫画网站，收录漫画单行本、完全版及部分作品的全彩版本。",
-        "zh-Hant": "以卷為單位編排作品的中文漫畫網站，收錄漫畫單行本、完全版及部分作品的全彩版本。",
-        "en": "Utifa is a Chinese-language comics site organized by volume, with collected editions, complete editions and selected full-color editions.",
-        "ja": "Utifaは中国語の漫画サイト。作品を巻単位で収録し、単行本、完全版、一部作品のフルカラー版を掲載する。",
-        "ko": "Utifa는 만화를 권 단위로 정리한 중국어 사이트로, 단행본과 완전판, 일부 작품의 컬러판을 수록한다."
+        "zh-Hans": "想一口气补漫画，可以从一卷接着读下一卷。这里的中文书目以单行本和完全版为主，部分作品还有全彩版本，重读时能换个版本看。",
+        "zh-Hant": "想一口氣補完一套漫畫，可以從這一卷接著讀下一卷。中文書目以單行本和完全版為主，部分作品也有全彩版本，重讀時能換個版本看。",
+        "en": "These Chinese-language comics are collected in volumes, so you can pick up the next book as soon as you finish one. The catalogue includes standard volumes and collected editions, with full-color versions of some series.",
+        "ja": "中国語の漫画は単行本や完全版の巻単位でまとまっている。長編を一巻ずつ続けて読むにも向いていて、一部の作品はフルカラー版でも楽しめる。",
+        "ko": "중국어 만화를 단행본이나 완전판의 권 단위로 읽을 수 있어 장편을 이어 보기 좋다. 일부 작품은 풀컬러판도 있어 다시 읽을 때 다른 판본을 고를 수 있다."
       }
     }
   }

@@ -2,7 +2,7 @@
   "id": "com.comicpolaris.ja.koma",
   "sourceId": "com.comicpolaris.ja.koma",
   "name": "COMICポラリス",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "language": "ja",
   "homepage": "https://kirapo.jp/polaris",
   "nsfw": false,
@@ -203,11 +203,11 @@
         "ko": "COMICポラリス"
       },
       "source.description": {
-        "zh-Hans": "日本 Flex Comix 旗下的女性向网络漫画杂志，以日常、恋爱及人际关系为主要题材。",
-        "zh-Hant": "日本 Flex Comix 旗下的女性向網路漫畫雜誌，以日常、戀愛及人際關係為主要題材。",
-        "en": "Comic Polaris is a Japanese web manga magazine from Flex Comix aimed at women, with serials about everyday life, romance and relationships.",
-        "ja": "COMICポラリスはフレックスコミックスの女性向けウェブ漫画誌で、日常や恋愛、人間関係を描く作品を連載する。",
-        "ko": "코믹 폴라리스는 일본 플렉스 코믹스의 여성 대상 웹 만화 잡지로, 일상과 연애, 인간관계를 그린 작품을 연재한다."
+        "zh-Hans": "将可爱小物当作秘密爱好的大叔，和把猫当搭档的漫画家，都能在 Flex Comix 的女性向连载里当主角。故事多从同居日常与人与人相处的小事写起。",
+        "zh-Hant": "把可愛小物當成祕密嗜好的大叔，和把貓當搭檔的漫畫家，都能在 Flex Comix 的女性向連載裡當主角。故事常從同住日常與相處的小事寫起。",
+        "en": "A middle-aged man secretly loves cute things, and a cartoonist treats her cat as a partner in everyday life. Relationships and the small moments of sharing a home are recurring themes in Flex Comix’s manga for women.",
+        "ja": "かわいいものが大好きなことを隠すおじさんも、猫を相棒に暮らす漫画家も主人公になる。フレックスコミックスの女性向け連載では、同居の日々や人付き合いのささやかな出来事を描く。",
+        "ko": "귀여운 소품을 남몰래 좋아하는 아저씨와 고양이를 동료처럼 여기는 만화가가 주인공으로 나온다. 플렉스 코믹스의 여성향 연재작은 함께 사는 일상과 관계 속 작은 순간들을 그린다."
       },
       "listing.popular": {
         "zh-Hans": "作品目录",
@@ -418,11 +418,11 @@
         "ko": "COMICポラリス"
       },
       "description": {
-        "zh-Hans": "日本 Flex Comix 旗下的女性向网络漫画杂志，以日常、恋爱及人际关系为主要题材。",
-        "zh-Hant": "日本 Flex Comix 旗下的女性向網路漫畫雜誌，以日常、戀愛及人際關係為主要題材。",
-        "en": "Comic Polaris is a Japanese web manga magazine from Flex Comix aimed at women, with serials about everyday life, romance and relationships.",
-        "ja": "COMICポラリスはフレックスコミックスの女性向けウェブ漫画誌で、日常や恋愛、人間関係を描く作品を連載する。",
-        "ko": "코믹 폴라리스는 일본 플렉스 코믹스의 여성 대상 웹 만화 잡지로, 일상과 연애, 인간관계를 그린 작품을 연재한다."
+        "zh-Hans": "将可爱小物当作秘密爱好的大叔，和把猫当搭档的漫画家，都能在 Flex Comix 的女性向连载里当主角。故事多从同居日常与人与人相处的小事写起。",
+        "zh-Hant": "把可愛小物當成祕密嗜好的大叔，和把貓當搭檔的漫畫家，都能在 Flex Comix 的女性向連載裡當主角。故事常從同住日常與相處的小事寫起。",
+        "en": "A middle-aged man secretly loves cute things, and a cartoonist treats her cat as a partner in everyday life. Relationships and the small moments of sharing a home are recurring themes in Flex Comix’s manga for women.",
+        "ja": "かわいいものが大好きなことを隠すおじさんも、猫を相棒に暮らす漫画家も主人公になる。フレックスコミックスの女性向け連載では、同居の日々や人付き合いのささやかな出来事を描く。",
+        "ko": "귀여운 소품을 남몰래 좋아하는 아저씨와 고양이를 동료처럼 여기는 만화가가 주인공으로 나온다. 플렉스 코믹스의 여성향 연재작은 함께 사는 일상과 관계 속 작은 순간들을 그린다."
       }
     }
   },
@@ -472,10 +472,10 @@
     "imageProcessorCrate": "koma_polaris_ptimg_processor"
   },
   "localizedDescriptions": {
-    "zh-Hans": "日本 Flex Comix 旗下的女性向网络漫画杂志，以日常、恋爱及人际关系为主要题材。",
-    "zh-Hant": "日本 Flex Comix 旗下的女性向網路漫畫雜誌，以日常、戀愛及人際關係為主要題材。",
-    "en": "Comic Polaris is a Japanese web manga magazine from Flex Comix aimed at women, with serials about everyday life, romance and relationships.",
-    "ja": "COMICポラリスはフレックスコミックスの女性向けウェブ漫画誌で、日常や恋愛、人間関係を描く作品を連載する。",
-    "ko": "코믹 폴라리스는 일본 플렉스 코믹스의 여성 대상 웹 만화 잡지로, 일상과 연애, 인간관계를 그린 작품을 연재한다."
+    "zh-Hans": "将可爱小物当作秘密爱好的大叔，和把猫当搭档的漫画家，都能在 Flex Comix 的女性向连载里当主角。故事多从同居日常与人与人相处的小事写起。",
+    "zh-Hant": "把可愛小物當成祕密嗜好的大叔，和把貓當搭檔的漫畫家，都能在 Flex Comix 的女性向連載裡當主角。故事常從同住日常與相處的小事寫起。",
+    "en": "A middle-aged man secretly loves cute things, and a cartoonist treats her cat as a partner in everyday life. Relationships and the small moments of sharing a home are recurring themes in Flex Comix’s manga for women.",
+    "ja": "かわいいものが大好きなことを隠すおじさんも、猫を相棒に暮らす漫画家も主人公になる。フレックスコミックスの女性向け連載では、同居の日々や人付き合いのささやかな出来事を描く。",
+    "ko": "귀여운 소품을 남몰래 좋아하는 아저씨와 고양이를 동료처럼 여기는 만화가가 주인공으로 나온다. 플렉스 코믹스의 여성향 연재작은 함께 사는 일상과 관계 속 작은 순간들을 그린다."
   }
 }

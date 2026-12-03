@@ -44,7 +44,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     language: "zh",
     author: "Koma",
     description:
-        "中文成人漫畫與插畫圖集網站，以中日文成人漫畫及全彩數位插畫集為主，亦收錄無對白作品。",
+        "中文和日文的成人漫畫多以獨立圖冊刊出，另有成套的全彩 CG 插畫。有些畫集從頭到尾沒有對白，一冊就能翻完。內容僅供成年人。",
     content_rating: "nsfw",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

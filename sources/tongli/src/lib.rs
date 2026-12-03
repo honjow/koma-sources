@@ -39,7 +39,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "台湾东立出版社的繁体中文电子书城，发行旗下漫画单行本及《新少年快报》等连载杂志。",
+    description: "在东立的繁体中文书目里，《胆大党》这类漫画可以按话追，《新少年快报》等连载杂志和漫画单行本也能按期、按卷翻阅。部分卷册和章节需付费，有些内容限指定地区阅读。",
     content_rating: "safe",
 };
 

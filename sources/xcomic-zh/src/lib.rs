@@ -31,7 +31,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     language: "zh",
     author: "Koma",
     description:
-        "XCOMIC 的简体中文漫画目录，收录日本漫画译作、韩国全彩条漫及耽美连载，部分章节有多个发布版本。",
+        "想追简体中文版，书目里有日漫、韩国全彩条漫和 BL 连载。同一话有时会出现不止一个版本，可以沿自己看的版本接着读。正文限公开简中章节，书目含成人向作品。",
     content_rating: "nsfw",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

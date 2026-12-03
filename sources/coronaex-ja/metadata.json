@@ -2,14 +2,14 @@
   "id": "com.coronaex.ja.koma",
   "sourceId": "com.coronaex.ja.koma",
   "name": "コロナEX",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "language": "ja",
   "homepage": "https://to-corona-ex.com/",
   "nsfw": false,
   "contentRating": "safe",
   "minAppVersion": "1.5.5",
   "icon": "icon.png",
-  "description": "Corona EX is a Japanese web manga platform operated by TO Books. Its serials include Kusunoki Senpai no Fushigi na Engeibu and manga adaptations of novels published by TO Books.",
+  "description": "TO Books adapts its novels into manga, from the otherworldly saga Ascendance of a Bookworm to the school gardening story Kusunoki Senpai no Fushigi na Engeibu. Selected chapters are open for preview, with further access set by the publisher.",
   "useSearchForFilters": true,
   "chapterOrder": "newest_first",
   "assetProvenance": {
@@ -75,11 +75,11 @@
         "ko": "현재 로그인 없이 볼 수 있는 공개 회차가 없습니다."
       },
       "source.description": {
-        "zh-Hans": "コロナEX 是日本出版社 TO Books 运营的网络漫画平台，刊载《楠先輩の不思議な園芸部》等日语连载，并收录该出版社小说的漫画改编。",
-        "zh-Hant": "コロナEX 是日本出版社 TO Books 營運的網路漫畫平台，刊載《楠先輩の不思議な園芸部》等日語連載，並收錄該出版社小說的漫畫改編。",
-        "en": "Corona EX is a Japanese web manga platform operated by TO Books. Its serials include Kusunoki Senpai no Fushigi na Engeibu and manga adaptations of novels published by TO Books.",
-        "ja": "コロナEXは、TOブックスが運営するウェブ漫画サイト。『楠先輩の不思議な園芸部＠COMIC』などの連載や、同社の小説を原作とする漫画を掲載している。",
-        "ko": "코로나 EX는 일본 출판사 TO북스가 운영하는 웹 만화 플랫폼이다. 《楠先輩の不思議な園芸部》 등 일본어 연재작과 TO북스가 출간한 소설을 원작으로 한 만화를 게재한다."
+        "zh-Hans": "TO Books 把自家出版的小说改成漫画，从《爱书的下克上》这样的异世界长篇，到《楠先輩の不思議な園芸部》的校园园艺故事。部分章节开放试读，其余按出版社的阅读权限提供。",
+        "zh-Hant": "TO Books 將自家出版的小說改編成漫畫，從《小書痴的下剋上》這樣的異世界長篇，到《楠先輩の不思議な園芸部》的校園園藝故事。部分章節開放試閱，其餘依出版社的閱讀權限提供。",
+        "en": "TO Books adapts its novels into manga, from the otherworldly saga Ascendance of a Bookworm to the school gardening story Kusunoki Senpai no Fushigi na Engeibu. Selected chapters are open for preview, with further access set by the publisher.",
+        "ja": "TOブックスが刊行した小説のコミカライズが並ぶ。異世界長編の『本好きの下剋上』から学校の園芸を描く『楠先輩の不思議な園芸部』まであり、一部の話は試し読みできる。公開範囲は作品や話によって異なる。",
+        "ko": "TO북스가 자사 소설을 만화로 옮겼다. 이세계 장편 《책벌레의 하극상》부터 학교 원예부 이야기인 《楠先輩の不思議な園芸部》까지 있으며, 일부 회차를 미리 읽어 볼 수 있다.작품과 회차에 따라 공개 범위가 다르다."
       }
     }
   }

@@ -4,7 +4,7 @@
   "homepage": "https://lehuo.art/",
   "language": "zh-Hans",
   "author": "Koma source contributors",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "nsfw": false,
   "contentRating": "suggestive",
   "minAppVersion": "1.5.5",
@@ -172,11 +172,11 @@
         "ko": "MANHUACUBE"
       },
       "source.description": {
-        "zh-Hans": "漫画作者随安乐活的简体中文作品网站，刊载原创奇幻连载与收入纸本漫画集的独立短篇。",
-        "zh-Hant": "漫畫作者隨安樂活的簡體中文作品網站，刊載原創奇幻連載與收入紙本漫畫集的獨立短篇。",
-        "en": "ManhuaCube is the Simplified Chinese site of comics creator Sui’an Lehuo. It publishes original fantasy serials and one-shots collected in print.",
-        "ja": "漫画家・随安楽活の簡体字中国語による作品サイト。オリジナルのファンタジー連載と、紙の作品集に収録された読み切りを掲載する。",
-        "ko": "만화가 쑤이안러훠의 중국어 간체 작품 사이트로, 오리지널 판타지 연재작과 종이책에 수록된 단편을 게재한다."
+        "zh-Hans": "随安乐活画的原创漫画，长篇爱用奇幻设定讲故事，短篇则常把神话、寓言翻出新意。部分短篇后来收入纸本《框里框外》，作品不定期更新。",
+        "zh-Hant": "隨安樂活的原創漫畫，長篇常用奇幻設定說故事，短篇則把神話、寓言翻出新意。部分短篇後來收入紙本《框裡框外》，作品不定期更新。",
+        "en": "Sui’an Lehuo’s original comics range from long-form fantasy to short works that play with myth and fable. Some shorts also appear in the print collection 框里框外. New work appears on an irregular schedule.",
+        "ja": "随安楽活のオリジナル漫画。ファンタジーの長編から、神話や寓話をひねった短編まで読める。一部の短編は紙の作品集『框里框外』にも収録。更新は不定期。",
+        "ko": "쑤이안러훠의 오리지널 만화. 판타지 장편부터 신화와 우화를 새롭게 풀어낸 단편까지 있다. 일부 단편은 종이책 작품집 《框里框外》에도 실렸으며, 새 작품은 비정기적으로 올라온다."
       },
       "source.author": {
         "zh-Hans": "Koma source contributors",
@@ -244,22 +244,22 @@
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "漫画作者随安乐活的简体中文作品网站，刊载原创奇幻连载与收入纸本漫画集的独立短篇。",
-    "zh-Hant": "漫畫作者隨安樂活的簡體中文作品網站，刊載原創奇幻連載與收入紙本漫畫集的獨立短篇。",
-    "en": "ManhuaCube is the Simplified Chinese site of comics creator Sui’an Lehuo. It publishes original fantasy serials and one-shots collected in print.",
-    "ja": "漫画家・随安楽活の簡体字中国語による作品サイト。オリジナルのファンタジー連載と、紙の作品集に収録された読み切りを掲載する。",
-    "ko": "만화가 쑤이안러훠의 중국어 간체 작품 사이트로, 오리지널 판타지 연재작과 종이책에 수록된 단편을 게재한다."
+    "zh-Hans": "随安乐活画的原创漫画，长篇爱用奇幻设定讲故事，短篇则常把神话、寓言翻出新意。部分短篇后来收入纸本《框里框外》，作品不定期更新。",
+    "zh-Hant": "隨安樂活的原創漫畫，長篇常用奇幻設定說故事，短篇則把神話、寓言翻出新意。部分短篇後來收入紙本《框裡框外》，作品不定期更新。",
+    "en": "Sui’an Lehuo’s original comics range from long-form fantasy to short works that play with myth and fable. Some shorts also appear in the print collection 框里框外. New work appears on an irregular schedule.",
+    "ja": "随安楽活のオリジナル漫画。ファンタジーの長編から、神話や寓話をひねった短編まで読める。一部の短編は紙の作品集『框里框外』にも収録。更新は不定期。",
+    "ko": "쑤이안러훠의 오리지널 만화. 판타지 장편부터 신화와 우화를 새롭게 풀어낸 단편까지 있다. 일부 단편은 종이책 작품집 《框里框外》에도 실렸으며, 새 작품은 비정기적으로 올라온다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hans",
     "texts": {
       "description": {
-        "zh-Hans": "漫画作者随安乐活的简体中文作品网站，刊载原创奇幻连载与收入纸本漫画集的独立短篇。",
-        "zh-Hant": "漫畫作者隨安樂活的簡體中文作品網站，刊載原創奇幻連載與收入紙本漫畫集的獨立短篇。",
-        "en": "ManhuaCube is the Simplified Chinese site of comics creator Sui’an Lehuo. It publishes original fantasy serials and one-shots collected in print.",
-        "ja": "漫画家・随安楽活の簡体字中国語による作品サイト。オリジナルのファンタジー連載と、紙の作品集に収録された読み切りを掲載する。",
-        "ko": "만화가 쑤이안러훠의 중국어 간체 작품 사이트로, 오리지널 판타지 연재작과 종이책에 수록된 단편을 게재한다."
+        "zh-Hans": "随安乐活画的原创漫画，长篇爱用奇幻设定讲故事，短篇则常把神话、寓言翻出新意。部分短篇后来收入纸本《框里框外》，作品不定期更新。",
+        "zh-Hant": "隨安樂活的原創漫畫，長篇常用奇幻設定說故事，短篇則把神話、寓言翻出新意。部分短篇後來收入紙本《框裡框外》，作品不定期更新。",
+        "en": "Sui’an Lehuo’s original comics range from long-form fantasy to short works that play with myth and fable. Some shorts also appear in the print collection 框里框外. New work appears on an irregular schedule.",
+        "ja": "随安楽活のオリジナル漫画。ファンタジーの長編から、神話や寓話をひねった短編まで読める。一部の短編は紙の作品集『框里框外』にも収録。更新は不定期。",
+        "ko": "쑤이안러훠의 오리지널 만화. 판타지 장편부터 신화와 우화를 새롭게 풀어낸 단편까지 있다. 일부 단편은 종이책 작품집 《框里框外》에도 실렸으며, 새 작품은 비정기적으로 올라온다."
       }
     }
   }

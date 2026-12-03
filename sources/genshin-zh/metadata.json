@@ -5,32 +5,32 @@
     "defaultLocale": "zh-Hans",
     "messages": {
       "source.description": {
-        "zh-Hans": "米哈游在《原神》官网发布的中文漫画，以游戏主线前的蒙德为背景，讲述安柏与柯莱的故事。",
-        "zh-Hant": "米哈遊在《原神》官網發布的中文漫畫，以遊戲主線前的蒙德為背景，講述安柏與柯萊的故事。",
-        "en": "miHoYo’s official Chinese-language Genshin Impact comic follows Amber and Collei in Mondstadt before the events of the main game.",
-        "ja": "miHoYo が『原神』の公式サイトで公開した中国語漫画。ゲーム本編に先立つモンドを舞台に、アンバーとコレイを描く。",
-        "ko": "미호요가 《원신》 공식 사이트에 공개한 중국어 만화로, 게임 본편 이전의 몬드에서 앰버와 콜레이의 이야기를 다룬다."
+        "zh-Hans": "米哈游创作的《原神》前传。游戏主线开始前，柯莱来到蒙德，与侦察骑士安柏相遇，她的往事也随之揭开。",
+        "zh-Hant": "米哈遊創作的《原神》前傳。遊戲主線開始前，柯萊來到蒙德，遇見偵察騎士安柏，她的過去也隨之揭開。",
+        "en": "miHoYo’s official Genshin Impact prequel, set before the game’s main story. Collei arrives in Mondstadt and meets outrider Amber, bringing her troubled past to light.",
+        "ja": "miHoYoによる『原神』の公式前日譚。ゲーム本編が始まる前、モンドにやってきたコレイは偵察騎士アンバーと出会い、その過去が少しずつ明かされる。",
+        "ko": "미호요의 《원신》 공식 프리퀄. 게임 본편이 시작되기 전, 몬드에 온 콜레이가 정찰 기사 엠버를 만나면서 콜레이의 과거가 드러난다."
       }
     }
   },
-  "version": "0.1.6",
+  "version": "0.1.7",
   "localizedDescriptions": {
-    "zh-Hans": "米哈游在《原神》官网发布的中文漫画，以游戏主线前的蒙德为背景，讲述安柏与柯莱的故事。",
-    "zh-Hant": "米哈遊在《原神》官網發布的中文漫畫，以遊戲主線前的蒙德為背景，講述安柏與柯萊的故事。",
-    "en": "miHoYo’s official Chinese-language Genshin Impact comic follows Amber and Collei in Mondstadt before the events of the main game.",
-    "ja": "miHoYo が『原神』の公式サイトで公開した中国語漫画。ゲーム本編に先立つモンドを舞台に、アンバーとコレイを描く。",
-    "ko": "미호요가 《원신》 공식 사이트에 공개한 중국어 만화로, 게임 본편 이전의 몬드에서 앰버와 콜레이의 이야기를 다룬다."
+    "zh-Hans": "米哈游创作的《原神》前传。游戏主线开始前，柯莱来到蒙德，与侦察骑士安柏相遇，她的往事也随之揭开。",
+    "zh-Hant": "米哈遊創作的《原神》前傳。遊戲主線開始前，柯萊來到蒙德，遇見偵察騎士安柏，她的過去也隨之揭開。",
+    "en": "miHoYo’s official Genshin Impact prequel, set before the game’s main story. Collei arrives in Mondstadt and meets outrider Amber, bringing her troubled past to light.",
+    "ja": "miHoYoによる『原神』の公式前日譚。ゲーム本編が始まる前、モンドにやってきたコレイは偵察騎士アンバーと出会い、その過去が少しずつ明かされる。",
+    "ko": "미호요의 《원신》 공식 프리퀄. 게임 본편이 시작되기 전, 몬드에 온 콜레이가 정찰 기사 엠버를 만나면서 콜레이의 과거가 드러난다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hans",
     "texts": {
       "description": {
-        "zh-Hans": "米哈游在《原神》官网发布的中文漫画，以游戏主线前的蒙德为背景，讲述安柏与柯莱的故事。",
-        "zh-Hant": "米哈遊在《原神》官網發布的中文漫畫，以遊戲主線前的蒙德為背景，講述安柏與柯萊的故事。",
-        "en": "miHoYo’s official Chinese-language Genshin Impact comic follows Amber and Collei in Mondstadt before the events of the main game.",
-        "ja": "miHoYo が『原神』の公式サイトで公開した中国語漫画。ゲーム本編に先立つモンドを舞台に、アンバーとコレイを描く。",
-        "ko": "미호요가 《원신》 공식 사이트에 공개한 중국어 만화로, 게임 본편 이전의 몬드에서 앰버와 콜레이의 이야기를 다룬다."
+        "zh-Hans": "米哈游创作的《原神》前传。游戏主线开始前，柯莱来到蒙德，与侦察骑士安柏相遇，她的往事也随之揭开。",
+        "zh-Hant": "米哈遊創作的《原神》前傳。遊戲主線開始前，柯萊來到蒙德，遇見偵察騎士安柏，她的過去也隨之揭開。",
+        "en": "miHoYo’s official Genshin Impact prequel, set before the game’s main story. Collei arrives in Mondstadt and meets outrider Amber, bringing her troubled past to light.",
+        "ja": "miHoYoによる『原神』の公式前日譚。ゲーム本編が始まる前、モンドにやってきたコレイは偵察騎士アンバーと出会い、その過去が少しずつ明かされる。",
+        "ko": "미호요의 《원신》 공식 프리퀄. 게임 본편이 시작되기 전, 몬드에 온 콜레이가 정찰 기사 엠버를 만나면서 콜레이의 과거가 드러난다."
       }
     }
   }

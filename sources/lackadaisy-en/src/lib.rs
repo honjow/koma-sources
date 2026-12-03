@@ -8,7 +8,7 @@ const CLIENT: &str = "Koma-Source-lackadaisy-en/0.1.0";
 const HAS_SETTINGS: bool = true;
 const HAS_FILTERS: bool = true;
 const ORDER_KEY: &str = "chapterOrder_ld";
-const DESCRIPTION: &str = "Lackadaisy is an English-language webcomic by Tracy Butler about anthropomorphic cats involved in the liquor trade in Prohibition-era St. Louis.";
+const DESCRIPTION: &str = "In Prohibition-era St. Louis, Rocky and his fellow cats run liquor for a speakeasy. Tracy J. Butler’s main story pairs meticulously drawn Jazz Age settings with gang rivalries and dry humor. The author rates it roughly PG-13.";
 const METADATA: &[u8] = include_bytes!("../metadata.json");
 const SOURCE_INFO: SourceInfo = SourceInfo {
     id: ID,

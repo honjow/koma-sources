@@ -34,11 +34,11 @@
     "defaultLocale": "en",
     "messages": {
       "source.description": {
-        "zh-Hans": "独立漫画自出版平台 NamiComi 的英语书目，收录创作者发布的作品，部分作品另有其他语种版本。",
-        "zh-Hant": "獨立漫畫自出版平台 NamiComi 的英語書目，收錄創作者發表的作品，部分作品另有其他語言版本。",
-        "en": "The English catalog of NamiComi, a platform for self-published comics. It lists works published by their creators, some of which also have editions in other languages.",
-        "ja": "漫画の自主出版プラットフォームNamiComiの英語作品一覧。作者が公開した漫画を収録し、一部の作品には他言語版もある。",
-        "ko": "만화 자가 출판 플랫폼 NamiComi의 영어 작품 목록이다. 창작자가 직접 공개한 만화를 수록하며, 일부 작품은 다른 언어로도 발행된다."
+        "zh-Hans": "独立作者自己发表的英文漫画里，都市怪谈可以紧挨着恋爱喜剧，短篇之外也有连载中的奇幻长篇。一些海外作品另有英文版。正文限公开章节。",
+        "zh-Hant": "獨立作者自行發表的英語漫畫裡，都市怪談和戀愛喜劇並排，短篇之外也有連載中的奇幻長篇。有些海外作品另有英文版，這裡可讀公開回次。",
+        "en": "Indie creators on NamiComi publish everything from urban horror and romantic comedy to long fantasy serials in English. Some stories are English editions of work from abroad. Reading here covers public chapters.",
+        "ja": "都市伝説ものからラブコメ、連載中の長編ファンタジーまで、NamiComiでは個人作家が英語で作品を発表している。海外作品の英訳もあり、読めるのは公開話。",
+        "ko": "NamiComi에서 독립 작가들이 영어로 발표한 만화는 도시 괴담과 로맨틱 코미디, 장편 판타지 연재까지 폭이 넓다. 다른 언어로 나온 만화의 영어판도 있으며 공개 회차를 읽을 수 있다."
       },
       "listing.popular": {
         "zh-Hans": "热门漫画",
@@ -393,24 +393,24 @@
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "独立漫画自出版平台 NamiComi 的英语书目，收录创作者发布的作品，部分作品另有其他语种版本。",
-    "zh-Hant": "獨立漫畫自出版平台 NamiComi 的英語書目，收錄創作者發表的作品，部分作品另有其他語言版本。",
-    "en": "The English catalog of NamiComi, a platform for self-published comics. It lists works published by their creators, some of which also have editions in other languages.",
-    "ja": "漫画の自主出版プラットフォームNamiComiの英語作品一覧。作者が公開した漫画を収録し、一部の作品には他言語版もある。",
-    "ko": "만화 자가 출판 플랫폼 NamiComi의 영어 작품 목록이다. 창작자가 직접 공개한 만화를 수록하며, 일부 작품은 다른 언어로도 발행된다."
+    "zh-Hans": "独立作者自己发表的英文漫画里，都市怪谈可以紧挨着恋爱喜剧，短篇之外也有连载中的奇幻长篇。一些海外作品另有英文版。正文限公开章节。",
+    "zh-Hant": "獨立作者自行發表的英語漫畫裡，都市怪談和戀愛喜劇並排，短篇之外也有連載中的奇幻長篇。有些海外作品另有英文版，這裡可讀公開回次。",
+    "en": "Indie creators on NamiComi publish everything from urban horror and romantic comedy to long fantasy serials in English. Some stories are English editions of work from abroad. Reading here covers public chapters.",
+    "ja": "都市伝説ものからラブコメ、連載中の長編ファンタジーまで、NamiComiでは個人作家が英語で作品を発表している。海外作品の英訳もあり、読めるのは公開話。",
+    "ko": "NamiComi에서 독립 작가들이 영어로 발표한 만화는 도시 괴담과 로맨틱 코미디, 장편 판타지 연재까지 폭이 넓다. 다른 언어로 나온 만화의 영어판도 있으며 공개 회차를 읽을 수 있다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "en",
     "texts": {
       "description": {
-        "zh-Hans": "独立漫画自出版平台 NamiComi 的英语书目，收录创作者发布的作品，部分作品另有其他语种版本。",
-        "zh-Hant": "獨立漫畫自出版平台 NamiComi 的英語書目，收錄創作者發表的作品，部分作品另有其他語言版本。",
-        "en": "The English catalog of NamiComi, a platform for self-published comics. It lists works published by their creators, some of which also have editions in other languages.",
-        "ja": "漫画の自主出版プラットフォームNamiComiの英語作品一覧。作者が公開した漫画を収録し、一部の作品には他言語版もある。",
-        "ko": "만화 자가 출판 플랫폼 NamiComi의 영어 작품 목록이다. 창작자가 직접 공개한 만화를 수록하며, 일부 작품은 다른 언어로도 발행된다."
+        "zh-Hans": "独立作者自己发表的英文漫画里，都市怪谈可以紧挨着恋爱喜剧，短篇之外也有连载中的奇幻长篇。一些海外作品另有英文版。正文限公开章节。",
+        "zh-Hant": "獨立作者自行發表的英語漫畫裡，都市怪談和戀愛喜劇並排，短篇之外也有連載中的奇幻長篇。有些海外作品另有英文版，這裡可讀公開回次。",
+        "en": "Indie creators on NamiComi publish everything from urban horror and romantic comedy to long fantasy serials in English. Some stories are English editions of work from abroad. Reading here covers public chapters.",
+        "ja": "都市伝説ものからラブコメ、連載中の長編ファンタジーまで、NamiComiでは個人作家が英語で作品を発表している。海外作品の英訳もあり、読めるのは公開話。",
+        "ko": "NamiComi에서 독립 작가들이 영어로 발표한 만화는 도시 괴담과 로맨틱 코미디, 장편 판타지 연재까지 폭이 넓다. 다른 언어로 나온 만화의 영어판도 있으며 공개 회차를 읽을 수 있다."
       }
     }
   },
-  "version": "0.1.2"
+  "version": "0.1.3"
 }

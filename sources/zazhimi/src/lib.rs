@@ -28,11 +28,11 @@ static mut URL_BUF: [u8; URL_CAP] = [0; URL_CAP];
 const SOURCE_INFO: SourceInfo = SourceInfo {
     id: "com.zazhimi.koma",
     name: "杂志迷",
-    version: "0.1.8",
+    version: "0.1.9",
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "杂志迷是日本生活与时尚杂志的中文档案网站，按期收录原刊及部分中文译本，涵盖服饰、美发与家居。",
+    description: "换季穿搭、日系发型和家居布置，可以直接翻日本生活时尚杂志的整期原刊。除了日文原版，还有部分中文译刊和往期合刊。",
     content_rating: "safe",
 };
 

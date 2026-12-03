@@ -23,32 +23,32 @@
     "defaultLocale": "zh-Hans",
     "messages": {
       "source.description": {
-        "zh-Hans": "爱看漫是中文网络漫画网站，收录中国大陆的玄幻连载和韩国奇幻条漫译本，常见主角成长题材。",
-        "zh-Hant": "愛看漫是中文網路漫畫網站，收錄中國大陸的玄幻連載和韓國奇幻條漫譯本，常見主角成長題材。",
-        "en": "iKanManhua is a Chinese-language webcomics site featuring mainland Chinese fantasy series and translations of Korean fantasy webtoons, often centered on a protagonist’s growth.",
-        "ja": "愛看漫は中国語のウェブ漫画サイトで、中国大陸の玄幻漫画と韓国のファンタジーウェブトゥーンの翻訳版を掲載する。主人公の成長を描いた連載が多い。",
-        "ko": "아이칸만은 중국어 웹만화 사이트로, 중국 본토의 현환 연재작과 한국 판타지 웹툰의 번역판을 수록한다. 주인공의 성장을 다룬 작품이 많다."
+        "zh-Hans": "从修炼升级的国产玄幻长篇，到画成彩色条漫的韩国奇幻译作，常见的是弱小主角一路逆袭的故事。含成人向作品，部分地区可能无法阅读。",
+        "zh-Hant": "從修練升級的中國玄幻長篇，到韓國彩色奇幻條漫的中文譯作，常見弱小主角一路翻身的故事。含成人向作品，部分地區可能無法閱讀。",
+        "en": "Underdogs grow into formidable heroes across long-running Chinese cultivation comics and Korean fantasy webtoons in Chinese translation. The catalog includes adult titles, and access may be restricted by region.",
+        "ja": "修行で力をつける中国の長編ファンタジーから、韓国のカラーウェブトゥーンの中国語訳まで、弱かった主人公が成り上がる物語が多い。成人向け作品を含み、地域によっては閲覧できない。",
+        "ko": "수련으로 성장하는 중국 장편 판타지부터 한국 컬러 판타지 웹툰의 중국어 번역본까지, 약한 주인공이 역경을 딛고 강해지는 이야기가 많다. 성인용 작품이 포함되어 있으며 지역에 따라 열람이 제한될 수 있다."
       }
     }
   },
-  "version": "0.1.7",
+  "version": "0.1.8",
   "localizedDescriptions": {
-    "zh-Hans": "爱看漫是中文网络漫画网站，收录中国大陆的玄幻连载和韩国奇幻条漫译本，常见主角成长题材。",
-    "zh-Hant": "愛看漫是中文網路漫畫網站，收錄中國大陸的玄幻連載和韓國奇幻條漫譯本，常見主角成長題材。",
-    "en": "iKanManhua is a Chinese-language webcomics site featuring mainland Chinese fantasy series and translations of Korean fantasy webtoons, often centered on a protagonist’s growth.",
-    "ja": "愛看漫は中国語のウェブ漫画サイトで、中国大陸の玄幻漫画と韓国のファンタジーウェブトゥーンの翻訳版を掲載する。主人公の成長を描いた連載が多い。",
-    "ko": "아이칸만은 중국어 웹만화 사이트로, 중국 본토의 현환 연재작과 한국 판타지 웹툰의 번역판을 수록한다. 주인공의 성장을 다룬 작품이 많다."
+    "zh-Hans": "从修炼升级的国产玄幻长篇，到画成彩色条漫的韩国奇幻译作，常见的是弱小主角一路逆袭的故事。含成人向作品，部分地区可能无法阅读。",
+    "zh-Hant": "從修練升級的中國玄幻長篇，到韓國彩色奇幻條漫的中文譯作，常見弱小主角一路翻身的故事。含成人向作品，部分地區可能無法閱讀。",
+    "en": "Underdogs grow into formidable heroes across long-running Chinese cultivation comics and Korean fantasy webtoons in Chinese translation. The catalog includes adult titles, and access may be restricted by region.",
+    "ja": "修行で力をつける中国の長編ファンタジーから、韓国のカラーウェブトゥーンの中国語訳まで、弱かった主人公が成り上がる物語が多い。成人向け作品を含み、地域によっては閲覧できない。",
+    "ko": "수련으로 성장하는 중국 장편 판타지부터 한국 컬러 판타지 웹툰의 중국어 번역본까지, 약한 주인공이 역경을 딛고 강해지는 이야기가 많다. 성인용 작품이 포함되어 있으며 지역에 따라 열람이 제한될 수 있다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hans",
     "texts": {
       "description": {
-        "zh-Hans": "爱看漫是中文网络漫画网站，收录中国大陆的玄幻连载和韩国奇幻条漫译本，常见主角成长题材。",
-        "zh-Hant": "愛看漫是中文網路漫畫網站，收錄中國大陸的玄幻連載和韓國奇幻條漫譯本，常見主角成長題材。",
-        "en": "iKanManhua is a Chinese-language webcomics site featuring mainland Chinese fantasy series and translations of Korean fantasy webtoons, often centered on a protagonist’s growth.",
-        "ja": "愛看漫は中国語のウェブ漫画サイトで、中国大陸の玄幻漫画と韓国のファンタジーウェブトゥーンの翻訳版を掲載する。主人公の成長を描いた連載が多い。",
-        "ko": "아이칸만은 중국어 웹만화 사이트로, 중국 본토의 현환 연재작과 한국 판타지 웹툰의 번역판을 수록한다. 주인공의 성장을 다룬 작품이 많다."
+        "zh-Hans": "从修炼升级的国产玄幻长篇，到画成彩色条漫的韩国奇幻译作，常见的是弱小主角一路逆袭的故事。含成人向作品，部分地区可能无法阅读。",
+        "zh-Hant": "從修練升級的中國玄幻長篇，到韓國彩色奇幻條漫的中文譯作，常見弱小主角一路翻身的故事。含成人向作品，部分地區可能無法閱讀。",
+        "en": "Underdogs grow into formidable heroes across long-running Chinese cultivation comics and Korean fantasy webtoons in Chinese translation. The catalog includes adult titles, and access may be restricted by region.",
+        "ja": "修行で力をつける中国の長編ファンタジーから、韓国のカラーウェブトゥーンの中国語訳まで、弱かった主人公が成り上がる物語が多い。成人向け作品を含み、地域によっては閲覧できない。",
+        "ko": "수련으로 성장하는 중국 장편 판타지부터 한국 컬러 판타지 웹툰의 중국어 번역본까지, 약한 주인공이 역경을 딛고 강해지는 이야기가 많다. 성인용 작품이 포함되어 있으며 지역에 따라 열람이 제한될 수 있다."
       }
     }
   }

@@ -64,7 +64,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "看漫畫是以中國大陸網路漫畫為主的中文平台，收錄網路小說改編的玄幻長篇，以及古風和都會戀愛作品。",
+    description: "中國長篇網漫有不少網路小說改編的玄幻與古風故事，也有都會戀愛連載。部分章節需在原站付費。",
     content_rating: "safe",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

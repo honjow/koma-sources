@@ -58,7 +58,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "熱辣漫畫是中文漫畫網站，收錄奇幻、校園戀愛及耽美、百合與女性向愛情漫畫。",
+    description: "校園戀愛、女性向奇幻和冒險長篇以中文逐話刊載，也能找到 BL 與百合。公開回次可直接閱讀，鎖定回次若有試閱，完整正文仍須在原站解鎖。部分作品為成人向。",
     content_rating: "nsfw",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

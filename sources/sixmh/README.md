@@ -2,7 +2,7 @@
 
 ## 书源简介
 
-六漫画兼顾都市异能、玄幻长篇国漫与日式异世界冒险，两种世界观随时换着追。
+都市异能和玄幻长篇占了不少篇幅，日式异世界冒险也有中文译本。连载逐话更新，已下架的作品可能还看得到书名，正文已经撤下。书目整体标为成人向。
 
 规范源 `com.sixmh.koma`，中文内容，按当前 Keiyoushi 元数据为 NSFW；实测用量未知。实现参考：Keiyoushi extensions-source `10f06eb833af5990bc5470c84c5e93edc159ad4e` 的 SixMH.kt/Crypto.kt 与 MCCMSWeb.kt/config（上游 Apache-2.0）。源合同与有限原生验收边界分别记录如下。
 

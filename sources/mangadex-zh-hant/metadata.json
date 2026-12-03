@@ -1,23 +1,23 @@
 {
-  "version": "0.1.21",
+  "version": "0.1.22",
   "supportsFilters": false,
   "localizedDescriptions": {
-    "zh-Hans": "多语言漫画平台 MangaDex 的繁体中文分区，收录社区上传的繁体中文译本，并标注各章节的译组。",
-    "zh-Hant": "多語言漫畫平台 MangaDex 的繁體中文分區，收錄社群上傳的繁體中文譯本，並標註各章節的譯組。",
-    "en": "The Traditional Chinese section of MangaDex lists community-uploaded translations and credits their translation groups by chapter.",
-    "ja": "多言語漫画プラットフォーム MangaDex の繁体字中国語部門。コミュニティが投稿した翻訳版を掲載し、各話に翻訳グループを記載する。",
-    "ko": "다국어 만화 플랫폼 MangaDex의 중국어 번체 섹션으로, 커뮤니티가 올린 번체 번역본을 수록하고 회차별 번역팀을 표기한다."
+    "zh-Hans": "想读繁体中文译本，可以从社区上传的日漫和其他地区作品挑起。同一话可能有不同译组的版本，可读的是 MangaDex 站内刊载的章节。",
+    "zh-Hant": "想讀繁體中文譯本，可以從社群上傳的日漫與各地漫畫挑起。同一話可能有不同翻譯組的版本，可讀的是 MangaDex 站內刊載的章節。",
+    "en": "Looking for Traditional Chinese translations? Community uploads cover Japanese manga and comics from elsewhere, sometimes with several groups’ takes on the same chapter. You can read chapters hosted on MangaDex itself.",
+    "ja": "繁体字中国語で漫画を読みたいときに。日本など各地の作品を有志が翻訳しており、同じ話に複数の訳が並ぶこともある。読めるのはMangaDex内で公開されている話。",
+    "ko": "번체 중국어로 옮긴 일본 만화와 여러 지역의 만화를 볼 수 있다. 번역팀마다 같은 회차의 판본을 올리기도 하며, MangaDex에 직접 올라온 회차를 읽을 수 있다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hant",
     "texts": {
       "description": {
-        "zh-Hans": "多语言漫画平台 MangaDex 的繁体中文分区，收录社区上传的繁体中文译本，并标注各章节的译组。",
-        "zh-Hant": "多語言漫畫平台 MangaDex 的繁體中文分區，收錄社群上傳的繁體中文譯本，並標註各章節的譯組。",
-        "en": "The Traditional Chinese section of MangaDex lists community-uploaded translations and credits their translation groups by chapter.",
-        "ja": "多言語漫画プラットフォーム MangaDex の繁体字中国語部門。コミュニティが投稿した翻訳版を掲載し、各話に翻訳グループを記載する。",
-        "ko": "다국어 만화 플랫폼 MangaDex의 중국어 번체 섹션으로, 커뮤니티가 올린 번체 번역본을 수록하고 회차별 번역팀을 표기한다."
+        "zh-Hans": "想读繁体中文译本，可以从社区上传的日漫和其他地区作品挑起。同一话可能有不同译组的版本，可读的是 MangaDex 站内刊载的章节。",
+        "zh-Hant": "想讀繁體中文譯本，可以從社群上傳的日漫與各地漫畫挑起。同一話可能有不同翻譯組的版本，可讀的是 MangaDex 站內刊載的章節。",
+        "en": "Looking for Traditional Chinese translations? Community uploads cover Japanese manga and comics from elsewhere, sometimes with several groups’ takes on the same chapter. You can read chapters hosted on MangaDex itself.",
+        "ja": "繁体字中国語で漫画を読みたいときに。日本など各地の作品を有志が翻訳しており、同じ話に複数の訳が並ぶこともある。読めるのはMangaDex内で公開されている話。",
+        "ko": "번체 중국어로 옮긴 일본 만화와 여러 지역의 만화를 볼 수 있다. 번역팀마다 같은 회차의 판본을 올리기도 하며, MangaDex에 직접 올라온 회차를 읽을 수 있다."
       }
     }
   },
@@ -49,11 +49,11 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "多语言漫画平台 MangaDex 的繁体中文分区，收录社区上传的繁体中文译本，并标注各章节的译组。",
-        "zh-Hant": "多語言漫畫平台 MangaDex 的繁體中文分區，收錄社群上傳的繁體中文譯本，並標註各章節的譯組。",
-        "en": "The Traditional Chinese section of MangaDex lists community-uploaded translations and credits their translation groups by chapter.",
-        "ja": "多言語漫画プラットフォーム MangaDex の繁体字中国語部門。コミュニティが投稿した翻訳版を掲載し、各話に翻訳グループを記載する。",
-        "ko": "다국어 만화 플랫폼 MangaDex의 중국어 번체 섹션으로, 커뮤니티가 올린 번체 번역본을 수록하고 회차별 번역팀을 표기한다."
+        "zh-Hans": "想读繁体中文译本，可以从社区上传的日漫和其他地区作品挑起。同一话可能有不同译组的版本，可读的是 MangaDex 站内刊载的章节。",
+        "zh-Hant": "想讀繁體中文譯本，可以從社群上傳的日漫與各地漫畫挑起。同一話可能有不同翻譯組的版本，可讀的是 MangaDex 站內刊載的章節。",
+        "en": "Looking for Traditional Chinese translations? Community uploads cover Japanese manga and comics from elsewhere, sometimes with several groups’ takes on the same chapter. You can read chapters hosted on MangaDex itself.",
+        "ja": "繁体字中国語で漫画を読みたいときに。日本など各地の作品を有志が翻訳しており、同じ話に複数の訳が並ぶこともある。読めるのはMangaDex内で公開されている話。",
+        "ko": "번체 중국어로 옮긴 일본 만화와 여러 지역의 만화를 볼 수 있다. 번역팀마다 같은 회차의 판본을 올리기도 하며, MangaDex에 직접 올라온 회차를 읽을 수 있다."
       }
     }
   }

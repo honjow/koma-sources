@@ -4,20 +4,20 @@
     "defaultLocale": "en",
     "texts": {
       "description": {
-        "zh-Hans": "日本集英社《周刊花花公子》官方网站的写真专栏，刊载写真艺人的棚拍、外景肖像及日语访谈。",
-        "zh-Hant": "日本集英社《週刊花花公子》官方網站的寫真專欄，刊載寫真藝人的棚拍、外景肖像及日語專訪。",
-        "en": "Shueisha's Weekly Playboy website runs a gravure section with studio and location portraits and interviews in Japanese.",
-        "ja": "集英社の『週刊プレイボーイ』公式サイトのグラビア欄。グラビアで活動するタレントのスタジオ・ロケ写真やインタビューを掲載する。",
-        "ko": "슈에이샤의 《주간 플레이보이》 공식 웹사이트 화보 코너로, 그라비아 모델의 스튜디오 및 야외 사진과 일본어 인터뷰를 싣는다."
+        "zh-Hans": "集英社《周刊 Playboy》的公开写真，从摄影棚里的肖像到外景成片，有时还配艺人或摄影师的日文访谈。这一档案按报道收录组照，部分专题含裸露与成人题材。",
+        "zh-Hant": "集英社《週刊 Playboy》的公開寫真，有棚拍肖像和外景作品，部分報導附藝人或攝影師的日文訪談。組照隨報導刊出，部分專題含裸露與成人題材。",
+        "en": "Shueisha’s Weekly Playboy groups studio and location portraits into public photo features, sometimes alongside Japanese interviews with the people in front of or behind the camera. Some galleries include nudity or adult themes.",
+        "ja": "集英社『週刊プレイボーイ』が公開するグラビア写真。スタジオ撮影やロケのカットが記事ごとにまとまり、モデルや撮影者へのインタビューが付くこともある。ヌードや成人向けの話題を含む特集もある。",
+        "ko": "슈에이샤 《주간 플레이보이》의 공개 화보에는 스튜디오 초상 사진과 야외 촬영 사진이 기사별로 실린다. 모델이나 사진가의 일본어 인터뷰가 붙는 경우도 있다. 일부 특집에는 누드나 성인 소재가 포함된다."
       }
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "日本集英社《周刊花花公子》官方网站的写真专栏，刊载写真艺人的棚拍、外景肖像及日语访谈。",
-    "zh-Hant": "日本集英社《週刊花花公子》官方網站的寫真專欄，刊載寫真藝人的棚拍、外景肖像及日語專訪。",
-    "en": "Shueisha's Weekly Playboy website runs a gravure section with studio and location portraits and interviews in Japanese.",
-    "ja": "集英社の『週刊プレイボーイ』公式サイトのグラビア欄。グラビアで活動するタレントのスタジオ・ロケ写真やインタビューを掲載する。",
-    "ko": "슈에이샤의 《주간 플레이보이》 공식 웹사이트 화보 코너로, 그라비아 모델의 스튜디오 및 야외 사진과 일본어 인터뷰를 싣는다."
+    "zh-Hans": "集英社《周刊 Playboy》的公开写真，从摄影棚里的肖像到外景成片，有时还配艺人或摄影师的日文访谈。这一档案按报道收录组照，部分专题含裸露与成人题材。",
+    "zh-Hant": "集英社《週刊 Playboy》的公開寫真，有棚拍肖像和外景作品，部分報導附藝人或攝影師的日文訪談。組照隨報導刊出，部分專題含裸露與成人題材。",
+    "en": "Shueisha’s Weekly Playboy groups studio and location portraits into public photo features, sometimes alongside Japanese interviews with the people in front of or behind the camera. Some galleries include nudity or adult themes.",
+    "ja": "集英社『週刊プレイボーイ』が公開するグラビア写真。スタジオ撮影やロケのカットが記事ごとにまとまり、モデルや撮影者へのインタビューが付くこともある。ヌードや成人向けの話題を含む特集もある。",
+    "ko": "슈에이샤 《주간 플레이보이》의 공개 화보에는 스튜디오 초상 사진과 야외 촬영 사진이 기사별로 실린다. 모델이나 사진가의 일본어 인터뷰가 붙는 경우도 있다. 일부 특집에는 누드나 성인 소재가 포함된다."
   },
   "useSearchForFilters": false,
   "id": "com.wpb.gravure.ja.koma",
@@ -25,7 +25,7 @@
   "homepage": "https://wpb.shueisha.co.jp/gravure/news/photo/",
   "language": "ja",
   "author": "Koma source contributors",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "minAppVersion": "1.5.5",
   "icon": "icon.png",
   "nsfw": true,
@@ -199,11 +199,11 @@
         "ko": "週プレNEWS グラビア"
       },
       "source.description": {
-        "zh-Hans": "日本集英社《周刊花花公子》官方网站的写真专栏，刊载写真艺人的棚拍、外景肖像及日语访谈。",
-        "zh-Hant": "日本集英社《週刊花花公子》官方網站的寫真專欄，刊載寫真藝人的棚拍、外景肖像及日語專訪。",
-        "en": "Shueisha's Weekly Playboy website runs a gravure section with studio and location portraits and interviews in Japanese.",
-        "ja": "集英社の『週刊プレイボーイ』公式サイトのグラビア欄。グラビアで活動するタレントのスタジオ・ロケ写真やインタビューを掲載する。",
-        "ko": "슈에이샤의 《주간 플레이보이》 공식 웹사이트 화보 코너로, 그라비아 모델의 스튜디오 및 야외 사진과 일본어 인터뷰를 싣는다."
+        "zh-Hans": "集英社《周刊 Playboy》的公开写真，从摄影棚里的肖像到外景成片，有时还配艺人或摄影师的日文访谈。这一档案按报道收录组照，部分专题含裸露与成人题材。",
+        "zh-Hant": "集英社《週刊 Playboy》的公開寫真，有棚拍肖像和外景作品，部分報導附藝人或攝影師的日文訪談。組照隨報導刊出，部分專題含裸露與成人題材。",
+        "en": "Shueisha’s Weekly Playboy groups studio and location portraits into public photo features, sometimes alongside Japanese interviews with the people in front of or behind the camera. Some galleries include nudity or adult themes.",
+        "ja": "集英社『週刊プレイボーイ』が公開するグラビア写真。スタジオ撮影やロケのカットが記事ごとにまとまり、モデルや撮影者へのインタビューが付くこともある。ヌードや成人向けの話題を含む特集もある。",
+        "ko": "슈에이샤 《주간 플레이보이》의 공개 화보에는 스튜디오 초상 사진과 야외 촬영 사진이 기사별로 실린다. 모델이나 사진가의 일본어 인터뷰가 붙는 경우도 있다. 일부 특집에는 누드나 성인 소재가 포함된다."
       }
     }
   }

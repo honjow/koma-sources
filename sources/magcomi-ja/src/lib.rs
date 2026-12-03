@@ -38,7 +38,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     language: "ja",
     version: env!("CARGO_PKG_VERSION"),
     api_version: "0.2",
-    description: "マグコミは日本の出版社マッグガーデンが運営するウェブ漫画サイト。オリジナル連載、ライトノベルの漫画化作品、読み切りを掲載する。",
+    description: "前世の才能を引き出す『リィンカーネーションの花弁』や、貴族の少年として新たな人生を歩む『転生貴族の異世界冒険録』を掲載するマッグガーデンの漫画誌。新人賞の読み切りもあり、一部の話は配信元での購入が必要。",
     author: "Koma source contributors",
     content_rating: "mixed",
 };

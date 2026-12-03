@@ -39,7 +39,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "迷雾漫画是中文漫画网站，主要收录韩国条漫的中文译本，涵盖男男恋爱与女女恋爱题材。",
+    description: "韩国 BL 和 GL 条漫以中文译本按话连载，有些作品还刊载番外和作者后记。浏览和阅读须先在原站登录，锁定话依原站权限开放。部分内容为成人向。",
     content_rating: "nsfw",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

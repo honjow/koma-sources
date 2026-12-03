@@ -1,5 +1,5 @@
 {
-  "version": "0.1.2",
+  "version": "0.1.3",
   "icon": "icon.png",
   "homepage": "https://tonarinoyj.jp",
   "minAppVersion": "1.5.5",
@@ -140,11 +140,11 @@
         "ko": "옆자리 영 점프"
       },
       "source.description": {
-        "zh-Hans": "集英社运营的日本青年网络漫画平台，刊载原创连载与短篇，也是村田雄介重制版《一拳超人》的首发网站。",
-        "zh-Hant": "集英社營運的日本青年網路漫畫平台，刊載原創連載與短篇，也是村田雄介重製版《一拳超人》的首發網站。",
-        "en": "Shueisha's Japanese web manga platform for seinen series and one-shots, where Yusuke Murata's remake of One-Punch Man debuted.",
-        "ja": "集英社が運営する青年向けウェブ漫画サイト。オリジナル連載と読み切りを掲載し、村田雄介による『ワンパンマン』の連載が始まった。",
-        "ko": "슈에이샤가 운영하는 일본 청년 만화 사이트로, 창작 연재작과 단편을 싣는다. 무라타 유스케가 그린 《원펀맨》 리메이크의 연재가 시작된 곳이다."
+        "zh-Hans": "埼玉一拳就能结束战斗，反倒找不到值得认真打的对手。ONE 原作、村田雄介作画的《一拳超人》从这里开始连载，集英社还刊载风格各异的青年漫画与独立短篇。可读原站公开的日文章节。",
+        "zh-Hant": "埼玉一拳就能結束戰鬥，反而找不到值得認真打的對手。ONE 原作、村田雄介作畫的《一拳超人》從這裡開始連載，集英社也刊登風格各異的青年漫畫與一話完結短篇。可讀原站公開的日文章節。",
+        "en": "Saitama can end any fight with a single punch, which makes a worthy opponent hard to find. ONE and Yusuke Murata’s One-Punch Man remake began here. Shueisha also publishes a range of other seinen serials and one-shots. Reading is limited to public chapters in Japanese.",
+        "ja": "一撃で勝負がつくほど強くなったサイタマは、本気で戦える相手が見つからない。ONE原作・村田雄介作画の『ワンパンマン』が連載を始めた集英社のレーベルで、さまざまな青年漫画や読み切りも並ぶ。日本語の公開話を読める。",
+        "ko": "한 방이면 싸움이 끝나는 사이타마는 진심으로 맞설 상대를 찾기가 어렵다. ONE이 원작을 쓰고 무라타 유스케가 그린 《원펀맨》 리메이크가 이곳에서 연재를 시작했다. 슈에이샤의 다른 청년 만화와 단편도 일본어 공개 회차를 읽을 수 있다."
       },
       "listing.popular": {
         "zh-Hans": "热门连载",
@@ -237,19 +237,19 @@
     "defaultLocale": "ja",
     "texts": {
       "description": {
-        "zh-Hans": "集英社运营的日本青年网络漫画平台，刊载原创连载与短篇，也是村田雄介重制版《一拳超人》的首发网站。",
-        "zh-Hant": "集英社營運的日本青年網路漫畫平台，刊載原創連載與短篇，也是村田雄介重製版《一拳超人》的首發網站。",
-        "en": "Shueisha's Japanese web manga platform for seinen series and one-shots, where Yusuke Murata's remake of One-Punch Man debuted.",
-        "ja": "集英社が運営する青年向けウェブ漫画サイト。オリジナル連載と読み切りを掲載し、村田雄介による『ワンパンマン』の連載が始まった。",
-        "ko": "슈에이샤가 운영하는 일본 청년 만화 사이트로, 창작 연재작과 단편을 싣는다. 무라타 유스케가 그린 《원펀맨》 리메이크의 연재가 시작된 곳이다."
+        "zh-Hans": "埼玉一拳就能结束战斗，反倒找不到值得认真打的对手。ONE 原作、村田雄介作画的《一拳超人》从这里开始连载，集英社还刊载风格各异的青年漫画与独立短篇。可读原站公开的日文章节。",
+        "zh-Hant": "埼玉一拳就能結束戰鬥，反而找不到值得認真打的對手。ONE 原作、村田雄介作畫的《一拳超人》從這裡開始連載，集英社也刊登風格各異的青年漫畫與一話完結短篇。可讀原站公開的日文章節。",
+        "en": "Saitama can end any fight with a single punch, which makes a worthy opponent hard to find. ONE and Yusuke Murata’s One-Punch Man remake began here. Shueisha also publishes a range of other seinen serials and one-shots. Reading is limited to public chapters in Japanese.",
+        "ja": "一撃で勝負がつくほど強くなったサイタマは、本気で戦える相手が見つからない。ONE原作・村田雄介作画の『ワンパンマン』が連載を始めた集英社のレーベルで、さまざまな青年漫画や読み切りも並ぶ。日本語の公開話を読める。",
+        "ko": "한 방이면 싸움이 끝나는 사이타마는 진심으로 맞설 상대를 찾기가 어렵다. ONE이 원작을 쓰고 무라타 유스케가 그린 《원펀맨》 리메이크가 이곳에서 연재를 시작했다. 슈에이샤의 다른 청년 만화와 단편도 일본어 공개 회차를 읽을 수 있다."
       }
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "集英社运营的日本青年网络漫画平台，刊载原创连载与短篇，也是村田雄介重制版《一拳超人》的首发网站。",
-    "zh-Hant": "集英社營運的日本青年網路漫畫平台，刊載原創連載與短篇，也是村田雄介重製版《一拳超人》的首發網站。",
-    "en": "Shueisha's Japanese web manga platform for seinen series and one-shots, where Yusuke Murata's remake of One-Punch Man debuted.",
-    "ja": "集英社が運営する青年向けウェブ漫画サイト。オリジナル連載と読み切りを掲載し、村田雄介による『ワンパンマン』の連載が始まった。",
-    "ko": "슈에이샤가 운영하는 일본 청년 만화 사이트로, 창작 연재작과 단편을 싣는다. 무라타 유스케가 그린 《원펀맨》 리메이크의 연재가 시작된 곳이다."
+    "zh-Hans": "埼玉一拳就能结束战斗，反倒找不到值得认真打的对手。ONE 原作、村田雄介作画的《一拳超人》从这里开始连载，集英社还刊载风格各异的青年漫画与独立短篇。可读原站公开的日文章节。",
+    "zh-Hant": "埼玉一拳就能結束戰鬥，反而找不到值得認真打的對手。ONE 原作、村田雄介作畫的《一拳超人》從這裡開始連載，集英社也刊登風格各異的青年漫畫與一話完結短篇。可讀原站公開的日文章節。",
+    "en": "Saitama can end any fight with a single punch, which makes a worthy opponent hard to find. ONE and Yusuke Murata’s One-Punch Man remake began here. Shueisha also publishes a range of other seinen serials and one-shots. Reading is limited to public chapters in Japanese.",
+    "ja": "一撃で勝負がつくほど強くなったサイタマは、本気で戦える相手が見つからない。ONE原作・村田雄介作画の『ワンパンマン』が連載を始めた集英社のレーベルで、さまざまな青年漫画や読み切りも並ぶ。日本語の公開話を読める。",
+    "ko": "한 방이면 싸움이 끝나는 사이타마는 진심으로 맞설 상대를 찾기가 어렵다. ONE이 원작을 쓰고 무라타 유스케가 그린 《원펀맨》 리메이크가 이곳에서 연재를 시작했다. 슈에이샤의 다른 청년 만화와 단편도 일본어 공개 회차를 읽을 수 있다."
   }
 }

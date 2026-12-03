@@ -4,7 +4,7 @@
   "homepage": "https://www.inside-games.jp/category/cosplay/",
   "language": "ja",
   "author": "Koma source contributors",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "minAppVersion": "1.5.5",
   "icon": "icon.png",
   "useSearchForFilters": false,
@@ -207,31 +207,31 @@
         "ko": "インサイド コスプレ"
       },
       "source.description": {
-        "zh-Hans": "日本游戏媒体《Inside Games》的日语角色扮演专栏，刊载日本及海外漫展的现场摄影和人物报道。",
-        "zh-Hant": "日本遊戲媒體《Inside Games》的日語角色扮演專欄，刊載日本及海外漫展的現場攝影和人物報導。",
-        "en": "The Japanese-language cosplay section of gaming outlet Inside Games publishes convention photography and profiles of cosplayers from events in Japan and abroad.",
-        "ja": "日本のゲームメディア「インサイド」のコスプレ欄は、国内外のイベントの会場写真やコスプレイヤーの人物記事を日本語で掲載する。",
-        "ko": "일본 게임 매체 인사이드의 일본어 코스프레 코너는 일본과 해외 행사 현장 사진 및 코스프레 참가자에 관한 인물 기사를 게재한다."
+        "zh-Hans": "日本游戏媒体 Inside Games 的漫展现场报道和扮装人像，从日本会场的返图到台湾等地 Cosplayer 的专题都有，部分服装较为大胆。",
+        "zh-Hant": "日本遊戲媒體 Inside Games 的漫展現場報導與 Cosplay 人像，從日本會場的活動照到台灣等地 Cosplayer 的專題都有，部分服裝較為大膽。",
+        "en": "Inside Games covers cosplay in photos, from convention-floor galleries in Japan to portrait features on cosplayers from Taiwan and elsewhere. Some costumes are revealing.",
+        "ja": "ゲームメディア「インサイド」が届けるコスプレの写真記事。日本のイベント会場で撮った写真から、台湾などのコスプレイヤーに焦点を当てた特集まで。露出の多い衣装も登場する。",
+        "ko": "일본 게임 매체 인사이드 게임즈의 코스프레 사진 기사. 일본 행사장의 현장 사진부터 대만 등지의 코스어를 조명한 인물 화보까지 담았다. 노출이 있는 의상도 일부 등장한다."
       }
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "日本游戏媒体《Inside Games》的日语角色扮演专栏，刊载日本及海外漫展的现场摄影和人物报道。",
-    "zh-Hant": "日本遊戲媒體《Inside Games》的日語角色扮演專欄，刊載日本及海外漫展的現場攝影和人物報導。",
-    "en": "The Japanese-language cosplay section of gaming outlet Inside Games publishes convention photography and profiles of cosplayers from events in Japan and abroad.",
-    "ja": "日本のゲームメディア「インサイド」のコスプレ欄は、国内外のイベントの会場写真やコスプレイヤーの人物記事を日本語で掲載する。",
-    "ko": "일본 게임 매체 인사이드의 일본어 코스프레 코너는 일본과 해외 행사 현장 사진 및 코스프레 참가자에 관한 인물 기사를 게재한다."
+    "zh-Hans": "日本游戏媒体 Inside Games 的漫展现场报道和扮装人像，从日本会场的返图到台湾等地 Cosplayer 的专题都有，部分服装较为大胆。",
+    "zh-Hant": "日本遊戲媒體 Inside Games 的漫展現場報導與 Cosplay 人像，從日本會場的活動照到台灣等地 Cosplayer 的專題都有，部分服裝較為大膽。",
+    "en": "Inside Games covers cosplay in photos, from convention-floor galleries in Japan to portrait features on cosplayers from Taiwan and elsewhere. Some costumes are revealing.",
+    "ja": "ゲームメディア「インサイド」が届けるコスプレの写真記事。日本のイベント会場で撮った写真から、台湾などのコスプレイヤーに焦点を当てた特集まで。露出の多い衣装も登場する。",
+    "ko": "일본 게임 매체 인사이드 게임즈의 코스프레 사진 기사. 일본 행사장의 현장 사진부터 대만 등지의 코스어를 조명한 인물 화보까지 담았다. 노출이 있는 의상도 일부 등장한다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "en",
     "texts": {
       "description": {
-        "zh-Hans": "日本游戏媒体《Inside Games》的日语角色扮演专栏，刊载日本及海外漫展的现场摄影和人物报道。",
-        "zh-Hant": "日本遊戲媒體《Inside Games》的日語角色扮演專欄，刊載日本及海外漫展的現場攝影和人物報導。",
-        "en": "The Japanese-language cosplay section of gaming outlet Inside Games publishes convention photography and profiles of cosplayers from events in Japan and abroad.",
-        "ja": "日本のゲームメディア「インサイド」のコスプレ欄は、国内外のイベントの会場写真やコスプレイヤーの人物記事を日本語で掲載する。",
-        "ko": "일본 게임 매체 인사이드의 일본어 코스프레 코너는 일본과 해외 행사 현장 사진 및 코스프레 참가자에 관한 인물 기사를 게재한다."
+        "zh-Hans": "日本游戏媒体 Inside Games 的漫展现场报道和扮装人像，从日本会场的返图到台湾等地 Cosplayer 的专题都有，部分服装较为大胆。",
+        "zh-Hant": "日本遊戲媒體 Inside Games 的漫展現場報導與 Cosplay 人像，從日本會場的活動照到台灣等地 Cosplayer 的專題都有，部分服裝較為大膽。",
+        "en": "Inside Games covers cosplay in photos, from convention-floor galleries in Japan to portrait features on cosplayers from Taiwan and elsewhere. Some costumes are revealing.",
+        "ja": "ゲームメディア「インサイド」が届けるコスプレの写真記事。日本のイベント会場で撮った写真から、台湾などのコスプレイヤーに焦点を当てた特集まで。露出の多い衣装も登場する。",
+        "ko": "일본 게임 매체 인사이드 게임즈의 코스프레 사진 기사. 일본 행사장의 현장 사진부터 대만 등지의 코스어를 조명한 인물 화보까지 담았다. 노출이 있는 의상도 일부 등장한다."
       }
     }
   }

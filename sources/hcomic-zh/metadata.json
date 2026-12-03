@@ -10,32 +10,32 @@
     "defaultLocale": "zh-Hans",
     "messages": {
       "source.description": {
-        "zh-Hans": "H-Comic 是中文成人漫画网站，主要收录全彩漫画，作品多以独立图册形式刊载。",
-        "zh-Hant": "H-Comic 是中文成人漫畫網站，主要收錄全彩漫畫，作品多以獨立圖冊形式刊載。",
-        "en": "H-Comic is a Chinese-language adult comics site whose catalogue consists mainly of full-color works presented as individual albums.",
-        "ja": "H-Comicは中国語の成人向け漫画サイトで、フルカラー漫画を中心に、作品ごとに一冊の形で掲載する。",
-        "ko": "H-Comic은 중국어 성인 만화 사이트로, 풀컬러 만화를 주로 수록하며 작품 대부분이 개별 앨범 단위로 게시된다."
+        "zh-Hans": "以中文全彩成人漫画为主，多数作品以独立图册刊载，一册收录成组画页。",
+        "zh-Hant": "以中文全彩成人漫畫為主，多數作品以獨立圖冊刊載，一冊收錄成組畫頁。",
+        "en": "The catalogue focuses on full-color adult comics in Chinese. Most appear as standalone galleries that group a set of pages together.",
+        "ja": "中国語の成人向けカラー漫画が中心。多くは複数のページをまとめた個別の画像集として掲載される。",
+        "ko": "중국어 컬러 성인 만화가 중심이다. 대부분 여러 페이지를 한데 묶은 개별 화첩으로 실린다."
       }
     }
   },
-  "version": "0.1.7",
+  "version": "0.1.8",
   "localizedDescriptions": {
-    "zh-Hans": "H-Comic 是中文成人漫画网站，主要收录全彩漫画，作品多以独立图册形式刊载。",
-    "zh-Hant": "H-Comic 是中文成人漫畫網站，主要收錄全彩漫畫，作品多以獨立圖冊形式刊載。",
-    "en": "H-Comic is a Chinese-language adult comics site whose catalogue consists mainly of full-color works presented as individual albums.",
-    "ja": "H-Comicは中国語の成人向け漫画サイトで、フルカラー漫画を中心に、作品ごとに一冊の形で掲載する。",
-    "ko": "H-Comic은 중국어 성인 만화 사이트로, 풀컬러 만화를 주로 수록하며 작품 대부분이 개별 앨범 단위로 게시된다."
+    "zh-Hans": "以中文全彩成人漫画为主，多数作品以独立图册刊载，一册收录成组画页。",
+    "zh-Hant": "以中文全彩成人漫畫為主，多數作品以獨立圖冊刊載，一冊收錄成組畫頁。",
+    "en": "The catalogue focuses on full-color adult comics in Chinese. Most appear as standalone galleries that group a set of pages together.",
+    "ja": "中国語の成人向けカラー漫画が中心。多くは複数のページをまとめた個別の画像集として掲載される。",
+    "ko": "중국어 컬러 성인 만화가 중심이다. 대부분 여러 페이지를 한데 묶은 개별 화첩으로 실린다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hans",
     "texts": {
       "description": {
-        "zh-Hans": "H-Comic 是中文成人漫画网站，主要收录全彩漫画，作品多以独立图册形式刊载。",
-        "zh-Hant": "H-Comic 是中文成人漫畫網站，主要收錄全彩漫畫，作品多以獨立圖冊形式刊載。",
-        "en": "H-Comic is a Chinese-language adult comics site whose catalogue consists mainly of full-color works presented as individual albums.",
-        "ja": "H-Comicは中国語の成人向け漫画サイトで、フルカラー漫画を中心に、作品ごとに一冊の形で掲載する。",
-        "ko": "H-Comic은 중국어 성인 만화 사이트로, 풀컬러 만화를 주로 수록하며 작품 대부분이 개별 앨범 단위로 게시된다."
+        "zh-Hans": "以中文全彩成人漫画为主，多数作品以独立图册刊载，一册收录成组画页。",
+        "zh-Hant": "以中文全彩成人漫畫為主，多數作品以獨立圖冊刊載，一冊收錄成組畫頁。",
+        "en": "The catalogue focuses on full-color adult comics in Chinese. Most appear as standalone galleries that group a set of pages together.",
+        "ja": "中国語の成人向けカラー漫画が中心。多くは複数のページをまとめた個別の画像集として掲載される。",
+        "ko": "중국어 컬러 성인 만화가 중심이다. 대부분 여러 페이지를 한데 묶은 개별 화첩으로 실린다."
       }
     }
   }

@@ -17,38 +17,48 @@
   },
   "homepage": "https://comic.acgn.cc",
   "chapterOrder": "newest_first",
-  "requestLimits": [{"group":"main", "permits":2, "periodMs":1000, "hosts":["comic.acgn.cc"], "oncePerRequest":true}],
+  "requestLimits": [
+    {
+      "group": "main",
+      "permits": 2,
+      "periodMs": 1000,
+      "hosts": [
+        "comic.acgn.cc"
+      ],
+      "oncePerRequest": true
+    }
+  ],
   "localization": {
     "version": 1,
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "动漫戏说是繁体中文漫画网站，设有高清单行本专栏，另收录画集和四格漫画。",
-        "zh-Hant": "動漫戲說是繁體中文漫畫網站，設有高畫質單行本專欄，另收錄畫集與四格漫畫。",
-        "en": "ACGN Comic is a Traditional Chinese comics site with a section for high-resolution collected volumes. Its catalog also includes art books and four-panel comics.",
-        "ja": "動漫戲說は繁体字中国語の漫画サイト。高解像度の単行本を扱う専用コーナーがあり、画集や四コマ漫画も収録する。",
-        "ko": "動漫戲說는 번체 중국어 만화 사이트다. 고해상도 단행본 전용 코너를 운영하며 화집과 4컷 만화도 수록한다."
+        "zh-Hans": "除常规连载外，还收录不少单行本、四格漫画与插画集。",
+        "zh-Hant": "除常規連載外，還收錄不少單行本、四格漫畫與插畫集。",
+        "en": "Alongside regular serials, gathers collected volumes, four-panel comics, and illustration artbooks.",
+        "ja": "通常の連載作品に加えて、単行本、4コマ漫画、イラスト集などもまとめられている。",
+        "ko": "일반 연재작 외에도 단행본과 4컷 만화, 일러스트 화집을 함께 수록하고 있다."
       }
     }
   },
-  "version": "0.1.7",
+  "version": "0.1.8",
   "localizedDescriptions": {
-    "zh-Hans": "动漫戏说是繁体中文漫画网站，设有高清单行本专栏，另收录画集和四格漫画。",
-    "zh-Hant": "動漫戲說是繁體中文漫畫網站，設有高畫質單行本專欄，另收錄畫集與四格漫畫。",
-    "en": "ACGN Comic is a Traditional Chinese comics site with a section for high-resolution collected volumes. Its catalog also includes art books and four-panel comics.",
-    "ja": "動漫戲說は繁体字中国語の漫画サイト。高解像度の単行本を扱う専用コーナーがあり、画集や四コマ漫画も収録する。",
-    "ko": "動漫戲說는 번체 중국어 만화 사이트다. 고해상도 단행본 전용 코너를 운영하며 화집과 4컷 만화도 수록한다."
+    "zh-Hans": "除常规连载外，还收录不少单行本、四格漫画与插画集。",
+    "zh-Hant": "除常規連載外，還收錄不少單行本、四格漫畫與插畫集。",
+    "en": "Alongside regular serials, gathers collected volumes, four-panel comics, and illustration artbooks.",
+    "ja": "通常の連載作品に加えて、単行本、4コマ漫画、イラスト集などもまとめられている。",
+    "ko": "일반 연재작 외에도 단행본과 4컷 만화, 일러스트 화집을 함께 수록하고 있다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hant",
     "texts": {
       "description": {
-        "zh-Hans": "动漫戏说是繁体中文漫画网站，设有高清单行本专栏，另收录画集和四格漫画。",
-        "zh-Hant": "動漫戲說是繁體中文漫畫網站，設有高畫質單行本專欄，另收錄畫集與四格漫畫。",
-        "en": "ACGN Comic is a Traditional Chinese comics site with a section for high-resolution collected volumes. Its catalog also includes art books and four-panel comics.",
-        "ja": "動漫戲說は繁体字中国語の漫画サイト。高解像度の単行本を扱う専用コーナーがあり、画集や四コマ漫画も収録する。",
-        "ko": "動漫戲說는 번체 중국어 만화 사이트다. 고해상도 단행본 전용 코너를 운영하며 화집과 4컷 만화도 수록한다."
+        "zh-Hans": "除常规连载外，还收录不少单行本、四格漫画与插画集。",
+        "zh-Hant": "除常規連載外，還收錄不少單行本、四格漫畫與插畫集。",
+        "en": "Alongside regular serials, gathers collected volumes, four-panel comics, and illustration artbooks.",
+        "ja": "通常の連載作品に加えて、単行本、4コマ漫画、イラスト集などもまとめられている。",
+        "ko": "일반 연재작 외에도 단행본과 4컷 만화, 일러스트 화집을 함께 수록하고 있다."
       }
     }
   }

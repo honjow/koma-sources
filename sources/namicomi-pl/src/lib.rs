@@ -19,7 +19,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "pl",
     author: "Koma source contributors",
-    description: "The Polish catalog of NamiComi, a platform for self-published comics. It lists works published by their creators, some of which also have editions in other languages.",
+    description: "NamiComi’s Polish indie comics range from adventures in fantasy kingdoms and dark supernatural comedy to shorts drawn in a comics marathon. Polish originals and translations are readable where chapters are public.",
     content_rating: "safe",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

@@ -115,7 +115,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh-Hans",
     author: "Koma",
-    description: "Hikarinagi 是日本漫画中文书目网站，作品条目记录日文原名、连载刊物和出版社等出版资料。",
+    description: "日漫条目除了中文书名，还会标注日文原名、连载刊物和出版社。连载作品和完结作品都能找到这些出版资料。",
     content_rating: "unknown",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

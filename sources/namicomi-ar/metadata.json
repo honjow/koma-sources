@@ -34,11 +34,11 @@
     "defaultLocale": "en",
     "messages": {
       "source.description": {
-        "zh-Hans": "独立漫画自出版平台 NamiComi 的阿拉伯语书目，收录创作者发布的作品，部分作品另有其他语种版本。",
-        "zh-Hant": "獨立漫畫自出版平台 NamiComi 的阿拉伯語書目，收錄創作者發表的作品，部分作品另有其他語言版本。",
-        "en": "The Arabic catalog of NamiComi, a platform for self-published comics. It lists works published by their creators, some of which also have editions in other languages.",
-        "ja": "漫画の自主出版プラットフォームNamiComiのアラビア語作品一覧。作者が公開した漫画を収録し、一部の作品には他言語版もある。",
-        "ko": "만화 자가 출판 플랫폼 NamiComi의 아랍어 작품 목록이다. 창작자가 직접 공개한 만화를 수록하며, 일부 작품은 다른 언어로도 발행된다."
+        "zh-Hans": "用阿拉伯语读双胞胎的日常喜剧，也能遇到古埃及神话改编的奇幻漫画。独立作者的原创与阿语译本都在其中，可读 NamiComi 向访客公开的章节。",
+        "zh-Hant": "用阿拉伯語讀雙胞胎的日常喜劇，也能讀到取材自古埃及神話的奇幻漫畫。獨立作者的原創與阿語譯本並列，正文限 NamiComi 對訪客開放的回次。",
+        "en": "Everyday comedy and fantasy drawn from ancient Egyptian myth both have a place in NamiComi’s Arabic catalogue. It includes indie originals and Arabic translations, with reading limited to episodes open to guests.",
+        "ja": "双子の日常を描くコメディから古代エジプト神話を題材にしたファンタジーまで、アラビア語で楽しめる。個人作家のオリジナルと翻訳作品があり、NamiComiでゲストに公開された話を読める。",
+        "ko": "쌍둥이의 일상 코미디부터 고대 이집트 신화를 바탕으로 한 판타지까지 아랍어로 만날 수 있다. 독립 작가의 창작 만화와 아랍어 번역본 가운데 NamiComi가 비회원에게 공개한 회차를 읽을 수 있다."
       },
       "listing.popular": {
         "zh-Hans": "热门漫画",
@@ -497,11 +497,11 @@
         "ko": "NamiComi"
       },
       "description": {
-        "zh-Hans": "独立漫画自出版平台 NamiComi 的阿拉伯语书目，收录创作者发布的作品，部分作品另有其他语种版本。",
-        "zh-Hant": "獨立漫畫自出版平台 NamiComi 的阿拉伯語書目，收錄創作者發表的作品，部分作品另有其他語言版本。",
-        "en": "The Arabic catalog of NamiComi, a platform for self-published comics. It lists works published by their creators, some of which also have editions in other languages.",
-        "ja": "漫画の自主出版プラットフォームNamiComiのアラビア語作品一覧。作者が公開した漫画を収録し、一部の作品には他言語版もある。",
-        "ko": "만화 자가 출판 플랫폼 NamiComi의 아랍어 작품 목록이다. 창작자가 직접 공개한 만화를 수록하며, 일부 작품은 다른 언어로도 발행된다."
+        "zh-Hans": "用阿拉伯语读双胞胎的日常喜剧，也能遇到古埃及神话改编的奇幻漫画。独立作者的原创与阿语译本都在其中，可读 NamiComi 向访客公开的章节。",
+        "zh-Hant": "用阿拉伯語讀雙胞胎的日常喜劇，也能讀到取材自古埃及神話的奇幻漫畫。獨立作者的原創與阿語譯本並列，正文限 NamiComi 對訪客開放的回次。",
+        "en": "Everyday comedy and fantasy drawn from ancient Egyptian myth both have a place in NamiComi’s Arabic catalogue. It includes indie originals and Arabic translations, with reading limited to episodes open to guests.",
+        "ja": "双子の日常を描くコメディから古代エジプト神話を題材にしたファンタジーまで、アラビア語で楽しめる。個人作家のオリジナルと翻訳作品があり、NamiComiでゲストに公開された話を読める。",
+        "ko": "쌍둥이의 일상 코미디부터 고대 이집트 신화를 바탕으로 한 판타지까지 아랍어로 만날 수 있다. 독립 작가의 창작 만화와 아랍어 번역본 가운데 NamiComi가 비회원에게 공개한 회차를 읽을 수 있다."
       },
       "author": {
         "zh-Hans": "Koma 书源贡献者",
@@ -512,12 +512,12 @@
       }
     }
   },
-  "version": "0.1.2",
+  "version": "0.1.3",
   "localizedDescriptions": {
-    "zh-Hans": "独立漫画自出版平台 NamiComi 的阿拉伯语书目，收录创作者发布的作品，部分作品另有其他语种版本。",
-    "zh-Hant": "獨立漫畫自出版平台 NamiComi 的阿拉伯語書目，收錄創作者發表的作品，部分作品另有其他語言版本。",
-    "en": "The Arabic catalog of NamiComi, a platform for self-published comics. It lists works published by their creators, some of which also have editions in other languages.",
-    "ja": "漫画の自主出版プラットフォームNamiComiのアラビア語作品一覧。作者が公開した漫画を収録し、一部の作品には他言語版もある。",
-    "ko": "만화 자가 출판 플랫폼 NamiComi의 아랍어 작품 목록이다. 창작자가 직접 공개한 만화를 수록하며, 일부 작품은 다른 언어로도 발행된다."
+    "zh-Hans": "用阿拉伯语读双胞胎的日常喜剧，也能遇到古埃及神话改编的奇幻漫画。独立作者的原创与阿语译本都在其中，可读 NamiComi 向访客公开的章节。",
+    "zh-Hant": "用阿拉伯語讀雙胞胎的日常喜劇，也能讀到取材自古埃及神話的奇幻漫畫。獨立作者的原創與阿語譯本並列，正文限 NamiComi 對訪客開放的回次。",
+    "en": "Everyday comedy and fantasy drawn from ancient Egyptian myth both have a place in NamiComi’s Arabic catalogue. It includes indie originals and Arabic translations, with reading limited to episodes open to guests.",
+    "ja": "双子の日常を描くコメディから古代エジプト神話を題材にしたファンタジーまで、アラビア語で楽しめる。個人作家のオリジナルと翻訳作品があり、NamiComiでゲストに公開された話を読める。",
+    "ko": "쌍둥이의 일상 코미디부터 고대 이집트 신화를 바탕으로 한 판타지까지 아랍어로 만날 수 있다. 독립 작가의 창작 만화와 아랍어 번역본 가운데 NamiComi가 비회원에게 공개한 회차를 읽을 수 있다."
   }
 }

@@ -23,7 +23,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "腾讯旗下中文数字漫画发行平台，刊载《一人之下》《狐妖小红娘》等国产原创连载及引进的日本漫画。",
+    description: "腾讯发行的《一人之下》《狐妖小红娘》等国产原创连载与引进日漫，支持阅读原站公开发布的章节。",
     content_rating: "safe",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

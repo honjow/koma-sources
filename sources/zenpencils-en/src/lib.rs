@@ -8,7 +8,7 @@ const CLIENT: &str = "Koma-Source-zenpencils-en/0.1.0";
 const HAS_SETTINGS: bool = true;
 const HAS_FILTERS: bool = true;
 const ORDER_KEY: &str = "chapterOrder_zp";
-const DESCRIPTION: &str = "Zen Pencils is an English-language webcomic by Australian cartoonist Gavin Aung Than, who adapts quotations from writers, scientists and others.";
+const DESCRIPTION: &str = "Words by Helen Keller, Carl Sagan, and Mary Shelley each become a little story in Gavin Aung Than’s hands. The Australian cartoonist pairs English quotations with visual narratives in these numbered, publicly posted shorts.";
 const METADATA: &[u8] = include_bytes!("../metadata.json");
 const SOURCE_INFO: SourceInfo = SourceInfo {
     id: ID,

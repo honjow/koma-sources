@@ -3,7 +3,7 @@
   "name": "ManyLemons Cosplay Gallery",
   "language": "en",
   "homepage": "https://www.manylemons.co.uk/",
-  "version": "0.1.3",
+  "version": "0.1.4",
   "author": "Koma source contributors",
   "contentRating": "suggestive",
   "nsfw": false,
@@ -190,11 +190,11 @@
         "ko": "ManyLemons 코스프레 사진"
       },
       "source.description": {
-        "zh-Hans": "英国角色扮演摄影作品的英文档案网站，收录二〇〇二年以来伦敦等地漫展和化装舞会的活动照片。",
-        "zh-Hant": "英國角色扮演攝影作品的英文檔案網站，收錄二〇〇二年以來倫敦等地漫展和化裝舞會的活動照片。",
-        "en": "ManyLemons is an English-language UK cosplay photography archive covering conventions and costume balls in London and elsewhere since 2002.",
-        "ja": "ManyLemonsは英国の英語コスプレ写真アーカイブ。2002年以降、ロンドンなどで開かれたコンベンションや仮装舞踏会の写真を収録する。",
-        "ko": "ManyLemons는 영국의 영어 코스프레 사진 아카이브로, 2002년부터 런던 등지에서 열린 만화 행사와 가면무도회의 사진을 수록한다."
+        "zh-Hans": "从伦敦漫展到盛装舞会，ManyLemons 自 2002 年起用相机记录英国 Cosplay 现场，既拍舞台亮相，也拍场边合影。相册保留了不同年份的活动照片。",
+        "zh-Hant": "從倫敦漫展到盛裝舞會，ManyLemons 自 2002 年起記錄英國 Cosplay 現場，既拍舞台亮相，也拍場邊合照。相簿保留了不同年份的活動照。",
+        "en": "From London conventions to costume balls, ManyLemons has photographed UK cosplay since 2002. The event albums preserve years of stage appearances and offstage group shots.",
+        "ja": "ロンドンのコンベンションから仮装舞踏会まで、ManyLemonsが2002年から撮り続けてきた英国のコスプレ現場。ステージでの披露も会場での集合写真も、年をまたいで楽しめる。",
+        "ko": "런던 코믹콘부터 코스튬 무도회까지, ManyLemons는 2002년부터 영국의 코스프레 현장을 사진으로 남겨 왔다. 무대에 선 모습과 행사장 단체 사진을 여러 해에 걸쳐 볼 수 있다."
       },
       "source.author": {
         "zh-Hans": "Koma source contributors",
@@ -223,22 +223,22 @@
     }
   ],
   "localizedDescriptions": {
-    "zh-Hans": "英国角色扮演摄影作品的英文档案网站，收录二〇〇二年以来伦敦等地漫展和化装舞会的活动照片。",
-    "zh-Hant": "英國角色扮演攝影作品的英文檔案網站，收錄二〇〇二年以來倫敦等地漫展和化裝舞會的活動照片。",
-    "en": "ManyLemons is an English-language UK cosplay photography archive covering conventions and costume balls in London and elsewhere since 2002.",
-    "ja": "ManyLemonsは英国の英語コスプレ写真アーカイブ。2002年以降、ロンドンなどで開かれたコンベンションや仮装舞踏会の写真を収録する。",
-    "ko": "ManyLemons는 영국의 영어 코스프레 사진 아카이브로, 2002년부터 런던 등지에서 열린 만화 행사와 가면무도회의 사진을 수록한다."
+    "zh-Hans": "从伦敦漫展到盛装舞会，ManyLemons 自 2002 年起用相机记录英国 Cosplay 现场，既拍舞台亮相，也拍场边合影。相册保留了不同年份的活动照片。",
+    "zh-Hant": "從倫敦漫展到盛裝舞會，ManyLemons 自 2002 年起記錄英國 Cosplay 現場，既拍舞台亮相，也拍場邊合照。相簿保留了不同年份的活動照。",
+    "en": "From London conventions to costume balls, ManyLemons has photographed UK cosplay since 2002. The event albums preserve years of stage appearances and offstage group shots.",
+    "ja": "ロンドンのコンベンションから仮装舞踏会まで、ManyLemonsが2002年から撮り続けてきた英国のコスプレ現場。ステージでの披露も会場での集合写真も、年をまたいで楽しめる。",
+    "ko": "런던 코믹콘부터 코스튬 무도회까지, ManyLemons는 2002년부터 영국의 코스프레 현장을 사진으로 남겨 왔다. 무대에 선 모습과 행사장 단체 사진을 여러 해에 걸쳐 볼 수 있다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "en",
     "texts": {
       "description": {
-        "zh-Hans": "英国角色扮演摄影作品的英文档案网站，收录二〇〇二年以来伦敦等地漫展和化装舞会的活动照片。",
-        "zh-Hant": "英國角色扮演攝影作品的英文檔案網站，收錄二〇〇二年以來倫敦等地漫展和化裝舞會的活動照片。",
-        "en": "ManyLemons is an English-language UK cosplay photography archive covering conventions and costume balls in London and elsewhere since 2002.",
-        "ja": "ManyLemonsは英国の英語コスプレ写真アーカイブ。2002年以降、ロンドンなどで開かれたコンベンションや仮装舞踏会の写真を収録する。",
-        "ko": "ManyLemons는 영국의 영어 코스프레 사진 아카이브로, 2002년부터 런던 등지에서 열린 만화 행사와 가면무도회의 사진을 수록한다."
+        "zh-Hans": "从伦敦漫展到盛装舞会，ManyLemons 自 2002 年起用相机记录英国 Cosplay 现场，既拍舞台亮相，也拍场边合影。相册保留了不同年份的活动照片。",
+        "zh-Hant": "從倫敦漫展到盛裝舞會，ManyLemons 自 2002 年起記錄英國 Cosplay 現場，既拍舞台亮相，也拍場邊合照。相簿保留了不同年份的活動照。",
+        "en": "From London conventions to costume balls, ManyLemons has photographed UK cosplay since 2002. The event albums preserve years of stage appearances and offstage group shots.",
+        "ja": "ロンドンのコンベンションから仮装舞踏会まで、ManyLemonsが2002年から撮り続けてきた英国のコスプレ現場。ステージでの披露も会場での集合写真も、年をまたいで楽しめる。",
+        "ko": "런던 코믹콘부터 코스튬 무도회까지, ManyLemons는 2002년부터 영국의 코스프레 현장을 사진으로 남겨 왔다. 무대에 선 모습과 행사장 단체 사진을 여러 해에 걸쳐 볼 수 있다."
       }
     }
   }

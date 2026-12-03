@@ -7,21 +7,37 @@
     },
     "webFetchBridge": true
   },
-  "localizedNames": { "zh-Hans": "18漫画", "zh-Hant": "18漫畫", "en": "18Manhua" },
-  "identity": { "mihon": { "sourceIds": ["5706270060628375954"],
-    "work": { "pathPrefix": "", "idPrefix": "" },
-    "chapter": { "pathPrefix": "", "idPrefix": "", "targetIdSegment": 0 }
-  } },
+  "localizedNames": {
+    "zh-Hans": "18漫画",
+    "zh-Hant": "18漫畫",
+    "en": "18Manhua"
+  },
+  "identity": {
+    "mihon": {
+      "sourceIds": [
+        "5706270060628375954"
+      ],
+      "work": {
+        "pathPrefix": "",
+        "idPrefix": ""
+      },
+      "chapter": {
+        "pathPrefix": "",
+        "idPrefix": "",
+        "targetIdSegment": 0
+      }
+    }
+  },
   "localization": {
     "version": 1,
     "defaultLocale": "zh-Hans",
     "messages": {
       "source.description": {
-        "zh-Hans": "18漫画是韩国成人漫画的繁体中文译本网站，收录都市情感题材及分季连载。",
-        "zh-Hant": "18漫畫是韓國成人漫畫的繁體中文譯本網站，收錄都市情感題材及分季連載。",
-        "en": "18Manhua publishes Traditional Chinese editions of adult Korean comics, including urban romance and series divided into seasons.",
-        "ja": "18漫画は韓国の成人向け漫画の繁体字中国語版を掲載するサイトで、都会を舞台にした恋愛ものやシーズン制の連載を収録する。",
-        "ko": "18만화는 한국 성인 만화의 번체 중국어 번역본을 싣는 사이트로, 도시 로맨스와 시즌제 연재작을 수록한다."
+        "zh-Hans": "《秘密教学》《美丽新世界》等韩国成人连载以繁体中文译本刊载。长篇按季展开，有些作品在正篇之外还收了外传和作者后记。",
+        "zh-Hant": "《秘密教學》《美麗新世界》等韓國成人連載以繁體中文譯本刊載。長篇按季展開，有些作品在正篇之外還收了外傳與作者後記。",
+        "en": "Korean adult serials such as Secret Class and A Wonderful New World appear in Traditional Chinese translation. Longer series unfold over seasons, sometimes with side stories and afterwords.",
+        "ja": "韓国の成人向け連載『秘密教學』『美麗新世界』などの繁体字中国語訳を収録。長編はシーズンごとに続き、本編に外伝やあとがきが付く作品もある。",
+        "ko": "《비밀수업》과 《멋진 신세계》 같은 한국 성인 연재작을 번체 중국어로 옮겼다. 장편은 시즌별로 이어지며 외전과 작가 후기가 실리는 작품도 있다."
       }
     }
   },
@@ -30,19 +46,19 @@
     "defaultLocale": "zh-Hans",
     "texts": {
       "description": {
-        "zh-Hans": "18漫画是韩国成人漫画的繁体中文译本网站，收录都市情感题材及分季连载。",
-        "zh-Hant": "18漫畫是韓國成人漫畫的繁體中文譯本網站，收錄都市情感題材及分季連載。",
-        "en": "18Manhua publishes Traditional Chinese editions of adult Korean comics, including urban romance and series divided into seasons.",
-        "ja": "18漫画は韓国の成人向け漫画の繁体字中国語版を掲載するサイトで、都会を舞台にした恋愛ものやシーズン制の連載を収録する。",
-        "ko": "18만화는 한국 성인 만화의 번체 중국어 번역본을 싣는 사이트로, 도시 로맨스와 시즌제 연재작을 수록한다."
+        "zh-Hans": "《秘密教学》《美丽新世界》等韩国成人连载以繁体中文译本刊载。长篇按季展开，有些作品在正篇之外还收了外传和作者后记。",
+        "zh-Hant": "《秘密教學》《美麗新世界》等韓國成人連載以繁體中文譯本刊載。長篇按季展開，有些作品在正篇之外還收了外傳與作者後記。",
+        "en": "Korean adult serials such as Secret Class and A Wonderful New World appear in Traditional Chinese translation. Longer series unfold over seasons, sometimes with side stories and afterwords.",
+        "ja": "韓国の成人向け連載『秘密教學』『美麗新世界』などの繁体字中国語訳を収録。長編はシーズンごとに続き、本編に外伝やあとがきが付く作品もある。",
+        "ko": "《비밀수업》과 《멋진 신세계》 같은 한국 성인 연재작을 번체 중국어로 옮겼다. 장편은 시즌별로 이어지며 외전과 작가 후기가 실리는 작품도 있다."
       }
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "18漫画是韩国成人漫画的繁体中文译本网站，收录都市情感题材及分季连载。",
-    "zh-Hant": "18漫畫是韓國成人漫畫的繁體中文譯本網站，收錄都市情感題材及分季連載。",
-    "en": "18Manhua publishes Traditional Chinese editions of adult Korean comics, including urban romance and series divided into seasons.",
-    "ja": "18漫画は韓国の成人向け漫画の繁体字中国語版を掲載するサイトで、都会を舞台にした恋愛ものやシーズン制の連載を収録する。",
-    "ko": "18만화는 한국 성인 만화의 번체 중국어 번역본을 싣는 사이트로, 도시 로맨스와 시즌제 연재작을 수록한다."
+    "zh-Hans": "《秘密教学》《美丽新世界》等韩国成人连载以繁体中文译本刊载。长篇按季展开，有些作品在正篇之外还收了外传和作者后记。",
+    "zh-Hant": "《秘密教學》《美麗新世界》等韓國成人連載以繁體中文譯本刊載。長篇按季展開，有些作品在正篇之外還收了外傳與作者後記。",
+    "en": "Korean adult serials such as Secret Class and A Wonderful New World appear in Traditional Chinese translation. Longer series unfold over seasons, sometimes with side stories and afterwords.",
+    "ja": "韓国の成人向け連載『秘密教學』『美麗新世界』などの繁体字中国語訳を収録。長編はシーズンごとに続き、本編に外伝やあとがきが付く作品もある。",
+    "ko": "《비밀수업》과 《멋진 신세계》 같은 한국 성인 연재작을 번체 중국어로 옮겼다. 장편은 시즌별로 이어지며 외전과 작가 후기가 실리는 작품도 있다."
   }
 }

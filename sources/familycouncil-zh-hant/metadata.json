@@ -3,7 +3,7 @@
   "name": "開心家庭網絡・連環漫畫",
   "language": "zh-Hant",
   "homepage": "https://www.familycouncil.gov.hk/tc/but_family/comic_strips.html",
-  "version": "0.1.3",
+  "version": "0.1.4",
   "author": "Koma source contributors",
   "contentRating": "safe",
   "nsfw": false,
@@ -162,11 +162,11 @@
         "ko": "행복한 가족 만화"
       },
       "source.description": {
-        "zh-Hans": "香港家庭议会刊载的繁体中文连环漫画，以毕家的日常生活呈现亲子关系与家庭教育。",
-        "zh-Hant": "香港家庭議會刊載的繁體中文連環漫畫，以畢家的日常生活呈現親子關係與家庭教育。",
-        "en": "Hong Kong’s Family Council publishes these Traditional Chinese comic strips about the But family, covering parenting and family relationships through everyday situations.",
-        "ja": "香港の家庭議会が掲載する繁体字中国語の連載漫画。畢家の日常を通して親子関係や家庭教育を描く。",
-        "ko": "홍콩 가정의회가 발행하는 번체 중국어 연재 만화로, 빗 가족의 일상을 통해 부모와 자녀의 관계 및 가정교육을 다룬다."
+        "zh-Hans": "吃团年饭、亲子露营、为节日准备惊喜，毕家的日常用粤语讲出来。香港家庭议会借一家人的笑闹，写家长和孩子怎样相处。",
+        "zh-Hant": "吃團年飯、親子露營、為過節準備驚喜，畢家的日常用廣東話講出來。香港家庭議會借一家人的笑鬧，寫家長和孩子怎樣相處。",
+        "en": "A reunion dinner, a family camping trip, a holiday surprise. The Hong Kong Family Council tells the Pat family’s everyday stories in Cantonese, using their small comic mishaps to explore how parents and children get along.",
+        "ja": "年越しの団らんや親子でのキャンプ、祝日のサプライズ。香港家庭議会が畢一家の日常を広東語で描き、笑いの中に親子の付き合い方を織り込む。",
+        "ko": "설을 앞두고 둘러앉는 식탁, 부모와 함께 떠나는 캠핑, 명절에 준비한 깜짝 선물. 홍콩 가족위원회가 광둥어로 비씨 가족의 소소한 소동과 부모·자녀가 어울려 사는 이야기를 그린다."
       },
       "source.author": {
         "zh-Hans": "Koma source contributors",
@@ -216,22 +216,22 @@
     }
   ],
   "localizedDescriptions": {
-    "zh-Hans": "香港家庭议会刊载的繁体中文连环漫画，以毕家的日常生活呈现亲子关系与家庭教育。",
-    "zh-Hant": "香港家庭議會刊載的繁體中文連環漫畫，以畢家的日常生活呈現親子關係與家庭教育。",
-    "en": "Hong Kong’s Family Council publishes these Traditional Chinese comic strips about the But family, covering parenting and family relationships through everyday situations.",
-    "ja": "香港の家庭議会が掲載する繁体字中国語の連載漫画。畢家の日常を通して親子関係や家庭教育を描く。",
-    "ko": "홍콩 가정의회가 발행하는 번체 중국어 연재 만화로, 빗 가족의 일상을 통해 부모와 자녀의 관계 및 가정교육을 다룬다."
+    "zh-Hans": "吃团年饭、亲子露营、为节日准备惊喜，毕家的日常用粤语讲出来。香港家庭议会借一家人的笑闹，写家长和孩子怎样相处。",
+    "zh-Hant": "吃團年飯、親子露營、為過節準備驚喜，畢家的日常用廣東話講出來。香港家庭議會借一家人的笑鬧，寫家長和孩子怎樣相處。",
+    "en": "A reunion dinner, a family camping trip, a holiday surprise. The Hong Kong Family Council tells the Pat family’s everyday stories in Cantonese, using their small comic mishaps to explore how parents and children get along.",
+    "ja": "年越しの団らんや親子でのキャンプ、祝日のサプライズ。香港家庭議会が畢一家の日常を広東語で描き、笑いの中に親子の付き合い方を織り込む。",
+    "ko": "설을 앞두고 둘러앉는 식탁, 부모와 함께 떠나는 캠핑, 명절에 준비한 깜짝 선물. 홍콩 가족위원회가 광둥어로 비씨 가족의 소소한 소동과 부모·자녀가 어울려 사는 이야기를 그린다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hant",
     "texts": {
       "description": {
-        "zh-Hans": "香港家庭议会刊载的繁体中文连环漫画，以毕家的日常生活呈现亲子关系与家庭教育。",
-        "zh-Hant": "香港家庭議會刊載的繁體中文連環漫畫，以畢家的日常生活呈現親子關係與家庭教育。",
-        "en": "Hong Kong’s Family Council publishes these Traditional Chinese comic strips about the But family, covering parenting and family relationships through everyday situations.",
-        "ja": "香港の家庭議会が掲載する繁体字中国語の連載漫画。畢家の日常を通して親子関係や家庭教育を描く。",
-        "ko": "홍콩 가정의회가 발행하는 번체 중국어 연재 만화로, 빗 가족의 일상을 통해 부모와 자녀의 관계 및 가정교육을 다룬다."
+        "zh-Hans": "吃团年饭、亲子露营、为节日准备惊喜，毕家的日常用粤语讲出来。香港家庭议会借一家人的笑闹，写家长和孩子怎样相处。",
+        "zh-Hant": "吃團年飯、親子露營、為過節準備驚喜，畢家的日常用廣東話講出來。香港家庭議會借一家人的笑鬧，寫家長和孩子怎樣相處。",
+        "en": "A reunion dinner, a family camping trip, a holiday surprise. The Hong Kong Family Council tells the Pat family’s everyday stories in Cantonese, using their small comic mishaps to explore how parents and children get along.",
+        "ja": "年越しの団らんや親子でのキャンプ、祝日のサプライズ。香港家庭議会が畢一家の日常を広東語で描き、笑いの中に親子の付き合い方を織り込む。",
+        "ko": "설을 앞두고 둘러앉는 식탁, 부모와 함께 떠나는 캠핑, 명절에 준비한 깜짝 선물. 홍콩 가족위원회가 광둥어로 비씨 가족의 소소한 소동과 부모·자녀가 어울려 사는 이야기를 그린다."
       }
     }
   }

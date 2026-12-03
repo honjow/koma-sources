@@ -2,14 +2,14 @@
   "id": "com.maliki.fr.koma",
   "sourceId": "com.maliki.fr.koma",
   "name": "Maliki",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "language": "fr",
   "homepage": "https://maliki.com/strips/",
   "nsfw": false,
   "contentRating": "safe",
   "minAppVersion": "1.5.5",
   "icon": "icon.png",
-  "description": "Maliki is a French-language webcomic by the cartoonist Souillon. It follows the title character, her family, and friends, mixing everyday episodes with fantasy. The comic has also been published in print.",
+  "description": "Pink-haired Maliki and her cats Fëanor and Fleya go about their day until a little magic gets in the way. French cartoonist Souillon’s public strips follow friends and family through everyday mishaps and fantastical detours.",
   "localization": {
     "version": 1,
     "defaultLocale": "en",
@@ -162,11 +162,11 @@
         "ko": "전체 에피소드"
       },
       "source.description": {
-        "zh-Hans": "《Maliki》是法国漫画家 Souillon 创作的法语网络漫画。作品以同名角色及其家人和友人为中心，在日常题材中融入奇幻情节，并有纸本出版。",
-        "zh-Hant": "《Maliki》是法國漫畫家 Souillon 創作的法語網路漫畫。作品以同名角色及其家人與友人為中心，在日常題材中融入奇幻情節，並有紙本出版。",
-        "en": "Maliki is a French-language webcomic by the cartoonist Souillon. It follows the title character, her family, and friends, mixing everyday episodes with fantasy. The comic has also been published in print.",
-        "ja": "『Maliki』は、フランスの漫画家 Souillon によるフランス語のウェブ漫画。同名の主人公と家族や友人の日常に幻想的な出来事が織り込まれており、書籍版も刊行されている。",
-        "ko": "《Maliki》는 프랑스 만화가 Souillon이 창작한 프랑스어 웹 만화다. 제목과 같은 이름의 주인공과 가족, 친구들을 중심으로 일상에 판타지 요소를 더하며, 종이책으로도 출간되었다."
+        "zh-Hans": "粉发的 Maliki 和两只猫 Fëanor、Fleya 过着看似平常的日子，转眼就会碰到一点魔法。法国漫画家 Souillon 的公开法语条漫，既有朋友和家人的日常，也有奇幻插曲。",
+        "zh-Hant": "粉紅頭髮的 Maliki 和兩隻貓 Fëanor、Fleya 過著看似平常的日子，轉眼就會碰上一點魔法。法國漫畫家 Souillon 的公開法語短漫，既有親友的日常，也有奇幻插曲。",
+        "en": "Pink-haired Maliki and her cats Fëanor and Fleya go about their day until a little magic gets in the way. French cartoonist Souillon’s public strips follow friends and family through everyday mishaps and fantastical detours.",
+        "ja": "ピンク髪のマリキと猫のフェアノール、フレヤの何気ない日常に、ふと魔法が入り込む。フランスの漫画家Souillonが、家族や友人たちとの暮らしにファンタジーを交えて描く公開フランス語短編。",
+        "ko": "분홍 머리 말리키와 고양이 페아노르, 플레야의 평범한 하루에 문득 마법이 끼어든다. 프랑스 만화가 수이용이 가족과 친구들의 일상에 환상적인 에피소드를 섞어 그린 프랑스어 공개 단편이다."
       },
       "source.name": {
         "zh-Hans": "Maliki",
@@ -178,11 +178,11 @@
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "《Maliki》是法国漫画家 Souillon 创作的法语网络漫画。作品以同名角色及其家人和友人为中心，在日常题材中融入奇幻情节，并有纸本出版。",
-    "zh-Hant": "《Maliki》是法國漫畫家 Souillon 創作的法語網路漫畫。作品以同名角色及其家人與友人為中心，在日常題材中融入奇幻情節，並有紙本出版。",
-    "en": "Maliki is a French-language webcomic by the cartoonist Souillon. It follows the title character, her family, and friends, mixing everyday episodes with fantasy. The comic has also been published in print.",
-    "ja": "『Maliki』は、フランスの漫画家 Souillon によるフランス語のウェブ漫画。同名の主人公と家族や友人の日常に幻想的な出来事が織り込まれており、書籍版も刊行されている。",
-    "ko": "《Maliki》는 프랑스 만화가 Souillon이 창작한 프랑스어 웹 만화다. 제목과 같은 이름의 주인공과 가족, 친구들을 중심으로 일상에 판타지 요소를 더하며, 종이책으로도 출간되었다."
+    "zh-Hans": "粉发的 Maliki 和两只猫 Fëanor、Fleya 过着看似平常的日子，转眼就会碰到一点魔法。法国漫画家 Souillon 的公开法语条漫，既有朋友和家人的日常，也有奇幻插曲。",
+    "zh-Hant": "粉紅頭髮的 Maliki 和兩隻貓 Fëanor、Fleya 過著看似平常的日子，轉眼就會碰上一點魔法。法國漫畫家 Souillon 的公開法語短漫，既有親友的日常，也有奇幻插曲。",
+    "en": "Pink-haired Maliki and her cats Fëanor and Fleya go about their day until a little magic gets in the way. French cartoonist Souillon’s public strips follow friends and family through everyday mishaps and fantastical detours.",
+    "ja": "ピンク髪のマリキと猫のフェアノール、フレヤの何気ない日常に、ふと魔法が入り込む。フランスの漫画家Souillonが、家族や友人たちとの暮らしにファンタジーを交えて描く公開フランス語短編。",
+    "ko": "분홍 머리 말리키와 고양이 페아노르, 플레야의 평범한 하루에 문득 마법이 끼어든다. 프랑스 만화가 수이용이 가족과 친구들의 일상에 환상적인 에피소드를 섞어 그린 프랑스어 공개 단편이다."
   },
   "useSearchForFilters": false,
   "assetProvenance": {

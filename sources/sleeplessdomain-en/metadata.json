@@ -1,15 +1,15 @@
 {
   "localizedDescriptions": {
-    "zh-Hans": "玛丽·卡格尔创作的英文奇幻网络漫画，以一座夜间遭怪物袭击的城市及其魔法少女为中心。",
-    "zh-Hant": "瑪麗·卡格爾創作的英語奇幻網路漫畫，以一座夜間遭怪物襲擊的城市及其魔法少女為中心。",
-    "en": "Sleepless Domain is an English-language fantasy webcomic by Mary Cagle about magical girls who defend a city from nightly monster attacks.",
-    "ja": "『Sleepless Domain』はメアリー・ケーグルによる英語のファンタジーウェブ漫画で、夜ごと怪物に襲われる都市を守る魔法少女たちを描く。",
-    "ko": "《Sleepless Domain》은 메리 케이글의 영어 판타지 웹코믹으로, 밤마다 괴물의 습격을 받는 도시를 지키는 마법소녀들을 그린다."
+    "zh-Hans": "白天平安无事，入夜后，怪物就会占据街道。能变身的少女们守着这座孤城，一场意外却让操纵水的温蒂妮不得不追查那一夜发生了什么。玛丽·卡格尔创作，前两章由奥斯卡·维加绘制。",
+    "zh-Hant": "白天平安無事，入夜後，怪物便佔據街道。能夠變身的少女們守著這座孤城，一場意外卻讓操縱水的溫蒂妮不得不追查那一夜發生了什麼。瑪麗・卡格爾創作，前兩章由奧斯卡・維加繪製。",
+    "en": "By day the isolated city is safe. At night, only magical girls can take on the monsters in its streets. After a disastrous patrol, the water-wielding Undine sets out to learn what went wrong. Mary Cagle writes the series, with Oskar Vega drawing its first two chapters.",
+    "ja": "昼は平穏な街も、夜になると怪物に占拠される。立ち向かえるのは魔法少女たちだけ。ある夜の惨事を機に、水を操るアンディーネは何が起きたのかを追い始める。メアリー・ケイグルの作品で、最初の2章はオスカー・ベガが作画。",
+    "ko": "낮에는 평온하지만 밤이면 괴물이 거리를 점령하는 고립된 도시. 그곳을 지키는 건 변신할 수 있는 마법소녀들이다. 참혹한 밤을 겪은 뒤, 물을 다루는 언딘은 그날 밤 무슨 일이 있었는지 알아내려 한다. 메리 케이글의 작품으로 첫 두 장은 오스카 베가가 그렸다."
   },
   "id": "com.sleeplessdomain.en.koma",
   "sourceId": "com.sleeplessdomain.en.koma",
   "name": "Sleepless Domain",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "language": "en",
   "homepage": "https://www.sleeplessdomain.com",
   "author": "Koma source contributors",
@@ -52,11 +52,11 @@
         "ko": "Sleepless Domain"
       },
       "description": {
-        "zh-Hans": "玛丽·卡格尔创作的英文奇幻网络漫画，以一座夜间遭怪物袭击的城市及其魔法少女为中心。",
-        "zh-Hant": "瑪麗·卡格爾創作的英語奇幻網路漫畫，以一座夜間遭怪物襲擊的城市及其魔法少女為中心。",
-        "en": "Sleepless Domain is an English-language fantasy webcomic by Mary Cagle about magical girls who defend a city from nightly monster attacks.",
-        "ja": "『Sleepless Domain』はメアリー・ケーグルによる英語のファンタジーウェブ漫画で、夜ごと怪物に襲われる都市を守る魔法少女たちを描く。",
-        "ko": "《Sleepless Domain》은 메리 케이글의 영어 판타지 웹코믹으로, 밤마다 괴물의 습격을 받는 도시를 지키는 마법소녀들을 그린다."
+        "zh-Hans": "白天平安无事，入夜后，怪物就会占据街道。能变身的少女们守着这座孤城，一场意外却让操纵水的温蒂妮不得不追查那一夜发生了什么。玛丽·卡格尔创作，前两章由奥斯卡·维加绘制。",
+        "zh-Hant": "白天平安無事，入夜後，怪物便佔據街道。能夠變身的少女們守著這座孤城，一場意外卻讓操縱水的溫蒂妮不得不追查那一夜發生了什麼。瑪麗・卡格爾創作，前兩章由奧斯卡・維加繪製。",
+        "en": "By day the isolated city is safe. At night, only magical girls can take on the monsters in its streets. After a disastrous patrol, the water-wielding Undine sets out to learn what went wrong. Mary Cagle writes the series, with Oskar Vega drawing its first two chapters.",
+        "ja": "昼は平穏な街も、夜になると怪物に占拠される。立ち向かえるのは魔法少女たちだけ。ある夜の惨事を機に、水を操るアンディーネは何が起きたのかを追い始める。メアリー・ケイグルの作品で、最初の2章はオスカー・ベガが作画。",
+        "ko": "낮에는 평온하지만 밤이면 괴물이 거리를 점령하는 고립된 도시. 그곳을 지키는 건 변신할 수 있는 마법소녀들이다. 참혹한 밤을 겪은 뒤, 물을 다루는 언딘은 그날 밤 무슨 일이 있었는지 알아내려 한다. 메리 케이글의 작품으로 첫 두 장은 오스카 베가가 그렸다."
       }
     }
   },
@@ -317,11 +317,11 @@
         "ko": "Sleepless Domain"
       },
       "source.description": {
-        "zh-Hans": "玛丽·卡格尔创作的英文奇幻网络漫画，以一座夜间遭怪物袭击的城市及其魔法少女为中心。",
-        "zh-Hant": "瑪麗·卡格爾創作的英語奇幻網路漫畫，以一座夜間遭怪物襲擊的城市及其魔法少女為中心。",
-        "en": "Sleepless Domain is an English-language fantasy webcomic by Mary Cagle about magical girls who defend a city from nightly monster attacks.",
-        "ja": "『Sleepless Domain』はメアリー・ケーグルによる英語のファンタジーウェブ漫画で、夜ごと怪物に襲われる都市を守る魔法少女たちを描く。",
-        "ko": "《Sleepless Domain》은 메리 케이글의 영어 판타지 웹코믹으로, 밤마다 괴물의 습격을 받는 도시를 지키는 마법소녀들을 그린다."
+        "zh-Hans": "白天平安无事，入夜后，怪物就会占据街道。能变身的少女们守着这座孤城，一场意外却让操纵水的温蒂妮不得不追查那一夜发生了什么。玛丽·卡格尔创作，前两章由奥斯卡·维加绘制。",
+        "zh-Hant": "白天平安無事，入夜後，怪物便佔據街道。能夠變身的少女們守著這座孤城，一場意外卻讓操縱水的溫蒂妮不得不追查那一夜發生了什麼。瑪麗・卡格爾創作，前兩章由奧斯卡・維加繪製。",
+        "en": "By day the isolated city is safe. At night, only magical girls can take on the monsters in its streets. After a disastrous patrol, the water-wielding Undine sets out to learn what went wrong. Mary Cagle writes the series, with Oskar Vega drawing its first two chapters.",
+        "ja": "昼は平穏な街も、夜になると怪物に占拠される。立ち向かえるのは魔法少女たちだけ。ある夜の惨事を機に、水を操るアンディーネは何が起きたのかを追い始める。メアリー・ケイグルの作品で、最初の2章はオスカー・ベガが作画。",
+        "ko": "낮에는 평온하지만 밤이면 괴물이 거리를 점령하는 고립된 도시. 그곳을 지키는 건 변신할 수 있는 마법소녀들이다. 참혹한 밤을 겪은 뒤, 물을 다루는 언딘은 그날 밤 무슨 일이 있었는지 알아내려 한다. 메리 케이글의 작품으로 첫 두 장은 오스카 베가가 그렸다."
       }
     }
   },

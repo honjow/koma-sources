@@ -8,7 +8,7 @@ const CLIENT: &str = "Koma-Source-sleeplessdomain-en/0.1.0";
 const HAS_SETTINGS: bool = true;
 const HAS_FILTERS: bool = true;
 const ORDER_KEY: &str = "chapterOrder_sd";
-const DESCRIPTION: &str = "Sleepless Domain is an English-language fantasy webcomic by Mary Cagle about magical girls who defend a city from nightly monster attacks.";
+const DESCRIPTION: &str = "By day the isolated city is safe. At night, only magical girls can take on the monsters in its streets. After a disastrous patrol, the water-wielding Undine sets out to learn what went wrong. Mary Cagle writes the series, with Oskar Vega drawing its first two chapters.";
 const METADATA: &[u8] = include_bytes!("../metadata.json");
 const SOURCE_INFO: SourceInfo = SourceInfo {
     id: ID,

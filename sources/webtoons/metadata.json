@@ -4,7 +4,12 @@
     "zh-Hant": "WEBTOON（英語）",
     "en": "WEBTOON (English)"
   },
-  "comments": {"version": 1, "scopes": ["chapter"]},
+  "comments": {
+    "version": 1,
+    "scopes": [
+      "chapter"
+    ]
+  },
   "homepage": "https://www.webtoons.com",
   "chapterOrder": "oldest_first",
   "localization": {
@@ -12,32 +17,32 @@
     "defaultLocale": "en",
     "messages": {
       "source.description": {
-        "zh-Hans": "WEBTOON 的英语网络漫画分区，刊载平台签约连载和翻译作品，并收录 CANVAS 的作者投稿。",
-        "zh-Hant": "WEBTOON 的英語網路漫畫分區，刊載平台簽約連載和翻譯作品，並收錄 CANVAS 的創作者投稿。",
-        "en": "WEBTOON's English edition carries contracted and translated webcomic series, alongside creator-published works on CANVAS.",
-        "ja": "WEBTOONの英語版。契約作家の連載や翻訳作品に加え、CANVASで作家が自主公開する作品を掲載する。",
-        "ko": "WEBTOON의 영어판으로, 계약 연재작과 번역 웹툰을 싣고 CANVAS에 창작자가 직접 공개한 작품도 수록한다."
+        "zh-Hans": "英文竖屏条漫从韩漫的英译长篇，到 CANVAS 创作者自刊的恋爱、奇幻与动作连载都有。这里可读网页公开的静态章节，Fast Pass 抢先话须在 WEBTOON App 用金币解锁。",
+        "zh-Hant": "英語直式條漫有韓漫翻譯長篇，也有 CANVAS 創作者自刊的戀愛、奇幻與動作連載。這裡可讀網頁公開的靜態章節，Fast Pass 搶先話須在 WEBTOON App 用代幣解鎖。",
+        "en": "English-language vertical comics range from translated Korean long-runners to romance, fantasy, and action series that creators publish on CANVAS. Public still-image episodes are readable here. Fast Pass episodes require Coins in the WEBTOON app.",
+        "ja": "韓国の長編の英訳や、CANVASの作家が自主連載する英語の恋愛・ファンタジー・アクション作品を縦読みで追える。ここで読めるのはウェブ公開中の静止画の話。Fast Passの先行話はWEBTOONアプリでコインを使って解放する。",
+        "ko": "한국 장편의 영어 번역판부터 CANVAS 창작자가 직접 연재하는 로맨스, 판타지, 액션까지 세로로 읽는다. 웹에 공개된 정지 이미지 회차를 볼 수 있다. Fast Pass 선공개 회차는 WEBTOON 앱에서 코인으로 잠금을 해제해야 한다."
       }
     }
   },
-  "version": "0.1.14",
+  "version": "0.1.15",
   "localizedDescriptions": {
-    "zh-Hans": "WEBTOON 的英语网络漫画分区，刊载平台签约连载和翻译作品，并收录 CANVAS 的作者投稿。",
-    "zh-Hant": "WEBTOON 的英語網路漫畫分區，刊載平台簽約連載和翻譯作品，並收錄 CANVAS 的創作者投稿。",
-    "en": "WEBTOON's English edition carries contracted and translated webcomic series, alongside creator-published works on CANVAS.",
-    "ja": "WEBTOONの英語版。契約作家の連載や翻訳作品に加え、CANVASで作家が自主公開する作品を掲載する。",
-    "ko": "WEBTOON의 영어판으로, 계약 연재작과 번역 웹툰을 싣고 CANVAS에 창작자가 직접 공개한 작품도 수록한다."
+    "zh-Hans": "英文竖屏条漫从韩漫的英译长篇，到 CANVAS 创作者自刊的恋爱、奇幻与动作连载都有。这里可读网页公开的静态章节，Fast Pass 抢先话须在 WEBTOON App 用金币解锁。",
+    "zh-Hant": "英語直式條漫有韓漫翻譯長篇，也有 CANVAS 創作者自刊的戀愛、奇幻與動作連載。這裡可讀網頁公開的靜態章節，Fast Pass 搶先話須在 WEBTOON App 用代幣解鎖。",
+    "en": "English-language vertical comics range from translated Korean long-runners to romance, fantasy, and action series that creators publish on CANVAS. Public still-image episodes are readable here. Fast Pass episodes require Coins in the WEBTOON app.",
+    "ja": "韓国の長編の英訳や、CANVASの作家が自主連載する英語の恋愛・ファンタジー・アクション作品を縦読みで追える。ここで読めるのはウェブ公開中の静止画の話。Fast Passの先行話はWEBTOONアプリでコインを使って解放する。",
+    "ko": "한국 장편의 영어 번역판부터 CANVAS 창작자가 직접 연재하는 로맨스, 판타지, 액션까지 세로로 읽는다. 웹에 공개된 정지 이미지 회차를 볼 수 있다. Fast Pass 선공개 회차는 WEBTOON 앱에서 코인으로 잠금을 해제해야 한다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "en",
     "texts": {
       "description": {
-        "zh-Hans": "WEBTOON 的英语网络漫画分区，刊载平台签约连载和翻译作品，并收录 CANVAS 的作者投稿。",
-        "zh-Hant": "WEBTOON 的英語網路漫畫分區，刊載平台簽約連載和翻譯作品，並收錄 CANVAS 的創作者投稿。",
-        "en": "WEBTOON's English edition carries contracted and translated webcomic series, alongside creator-published works on CANVAS.",
-        "ja": "WEBTOONの英語版。契約作家の連載や翻訳作品に加え、CANVASで作家が自主公開する作品を掲載する。",
-        "ko": "WEBTOON의 영어판으로, 계약 연재작과 번역 웹툰을 싣고 CANVAS에 창작자가 직접 공개한 작품도 수록한다."
+        "zh-Hans": "英文竖屏条漫从韩漫的英译长篇，到 CANVAS 创作者自刊的恋爱、奇幻与动作连载都有。这里可读网页公开的静态章节，Fast Pass 抢先话须在 WEBTOON App 用金币解锁。",
+        "zh-Hant": "英語直式條漫有韓漫翻譯長篇，也有 CANVAS 創作者自刊的戀愛、奇幻與動作連載。這裡可讀網頁公開的靜態章節，Fast Pass 搶先話須在 WEBTOON App 用代幣解鎖。",
+        "en": "English-language vertical comics range from translated Korean long-runners to romance, fantasy, and action series that creators publish on CANVAS. Public still-image episodes are readable here. Fast Pass episodes require Coins in the WEBTOON app.",
+        "ja": "韓国の長編の英訳や、CANVASの作家が自主連載する英語の恋愛・ファンタジー・アクション作品を縦読みで追える。ここで読めるのはウェブ公開中の静止画の話。Fast Passの先行話はWEBTOONアプリでコインを使って解放する。",
+        "ko": "한국 장편의 영어 번역판부터 CANVAS 창작자가 직접 연재하는 로맨스, 판타지, 액션까지 세로로 읽는다. 웹에 공개된 정지 이미지 회차를 볼 수 있다. Fast Pass 선공개 회차는 WEBTOON 앱에서 코인으로 잠금을 해제해야 한다."
       }
     }
   }

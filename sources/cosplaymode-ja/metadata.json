@@ -1,12 +1,12 @@
 {
   "localizedDescriptions": {
-    "zh-Hans": "日本角色扮演杂志《COSPLAY MODE》官网的摄影栏目，刊载漫展现场照片及角色肖像。",
-    "zh-Hant": "日本角色扮演雜誌《COSPLAY MODE》官網的攝影專欄，刊載漫展現場照片及角色肖像。",
-    "en": "This photography section of Japan’s COSPLAY MODE magazine features convention photos and portraits of cosplayers.",
-    "ja": "日本のコスプレ専門誌『COSPLAY MODE』公式サイトの写真コーナーで、イベント会場のスナップやコスプレイヤーのポートレートを掲載する。",
-    "ko": "일본 코스프레 전문지 《COSPLAY MODE》 공식 사이트의 사진 코너로, 행사 현장 사진과 코스플레이어의 인물 사진을 싣는다."
+    "zh-Hans": "日本扮装杂志《COSPLAY MODE》把名古屋等地的活动现场拍成肖像特辑，镜头也留住了妆容、假发和自制道具的细节。",
+    "zh-Hant": "《COSPLAY MODE》的編輯在名古屋等地的活動現場拍攝角色扮演者，將照片整理成特輯。近拍也留下妝容、假髮和自製道具的細節。",
+    "en": "COSPLAY MODE’s event portraits from Nagoya and other venues capture the details that go into each cosplay look, from makeup and wigs to handmade props.",
+    "ja": "コスプレ専門誌『COSPLAY MODE』が名古屋などのイベント会場で撮影したポートレート。メイクやウィッグ、自作小道具の細かな工夫まで写っている。",
+    "ko": "코스프레 전문지 《COSPLAY MODE》가 나고야 등 행사 현장에서 찍은 인물 사진을 모았다. 메이크업과 가발, 직접 만든 소품의 세부까지 사진에 담겼다."
   },
-  "version": "0.1.2",
+  "version": "0.1.3",
   "author": "Koma source contributors",
   "nsfw": false,
   "contentRating": "suggestive",
@@ -207,11 +207,11 @@
         "ko": "최신순"
       },
       "source.description": {
-        "zh-Hans": "日本角色扮演杂志《COSPLAY MODE》官网的摄影栏目，刊载漫展现场照片及角色肖像。",
-        "zh-Hant": "日本角色扮演雜誌《COSPLAY MODE》官網的攝影專欄，刊載漫展現場照片及角色肖像。",
-        "en": "This photography section of Japan’s COSPLAY MODE magazine features convention photos and portraits of cosplayers.",
-        "ja": "日本のコスプレ専門誌『COSPLAY MODE』公式サイトの写真コーナーで、イベント会場のスナップやコスプレイヤーのポートレートを掲載する。",
-        "ko": "일본 코스프레 전문지 《COSPLAY MODE》 공식 사이트의 사진 코너로, 행사 현장 사진과 코스플레이어의 인물 사진을 싣는다."
+        "zh-Hans": "日本扮装杂志《COSPLAY MODE》把名古屋等地的活动现场拍成肖像特辑，镜头也留住了妆容、假发和自制道具的细节。",
+        "zh-Hant": "《COSPLAY MODE》的編輯在名古屋等地的活動現場拍攝角色扮演者，將照片整理成特輯。近拍也留下妝容、假髮和自製道具的細節。",
+        "en": "COSPLAY MODE’s event portraits from Nagoya and other venues capture the details that go into each cosplay look, from makeup and wigs to handmade props.",
+        "ja": "コスプレ専門誌『COSPLAY MODE』が名古屋などのイベント会場で撮影したポートレート。メイクやウィッグ、自作小道具の細かな工夫まで写っている。",
+        "ko": "코스프레 전문지 《COSPLAY MODE》가 나고야 등 행사 현장에서 찍은 인물 사진을 모았다. 메이크업과 가발, 직접 만든 소품의 세부까지 사진에 담겼다."
       },
       "status.ongoing": {
         "zh-Hans": "连载中",
@@ -346,11 +346,11 @@
         "ko": "COSPLAY MODE 행사 스냅"
       },
       "description": {
-        "zh-Hans": "日本角色扮演杂志《COSPLAY MODE》官网的摄影栏目，刊载漫展现场照片及角色肖像。",
-        "zh-Hant": "日本角色扮演雜誌《COSPLAY MODE》官網的攝影專欄，刊載漫展現場照片及角色肖像。",
-        "en": "This photography section of Japan’s COSPLAY MODE magazine features convention photos and portraits of cosplayers.",
-        "ja": "日本のコスプレ専門誌『COSPLAY MODE』公式サイトの写真コーナーで、イベント会場のスナップやコスプレイヤーのポートレートを掲載する。",
-        "ko": "일본 코스프레 전문지 《COSPLAY MODE》 공식 사이트의 사진 코너로, 행사 현장 사진과 코스플레이어의 인물 사진을 싣는다."
+        "zh-Hans": "日本扮装杂志《COSPLAY MODE》把名古屋等地的活动现场拍成肖像特辑，镜头也留住了妆容、假发和自制道具的细节。",
+        "zh-Hant": "《COSPLAY MODE》的編輯在名古屋等地的活動現場拍攝角色扮演者，將照片整理成特輯。近拍也留下妝容、假髮和自製道具的細節。",
+        "en": "COSPLAY MODE’s event portraits from Nagoya and other venues capture the details that go into each cosplay look, from makeup and wigs to handmade props.",
+        "ja": "コスプレ専門誌『COSPLAY MODE』が名古屋などのイベント会場で撮影したポートレート。メイクやウィッグ、自作小道具の細かな工夫まで写っている。",
+        "ko": "코스프레 전문지 《COSPLAY MODE》가 나고야 등 행사 현장에서 찍은 인물 사진을 모았다. 메이크업과 가발, 직접 만든 소품의 세부까지 사진에 담겼다."
       }
     }
   }

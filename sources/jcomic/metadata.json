@@ -1,23 +1,23 @@
 {
-  "version": "0.1.4",
+  "version": "0.1.5",
   "supportsFilters": false,
   "localizedDescriptions": {
-    "zh-Hans": "JComic 是中文成人漫画网站，收录全彩短篇和单行本，既有原创作品，也有同人创作。",
-    "zh-Hant": "JComic 是中文成人漫畫網站，收錄全彩短篇和單行本，既有原創作品，也有同人創作。",
-    "en": "JComic is a Chinese-language adult comics site featuring full-color shorts and collected volumes, with both original and fan-created works.",
-    "ja": "JComicは中国語の成人向け漫画サイトで、フルカラーの短編や単行本を掲載する。オリジナル作品と二次創作の両方を扱う。",
-    "ko": "JComic은 중국어 성인 만화 사이트로, 풀컬러 단편과 단행본을 수록하며 오리지널 작품과 팬 창작물을 함께 다룬다."
+    "zh-Hans": "成人漫画从一话读完的全彩短篇到整册单行本都有，既有画师的原创本，也有借用动漫、游戏角色的同人作品。",
+    "zh-Hant": "成人漫畫從一話讀完的全彩短篇到整冊單行本都有，既有繪師的原創本，也有以動漫、遊戲角色再創作的同人作品。",
+    "en": "Adult comics here range from full-color one-shots to collected volumes, with artists’ original stories alongside fan comics based on anime and games.",
+    "ja": "成人向けのカラー読み切りから単行本まで。作家のオリジナル作品に加え、アニメやゲームを題材にした二次創作もある。",
+    "ko": "한 편으로 끝나는 컬러 단편부터 단행본까지 성인 만화를 모았다. 작가의 오리지널 작품과 애니메이션·게임 캐릭터를 바탕으로 한 팬 만화가 함께 있다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hans",
     "texts": {
       "description": {
-        "zh-Hans": "JComic 是中文成人漫画网站，收录全彩短篇和单行本，既有原创作品，也有同人创作。",
-        "zh-Hant": "JComic 是中文成人漫畫網站，收錄全彩短篇和單行本，既有原創作品，也有同人創作。",
-        "en": "JComic is a Chinese-language adult comics site featuring full-color shorts and collected volumes, with both original and fan-created works.",
-        "ja": "JComicは中国語の成人向け漫画サイトで、フルカラーの短編や単行本を掲載する。オリジナル作品と二次創作の両方を扱う。",
-        "ko": "JComic은 중국어 성인 만화 사이트로, 풀컬러 단편과 단행본을 수록하며 오리지널 작품과 팬 창작물을 함께 다룬다."
+        "zh-Hans": "成人漫画从一话读完的全彩短篇到整册单行本都有，既有画师的原创本，也有借用动漫、游戏角色的同人作品。",
+        "zh-Hant": "成人漫畫從一話讀完的全彩短篇到整冊單行本都有，既有繪師的原創本，也有以動漫、遊戲角色再創作的同人作品。",
+        "en": "Adult comics here range from full-color one-shots to collected volumes, with artists’ original stories alongside fan comics based on anime and games.",
+        "ja": "成人向けのカラー読み切りから単行本まで。作家のオリジナル作品に加え、アニメやゲームを題材にした二次創作もある。",
+        "ko": "한 편으로 끝나는 컬러 단편부터 단행본까지 성인 만화를 모았다. 작가의 오리지널 작품과 애니메이션·게임 캐릭터를 바탕으로 한 팬 만화가 함께 있다."
       }
     }
   },
@@ -28,11 +28,11 @@
     "defaultLocale": "zh-Hans",
     "messages": {
       "source.description": {
-        "zh-Hans": "JComic 是中文成人漫画网站，收录全彩短篇和单行本，既有原创作品，也有同人创作。",
-        "zh-Hant": "JComic 是中文成人漫畫網站，收錄全彩短篇和單行本，既有原創作品，也有同人創作。",
-        "en": "JComic is a Chinese-language adult comics site featuring full-color shorts and collected volumes, with both original and fan-created works.",
-        "ja": "JComicは中国語の成人向け漫画サイトで、フルカラーの短編や単行本を掲載する。オリジナル作品と二次創作の両方を扱う。",
-        "ko": "JComic은 중국어 성인 만화 사이트로, 풀컬러 단편과 단행본을 수록하며 오리지널 작품과 팬 창작물을 함께 다룬다."
+        "zh-Hans": "成人漫画从一话读完的全彩短篇到整册单行本都有，既有画师的原创本，也有借用动漫、游戏角色的同人作品。",
+        "zh-Hant": "成人漫畫從一話讀完的全彩短篇到整冊單行本都有，既有繪師的原創本，也有以動漫、遊戲角色再創作的同人作品。",
+        "en": "Adult comics here range from full-color one-shots to collected volumes, with artists’ original stories alongside fan comics based on anime and games.",
+        "ja": "成人向けのカラー読み切りから単行本まで。作家のオリジナル作品に加え、アニメやゲームを題材にした二次創作もある。",
+        "ko": "한 편으로 끝나는 컬러 단편부터 단행본까지 성인 만화를 모았다. 작가의 오리지널 작품과 애니메이션·게임 캐릭터를 바탕으로 한 팬 만화가 함께 있다."
       }
     }
   }

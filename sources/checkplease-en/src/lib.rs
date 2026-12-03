@@ -8,7 +8,7 @@ const CLIENT: &str = "Koma-Source-checkplease-en/0.1.0";
 const HAS_SETTINGS: bool = true;
 const HAS_FILTERS: bool = true;
 const ORDER_KEY: &str = "chapterOrder_cpl";
-const DESCRIPTION: &str = "Check, Please! is an English-language webcomic by American cartoonist Ngozi Ukazu about coming of age and romance on a college ice hockey team.";
+const DESCRIPTION: &str = "Bitty can figure skate and bake, but body checks on the ice terrify him. Ngozi Ukazu follows his four years on the Samwell college hockey team as he grows close to its captain, Jack.";
 const METADATA: &[u8] = include_bytes!("../metadata.json");
 const SOURCE_INFO: SourceInfo = SourceInfo {
     id: ID,

@@ -59,7 +59,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "漫画堆是中文漫画网站，收录日本漫画与韩国条漫的中文译本，另有轻小说改编漫画和同人短篇。",
+    description: "汇集日漫与韩国条漫汉化，也收录轻小说改编漫画和同人短篇。",
     content_rating: "nsfw",
 };
 

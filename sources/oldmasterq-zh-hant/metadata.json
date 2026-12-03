@@ -1,22 +1,22 @@
 {
-  "version": "0.1.6",
+  "version": "0.1.7",
   "localizedDescriptions": {
-    "zh-Hans": "香港漫画《老夫子》的官方繁体中文网站，收录以老夫子、大番薯和秦先生为主角的幽默短篇。",
-    "zh-Hant": "香港漫畫《老夫子》的官方繁體中文網站，收錄以老夫子、大番薯和秦先生為主角的幽默短篇。",
-    "en": "The official Traditional Chinese site for the Hong Kong comic Old Master Q collects short humor strips featuring Old Master Q, Big Potato, and Mr. Chin.",
-    "ja": "香港の漫画『老夫子』の繁体字中国語公式サイトで、老夫子、大番薯、秦先生を中心とする短編ギャグ漫画を掲載する。",
-    "ko": "홍콩 만화 《노부자》의 번체 중국어 공식 사이트로, 노부자와 대번서, 진 선생이 등장하는 단편 유머 만화를 수록한다."
+    "zh-Hans": "老夫子、大番薯和秦先生拌起嘴来，街头一桩小事也能在几格里闹成笑话。这里收录王家禧以「王泽」为笔名创作的香港漫画《老夫子》授权刊载的近期繁中选篇。",
+    "zh-Hant": "老夫子、大番薯和秦先生一拌嘴，街頭一樁小事也能在幾格裡鬧成笑話。這裡可讀王家禧以「王澤」為筆名創作的《老夫子》近期授權刊載的繁中選篇。",
+    "en": "Old Master Q, Big Potato, and Mr. Chin can turn a minor street-corner mishap into a joke in just a few panels. Read the recent licensed selection in Traditional Chinese from the Hong Kong strip created by Alfonso Wong.",
+    "ja": "老夫子、大番薯、秦先生が口げんかを始めれば、街角のささいな出来事も数コマで笑い話に。香港の漫画家・王家禧が王澤の名で生んだ『老夫子』から、許諾を得て公開された最近掲載された繁体字中国語の短編を収録。",
+    "ko": "노부자와 큰고구마, 진 선생이 티격태격하면 거리의 사소한 소동도 몇 컷 만에 웃음거리가 된다. 홍콩 만화가 왕자시가 왕쩌라는 필명으로 창작한 《老夫子》에서 최근 정식 허락을 받아 공개한 번체 중국어 단편을 읽을 수 있다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hant",
     "texts": {
       "description": {
-        "zh-Hans": "香港漫画《老夫子》的官方繁体中文网站，收录以老夫子、大番薯和秦先生为主角的幽默短篇。",
-        "zh-Hant": "香港漫畫《老夫子》的官方繁體中文網站，收錄以老夫子、大番薯和秦先生為主角的幽默短篇。",
-        "en": "The official Traditional Chinese site for the Hong Kong comic Old Master Q collects short humor strips featuring Old Master Q, Big Potato, and Mr. Chin.",
-        "ja": "香港の漫画『老夫子』の繁体字中国語公式サイトで、老夫子、大番薯、秦先生を中心とする短編ギャグ漫画を掲載する。",
-        "ko": "홍콩 만화 《노부자》의 번체 중국어 공식 사이트로, 노부자와 대번서, 진 선생이 등장하는 단편 유머 만화를 수록한다."
+        "zh-Hans": "老夫子、大番薯和秦先生拌起嘴来，街头一桩小事也能在几格里闹成笑话。这里收录王家禧以「王泽」为笔名创作的香港漫画《老夫子》授权刊载的近期繁中选篇。",
+        "zh-Hant": "老夫子、大番薯和秦先生一拌嘴，街頭一樁小事也能在幾格裡鬧成笑話。這裡可讀王家禧以「王澤」為筆名創作的《老夫子》近期授權刊載的繁中選篇。",
+        "en": "Old Master Q, Big Potato, and Mr. Chin can turn a minor street-corner mishap into a joke in just a few panels. Read the recent licensed selection in Traditional Chinese from the Hong Kong strip created by Alfonso Wong.",
+        "ja": "老夫子、大番薯、秦先生が口げんかを始めれば、街角のささいな出来事も数コマで笑い話に。香港の漫画家・王家禧が王澤の名で生んだ『老夫子』から、許諾を得て公開された最近掲載された繁体字中国語の短編を収録。",
+        "ko": "노부자와 큰고구마, 진 선생이 티격태격하면 거리의 사소한 소동도 몇 컷 만에 웃음거리가 된다. 홍콩 만화가 왕자시가 왕쩌라는 필명으로 창작한 《老夫子》에서 최근 정식 허락을 받아 공개한 번체 중국어 단편을 읽을 수 있다."
       }
     }
   },
@@ -26,11 +26,11 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "香港漫画《老夫子》的官方繁体中文网站，收录以老夫子、大番薯和秦先生为主角的幽默短篇。",
-        "zh-Hant": "香港漫畫《老夫子》的官方繁體中文網站，收錄以老夫子、大番薯和秦先生為主角的幽默短篇。",
-        "en": "The official Traditional Chinese site for the Hong Kong comic Old Master Q collects short humor strips featuring Old Master Q, Big Potato, and Mr. Chin.",
-        "ja": "香港の漫画『老夫子』の繁体字中国語公式サイトで、老夫子、大番薯、秦先生を中心とする短編ギャグ漫画を掲載する。",
-        "ko": "홍콩 만화 《노부자》의 번체 중국어 공식 사이트로, 노부자와 대번서, 진 선생이 등장하는 단편 유머 만화를 수록한다."
+        "zh-Hans": "老夫子、大番薯和秦先生拌起嘴来，街头一桩小事也能在几格里闹成笑话。这里收录王家禧以「王泽」为笔名创作的香港漫画《老夫子》授权刊载的近期繁中选篇。",
+        "zh-Hant": "老夫子、大番薯和秦先生一拌嘴，街頭一樁小事也能在幾格裡鬧成笑話。這裡可讀王家禧以「王澤」為筆名創作的《老夫子》近期授權刊載的繁中選篇。",
+        "en": "Old Master Q, Big Potato, and Mr. Chin can turn a minor street-corner mishap into a joke in just a few panels. Read the recent licensed selection in Traditional Chinese from the Hong Kong strip created by Alfonso Wong.",
+        "ja": "老夫子、大番薯、秦先生が口げんかを始めれば、街角のささいな出来事も数コマで笑い話に。香港の漫画家・王家禧が王澤の名で生んだ『老夫子』から、許諾を得て公開された最近掲載された繁体字中国語の短編を収録。",
+        "ko": "노부자와 큰고구마, 진 선생이 티격태격하면 거리의 사소한 소동도 몇 컷 만에 웃음거리가 된다. 홍콩 만화가 왕자시가 왕쩌라는 필명으로 창작한 《老夫子》에서 최근 정식 허락을 받아 공개한 번체 중국어 단편을 읽을 수 있다."
       }
     }
   }

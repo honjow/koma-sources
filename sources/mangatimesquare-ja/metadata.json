@@ -132,11 +132,11 @@
         "ko": "망가 타임 스퀘어"
       },
       "source.description": {
-        "zh-Hans": "日本芳文社的日语漫画平台，刊载漫画时间系列杂志的连载，内容涵盖日常题材四格漫画与故事漫画。",
-        "zh-Hant": "日本芳文社的日語漫畫平台，刊載漫畫時間系列雜誌的連載，內容涵蓋日常題材四格漫畫與故事漫畫。",
-        "en": "Manga Time Square is a Japanese comics platform run by Houbunsha. It features serials from the Manga Time family of magazines, including slice-of-life four-panel strips and story manga.",
-        "ja": "まんがタイムSquareは芳文社の公式漫画サイト。まんがタイム系の雑誌から、日常を題材にした4コマ漫画やストーリー漫画を掲載する。",
-        "ko": "망가 타임 스퀘어는 일본 호분샤의 만화 플랫폼으로, 망가 타임 계열 잡지에 연재된 일상 소재의 네 컷 만화와 스토리 만화를 게재한다."
+        "zh-Hans": "芳文社的《まんがタイム》《まんがホーム》和《まんがタイムオリジナル》都有作品在这里连载。既有日常四格，也有《夜の缶詰》里把夜色当食物的奇想。可读原站公开的话。",
+        "zh-Hant": "芳文社的《まんがタイム》《まんがホーム》和《まんがタイムオリジナル》都有作品在這裡連載。既有日常四格，也有《夜の缶詰》把夜色當食物的奇想。可閱讀原站公開的話數。",
+        "en": "Houbunsha brings together serials from Manga Time, Manga Home, and Manga Time Original. Everyday four-panel comedy shares space with stories like Yoru no Kanzume, in which night itself is food. Chapters are readable while open to the public.",
+        "ja": "芳文社の『まんがタイム』『まんがホーム』『まんがタイムオリジナル』の連載が揃う。日常4コマをはじめ、夜を食べ物にする『夜の缶詰』のようなストーリー漫画も。配信元で公開中の話を読める。",
+        "ko": "호분샤의 《망가 타임》, 《망가 홈》, 《망가 타임 오리지널》 연재작을 한데 모았다. 일상 4컷부터 밤을 식량으로 삼는 《夜の缶詰》 같은 이야기 만화까지, 원래 사이트에서 공개한 회차를 읽을 수 있다."
       },
       "collection.all": {
         "zh-Hans": "全部作品",
@@ -204,11 +204,11 @@
         "ko": "망가 타임 스퀘어"
       },
       "description": {
-        "zh-Hans": "日本芳文社的日语漫画平台，刊载漫画时间系列杂志的连载，内容涵盖日常题材四格漫画与故事漫画。",
-        "zh-Hant": "日本芳文社的日語漫畫平台，刊載漫畫時間系列雜誌的連載，內容涵蓋日常題材四格漫畫與故事漫畫。",
-        "en": "Manga Time Square is a Japanese comics platform run by Houbunsha. It features serials from the Manga Time family of magazines, including slice-of-life four-panel strips and story manga.",
-        "ja": "まんがタイムSquareは芳文社の公式漫画サイト。まんがタイム系の雑誌から、日常を題材にした4コマ漫画やストーリー漫画を掲載する。",
-        "ko": "망가 타임 스퀘어는 일본 호분샤의 만화 플랫폼으로, 망가 타임 계열 잡지에 연재된 일상 소재의 네 컷 만화와 스토리 만화를 게재한다."
+        "zh-Hans": "芳文社的《まんがタイム》《まんがホーム》和《まんがタイムオリジナル》都有作品在这里连载。既有日常四格，也有《夜の缶詰》里把夜色当食物的奇想。可读原站公开的话。",
+        "zh-Hant": "芳文社的《まんがタイム》《まんがホーム》和《まんがタイムオリジナル》都有作品在這裡連載。既有日常四格，也有《夜の缶詰》把夜色當食物的奇想。可閱讀原站公開的話數。",
+        "en": "Houbunsha brings together serials from Manga Time, Manga Home, and Manga Time Original. Everyday four-panel comedy shares space with stories like Yoru no Kanzume, in which night itself is food. Chapters are readable while open to the public.",
+        "ja": "芳文社の『まんがタイム』『まんがホーム』『まんがタイムオリジナル』の連載が揃う。日常4コマをはじめ、夜を食べ物にする『夜の缶詰』のようなストーリー漫画も。配信元で公開中の話を読める。",
+        "ko": "호분샤의 《망가 타임》, 《망가 홈》, 《망가 타임 오리지널》 연재작을 한데 모았다. 일상 4컷부터 밤을 식량으로 삼는 《夜の缶詰》 같은 이야기 만화까지, 원래 사이트에서 공개한 회차를 읽을 수 있다."
       },
       "author": {
         "zh-Hans": "Koma 书源贡献者",
@@ -236,11 +236,11 @@
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "日本芳文社的日语漫画平台，刊载漫画时间系列杂志的连载，内容涵盖日常题材四格漫画与故事漫画。",
-    "zh-Hant": "日本芳文社的日語漫畫平台，刊載漫畫時間系列雜誌的連載，內容涵蓋日常題材四格漫畫與故事漫畫。",
-    "en": "Manga Time Square is a Japanese comics platform run by Houbunsha. It features serials from the Manga Time family of magazines, including slice-of-life four-panel strips and story manga.",
-    "ja": "まんがタイムSquareは芳文社の公式漫画サイト。まんがタイム系の雑誌から、日常を題材にした4コマ漫画やストーリー漫画を掲載する。",
-    "ko": "망가 타임 스퀘어는 일본 호분샤의 만화 플랫폼으로, 망가 타임 계열 잡지에 연재된 일상 소재의 네 컷 만화와 스토리 만화를 게재한다."
+    "zh-Hans": "芳文社的《まんがタイム》《まんがホーム》和《まんがタイムオリジナル》都有作品在这里连载。既有日常四格，也有《夜の缶詰》里把夜色当食物的奇想。可读原站公开的话。",
+    "zh-Hant": "芳文社的《まんがタイム》《まんがホーム》和《まんがタイムオリジナル》都有作品在這裡連載。既有日常四格，也有《夜の缶詰》把夜色當食物的奇想。可閱讀原站公開的話數。",
+    "en": "Houbunsha brings together serials from Manga Time, Manga Home, and Manga Time Original. Everyday four-panel comedy shares space with stories like Yoru no Kanzume, in which night itself is food. Chapters are readable while open to the public.",
+    "ja": "芳文社の『まんがタイム』『まんがホーム』『まんがタイムオリジナル』の連載が揃う。日常4コマをはじめ、夜を食べ物にする『夜の缶詰』のようなストーリー漫画も。配信元で公開中の話を読める。",
+    "ko": "호분샤의 《망가 타임》, 《망가 홈》, 《망가 타임 오리지널》 연재작을 한데 모았다. 일상 4컷부터 밤을 식량으로 삼는 《夜の缶詰》 같은 이야기 만화까지, 원래 사이트에서 공개한 회차를 읽을 수 있다."
   },
-  "version": "0.1.2"
+  "version": "0.1.3"
 }

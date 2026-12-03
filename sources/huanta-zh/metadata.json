@@ -4,11 +4,11 @@
     "defaultLocale": "zh-Hans",
     "texts": {
       "description": {
-        "zh-Hans": "《幻塔》官网漫画栏目由完美世界游戏发布，刊载以艾达星为背景、以游戏人物日常为主题的中文短篇。",
-        "zh-Hant": "《幻塔》官網漫畫欄目由完美世界遊戲發布，刊載以艾達星為背景、以遊戲人物日常為主題的中文短篇。",
-        "en": "The official Tower of Fantasy comics section, published by Perfect World Games, features Chinese-language shorts about the characters’ daily lives on the planet Aida.",
-        "ja": "パーフェクトワールドゲームズの『Tower of Fantasy（幻塔）』公式漫画欄は、惑星アイダでの登場人物の日常を描く中国語の短編を掲載する。",
-        "ko": "퍼펙트월드 게임즈의 《타워 오브 판타지》 공식 만화 코너는 아이다 행성을 배경으로 게임 속 인물들의 일상을 그린 중국어 단편을 게재한다."
+        "zh-Hans": "完美世界游戏发布的《幻塔》官方四格。《赦免天使在身边》里奈美西斯为玩偶闹出笑话，《艾达星探测日志》里希尔把拓荒者的武器试了个遍。",
+        "zh-Hant": "完美世界遊戲推出的《幻塔》官方四格。《赦免天使在身邊》裡，奈美西斯為了玩偶鬧出笑話，《艾達星探測日誌》裡的希爾則把拓荒者的武器試了個遍。",
+        "en": "Perfect World Games’ official Chinese-language Tower of Fantasy strips turn life on Aida into four-panel comedy. Nemesis gets carried away over a plush toy, and trying out the Wanderer’s weapons goes comically wrong.",
+        "ja": "Perfect World Gamesが公開した『Tower of Fantasy（幻塔）』の中国語公式4コマ。ぬいぐるみに夢中なネメシスや、探索者の武器を試して騒ぎになる一幕など、惑星アイダの日常を描く。",
+        "ko": "퍼펙트월드 게임즈가 공개한 《타워 오브 판타지》 중국어 공식 4컷 만화. 인형에 푹 빠진 네메시스부터 개척자의 무기를 시험하다 벌어진 소동까지, 아이다 행성의 일상을 그린다."
       }
     }
   },
@@ -17,21 +17,21 @@
     "defaultLocale": "zh-Hans",
     "messages": {
       "source.description": {
-        "zh-Hans": "《幻塔》官网漫画栏目由完美世界游戏发布，刊载以艾达星为背景、以游戏人物日常为主题的中文短篇。",
-        "zh-Hant": "《幻塔》官網漫畫欄目由完美世界遊戲發布，刊載以艾達星為背景、以遊戲人物日常為主題的中文短篇。",
-        "en": "The official Tower of Fantasy comics section, published by Perfect World Games, features Chinese-language shorts about the characters’ daily lives on the planet Aida.",
-        "ja": "パーフェクトワールドゲームズの『Tower of Fantasy（幻塔）』公式漫画欄は、惑星アイダでの登場人物の日常を描く中国語の短編を掲載する。",
-        "ko": "퍼펙트월드 게임즈의 《타워 오브 판타지》 공식 만화 코너는 아이다 행성을 배경으로 게임 속 인물들의 일상을 그린 중국어 단편을 게재한다."
+        "zh-Hans": "完美世界游戏发布的《幻塔》官方四格。《赦免天使在身边》里奈美西斯为玩偶闹出笑话，《艾达星探测日志》里希尔把拓荒者的武器试了个遍。",
+        "zh-Hant": "完美世界遊戲推出的《幻塔》官方四格。《赦免天使在身邊》裡，奈美西斯為了玩偶鬧出笑話，《艾達星探測日誌》裡的希爾則把拓荒者的武器試了個遍。",
+        "en": "Perfect World Games’ official Chinese-language Tower of Fantasy strips turn life on Aida into four-panel comedy. Nemesis gets carried away over a plush toy, and trying out the Wanderer’s weapons goes comically wrong.",
+        "ja": "Perfect World Gamesが公開した『Tower of Fantasy（幻塔）』の中国語公式4コマ。ぬいぐるみに夢中なネメシスや、探索者の武器を試して騒ぎになる一幕など、惑星アイダの日常を描く。",
+        "ko": "퍼펙트월드 게임즈가 공개한 《타워 오브 판타지》 중국어 공식 4컷 만화. 인형에 푹 빠진 네메시스부터 개척자의 무기를 시험하다 벌어진 소동까지, 아이다 행성의 일상을 그린다."
       }
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "《幻塔》官网漫画栏目由完美世界游戏发布，刊载以艾达星为背景、以游戏人物日常为主题的中文短篇。",
-    "zh-Hant": "《幻塔》官網漫畫欄目由完美世界遊戲發布，刊載以艾達星為背景、以遊戲人物日常為主題的中文短篇。",
-    "en": "The official Tower of Fantasy comics section, published by Perfect World Games, features Chinese-language shorts about the characters’ daily lives on the planet Aida.",
-    "ja": "パーフェクトワールドゲームズの『Tower of Fantasy（幻塔）』公式漫画欄は、惑星アイダでの登場人物の日常を描く中国語の短編を掲載する。",
-    "ko": "퍼펙트월드 게임즈의 《타워 오브 판타지》 공식 만화 코너는 아이다 행성을 배경으로 게임 속 인물들의 일상을 그린 중국어 단편을 게재한다."
+    "zh-Hans": "完美世界游戏发布的《幻塔》官方四格。《赦免天使在身边》里奈美西斯为玩偶闹出笑话，《艾达星探测日志》里希尔把拓荒者的武器试了个遍。",
+    "zh-Hant": "完美世界遊戲推出的《幻塔》官方四格。《赦免天使在身邊》裡，奈美西斯為了玩偶鬧出笑話，《艾達星探測日誌》裡的希爾則把拓荒者的武器試了個遍。",
+    "en": "Perfect World Games’ official Chinese-language Tower of Fantasy strips turn life on Aida into four-panel comedy. Nemesis gets carried away over a plush toy, and trying out the Wanderer’s weapons goes comically wrong.",
+    "ja": "Perfect World Gamesが公開した『Tower of Fantasy（幻塔）』の中国語公式4コマ。ぬいぐるみに夢中なネメシスや、探索者の武器を試して騒ぎになる一幕など、惑星アイダの日常を描く。",
+    "ko": "퍼펙트월드 게임즈가 공개한 《타워 오브 판타지》 중국어 공식 4컷 만화. 인형에 푹 빠진 네메시스부터 개척자의 무기를 시험하다 벌어진 소동까지, 아이다 행성의 일상을 그린다."
   },
-  "version": "0.1.4",
+  "version": "0.1.5",
   "homepage": "https://ht.wanmei.com/videostation/cartoon/index.html"
 }

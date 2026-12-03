@@ -46,7 +46,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     language: "ja",
     version: env!("CARGO_PKG_VERSION"),
     api_version: "0.2",
-    description: "カドコミはKADOKAWAの公式ウェブ漫画サイトで、同社の漫画誌やレーベルの連載に加え、カドコミオリジナル作品を掲載する。",
+    description: "『機動戦士ガンダム THE ORIGIN』の戦場から『無職転生』の異世界まで。KADOKAWAの雑誌連載、ライトノベルのコミカライズ、ウェブオリジナルが読める。公開話は配信期間によって入れ替わる。",
     author: "Koma source contributors",
     content_rating: "mixed",
 };

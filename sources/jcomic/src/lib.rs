@@ -71,7 +71,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     language: "zh",
     author: "Koma",
     description:
-        "JComic 是中文成人漫画网站，收录全彩短篇和单行本，既有原创作品，也有同人创作。",
+        "成人漫画从一话读完的全彩短篇到整册单行本都有，既有画师的原创本，也有借用动漫、游戏角色的同人作品。",
     content_rating: "nsfw",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

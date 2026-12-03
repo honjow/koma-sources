@@ -4,11 +4,11 @@
     "defaultLocale": "zh-Hans",
     "texts": {
       "description": {
-        "zh-Hans": "《雀魂》官网发布的中文四格漫画，描绘一姬、二阶堂等游戏角色在魂天神社与麻将牌桌内外的日常。",
-        "zh-Hant": "《雀魂》官網發布的中文四格漫畫，描繪一姬、二階堂等遊戲角色在魂天神社與麻將牌桌內外的日常。",
-        "en": "The official Chinese-language four-panel comic for Mahjong Soul follows characters including Ichihime and Nikaidou at the Soul Shrine and around the mahjong table.",
-        "ja": "『雀魂』の公式サイトに掲載された中国語の4コマ漫画。一姫や二階堂などの登場人物を中心に、魂天神社や麻雀卓をめぐる日常を描く。",
-        "ko": "《작혼》 공식 사이트에 게재된 중국어 네 컷 만화로, 이치히메와 니카이도 등 게임 캐릭터의 신사 생활과 마작을 둘러싼 일상을 다룬다."
+        "zh-Hans": "一姬、二阶堂美树和魂天神社的小动物，到了牌桌内外都有笑话。猫粮工作室的《雀魂》官方繁中四格，把麻将胜负和雀士们的日常画在一起。",
+        "zh-Hant": "一姬、二階堂美樹和魂天神社的小動物，在牌桌內外都鬧得出笑話。貓糧工作室的《雀魂麻將》官方繁中四格，把打牌的輸贏和雀士日常畫在一起。",
+        "en": "Ichihime, Miki Nikaidou, and the little animals at the Soul Shrine find plenty to laugh about on and off the mahjong table. Catfood Studio’s official Mahjong Soul four-panel comics are in Traditional Chinese.",
+        "ja": "一姫や二階堂美樹、魂天神社の小動物たちが卓の内外で繰り広げるドタバタ。対局の勝ち負けも雀士たちの日常も笑いにする、Catfood Studio『雀魂』の公式4コマ。繁体字中国語で読める。",
+        "ko": "이치히메와 니카이도 미키, 신사의 작은 동물들이 마작판 안팎에서 소동을 벌인다. 대국의 승부와 마작을 치는 이들의 일상을 담은 캣푸드 스튜디오 《작혼》 공식 4컷 만화로, 번체 중국어판이다."
       }
     }
   },
@@ -17,21 +17,21 @@
     "defaultLocale": "zh-Hans",
     "messages": {
       "source.description": {
-        "zh-Hans": "《雀魂》官网发布的中文四格漫画，描绘一姬、二阶堂等游戏角色在魂天神社与麻将牌桌内外的日常。",
-        "zh-Hant": "《雀魂》官網發布的中文四格漫畫，描繪一姬、二階堂等遊戲角色在魂天神社與麻將牌桌內外的日常。",
-        "en": "The official Chinese-language four-panel comic for Mahjong Soul follows characters including Ichihime and Nikaidou at the Soul Shrine and around the mahjong table.",
-        "ja": "『雀魂』の公式サイトに掲載された中国語の4コマ漫画。一姫や二階堂などの登場人物を中心に、魂天神社や麻雀卓をめぐる日常を描く。",
-        "ko": "《작혼》 공식 사이트에 게재된 중국어 네 컷 만화로, 이치히메와 니카이도 등 게임 캐릭터의 신사 생활과 마작을 둘러싼 일상을 다룬다."
+        "zh-Hans": "一姬、二阶堂美树和魂天神社的小动物，到了牌桌内外都有笑话。猫粮工作室的《雀魂》官方繁中四格，把麻将胜负和雀士们的日常画在一起。",
+        "zh-Hant": "一姬、二階堂美樹和魂天神社的小動物，在牌桌內外都鬧得出笑話。貓糧工作室的《雀魂麻將》官方繁中四格，把打牌的輸贏和雀士日常畫在一起。",
+        "en": "Ichihime, Miki Nikaidou, and the little animals at the Soul Shrine find plenty to laugh about on and off the mahjong table. Catfood Studio’s official Mahjong Soul four-panel comics are in Traditional Chinese.",
+        "ja": "一姫や二階堂美樹、魂天神社の小動物たちが卓の内外で繰り広げるドタバタ。対局の勝ち負けも雀士たちの日常も笑いにする、Catfood Studio『雀魂』の公式4コマ。繁体字中国語で読める。",
+        "ko": "이치히메와 니카이도 미키, 신사의 작은 동물들이 마작판 안팎에서 소동을 벌인다. 대국의 승부와 마작을 치는 이들의 일상을 담은 캣푸드 스튜디오 《작혼》 공식 4컷 만화로, 번체 중국어판이다."
       }
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "《雀魂》官网发布的中文四格漫画，描绘一姬、二阶堂等游戏角色在魂天神社与麻将牌桌内外的日常。",
-    "zh-Hant": "《雀魂》官網發布的中文四格漫畫，描繪一姬、二階堂等遊戲角色在魂天神社與麻將牌桌內外的日常。",
-    "en": "The official Chinese-language four-panel comic for Mahjong Soul follows characters including Ichihime and Nikaidou at the Soul Shrine and around the mahjong table.",
-    "ja": "『雀魂』の公式サイトに掲載された中国語の4コマ漫画。一姫や二階堂などの登場人物を中心に、魂天神社や麻雀卓をめぐる日常を描く。",
-    "ko": "《작혼》 공식 사이트에 게재된 중국어 네 컷 만화로, 이치히메와 니카이도 등 게임 캐릭터의 신사 생활과 마작을 둘러싼 일상을 다룬다."
+    "zh-Hans": "一姬、二阶堂美树和魂天神社的小动物，到了牌桌内外都有笑话。猫粮工作室的《雀魂》官方繁中四格，把麻将胜负和雀士们的日常画在一起。",
+    "zh-Hant": "一姬、二階堂美樹和魂天神社的小動物，在牌桌內外都鬧得出笑話。貓糧工作室的《雀魂麻將》官方繁中四格，把打牌的輸贏和雀士日常畫在一起。",
+    "en": "Ichihime, Miki Nikaidou, and the little animals at the Soul Shrine find plenty to laugh about on and off the mahjong table. Catfood Studio’s official Mahjong Soul four-panel comics are in Traditional Chinese.",
+    "ja": "一姫や二階堂美樹、魂天神社の小動物たちが卓の内外で繰り広げるドタバタ。対局の勝ち負けも雀士たちの日常も笑いにする、Catfood Studio『雀魂』の公式4コマ。繁体字中国語で読める。",
+    "ko": "이치히메와 니카이도 미키, 신사의 작은 동물들이 마작판 안팎에서 소동을 벌인다. 대국의 승부와 마작을 치는 이들의 일상을 담은 캣푸드 스튜디오 《작혼》 공식 4컷 만화로, 번체 중국어판이다."
   },
-  "version": "0.1.5",
+  "version": "0.1.6",
   "homepage": "https://www.maj-soul.com/#/gallery"
 }

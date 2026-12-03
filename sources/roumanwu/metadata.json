@@ -1,30 +1,70 @@
 {
   "homepage": "https://rouman5.com",
   "chapterOrder": "newest_first",
-  "requiredImageDecodes": ["wasm_image_v1"],
-  "wasmBuild": {"imageProcessorCrate": "koma_reversed_strips_processor"},
+  "requiredImageDecodes": [
+    "wasm_image_v1"
+  ],
+  "wasmBuild": {
+    "imageProcessorCrate": "koma_reversed_strips_processor"
+  },
   "identity": {
     "mihon": {
-      "sourceIds": ["3647420805839021718"],
-      "work": {"pathPrefix": "/books/", "idPrefix": "/books/"},
-      "chapter": {"pathPrefix": "/books/", "idPrefix": "/books/"}
+      "sourceIds": [
+        "3647420805839021718"
+      ],
+      "work": {
+        "pathPrefix": "/books/",
+        "idPrefix": "/books/"
+      },
+      "chapter": {
+        "pathPrefix": "/books/",
+        "idPrefix": "/books/"
+      }
     }
   },
   "websitePolicy": {
     "httpProfiles": [
-      {"origin": "https://roum29.xyz", "pathPrefix": "/books/", "profile": "chrome145"}
+      {
+        "origin": "https://roum29.xyz",
+        "pathPrefix": "/books/",
+        "profile": "chrome145"
+      }
     ],
     "homepageChoices": {
       "setting": "baseUrl",
       "options": [
-        {"value": "https://rouman5.com", "url": "https://rouman5.com"},
-        {"value": "https://roum29.xyz", "url": "https://roum29.xyz"},
-        {"value": "https://rou.video", "url": "https://rou.video"},
-        {"value": "https://rouvb2.xyz", "url": "https://rouvb2.xyz"},
-        {"value": "https://rouman5.com/", "url": "https://rouman5.com"},
-        {"value": "https://roum29.xyz/", "url": "https://roum29.xyz"},
-        {"value": "https://rou.video/", "url": "https://rou.video"},
-        {"value": "https://rouvb2.xyz/", "url": "https://rouvb2.xyz"}
+        {
+          "value": "https://rouman5.com",
+          "url": "https://rouman5.com"
+        },
+        {
+          "value": "https://roum29.xyz",
+          "url": "https://roum29.xyz"
+        },
+        {
+          "value": "https://rou.video",
+          "url": "https://rou.video"
+        },
+        {
+          "value": "https://rouvb2.xyz",
+          "url": "https://rouvb2.xyz"
+        },
+        {
+          "value": "https://rouman5.com/",
+          "url": "https://rouman5.com"
+        },
+        {
+          "value": "https://roum29.xyz/",
+          "url": "https://roum29.xyz"
+        },
+        {
+          "value": "https://rou.video/",
+          "url": "https://rou.video"
+        },
+        {
+          "value": "https://rouvb2.xyz/",
+          "url": "https://rouvb2.xyz"
+        }
       ]
     }
   },
@@ -33,32 +73,32 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "肉漫屋是中文成人漫画网站，以韩国网络漫画译本为主，题材包括都市情感、奇幻和宫廷故事。",
-        "zh-Hant": "肉漫屋是中文成人漫畫網站，以韓國網路漫畫譯本為主，題材包括都會情感、奇幻與宮廷故事。",
-        "en": "Roumanwu is a Chinese-language adult comics site focused on translated Korean webcomics, including contemporary romance, fantasy and court drama.",
-        "ja": "肉漫屋は韓国ウェブ漫画の中国語訳を中心とする成人向け漫画サイトで、現代の恋愛、ファンタジー、宮廷劇などを扱う。",
-        "ko": "육만옥(肉漫屋)은 한국 웹툰의 중국어 번역본을 주로 수록하는 성인 만화 사이트로, 현대 로맨스와 판타지, 궁중극 등을 다룬다."
+        "zh-Hans": "都市关系剧、现代奇幻和宫廷情节都能在这些韩漫中文译本里看到，长篇按话刊载。一些作品已有较长的连载可补读。书目以成人向为主。",
+        "zh-Hant": "都會關係劇、現代奇幻與宮廷故事，都能在這些韓漫中文譯本裡看到，長篇逐話刊載。有些作品已累積不少回，可以從頭補讀。書目以成人向為主。",
+        "en": "Chinese translations of Korean webtoons cover urban relationship drama, contemporary fantasy, and palace intrigue. Long series run episode by episode, with extensive backlogs on some titles. The catalogue is primarily for adults.",
+        "ja": "都会の人間関係、現代ファンタジー、宮廷劇。韓国ウェブトゥーンの中国語訳を話ごとに読める。すでに何十話もたまっている長編もあり、成人向けが中心。",
+        "ko": "도시의 인간관계와 현대 판타지, 궁중 이야기를 다룬 한국 웹툰이 중국어 번역본으로 회차별 연재된다. 이미 여러 회차가 쌓인 장편도 있다. 주로 성인용 작품이다."
       }
     }
   },
-  "version": "0.1.3",
+  "version": "0.1.4",
   "localizedDescriptions": {
-    "zh-Hans": "肉漫屋是中文成人漫画网站，以韩国网络漫画译本为主，题材包括都市情感、奇幻和宫廷故事。",
-    "zh-Hant": "肉漫屋是中文成人漫畫網站，以韓國網路漫畫譯本為主，題材包括都會情感、奇幻與宮廷故事。",
-    "en": "Roumanwu is a Chinese-language adult comics site focused on translated Korean webcomics, including contemporary romance, fantasy and court drama.",
-    "ja": "肉漫屋は韓国ウェブ漫画の中国語訳を中心とする成人向け漫画サイトで、現代の恋愛、ファンタジー、宮廷劇などを扱う。",
-    "ko": "육만옥(肉漫屋)은 한국 웹툰의 중국어 번역본을 주로 수록하는 성인 만화 사이트로, 현대 로맨스와 판타지, 궁중극 등을 다룬다."
+    "zh-Hans": "都市关系剧、现代奇幻和宫廷情节都能在这些韩漫中文译本里看到，长篇按话刊载。一些作品已有较长的连载可补读。书目以成人向为主。",
+    "zh-Hant": "都會關係劇、現代奇幻與宮廷故事，都能在這些韓漫中文譯本裡看到，長篇逐話刊載。有些作品已累積不少回，可以從頭補讀。書目以成人向為主。",
+    "en": "Chinese translations of Korean webtoons cover urban relationship drama, contemporary fantasy, and palace intrigue. Long series run episode by episode, with extensive backlogs on some titles. The catalogue is primarily for adults.",
+    "ja": "都会の人間関係、現代ファンタジー、宮廷劇。韓国ウェブトゥーンの中国語訳を話ごとに読める。すでに何十話もたまっている長編もあり、成人向けが中心。",
+    "ko": "도시의 인간관계와 현대 판타지, 궁중 이야기를 다룬 한국 웹툰이 중국어 번역본으로 회차별 연재된다. 이미 여러 회차가 쌓인 장편도 있다. 주로 성인용 작품이다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hant",
     "texts": {
       "description": {
-        "zh-Hans": "肉漫屋是中文成人漫画网站，以韩国网络漫画译本为主，题材包括都市情感、奇幻和宫廷故事。",
-        "zh-Hant": "肉漫屋是中文成人漫畫網站，以韓國網路漫畫譯本為主，題材包括都會情感、奇幻與宮廷故事。",
-        "en": "Roumanwu is a Chinese-language adult comics site focused on translated Korean webcomics, including contemporary romance, fantasy and court drama.",
-        "ja": "肉漫屋は韓国ウェブ漫画の中国語訳を中心とする成人向け漫画サイトで、現代の恋愛、ファンタジー、宮廷劇などを扱う。",
-        "ko": "육만옥(肉漫屋)은 한국 웹툰의 중국어 번역본을 주로 수록하는 성인 만화 사이트로, 현대 로맨스와 판타지, 궁중극 등을 다룬다."
+        "zh-Hans": "都市关系剧、现代奇幻和宫廷情节都能在这些韩漫中文译本里看到，长篇按话刊载。一些作品已有较长的连载可补读。书目以成人向为主。",
+        "zh-Hant": "都會關係劇、現代奇幻與宮廷故事，都能在這些韓漫中文譯本裡看到，長篇逐話刊載。有些作品已累積不少回，可以從頭補讀。書目以成人向為主。",
+        "en": "Chinese translations of Korean webtoons cover urban relationship drama, contemporary fantasy, and palace intrigue. Long series run episode by episode, with extensive backlogs on some titles. The catalogue is primarily for adults.",
+        "ja": "都会の人間関係、現代ファンタジー、宮廷劇。韓国ウェブトゥーンの中国語訳を話ごとに読める。すでに何十話もたまっている長編もあり、成人向けが中心。",
+        "ko": "도시의 인간관계와 현대 판타지, 궁중 이야기를 다룬 한국 웹툰이 중국어 번역본으로 회차별 연재된다. 이미 여러 회차가 쌓인 장편도 있다. 주로 성인용 작품이다."
       }
     }
   }

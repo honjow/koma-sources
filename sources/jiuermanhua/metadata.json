@@ -29,32 +29,32 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "九二漫画是中文漫画网站，主要收录日本漫画译本，书目涵盖单行本、连载分话和番外篇。",
-        "zh-Hant": "九二漫畫是中文漫畫網站，主要收錄日本漫畫譯本，書目涵蓋單行本、連載分話和番外篇。",
-        "en": "92 Manhua is a Chinese-language comics site focused on translations of Japanese manga, including collected volumes, serialized chapters and side stories.",
-        "ja": "九二漫畫は日本漫画の中国語訳を中心とする漫画サイトで、単行本、連載の各話、番外編を掲載する。",
-        "ko": "92만화는 일본 만화의 중국어 번역판을 주로 다루는 사이트로, 단행본·연재 회차·번외편을 수록한다."
+        "zh-Hans": "追日本漫画的中文连载时，同一部作品有时还能找到单行本或番外。少年、少女和青年漫画都有，书库也包含成人向作品。",
+        "zh-Hant": "追日漫的中文連載時，有時也能找到同一部作品的單行本或番外篇。少年、少女和青年漫畫都有，書庫含成人向作品。",
+        "en": "Some Japanese manga are available in Chinese as individual installments, collected volumes, and side stories. The catalog spans shōnen, shōjo, and seinen manga and includes adult titles.",
+        "ja": "日本漫画の中国語訳が中心で、連載の各話に加えて単行本や番外編が見つかる作品もある。少年・少女・青年漫画が揃い、成人向け作品も含む。",
+        "ko": "일본 만화의 중국어 번역본이 중심이다. 연재 회차 외에 단행본이나 번외편이 있는 작품도 있다. 소년·소녀·청년 만화를 두루 다루며 성인용 작품도 포함한다."
       }
     }
   },
-  "version": "0.1.16",
+  "version": "0.1.17",
   "localizedDescriptions": {
-    "zh-Hans": "九二漫画是中文漫画网站，主要收录日本漫画译本，书目涵盖单行本、连载分话和番外篇。",
-    "zh-Hant": "九二漫畫是中文漫畫網站，主要收錄日本漫畫譯本，書目涵蓋單行本、連載分話和番外篇。",
-    "en": "92 Manhua is a Chinese-language comics site focused on translations of Japanese manga, including collected volumes, serialized chapters and side stories.",
-    "ja": "九二漫畫は日本漫画の中国語訳を中心とする漫画サイトで、単行本、連載の各話、番外編を掲載する。",
-    "ko": "92만화는 일본 만화의 중국어 번역판을 주로 다루는 사이트로, 단행본·연재 회차·번외편을 수록한다."
+    "zh-Hans": "追日本漫画的中文连载时，同一部作品有时还能找到单行本或番外。少年、少女和青年漫画都有，书库也包含成人向作品。",
+    "zh-Hant": "追日漫的中文連載時，有時也能找到同一部作品的單行本或番外篇。少年、少女和青年漫畫都有，書庫含成人向作品。",
+    "en": "Some Japanese manga are available in Chinese as individual installments, collected volumes, and side stories. The catalog spans shōnen, shōjo, and seinen manga and includes adult titles.",
+    "ja": "日本漫画の中国語訳が中心で、連載の各話に加えて単行本や番外編が見つかる作品もある。少年・少女・青年漫画が揃い、成人向け作品も含む。",
+    "ko": "일본 만화의 중국어 번역본이 중심이다. 연재 회차 외에 단행본이나 번외편이 있는 작품도 있다. 소년·소녀·청년 만화를 두루 다루며 성인용 작품도 포함한다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hant",
     "texts": {
       "description": {
-        "zh-Hans": "九二漫画是中文漫画网站，主要收录日本漫画译本，书目涵盖单行本、连载分话和番外篇。",
-        "zh-Hant": "九二漫畫是中文漫畫網站，主要收錄日本漫畫譯本，書目涵蓋單行本、連載分話和番外篇。",
-        "en": "92 Manhua is a Chinese-language comics site focused on translations of Japanese manga, including collected volumes, serialized chapters and side stories.",
-        "ja": "九二漫畫は日本漫画の中国語訳を中心とする漫画サイトで、単行本、連載の各話、番外編を掲載する。",
-        "ko": "92만화는 일본 만화의 중국어 번역판을 주로 다루는 사이트로, 단행본·연재 회차·번외편을 수록한다."
+        "zh-Hans": "追日本漫画的中文连载时，同一部作品有时还能找到单行本或番外。少年、少女和青年漫画都有，书库也包含成人向作品。",
+        "zh-Hant": "追日漫的中文連載時，有時也能找到同一部作品的單行本或番外篇。少年、少女和青年漫畫都有，書庫含成人向作品。",
+        "en": "Some Japanese manga are available in Chinese as individual installments, collected volumes, and side stories. The catalog spans shōnen, shōjo, and seinen manga and includes adult titles.",
+        "ja": "日本漫画の中国語訳が中心で、連載の各話に加えて単行本や番外編が見つかる作品もある。少年・少女・青年漫画が揃い、成人向け作品も含む。",
+        "ko": "일본 만화의 중국어 번역본이 중심이다. 연재 회차 외에 단행본이나 번외편이 있는 작품도 있다. 소년·소녀·청년 만화를 두루 다루며 성인용 작품도 포함한다."
       }
     }
   }

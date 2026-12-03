@@ -22,7 +22,12 @@
     "zh-Hant": "嗶哩漫畫",
     "en": "BiliManga"
   },
-  "comments": {"version": 1, "scopes": ["manga"]},
+  "comments": {
+    "version": 1,
+    "scopes": [
+      "manga"
+    ]
+  },
   "homepage": "https://www.bilimanga.net",
   "chapterOrder": "newest_first",
   "requestLimits": [
@@ -38,7 +43,9 @@
     }
   ],
   "websitePolicy": {
-    "responseUrlOrigins": ["https://www.bilimanga.net"],
+    "responseUrlOrigins": [
+      "https://www.bilimanga.net"
+    ],
     "webSessionReadySelector": ".book-detail-btn #btnReadBook, #pagelink, a.book-layout",
     "publicCookieOverrides": [
       {
@@ -55,32 +62,32 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "哔哩漫画是以日本漫画中文译本为主的网站，书目包括轻小说改编漫画及已有动画改编的作品。",
-        "zh-Hant": "嗶哩漫畫是以日本漫畫中文譯本為主的網站，書目包括輕小說改編漫畫及已有動畫改編的作品。",
-        "en": "Bili Manga is a site focused on Chinese translations of Japanese manga. Its catalog includes manga based on light novels and works that have been adapted into anime.",
-        "ja": "嗶哩漫畫は日本の漫画の中国語訳を中心とするサイト。ライトノベルの漫画化作品や、アニメ化された漫画を収録する。",
-        "ko": "비리 만화는 일본 만화의 중국어 번역본을 주로 다루는 사이트로, 라이트 노벨을 원작으로 한 만화와 애니메이션으로 각색된 만화를 수록한다."
+        "zh-Hans": "以日漫汉化为主，轻小说改编漫画和动画原作向作品较为集中。",
+        "zh-Hant": "以日漫漢化為主，輕小說改編漫畫和動畫原作向作品較為集中。",
+        "en": "Focuses on Japanese manga in Chinese translation, with strong coverage of light novel adaptations and anime source series.",
+        "ja": "日本漫画の中国語訳を中心に、ライトノベルのコミカライズやアニメ原作タイトルが多く集まっている。",
+        "ko": "일본 만화 중국어 번역본을 중심으로 라이트노벨 원작 코믹스와 애니메이션 원작 작품을 집중적으로 다룬다."
       }
     }
   },
-  "version": "0.1.20",
+  "version": "0.1.21",
   "localizedDescriptions": {
-    "zh-Hans": "哔哩漫画是以日本漫画中文译本为主的网站，书目包括轻小说改编漫画及已有动画改编的作品。",
-    "zh-Hant": "嗶哩漫畫是以日本漫畫中文譯本為主的網站，書目包括輕小說改編漫畫及已有動畫改編的作品。",
-    "en": "Bili Manga is a site focused on Chinese translations of Japanese manga. Its catalog includes manga based on light novels and works that have been adapted into anime.",
-    "ja": "嗶哩漫畫は日本の漫画の中国語訳を中心とするサイト。ライトノベルの漫画化作品や、アニメ化された漫画を収録する。",
-    "ko": "비리 만화는 일본 만화의 중국어 번역본을 주로 다루는 사이트로, 라이트 노벨을 원작으로 한 만화와 애니메이션으로 각색된 만화를 수록한다."
+    "zh-Hans": "以日漫汉化为主，轻小说改编漫画和动画原作向作品较为集中。",
+    "zh-Hant": "以日漫漢化為主，輕小說改編漫畫和動畫原作向作品較為集中。",
+    "en": "Focuses on Japanese manga in Chinese translation, with strong coverage of light novel adaptations and anime source series.",
+    "ja": "日本漫画の中国語訳を中心に、ライトノベルのコミカライズやアニメ原作タイトルが多く集まっている。",
+    "ko": "일본 만화 중국어 번역본을 중심으로 라이트노벨 원작 코믹스와 애니메이션 원작 작품을 집중적으로 다룬다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hant",
     "texts": {
       "description": {
-        "zh-Hans": "哔哩漫画是以日本漫画中文译本为主的网站，书目包括轻小说改编漫画及已有动画改编的作品。",
-        "zh-Hant": "嗶哩漫畫是以日本漫畫中文譯本為主的網站，書目包括輕小說改編漫畫及已有動畫改編的作品。",
-        "en": "Bili Manga is a site focused on Chinese translations of Japanese manga. Its catalog includes manga based on light novels and works that have been adapted into anime.",
-        "ja": "嗶哩漫畫は日本の漫画の中国語訳を中心とするサイト。ライトノベルの漫画化作品や、アニメ化された漫画を収録する。",
-        "ko": "비리 만화는 일본 만화의 중국어 번역본을 주로 다루는 사이트로, 라이트 노벨을 원작으로 한 만화와 애니메이션으로 각색된 만화를 수록한다."
+        "zh-Hans": "以日漫汉化为主，轻小说改编漫画和动画原作向作品较为集中。",
+        "zh-Hant": "以日漫漢化為主，輕小說改編漫畫和動畫原作向作品較為集中。",
+        "en": "Focuses on Japanese manga in Chinese translation, with strong coverage of light novel adaptations and anime source series.",
+        "ja": "日本漫画の中国語訳を中心に、ライトノベルのコミカライズやアニメ原作タイトルが多く集まっている。",
+        "ko": "일본 만화 중국어 번역본을 중심으로 라이트노벨 원작 코믹스와 애니메이션 원작 작품을 집중적으로 다룬다."
       }
     }
   }

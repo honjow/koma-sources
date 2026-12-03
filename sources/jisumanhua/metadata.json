@@ -1,38 +1,47 @@
 {
-  "version": "0.1.6",
+  "version": "0.1.7",
   "localizedDescriptions": {
-    "zh-Hans": "极速漫画是繁体中文漫画网站，书目包括日本长篇漫画译本及香港出版的武侠和功夫漫画。",
-    "zh-Hant": "極速漫畫是繁體中文漫畫網站，書目包括日本長篇漫畫譯本及香港出版的武俠和功夫漫畫。",
-    "en": "Jisu Manhua is a Traditional Chinese comics site featuring translated Japanese series and martial arts comics published in Hong Kong.",
-    "ja": "極速漫畫は繁体字中国語の漫画サイトで、日本の長編漫画の翻訳版と香港で出版された武侠・カンフー漫画を掲載する。",
-    "ko": "지수만화는 중국어 번체 만화 사이트로, 일본 장편 만화 번역판과 홍콩에서 출판된 무협·쿵후 만화를 수록한다."
+    "zh-Hans": "日漫长篇有繁体中文译本，港漫则能看到传统武侠与功夫故事。书库含成人向作品，部分章节会被原站锁定。",
+    "zh-Hant": "日漫長篇有繁體中文譯本，港漫則能看到傳統武俠和功夫故事。書庫含成人向作品，部分章節由原站鎖定。",
+    "en": "Long-running Japanese manga in Traditional Chinese sit alongside Hong Kong wuxia and kung fu comics. The catalog includes adult titles, and some chapters are locked on the original site.",
+    "ja": "日本の長編漫画を繁体字中国語で読めるほか、香港の武侠・カンフー漫画も揃う。成人向け作品を含み、一部の話は配信元でロックされている。",
+    "ko": "일본 장편 만화의 번체 중국어 번역본과 홍콩의 전통 무협·쿵푸 만화를 함께 볼 수 있다. 성인용 작품이 있으며 일부 회차는 원래 사이트에서 잠겨 있다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hant",
     "texts": {
       "description": {
-        "zh-Hans": "极速漫画是繁体中文漫画网站，书目包括日本长篇漫画译本及香港出版的武侠和功夫漫画。",
-        "zh-Hant": "極速漫畫是繁體中文漫畫網站，書目包括日本長篇漫畫譯本及香港出版的武俠和功夫漫畫。",
-        "en": "Jisu Manhua is a Traditional Chinese comics site featuring translated Japanese series and martial arts comics published in Hong Kong.",
-        "ja": "極速漫畫は繁体字中国語の漫画サイトで、日本の長編漫画の翻訳版と香港で出版された武侠・カンフー漫画を掲載する。",
-        "ko": "지수만화는 중국어 번체 만화 사이트로, 일본 장편 만화 번역판과 홍콩에서 출판된 무협·쿵후 만화를 수록한다."
+        "zh-Hans": "日漫长篇有繁体中文译本，港漫则能看到传统武侠与功夫故事。书库含成人向作品，部分章节会被原站锁定。",
+        "zh-Hant": "日漫長篇有繁體中文譯本，港漫則能看到傳統武俠和功夫故事。書庫含成人向作品，部分章節由原站鎖定。",
+        "en": "Long-running Japanese manga in Traditional Chinese sit alongside Hong Kong wuxia and kung fu comics. The catalog includes adult titles, and some chapters are locked on the original site.",
+        "ja": "日本の長編漫画を繁体字中国語で読めるほか、香港の武侠・カンフー漫画も揃う。成人向け作品を含み、一部の話は配信元でロックされている。",
+        "ko": "일본 장편 만화의 번체 중국어 번역본과 홍콩의 전통 무협·쿵푸 만화를 함께 볼 수 있다. 성인용 작품이 있으며 일부 회차는 원래 사이트에서 잠겨 있다."
       }
     }
   },
-  "homepage":"https://www.1kkk.com",
-  "localizedNames":{"zh-Hans":"极速漫画","zh-Hant":"極速漫畫","en":"Jisu Manhua"},
-  "comments":{"version":1,"scopes":["chapter"]},
+  "homepage": "https://www.1kkk.com",
+  "localizedNames": {
+    "zh-Hans": "极速漫画",
+    "zh-Hant": "極速漫畫",
+    "en": "Jisu Manhua"
+  },
+  "comments": {
+    "version": 1,
+    "scopes": [
+      "chapter"
+    ]
+  },
   "localization": {
     "version": 1,
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "极速漫画是繁体中文漫画网站，书目包括日本长篇漫画译本及香港出版的武侠和功夫漫画。",
-        "zh-Hant": "極速漫畫是繁體中文漫畫網站，書目包括日本長篇漫畫譯本及香港出版的武俠和功夫漫畫。",
-        "en": "Jisu Manhua is a Traditional Chinese comics site featuring translated Japanese series and martial arts comics published in Hong Kong.",
-        "ja": "極速漫畫は繁体字中国語の漫画サイトで、日本の長編漫画の翻訳版と香港で出版された武侠・カンフー漫画を掲載する。",
-        "ko": "지수만화는 중국어 번체 만화 사이트로, 일본 장편 만화 번역판과 홍콩에서 출판된 무협·쿵후 만화를 수록한다."
+        "zh-Hans": "日漫长篇有繁体中文译本，港漫则能看到传统武侠与功夫故事。书库含成人向作品，部分章节会被原站锁定。",
+        "zh-Hant": "日漫長篇有繁體中文譯本，港漫則能看到傳統武俠和功夫故事。書庫含成人向作品，部分章節由原站鎖定。",
+        "en": "Long-running Japanese manga in Traditional Chinese sit alongside Hong Kong wuxia and kung fu comics. The catalog includes adult titles, and some chapters are locked on the original site.",
+        "ja": "日本の長編漫画を繁体字中国語で読めるほか、香港の武侠・カンフー漫画も揃う。成人向け作品を含み、一部の話は配信元でロックされている。",
+        "ko": "일본 장편 만화의 번체 중국어 번역본과 홍콩의 전통 무협·쿵푸 만화를 함께 볼 수 있다. 성인용 작품이 있으며 일부 회차는 원래 사이트에서 잠겨 있다."
       }
     }
   }

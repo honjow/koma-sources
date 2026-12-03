@@ -1,5 +1,5 @@
 {
-  "version": "0.1.2",
+  "version": "0.1.3",
   "localizedNames": {
     "zh-Hans": "WEBTOON（法语）",
     "zh-Hant": "WEBTOON（法語）",
@@ -20,11 +20,11 @@
     "defaultLocale": "en",
     "messages": {
       "source.description": {
-        "zh-Hans": "WEBTOON 的法语网络漫画分区，刊载平台签约连载和翻译作品，并收录 CANVAS 的作者投稿。",
-        "zh-Hant": "WEBTOON 的法語網路漫畫分區，刊載平台簽約連載和翻譯作品，並收錄 CANVAS 的創作者投稿。",
-        "en": "WEBTOON's French edition carries contracted and translated webcomic series, alongside creator-published works on CANVAS.",
-        "ja": "WEBTOONのフランス語版。契約作家の連載や翻訳作品に加え、CANVASで作家が自主公開する作品を掲載する。",
-        "ko": "WEBTOON의 프랑스어판으로, 계약 연재작과 번역 웹툰을 싣고 CANVAS에 창작자가 직접 공개한 작품도 수록한다."
+        "zh-Hans": "韩漫里的恋爱与奇幻故事有法语译本，法语创作者也在 CANVAS 上画自己的连载。两边都能看到为竖屏绘制的长条分镜。可读网页公开的话数，锁定话须回 WEBTOON 阅读。",
+        "zh-Hant": "韓漫的戀愛與奇幻故事有法語譯本，法語創作者也在 CANVAS 畫自己的連載。兩邊都看得到為直式閱讀設計的長條分鏡。公開話數可讀，鎖定章節須回 WEBTOON 閱讀。",
+        "en": "Korean romance and fantasy webtoons run in French translation, while francophone creators tell their own stories on CANVAS. Both use vertical comics storytelling. Public web episodes are readable here. Locked episodes are handled by WEBTOON.",
+        "ja": "韓国の恋愛やファンタジーをフランス語訳で追えるほか、CANVASではフランス語圏の作家たちも縦読みのオリジナルを連載している。ウェブの公開話を読める。ロックされた話はWEBTOONの閲覧条件に準じる。",
+        "ko": "한국의 로맨스와 판타지 웹툰을 프랑스어 번역으로 볼 수 있고, 프랑스어권 작가들이 CANVAS에 직접 연재하는 세로 만화도 있다. 웹 공개 회차를 읽을 수 있으며 잠긴 회차는 WEBTOON의 열람 조건을 따른다."
       },
       "error.locked": {
         "zh-Hans": "该章节当前未公开。",
@@ -532,11 +532,11 @@
         "ko": "WEBTOON (프랑스어)"
       },
       "description": {
-        "zh-Hans": "WEBTOON 的法语网络漫画分区，刊载平台签约连载和翻译作品，并收录 CANVAS 的作者投稿。",
-        "zh-Hant": "WEBTOON 的法語網路漫畫分區，刊載平台簽約連載和翻譯作品，並收錄 CANVAS 的創作者投稿。",
-        "en": "WEBTOON's French edition carries contracted and translated webcomic series, alongside creator-published works on CANVAS.",
-        "ja": "WEBTOONのフランス語版。契約作家の連載や翻訳作品に加え、CANVASで作家が自主公開する作品を掲載する。",
-        "ko": "WEBTOON의 프랑스어판으로, 계약 연재작과 번역 웹툰을 싣고 CANVAS에 창작자가 직접 공개한 작품도 수록한다."
+        "zh-Hans": "韩漫里的恋爱与奇幻故事有法语译本，法语创作者也在 CANVAS 上画自己的连载。两边都能看到为竖屏绘制的长条分镜。可读网页公开的话数，锁定话须回 WEBTOON 阅读。",
+        "zh-Hant": "韓漫的戀愛與奇幻故事有法語譯本，法語創作者也在 CANVAS 畫自己的連載。兩邊都看得到為直式閱讀設計的長條分鏡。公開話數可讀，鎖定章節須回 WEBTOON 閱讀。",
+        "en": "Korean romance and fantasy webtoons run in French translation, while francophone creators tell their own stories on CANVAS. Both use vertical comics storytelling. Public web episodes are readable here. Locked episodes are handled by WEBTOON.",
+        "ja": "韓国の恋愛やファンタジーをフランス語訳で追えるほか、CANVASではフランス語圏の作家たちも縦読みのオリジナルを連載している。ウェブの公開話を読める。ロックされた話はWEBTOONの閲覧条件に準じる。",
+        "ko": "한국의 로맨스와 판타지 웹툰을 프랑스어 번역으로 볼 수 있고, 프랑스어권 작가들이 CANVAS에 직접 연재하는 세로 만화도 있다. 웹 공개 회차를 읽을 수 있으며 잠긴 회차는 WEBTOON의 열람 조건을 따른다."
       },
       "author": {
         "zh-Hans": "Koma 书源贡献者",
@@ -563,10 +563,10 @@
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "WEBTOON 的法语网络漫画分区，刊载平台签约连载和翻译作品，并收录 CANVAS 的作者投稿。",
-    "zh-Hant": "WEBTOON 的法語網路漫畫分區，刊載平台簽約連載和翻譯作品，並收錄 CANVAS 的創作者投稿。",
-    "en": "WEBTOON's French edition carries contracted and translated webcomic series, alongside creator-published works on CANVAS.",
-    "ja": "WEBTOONのフランス語版。契約作家の連載や翻訳作品に加え、CANVASで作家が自主公開する作品を掲載する。",
-    "ko": "WEBTOON의 프랑스어판으로, 계약 연재작과 번역 웹툰을 싣고 CANVAS에 창작자가 직접 공개한 작품도 수록한다."
+    "zh-Hans": "韩漫里的恋爱与奇幻故事有法语译本，法语创作者也在 CANVAS 上画自己的连载。两边都能看到为竖屏绘制的长条分镜。可读网页公开的话数，锁定话须回 WEBTOON 阅读。",
+    "zh-Hant": "韓漫的戀愛與奇幻故事有法語譯本，法語創作者也在 CANVAS 畫自己的連載。兩邊都看得到為直式閱讀設計的長條分鏡。公開話數可讀，鎖定章節須回 WEBTOON 閱讀。",
+    "en": "Korean romance and fantasy webtoons run in French translation, while francophone creators tell their own stories on CANVAS. Both use vertical comics storytelling. Public web episodes are readable here. Locked episodes are handled by WEBTOON.",
+    "ja": "韓国の恋愛やファンタジーをフランス語訳で追えるほか、CANVASではフランス語圏の作家たちも縦読みのオリジナルを連載している。ウェブの公開話を読める。ロックされた話はWEBTOONの閲覧条件に準じる。",
+    "ko": "한국의 로맨스와 판타지 웹툰을 프랑스어 번역으로 볼 수 있고, 프랑스어권 작가들이 CANVAS에 직접 연재하는 세로 만화도 있다. 웹 공개 회차를 읽을 수 있으며 잠긴 회차는 WEBTOON의 열람 조건을 따른다."
   }
 }

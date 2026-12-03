@@ -20,7 +20,7 @@ static ALLOCATOR: dlmalloc::GlobalDlmalloc = dlmalloc::GlobalDlmalloc;
 
 const SITE: &str = "https://www.dashasenhaus.com/";
 const RATING: &str = "safe";
-const DESCRIPTION: &str = "Das Hasenhaus, also known as La Casa de los Conejos, is a Spanish-language webcomic by J. C. Estrada. Its characters include the rabbits Hans and Greta and a fairy named Gaby.";
+const DESCRIPTION: &str = "Rabbit siblings Hans and Greta share their world with a fairy named Gaby. Mexican cartoonist J. C. Estrada follows their everyday antics and small adventures in a lighthearted comic strip.";
 const SOURCE_INFO: SourceInfo = SourceInfo {
     id: "com.dashasenhaus.es.koma",
     name: "Das Hasenhaus",

@@ -21,32 +21,32 @@
     "defaultLocale": "zh-Hans",
     "messages": {
       "source.description": {
-        "zh-Hans": "米哈游游戏《崩坏3》的官方简体中文漫画网站，刊载补充游戏世界观与角色背景的衍生作品。",
-        "zh-Hant": "米哈遊遊戲《崩壞3》的官方簡體中文漫畫網站，刊載補充遊戲世界觀與角色背景的衍生作品。",
-        "en": "The official Simplified Chinese comics site for miHoYo’s Honkai Impact 3rd publishes tie-in comics that expand on the game’s setting and character histories.",
-        "ja": "miHoYoのゲーム『崩壊3rd』の簡体字中国語版公式漫画サイト。ゲームの世界観や登場人物の背景を補完する関連漫画を掲載する。",
-        "ko": "미호요의 게임 《붕괴3rd》의 간체 중국어 공식 만화 사이트로, 게임의 세계관과 등장인물의 배경을 다룬 파생 작품을 게재한다."
+        "zh-Hans": "米哈游《崩坏3》官方衍生漫画，涵盖主线前传、女武神背景故事与日常番外，补全游戏世界观。",
+        "zh-Hant": "米哈遊《崩壞3》官方衍生漫畫，涵蓋主線前傳、女武神背景故事與日常番外，補全遊戲世界觀。",
+        "en": "Official miHoYo tie-in comics for Honkai Impact 3rd, expanding the game’s lore through main-story prequels, Valkyrie backstories, and slice-of-life spin-offs.",
+        "ja": "miHoYo『崩壊3rd』の公式スピンオフ漫画。本編の前日譚、戦乙女たちの過去話、日常番外編を通じてゲームの世界観を補完する。",
+        "ko": "미호요 《붕괴3rd》의 공식 스핀오프 만화. 본편 프리퀄, 발키리들의 배경 이야기, 일상 번외편을 통해 게임 세계관을 보완한다."
       }
     }
   },
-  "version": "0.1.8",
+  "version": "0.1.9",
   "localizedDescriptions": {
-    "zh-Hans": "米哈游游戏《崩坏3》的官方简体中文漫画网站，刊载补充游戏世界观与角色背景的衍生作品。",
-    "zh-Hant": "米哈遊遊戲《崩壞3》的官方簡體中文漫畫網站，刊載補充遊戲世界觀與角色背景的衍生作品。",
-    "en": "The official Simplified Chinese comics site for miHoYo’s Honkai Impact 3rd publishes tie-in comics that expand on the game’s setting and character histories.",
-    "ja": "miHoYoのゲーム『崩壊3rd』の簡体字中国語版公式漫画サイト。ゲームの世界観や登場人物の背景を補完する関連漫画を掲載する。",
-    "ko": "미호요의 게임 《붕괴3rd》의 간체 중국어 공식 만화 사이트로, 게임의 세계관과 등장인물의 배경을 다룬 파생 작품을 게재한다."
+    "zh-Hans": "米哈游《崩坏3》官方衍生漫画，涵盖主线前传、女武神背景故事与日常番外，补全游戏世界观。",
+    "zh-Hant": "米哈遊《崩壞3》官方衍生漫畫，涵蓋主線前傳、女武神背景故事與日常番外，補全遊戲世界觀。",
+    "en": "Official miHoYo tie-in comics for Honkai Impact 3rd, expanding the game’s lore through main-story prequels, Valkyrie backstories, and slice-of-life spin-offs.",
+    "ja": "miHoYo『崩壊3rd』の公式スピンオフ漫画。本編の前日譚、戦乙女たちの過去話、日常番外編を通じてゲームの世界観を補完する。",
+    "ko": "미호요 《붕괴3rd》의 공식 스핀오프 만화. 본편 프리퀄, 발키리들의 배경 이야기, 일상 번외편을 통해 게임 세계관을 보완한다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hans",
     "texts": {
       "description": {
-        "zh-Hans": "米哈游游戏《崩坏3》的官方简体中文漫画网站，刊载补充游戏世界观与角色背景的衍生作品。",
-        "zh-Hant": "米哈遊遊戲《崩壞3》的官方簡體中文漫畫網站，刊載補充遊戲世界觀與角色背景的衍生作品。",
-        "en": "The official Simplified Chinese comics site for miHoYo’s Honkai Impact 3rd publishes tie-in comics that expand on the game’s setting and character histories.",
-        "ja": "miHoYoのゲーム『崩壊3rd』の簡体字中国語版公式漫画サイト。ゲームの世界観や登場人物の背景を補完する関連漫画を掲載する。",
-        "ko": "미호요의 게임 《붕괴3rd》의 간체 중국어 공식 만화 사이트로, 게임의 세계관과 등장인물의 배경을 다룬 파생 작품을 게재한다."
+        "zh-Hans": "米哈游《崩坏3》官方衍生漫画，涵盖主线前传、女武神背景故事与日常番外，补全游戏世界观。",
+        "zh-Hant": "米哈遊《崩壞3》官方衍生漫畫，涵蓋主線前傳、女武神背景故事與日常番外，補全遊戲世界觀。",
+        "en": "Official miHoYo tie-in comics for Honkai Impact 3rd, expanding the game’s lore through main-story prequels, Valkyrie backstories, and slice-of-life spin-offs.",
+        "ja": "miHoYo『崩壊3rd』の公式スピンオフ漫画。本編の前日譚、戦乙女たちの過去話、日常番外編を通じてゲームの世界観を補完する。",
+        "ko": "미호요 《붕괴3rd》의 공식 스핀오프 만화. 본편 프리퀄, 발키리들의 배경 이야기, 일상 번외편을 통해 게임 세계관을 보완한다."
       }
     }
   }

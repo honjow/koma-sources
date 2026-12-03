@@ -1,23 +1,23 @@
 {
-  "version": "0.1.5",
+  "version": "0.1.6",
   "supportsFilters": false,
   "localizedDescriptions": {
-    "zh-Hans": "布丁漫画是繁体中文漫画网站，收录日本漫画和韩国条漫译本，题材包括异世界冒险与穿越恋爱。",
-    "zh-Hant": "布丁漫畫是繁體中文漫畫網站，收錄日本漫畫和韓國條漫譯本，題材包括異世界冒險與穿越戀愛。",
-    "en": "Buding Manhua is a Traditional Chinese comics site that collects translations of Japanese manga and Korean webtoons, including otherworld adventures and romances involving travel across time or worlds.",
-    "ja": "布丁漫畫は繁体字中国語の漫画サイト。日本の漫画や韓国のウェブトゥーンの翻訳を収録し、異世界冒険や転移を題材にした恋愛漫画などを扱う。",
-    "ko": "부딩 만화는 번체 중국어 만화 사이트로, 일본 만화와 한국 웹툰의 번역본을 수록한다. 이세계 모험이나 시공을 넘나드는 로맨스 등이 포함된다."
+    "zh-Hans": "以日漫中文译本为主，也连载韩漫和国产漫画。异世界冒险、穿越恋爱和校园日常都能按话追更。",
+    "zh-Hant": "以日漫中文譯本為主，也連載韓漫和中國漫畫。異世界冒險、穿越戀愛和校園日常都能逐話追更。",
+    "en": "Japanese manga in Chinese translation make up most of the catalogue, alongside Korean and Chinese serials. Otherworld adventures, time-slip romances, and school slice-of-life stories update chapter by chapter.",
+    "ja": "日本漫画の中国語訳が中心で、韓国漫画や中国の漫画も連載される。異世界冒険、時を越える恋愛、学園の日常ものを話ごとに追える。",
+    "ko": "일본 만화의 중국어 번역본이 중심이며 한국 만화와 중국 만화도 함께 연재된다. 이세계 모험, 시간 여행 로맨스, 학원 일상물을 회차별로 따라갈 수 있다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hant",
     "texts": {
       "description": {
-        "zh-Hans": "布丁漫画是繁体中文漫画网站，收录日本漫画和韩国条漫译本，题材包括异世界冒险与穿越恋爱。",
-        "zh-Hant": "布丁漫畫是繁體中文漫畫網站，收錄日本漫畫和韓國條漫譯本，題材包括異世界冒險與穿越戀愛。",
-        "en": "Buding Manhua is a Traditional Chinese comics site that collects translations of Japanese manga and Korean webtoons, including otherworld adventures and romances involving travel across time or worlds.",
-        "ja": "布丁漫畫は繁体字中国語の漫画サイト。日本の漫画や韓国のウェブトゥーンの翻訳を収録し、異世界冒険や転移を題材にした恋愛漫画などを扱う。",
-        "ko": "부딩 만화는 번체 중국어 만화 사이트로, 일본 만화와 한국 웹툰의 번역본을 수록한다. 이세계 모험이나 시공을 넘나드는 로맨스 등이 포함된다."
+        "zh-Hans": "以日漫中文译本为主，也连载韩漫和国产漫画。异世界冒险、穿越恋爱和校园日常都能按话追更。",
+        "zh-Hant": "以日漫中文譯本為主，也連載韓漫和中國漫畫。異世界冒險、穿越戀愛和校園日常都能逐話追更。",
+        "en": "Japanese manga in Chinese translation make up most of the catalogue, alongside Korean and Chinese serials. Otherworld adventures, time-slip romances, and school slice-of-life stories update chapter by chapter.",
+        "ja": "日本漫画の中国語訳が中心で、韓国漫画や中国の漫画も連載される。異世界冒険、時を越える恋愛、学園の日常ものを話ごとに追える。",
+        "ko": "일본 만화의 중국어 번역본이 중심이며 한국 만화와 중국 만화도 함께 연재된다. 이세계 모험, 시간 여행 로맨스, 학원 일상물을 회차별로 따라갈 수 있다."
       }
     }
   },
@@ -37,11 +37,11 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "布丁漫画是繁体中文漫画网站，收录日本漫画和韩国条漫译本，题材包括异世界冒险与穿越恋爱。",
-        "zh-Hant": "布丁漫畫是繁體中文漫畫網站，收錄日本漫畫和韓國條漫譯本，題材包括異世界冒險與穿越戀愛。",
-        "en": "Buding Manhua is a Traditional Chinese comics site that collects translations of Japanese manga and Korean webtoons, including otherworld adventures and romances involving travel across time or worlds.",
-        "ja": "布丁漫畫は繁体字中国語の漫画サイト。日本の漫画や韓国のウェブトゥーンの翻訳を収録し、異世界冒険や転移を題材にした恋愛漫画などを扱う。",
-        "ko": "부딩 만화는 번체 중국어 만화 사이트로, 일본 만화와 한국 웹툰의 번역본을 수록한다. 이세계 모험이나 시공을 넘나드는 로맨스 등이 포함된다."
+        "zh-Hans": "以日漫中文译本为主，也连载韩漫和国产漫画。异世界冒险、穿越恋爱和校园日常都能按话追更。",
+        "zh-Hant": "以日漫中文譯本為主，也連載韓漫和中國漫畫。異世界冒險、穿越戀愛和校園日常都能逐話追更。",
+        "en": "Japanese manga in Chinese translation make up most of the catalogue, alongside Korean and Chinese serials. Otherworld adventures, time-slip romances, and school slice-of-life stories update chapter by chapter.",
+        "ja": "日本漫画の中国語訳が中心で、韓国漫画や中国の漫画も連載される。異世界冒険、時を越える恋愛、学園の日常ものを話ごとに追える。",
+        "ko": "일본 만화의 중국어 번역본이 중심이며 한국 만화와 중국 만화도 함께 연재된다. 이세계 모험, 시간 여행 로맨스, 학원 일상물을 회차별로 따라갈 수 있다."
       }
     }
   }

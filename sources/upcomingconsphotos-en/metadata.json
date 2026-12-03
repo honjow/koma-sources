@@ -4,26 +4,26 @@
     "defaultLocale": "en",
     "texts": {
       "description": {
-        "zh-Hans": "北美会展资讯网站的摄影档案，收录动画展和流行文化会展的角色扮演、会场活动与团体合影。",
-        "zh-Hant": "北美會展資訊網站的攝影檔案，收錄動畫展和流行文化會展的角色扮演、會場活動與團體合影。",
-        "en": "UpcomingCons' photo archive covers North American anime and pop culture conventions, including cosplay, event coverage and group portraits.",
-        "ja": "北米のイベント情報サイトUpcomingConsの写真アーカイブ。アニメやポップカルチャーの催事のコスプレ、会場風景、集合写真を収録する。",
-        "ko": "북미 행사 정보 사이트 UpcomingCons의 사진 자료실로, 애니메이션과 대중문화 행사에서 촬영한 코스프레, 행사 현장, 단체 사진을 수록한다."
+        "zh-Hans": "从北美动漫展里的角色扮演者，到会场活动和临时凑成的团体合影，这里留着不同展会历届的现场照片。公开相册多用英文标注，部分服装较为清凉。",
+        "zh-Hant": "北美動漫展的角色扮演者、會場活動和臨時湊成的團體合照，都留在歷屆展會相簿裡。公開相簿多以英語標示，部分服裝較為清涼。",
+        "en": "Cosplayers, convention floor activity, and impromptu group portraits fill public albums from different years of North American anime and pop culture events. Album labels are generally in English, and some outfits are revealing.",
+        "ja": "北米のアニメやポップカルチャーの催しを、コスプレ、会場の様子、その場で集まった仲間との集合写真で振り返れる。公開アルバムは開催回ごとにまとまり、表記は主に英語。露出の多い衣装も含む。",
+        "ko": "북미 애니메이션·팝컬처 행사에서 만난 코스플레이어, 행사장 풍경, 즉석에서 모여 찍은 단체 사진이 회차별 공개 앨범에 담겼다. 앨범 표기는 주로 영어이며 노출이 있는 의상도 나온다."
       }
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "北美会展资讯网站的摄影档案，收录动画展和流行文化会展的角色扮演、会场活动与团体合影。",
-    "zh-Hant": "北美會展資訊網站的攝影檔案，收錄動畫展和流行文化會展的角色扮演、會場活動與團體合影。",
-    "en": "UpcomingCons' photo archive covers North American anime and pop culture conventions, including cosplay, event coverage and group portraits.",
-    "ja": "北米のイベント情報サイトUpcomingConsの写真アーカイブ。アニメやポップカルチャーの催事のコスプレ、会場風景、集合写真を収録する。",
-    "ko": "북미 행사 정보 사이트 UpcomingCons의 사진 자료실로, 애니메이션과 대중문화 행사에서 촬영한 코스프레, 행사 현장, 단체 사진을 수록한다."
+    "zh-Hans": "从北美动漫展里的角色扮演者，到会场活动和临时凑成的团体合影，这里留着不同展会历届的现场照片。公开相册多用英文标注，部分服装较为清凉。",
+    "zh-Hant": "北美動漫展的角色扮演者、會場活動和臨時湊成的團體合照，都留在歷屆展會相簿裡。公開相簿多以英語標示，部分服裝較為清涼。",
+    "en": "Cosplayers, convention floor activity, and impromptu group portraits fill public albums from different years of North American anime and pop culture events. Album labels are generally in English, and some outfits are revealing.",
+    "ja": "北米のアニメやポップカルチャーの催しを、コスプレ、会場の様子、その場で集まった仲間との集合写真で振り返れる。公開アルバムは開催回ごとにまとまり、表記は主に英語。露出の多い衣装も含む。",
+    "ko": "북미 애니메이션·팝컬처 행사에서 만난 코스플레이어, 행사장 풍경, 즉석에서 모여 찍은 단체 사진이 회차별 공개 앨범에 담겼다. 앨범 표기는 주로 영어이며 노출이 있는 의상도 나온다."
   },
   "id": "com.upcomingconsphotos.en.koma",
   "name": "UpcomingCons Convention Photos",
   "language": "en",
   "homepage": "https://upcomingcons.com/all-pictures",
-  "version": "0.1.3",
+  "version": "0.1.4",
   "author": "Koma source contributors",
   "contentRating": "suggestive",
   "nsfw": false,
@@ -182,11 +182,11 @@
         "ko": "UpcomingCons 행사 사진"
       },
       "source.description": {
-        "zh-Hans": "北美会展资讯网站的摄影档案，收录动画展和流行文化会展的角色扮演、会场活动与团体合影。",
-        "zh-Hant": "北美會展資訊網站的攝影檔案，收錄動畫展和流行文化會展的角色扮演、會場活動與團體合影。",
-        "en": "UpcomingCons' photo archive covers North American anime and pop culture conventions, including cosplay, event coverage and group portraits.",
-        "ja": "北米のイベント情報サイトUpcomingConsの写真アーカイブ。アニメやポップカルチャーの催事のコスプレ、会場風景、集合写真を収録する。",
-        "ko": "북미 행사 정보 사이트 UpcomingCons의 사진 자료실로, 애니메이션과 대중문화 행사에서 촬영한 코스프레, 행사 현장, 단체 사진을 수록한다."
+        "zh-Hans": "从北美动漫展里的角色扮演者，到会场活动和临时凑成的团体合影，这里留着不同展会历届的现场照片。公开相册多用英文标注，部分服装较为清凉。",
+        "zh-Hant": "北美動漫展的角色扮演者、會場活動和臨時湊成的團體合照，都留在歷屆展會相簿裡。公開相簿多以英語標示，部分服裝較為清涼。",
+        "en": "Cosplayers, convention floor activity, and impromptu group portraits fill public albums from different years of North American anime and pop culture events. Album labels are generally in English, and some outfits are revealing.",
+        "ja": "北米のアニメやポップカルチャーの催しを、コスプレ、会場の様子、その場で集まった仲間との集合写真で振り返れる。公開アルバムは開催回ごとにまとまり、表記は主に英語。露出の多い衣装も含む。",
+        "ko": "북미 애니메이션·팝컬처 행사에서 만난 코스플레이어, 행사장 풍경, 즉석에서 모여 찍은 단체 사진이 회차별 공개 앨범에 담겼다. 앨범 표기는 주로 영어이며 노출이 있는 의상도 나온다."
       },
       "source.author": {
         "zh-Hans": "Koma source contributors",

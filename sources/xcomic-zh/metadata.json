@@ -26,32 +26,32 @@
     "defaultLocale": "zh-Hans",
     "messages": {
       "source.description": {
-        "zh-Hans": "XCOMIC 的简体中文漫画目录，收录日本漫画译作、韩国全彩条漫及耽美连载，部分章节有多个发布版本。",
-        "zh-Hant": "XCOMIC 的簡體中文漫畫目錄，收錄日本漫畫譯作、韓國全彩條漫及耽美連載，部分章節有多個發布版本。",
-        "en": "XCOMIC's Simplified Chinese catalog carries translated Japanese manga, Korean color webtoons and BL series, with variant releases for some chapters.",
-        "ja": "XCOMICの簡体字中国語版。日本漫画の翻訳、韓国のカラー縦読み漫画、BL連載を掲載し、一部の話には複数の版がある。",
-        "ko": "XCOMIC의 간체 중국어 목록은 일본 만화 번역본, 한국 컬러 웹툰, BL 연재작을 수록하며 일부 회차에는 여러 판본이 있다."
+        "zh-Hans": "想追简体中文版，书目里有日漫、韩国全彩条漫和 BL 连载。同一话有时会出现不止一个版本，可以沿自己看的版本接着读。正文限公开简中章节，书目含成人向作品。",
+        "zh-Hant": "想追簡體中文版，這裡有日漫、韓國全彩條漫和 BL 連載。同一話有時有不同刊載版本，可以沿原先讀的版本往下看。正文限公開簡中章節，書目含成人向作品。",
+        "en": "Simplified Chinese readers will find Japanese manga, full-color Korean webtoons, and BL serials. The same episode sometimes appears in more than one edition, so you can stay with the version you started. Only public Simplified Chinese chapters are readable, and the catalogue includes adult titles.",
+        "ja": "簡体字中国語の日本漫画、韓国のカラー縦読み漫画、BLの連載が並ぶ。同じ話に別の掲載版がある場合も、読み始めた版のまま先を追える。読めるのは簡体字中国語の公開話で、成人向け作品も含む。",
+        "ko": "중국어 간체로 일본 만화, 한국 컬러 웹툰, BL 연재를 읽을 수 있다. 같은 회차가 여러 판본으로 올라오기도 해 처음 읽던 판본으로 이어 보기 좋다. 공개된 간체 회차만 볼 수 있으며 성인용 작품도 있다."
       }
     }
   },
-  "version": "0.1.22",
+  "version": "0.1.23",
   "localizedDescriptions": {
-    "zh-Hans": "XCOMIC 的简体中文漫画目录，收录日本漫画译作、韩国全彩条漫及耽美连载，部分章节有多个发布版本。",
-    "zh-Hant": "XCOMIC 的簡體中文漫畫目錄，收錄日本漫畫譯作、韓國全彩條漫及耽美連載，部分章節有多個發布版本。",
-    "en": "XCOMIC's Simplified Chinese catalog carries translated Japanese manga, Korean color webtoons and BL series, with variant releases for some chapters.",
-    "ja": "XCOMICの簡体字中国語版。日本漫画の翻訳、韓国のカラー縦読み漫画、BL連載を掲載し、一部の話には複数の版がある。",
-    "ko": "XCOMIC의 간체 중국어 목록은 일본 만화 번역본, 한국 컬러 웹툰, BL 연재작을 수록하며 일부 회차에는 여러 판본이 있다."
+    "zh-Hans": "想追简体中文版，书目里有日漫、韩国全彩条漫和 BL 连载。同一话有时会出现不止一个版本，可以沿自己看的版本接着读。正文限公开简中章节，书目含成人向作品。",
+    "zh-Hant": "想追簡體中文版，這裡有日漫、韓國全彩條漫和 BL 連載。同一話有時有不同刊載版本，可以沿原先讀的版本往下看。正文限公開簡中章節，書目含成人向作品。",
+    "en": "Simplified Chinese readers will find Japanese manga, full-color Korean webtoons, and BL serials. The same episode sometimes appears in more than one edition, so you can stay with the version you started. Only public Simplified Chinese chapters are readable, and the catalogue includes adult titles.",
+    "ja": "簡体字中国語の日本漫画、韓国のカラー縦読み漫画、BLの連載が並ぶ。同じ話に別の掲載版がある場合も、読み始めた版のまま先を追える。読めるのは簡体字中国語の公開話で、成人向け作品も含む。",
+    "ko": "중국어 간체로 일본 만화, 한국 컬러 웹툰, BL 연재를 읽을 수 있다. 같은 회차가 여러 판본으로 올라오기도 해 처음 읽던 판본으로 이어 보기 좋다. 공개된 간체 회차만 볼 수 있으며 성인용 작품도 있다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hans",
     "texts": {
       "description": {
-        "zh-Hans": "XCOMIC 的简体中文漫画目录，收录日本漫画译作、韩国全彩条漫及耽美连载，部分章节有多个发布版本。",
-        "zh-Hant": "XCOMIC 的簡體中文漫畫目錄，收錄日本漫畫譯作、韓國全彩條漫及耽美連載，部分章節有多個發布版本。",
-        "en": "XCOMIC's Simplified Chinese catalog carries translated Japanese manga, Korean color webtoons and BL series, with variant releases for some chapters.",
-        "ja": "XCOMICの簡体字中国語版。日本漫画の翻訳、韓国のカラー縦読み漫画、BL連載を掲載し、一部の話には複数の版がある。",
-        "ko": "XCOMIC의 간체 중국어 목록은 일본 만화 번역본, 한국 컬러 웹툰, BL 연재작을 수록하며 일부 회차에는 여러 판본이 있다."
+        "zh-Hans": "想追简体中文版，书目里有日漫、韩国全彩条漫和 BL 连载。同一话有时会出现不止一个版本，可以沿自己看的版本接着读。正文限公开简中章节，书目含成人向作品。",
+        "zh-Hant": "想追簡體中文版，這裡有日漫、韓國全彩條漫和 BL 連載。同一話有時有不同刊載版本，可以沿原先讀的版本往下看。正文限公開簡中章節，書目含成人向作品。",
+        "en": "Simplified Chinese readers will find Japanese manga, full-color Korean webtoons, and BL serials. The same episode sometimes appears in more than one edition, so you can stay with the version you started. Only public Simplified Chinese chapters are readable, and the catalogue includes adult titles.",
+        "ja": "簡体字中国語の日本漫画、韓国のカラー縦読み漫画、BLの連載が並ぶ。同じ話に別の掲載版がある場合も、読み始めた版のまま先を追える。読めるのは簡体字中国語の公開話で、成人向け作品も含む。",
+        "ko": "중국어 간체로 일본 만화, 한국 컬러 웹툰, BL 연재를 읽을 수 있다. 같은 회차가 여러 판본으로 올라오기도 해 처음 읽던 판본으로 이어 보기 좋다. 공개된 간체 회차만 볼 수 있으며 성인용 작품도 있다."
       }
     }
   }

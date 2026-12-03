@@ -2,7 +2,7 @@
   "id": "com.harpygee.en.koma",
   "sourceId": "com.harpygee.en.koma",
   "name": "Harpy Gee",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "language": "en",
   "homepage": "https://www.harpygee.com",
   "author": "Koma source contributors",
@@ -39,11 +39,11 @@
         "ko": "Harpy Gee"
       },
       "description": {
-        "zh-Hans": "《Harpy Gee》是布里安娜·德鲁哈德创作的英文奇幻网络漫画，讲述一名精灵少女在小镇的冒险。",
-        "zh-Hant": "《Harpy Gee》是布里安娜·德魯哈德創作的英文奇幻網路漫畫，講述一名精靈少女在小鎮的冒險。",
-        "en": "Harpy Gee is an English-language fantasy webcomic by Brianne Drouhard about a young elf and her adventures in a small town.",
-        "ja": "『Harpy Gee』はブリアン・ドルーハードによる英語のファンタジーウェブ漫画で、小さな町を舞台にエルフの少女の冒険を描く。",
-        "ko": "《Harpy Gee》는 브리앤 드루하드의 영어 판타지 웹만화로, 작은 마을을 배경으로 엘프 소녀의 모험을 그린다."
+        "zh-Hans": "哈比是个不会魔法的精灵，猫伙伴却能吐出武器。布里安娜·德鲁哈德画她在小镇帮店里跑腿、找材料，也在打怪和闯祸的路上交到朋友。",
+        "zh-Hant": "哈比是個不會魔法的精靈，貓夥伴卻能吐出武器。布里安娜・德魯哈德畫她在小鎮幫店裡跑腿、找材料，也在打怪和闖禍的路上交到朋友。",
+        "en": "Harpy is an elf who can’t use magic, but her cat can cough up weapons. Brianne Drouhard follows her on errands for the local shop, where finding supplies, fighting monsters, and making friends go together.",
+        "ja": "魔法が使えないエルフのハーピーと、武器を吐き出す相棒の猫。ブリアンヌ・ドルアードが、町の店のために素材を探し、魔物と戦ううちに友達を増やしていくハーピーを描く。",
+        "ko": "하피는 마법을 못 쓰는 엘프지만 곁에 있는 고양이는 무기를 토해 낸다. 브리앤 드루하드는 하피가 마을 가게의 심부름으로 재료를 찾고 괴물과 싸우다가 친구를 사귀는 이야기를 그린다."
       }
     }
   },
@@ -248,11 +248,11 @@
         "ko": "휴재 중"
       },
       "source.description": {
-        "zh-Hans": "《Harpy Gee》是布里安娜·德鲁哈德创作的英文奇幻网络漫画，讲述一名精灵少女在小镇的冒险。",
-        "zh-Hant": "《Harpy Gee》是布里安娜·德魯哈德創作的英文奇幻網路漫畫，講述一名精靈少女在小鎮的冒險。",
-        "en": "Harpy Gee is an English-language fantasy webcomic by Brianne Drouhard about a young elf and her adventures in a small town.",
-        "ja": "『Harpy Gee』はブリアン・ドルーハードによる英語のファンタジーウェブ漫画で、小さな町を舞台にエルフの少女の冒険を描く。",
-        "ko": "《Harpy Gee》는 브리앤 드루하드의 영어 판타지 웹만화로, 작은 마을을 배경으로 엘프 소녀의 모험을 그린다."
+        "zh-Hans": "哈比是个不会魔法的精灵，猫伙伴却能吐出武器。布里安娜·德鲁哈德画她在小镇帮店里跑腿、找材料，也在打怪和闯祸的路上交到朋友。",
+        "zh-Hant": "哈比是個不會魔法的精靈，貓夥伴卻能吐出武器。布里安娜・德魯哈德畫她在小鎮幫店裡跑腿、找材料，也在打怪和闖禍的路上交到朋友。",
+        "en": "Harpy is an elf who can’t use magic, but her cat can cough up weapons. Brianne Drouhard follows her on errands for the local shop, where finding supplies, fighting monsters, and making friends go together.",
+        "ja": "魔法が使えないエルフのハーピーと、武器を吐き出す相棒の猫。ブリアンヌ・ドルアードが、町の店のために素材を探し、魔物と戦ううちに友達を増やしていくハーピーを描く。",
+        "ko": "하피는 마법을 못 쓰는 엘프지만 곁에 있는 고양이는 무기를 토해 낸다. 브리앤 드루하드는 하피가 마을 가게의 심부름으로 재료를 찾고 괴물과 싸우다가 친구를 사귀는 이야기를 그린다."
       }
     }
   },
@@ -273,10 +273,10 @@
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "《Harpy Gee》是布里安娜·德鲁哈德创作的英文奇幻网络漫画，讲述一名精灵少女在小镇的冒险。",
-    "zh-Hant": "《Harpy Gee》是布里安娜·德魯哈德創作的英文奇幻網路漫畫，講述一名精靈少女在小鎮的冒險。",
-    "en": "Harpy Gee is an English-language fantasy webcomic by Brianne Drouhard about a young elf and her adventures in a small town.",
-    "ja": "『Harpy Gee』はブリアン・ドルーハードによる英語のファンタジーウェブ漫画で、小さな町を舞台にエルフの少女の冒険を描く。",
-    "ko": "《Harpy Gee》는 브리앤 드루하드의 영어 판타지 웹만화로, 작은 마을을 배경으로 엘프 소녀의 모험을 그린다."
+    "zh-Hans": "哈比是个不会魔法的精灵，猫伙伴却能吐出武器。布里安娜·德鲁哈德画她在小镇帮店里跑腿、找材料，也在打怪和闯祸的路上交到朋友。",
+    "zh-Hant": "哈比是個不會魔法的精靈，貓夥伴卻能吐出武器。布里安娜・德魯哈德畫她在小鎮幫店裡跑腿、找材料，也在打怪和闖禍的路上交到朋友。",
+    "en": "Harpy is an elf who can’t use magic, but her cat can cough up weapons. Brianne Drouhard follows her on errands for the local shop, where finding supplies, fighting monsters, and making friends go together.",
+    "ja": "魔法が使えないエルフのハーピーと、武器を吐き出す相棒の猫。ブリアンヌ・ドルアードが、町の店のために素材を探し、魔物と戦ううちに友達を増やしていくハーピーを描く。",
+    "ko": "하피는 마법을 못 쓰는 엘프지만 곁에 있는 고양이는 무기를 토해 낸다. 브리앤 드루하드는 하피가 마을 가게의 심부름으로 재료를 찾고 괴물과 싸우다가 친구를 사귀는 이야기를 그린다."
   }
 }

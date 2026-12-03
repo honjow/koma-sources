@@ -21,7 +21,7 @@ use port::Result;
 static ALLOCATOR: dlmalloc::GlobalDlmalloc = dlmalloc::GlobalDlmalloc;
 
 const SITE: &str = "https://www.drivecomic.com/";
-const DESCRIPTION: &str = "Drive is an English-language science fiction webcomic by Dave Kellett. It follows the crew of the scout ship Machito on a mission amid conflict between the Second Spanish Empire and an alien civilization.";
+const DESCRIPTION: &str = "The Second Spanish Empire depends on stolen technology, and its makers are ready to go to war to get it back. Dave Kellett’s space opera follows the scout ship Machito as it searches for a species that can pilot starships in a remarkable way.";
 const SOURCE_INFO: SourceInfo = SourceInfo {
     id: "com.drivecomic.en.koma",
     name: "Drive",

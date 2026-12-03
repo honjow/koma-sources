@@ -318,11 +318,11 @@
         "ko": "표기 없음"
       },
       "source.description": {
-        "zh-Hans": "日本集英社面向少女漫画和女性漫画创作者开设的投稿平台，刊载作者投稿并设有编辑评选。",
-        "zh-Hant": "日本集英社面向少女漫畫和女性漫畫創作者開設的投稿平台，刊載作者投稿並設有編輯評選。",
-        "en": "Manga Meets is a Japanese submission platform run by Shueisha for creators of shōjo and josei manga. It publishes submissions and features editorial selections.",
-        "ja": "マンガMeetsは、集英社の少女・女性向け漫画の投稿サイト。作者から寄せられた作品を掲載し、編集部による選考を行う。",
-        "ko": "망가 미츠는 일본 슈에이샤가 소녀 만화와 여성향 만화 창작자를 위해 개설한 투고 플랫폼으로, 투고작을 게재하고 편집부 심사를 진행한다."
+        "zh-Hans": "一页就讲完的心动瞬间，或还能读上几话的原创连载，都可能出自还没出道的新人。这里是集英社少女、女性漫画投稿，也能看到编辑评选的作品。",
+        "zh-Hant": "一頁就說完的心動瞬間，或還能追上好幾話的原創連載，都可能出自還沒出道的新人。集英社的少女與女性漫畫投稿裡，也能讀到編輯評選的作品。",
+        "en": "A one-page crush or a romance that unfolds over several chapters might be the work of an artist just starting out. These are submissions to Shueisha’s shōjo and women’s manga program, including titles picked by its editors.",
+        "ja": "1ページのときめきから、何話も続くオリジナル連載まで。集英社に寄せられた少女・女性向けの投稿漫画には、デビュー前の作家の作品や編集部が選んだ作品もある。",
+        "ko": "한 페이지에 담은 설렘부터 여러 회에 걸친 오리지널 연재까지, 데뷔 전 작가들의 작품을 만날 수 있다. 슈에이샤의 소녀·여성향 만화 투고작으로, 편집부가 뽑은 작품도 있다."
       },
       "genre.youth": {
         "zh-Hans": "青春友情",
@@ -407,11 +407,11 @@
         "ko": "マンガMeets (일본어)"
       },
       "description": {
-        "zh-Hans": "日本集英社面向少女漫画和女性漫画创作者开设的投稿平台，刊载作者投稿并设有编辑评选。",
-        "zh-Hant": "日本集英社面向少女漫畫和女性漫畫創作者開設的投稿平台，刊載作者投稿並設有編輯評選。",
-        "en": "Manga Meets is a Japanese submission platform run by Shueisha for creators of shōjo and josei manga. It publishes submissions and features editorial selections.",
-        "ja": "マンガMeetsは、集英社の少女・女性向け漫画の投稿サイト。作者から寄せられた作品を掲載し、編集部による選考を行う。",
-        "ko": "망가 미츠는 일본 슈에이샤가 소녀 만화와 여성향 만화 창작자를 위해 개설한 투고 플랫폼으로, 투고작을 게재하고 편집부 심사를 진행한다."
+        "zh-Hans": "一页就讲完的心动瞬间，或还能读上几话的原创连载，都可能出自还没出道的新人。这里是集英社少女、女性漫画投稿，也能看到编辑评选的作品。",
+        "zh-Hant": "一頁就說完的心動瞬間，或還能追上好幾話的原創連載，都可能出自還沒出道的新人。集英社的少女與女性漫畫投稿裡，也能讀到編輯評選的作品。",
+        "en": "A one-page crush or a romance that unfolds over several chapters might be the work of an artist just starting out. These are submissions to Shueisha’s shōjo and women’s manga program, including titles picked by its editors.",
+        "ja": "1ページのときめきから、何話も続くオリジナル連載まで。集英社に寄せられた少女・女性向けの投稿漫画には、デビュー前の作家の作品や編集部が選んだ作品もある。",
+        "ko": "한 페이지에 담은 설렘부터 여러 회에 걸친 오리지널 연재까지, 데뷔 전 작가들의 작품을 만날 수 있다. 슈에이샤의 소녀·여성향 만화 투고작으로, 편집부가 뽑은 작품도 있다."
       }
     }
   },
@@ -447,12 +447,12 @@
       }
     }
   },
-  "version": "0.1.3",
+  "version": "0.1.4",
   "localizedDescriptions": {
-    "zh-Hans": "日本集英社面向少女漫画和女性漫画创作者开设的投稿平台，刊载作者投稿并设有编辑评选。",
-    "zh-Hant": "日本集英社面向少女漫畫和女性漫畫創作者開設的投稿平台，刊載作者投稿並設有編輯評選。",
-    "en": "Manga Meets is a Japanese submission platform run by Shueisha for creators of shōjo and josei manga. It publishes submissions and features editorial selections.",
-    "ja": "マンガMeetsは、集英社の少女・女性向け漫画の投稿サイト。作者から寄せられた作品を掲載し、編集部による選考を行う。",
-    "ko": "망가 미츠는 일본 슈에이샤가 소녀 만화와 여성향 만화 창작자를 위해 개설한 투고 플랫폼으로, 투고작을 게재하고 편집부 심사를 진행한다."
+    "zh-Hans": "一页就讲完的心动瞬间，或还能读上几话的原创连载，都可能出自还没出道的新人。这里是集英社少女、女性漫画投稿，也能看到编辑评选的作品。",
+    "zh-Hant": "一頁就說完的心動瞬間，或還能追上好幾話的原創連載，都可能出自還沒出道的新人。集英社的少女與女性漫畫投稿裡，也能讀到編輯評選的作品。",
+    "en": "A one-page crush or a romance that unfolds over several chapters might be the work of an artist just starting out. These are submissions to Shueisha’s shōjo and women’s manga program, including titles picked by its editors.",
+    "ja": "1ページのときめきから、何話も続くオリジナル連載まで。集英社に寄せられた少女・女性向けの投稿漫画には、デビュー前の作家の作品や編集部が選んだ作品もある。",
+    "ko": "한 페이지에 담은 설렘부터 여러 회에 걸친 오리지널 연재까지, 데뷔 전 작가들의 작품을 만날 수 있다. 슈에이샤의 소녀·여성향 만화 투고작으로, 편집부가 뽑은 작품도 있다."
   }
 }

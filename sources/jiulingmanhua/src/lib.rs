@@ -64,7 +64,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "90 漫畫網是中文漫畫網站，收錄日本漫畫的單行本和獨立短篇，以及韓國漫畫的中文連載譯本。",
+    description: "日漫既有單行本也有獨立短篇，還能找到韓漫中文譯本和中國原創連載。校園戀愛、冒險和科幻都有，也收錄成人向作品。",
     content_rating: "nsfw",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

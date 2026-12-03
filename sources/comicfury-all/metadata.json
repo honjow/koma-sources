@@ -1,5 +1,5 @@
 {
-  "version": "0.1.2",
+  "version": "0.1.3",
   "icon": "icon.png",
   "localizedNames": {
     "zh-Hans": "Comic Fury（全部语言）",
@@ -14,11 +14,11 @@
     "defaultLocale": "en",
     "messages": {
       "source.description": {
-        "zh-Hans": "独立网络漫画托管社区的全语种目录，汇集作者自行运营的原创漫画站点，包含多语种及无文字作品。",
-        "zh-Hant": "獨立網路漫畫代管社群的全語種目錄，彙集作者自行經營的原創漫畫網站，包含多語種及無文字作品。",
-        "en": "The all-languages directory of Comic Fury, an independent webcomic hosting community, lists creator-run sites for original comics in multiple languages, including wordless works.",
-        "ja": "独立系ウェブコミックのホスティングコミュニティComic Furyの全言語ディレクトリ。作家が運営するオリジナル漫画サイトを、多言語作品や文字のない作品も含めて掲載する。",
-        "ko": "독립 웹만화 호스팅 커뮤니티 Comic Fury의 전체 언어 목록으로, 작가가 직접 운영하는 창작 만화 사이트를 모으며 여러 언어의 작품과 글 없는 만화를 포함한다."
+        "zh-Hans": "Comic Fury 托管创作者自建的漫画小站。全语种目录汇集独立原创、同人、译作和无字漫画，成人内容按作品标注。",
+        "zh-Hant": "Comic Fury 託管創作者自建的漫畫小站。全語種目錄匯集獨立原創、同人、譯作與無字漫畫，成人內容依作品標示。",
+        "en": "Comic Fury hosts individual comic sites run by their creators. Its all-language catalogue includes indie originals, fan comics, translations, and wordless works. Individual comics carry warnings for mature content.",
+        "ja": "Comic Furyでは、作家が作品ごとに自分の漫画サイトを運営する。全言語のカタログにはオリジナル、ファン漫画、翻訳、文字のない作品が集まり、成人向けの内容には作品ごとに表示が付く。",
+        "ko": "Comic Fury에는 작가가 직접 꾸리는 만화 사이트들이 모여 있다. 전체 언어 목록에는 독립 창작 만화, 팬 만화, 번역작, 글 없는 만화가 실리며 성인용 콘텐츠는 작품별로 표시된다."
       },
       "listing.popular": {
         "zh-Hans": "热门",
@@ -359,19 +359,19 @@
         "ko": "Comic Fury (모든 언어)"
       },
       "description": {
-        "zh-Hans": "独立网络漫画托管社区的全语种目录，汇集作者自行运营的原创漫画站点，包含多语种及无文字作品。",
-        "zh-Hant": "獨立網路漫畫代管社群的全語種目錄，彙集作者自行經營的原創漫畫網站，包含多語種及無文字作品。",
-        "en": "The all-languages directory of Comic Fury, an independent webcomic hosting community, lists creator-run sites for original comics in multiple languages, including wordless works.",
-        "ja": "独立系ウェブコミックのホスティングコミュニティComic Furyの全言語ディレクトリ。作家が運営するオリジナル漫画サイトを、多言語作品や文字のない作品も含めて掲載する。",
-        "ko": "독립 웹만화 호스팅 커뮤니티 Comic Fury의 전체 언어 목록으로, 작가가 직접 운영하는 창작 만화 사이트를 모으며 여러 언어의 작품과 글 없는 만화를 포함한다."
+        "zh-Hans": "Comic Fury 托管创作者自建的漫画小站。全语种目录汇集独立原创、同人、译作和无字漫画，成人内容按作品标注。",
+        "zh-Hant": "Comic Fury 託管創作者自建的漫畫小站。全語種目錄匯集獨立原創、同人、譯作與無字漫畫，成人內容依作品標示。",
+        "en": "Comic Fury hosts individual comic sites run by their creators. Its all-language catalogue includes indie originals, fan comics, translations, and wordless works. Individual comics carry warnings for mature content.",
+        "ja": "Comic Furyでは、作家が作品ごとに自分の漫画サイトを運営する。全言語のカタログにはオリジナル、ファン漫画、翻訳、文字のない作品が集まり、成人向けの内容には作品ごとに表示が付く。",
+        "ko": "Comic Fury에는 작가가 직접 꾸리는 만화 사이트들이 모여 있다. 전체 언어 목록에는 독립 창작 만화, 팬 만화, 번역작, 글 없는 만화가 실리며 성인용 콘텐츠는 작품별로 표시된다."
       }
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "独立网络漫画托管社区的全语种目录，汇集作者自行运营的原创漫画站点，包含多语种及无文字作品。",
-    "zh-Hant": "獨立網路漫畫代管社群的全語種目錄，彙集作者自行經營的原創漫畫網站，包含多語種及無文字作品。",
-    "en": "The all-languages directory of Comic Fury, an independent webcomic hosting community, lists creator-run sites for original comics in multiple languages, including wordless works.",
-    "ja": "独立系ウェブコミックのホスティングコミュニティComic Furyの全言語ディレクトリ。作家が運営するオリジナル漫画サイトを、多言語作品や文字のない作品も含めて掲載する。",
-    "ko": "독립 웹만화 호스팅 커뮤니티 Comic Fury의 전체 언어 목록으로, 작가가 직접 운영하는 창작 만화 사이트를 모으며 여러 언어의 작품과 글 없는 만화를 포함한다."
+    "zh-Hans": "Comic Fury 托管创作者自建的漫画小站。全语种目录汇集独立原创、同人、译作和无字漫画，成人内容按作品标注。",
+    "zh-Hant": "Comic Fury 託管創作者自建的漫畫小站。全語種目錄匯集獨立原創、同人、譯作與無字漫畫，成人內容依作品標示。",
+    "en": "Comic Fury hosts individual comic sites run by their creators. Its all-language catalogue includes indie originals, fan comics, translations, and wordless works. Individual comics carry warnings for mature content.",
+    "ja": "Comic Furyでは、作家が作品ごとに自分の漫画サイトを運営する。全言語のカタログにはオリジナル、ファン漫画、翻訳、文字のない作品が集まり、成人向けの内容には作品ごとに表示が付く。",
+    "ko": "Comic Fury에는 작가가 직접 꾸리는 만화 사이트들이 모여 있다. 전체 언어 목록에는 독립 창작 만화, 팬 만화, 번역작, 글 없는 만화가 실리며 성인용 콘텐츠는 작품별로 표시된다."
   }
 }

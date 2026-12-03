@@ -2,7 +2,7 @@
   "id": "com.sakana.en.koma",
   "sourceId": "com.sakana.en.koma",
   "name": "Sakana",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "language": "en",
   "homepage": "https://www.sakana-comic.com/comic/archive",
   "author": "Koma source contributors",
@@ -39,11 +39,11 @@
         "ko": "Sakana"
       },
       "description": {
-        "zh-Hans": "马德琳·鲁珀特创作的英文连载网络漫画，以东京筑地鱼市为背景，描绘兄弟及同事的工作与恋爱。",
-        "zh-Hant": "瑪德琳·魯珀特創作的英語連載網路漫畫，以東京築地魚市場為背景，描繪兄弟與同事的工作及戀愛。",
-        "en": "Sakana is an English-language webcomic by Madeline Rupert about the work and romantic lives of two brothers and their coworkers at Tokyo’s Tsukiji fish market.",
-        "ja": "『Sakana』はマデリン・ルパートの英語ウェブ漫画で、東京の築地市場を舞台に、兄弟と同僚の仕事や恋愛を描く。",
-        "ko": "《Sakana》는 매들린 루퍼트의 영어 연재 웹코믹으로, 도쿄 쓰키지 수산시장을 배경으로 형제와 동료들의 일과 연애를 그린다."
+        "zh-Hans": "次郎和太郎在东京筑地鱼市帮叔叔看摊。同事、朋友和想约又不敢约的人转个弯就会碰见，工作和恋爱也就越搅越热闹。Mad Rupert 的英文连载面向青少年及以上读者。",
+        "zh-Hant": "次郎和太郎在東京築地魚市場幫叔叔顧攤。走沒幾步就會遇到同事、朋友和想約又不敢約的人，工作和戀愛也就越攪越熱鬧。Mad Rupert 的英文連載適合青少年以上讀者。",
+        "en": "Jiro and Taro work at their uncle’s stall in Tokyo’s Tsukiji fish market, where friends, coworkers, and would-be dates are always around the next corner. Mad Rupert’s English-language workplace rom-com is aimed at teens and older readers.",
+        "ja": "次郎と太郎は東京・築地市場で叔父の店を手伝う。少し歩けば同僚や友達、デートに誘いたくても誘えない相手と出くわす。マッド・ルパートが描く、ティーン以上向けの英語のお仕事ラブコメ。",
+        "ko": "지로와 다로는 도쿄 쓰키지 수산시장에서 삼촌의 가게를 돕는다. 모퉁이만 돌면 동료나 친구, 데이트를 신청하고 싶지만 망설이게 되는 상대와 마주쳐 일과 연애가 자꾸 얽힌다. 매드 루퍼트가 그린 영어 로맨틱 코미디로 청소년 이상 독자를 대상으로 한다."
       }
     }
   },
@@ -241,11 +241,11 @@
         "ko": "최신순"
       },
       "source.description": {
-        "zh-Hans": "马德琳·鲁珀特创作的英文连载网络漫画，以东京筑地鱼市为背景，描绘兄弟及同事的工作与恋爱。",
-        "zh-Hant": "瑪德琳·魯珀特創作的英語連載網路漫畫，以東京築地魚市場為背景，描繪兄弟與同事的工作及戀愛。",
-        "en": "Sakana is an English-language webcomic by Madeline Rupert about the work and romantic lives of two brothers and their coworkers at Tokyo’s Tsukiji fish market.",
-        "ja": "『Sakana』はマデリン・ルパートの英語ウェブ漫画で、東京の築地市場を舞台に、兄弟と同僚の仕事や恋愛を描く。",
-        "ko": "《Sakana》는 매들린 루퍼트의 영어 연재 웹코믹으로, 도쿄 쓰키지 수산시장을 배경으로 형제와 동료들의 일과 연애를 그린다."
+        "zh-Hans": "次郎和太郎在东京筑地鱼市帮叔叔看摊。同事、朋友和想约又不敢约的人转个弯就会碰见，工作和恋爱也就越搅越热闹。Mad Rupert 的英文连载面向青少年及以上读者。",
+        "zh-Hant": "次郎和太郎在東京築地魚市場幫叔叔顧攤。走沒幾步就會遇到同事、朋友和想約又不敢約的人，工作和戀愛也就越攪越熱鬧。Mad Rupert 的英文連載適合青少年以上讀者。",
+        "en": "Jiro and Taro work at their uncle’s stall in Tokyo’s Tsukiji fish market, where friends, coworkers, and would-be dates are always around the next corner. Mad Rupert’s English-language workplace rom-com is aimed at teens and older readers.",
+        "ja": "次郎と太郎は東京・築地市場で叔父の店を手伝う。少し歩けば同僚や友達、デートに誘いたくても誘えない相手と出くわす。マッド・ルパートが描く、ティーン以上向けの英語のお仕事ラブコメ。",
+        "ko": "지로와 다로는 도쿄 쓰키지 수산시장에서 삼촌의 가게를 돕는다. 모퉁이만 돌면 동료나 친구, 데이트를 신청하고 싶지만 망설이게 되는 상대와 마주쳐 일과 연애가 자꾸 얽힌다. 매드 루퍼트가 그린 영어 로맨틱 코미디로 청소년 이상 독자를 대상으로 한다."
       },
       "status.ongoing": {
         "zh-Hans": "连载中",
@@ -280,10 +280,10 @@
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "马德琳·鲁珀特创作的英文连载网络漫画，以东京筑地鱼市为背景，描绘兄弟及同事的工作与恋爱。",
-    "zh-Hant": "瑪德琳·魯珀特創作的英語連載網路漫畫，以東京築地魚市場為背景，描繪兄弟與同事的工作及戀愛。",
-    "en": "Sakana is an English-language webcomic by Madeline Rupert about the work and romantic lives of two brothers and their coworkers at Tokyo’s Tsukiji fish market.",
-    "ja": "『Sakana』はマデリン・ルパートの英語ウェブ漫画で、東京の築地市場を舞台に、兄弟と同僚の仕事や恋愛を描く。",
-    "ko": "《Sakana》는 매들린 루퍼트의 영어 연재 웹코믹으로, 도쿄 쓰키지 수산시장을 배경으로 형제와 동료들의 일과 연애를 그린다."
+    "zh-Hans": "次郎和太郎在东京筑地鱼市帮叔叔看摊。同事、朋友和想约又不敢约的人转个弯就会碰见，工作和恋爱也就越搅越热闹。Mad Rupert 的英文连载面向青少年及以上读者。",
+    "zh-Hant": "次郎和太郎在東京築地魚市場幫叔叔顧攤。走沒幾步就會遇到同事、朋友和想約又不敢約的人，工作和戀愛也就越攪越熱鬧。Mad Rupert 的英文連載適合青少年以上讀者。",
+    "en": "Jiro and Taro work at their uncle’s stall in Tokyo’s Tsukiji fish market, where friends, coworkers, and would-be dates are always around the next corner. Mad Rupert’s English-language workplace rom-com is aimed at teens and older readers.",
+    "ja": "次郎と太郎は東京・築地市場で叔父の店を手伝う。少し歩けば同僚や友達、デートに誘いたくても誘えない相手と出くわす。マッド・ルパートが描く、ティーン以上向けの英語のお仕事ラブコメ。",
+    "ko": "지로와 다로는 도쿄 쓰키지 수산시장에서 삼촌의 가게를 돕는다. 모퉁이만 돌면 동료나 친구, 데이트를 신청하고 싶지만 망설이게 되는 상대와 마주쳐 일과 연애가 자꾸 얽힌다. 매드 루퍼트가 그린 영어 로맨틱 코미디로 청소년 이상 독자를 대상으로 한다."
   }
 }

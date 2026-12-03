@@ -19,7 +19,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "en",
     author: "Koma",
-    description: "The English-language catalogue of the digital comics platform GlobalComix includes works from commercial publishers and independent creators.",
+    description: "GlobalComix’s English catalogue puts DC and Marvel superhero comics alongside independent graphic novels. The platform also carries vertical webcomics. Only public pages and previews are readable here. Paid volumes follow GlobalComix’s subscription or purchase terms.",
     content_rating: "nsfw",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

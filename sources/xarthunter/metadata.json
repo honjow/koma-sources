@@ -1,13 +1,13 @@
 {
   "localizedDescriptions": {
-    "zh-Hans": "以成人摄影品牌 X-Art 为主题的英文图集网站，按模特与拍摄系列编排成套人像摄影作品。",
-    "zh-Hant": "以成人攝影品牌 X-Art 為主題的英文圖集網站，按模特兒與拍攝系列編排成套人像攝影作品。",
-    "en": "X-Art Hunter is an English-language gallery of work from the adult photography brand X-Art, organized by model and photo series.",
-    "ja": "X-Art Hunterは成人向け写真ブランドX-Artを扱う英語のギャラリー。モデルや撮影シリーズごとにポートレートを収録する。",
-    "ko": "X-Art Hunter는 성인 사진 브랜드 X-Art를 다루는 영어 갤러리로, 모델과 촬영 시리즈별로 인물 사진을 수록한다."
+    "zh-Hans": "X-Art 的成人摄影以模特为主角，同一场拍摄的室内布景、光线与构图在一整套照片里延续。相册多用英文标题，只收公开静态照片，仅供成年人。",
+    "zh-Hant": "X-Art 的成人攝影以模特兒為主，同一場拍攝的室內布景、光線與構圖貫穿整套照片。相簿多用英語標題，收錄公開的靜態照片，僅供成年人。",
+    "en": "X-Art’s public adult photo sets follow one model or shoot through a series of still images, often using indoor settings and soft lighting. Album titles are generally in English. For adults only.",
+    "ja": "X-Artの成人向け写真を、モデルや撮影シリーズごとのまとまりで見られる。室内セットや柔らかな光を使った連作が多く、題名は主に英語。公開の静止画のみで、成人向け。",
+    "ko": "X-Art의 성인 화보는 모델이나 촬영 회차별로 묶여 있다. 실내 배경과 부드러운 조명을 사용한 연작이 많으며 제목은 주로 영어다. 성인용 공개 사진만 볼 수 있다."
   },
   "useSearchForFilters": false,
-  "version": "0.1.2",
+  "version": "0.1.3",
   "icon": "icon.png",
   "homepage": "https://www.xarthunter.com",
   "nsfw": true,
@@ -207,11 +207,11 @@
         "ko": "응답이 너무 커서 전체를 불러올 수 없습니다."
       },
       "source.description": {
-        "zh-Hans": "以成人摄影品牌 X-Art 为主题的英文图集网站，按模特与拍摄系列编排成套人像摄影作品。",
-        "zh-Hant": "以成人攝影品牌 X-Art 為主題的英文圖集網站，按模特兒與拍攝系列編排成套人像攝影作品。",
-        "en": "X-Art Hunter is an English-language gallery of work from the adult photography brand X-Art, organized by model and photo series.",
-        "ja": "X-Art Hunterは成人向け写真ブランドX-Artを扱う英語のギャラリー。モデルや撮影シリーズごとにポートレートを収録する。",
-        "ko": "X-Art Hunter는 성인 사진 브랜드 X-Art를 다루는 영어 갤러리로, 모델과 촬영 시리즈별로 인물 사진을 수록한다."
+        "zh-Hans": "X-Art 的成人摄影以模特为主角，同一场拍摄的室内布景、光线与构图在一整套照片里延续。相册多用英文标题，只收公开静态照片，仅供成年人。",
+        "zh-Hant": "X-Art 的成人攝影以模特兒為主，同一場拍攝的室內布景、光線與構圖貫穿整套照片。相簿多用英語標題，收錄公開的靜態照片，僅供成年人。",
+        "en": "X-Art’s public adult photo sets follow one model or shoot through a series of still images, often using indoor settings and soft lighting. Album titles are generally in English. For adults only.",
+        "ja": "X-Artの成人向け写真を、モデルや撮影シリーズごとのまとまりで見られる。室内セットや柔らかな光を使った連作が多く、題名は主に英語。公開の静止画のみで、成人向け。",
+        "ko": "X-Art의 성인 화보는 모델이나 촬영 회차별로 묶여 있다. 실내 배경과 부드러운 조명을 사용한 연작이 많으며 제목은 주로 영어다. 성인용 공개 사진만 볼 수 있다."
       },
       "source.name": {
         "zh-Hans": "XArt Hunter",
@@ -249,11 +249,11 @@
         "ko": "XArt Hunter"
       },
       "description": {
-        "zh-Hans": "以成人摄影品牌 X-Art 为主题的英文图集网站，按模特与拍摄系列编排成套人像摄影作品。",
-        "zh-Hant": "以成人攝影品牌 X-Art 為主題的英文圖集網站，按模特兒與拍攝系列編排成套人像攝影作品。",
-        "en": "X-Art Hunter is an English-language gallery of work from the adult photography brand X-Art, organized by model and photo series.",
-        "ja": "X-Art Hunterは成人向け写真ブランドX-Artを扱う英語のギャラリー。モデルや撮影シリーズごとにポートレートを収録する。",
-        "ko": "X-Art Hunter는 성인 사진 브랜드 X-Art를 다루는 영어 갤러리로, 모델과 촬영 시리즈별로 인물 사진을 수록한다."
+        "zh-Hans": "X-Art 的成人摄影以模特为主角，同一场拍摄的室内布景、光线与构图在一整套照片里延续。相册多用英文标题，只收公开静态照片，仅供成年人。",
+        "zh-Hant": "X-Art 的成人攝影以模特兒為主，同一場拍攝的室內布景、光線與構圖貫穿整套照片。相簿多用英語標題，收錄公開的靜態照片，僅供成年人。",
+        "en": "X-Art’s public adult photo sets follow one model or shoot through a series of still images, often using indoor settings and soft lighting. Album titles are generally in English. For adults only.",
+        "ja": "X-Artの成人向け写真を、モデルや撮影シリーズごとのまとまりで見られる。室内セットや柔らかな光を使った連作が多く、題名は主に英語。公開の静止画のみで、成人向け。",
+        "ko": "X-Art의 성인 화보는 모델이나 촬영 회차별로 묶여 있다. 실내 배경과 부드러운 조명을 사용한 연작이 많으며 제목은 주로 영어다. 성인용 공개 사진만 볼 수 있다."
       }
     }
   }

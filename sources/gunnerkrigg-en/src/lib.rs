@@ -8,7 +8,7 @@ const CLIENT: &str = "Koma-Source-gunnerkrigg-en/0.1.0";
 const HAS_SETTINGS: bool = true;
 const HAS_FILTERS: bool = true;
 const ORDER_KEY: &str = "chapterOrder_gkc";
-const DESCRIPTION: &str = "Gunnerkrigg Court is an English-language science fantasy webcomic by Tom Siddell, set at a boarding school and in the forest adjoining it.";
+const DESCRIPTION: &str = "Outside a boarding school populated by robots and mythical creatures lies a forest steeped in old secrets—Tom Siddell’s long-running science-fantasy follows Antimony as she unravels the mysteries of both worlds.";
 const METADATA: &[u8] = include_bytes!("../metadata.json");
 const SOURCE_INFO: SourceInfo = SourceInfo {
     id: ID,

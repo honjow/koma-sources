@@ -35,32 +35,32 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "绅士会所是中文写真网站，收录以动画和游戏角色为题材的真人角色扮演图集，包含成人向内容。",
-        "zh-Hant": "紳士會所是中文寫真網站，收錄以動畫和遊戲角色為題材的真人角色扮演圖集，包含成人向內容。",
-        "en": "Hentai Club is a Chinese-language photography site featuring cosplay sets based on anime and video game characters, including adult material.",
-        "ja": "紳士會所は中国語の写真サイトで、アニメやゲームのキャラクターを題材としたコスプレ写真集を掲載し、成人向け作品も扱う。",
-        "ko": "Hentai Club은 중국어 사진 사이트로, 애니메이션과 게임 캐릭터를 소재로 한 코스프레 화보를 수록하며 성인 대상 작품도 다룬다."
+        "zh-Hans": "真人扮演动画和游戏角色，妆容、服装与场景拍成一整套写真。图集有 R-15 与 R-18 分级，部分仅供成年人。",
+        "zh-Hant": "真人扮演動畫和遊戲角色，將妝容、服裝與場景拍成一整套寫真。圖集有 R-15 與 R-18 分級，部分僅供成年人。",
+        "en": "Cosplayers pose as anime and game characters in photo sets built around their makeup, costumes, and settings. Galleries are marked R-15 or R-18, with some intended for adults only.",
+        "ja": "アニメやゲームのキャラクターを実写で再現し、衣装やメイク、背景を作り込んだコスプレ写真集。R-15とR-18の区分があり、一部は成人限定。",
+        "ko": "애니메이션과 게임 속 캐릭터를 분장과 의상, 배경까지 갖춰 촬영한 실사 코스프레 화보다. R-15와 R-18로 나뉘며 일부는 성인 전용이다."
       }
     }
   },
-  "version": "0.1.10",
+  "version": "0.1.11",
   "localizedDescriptions": {
-    "zh-Hans": "绅士会所是中文写真网站，收录以动画和游戏角色为题材的真人角色扮演图集，包含成人向内容。",
-    "zh-Hant": "紳士會所是中文寫真網站，收錄以動畫和遊戲角色為題材的真人角色扮演圖集，包含成人向內容。",
-    "en": "Hentai Club is a Chinese-language photography site featuring cosplay sets based on anime and video game characters, including adult material.",
-    "ja": "紳士會所は中国語の写真サイトで、アニメやゲームのキャラクターを題材としたコスプレ写真集を掲載し、成人向け作品も扱う。",
-    "ko": "Hentai Club은 중국어 사진 사이트로, 애니메이션과 게임 캐릭터를 소재로 한 코스프레 화보를 수록하며 성인 대상 작품도 다룬다."
+    "zh-Hans": "真人扮演动画和游戏角色，妆容、服装与场景拍成一整套写真。图集有 R-15 与 R-18 分级，部分仅供成年人。",
+    "zh-Hant": "真人扮演動畫和遊戲角色，將妝容、服裝與場景拍成一整套寫真。圖集有 R-15 與 R-18 分級，部分僅供成年人。",
+    "en": "Cosplayers pose as anime and game characters in photo sets built around their makeup, costumes, and settings. Galleries are marked R-15 or R-18, with some intended for adults only.",
+    "ja": "アニメやゲームのキャラクターを実写で再現し、衣装やメイク、背景を作り込んだコスプレ写真集。R-15とR-18の区分があり、一部は成人限定。",
+    "ko": "애니메이션과 게임 속 캐릭터를 분장과 의상, 배경까지 갖춰 촬영한 실사 코스프레 화보다. R-15와 R-18로 나뉘며 일부는 성인 전용이다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hant",
     "texts": {
       "description": {
-        "zh-Hans": "绅士会所是中文写真网站，收录以动画和游戏角色为题材的真人角色扮演图集，包含成人向内容。",
-        "zh-Hant": "紳士會所是中文寫真網站，收錄以動畫和遊戲角色為題材的真人角色扮演圖集，包含成人向內容。",
-        "en": "Hentai Club is a Chinese-language photography site featuring cosplay sets based on anime and video game characters, including adult material.",
-        "ja": "紳士會所は中国語の写真サイトで、アニメやゲームのキャラクターを題材としたコスプレ写真集を掲載し、成人向け作品も扱う。",
-        "ko": "Hentai Club은 중국어 사진 사이트로, 애니메이션과 게임 캐릭터를 소재로 한 코스프레 화보를 수록하며 성인 대상 작품도 다룬다."
+        "zh-Hans": "真人扮演动画和游戏角色，妆容、服装与场景拍成一整套写真。图集有 R-15 与 R-18 分级，部分仅供成年人。",
+        "zh-Hant": "真人扮演動畫和遊戲角色，將妝容、服裝與場景拍成一整套寫真。圖集有 R-15 與 R-18 分級，部分僅供成年人。",
+        "en": "Cosplayers pose as anime and game characters in photo sets built around their makeup, costumes, and settings. Galleries are marked R-15 or R-18, with some intended for adults only.",
+        "ja": "アニメやゲームのキャラクターを実写で再現し、衣装やメイク、背景を作り込んだコスプレ写真集。R-15とR-18の区分があり、一部は成人限定。",
+        "ko": "애니메이션과 게임 속 캐릭터를 분장과 의상, 배경까지 갖춰 촬영한 실사 코스프레 화보다. R-15와 R-18로 나뉘며 일부는 성인 전용이다."
       }
     }
   }

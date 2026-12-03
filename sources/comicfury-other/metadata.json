@@ -1,11 +1,11 @@
 {
-  "version": "0.1.2",
+  "version": "0.1.3",
   "localizedDescriptions": {
-    "zh-Hans": "独立网络漫画托管社区 Comic Fury 的其他语言分区，作品由作者在各自的漫画站点发表。",
-    "zh-Hant": "獨立網路漫畫代管社群 Comic Fury 的其他語言分區，作品由作者在各自的漫畫站點發表。",
-    "en": "Comic Fury is an independent webcomic hosting community. Its Other Languages section lists comics published on sites managed by their creators.",
-    "ja": "独立系ウェブ漫画のホスティングコミュニティComic Furyの「その他の言語」部門。作者が個別のサイトで公開する作品を収録する。",
-    "ko": "독립 웹 만화 호스팅 커뮤니티 코믹 퓨리의 기타 언어 분류로, 창작자가 각자의 사이트에 공개한 만화를 수록한다."
+    "zh-Hans": "Comic Fury 把未单设分区的语言汇在这里。丹麦语、印尼语等独立网漫共用一份书目，连载仍在创作者各自的小站展开。",
+    "zh-Hant": "Comic Fury 將未單設分區的語言匯在這裡。丹麥語、印尼語等獨立網漫共用一份書目，連載仍在創作者各自的小站展開。",
+    "en": "Comic Fury groups languages without their own category here, from Danish to Indonesian. Independent webcomics share a catalogue, and each serial runs on its creator’s own site.",
+    "ja": "Comic Furyでは、デンマーク語やインドネシア語など、個別の区分がない言語のインディー漫画がここに集まる。連載は作家それぞれの作品サイトで続いていく。",
+    "ko": "Comic Fury는 덴마크어와 인도네시아어처럼 별도 분류가 없는 언어의 독립 웹만화를 한데 모았다. 연재는 작가가 직접 꾸린 사이트에서 이어진다."
   },
   "icon": "icon.png",
   "localizedNames": {
@@ -21,11 +21,11 @@
     "defaultLocale": "en",
     "messages": {
       "source.description": {
-        "zh-Hans": "独立网络漫画托管社区 Comic Fury 的其他语言分区，作品由作者在各自的漫画站点发表。",
-        "zh-Hant": "獨立網路漫畫代管社群 Comic Fury 的其他語言分區，作品由作者在各自的漫畫站點發表。",
-        "en": "Comic Fury is an independent webcomic hosting community. Its Other Languages section lists comics published on sites managed by their creators.",
-        "ja": "独立系ウェブ漫画のホスティングコミュニティComic Furyの「その他の言語」部門。作者が個別のサイトで公開する作品を収録する。",
-        "ko": "독립 웹 만화 호스팅 커뮤니티 코믹 퓨리의 기타 언어 분류로, 창작자가 각자의 사이트에 공개한 만화를 수록한다."
+        "zh-Hans": "Comic Fury 把未单设分区的语言汇在这里。丹麦语、印尼语等独立网漫共用一份书目，连载仍在创作者各自的小站展开。",
+        "zh-Hant": "Comic Fury 將未單設分區的語言匯在這裡。丹麥語、印尼語等獨立網漫共用一份書目，連載仍在創作者各自的小站展開。",
+        "en": "Comic Fury groups languages without their own category here, from Danish to Indonesian. Independent webcomics share a catalogue, and each serial runs on its creator’s own site.",
+        "ja": "Comic Furyでは、デンマーク語やインドネシア語など、個別の区分がない言語のインディー漫画がここに集まる。連載は作家それぞれの作品サイトで続いていく。",
+        "ko": "Comic Fury는 덴마크어와 인도네시아어처럼 별도 분류가 없는 언어의 독립 웹만화를 한데 모았다. 연재는 작가가 직접 꾸린 사이트에서 이어진다."
       },
       "listing.popular": {
         "zh-Hans": "热门",
@@ -366,11 +366,11 @@
         "ko": "Comic Fury (기타 언어)"
       },
       "description": {
-        "zh-Hans": "独立网络漫画托管社区 Comic Fury 的其他语言分区，作品由作者在各自的漫画站点发表。",
-        "zh-Hant": "獨立網路漫畫代管社群 Comic Fury 的其他語言分區，作品由作者在各自的漫畫站點發表。",
-        "en": "Comic Fury is an independent webcomic hosting community. Its Other Languages section lists comics published on sites managed by their creators.",
-        "ja": "独立系ウェブ漫画のホスティングコミュニティComic Furyの「その他の言語」部門。作者が個別のサイトで公開する作品を収録する。",
-        "ko": "독립 웹 만화 호스팅 커뮤니티 코믹 퓨리의 기타 언어 분류로, 창작자가 각자의 사이트에 공개한 만화를 수록한다."
+        "zh-Hans": "Comic Fury 把未单设分区的语言汇在这里。丹麦语、印尼语等独立网漫共用一份书目，连载仍在创作者各自的小站展开。",
+        "zh-Hant": "Comic Fury 將未單設分區的語言匯在這裡。丹麥語、印尼語等獨立網漫共用一份書目，連載仍在創作者各自的小站展開。",
+        "en": "Comic Fury groups languages without their own category here, from Danish to Indonesian. Independent webcomics share a catalogue, and each serial runs on its creator’s own site.",
+        "ja": "Comic Furyでは、デンマーク語やインドネシア語など、個別の区分がない言語のインディー漫画がここに集まる。連載は作家それぞれの作品サイトで続いていく。",
+        "ko": "Comic Fury는 덴마크어와 인도네시아어처럼 별도 분류가 없는 언어의 독립 웹만화를 한데 모았다. 연재는 작가가 직접 꾸린 사이트에서 이어진다."
       }
     }
   }

@@ -4,7 +4,7 @@
   "homepage": "https://a-i-manga.com/zh/comics",
   "language": "zh-Hans",
   "author": "Koma source contributors",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "nsfw": false,
   "contentRating": "suggestive",
   "minAppVersion": "1.5.5",
@@ -166,11 +166,11 @@
         "ko": "공개 접근이 허용되지 않은 콘텐츠입니다."
       },
       "source.description": {
-        "zh-Hans": "生成式人工智能辅助创作漫画的平台，中文分区刊载原创连载及海外作者作品的简体中文译本。",
-        "zh-Hant": "生成式人工智慧輔助創作漫畫的平台，中文分區刊載原創連載及海外作者作品的簡體中文版。",
-        "en": "AI MANGA is a platform for comics made with the aid of generative artificial intelligence. Its Chinese section publishes original series and Simplified Chinese translations of works by overseas creators.",
-        "ja": "AI MANGAは生成AIを活用して制作された漫画のプラットフォーム。中国語版ではオリジナル連載や海外作家の作品の簡体字中国語訳を掲載する。",
-        "ko": "AI MANGA는 생성형 인공지능을 활용해 제작한 만화 플랫폼이다. 중국어 섹션에는 창작 연재작과 해외 작가 작품의 간체 중국어 번역본이 실린다."
+        "zh-Hans": "生成式 AI 参与作画或其他创作环节，作品由作者投稿。书目既有中文原创，也有海外作品的中文译本，部分作品涉及成熟题材。",
+        "zh-Hant": "生成式 AI 參與作畫或其他創作環節，作品由作者投稿。書目既有中文原創，也有海外作品的中文譯本，部分作品涉及成熟題材。",
+        "en": "Creators submit comics made with help from generative AI. Chinese originals appear alongside translated works from abroad, and some titles deal with mature themes.",
+        "ja": "生成AIを制作に取り入れた漫画を、作者自身が投稿している。中国語のオリジナルと海外作品の中国語訳があり、一部には大人向けの題材も含まれる。",
+        "ko": "작가들이 생성형 AI의 도움을 받아 만든 만화를 직접 투고한다. 중국어 창작 만화와 해외 작품 번역본을 함께 싣고, 일부 작품은 성숙한 소재를 다룬다."
       },
       "source.name": {
         "zh-Hans": "AI MANGA",
@@ -224,22 +224,22 @@
     "ko": "AI MANGA"
   },
   "localizedDescriptions": {
-    "zh-Hans": "生成式人工智能辅助创作漫画的平台，中文分区刊载原创连载及海外作者作品的简体中文译本。",
-    "zh-Hant": "生成式人工智慧輔助創作漫畫的平台，中文分區刊載原創連載及海外作者作品的簡體中文版。",
-    "en": "AI MANGA is a platform for comics made with the aid of generative artificial intelligence. Its Chinese section publishes original series and Simplified Chinese translations of works by overseas creators.",
-    "ja": "AI MANGAは生成AIを活用して制作された漫画のプラットフォーム。中国語版ではオリジナル連載や海外作家の作品の簡体字中国語訳を掲載する。",
-    "ko": "AI MANGA는 생성형 인공지능을 활용해 제작한 만화 플랫폼이다. 중국어 섹션에는 창작 연재작과 해외 작가 작품의 간체 중국어 번역본이 실린다."
+    "zh-Hans": "生成式 AI 参与作画或其他创作环节，作品由作者投稿。书目既有中文原创，也有海外作品的中文译本，部分作品涉及成熟题材。",
+    "zh-Hant": "生成式 AI 參與作畫或其他創作環節，作品由作者投稿。書目既有中文原創，也有海外作品的中文譯本，部分作品涉及成熟題材。",
+    "en": "Creators submit comics made with help from generative AI. Chinese originals appear alongside translated works from abroad, and some titles deal with mature themes.",
+    "ja": "生成AIを制作に取り入れた漫画を、作者自身が投稿している。中国語のオリジナルと海外作品の中国語訳があり、一部には大人向けの題材も含まれる。",
+    "ko": "작가들이 생성형 AI의 도움을 받아 만든 만화를 직접 투고한다. 중국어 창작 만화와 해외 작품 번역본을 함께 싣고, 일부 작품은 성숙한 소재를 다룬다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "en",
     "texts": {
       "description": {
-        "zh-Hans": "生成式人工智能辅助创作漫画的平台，中文分区刊载原创连载及海外作者作品的简体中文译本。",
-        "zh-Hant": "生成式人工智慧輔助創作漫畫的平台，中文分區刊載原創連載及海外作者作品的簡體中文版。",
-        "en": "AI MANGA is a platform for comics made with the aid of generative artificial intelligence. Its Chinese section publishes original series and Simplified Chinese translations of works by overseas creators.",
-        "ja": "AI MANGAは生成AIを活用して制作された漫画のプラットフォーム。中国語版ではオリジナル連載や海外作家の作品の簡体字中国語訳を掲載する。",
-        "ko": "AI MANGA는 생성형 인공지능을 활용해 제작한 만화 플랫폼이다. 중국어 섹션에는 창작 연재작과 해외 작가 작품의 간체 중국어 번역본이 실린다."
+        "zh-Hans": "生成式 AI 参与作画或其他创作环节，作品由作者投稿。书目既有中文原创，也有海外作品的中文译本，部分作品涉及成熟题材。",
+        "zh-Hant": "生成式 AI 參與作畫或其他創作環節，作品由作者投稿。書目既有中文原創，也有海外作品的中文譯本，部分作品涉及成熟題材。",
+        "en": "Creators submit comics made with help from generative AI. Chinese originals appear alongside translated works from abroad, and some titles deal with mature themes.",
+        "ja": "生成AIを制作に取り入れた漫画を、作者自身が投稿している。中国語のオリジナルと海外作品の中国語訳があり、一部には大人向けの題材も含まれる。",
+        "ko": "작가들이 생성형 AI의 도움을 받아 만든 만화를 직접 투고한다. 중국어 창작 만화와 해외 작품 번역본을 함께 싣고, 일부 작품은 성숙한 소재를 다룬다."
       }
     }
   }

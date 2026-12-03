@@ -19,7 +19,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "fr",
     author: "Koma source contributors",
-    description: "WEBTOON's French edition carries contracted and translated webcomic series, alongside creator-published works on CANVAS.",
+    description: "Korean romance and fantasy webtoons run in French translation, while francophone creators tell their own stories on CANVAS. Both use vertical comics storytelling. Public web episodes are readable here. Locked episodes are handled by WEBTOON.",
     content_rating: "safe",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

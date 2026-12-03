@@ -20,39 +20,41 @@
   "chapterOrder": "oldest_first",
   "comments": {
     "version": 1,
-    "scopes": ["manga"]
+    "scopes": [
+      "manga"
+    ]
   },
   "localization": {
     "version": 1,
     "defaultLocale": "zh-Hans",
     "messages": {
       "source.description": {
-        "zh-Hans": "无限动漫是繁体中文漫画网站，书目收录香港武侠与格斗漫画、日本漫画连载及早期作品。",
-        "zh-Hant": "無限動漫是繁體中文漫畫網站，書目收錄香港武俠與格鬥漫畫、日本漫畫連載及早期作品。",
-        "en": "ComicABC is a Traditional Chinese comics site featuring Hong Kong martial arts and fighting comics, Japanese manga serials, and older titles.",
-        "ja": "無限動漫は繁体字中国語の漫画サイト。香港の武侠・格闘漫画、日本の連載漫画、旧作を収録する。",
-        "ko": "무한동만은 번체 중국어 만화 사이트로, 홍콩의 무협·격투 만화와 일본 연재 만화, 구작을 수록한다."
+        "zh-Hans": "香港武侠、格斗漫画和日漫译作并存，既收录还在更新的连载，也保留了一批早年的漫画。",
+        "zh-Hant": "香港武俠、格鬥漫畫和日漫譯作並存，既收錄還在更新的連載，也保留了一批早年的漫畫。",
+        "en": "Hong Kong martial-arts and fighting comics sit alongside translated Japanese manga, with ongoing serials as well as older work.",
+        "ja": "香港の武侠・格闘漫画と日本漫画の中国語訳が並ぶ。更新中の連載に加え、昔の作品も収録されている。",
+        "ko": "홍콩 무협·격투 만화와 일본 만화의 중국어 번역본을 함께 모았다. 지금도 연재 중인 작품부터 오래된 만화까지 볼 수 있다."
       }
     }
   },
-  "version": "0.1.20",
+  "version": "0.1.21",
   "localizedDescriptions": {
-    "zh-Hans": "无限动漫是繁体中文漫画网站，书目收录香港武侠与格斗漫画、日本漫画连载及早期作品。",
-    "zh-Hant": "無限動漫是繁體中文漫畫網站，書目收錄香港武俠與格鬥漫畫、日本漫畫連載及早期作品。",
-    "en": "ComicABC is a Traditional Chinese comics site featuring Hong Kong martial arts and fighting comics, Japanese manga serials, and older titles.",
-    "ja": "無限動漫は繁体字中国語の漫画サイト。香港の武侠・格闘漫画、日本の連載漫画、旧作を収録する。",
-    "ko": "무한동만은 번체 중국어 만화 사이트로, 홍콩의 무협·격투 만화와 일본 연재 만화, 구작을 수록한다."
+    "zh-Hans": "香港武侠、格斗漫画和日漫译作并存，既收录还在更新的连载，也保留了一批早年的漫画。",
+    "zh-Hant": "香港武俠、格鬥漫畫和日漫譯作並存，既收錄還在更新的連載，也保留了一批早年的漫畫。",
+    "en": "Hong Kong martial-arts and fighting comics sit alongside translated Japanese manga, with ongoing serials as well as older work.",
+    "ja": "香港の武侠・格闘漫画と日本漫画の中国語訳が並ぶ。更新中の連載に加え、昔の作品も収録されている。",
+    "ko": "홍콩 무협·격투 만화와 일본 만화의 중국어 번역본을 함께 모았다. 지금도 연재 중인 작품부터 오래된 만화까지 볼 수 있다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hans",
     "texts": {
       "description": {
-        "zh-Hans": "无限动漫是繁体中文漫画网站，书目收录香港武侠与格斗漫画、日本漫画连载及早期作品。",
-        "zh-Hant": "無限動漫是繁體中文漫畫網站，書目收錄香港武俠與格鬥漫畫、日本漫畫連載及早期作品。",
-        "en": "ComicABC is a Traditional Chinese comics site featuring Hong Kong martial arts and fighting comics, Japanese manga serials, and older titles.",
-        "ja": "無限動漫は繁体字中国語の漫画サイト。香港の武侠・格闘漫画、日本の連載漫画、旧作を収録する。",
-        "ko": "무한동만은 번체 중국어 만화 사이트로, 홍콩의 무협·격투 만화와 일본 연재 만화, 구작을 수록한다."
+        "zh-Hans": "香港武侠、格斗漫画和日漫译作并存，既收录还在更新的连载，也保留了一批早年的漫画。",
+        "zh-Hant": "香港武俠、格鬥漫畫和日漫譯作並存，既收錄還在更新的連載，也保留了一批早年的漫畫。",
+        "en": "Hong Kong martial-arts and fighting comics sit alongside translated Japanese manga, with ongoing serials as well as older work.",
+        "ja": "香港の武侠・格闘漫画と日本漫画の中国語訳が並ぶ。更新中の連載に加え、昔の作品も収録されている。",
+        "ko": "홍콩 무협·격투 만화와 일본 만화의 중국어 번역본을 함께 모았다. 지금도 연재 중인 작품부터 오래된 만화까지 볼 수 있다."
       }
     }
   }

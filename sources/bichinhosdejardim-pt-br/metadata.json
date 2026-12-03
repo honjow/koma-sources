@@ -2,25 +2,25 @@
   "id": "com.bichinhosdejardim.pt-br.koma",
   "sourceId": "com.bichinhosdejardim.pt-br.koma",
   "name": "Bichinhos de Jardim",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "language": "pt-BR",
   "homepage": "https://bichinhosdejardim.com/",
   "nsfw": false,
   "contentRating": "safe",
   "minAppVersion": "1.5.5",
   "icon": "icon.png",
-  "description": "Bichinhos de Jardim is a Portuguese-language comic strip by Brazilian cartoonist Clara Gomes. Its characters are small creatures found in a garden. The strip appeared in Tribuna de Petrópolis and Diário do Vale and began running in O Globo in 2010.",
+  "description": "The little creatures in a garden are the stars of Brazilian cartoonist Clara Gomes’s strips. They appeared in Tribuna de Petrópolis and Diário do Vale before a run in O Globo beginning in 2010.",
   "useSearchForFilters": false,
   "localization": {
     "version": 1,
     "defaultLocale": "en",
     "messages": {
       "source.description": {
-        "zh-Hans": "《Bichinhos de Jardim》是巴西漫画家 Clara Gomes 创作的葡萄牙语条漫，以花园里的小动物为主要角色。该作曾在《Tribuna de Petrópolis》和《Diário do Vale》刊载，自 2010 年起在《O Globo》发表。",
-        "zh-Hant": "《Bichinhos de Jardim》是巴西漫畫家 Clara Gomes 創作的葡萄牙語條漫，以花園裡的小動物為主要角色。該作曾刊載於《Tribuna de Petrópolis》和《Diário do Vale》，自 2010 年起在《O Globo》發表。",
-        "en": "Bichinhos de Jardim is a Portuguese-language comic strip by Brazilian cartoonist Clara Gomes. Its characters are small creatures found in a garden. The strip appeared in Tribuna de Petrópolis and Diário do Vale and began running in O Globo in 2010.",
-        "ja": "『Bichinhos de Jardim』は、ブラジルの漫画家クララ・ゴメスによるポルトガル語の連載漫画。庭の小さな生き物を主な登場人物とし、『Tribuna de Petrópolis』と『Diário do Vale』を経て、2010年から『O Globo』に掲載されている。",
-        "ko": "《Bichinhos de Jardim》는 브라질 만화가 클라라 고메스의 포르투갈어 연재 만화다. 정원의 작은 생물들이 주요 등장인물이며, 《Tribuna de Petrópolis》와 《Diário do Vale》를 거쳐 2010년부터 《O Globo》에 실렸다."
+        "zh-Hans": "花园里的小动物是巴西漫画家 Clara Gomes 的条漫主角。这组短篇曾刊于《Tribuna de Petrópolis》和《Diário do Vale》，2010 年起也在《O Globo》发表。",
+        "zh-Hant": "花園裡的小動物是巴西漫畫家 Clara Gomes 的條漫主角。這組短篇曾登上《Tribuna de Petrópolis》和《Diário do Vale》，2010 年起也在《O Globo》發表。",
+        "en": "The little creatures in a garden are the stars of Brazilian cartoonist Clara Gomes’s strips. They appeared in Tribuna de Petrópolis and Diário do Vale before a run in O Globo beginning in 2010.",
+        "ja": "庭に暮らす小さな生き物たちが、ブラジルの漫画家クララ・ゴメスの短編の主役。『Tribuna de Petrópolis』『Diário do Vale』に掲載され、2010年には『O Globo』でも掲載が始まった。",
+        "ko": "정원에 사는 작은 동물들이 브라질 만화가 클라라 고메스의 연재 만화 주인공이다. 《Tribuna de Petrópolis》와 《Diário do Vale》에 실렸으며, 2010년부터 《O Globo》에도 게재됐다."
       },
       "listing.popular": {
         "zh-Hans": "作品",

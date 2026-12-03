@@ -38,7 +38,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     language: "ja",
     version: env!("CARGO_PKG_VERSION"),
     api_version: "0.2",
-    description: "くらげバンチは新潮社が運営するウェブ漫画誌で、『極主夫道』『働かないふたり』などのオリジナル連載を掲載する。",
+    description: "元ヤクザが家事に全力を注ぐ『極主夫道』と、家でのんびり過ごす兄妹の『働かないふたり』。新潮社の連載と読み切りが揃い、一部の話は期間限定で公開される。",
     author: "Koma source contributors",
     content_rating: "mixed",
 };

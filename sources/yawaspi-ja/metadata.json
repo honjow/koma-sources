@@ -1,5 +1,5 @@
 {
-  "version": "0.1.2",
+  "version": "0.1.3",
   "icon": "icon.png",
   "homepage": "https://yawaspi.com",
   "nsfw": false,
@@ -333,11 +333,11 @@
         "ko": "{name}: 전체 이용가 정지 이미지 {count}장."
       },
       "source.description": {
-        "zh-Hans": "日本小学馆旗下的网络漫画杂志，属于《Big Comic Spirits》系列，刊载日语原创连载与短篇。",
-        "zh-Hant": "日本小學館旗下的網路漫畫雜誌，屬於《Big Comic Spirits》系列，刊載日語原創連載與短篇。",
-        "en": "Yawaraka Spirits is a Japanese online manga magazine in Shogakukan's Big Comic Spirits line, publishing original serials and one-shots.",
-        "ja": "やわらかスピリッツは小学館の『ビッグコミックスピリッツ』系列のウェブ漫画誌。オリジナルの連載と読み切りを掲載する。",
-        "ko": "야와라카 스피리츠는 일본 쇼가쿠칸의 《빅 코믹 스피리츠》 계열 웹 만화 잡지로, 일본어 창작 연재작과 단편을 싣는다."
+        "zh-Hans": "一位无心当英雄的作家被送进异世界，成了《异世界失格》的主角。野田宏和若松卓宏的连载出自小学馆「斯皮里茨」系列，可读公开话数，也有怪谈、动作作品和一话完结短篇。",
+        "zh-Hant": "無心當英雄的作家被送進異世界，成了《異世界失格》的主角。野田宏與若松卓宏的連載出自小學館「Spirits」系列，可讀公開話數，也有怪談、動作作品和一話完結短篇。",
+        "en": "A writer with no ambition to be a hero is summoned to another world in No Longer Allowed in Another World by Hiroshi Noda and Takahiro Wakamatsu. Shogakukan’s Yawaraka Spirits also publishes supernatural mysteries, action serials, and one-shots in Japanese. Reading covers publicly posted chapters.",
+        "ja": "英雄になる気などない文豪が異世界へ。野田宏・若松卓宏の『異世界失格』をはじめ、小学館のスピリッツ系レーベルで怪異ものやアクションの連載、読み切りを展開する。読めるのは日本語の公開話。",
+        "ko": "영웅이 될 생각이 없는 문호가 이세계로 간다. 노다 히로시와 와카마쓰 다카히로의 《이세계 실격》을 비롯해 쇼가쿠칸의 야와라카 스피리츠에는 괴담, 액션 연재, 단편이 실린다. 일본어 공개 회차를 읽을 수 있다."
       },
       "error.client_error": {
         "zh-Hans": "原站返回了无法读取的响应。",
@@ -359,11 +359,11 @@
         "ko": "やわらかスピリッツ"
       },
       "description": {
-        "zh-Hans": "日本小学馆旗下的网络漫画杂志，属于《Big Comic Spirits》系列，刊载日语原创连载与短篇。",
-        "zh-Hant": "日本小學館旗下的網路漫畫雜誌，屬於《Big Comic Spirits》系列，刊載日語原創連載與短篇。",
-        "en": "Yawaraka Spirits is a Japanese online manga magazine in Shogakukan's Big Comic Spirits line, publishing original serials and one-shots.",
-        "ja": "やわらかスピリッツは小学館の『ビッグコミックスピリッツ』系列のウェブ漫画誌。オリジナルの連載と読み切りを掲載する。",
-        "ko": "야와라카 스피리츠는 일본 쇼가쿠칸의 《빅 코믹 스피리츠》 계열 웹 만화 잡지로, 일본어 창작 연재작과 단편을 싣는다."
+        "zh-Hans": "一位无心当英雄的作家被送进异世界，成了《异世界失格》的主角。野田宏和若松卓宏的连载出自小学馆「斯皮里茨」系列，可读公开话数，也有怪谈、动作作品和一话完结短篇。",
+        "zh-Hant": "無心當英雄的作家被送進異世界，成了《異世界失格》的主角。野田宏與若松卓宏的連載出自小學館「Spirits」系列，可讀公開話數，也有怪談、動作作品和一話完結短篇。",
+        "en": "A writer with no ambition to be a hero is summoned to another world in No Longer Allowed in Another World by Hiroshi Noda and Takahiro Wakamatsu. Shogakukan’s Yawaraka Spirits also publishes supernatural mysteries, action serials, and one-shots in Japanese. Reading covers publicly posted chapters.",
+        "ja": "英雄になる気などない文豪が異世界へ。野田宏・若松卓宏の『異世界失格』をはじめ、小学館のスピリッツ系レーベルで怪異ものやアクションの連載、読み切りを展開する。読めるのは日本語の公開話。",
+        "ko": "영웅이 될 생각이 없는 문호가 이세계로 간다. 노다 히로시와 와카마쓰 다카히로의 《이세계 실격》을 비롯해 쇼가쿠칸의 야와라카 스피리츠에는 괴담, 액션 연재, 단편이 실린다. 일본어 공개 회차를 읽을 수 있다."
       }
     }
   },
@@ -389,10 +389,10 @@
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "日本小学馆旗下的网络漫画杂志，属于《Big Comic Spirits》系列，刊载日语原创连载与短篇。",
-    "zh-Hant": "日本小學館旗下的網路漫畫雜誌，屬於《Big Comic Spirits》系列，刊載日語原創連載與短篇。",
-    "en": "Yawaraka Spirits is a Japanese online manga magazine in Shogakukan's Big Comic Spirits line, publishing original serials and one-shots.",
-    "ja": "やわらかスピリッツは小学館の『ビッグコミックスピリッツ』系列のウェブ漫画誌。オリジナルの連載と読み切りを掲載する。",
-    "ko": "야와라카 스피리츠는 일본 쇼가쿠칸의 《빅 코믹 스피리츠》 계열 웹 만화 잡지로, 일본어 창작 연재작과 단편을 싣는다."
+    "zh-Hans": "一位无心当英雄的作家被送进异世界，成了《异世界失格》的主角。野田宏和若松卓宏的连载出自小学馆「斯皮里茨」系列，可读公开话数，也有怪谈、动作作品和一话完结短篇。",
+    "zh-Hant": "無心當英雄的作家被送進異世界，成了《異世界失格》的主角。野田宏與若松卓宏的連載出自小學館「Spirits」系列，可讀公開話數，也有怪談、動作作品和一話完結短篇。",
+    "en": "A writer with no ambition to be a hero is summoned to another world in No Longer Allowed in Another World by Hiroshi Noda and Takahiro Wakamatsu. Shogakukan’s Yawaraka Spirits also publishes supernatural mysteries, action serials, and one-shots in Japanese. Reading covers publicly posted chapters.",
+    "ja": "英雄になる気などない文豪が異世界へ。野田宏・若松卓宏の『異世界失格』をはじめ、小学館のスピリッツ系レーベルで怪異ものやアクションの連載、読み切りを展開する。読めるのは日本語の公開話。",
+    "ko": "영웅이 될 생각이 없는 문호가 이세계로 간다. 노다 히로시와 와카마쓰 다카히로의 《이세계 실격》을 비롯해 쇼가쿠칸의 야와라카 스피리츠에는 괴담, 액션 연재, 단편이 실린다. 일본어 공개 회차를 읽을 수 있다."
   }
 }

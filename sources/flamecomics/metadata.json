@@ -13,11 +13,11 @@
     "ko": "Flame Comics"
   },
   "localizedDescriptions": {
-    "zh-Hans": "英文漫画翻译网站，主要刊载韩国网络条漫的民间译本，以奇幻与动作连载为主。",
-    "zh-Hant": "英文漫畫翻譯網站，主要刊載韓國網路條漫的民間譯本，以奇幻與動作連載為主。",
-    "en": "Flame Comics publishes English fan translations of Korean webtoons, chiefly fantasy and action serials.",
-    "ja": "Flame Comics は韓国のウェブトゥーンを扱う英語のファン翻訳サイトで、ファンタジーやアクションの連載が中心。",
-    "ko": "플레임 코믹스는 한국 웹툰의 영어 팬 번역본을 싣는 사이트로, 판타지와 액션 연재물이 중심이다."
+    "zh-Hans": "民间翻译团队按话更新韩漫英文版，动作奇幻长篇居多，常见末日求生、闯关和回归题材。",
+    "zh-Hant": "民間翻譯團隊逐話更新韓漫英文版，動作奇幻長篇居多，常見末日求生、闖關和回歸題材。",
+    "en": "A fan translation group releases Korean webtoons in English chapter by chapter. Long action-fantasy serials dominate, with plenty of apocalypse survival, dungeon crawling, and second chances at life.",
+    "ja": "有志の翻訳チームが韓国ウェブトゥーンを英訳し、話ごとに公開する。アクションファンタジーの長編が中心で、終末世界でのサバイバル、ダンジョン攻略、回帰ものが多い。",
+    "ko": "팬 번역팀이 한국 웹툰을 영어로 옮겨 회차별로 공개한다. 장편 액션 판타지가 중심이며 종말 생존, 던전 공략, 회귀물이 많다."
   },
   "localization": {
     "version": 1,
@@ -339,11 +339,11 @@
         "ko": "{name}: 전체 이용가 정지 이미지 {count}장."
       },
       "source.description": {
-        "zh-Hans": "英文漫画翻译网站，主要刊载韩国网络条漫的民间译本，以奇幻与动作连载为主。",
-        "zh-Hant": "英文漫畫翻譯網站，主要刊載韓國網路條漫的民間譯本，以奇幻與動作連載為主。",
-        "en": "Flame Comics publishes English fan translations of Korean webtoons, chiefly fantasy and action serials.",
-        "ja": "Flame Comics は韓国のウェブトゥーンを扱う英語のファン翻訳サイトで、ファンタジーやアクションの連載が中心。",
-        "ko": "플레임 코믹스는 한국 웹툰의 영어 팬 번역본을 싣는 사이트로, 판타지와 액션 연재물이 중심이다."
+        "zh-Hans": "民间翻译团队按话更新韩漫英文版，动作奇幻长篇居多，常见末日求生、闯关和回归题材。",
+        "zh-Hant": "民間翻譯團隊逐話更新韓漫英文版，動作奇幻長篇居多，常見末日求生、闖關和回歸題材。",
+        "en": "A fan translation group releases Korean webtoons in English chapter by chapter. Long action-fantasy serials dominate, with plenty of apocalypse survival, dungeon crawling, and second chances at life.",
+        "ja": "有志の翻訳チームが韓国ウェブトゥーンを英訳し、話ごとに公開する。アクションファンタジーの長編が中心で、終末世界でのサバイバル、ダンジョン攻略、回帰ものが多い。",
+        "ko": "팬 번역팀이 한국 웹툰을 영어로 옮겨 회차별로 공개한다. 장편 액션 판타지가 중심이며 종말 생존, 던전 공략, 회귀물이 많다."
       },
       "error.client_error": {
         "zh-Hans": "原站返回了无法读取的响应。",
@@ -365,11 +365,11 @@
         "ko": "Flame Comics"
       },
       "description": {
-        "zh-Hans": "英文漫画翻译网站，主要刊载韩国网络条漫的民间译本，以奇幻与动作连载为主。",
-        "zh-Hant": "英文漫畫翻譯網站，主要刊載韓國網路條漫的民間譯本，以奇幻與動作連載為主。",
-        "en": "Flame Comics publishes English fan translations of Korean webtoons, chiefly fantasy and action serials.",
-        "ja": "Flame Comics は韓国のウェブトゥーンを扱う英語のファン翻訳サイトで、ファンタジーやアクションの連載が中心。",
-        "ko": "플레임 코믹스는 한국 웹툰의 영어 팬 번역본을 싣는 사이트로, 판타지와 액션 연재물이 중심이다."
+        "zh-Hans": "民间翻译团队按话更新韩漫英文版，动作奇幻长篇居多，常见末日求生、闯关和回归题材。",
+        "zh-Hant": "民間翻譯團隊逐話更新韓漫英文版，動作奇幻長篇居多，常見末日求生、闖關和回歸題材。",
+        "en": "A fan translation group releases Korean webtoons in English chapter by chapter. Long action-fantasy serials dominate, with plenty of apocalypse survival, dungeon crawling, and second chances at life.",
+        "ja": "有志の翻訳チームが韓国ウェブトゥーンを英訳し、話ごとに公開する。アクションファンタジーの長編が中心で、終末世界でのサバイバル、ダンジョン攻略、回帰ものが多い。",
+        "ko": "팬 번역팀이 한국 웹툰을 영어로 옮겨 회차별로 공개한다. 장편 액션 판타지가 중심이며 종말 생존, 던전 공략, 회귀물이 많다."
       }
     }
   },
@@ -410,5 +410,5 @@
       "samePageOrder": true
     }
   },
-  "version": "0.1.2"
+  "version": "0.1.3"
 }

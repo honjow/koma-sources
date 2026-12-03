@@ -14,7 +14,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "漫画屋是以中国网络漫画为主的中文网站，收录修仙、玄幻和穿越等题材的连载作品。",
+    description: "收录国产网漫连载，常见的是修仙、玄幻和穿越故事。",
     content_rating: "safe",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

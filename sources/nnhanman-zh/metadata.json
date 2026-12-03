@@ -22,32 +22,32 @@
     "defaultLocale": "zh-Hans",
     "messages": {
       "source.description": {
-        "zh-Hans": "鸟鸟韩漫是收录韩国成人网络漫画中文译本的网站，书目以分话发行的长篇连载为主。",
-        "zh-Hant": "鳥鳥韓漫是收錄韓國成人網路漫畫中文譯本的網站，書目以分話發行的長篇連載為主。",
-        "en": "NNHanman catalogs Chinese translations of Korean adult webcomics, primarily long-form series published in episodes.",
-        "ja": "鳥鳥韓漫は韓国の成人向けウェブ漫画の中国語訳を収録するサイトで、各話に分けて刊行される長編連載を中心とする。",
-        "ko": "냐오냐오한만은 한국 성인 웹만화의 중국어 번역본을 수록하는 사이트로, 회차별로 발행되는 장편 연재물이 중심이다."
+        "zh-Hans": "校园与职场的情感故事，以成人向韩漫的中文译本按话刊载。有的连载已累积数季，常能从各话的标题回想起前情。仅限成年人。",
+        "zh-Hant": "校園與職場的情感故事，以成人向韓漫的中文譯本逐話刊載。有些連載已累積好幾季，各話的標題往往能讓人想起前情。僅供成年人閱讀。",
+        "en": "School and workplace relationship stories run chapter by chapter in Chinese translations of adult Korean webtoons. Some have several seasons to catch up on, and individual episodes often have their own titles. Adults only.",
+        "ja": "学校や職場の人間関係を描く成人向け韓国ウェブトゥーンの中国語訳。何シーズンも続く長編があり、各話に題名が付いた作品も多い。成人のみ閲覧可。",
+        "ko": "학교나 직장의 관계를 다룬 성인용 한국 웹툰이 중국어 번역본으로 회차별로 실린다. 여러 시즌이 쌓인 장편도 있고, 회차마다 제목이 붙어 앞 내용을 떠올리기 좋은 작품도 있다. 성인용."
       }
     }
   },
-  "version": "0.1.9",
+  "version": "0.1.10",
   "localizedDescriptions": {
-    "zh-Hans": "鸟鸟韩漫是收录韩国成人网络漫画中文译本的网站，书目以分话发行的长篇连载为主。",
-    "zh-Hant": "鳥鳥韓漫是收錄韓國成人網路漫畫中文譯本的網站，書目以分話發行的長篇連載為主。",
-    "en": "NNHanman catalogs Chinese translations of Korean adult webcomics, primarily long-form series published in episodes.",
-    "ja": "鳥鳥韓漫は韓国の成人向けウェブ漫画の中国語訳を収録するサイトで、各話に分けて刊行される長編連載を中心とする。",
-    "ko": "냐오냐오한만은 한국 성인 웹만화의 중국어 번역본을 수록하는 사이트로, 회차별로 발행되는 장편 연재물이 중심이다."
+    "zh-Hans": "校园与职场的情感故事，以成人向韩漫的中文译本按话刊载。有的连载已累积数季，常能从各话的标题回想起前情。仅限成年人。",
+    "zh-Hant": "校園與職場的情感故事，以成人向韓漫的中文譯本逐話刊載。有些連載已累積好幾季，各話的標題往往能讓人想起前情。僅供成年人閱讀。",
+    "en": "School and workplace relationship stories run chapter by chapter in Chinese translations of adult Korean webtoons. Some have several seasons to catch up on, and individual episodes often have their own titles. Adults only.",
+    "ja": "学校や職場の人間関係を描く成人向け韓国ウェブトゥーンの中国語訳。何シーズンも続く長編があり、各話に題名が付いた作品も多い。成人のみ閲覧可。",
+    "ko": "학교나 직장의 관계를 다룬 성인용 한국 웹툰이 중국어 번역본으로 회차별로 실린다. 여러 시즌이 쌓인 장편도 있고, 회차마다 제목이 붙어 앞 내용을 떠올리기 좋은 작품도 있다. 성인용."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hans",
     "texts": {
       "description": {
-        "zh-Hans": "鸟鸟韩漫是收录韩国成人网络漫画中文译本的网站，书目以分话发行的长篇连载为主。",
-        "zh-Hant": "鳥鳥韓漫是收錄韓國成人網路漫畫中文譯本的網站，書目以分話發行的長篇連載為主。",
-        "en": "NNHanman catalogs Chinese translations of Korean adult webcomics, primarily long-form series published in episodes.",
-        "ja": "鳥鳥韓漫は韓国の成人向けウェブ漫画の中国語訳を収録するサイトで、各話に分けて刊行される長編連載を中心とする。",
-        "ko": "냐오냐오한만은 한국 성인 웹만화의 중국어 번역본을 수록하는 사이트로, 회차별로 발행되는 장편 연재물이 중심이다."
+        "zh-Hans": "校园与职场的情感故事，以成人向韩漫的中文译本按话刊载。有的连载已累积数季，常能从各话的标题回想起前情。仅限成年人。",
+        "zh-Hant": "校園與職場的情感故事，以成人向韓漫的中文譯本逐話刊載。有些連載已累積好幾季，各話的標題往往能讓人想起前情。僅供成年人閱讀。",
+        "en": "School and workplace relationship stories run chapter by chapter in Chinese translations of adult Korean webtoons. Some have several seasons to catch up on, and individual episodes often have their own titles. Adults only.",
+        "ja": "学校や職場の人間関係を描く成人向け韓国ウェブトゥーンの中国語訳。何シーズンも続く長編があり、各話に題名が付いた作品も多い。成人のみ閲覧可。",
+        "ko": "학교나 직장의 관계를 다룬 성인용 한국 웹툰이 중국어 번역본으로 회차별로 실린다. 여러 시즌이 쌓인 장편도 있고, 회차마다 제목이 붙어 앞 내용을 떠올리기 좋은 작품도 있다. 성인용."
       }
     }
   }

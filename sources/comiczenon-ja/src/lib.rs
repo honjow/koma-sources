@@ -62,7 +62,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     language: "ja",
     version: env!("CARGO_PKG_VERSION"),
     api_version: "0.2",
-    description: "ゼノンプラスはコアミックスの公式漫画サイトで、『月刊コミックゼノン』の作品、ウェブオリジナル連載、漫画賞の受賞読み切りを掲載する。",
+    description: "コアミックスが『月刊コミックゼノン』の連載作やウェブオリジナル、漫画賞受賞読切を配信し、一部公開話の試し読みができる。",
     author: "Koma source contributors",
     content_rating: "mixed",
 };

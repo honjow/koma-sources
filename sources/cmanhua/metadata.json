@@ -1,23 +1,23 @@
 {
-  "version": "0.1.14",
+  "version": "0.1.15",
   "supportsFilters": false,
   "localizedDescriptions": {
-    "zh-Hans": "CManhua是中文漫画网站，书目包括日本及欧美漫画，部分中文译本由读者翻译。",
-    "zh-Hant": "CManhua是中文漫畫網站，書目包括日本及歐美漫畫，部分中文譯本由讀者翻譯。",
-    "en": "CManhua is a Chinese-language comics site with translations of Japanese, European, and North American comics. Some translations are produced by readers.",
-    "ja": "CManhuaは日本や欧米の漫画の中国語訳を収録するサイト。一部の作品には読者による翻訳が掲載されている。",
-    "ko": "CManhua는 일본과 유럽, 북미 만화의 중국어 번역본을 수록하는 사이트로, 일부 번역은 독자가 제작했다."
+    "zh-Hans": "华语连载与日漫、欧美漫画的中文译本同在一份书库，部分译本出自读者。长篇的章节目录会按话数范围分段整理。",
+    "zh-Hant": "華語連載與日漫、歐美漫畫的中文譯本同在一份書庫，部分譯本出自讀者。長篇的章節目錄會依話數範圍分段整理。",
+    "en": "Chinese-language serials appear alongside Chinese translations of Japanese and Western comics, some translated by fans. For long-running series, the chapter list is grouped into ranges.",
+    "ja": "中国語の連載作品と、日本や欧米の漫画の中国語訳が並び、一部はファンによる翻訳。長期連載の目次は話数の範囲ごとに分かれている。",
+    "ko": "중국어 연재작과 일본·서구 만화의 중국어 번역본이 함께 실리며, 일부는 독자가 직접 번역했다. 장편 연재의 목차는 회차 구간별로 나뉜다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hant",
     "texts": {
       "description": {
-        "zh-Hans": "CManhua是中文漫画网站，书目包括日本及欧美漫画，部分中文译本由读者翻译。",
-        "zh-Hant": "CManhua是中文漫畫網站，書目包括日本及歐美漫畫，部分中文譯本由讀者翻譯。",
-        "en": "CManhua is a Chinese-language comics site with translations of Japanese, European, and North American comics. Some translations are produced by readers.",
-        "ja": "CManhuaは日本や欧米の漫画の中国語訳を収録するサイト。一部の作品には読者による翻訳が掲載されている。",
-        "ko": "CManhua는 일본과 유럽, 북미 만화의 중국어 번역본을 수록하는 사이트로, 일부 번역은 독자가 제작했다."
+        "zh-Hans": "华语连载与日漫、欧美漫画的中文译本同在一份书库，部分译本出自读者。长篇的章节目录会按话数范围分段整理。",
+        "zh-Hant": "華語連載與日漫、歐美漫畫的中文譯本同在一份書庫，部分譯本出自讀者。長篇的章節目錄會依話數範圍分段整理。",
+        "en": "Chinese-language serials appear alongside Chinese translations of Japanese and Western comics, some translated by fans. For long-running series, the chapter list is grouped into ranges.",
+        "ja": "中国語の連載作品と、日本や欧米の漫画の中国語訳が並び、一部はファンによる翻訳。長期連載の目次は話数の範囲ごとに分かれている。",
+        "ko": "중국어 연재작과 일본·서구 만화의 중국어 번역본이 함께 실리며, 일부는 독자가 직접 번역했다. 장편 연재의 목차는 회차 구간별로 나뉜다."
       }
     }
   },
@@ -33,17 +33,19 @@
     }
   },
   "homepage": "https://cmanhua.com",
-  "wasmBuild": {"stackBytes": 262144},
+  "wasmBuild": {
+    "stackBytes": 262144
+  },
   "localization": {
     "version": 1,
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "CManhua是中文漫画网站，书目包括日本及欧美漫画，部分中文译本由读者翻译。",
-        "zh-Hant": "CManhua是中文漫畫網站，書目包括日本及歐美漫畫，部分中文譯本由讀者翻譯。",
-        "en": "CManhua is a Chinese-language comics site with translations of Japanese, European, and North American comics. Some translations are produced by readers.",
-        "ja": "CManhuaは日本や欧米の漫画の中国語訳を収録するサイト。一部の作品には読者による翻訳が掲載されている。",
-        "ko": "CManhua는 일본과 유럽, 북미 만화의 중국어 번역본을 수록하는 사이트로, 일부 번역은 독자가 제작했다."
+        "zh-Hans": "华语连载与日漫、欧美漫画的中文译本同在一份书库，部分译本出自读者。长篇的章节目录会按话数范围分段整理。",
+        "zh-Hant": "華語連載與日漫、歐美漫畫的中文譯本同在一份書庫，部分譯本出自讀者。長篇的章節目錄會依話數範圍分段整理。",
+        "en": "Chinese-language serials appear alongside Chinese translations of Japanese and Western comics, some translated by fans. For long-running series, the chapter list is grouped into ranges.",
+        "ja": "中国語の連載作品と、日本や欧米の漫画の中国語訳が並び、一部はファンによる翻訳。長期連載の目次は話数の範囲ごとに分かれている。",
+        "ko": "중국어 연재작과 일본·서구 만화의 중국어 번역본이 함께 실리며, 일부는 독자가 직접 번역했다. 장편 연재의 목차는 회차 구간별로 나뉜다."
       }
     }
   }

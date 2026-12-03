@@ -76,7 +76,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "以韓國條漫中文譯本為主的漫蛙漫畫網站，收錄耽美、百合與女性向戀愛長篇，部分作品有多個譯本。",
+    description: "同一部韓國條漫有時找得到台版和其他中文譯本。書庫常見 BL、GL 與女性向戀愛長篇，也有成人向內容。",
     content_rating: "nsfw",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

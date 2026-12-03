@@ -339,11 +339,11 @@
         "ko": "현재 호스트에서 필요한 이미지 복원을 지원하지 않습니다."
       },
       "source.description": {
-        "zh-Hans": "Hive Toon 是英文网络漫画网站，主要收录韩国条漫译本，题材包括校园动作、武侠和奇幻。",
-        "zh-Hant": "Hive Toon 是英文網路漫畫網站，主要收錄韓國條漫譯本，題材包括校園動作、武俠和奇幻。",
-        "en": "Hive Toon is an English-language webcomics site focused on translations of Korean webtoons, including school action, martial arts and fantasy series.",
-        "ja": "Hive Toonは韓国ウェブトゥーンの英訳を中心に掲載するサイトで、学園アクション、武侠、ファンタジーなどを扱う。",
-        "ko": "Hive Toon은 한국 웹툰의 영어 번역판을 주로 수록하는 웹만화 사이트로, 학원 액션·무협·판타지 등을 다룬다."
+        "zh-Hans": "韩漫以英文译本按话更新，常见题材有校园冲突、帮派对抗和武侠奇幻。部分章节锁定，需在原站付费解锁。",
+        "zh-Hant": "韓漫以英文譯本逐話更新，常見題材有校園衝突、幫派對抗和武俠奇幻。部分章節鎖定，須在原站付費解鎖。",
+        "en": "Korean webtoons are released in English chapter by chapter, often focusing on school rivalries, gang conflicts, or martial arts fantasy. Some chapters are locked and require payment on Hive Toon.",
+        "ja": "韓国ウェブトゥーンの英訳を話ごとに更新。学園での対立、ギャング抗争、武侠ファンタジーなどが多い。一部の話は配信元での有料解放が必要。",
+        "ko": "한국 웹툰의 영어 번역본이 회차별로 올라온다. 학교 내 갈등, 조직 간 싸움, 무협 판타지 등을 자주 볼 수 있다. 일부 회차는 원 사이트에서 결제해야 열린다."
       },
       "filter.provider": {
         "zh-Hans": "原站顺序",
@@ -365,11 +365,11 @@
         "ko": "Hive Toon"
       },
       "description": {
-        "zh-Hans": "Hive Toon 是英文网络漫画网站，主要收录韩国条漫译本，题材包括校园动作、武侠和奇幻。",
-        "zh-Hant": "Hive Toon 是英文網路漫畫網站，主要收錄韓國條漫譯本，題材包括校園動作、武俠和奇幻。",
-        "en": "Hive Toon is an English-language webcomics site focused on translations of Korean webtoons, including school action, martial arts and fantasy series.",
-        "ja": "Hive Toonは韓国ウェブトゥーンの英訳を中心に掲載するサイトで、学園アクション、武侠、ファンタジーなどを扱う。",
-        "ko": "Hive Toon은 한국 웹툰의 영어 번역판을 주로 수록하는 웹만화 사이트로, 학원 액션·무협·판타지 등을 다룬다."
+        "zh-Hans": "韩漫以英文译本按话更新，常见题材有校园冲突、帮派对抗和武侠奇幻。部分章节锁定，需在原站付费解锁。",
+        "zh-Hant": "韓漫以英文譯本逐話更新，常見題材有校園衝突、幫派對抗和武俠奇幻。部分章節鎖定，須在原站付費解鎖。",
+        "en": "Korean webtoons are released in English chapter by chapter, often focusing on school rivalries, gang conflicts, or martial arts fantasy. Some chapters are locked and require payment on Hive Toon.",
+        "ja": "韓国ウェブトゥーンの英訳を話ごとに更新。学園での対立、ギャング抗争、武侠ファンタジーなどが多い。一部の話は配信元での有料解放が必要。",
+        "ko": "한국 웹툰의 영어 번역본이 회차별로 올라온다. 학교 내 갈등, 조직 간 싸움, 무협 판타지 등을 자주 볼 수 있다. 일부 회차는 원 사이트에서 결제해야 열린다."
       }
     }
   },
@@ -411,12 +411,12 @@
       "processing": "Use the official native 512x527 header mark, not the blurred 180px/PWA derivatives. Flood-fill only background connected to the outer image border, stopping at the complete original red ring; remove outside matte/shadow, retain inner black/red artwork. Crop transparent exterior and center at native resolution, no upscaling or redraw."
     }
   },
-  "version": "0.1.2",
+  "version": "0.1.3",
   "localizedDescriptions": {
-    "zh-Hans": "Hive Toon 是英文网络漫画网站，主要收录韩国条漫译本，题材包括校园动作、武侠和奇幻。",
-    "zh-Hant": "Hive Toon 是英文網路漫畫網站，主要收錄韓國條漫譯本，題材包括校園動作、武俠和奇幻。",
-    "en": "Hive Toon is an English-language webcomics site focused on translations of Korean webtoons, including school action, martial arts and fantasy series.",
-    "ja": "Hive Toonは韓国ウェブトゥーンの英訳を中心に掲載するサイトで、学園アクション、武侠、ファンタジーなどを扱う。",
-    "ko": "Hive Toon은 한국 웹툰의 영어 번역판을 주로 수록하는 웹만화 사이트로, 학원 액션·무협·판타지 등을 다룬다."
+    "zh-Hans": "韩漫以英文译本按话更新，常见题材有校园冲突、帮派对抗和武侠奇幻。部分章节锁定，需在原站付费解锁。",
+    "zh-Hant": "韓漫以英文譯本逐話更新，常見題材有校園衝突、幫派對抗和武俠奇幻。部分章節鎖定，須在原站付費解鎖。",
+    "en": "Korean webtoons are released in English chapter by chapter, often focusing on school rivalries, gang conflicts, or martial arts fantasy. Some chapters are locked and require payment on Hive Toon.",
+    "ja": "韓国ウェブトゥーンの英訳を話ごとに更新。学園での対立、ギャング抗争、武侠ファンタジーなどが多い。一部の話は配信元での有料解放が必要。",
+    "ko": "한국 웹툰의 영어 번역본이 회차별로 올라온다. 학교 내 갈등, 조직 간 싸움, 무협 판타지 등을 자주 볼 수 있다. 일부 회차는 원 사이트에서 결제해야 열린다."
   }
 }

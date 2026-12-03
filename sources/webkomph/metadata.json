@@ -1,12 +1,12 @@
 {
   "localizedDescriptions": {
-    "zh-Hans": "菲律宾独立网络漫画社区，刊载本地作者创作的英语和他加禄语漫画，涵盖原创连载与短篇。",
-    "zh-Hant": "菲律賓獨立網路漫畫社群，刊載本地作者創作的英語和他加祿語漫畫，涵蓋原創連載與短篇。",
-    "en": "WebKom PH is an independent Philippine webcomics community for original serials and short comics in English and Tagalog.",
-    "ja": "WebKom PHはフィリピンの独立系ウェブ漫画コミュニティ。現地作家による英語やタガログ語の連載と短編を掲載する。",
-    "ko": "WebKom PH는 필리핀의 독립 웹코믹 커뮤니티로, 현지 작가가 영어와 타갈로그어로 그린 창작 연재작과 단편을 싣는다."
+    "zh-Hans": "菲律宾独立作者用英语和他加禄语画街坊趣事、校园生活，也把民间传说编进奇幻连载。不少作品逐话更新，也有人几页就讲完一个故事。可读作者公开的章节。",
+    "zh-Hant": "菲律賓獨立作者用英語和他加祿語畫街坊趣事、校園生活，也把民間傳說編進奇幻連載。有人逐話更新，有人幾頁就把故事說完。可讀作者公開的章節。",
+    "en": "Independent Filipino creators tell neighborhood stories and school comedies in English and Tagalog, and weave local folklore into fantasy serials. There are short comics you can finish in a sitting and longer stories told chapter by chapter. Reading covers episodes made public by their creators.",
+    "ja": "フィリピンの独立系作家が英語やタガログ語で、近所の出来事や学校生活を描いたり、土地の伝承をファンタジーに織り込んだりする。数ページの短編から一話ずつ更新される連載まで、作家が公開した話を読める。",
+    "ko": "필리핀 독립 작가들이 영어와 타갈로그어로 동네의 소소한 일과 학교생활을 그리고 민간 설화를 판타지에 엮는다. 몇 쪽짜리 단편부터 한 회씩 이어지는 장편까지, 작가가 공개한 회차를 읽을 수 있다."
   },
-  "version": "0.1.3",
+  "version": "0.1.4",
   "icon": "icon.png",
   "nsfw": false,
   "contentRating": "mixed",
@@ -326,11 +326,11 @@
         "ko": "표기 없음"
       },
       "source.description": {
-        "zh-Hans": "菲律宾独立网络漫画社区，刊载本地作者创作的英语和他加禄语漫画，涵盖原创连载与短篇。",
-        "zh-Hant": "菲律賓獨立網路漫畫社群，刊載本地作者創作的英語和他加祿語漫畫，涵蓋原創連載與短篇。",
-        "en": "WebKom PH is an independent Philippine webcomics community for original serials and short comics in English and Tagalog.",
-        "ja": "WebKom PHはフィリピンの独立系ウェブ漫画コミュニティ。現地作家による英語やタガログ語の連載と短編を掲載する。",
-        "ko": "WebKom PH는 필리핀의 독립 웹코믹 커뮤니티로, 현지 작가가 영어와 타갈로그어로 그린 창작 연재작과 단편을 싣는다."
+        "zh-Hans": "菲律宾独立作者用英语和他加禄语画街坊趣事、校园生活，也把民间传说编进奇幻连载。不少作品逐话更新，也有人几页就讲完一个故事。可读作者公开的章节。",
+        "zh-Hant": "菲律賓獨立作者用英語和他加祿語畫街坊趣事、校園生活，也把民間傳說編進奇幻連載。有人逐話更新，有人幾頁就把故事說完。可讀作者公開的章節。",
+        "en": "Independent Filipino creators tell neighborhood stories and school comedies in English and Tagalog, and weave local folklore into fantasy serials. There are short comics you can finish in a sitting and longer stories told chapter by chapter. Reading covers episodes made public by their creators.",
+        "ja": "フィリピンの独立系作家が英語やタガログ語で、近所の出来事や学校生活を描いたり、土地の伝承をファンタジーに織り込んだりする。数ページの短編から一話ずつ更新される連載まで、作家が公開した話を読める。",
+        "ko": "필리핀 독립 작가들이 영어와 타갈로그어로 동네의 소소한 일과 학교생활을 그리고 민간 설화를 판타지에 엮는다. 몇 쪽짜리 단편부터 한 회씩 이어지는 장편까지, 작가가 공개한 회차를 읽을 수 있다."
       },
       "genre.youth": {
         "zh-Hans": "青春友情",
@@ -415,11 +415,11 @@
         "ko": "WebKom (필리핀 만화)"
       },
       "description": {
-        "zh-Hans": "菲律宾独立网络漫画社区，刊载本地作者创作的英语和他加禄语漫画，涵盖原创连载与短篇。",
-        "zh-Hant": "菲律賓獨立網路漫畫社群，刊載本地作者創作的英語和他加祿語漫畫，涵蓋原創連載與短篇。",
-        "en": "WebKom PH is an independent Philippine webcomics community for original serials and short comics in English and Tagalog.",
-        "ja": "WebKom PHはフィリピンの独立系ウェブ漫画コミュニティ。現地作家による英語やタガログ語の連載と短編を掲載する。",
-        "ko": "WebKom PH는 필리핀의 독립 웹코믹 커뮤니티로, 현지 작가가 영어와 타갈로그어로 그린 창작 연재작과 단편을 싣는다."
+        "zh-Hans": "菲律宾独立作者用英语和他加禄语画街坊趣事、校园生活，也把民间传说编进奇幻连载。不少作品逐话更新，也有人几页就讲完一个故事。可读作者公开的章节。",
+        "zh-Hant": "菲律賓獨立作者用英語和他加祿語畫街坊趣事、校園生活，也把民間傳說編進奇幻連載。有人逐話更新，有人幾頁就把故事說完。可讀作者公開的章節。",
+        "en": "Independent Filipino creators tell neighborhood stories and school comedies in English and Tagalog, and weave local folklore into fantasy serials. There are short comics you can finish in a sitting and longer stories told chapter by chapter. Reading covers episodes made public by their creators.",
+        "ja": "フィリピンの独立系作家が英語やタガログ語で、近所の出来事や学校生活を描いたり、土地の伝承をファンタジーに織り込んだりする。数ページの短編から一話ずつ更新される連載まで、作家が公開した話を読める。",
+        "ko": "필리핀 독립 작가들이 영어와 타갈로그어로 동네의 소소한 일과 학교생활을 그리고 민간 설화를 판타지에 엮는다. 몇 쪽짜리 단편부터 한 회씩 이어지는 장편까지, 작가가 공개한 회차를 읽을 수 있다."
       }
     }
   },

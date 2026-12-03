@@ -8,7 +8,7 @@ const CLIENT: &str = "Koma-Source-loadingartist-en/0.1.0";
 const HAS_SETTINGS: bool = false;
 const HAS_FILTERS: bool = true;
 const ORDER_KEY: &str = "chapterOrder_la";
-const DESCRIPTION: &str = "Loading Artist is an English-language webcomic by Gregor Czaykowski consisting of self-contained color strips about creative work, office life and pets.";
+const DESCRIPTION: &str = "Procrastination, awkward moments at work, and cats getting in the way are setups for Gregor Czaykowski’s colorful gag strips. The last panel often takes the joke somewhere unexpected, and each strip stands on its own.";
 const METADATA: &[u8] = include_bytes!("../metadata.json");
 const SOURCE_INFO: SourceInfo = SourceInfo {
     id: ID,

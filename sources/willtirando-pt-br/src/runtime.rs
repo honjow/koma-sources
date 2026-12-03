@@ -8,7 +8,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     version: env!("CARGO_PKG_VERSION"),
     api_version: "0.2",
     author: "Koma source contributors",
-    description: "WillTirando is a website where Brazilian cartoonist Willian Leite publishes Portuguese-language comic strips. Its series include Dona Anésia, Viva Intensamente!, and Astolfo: Um gato num mundo cão, which follows a cat named Astolfo.",
+    description: "Dona Anésia brings the sharp remarks, Astolfo the cat has his own troubles, and Viva Intensamente! finds jokes in everyday life. These three series by Brazilian cartoonist Willian Leite are told in short strips in Brazilian Portuguese.",
     content_rating: "suggestive",
 };
 const METADATA: &[u8] = include_bytes!("../metadata.json");

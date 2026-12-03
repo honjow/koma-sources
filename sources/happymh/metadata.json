@@ -14,32 +14,32 @@
     "defaultLocale": "zh-Hans",
     "messages": {
       "source.description": {
-        "zh-Hans": "嗨皮漫画是中文漫画网站，收录中国大陆早期杂志漫画与网络小说改编连载，以及日本漫画和韩国条漫译本。",
-        "zh-Hant": "嗨皮漫畫是中文漫畫網站，收錄中國大陸早期雜誌漫畫與網路小說改編連載，以及日本漫畫和韓國條漫譯本。",
-        "en": "HappyMH is a Chinese-language comics site featuring older mainland Chinese magazine comics, web novel adaptations, and translations of Japanese manga and Korean webtoons.",
-        "ja": "嗨皮漫画は中国語の漫画サイトで、中国大陸の旧作雑誌漫画やウェブ小説の漫画化作品、日本漫画と韓国ウェブトゥーンの翻訳版を掲載する。",
-        "ko": "하이피만화는 중국어 만화 사이트로, 중국 본토의 옛 잡지 만화와 웹소설 원작 연재작, 일본 만화와 한국 웹툰의 번역판을 수록한다."
+        "zh-Hans": "从早期国产杂志漫画到网文改编连载，也有日漫和韩国条漫的中文译本。",
+        "zh-Hant": "從早期刊於中國漫畫雜誌的作品到網路小說改編連載，也有日漫和韓國條漫的中文譯本。",
+        "en": "Chinese comics from older print magazines and web novel adaptations sit alongside Chinese translations of Japanese manga and Korean webtoons.",
+        "ja": "中国の漫画雑誌に載った昔の作品やウェブ小説のコミカライズに加え、日本漫画や韓国ウェブトゥーンの中国語訳も収録。",
+        "ko": "예전 중국 만화 잡지에 실렸던 작품부터 웹소설을 바탕으로 한 연재작까지 모았다. 일본 만화와 한국 웹툰의 중국어 번역본도 있다."
       }
     }
   },
-  "version": "0.1.11",
+  "version": "0.1.12",
   "localizedDescriptions": {
-    "zh-Hans": "嗨皮漫画是中文漫画网站，收录中国大陆早期杂志漫画与网络小说改编连载，以及日本漫画和韩国条漫译本。",
-    "zh-Hant": "嗨皮漫畫是中文漫畫網站，收錄中國大陸早期雜誌漫畫與網路小說改編連載，以及日本漫畫和韓國條漫譯本。",
-    "en": "HappyMH is a Chinese-language comics site featuring older mainland Chinese magazine comics, web novel adaptations, and translations of Japanese manga and Korean webtoons.",
-    "ja": "嗨皮漫画は中国語の漫画サイトで、中国大陸の旧作雑誌漫画やウェブ小説の漫画化作品、日本漫画と韓国ウェブトゥーンの翻訳版を掲載する。",
-    "ko": "하이피만화는 중국어 만화 사이트로, 중국 본토의 옛 잡지 만화와 웹소설 원작 연재작, 일본 만화와 한국 웹툰의 번역판을 수록한다."
+    "zh-Hans": "从早期国产杂志漫画到网文改编连载，也有日漫和韩国条漫的中文译本。",
+    "zh-Hant": "從早期刊於中國漫畫雜誌的作品到網路小說改編連載，也有日漫和韓國條漫的中文譯本。",
+    "en": "Chinese comics from older print magazines and web novel adaptations sit alongside Chinese translations of Japanese manga and Korean webtoons.",
+    "ja": "中国の漫画雑誌に載った昔の作品やウェブ小説のコミカライズに加え、日本漫画や韓国ウェブトゥーンの中国語訳も収録。",
+    "ko": "예전 중국 만화 잡지에 실렸던 작품부터 웹소설을 바탕으로 한 연재작까지 모았다. 일본 만화와 한국 웹툰의 중국어 번역본도 있다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hans",
     "texts": {
       "description": {
-        "zh-Hans": "嗨皮漫画是中文漫画网站，收录中国大陆早期杂志漫画与网络小说改编连载，以及日本漫画和韩国条漫译本。",
-        "zh-Hant": "嗨皮漫畫是中文漫畫網站，收錄中國大陸早期雜誌漫畫與網路小說改編連載，以及日本漫畫和韓國條漫譯本。",
-        "en": "HappyMH is a Chinese-language comics site featuring older mainland Chinese magazine comics, web novel adaptations, and translations of Japanese manga and Korean webtoons.",
-        "ja": "嗨皮漫画は中国語の漫画サイトで、中国大陸の旧作雑誌漫画やウェブ小説の漫画化作品、日本漫画と韓国ウェブトゥーンの翻訳版を掲載する。",
-        "ko": "하이피만화는 중국어 만화 사이트로, 중국 본토의 옛 잡지 만화와 웹소설 원작 연재작, 일본 만화와 한국 웹툰의 번역판을 수록한다."
+        "zh-Hans": "从早期国产杂志漫画到网文改编连载，也有日漫和韩国条漫的中文译本。",
+        "zh-Hant": "從早期刊於中國漫畫雜誌的作品到網路小說改編連載，也有日漫和韓國條漫的中文譯本。",
+        "en": "Chinese comics from older print magazines and web novel adaptations sit alongside Chinese translations of Japanese manga and Korean webtoons.",
+        "ja": "中国の漫画雑誌に載った昔の作品やウェブ小説のコミカライズに加え、日本漫画や韓国ウェブトゥーンの中国語訳も収録。",
+        "ko": "예전 중국 만화 잡지에 실렸던 작품부터 웹소설을 바탕으로 한 연재작까지 모았다. 일본 만화와 한국 웹툰의 중국어 번역본도 있다."
       }
     }
   }

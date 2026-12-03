@@ -35,7 +35,7 @@ const CHAPTER_BYTES: usize = 440 * 1024;
 const CHAPTER_COUNT: usize = 1000;
 const ARCHIVE_BATCH: usize = 1500;
 const LIST_SIZE: usize = 10;
-const DESCRIPTION: &str = "Saturday Morning Breakfast Cereal is an English-language webcomic by Zach Weinersmith. Its standalone strips often deal with physics, philosophy and social ideas.";
+const DESCRIPTION: &str = "Zach Weinersmith takes physics, philosophy, or a small everyday frustration and follows its logic somewhere ridiculous. The English-language strips stand on their own, and some have a bonus gag tucked behind a red button.";
 const SOURCE_INFO: SourceInfo = SourceInfo {
     id: "com.smbc.en.koma",
     name: TITLE,

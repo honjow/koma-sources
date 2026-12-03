@@ -29,7 +29,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh-Hant",
     author: "Koma",
-    description: "韓國網路漫畫品牌頂通的官方繁體中文版，刊載韓國彩色條漫譯作，書目涵蓋一般向與成人向連載。",
+    description: "韓國彩色條漫以繁體中文連載，都市情感和職場故事中有全年齡作品，也有成人版。可讀原站開放的試閱與章節，點券、贈券和等候解鎖依頂通的閱讀條件。",
     content_rating: "unknown",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

@@ -8,11 +8,11 @@ const BASE: &[u8] = b"https://www.liumanhua.com";
 const SOURCE_INFO: SourceInfo = SourceInfo {
     id: "com.sixmh.koma",
     name: "六漫画",
-    version: "0.1.14",
+    version: "0.1.15",
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "六漫画是中文漫画网站，收录国产都市异能与玄幻网络连载，也收录日本异世界漫画的中文译本。",
+    description: "都市异能和玄幻长篇占了不少篇幅，日式异世界冒险也有中文译本。连载逐话更新，已下架的作品可能还看得到书名，正文已经撤下。书目整体标为成人向。",
     content_rating: "nsfw",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

@@ -1,22 +1,22 @@
 {
-  "version": "0.1.8",
+  "version": "0.1.9",
   "localizedDescriptions": {
-    "zh-Hans": "菇菇方吉官方繁体中文漫画栏目收录以《菇菇栽培研究室》游戏角色为主角的四格漫画。",
-    "zh-Hant": "菇菇方吉官方繁體中文漫畫專欄收錄以《菇菇栽培研究室》遊戲角色為主角的四格漫畫。",
-    "en": "The official Traditional Chinese Namepara comics section collects four-panel strips starring characters from the Mushroom Garden games.",
-    "ja": "なめこぱらだいすの繁体字中国語版漫画コーナーで、『なめこ栽培キット』のキャラクターを描いた公式4コマ漫画を掲載する。",
-    "ko": "나메코 공식 사이트의 번체 중국어 만화 코너로, 《나메코 재배 키트》 게임의 캐릭터가 등장하는 네 컷 만화를 수록한다."
+    "zh-Hans": "从侦探搭档变成栽培游戏里的熟面孔，方吉和伙伴们在四格里也有自己的日常。这里收录 Beeworks《菇菇栽培研究室》的官方繁中短漫。",
+    "zh-Hant": "從偵探搭檔到栽培遊戲裡的熟面孔，菇菇方吉和夥伴們在四格裡也有自己的日常。這裡收錄 Beeworks《菇菇栽培研究室》的官方繁中短漫。",
+    "en": "Funghi went from detective sidekick to a familiar face in the Mushroom Garden games. These official four-panel strips from Beeworks follow the mushrooms’ everyday antics in Traditional Chinese.",
+    "ja": "探偵助手から栽培ゲームの人気者になったなめこ。仲間たちと過ごす日々を、ビーワークスの『おさわり探偵 なめこ栽培キット』公式四コマで。本文は繁体字中国語。",
+    "ko": "탐정 조수에서 재배 게임의 친숙한 얼굴이 된 나메코. 나메코와 친구들의 일상을 비웍스 《버섯 재배 키트》 공식 네 컷 만화로 만난다. 본문은 번체 중국어다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hant",
     "texts": {
       "description": {
-        "zh-Hans": "菇菇方吉官方繁体中文漫画栏目收录以《菇菇栽培研究室》游戏角色为主角的四格漫画。",
-        "zh-Hant": "菇菇方吉官方繁體中文漫畫專欄收錄以《菇菇栽培研究室》遊戲角色為主角的四格漫畫。",
-        "en": "The official Traditional Chinese Namepara comics section collects four-panel strips starring characters from the Mushroom Garden games.",
-        "ja": "なめこぱらだいすの繁体字中国語版漫画コーナーで、『なめこ栽培キット』のキャラクターを描いた公式4コマ漫画を掲載する。",
-        "ko": "나메코 공식 사이트의 번체 중국어 만화 코너로, 《나메코 재배 키트》 게임의 캐릭터가 등장하는 네 컷 만화를 수록한다."
+        "zh-Hans": "从侦探搭档变成栽培游戏里的熟面孔，方吉和伙伴们在四格里也有自己的日常。这里收录 Beeworks《菇菇栽培研究室》的官方繁中短漫。",
+        "zh-Hant": "從偵探搭檔到栽培遊戲裡的熟面孔，菇菇方吉和夥伴們在四格裡也有自己的日常。這裡收錄 Beeworks《菇菇栽培研究室》的官方繁中短漫。",
+        "en": "Funghi went from detective sidekick to a familiar face in the Mushroom Garden games. These official four-panel strips from Beeworks follow the mushrooms’ everyday antics in Traditional Chinese.",
+        "ja": "探偵助手から栽培ゲームの人気者になったなめこ。仲間たちと過ごす日々を、ビーワークスの『おさわり探偵 なめこ栽培キット』公式四コマで。本文は繁体字中国語。",
+        "ko": "탐정 조수에서 재배 게임의 친숙한 얼굴이 된 나메코. 나메코와 친구들의 일상을 비웍스 《버섯 재배 키트》 공식 네 컷 만화로 만난다. 본문은 번체 중국어다."
       }
     }
   },
@@ -26,11 +26,11 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "菇菇方吉官方繁体中文漫画栏目收录以《菇菇栽培研究室》游戏角色为主角的四格漫画。",
-        "zh-Hant": "菇菇方吉官方繁體中文漫畫專欄收錄以《菇菇栽培研究室》遊戲角色為主角的四格漫畫。",
-        "en": "The official Traditional Chinese Namepara comics section collects four-panel strips starring characters from the Mushroom Garden games.",
-        "ja": "なめこぱらだいすの繁体字中国語版漫画コーナーで、『なめこ栽培キット』のキャラクターを描いた公式4コマ漫画を掲載する。",
-        "ko": "나메코 공식 사이트의 번체 중국어 만화 코너로, 《나메코 재배 키트》 게임의 캐릭터가 등장하는 네 컷 만화를 수록한다."
+        "zh-Hans": "从侦探搭档变成栽培游戏里的熟面孔，方吉和伙伴们在四格里也有自己的日常。这里收录 Beeworks《菇菇栽培研究室》的官方繁中短漫。",
+        "zh-Hant": "從偵探搭檔到栽培遊戲裡的熟面孔，菇菇方吉和夥伴們在四格裡也有自己的日常。這裡收錄 Beeworks《菇菇栽培研究室》的官方繁中短漫。",
+        "en": "Funghi went from detective sidekick to a familiar face in the Mushroom Garden games. These official four-panel strips from Beeworks follow the mushrooms’ everyday antics in Traditional Chinese.",
+        "ja": "探偵助手から栽培ゲームの人気者になったなめこ。仲間たちと過ごす日々を、ビーワークスの『おさわり探偵 なめこ栽培キット』公式四コマで。本文は繁体字中国語。",
+        "ko": "탐정 조수에서 재배 게임의 친숙한 얼굴이 된 나메코. 나메코와 친구들의 일상을 비웍스 《버섯 재배 키트》 공식 네 컷 만화로 만난다. 본문은 번체 중국어다."
       }
     }
   }

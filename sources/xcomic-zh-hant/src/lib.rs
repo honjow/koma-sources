@@ -31,7 +31,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     language: "zh-Hant",
     author: "Koma",
     description:
-        "XCOMIC 的繁體中文漫畫目錄，收錄日本漫畫及韓國條漫譯作，涵蓋分頁漫畫與全彩直式連載。",
+        "日漫的分頁畫格、韓漫的全彩長條，在這裡都能找到繁體中文譯本。遇到同一部作品有幾個版本，可以沿原版本讀下去。可讀公開的繁中章節，書目含成人向作品。",
     content_rating: "nsfw",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

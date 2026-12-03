@@ -1,15 +1,15 @@
 {
   "localizedDescriptions": {
-    "zh-Hans": "克里斯蒂自2011年创作的英语奇幻网络漫画，按卷分章，叙述女巫特里斯坦与受诅咒的骨偶追寻往事的故事。",
-    "zh-Hant": "克莉絲蒂自2011年創作的英語奇幻網路漫畫，按卷分章，敘述女巫特里斯坦與受詛咒的骨偶追尋往事的故事。",
-    "en": "The Forgotten Order is an English-language fantasy webcomic begun by Christy in 2011. Told in books and chapters, it follows the witch Trystan and a cursed bone doll as they investigate their past.",
-    "ja": "クリスティが2011年に始めた英語のファンタジー漫画。魔女トリスタンと呪われた骨人形が過去を探る物語を、巻と章に分けて連載している。",
-    "ko": "크리스티가 2011년에 연재를 시작한 영어 판타지 웹코믹이다. 마녀 트리스탄과 저주받은 뼈 인형이 과거를 추적하는 이야기를 권과 장으로 나누어 그린다."
+    "zh-Hans": "年轻女巫特里斯坦的咒语总是不听使唤。救下一个身受诅咒的骨偶后，她和这位意外结识的伙伴开始追寻往事。克里斯蒂从 2011 年开始创作这部奇幻长篇。",
+    "zh-Hant": "年輕女巫特里斯坦的咒語總是不聽使喚。救下一個身受詛咒的骨偶後，她和這位意外結識的夥伴開始追尋往事。克里斯蒂從 2011 年開始創作這部奇幻長篇。",
+    "en": "Trystan is a young witch whose spells rarely go to plan. When she rescues a cursed bonedoll, the two unlikely companions begin to unravel the past. Christie started work on this fantasy serial in 2011.",
+    "ja": "若い魔女トリスタンは、呪文を唱えてもうまくいかない。呪われた骨人形を救い、思いがけない仲間とともに過去の謎をたどる。クリスティが2011年に描き始めた長編ファンタジー。",
+    "ko": "젊은 마녀 트리스탄은 주문이 뜻대로 풀리는 법이 없다. 저주받은 뼈 인형을 구한 뒤 뜻밖의 동료와 함께 과거의 비밀을 파헤친다. 크리스티가 2011년에 작업을 시작한 장편 판타지다."
   },
   "id": "com.forgottenorder.en.koma",
   "sourceId": "com.forgottenorder.en.koma",
   "name": "The Forgotten Order",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "language": "en",
   "homepage": "https://www.forgottenordercomic.com/comic/archive",
   "author": "Koma source contributors",
@@ -46,11 +46,11 @@
         "ko": "The Forgotten Order"
       },
       "description": {
-        "zh-Hans": "克里斯蒂自2011年创作的英语奇幻网络漫画，按卷分章，叙述女巫特里斯坦与受诅咒的骨偶追寻往事的故事。",
-        "zh-Hant": "克莉絲蒂自2011年創作的英語奇幻網路漫畫，按卷分章，敘述女巫特里斯坦與受詛咒的骨偶追尋往事的故事。",
-        "en": "The Forgotten Order is an English-language fantasy webcomic begun by Christy in 2011. Told in books and chapters, it follows the witch Trystan and a cursed bone doll as they investigate their past.",
-        "ja": "クリスティが2011年に始めた英語のファンタジー漫画。魔女トリスタンと呪われた骨人形が過去を探る物語を、巻と章に分けて連載している。",
-        "ko": "크리스티가 2011년에 연재를 시작한 영어 판타지 웹코믹이다. 마녀 트리스탄과 저주받은 뼈 인형이 과거를 추적하는 이야기를 권과 장으로 나누어 그린다."
+        "zh-Hans": "年轻女巫特里斯坦的咒语总是不听使唤。救下一个身受诅咒的骨偶后，她和这位意外结识的伙伴开始追寻往事。克里斯蒂从 2011 年开始创作这部奇幻长篇。",
+        "zh-Hant": "年輕女巫特里斯坦的咒語總是不聽使喚。救下一個身受詛咒的骨偶後，她和這位意外結識的夥伴開始追尋往事。克里斯蒂從 2011 年開始創作這部奇幻長篇。",
+        "en": "Trystan is a young witch whose spells rarely go to plan. When she rescues a cursed bonedoll, the two unlikely companions begin to unravel the past. Christie started work on this fantasy serial in 2011.",
+        "ja": "若い魔女トリスタンは、呪文を唱えてもうまくいかない。呪われた骨人形を救い、思いがけない仲間とともに過去の謎をたどる。クリスティが2011年に描き始めた長編ファンタジー。",
+        "ko": "젊은 마녀 트리스탄은 주문이 뜻대로 풀리는 법이 없다. 저주받은 뼈 인형을 구한 뒤 뜻밖의 동료와 함께 과거의 비밀을 파헤친다. 크리스티가 2011년에 작업을 시작한 장편 판타지다."
       }
     }
   },
@@ -199,11 +199,11 @@
         "ko": "공개 접근이 허용되지 않은 콘텐츠입니다."
       },
       "source.description": {
-        "zh-Hans": "克里斯蒂自2011年创作的英语奇幻网络漫画，按卷分章，叙述女巫特里斯坦与受诅咒的骨偶追寻往事的故事。",
-        "zh-Hant": "克莉絲蒂自2011年創作的英語奇幻網路漫畫，按卷分章，敘述女巫特里斯坦與受詛咒的骨偶追尋往事的故事。",
-        "en": "The Forgotten Order is an English-language fantasy webcomic begun by Christy in 2011. Told in books and chapters, it follows the witch Trystan and a cursed bone doll as they investigate their past.",
-        "ja": "クリスティが2011年に始めた英語のファンタジー漫画。魔女トリスタンと呪われた骨人形が過去を探る物語を、巻と章に分けて連載している。",
-        "ko": "크리스티가 2011년에 연재를 시작한 영어 판타지 웹코믹이다. 마녀 트리스탄과 저주받은 뼈 인형이 과거를 추적하는 이야기를 권과 장으로 나누어 그린다."
+        "zh-Hans": "年轻女巫特里斯坦的咒语总是不听使唤。救下一个身受诅咒的骨偶后，她和这位意外结识的伙伴开始追寻往事。克里斯蒂从 2011 年开始创作这部奇幻长篇。",
+        "zh-Hant": "年輕女巫特里斯坦的咒語總是不聽使喚。救下一個身受詛咒的骨偶後，她和這位意外結識的夥伴開始追尋往事。克里斯蒂從 2011 年開始創作這部奇幻長篇。",
+        "en": "Trystan is a young witch whose spells rarely go to plan. When she rescues a cursed bonedoll, the two unlikely companions begin to unravel the past. Christie started work on this fantasy serial in 2011.",
+        "ja": "若い魔女トリスタンは、呪文を唱えてもうまくいかない。呪われた骨人形を救い、思いがけない仲間とともに過去の謎をたどる。クリスティが2011年に描き始めた長編ファンタジー。",
+        "ko": "젊은 마녀 트리스탄은 주문이 뜻대로 풀리는 법이 없다. 저주받은 뼈 인형을 구한 뒤 뜻밖의 동료와 함께 과거의 비밀을 파헤친다. 크리스티가 2011년에 작업을 시작한 장편 판타지다."
       }
     }
   },

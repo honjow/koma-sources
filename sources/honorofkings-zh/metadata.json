@@ -4,11 +4,11 @@
     "defaultLocale": "zh-Hans",
     "texts": {
       "description": {
-        "zh-Hans": "《王者荣耀》世界观体验站是腾讯的官方中文设定网站，刊载以游戏角色及其背景为主题的漫画短篇与连载。",
-        "zh-Hant": "《王者榮耀》世界觀體驗站是騰訊的官方中文設定網站，刊載以遊戲角色及其背景為主題的漫畫短篇與連載。",
-        "en": "Tencent’s official Chinese-language Honor of Kings lore site publishes comic shorts and serials about the game’s characters and their backstories.",
-        "ja": "テンセントの『Honor of Kings』公式世界観サイトは、中国語でゲームの登場人物とその背景を描く漫画の短編や連載を掲載する。",
-        "ko": "텐센트의 《왕자영요》 공식 중국어 세계관 사이트는 게임 캐릭터와 그 배경을 다룬 단편 만화와 연재작을 게재한다."
+        "zh-Hans": "李信和镜等英雄离开对战场，在漫画里有了自己的往事与冒险。短篇和连载均出自腾讯《王者荣耀》官方世界观企划。",
+        "zh-Hant": "李信和鏡等英雄走出對戰場，在漫畫裡有了自己的往事與冒險。短篇和連載均出自騰訊《王者榮耀》官方世界觀企劃。",
+        "en": "Heroes such as Li Xin and Jing step away from the arena into comics about their pasts and adventures. The short stories and serials come from Tencent’s official Honor of Kings worldbuilding project.",
+        "ja": "李信や鏡といった英雄たちが対戦の舞台を離れ、漫画でそれぞれの過去や冒険を見せる。テンセントの『王者栄耀』公式の世界観企画から、短編と連載を収録。",
+        "ko": "이신과 경 같은 영웅들이 대전장을 벗어나 만화에서 저마다의 과거와 모험을 보여 준다. 텐센트 《왕자영요》 공식 세계관 기획의 단편과 연재작이다."
       }
     }
   },
@@ -17,21 +17,21 @@
     "defaultLocale": "zh-Hans",
     "messages": {
       "source.description": {
-        "zh-Hans": "《王者荣耀》世界观体验站是腾讯的官方中文设定网站，刊载以游戏角色及其背景为主题的漫画短篇与连载。",
-        "zh-Hant": "《王者榮耀》世界觀體驗站是騰訊的官方中文設定網站，刊載以遊戲角色及其背景為主題的漫畫短篇與連載。",
-        "en": "Tencent’s official Chinese-language Honor of Kings lore site publishes comic shorts and serials about the game’s characters and their backstories.",
-        "ja": "テンセントの『Honor of Kings』公式世界観サイトは、中国語でゲームの登場人物とその背景を描く漫画の短編や連載を掲載する。",
-        "ko": "텐센트의 《왕자영요》 공식 중국어 세계관 사이트는 게임 캐릭터와 그 배경을 다룬 단편 만화와 연재작을 게재한다."
+        "zh-Hans": "李信和镜等英雄离开对战场，在漫画里有了自己的往事与冒险。短篇和连载均出自腾讯《王者荣耀》官方世界观企划。",
+        "zh-Hant": "李信和鏡等英雄走出對戰場，在漫畫裡有了自己的往事與冒險。短篇和連載均出自騰訊《王者榮耀》官方世界觀企劃。",
+        "en": "Heroes such as Li Xin and Jing step away from the arena into comics about their pasts and adventures. The short stories and serials come from Tencent’s official Honor of Kings worldbuilding project.",
+        "ja": "李信や鏡といった英雄たちが対戦の舞台を離れ、漫画でそれぞれの過去や冒険を見せる。テンセントの『王者栄耀』公式の世界観企画から、短編と連載を収録。",
+        "ko": "이신과 경 같은 영웅들이 대전장을 벗어나 만화에서 저마다의 과거와 모험을 보여 준다. 텐센트 《왕자영요》 공식 세계관 기획의 단편과 연재작이다."
       }
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "《王者荣耀》世界观体验站是腾讯的官方中文设定网站，刊载以游戏角色及其背景为主题的漫画短篇与连载。",
-    "zh-Hant": "《王者榮耀》世界觀體驗站是騰訊的官方中文設定網站，刊載以遊戲角色及其背景為主題的漫畫短篇與連載。",
-    "en": "Tencent’s official Chinese-language Honor of Kings lore site publishes comic shorts and serials about the game’s characters and their backstories.",
-    "ja": "テンセントの『Honor of Kings』公式世界観サイトは、中国語でゲームの登場人物とその背景を描く漫画の短編や連載を掲載する。",
-    "ko": "텐센트의 《왕자영요》 공식 중국어 세계관 사이트는 게임 캐릭터와 그 배경을 다룬 단편 만화와 연재작을 게재한다."
+    "zh-Hans": "李信和镜等英雄离开对战场，在漫画里有了自己的往事与冒险。短篇和连载均出自腾讯《王者荣耀》官方世界观企划。",
+    "zh-Hant": "李信和鏡等英雄走出對戰場，在漫畫裡有了自己的往事與冒險。短篇和連載均出自騰訊《王者榮耀》官方世界觀企劃。",
+    "en": "Heroes such as Li Xin and Jing step away from the arena into comics about their pasts and adventures. The short stories and serials come from Tencent’s official Honor of Kings worldbuilding project.",
+    "ja": "李信や鏡といった英雄たちが対戦の舞台を離れ、漫画でそれぞれの過去や冒険を見せる。テンセントの『王者栄耀』公式の世界観企画から、短編と連載を収録。",
+    "ko": "이신과 경 같은 영웅들이 대전장을 벗어나 만화에서 저마다의 과거와 모험을 보여 준다. 텐센트 《왕자영요》 공식 세계관 기획의 단편과 연재작이다."
   },
-  "version": "0.1.4",
+  "version": "0.1.5",
   "homepage": "https://pvp.qq.com/ip/"
 }

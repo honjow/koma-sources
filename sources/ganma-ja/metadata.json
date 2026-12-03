@@ -339,11 +339,11 @@
         "ko": "일요일"
       },
       "source.description": {
-        "zh-Hans": "日本 COMISMA 运营的数字漫画平台，以日语原创连载为主，刊载分页漫画及纵向条漫。",
-        "zh-Hant": "日本 COMISMA 營運的數位漫畫平台，以日語原創連載為主，刊載分頁漫畫及直式條漫。",
-        "en": "GANMA! is a Japanese digital manga platform operated by COMISMA. Its catalogue focuses on original Japanese serials in paginated and vertical-scroll formats.",
-        "ja": "GANMA! はコミスマが運営するデジタル漫画サービスで、日本語のオリジナル連載を中心に、ページ形式の漫画と縦読み漫画を掲載する。",
-        "ko": "간마는 일본 코미스마가 운영하는 디지털 만화 플랫폼으로, 일본어 창작 연재작을 중심으로 페이지형 만화와 세로형 웹툰을 게재한다."
+        "zh-Hans": "《和山田谈场 Lv999 的恋爱》从网游里的相遇写起，《腸よ鼻よ》则是岛袋全优画自己的住院经历。可读 GANMA! 网页公开的章节，部分章节需订阅或在官方 App 阅读。",
+        "zh-Hant": "《和山田談場 Lv999 的戀愛》從網路遊戲裡的相遇寫起，《腸よ鼻よ》則由島袋全優親手畫下自己的住院經歷。可讀 GANMA! 網頁公開的章節，部分章節須訂閱或在官方 App 閱讀。",
+        "en": "My Love Story with Yamada-kun at Lv999 starts with a meeting in an online game. In Chō yo Hana yo, Zen’yū Shimabukuro draws on her own hospital stays. Only chapters made public on the GANMA! website are readable here. Some chapters require a subscription or the official app.",
+        "ja": "オンラインゲームで出会う二人を描く『山田くんとLv999の恋をする』と、島袋全優が自身の入院生活を漫画にした『腸よ鼻よ』。GANMA!のウェブ公開話が読める。一部の話は有料会員登録や公式アプリでの閲覧が必要。",
+        "ko": "《야마다 군과 Lv999의 사랑을 하다》는 온라인 게임에서 두 사람이 만나며 시작한다. 《腸よ鼻よ》는 시마부쿠로 젠유가 자신의 입원 생활을 그린 만화다. GANMA! 웹사이트에 공개된 회차를 읽을 수 있고, 일부 회차는 구독이나 공식 앱이 필요하다."
       },
       "setting.hide_locked": {
         "zh-Hans": "隐藏锁定章节",
@@ -372,11 +372,11 @@
         "ko": "GANMA! (일본어)"
       },
       "description": {
-        "zh-Hans": "日本 COMISMA 运营的数字漫画平台，以日语原创连载为主，刊载分页漫画及纵向条漫。",
-        "zh-Hant": "日本 COMISMA 營運的數位漫畫平台，以日語原創連載為主，刊載分頁漫畫及直式條漫。",
-        "en": "GANMA! is a Japanese digital manga platform operated by COMISMA. Its catalogue focuses on original Japanese serials in paginated and vertical-scroll formats.",
-        "ja": "GANMA! はコミスマが運営するデジタル漫画サービスで、日本語のオリジナル連載を中心に、ページ形式の漫画と縦読み漫画を掲載する。",
-        "ko": "간마는 일본 코미스마가 운영하는 디지털 만화 플랫폼으로, 일본어 창작 연재작을 중심으로 페이지형 만화와 세로형 웹툰을 게재한다."
+        "zh-Hans": "《和山田谈场 Lv999 的恋爱》从网游里的相遇写起，《腸よ鼻よ》则是岛袋全优画自己的住院经历。可读 GANMA! 网页公开的章节，部分章节需订阅或在官方 App 阅读。",
+        "zh-Hant": "《和山田談場 Lv999 的戀愛》從網路遊戲裡的相遇寫起，《腸よ鼻よ》則由島袋全優親手畫下自己的住院經歷。可讀 GANMA! 網頁公開的章節，部分章節須訂閱或在官方 App 閱讀。",
+        "en": "My Love Story with Yamada-kun at Lv999 starts with a meeting in an online game. In Chō yo Hana yo, Zen’yū Shimabukuro draws on her own hospital stays. Only chapters made public on the GANMA! website are readable here. Some chapters require a subscription or the official app.",
+        "ja": "オンラインゲームで出会う二人を描く『山田くんとLv999の恋をする』と、島袋全優が自身の入院生活を漫画にした『腸よ鼻よ』。GANMA!のウェブ公開話が読める。一部の話は有料会員登録や公式アプリでの閲覧が必要。",
+        "ko": "《야마다 군과 Lv999의 사랑을 하다》는 온라인 게임에서 두 사람이 만나며 시작한다. 《腸よ鼻よ》는 시마부쿠로 젠유가 자신의 입원 생활을 그린 만화다. GANMA! 웹사이트에 공개된 회차를 읽을 수 있고, 일부 회차는 구독이나 공식 앱이 필요하다."
       }
     }
   },
@@ -413,10 +413,10 @@
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "日本 COMISMA 运营的数字漫画平台，以日语原创连载为主，刊载分页漫画及纵向条漫。",
-    "zh-Hant": "日本 COMISMA 營運的數位漫畫平台，以日語原創連載為主，刊載分頁漫畫及直式條漫。",
-    "en": "GANMA! is a Japanese digital manga platform operated by COMISMA. Its catalogue focuses on original Japanese serials in paginated and vertical-scroll formats.",
-    "ja": "GANMA! はコミスマが運営するデジタル漫画サービスで、日本語のオリジナル連載を中心に、ページ形式の漫画と縦読み漫画を掲載する。",
-    "ko": "간마는 일본 코미스마가 운영하는 디지털 만화 플랫폼으로, 일본어 창작 연재작을 중심으로 페이지형 만화와 세로형 웹툰을 게재한다."
+    "zh-Hans": "《和山田谈场 Lv999 的恋爱》从网游里的相遇写起，《腸よ鼻よ》则是岛袋全优画自己的住院经历。可读 GANMA! 网页公开的章节，部分章节需订阅或在官方 App 阅读。",
+    "zh-Hant": "《和山田談場 Lv999 的戀愛》從網路遊戲裡的相遇寫起，《腸よ鼻よ》則由島袋全優親手畫下自己的住院經歷。可讀 GANMA! 網頁公開的章節，部分章節須訂閱或在官方 App 閱讀。",
+    "en": "My Love Story with Yamada-kun at Lv999 starts with a meeting in an online game. In Chō yo Hana yo, Zen’yū Shimabukuro draws on her own hospital stays. Only chapters made public on the GANMA! website are readable here. Some chapters require a subscription or the official app.",
+    "ja": "オンラインゲームで出会う二人を描く『山田くんとLv999の恋をする』と、島袋全優が自身の入院生活を漫画にした『腸よ鼻よ』。GANMA!のウェブ公開話が読める。一部の話は有料会員登録や公式アプリでの閲覧が必要。",
+    "ko": "《야마다 군과 Lv999의 사랑을 하다》는 온라인 게임에서 두 사람이 만나며 시작한다. 《腸よ鼻よ》는 시마부쿠로 젠유가 자신의 입원 생활을 그린 만화다. GANMA! 웹사이트에 공개된 회차를 읽을 수 있고, 일부 회차는 구독이나 공식 앱이 필요하다."
   }
 }

@@ -8,7 +8,7 @@ const CLIENT: &str = "Koma-Source-copper-en/0.1.0";
 const HAS_SETTINGS: bool = true;
 const HAS_FILTERS: bool = false;
 const ORDER_KEY: &str = "chapterOrder_cp";
-const DESCRIPTION: &str = "Copper is a full-color English-language webcomic by Kazu Kibuishi. Its self-contained stories follow a boy named Copper and his talking dog, Fred.";
+const DESCRIPTION: &str = "Copper and Fred, his talking dog, can go from chatting to stumbling into an adventure in no time. Kazu Kibuishi draws the places they discover in self-contained, full-color stories.";
 const METADATA: &[u8] = include_bytes!("../metadata.json");
 const SOURCE_INFO: SourceInfo = SourceInfo {
     id: ID,

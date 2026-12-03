@@ -45,7 +45,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "如漫画同名站为中文漫画网站，收录国产网络连载、日本少年漫画及韩国网络漫画的中文译本。",
+    description: "国产历史和玄幻连载之外，日本少年漫画与韩国条漫也以中文译本按话刊载。这是 rumanhua.org 的书目，同名的如漫画各有自己的连载目录。",
     content_rating: "safe",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

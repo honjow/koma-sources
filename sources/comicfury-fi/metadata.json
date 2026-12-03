@@ -1,11 +1,11 @@
 {
-  "version": "0.1.2",
+  "version": "0.1.3",
   "localizedDescriptions": {
-    "zh-Hans": "独立网络漫画托管社区 Comic Fury 的芬兰语分区，收录创作者在自建站点发布的芬兰语网络漫画。",
-    "zh-Hant": "獨立網路漫畫代管社群 Comic Fury 的芬蘭語分區，收錄創作者在自建站點發表的芬蘭語網路漫畫。",
-    "en": "The Finnish section of Comic Fury, an independent webcomic hosting community, lists comics published in Finnish on sites run by their creators.",
-    "ja": "独立系ウェブ漫画のホスティングコミュニティComic Furyのフィンランド語部門。作者が個別のサイトで公開するフィンランド語のウェブ漫画を収録する。",
-    "ko": "독립 웹 만화 호스팅 커뮤니티 코믹 퓨리의 핀란드어 분류로, 창작자가 각자의 사이트에 공개한 핀란드어 웹 만화를 수록한다."
+    "zh-Hans": "芬兰语作者在 Comic Fury 经营自己的漫画小站。动物奇幻既有独立原创，也有同人连载，各站按作者自己的节奏更新。",
+    "zh-Hant": "芬蘭語作者在 Comic Fury 經營自己的漫畫小站。動物奇幻既有獨立原創，也有同人連載，各站依作者自己的步調更新。",
+    "en": "Creators publishing in Finnish run their own comic sites on Comic Fury. Animal fantasy appears in both original and fan-made serials, with each creator setting their own update pace.",
+    "ja": "Comic Furyでは、フィンランド語で描く作家が自分の漫画サイトを運営する。動物ファンタジーにはオリジナルもファン漫画もあり、更新のペースは作家それぞれ。",
+    "ko": "핀란드어로 만화를 그리는 작가들이 Comic Fury에서 자기 사이트를 운영한다. 동물 판타지는 창작 연재와 팬 만화 양쪽에서 볼 수 있고, 연재 속도는 작가마다 다르다."
   },
   "icon": "icon.png",
   "localizedNames": {
@@ -21,11 +21,11 @@
     "defaultLocale": "en",
     "messages": {
       "source.description": {
-        "zh-Hans": "独立网络漫画托管社区 Comic Fury 的芬兰语分区，收录创作者在自建站点发布的芬兰语网络漫画。",
-        "zh-Hant": "獨立網路漫畫代管社群 Comic Fury 的芬蘭語分區，收錄創作者在自建站點發表的芬蘭語網路漫畫。",
-        "en": "The Finnish section of Comic Fury, an independent webcomic hosting community, lists comics published in Finnish on sites run by their creators.",
-        "ja": "独立系ウェブ漫画のホスティングコミュニティComic Furyのフィンランド語部門。作者が個別のサイトで公開するフィンランド語のウェブ漫画を収録する。",
-        "ko": "독립 웹 만화 호스팅 커뮤니티 코믹 퓨리의 핀란드어 분류로, 창작자가 각자의 사이트에 공개한 핀란드어 웹 만화를 수록한다."
+        "zh-Hans": "芬兰语作者在 Comic Fury 经营自己的漫画小站。动物奇幻既有独立原创，也有同人连载，各站按作者自己的节奏更新。",
+        "zh-Hant": "芬蘭語作者在 Comic Fury 經營自己的漫畫小站。動物奇幻既有獨立原創，也有同人連載，各站依作者自己的步調更新。",
+        "en": "Creators publishing in Finnish run their own comic sites on Comic Fury. Animal fantasy appears in both original and fan-made serials, with each creator setting their own update pace.",
+        "ja": "Comic Furyでは、フィンランド語で描く作家が自分の漫画サイトを運営する。動物ファンタジーにはオリジナルもファン漫画もあり、更新のペースは作家それぞれ。",
+        "ko": "핀란드어로 만화를 그리는 작가들이 Comic Fury에서 자기 사이트를 운영한다. 동물 판타지는 창작 연재와 팬 만화 양쪽에서 볼 수 있고, 연재 속도는 작가마다 다르다."
       },
       "listing.popular": {
         "zh-Hans": "热门",
@@ -366,11 +366,11 @@
         "ko": "Comic Fury (핀란드어)"
       },
       "description": {
-        "zh-Hans": "独立网络漫画托管社区 Comic Fury 的芬兰语分区，收录创作者在自建站点发布的芬兰语网络漫画。",
-        "zh-Hant": "獨立網路漫畫代管社群 Comic Fury 的芬蘭語分區，收錄創作者在自建站點發表的芬蘭語網路漫畫。",
-        "en": "The Finnish section of Comic Fury, an independent webcomic hosting community, lists comics published in Finnish on sites run by their creators.",
-        "ja": "独立系ウェブ漫画のホスティングコミュニティComic Furyのフィンランド語部門。作者が個別のサイトで公開するフィンランド語のウェブ漫画を収録する。",
-        "ko": "독립 웹 만화 호스팅 커뮤니티 코믹 퓨리의 핀란드어 분류로, 창작자가 각자의 사이트에 공개한 핀란드어 웹 만화를 수록한다."
+        "zh-Hans": "芬兰语作者在 Comic Fury 经营自己的漫画小站。动物奇幻既有独立原创，也有同人连载，各站按作者自己的节奏更新。",
+        "zh-Hant": "芬蘭語作者在 Comic Fury 經營自己的漫畫小站。動物奇幻既有獨立原創，也有同人連載，各站依作者自己的步調更新。",
+        "en": "Creators publishing in Finnish run their own comic sites on Comic Fury. Animal fantasy appears in both original and fan-made serials, with each creator setting their own update pace.",
+        "ja": "Comic Furyでは、フィンランド語で描く作家が自分の漫画サイトを運営する。動物ファンタジーにはオリジナルもファン漫画もあり、更新のペースは作家それぞれ。",
+        "ko": "핀란드어로 만화를 그리는 작가들이 Comic Fury에서 자기 사이트를 운영한다. 동물 판타지는 창작 연재와 팬 만화 양쪽에서 볼 수 있고, 연재 속도는 작가마다 다르다."
       }
     }
   }

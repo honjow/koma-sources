@@ -1,5 +1,5 @@
 {
-  "version": "0.1.5",
+  "version": "0.1.6",
   "homepage": "https://manwacn.cc",
   "chapterOrder": "newest_first",
   "requiredImageDecodes": [
@@ -29,31 +29,31 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "以韩国条漫中文译本为主的漫蛙漫画网站，收录耽美、百合与女性向恋爱长篇，部分作品有多个译本。",
-        "zh-Hant": "以韓國條漫中文譯本為主的漫蛙漫畫網站，收錄耽美、百合與女性向戀愛長篇，部分作品有多個譯本。",
-        "en": "Manwa Manhua is a site focused on Chinese translations of Korean webtoons, including long-running BL, GL and romance series aimed at women. Some works have multiple translations.",
-        "ja": "漫蛙漫画は、韓国のウェブトゥーンの中国語訳を中心に扱うサイト。BL、百合、女性向け恋愛の長編を掲載し、複数の翻訳版がある作品も収録する。",
-        "ko": "만와만화는 한국 웹툰의 중국어 번역본을 중심으로 BL, GL, 여성향 로맨스 장편을 수록하며, 일부 작품은 여러 번역본으로 게재한다."
+        "zh-Hans": "同一部韩国条漫有时能找到台版和其他中文译本。书库里较常见的是 BL、GL 与女性向恋爱长篇，也包含成人向内容。",
+        "zh-Hant": "同一部韓國條漫有時找得到台版和其他中文譯本。書庫常見 BL、GL 與女性向戀愛長篇，也有成人向內容。",
+        "en": "The same Korean webtoon sometimes appears in a Taiwanese edition and other Chinese translations. Long-running BL, GL, and romance aimed at women are common, and the catalog includes adult titles.",
+        "ja": "同じ韓国ウェブトゥーンでも、台湾版と別の中国語訳が並ぶことがある。BL・GL・女性向け恋愛の長編が多く、成人向け作品も含む。",
+        "ko": "같은 한국 웹툰이 대만판과 다른 중국어 번역본으로 따로 실리기도 한다. BL·GL·여성향 로맨스 장편이 많으며 성인용 작품도 포함한다."
       }
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "以韩国条漫中文译本为主的漫蛙漫画网站，收录耽美、百合与女性向恋爱长篇，部分作品有多个译本。",
-    "zh-Hant": "以韓國條漫中文譯本為主的漫蛙漫畫網站，收錄耽美、百合與女性向戀愛長篇，部分作品有多個譯本。",
-    "en": "Manwa Manhua is a site focused on Chinese translations of Korean webtoons, including long-running BL, GL and romance series aimed at women. Some works have multiple translations.",
-    "ja": "漫蛙漫画は、韓国のウェブトゥーンの中国語訳を中心に扱うサイト。BL、百合、女性向け恋愛の長編を掲載し、複数の翻訳版がある作品も収録する。",
-    "ko": "만와만화는 한국 웹툰의 중국어 번역본을 중심으로 BL, GL, 여성향 로맨스 장편을 수록하며, 일부 작품은 여러 번역본으로 게재한다."
+    "zh-Hans": "同一部韩国条漫有时能找到台版和其他中文译本。书库里较常见的是 BL、GL 与女性向恋爱长篇，也包含成人向内容。",
+    "zh-Hant": "同一部韓國條漫有時找得到台版和其他中文譯本。書庫常見 BL、GL 與女性向戀愛長篇，也有成人向內容。",
+    "en": "The same Korean webtoon sometimes appears in a Taiwanese edition and other Chinese translations. Long-running BL, GL, and romance aimed at women are common, and the catalog includes adult titles.",
+    "ja": "同じ韓国ウェブトゥーンでも、台湾版と別の中国語訳が並ぶことがある。BL・GL・女性向け恋愛の長編が多く、成人向け作品も含む。",
+    "ko": "같은 한국 웹툰이 대만판과 다른 중국어 번역본으로 따로 실리기도 한다. BL·GL·여성향 로맨스 장편이 많으며 성인용 작품도 포함한다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hant",
     "texts": {
       "description": {
-        "zh-Hans": "以韩国条漫中文译本为主的漫蛙漫画网站，收录耽美、百合与女性向恋爱长篇，部分作品有多个译本。",
-        "zh-Hant": "以韓國條漫中文譯本為主的漫蛙漫畫網站，收錄耽美、百合與女性向戀愛長篇，部分作品有多個譯本。",
-        "en": "Manwa Manhua is a site focused on Chinese translations of Korean webtoons, including long-running BL, GL and romance series aimed at women. Some works have multiple translations.",
-        "ja": "漫蛙漫画は、韓国のウェブトゥーンの中国語訳を中心に扱うサイト。BL、百合、女性向け恋愛の長編を掲載し、複数の翻訳版がある作品も収録する。",
-        "ko": "만와만화는 한국 웹툰의 중국어 번역본을 중심으로 BL, GL, 여성향 로맨스 장편을 수록하며, 일부 작품은 여러 번역본으로 게재한다."
+        "zh-Hans": "同一部韩国条漫有时能找到台版和其他中文译本。书库里较常见的是 BL、GL 与女性向恋爱长篇，也包含成人向内容。",
+        "zh-Hant": "同一部韓國條漫有時找得到台版和其他中文譯本。書庫常見 BL、GL 與女性向戀愛長篇，也有成人向內容。",
+        "en": "The same Korean webtoon sometimes appears in a Taiwanese edition and other Chinese translations. Long-running BL, GL, and romance aimed at women are common, and the catalog includes adult titles.",
+        "ja": "同じ韓国ウェブトゥーンでも、台湾版と別の中国語訳が並ぶことがある。BL・GL・女性向け恋愛の長編が多く、成人向け作品も含む。",
+        "ko": "같은 한국 웹툰이 대만판과 다른 중국어 번역본으로 따로 실리기도 한다. BL·GL·여성향 로맨스 장편이 많으며 성인용 작품도 포함한다."
       }
     }
   }

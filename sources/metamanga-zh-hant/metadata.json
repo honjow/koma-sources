@@ -1,5 +1,5 @@
 {
-  "version": "0.1.3",
+  "version": "0.1.4",
   "author": "Koma source contributors",
   "nsfw": false,
   "contentRating": "suggestive",
@@ -200,11 +200,11 @@
         "ko": "최신순"
       },
       "source.description": {
-        "zh-Hans": "台湾繁体中文漫画平台，刊载本地创作者的原创连载与短篇，也收录人工智能辅助创作竞赛的投稿。",
-        "zh-Hant": "臺灣繁體中文漫畫平台，刊載本地創作者的原創連載與短篇，也收錄人工智慧輔助創作競賽的投稿。",
-        "en": "MetaManga is a Taiwanese comics platform in Traditional Chinese. It publishes local creators’ original series and short works, including entries in contests for AI-assisted comics.",
-        "ja": "漫界は台湾の繁体字中国語漫画プラットフォーム。現地の作者によるオリジナル連載や短編、AIを活用した漫画コンテストへの応募作を掲載する。",
-        "ko": "메타망가는 대만의 중국어 번체 만화 플랫폼으로, 현지 작가의 오리지널 연재작과 단편, 인공지능 보조 창작 공모전 출품작을 게재한다."
+        "zh-Hans": "台湾创作者发表的繁体中文原创连载和独立短篇里，也有 AI 辅助漫画比赛的投稿。同一篇短作可能发布修订版，这里可读原站公开的青少年和青年向作品。",
+        "zh-Hant": "台灣創作者發表的繁中原創連載和獨立短篇裡，也有 AI 輔助漫畫大賽的投稿。同一篇短作可能推出修訂版，這裡可讀原站公開的青少年與青年向作品。",
+        "en": "Taiwanese creators publish original serials and one-shots in Traditional Chinese, including entries in a contest for AI-assisted comics. Some shorts have revised versions. Public works rated for teens or young adults are available here.",
+        "ja": "台湾の作家による繁体字中国語のオリジナル連載や短編があり、AIを制作に取り入れた漫画コンテストの応募作も読める。短編には改訂版があることも。公開されているティーン・ヤングアダルト向け作品が対象。",
+        "ko": "대만 작가들이 번체 중국어로 발표한 창작 연재와 단편에 AI 보조 만화 공모전 출품작도 있다. 단편은 개정판이 올라오기도 하며, 원래 사이트에서 공개한 청소년·청년 대상 작품을 읽을 수 있다."
       },
       "status.ongoing": {
         "zh-Hans": "连载中",
@@ -341,19 +341,19 @@
         "ko": "MetaManga"
       },
       "description": {
-        "zh-Hans": "台湾繁体中文漫画平台，刊载本地创作者的原创连载与短篇，也收录人工智能辅助创作竞赛的投稿。",
-        "zh-Hant": "臺灣繁體中文漫畫平台，刊載本地創作者的原創連載與短篇，也收錄人工智慧輔助創作競賽的投稿。",
-        "en": "MetaManga is a Taiwanese comics platform in Traditional Chinese. It publishes local creators’ original series and short works, including entries in contests for AI-assisted comics.",
-        "ja": "漫界は台湾の繁体字中国語漫画プラットフォーム。現地の作者によるオリジナル連載や短編、AIを活用した漫画コンテストへの応募作を掲載する。",
-        "ko": "메타망가는 대만의 중국어 번체 만화 플랫폼으로, 현지 작가의 오리지널 연재작과 단편, 인공지능 보조 창작 공모전 출품작을 게재한다."
+        "zh-Hans": "台湾创作者发表的繁体中文原创连载和独立短篇里，也有 AI 辅助漫画比赛的投稿。同一篇短作可能发布修订版，这里可读原站公开的青少年和青年向作品。",
+        "zh-Hant": "台灣創作者發表的繁中原創連載和獨立短篇裡，也有 AI 輔助漫畫大賽的投稿。同一篇短作可能推出修訂版，這裡可讀原站公開的青少年與青年向作品。",
+        "en": "Taiwanese creators publish original serials and one-shots in Traditional Chinese, including entries in a contest for AI-assisted comics. Some shorts have revised versions. Public works rated for teens or young adults are available here.",
+        "ja": "台湾の作家による繁体字中国語のオリジナル連載や短編があり、AIを制作に取り入れた漫画コンテストの応募作も読める。短編には改訂版があることも。公開されているティーン・ヤングアダルト向け作品が対象。",
+        "ko": "대만 작가들이 번체 중국어로 발표한 창작 연재와 단편에 AI 보조 만화 공모전 출품작도 있다. 단편은 개정판이 올라오기도 하며, 원래 사이트에서 공개한 청소년·청년 대상 작품을 읽을 수 있다."
       }
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "台湾繁体中文漫画平台，刊载本地创作者的原创连载与短篇，也收录人工智能辅助创作竞赛的投稿。",
-    "zh-Hant": "臺灣繁體中文漫畫平台，刊載本地創作者的原創連載與短篇，也收錄人工智慧輔助創作競賽的投稿。",
-    "en": "MetaManga is a Taiwanese comics platform in Traditional Chinese. It publishes local creators’ original series and short works, including entries in contests for AI-assisted comics.",
-    "ja": "漫界は台湾の繁体字中国語漫画プラットフォーム。現地の作者によるオリジナル連載や短編、AIを活用した漫画コンテストへの応募作を掲載する。",
-    "ko": "메타망가는 대만의 중국어 번체 만화 플랫폼으로, 현지 작가의 오리지널 연재작과 단편, 인공지능 보조 창작 공모전 출품작을 게재한다."
+    "zh-Hans": "台湾创作者发表的繁体中文原创连载和独立短篇里，也有 AI 辅助漫画比赛的投稿。同一篇短作可能发布修订版，这里可读原站公开的青少年和青年向作品。",
+    "zh-Hant": "台灣創作者發表的繁中原創連載和獨立短篇裡，也有 AI 輔助漫畫大賽的投稿。同一篇短作可能推出修訂版，這裡可讀原站公開的青少年與青年向作品。",
+    "en": "Taiwanese creators publish original serials and one-shots in Traditional Chinese, including entries in a contest for AI-assisted comics. Some shorts have revised versions. Public works rated for teens or young adults are available here.",
+    "ja": "台湾の作家による繁体字中国語のオリジナル連載や短編があり、AIを制作に取り入れた漫画コンテストの応募作も読める。短編には改訂版があることも。公開されているティーン・ヤングアダルト向け作品が対象。",
+    "ko": "대만 작가들이 번체 중국어로 발표한 창작 연재와 단편에 AI 보조 만화 공모전 출품작도 있다. 단편은 개정판이 올라오기도 하며, 원래 사이트에서 공개한 청소년·청년 대상 작품을 읽을 수 있다."
   }
 }

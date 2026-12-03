@@ -19,38 +19,58 @@
       }
     }
   },
-"localizedNames":{"zh-Hans":"漫画社","zh-Hant":"漫畫社"},"homepage":"https://www.311s.com","websitePolicy":{"homepageChoices":{"setting":"preferredMirror","options":[{"value":"https://www.311s.com","url":"https://www.311s.com/"},{"value":"https://www.m206.com","url":"https://www.m206.com/"}]}},"chapterOrder":"newest_first",
+  "localizedNames": {
+    "zh-Hans": "漫画社",
+    "zh-Hant": "漫畫社"
+  },
+  "homepage": "https://www.311s.com",
+  "websitePolicy": {
+    "homepageChoices": {
+      "setting": "preferredMirror",
+      "options": [
+        {
+          "value": "https://www.311s.com",
+          "url": "https://www.311s.com/"
+        },
+        {
+          "value": "https://www.m206.com",
+          "url": "https://www.m206.com/"
+        }
+      ]
+    }
+  },
+  "chapterOrder": "newest_first",
   "localization": {
     "version": 1,
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "漫画社是以中国长篇网漫为主的中文漫画网站，收录网络小说改编的修真、末世题材连载及完结作品。",
-        "zh-Hant": "漫畫社是以中國長篇網漫為主的中文漫畫網站，收錄網路小說改編的修真、末世題材連載及完結作品。",
-        "en": "Manhuashe is a Chinese-language site focused on long-form Chinese webcomics. Its catalog includes ongoing and completed adaptations of cultivation and post-apocalyptic web novels.",
-        "ja": "漫画社は中国の長編ウェブ漫画を中心とする中国語サイト。修真や終末世界を題材とするウェブ小説の漫画化作品を、連載作と完結作の両方で掲載する。",
-        "ko": "만화서는 중국 장편 웹 만화 중심의 중국어 사이트로, 수진과 종말 세계를 소재로 한 웹소설 각색작을 연재작과 완결작 모두 수록한다."
+        "zh-Hans": "以国产长篇网漫为主，修真和末世题材里有不少网文改编，既有连载也有完结作品。书库含成人向内容。",
+        "zh-Hant": "以中國長篇網漫為主，修真和末世題材裡有不少網路小說改編，連載與完結作品都有。書庫含成人向內容。",
+        "en": "Long-form Chinese webcomics, including cultivation and post-apocalyptic stories adapted from web novels. Both ongoing and completed series are represented, and the collection includes adult content.",
+        "ja": "中国の長編ウェブ漫画が中心。修真ものや終末世界を描く作品にはウェブ小説原作も多く、連載中の作品と完結作がそろう。成人向けの内容も含む。",
+        "ko": "중국 장편 웹만화가 중심으로, 수련을 다루는 수진물과 종말 세계를 그린 작품 중에는 웹소설 원작이 많다. 연재작과 완결작이 모두 있으며 성인향 콘텐츠도 포함한다."
       }
     }
   },
-  "version": "0.1.20",
+  "version": "0.1.21",
   "localizedDescriptions": {
-    "zh-Hans": "漫画社是以中国长篇网漫为主的中文漫画网站，收录网络小说改编的修真、末世题材连载及完结作品。",
-    "zh-Hant": "漫畫社是以中國長篇網漫為主的中文漫畫網站，收錄網路小說改編的修真、末世題材連載及完結作品。",
-    "en": "Manhuashe is a Chinese-language site focused on long-form Chinese webcomics. Its catalog includes ongoing and completed adaptations of cultivation and post-apocalyptic web novels.",
-    "ja": "漫画社は中国の長編ウェブ漫画を中心とする中国語サイト。修真や終末世界を題材とするウェブ小説の漫画化作品を、連載作と完結作の両方で掲載する。",
-    "ko": "만화서는 중국 장편 웹 만화 중심의 중국어 사이트로, 수진과 종말 세계를 소재로 한 웹소설 각색작을 연재작과 완결작 모두 수록한다."
+    "zh-Hans": "以国产长篇网漫为主，修真和末世题材里有不少网文改编，既有连载也有完结作品。书库含成人向内容。",
+    "zh-Hant": "以中國長篇網漫為主，修真和末世題材裡有不少網路小說改編，連載與完結作品都有。書庫含成人向內容。",
+    "en": "Long-form Chinese webcomics, including cultivation and post-apocalyptic stories adapted from web novels. Both ongoing and completed series are represented, and the collection includes adult content.",
+    "ja": "中国の長編ウェブ漫画が中心。修真ものや終末世界を描く作品にはウェブ小説原作も多く、連載中の作品と完結作がそろう。成人向けの内容も含む。",
+    "ko": "중국 장편 웹만화가 중심으로, 수련을 다루는 수진물과 종말 세계를 그린 작품 중에는 웹소설 원작이 많다. 연재작과 완결작이 모두 있으며 성인향 콘텐츠도 포함한다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hant",
     "texts": {
       "description": {
-        "zh-Hans": "漫画社是以中国长篇网漫为主的中文漫画网站，收录网络小说改编的修真、末世题材连载及完结作品。",
-        "zh-Hant": "漫畫社是以中國長篇網漫為主的中文漫畫網站，收錄網路小說改編的修真、末世題材連載及完結作品。",
-        "en": "Manhuashe is a Chinese-language site focused on long-form Chinese webcomics. Its catalog includes ongoing and completed adaptations of cultivation and post-apocalyptic web novels.",
-        "ja": "漫画社は中国の長編ウェブ漫画を中心とする中国語サイト。修真や終末世界を題材とするウェブ小説の漫画化作品を、連載作と完結作の両方で掲載する。",
-        "ko": "만화서는 중국 장편 웹 만화 중심의 중국어 사이트로, 수진과 종말 세계를 소재로 한 웹소설 각색작을 연재작과 완결작 모두 수록한다."
+        "zh-Hans": "以国产长篇网漫为主，修真和末世题材里有不少网文改编，既有连载也有完结作品。书库含成人向内容。",
+        "zh-Hant": "以中國長篇網漫為主，修真和末世題材裡有不少網路小說改編，連載與完結作品都有。書庫含成人向內容。",
+        "en": "Long-form Chinese webcomics, including cultivation and post-apocalyptic stories adapted from web novels. Both ongoing and completed series are represented, and the collection includes adult content.",
+        "ja": "中国の長編ウェブ漫画が中心。修真ものや終末世界を描く作品にはウェブ小説原作も多く、連載中の作品と完結作がそろう。成人向けの内容も含む。",
+        "ko": "중국 장편 웹만화가 중심으로, 수련을 다루는 수진물과 종말 세계를 그린 작품 중에는 웹소설 원작이 많다. 연재작과 완결작이 모두 있으며 성인향 콘텐츠도 포함한다."
       }
     }
   }

@@ -8,7 +8,7 @@ const CLIENT: &str = "Koma-Source-namesake/0.1.0";
 const HAS_SETTINGS: bool = true;
 const HAS_FILTERS: bool = false;
 const ORDER_KEY: &str = "chapterOrder_namesake";
-const DESCRIPTION: &str = "Namesake is an English-language fantasy webcomic about two sisters and fairy-tale characters, set in literary worlds including Oz.";
+const DESCRIPTION: &str = "Emma Crewe lands in Oz, where everyone is expecting a Dorothy. Her sister Elaine can make stories come true by writing them. In Isabelle Melançon and Megan Lavey-Heaton’s English-language serial, the sisters set out to change how their fairy tale ends.";
 const METADATA: &[u8] = include_bytes!("../metadata.json");
 const SOURCE_INFO: SourceInfo = SourceInfo {
     id: ID,

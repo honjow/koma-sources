@@ -21,11 +21,11 @@
   "homepage": "https://cosplaytele.com",
   "chapterOrder": "newest_first",
   "localizedDescriptions": {
-    "zh-Hans": "以动画、漫画及游戏角色为题材的角色扮演摄影网站，收录常规角色写真及成人向图集。",
-    "zh-Hant": "以動畫、漫畫及遊戲角色為題材的角色扮演攝影網站，收錄一般角色寫真及成人向圖集。",
-    "en": "CosplayTele is a cosplay photography site featuring characters from anime, comics and games. Its galleries include both general and adult photography.",
-    "ja": "CosplayTeleはアニメ、漫画、ゲームのキャラクターを題材とするコスプレ写真サイトで、一般向けと成人向けの写真集を掲載する。",
-    "ko": "코스플레이텔레는 애니메이션, 만화, 게임 캐릭터를 소재로 한 코스프레 사진 사이트로, 일반 및 성인 대상 화보를 모두 수록한다."
+    "zh-Hans": "服装、妆容和布景把动漫与游戏角色带进一套套 Cosplay 写真。图集兼有一般向与成人向。",
+    "zh-Hant": "服裝、妝容和場景把動漫與遊戲角色帶進一套套 Cosplay 寫真。圖集兼有一般向與成人向。",
+    "en": "Costumes, makeup, and sets bring anime, manga, and video game characters to life in cosplay photo shoots. The galleries include both general-audience and adult sets.",
+    "ja": "衣装やメイク、背景でアニメ・漫画・ゲームのキャラクターを再現したコスプレ写真集。一般向けと成人向けの両方がある。",
+    "ko": "의상과 분장, 배경으로 애니메이션과 만화, 게임 속 캐릭터를 재현한 코스프레 화보다. 일반용 화보와 성인용 화보가 함께 실린다."
   },
   "localizedNames": {
     "zh-Hans": "CosplayTele",
@@ -43,11 +43,11 @@
     "defaultLocale": "en",
     "messages": {
       "source.description": {
-        "zh-Hans": "以动画、漫画及游戏角色为题材的角色扮演摄影网站，收录常规角色写真及成人向图集。",
-        "zh-Hant": "以動畫、漫畫及遊戲角色為題材的角色扮演攝影網站，收錄一般角色寫真及成人向圖集。",
-        "en": "CosplayTele is a cosplay photography site featuring characters from anime, comics and games. Its galleries include both general and adult photography.",
-        "ja": "CosplayTeleはアニメ、漫画、ゲームのキャラクターを題材とするコスプレ写真サイトで、一般向けと成人向けの写真集を掲載する。",
-        "ko": "코스플레이텔레는 애니메이션, 만화, 게임 캐릭터를 소재로 한 코스프레 사진 사이트로, 일반 및 성인 대상 화보를 모두 수록한다."
+        "zh-Hans": "服装、妆容和布景把动漫与游戏角色带进一套套 Cosplay 写真。图集兼有一般向与成人向。",
+        "zh-Hant": "服裝、妝容和場景把動漫與遊戲角色帶進一套套 Cosplay 寫真。圖集兼有一般向與成人向。",
+        "en": "Costumes, makeup, and sets bring anime, manga, and video game characters to life in cosplay photo shoots. The galleries include both general-audience and adult sets.",
+        "ja": "衣装やメイク、背景でアニメ・漫画・ゲームのキャラクターを再現したコスプレ写真集。一般向けと成人向けの両方がある。",
+        "ko": "의상과 분장, 배경으로 애니메이션과 만화, 게임 속 캐릭터를 재현한 코스프레 화보다. 일반용 화보와 성인용 화보가 함께 실린다."
       },
       "source.name": {
         "zh-Hans": "CosplayTele",
@@ -118,11 +118,11 @@
         "ko": "CosplayTele"
       },
       "description": {
-        "zh-Hans": "以动画、漫画及游戏角色为题材的角色扮演摄影网站，收录常规角色写真及成人向图集。",
-        "zh-Hant": "以動畫、漫畫及遊戲角色為題材的角色扮演攝影網站，收錄一般角色寫真及成人向圖集。",
-        "en": "CosplayTele is a cosplay photography site featuring characters from anime, comics and games. Its galleries include both general and adult photography.",
-        "ja": "CosplayTeleはアニメ、漫画、ゲームのキャラクターを題材とするコスプレ写真サイトで、一般向けと成人向けの写真集を掲載する。",
-        "ko": "코스플레이텔레는 애니메이션, 만화, 게임 캐릭터를 소재로 한 코스프레 사진 사이트로, 일반 및 성인 대상 화보를 모두 수록한다."
+        "zh-Hans": "服装、妆容和布景把动漫与游戏角色带进一套套 Cosplay 写真。图集兼有一般向与成人向。",
+        "zh-Hant": "服裝、妝容和場景把動漫與遊戲角色帶進一套套 Cosplay 寫真。圖集兼有一般向與成人向。",
+        "en": "Costumes, makeup, and sets bring anime, manga, and video game characters to life in cosplay photo shoots. The galleries include both general-audience and adult sets.",
+        "ja": "衣装やメイク、背景でアニメ・漫画・ゲームのキャラクターを再現したコスプレ写真集。一般向けと成人向けの両方がある。",
+        "ko": "의상과 분장, 배경으로 애니메이션과 만화, 게임 속 캐릭터를 재현한 코스프레 화보다. 일반용 화보와 성인용 화보가 함께 실린다."
       }
     }
   }

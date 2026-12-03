@@ -2,7 +2,7 @@
   "id": "com.savagechickens.en.koma",
   "sourceId": "com.savagechickens.en.koma",
   "name": "Savage Chickens",
-  "version": "0.1.3",
+  "version": "0.1.4",
   "language": "en",
   "homepage": "https://www.savagechickens.com",
   "nsfw": false,
@@ -27,11 +27,11 @@
         "ko": "Savage Chickens"
       },
       "description": {
-        "zh-Hans": "道格·萨维奇创作的英文单格网络漫画，以黄色便签上的小鸡为主要角色，常以职场生活为题材。",
-        "zh-Hant": "道格·薩維奇創作的英語單格網路漫畫，以黃色便利貼上的小雞為主要角色，常以職場生活為題材。",
-        "en": "Savage Chickens is an English-language single-panel webcomic by Doug Savage featuring chickens drawn on yellow sticky notes, often in workplace settings.",
-        "ja": "『Savage Chickens』はダグ・サヴェージの英語の一コマ漫画。黄色い付箋に描かれたニワトリを主役に、職場の日常などを題材とする。",
-        "ko": "《Savage Chickens》는 더그 새비지의 영어 한 컷 웹코믹이다. 노란 메모지에 그린 닭이 주인공이며 직장 생활을 자주 소재로 삼는다."
+        "zh-Hans": "道格·萨维奇在黄便签上画几笔，小鸡和机器人就开始一本正经地聊上班、加班和办公室里的怪事。英语单格大多各自成篇，随手翻一张就能读完。",
+        "zh-Hant": "道格・薩維奇在黃色便利貼上畫幾筆，小雞和機器人就開始一本正經地聊上班、加班和辦公室裡的怪事。英文單格大多各自成篇，隨手翻一張就能讀完。",
+        "en": "A few lines on a yellow sticky note are all Doug Savage needs to set chickens and robots talking deadpan about work and office absurdities. Most of these English-language cartoons stand on their own in a single panel.",
+        "ja": "黄色い付箋に数本の線を引くと、ニワトリやロボットが残業や職場の妙な出来事を大まじめに語りだす。ダグ・サヴェッジが描く、一コマで楽しめる英語の漫画。",
+        "ko": "더그 새비지가 노란 포스트잇에 몇 줄을 그으면 닭과 로봇이 야근과 사무실의 별난 일을 진지하게 이야기한다. 영어 한 컷 만화라 한 편씩 가볍게 읽을 수 있다."
       }
     }
   },
@@ -264,11 +264,11 @@
         "ko": "Savage Chickens"
       },
       "source.description": {
-        "zh-Hans": "道格·萨维奇创作的英文单格网络漫画，以黄色便签上的小鸡为主要角色，常以职场生活为题材。",
-        "zh-Hant": "道格·薩維奇創作的英語單格網路漫畫，以黃色便利貼上的小雞為主要角色，常以職場生活為題材。",
-        "en": "Savage Chickens is an English-language single-panel webcomic by Doug Savage featuring chickens drawn on yellow sticky notes, often in workplace settings.",
-        "ja": "『Savage Chickens』はダグ・サヴェージの英語の一コマ漫画。黄色い付箋に描かれたニワトリを主役に、職場の日常などを題材とする。",
-        "ko": "《Savage Chickens》는 더그 새비지의 영어 한 컷 웹코믹이다. 노란 메모지에 그린 닭이 주인공이며 직장 생활을 자주 소재로 삼는다."
+        "zh-Hans": "道格·萨维奇在黄便签上画几笔，小鸡和机器人就开始一本正经地聊上班、加班和办公室里的怪事。英语单格大多各自成篇，随手翻一张就能读完。",
+        "zh-Hant": "道格・薩維奇在黃色便利貼上畫幾筆，小雞和機器人就開始一本正經地聊上班、加班和辦公室裡的怪事。英文單格大多各自成篇，隨手翻一張就能讀完。",
+        "en": "A few lines on a yellow sticky note are all Doug Savage needs to set chickens and robots talking deadpan about work and office absurdities. Most of these English-language cartoons stand on their own in a single panel.",
+        "ja": "黄色い付箋に数本の線を引くと、ニワトリやロボットが残業や職場の妙な出来事を大まじめに語りだす。ダグ・サヴェッジが描く、一コマで楽しめる英語の漫画。",
+        "ko": "더그 새비지가 노란 포스트잇에 몇 줄을 그으면 닭과 로봇이 야근과 사무실의 별난 일을 진지하게 이야기한다. 영어 한 컷 만화라 한 편씩 가볍게 읽을 수 있다."
       },
       "listing.ongoing": {
         "zh-Hans": "连载中",
@@ -406,10 +406,10 @@
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "道格·萨维奇创作的英文单格网络漫画，以黄色便签上的小鸡为主要角色，常以职场生活为题材。",
-    "zh-Hant": "道格·薩維奇創作的英語單格網路漫畫，以黃色便利貼上的小雞為主要角色，常以職場生活為題材。",
-    "en": "Savage Chickens is an English-language single-panel webcomic by Doug Savage featuring chickens drawn on yellow sticky notes, often in workplace settings.",
-    "ja": "『Savage Chickens』はダグ・サヴェージの英語の一コマ漫画。黄色い付箋に描かれたニワトリを主役に、職場の日常などを題材とする。",
-    "ko": "《Savage Chickens》는 더그 새비지의 영어 한 컷 웹코믹이다. 노란 메모지에 그린 닭이 주인공이며 직장 생활을 자주 소재로 삼는다."
+    "zh-Hans": "道格·萨维奇在黄便签上画几笔，小鸡和机器人就开始一本正经地聊上班、加班和办公室里的怪事。英语单格大多各自成篇，随手翻一张就能读完。",
+    "zh-Hant": "道格・薩維奇在黃色便利貼上畫幾筆，小雞和機器人就開始一本正經地聊上班、加班和辦公室裡的怪事。英文單格大多各自成篇，隨手翻一張就能讀完。",
+    "en": "A few lines on a yellow sticky note are all Doug Savage needs to set chickens and robots talking deadpan about work and office absurdities. Most of these English-language cartoons stand on their own in a single panel.",
+    "ja": "黄色い付箋に数本の線を引くと、ニワトリやロボットが残業や職場の妙な出来事を大まじめに語りだす。ダグ・サヴェッジが描く、一コマで楽しめる英語の漫画。",
+    "ko": "더그 새비지가 노란 포스트잇에 몇 줄을 그으면 닭과 로봇이 야근과 사무실의 별난 일을 진지하게 이야기한다. 영어 한 컷 만화라 한 편씩 가볍게 읽을 수 있다."
   }
 }

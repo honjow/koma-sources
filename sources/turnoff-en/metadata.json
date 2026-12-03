@@ -1,15 +1,15 @@
 {
   "localizedDescriptions": {
-    "zh-Hans": "丹尼尔·斯托里创作的英文网络漫画，以程序开发、操作系统和信息技术从业者的工作日常为题材。",
-    "zh-Hant": "丹尼爾·斯托里創作的英文網路漫畫，以程式開發、作業系統和資訊科技從業者的工作日常為題材。",
-    "en": "turnoff.us is an English-language webcomic by Daniel Stori about software development, operating systems and working in IT.",
-    "ja": "turnoff.usはダニエル・ストーリによる英語のウェブ漫画。ソフトウェア開発やOS、IT業界の日常を題材とする。",
-    "ko": "turnoff.us는 대니얼 스토리가 창작한 영어 웹코믹으로, 소프트웨어 개발과 운영체제, IT 업계의 일상을 소재로 삼는다."
+    "zh-Hans": "Linux 命令、Git 子模块，连办公室里的开发流程也能变成笑料。丹尼尔·斯托里把写程序时遇到的荒唐事画成一篇篇独立的英文短漫。",
+    "zh-Hant": "Linux 指令、Git 子模組，連辦公室裡的開發流程都能變成笑料。丹尼爾・斯托里把寫程式時遇到的荒唐事畫成一篇篇獨立的英語短漫。",
+    "en": "Linux commands, Git submodules, and office development routines all get their turn as comic material. Daniel Stori draws the absurdities of programming life in stand-alone English-language strips.",
+    "ja": "LinuxのコマンドやGitのサブモジュール、職場の開発フローまで笑いの種になる。ダニエル・ストーリがプログラマーの日常の不条理を、英語の一話完結漫画にした。",
+    "ko": "Linux 명령어와 Git 서브모듈, 회사의 개발 절차까지 농담거리가 된다. 대니얼 스토리가 프로그래머로 일하며 겪는 황당한 순간을 한 편씩 읽는 영어 단편 만화로 옮겼다."
   },
   "id": "com.turnoff.en.koma",
   "sourceId": "com.turnoff.en.koma",
   "name": "turnoff.us",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "language": "en",
   "homepage": "https://turnoff.us",
   "author": "Koma source contributors",
@@ -52,11 +52,11 @@
         "ko": "turnoff.us"
       },
       "description": {
-        "zh-Hans": "丹尼尔·斯托里创作的英文网络漫画，以程序开发、操作系统和信息技术从业者的工作日常为题材。",
-        "zh-Hant": "丹尼爾·斯托里創作的英文網路漫畫，以程式開發、作業系統和資訊科技從業者的工作日常為題材。",
-        "en": "turnoff.us is an English-language webcomic by Daniel Stori about software development, operating systems and working in IT.",
-        "ja": "turnoff.usはダニエル・ストーリによる英語のウェブ漫画。ソフトウェア開発やOS、IT業界の日常を題材とする。",
-        "ko": "turnoff.us는 대니얼 스토리가 창작한 영어 웹코믹으로, 소프트웨어 개발과 운영체제, IT 업계의 일상을 소재로 삼는다."
+        "zh-Hans": "Linux 命令、Git 子模块，连办公室里的开发流程也能变成笑料。丹尼尔·斯托里把写程序时遇到的荒唐事画成一篇篇独立的英文短漫。",
+        "zh-Hant": "Linux 指令、Git 子模組，連辦公室裡的開發流程都能變成笑料。丹尼爾・斯托里把寫程式時遇到的荒唐事畫成一篇篇獨立的英語短漫。",
+        "en": "Linux commands, Git submodules, and office development routines all get their turn as comic material. Daniel Stori draws the absurdities of programming life in stand-alone English-language strips.",
+        "ja": "LinuxのコマンドやGitのサブモジュール、職場の開発フローまで笑いの種になる。ダニエル・ストーリがプログラマーの日常の不条理を、英語の一話完結漫画にした。",
+        "ko": "Linux 명령어와 Git 서브모듈, 회사의 개발 절차까지 농담거리가 된다. 대니얼 스토리가 프로그래머로 일하며 겪는 황당한 순간을 한 편씩 읽는 영어 단편 만화로 옮겼다."
       }
     }
   },
@@ -317,11 +317,11 @@
         "ko": "turnoff.us"
       },
       "source.description": {
-        "zh-Hans": "丹尼尔·斯托里创作的英文网络漫画，以程序开发、操作系统和信息技术从业者的工作日常为题材。",
-        "zh-Hant": "丹尼爾·斯托里創作的英文網路漫畫，以程式開發、作業系統和資訊科技從業者的工作日常為題材。",
-        "en": "turnoff.us is an English-language webcomic by Daniel Stori about software development, operating systems and working in IT.",
-        "ja": "turnoff.usはダニエル・ストーリによる英語のウェブ漫画。ソフトウェア開発やOS、IT業界の日常を題材とする。",
-        "ko": "turnoff.us는 대니얼 스토리가 창작한 영어 웹코믹으로, 소프트웨어 개발과 운영체제, IT 업계의 일상을 소재로 삼는다."
+        "zh-Hans": "Linux 命令、Git 子模块，连办公室里的开发流程也能变成笑料。丹尼尔·斯托里把写程序时遇到的荒唐事画成一篇篇独立的英文短漫。",
+        "zh-Hant": "Linux 指令、Git 子模組，連辦公室裡的開發流程都能變成笑料。丹尼爾・斯托里把寫程式時遇到的荒唐事畫成一篇篇獨立的英語短漫。",
+        "en": "Linux commands, Git submodules, and office development routines all get their turn as comic material. Daniel Stori draws the absurdities of programming life in stand-alone English-language strips.",
+        "ja": "LinuxのコマンドやGitのサブモジュール、職場の開発フローまで笑いの種になる。ダニエル・ストーリがプログラマーの日常の不条理を、英語の一話完結漫画にした。",
+        "ko": "Linux 명령어와 Git 서브모듈, 회사의 개발 절차까지 농담거리가 된다. 대니얼 스토리가 프로그래머로 일하며 겪는 황당한 순간을 한 편씩 읽는 영어 단편 만화로 옮겼다."
       }
     }
   },

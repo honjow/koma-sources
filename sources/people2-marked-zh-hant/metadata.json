@@ -1,37 +1,42 @@
 {
-  "comments": {"version": 1, "scopes": ["manga"]},
+  "comments": {
+    "version": 1,
+    "scopes": [
+      "manga"
+    ]
+  },
   "homepage": "https://people2.pixnet.net/blog",
   "localization": {
     "version": 1,
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "人2是台湾插画创作者，其繁体中文部落格刊载以节庆和日常生活为题材的图文短篇。",
-        "zh-Hant": "人2是臺灣插畫創作者，其繁體中文部落格刊載以節慶和日常生活為題材的圖文短篇。",
-        "en": "People2 is a Taiwanese illustrator whose Traditional Chinese blog publishes illustrated pieces about holidays and everyday life.",
-        "ja": "人2は台湾のイラストレーターで、繁体字中国語のブログに年中行事や日常生活を題材としたイラスト付きの短編を掲載する。",
-        "ko": "People2는 대만 일러스트레이터로, 번체 중국어 블로그에 명절과 일상을 소재로 한 짧은 글과 그림을 싣는다."
+        "zh-Hans": "过年轮到新生肖，人2就把它画成一场交接工作。类似的节日笑话和生活琐事，都在这位台湾作者为「人2 × 生活」标记的繁中短漫里，配着几句画后碎念。",
+        "zh-Hant": "過年換了新生肖，人2就把牠畫成一場工作交接。這類節日笑話與生活瑣事，都在這位台灣創作者為「人2 × 生活」標記的繁中短漫裡，畫完還會補上幾句碎念。",
+        "en": "When a new zodiac animal takes over for Lunar New Year, Taiwanese illustrator People2 draws it as a handover at work. These marked comics from the creator’s life blog mix holiday jokes and everyday mishaps with a few notes in Traditional Chinese.",
+        "ja": "旧正月で干支が交代すると、人2は仕事の引き継ぎに見立てて漫画にする。台湾の作者が「人2 × 生活」で漫画として公開した繁体字中国語の短編。季節の笑い話や日常の小ネタに、ひとこと感想も添えられる。",
+        "ko": "설날에 띠가 바뀌면 대만 일러스트레이터 人2는 그걸 업무 인수인계로 그린다. ‘人2 × 生活’에서 만화로 표시한 번체 중국어 단편에는 명절 농담과 소소한 일상, 작가의 짧은 코멘트가 담겼다."
       }
     }
   },
-  "version": "0.1.7",
+  "version": "0.1.8",
   "localizedDescriptions": {
-    "zh-Hans": "人2是台湾插画创作者，其繁体中文部落格刊载以节庆和日常生活为题材的图文短篇。",
-    "zh-Hant": "人2是臺灣插畫創作者，其繁體中文部落格刊載以節慶和日常生活為題材的圖文短篇。",
-    "en": "People2 is a Taiwanese illustrator whose Traditional Chinese blog publishes illustrated pieces about holidays and everyday life.",
-    "ja": "人2は台湾のイラストレーターで、繁体字中国語のブログに年中行事や日常生活を題材としたイラスト付きの短編を掲載する。",
-    "ko": "People2는 대만 일러스트레이터로, 번체 중국어 블로그에 명절과 일상을 소재로 한 짧은 글과 그림을 싣는다."
+    "zh-Hans": "过年轮到新生肖，人2就把它画成一场交接工作。类似的节日笑话和生活琐事，都在这位台湾作者为「人2 × 生活」标记的繁中短漫里，配着几句画后碎念。",
+    "zh-Hant": "過年換了新生肖，人2就把牠畫成一場工作交接。這類節日笑話與生活瑣事，都在這位台灣創作者為「人2 × 生活」標記的繁中短漫裡，畫完還會補上幾句碎念。",
+    "en": "When a new zodiac animal takes over for Lunar New Year, Taiwanese illustrator People2 draws it as a handover at work. These marked comics from the creator’s life blog mix holiday jokes and everyday mishaps with a few notes in Traditional Chinese.",
+    "ja": "旧正月で干支が交代すると、人2は仕事の引き継ぎに見立てて漫画にする。台湾の作者が「人2 × 生活」で漫画として公開した繁体字中国語の短編。季節の笑い話や日常の小ネタに、ひとこと感想も添えられる。",
+    "ko": "설날에 띠가 바뀌면 대만 일러스트레이터 人2는 그걸 업무 인수인계로 그린다. ‘人2 × 生活’에서 만화로 표시한 번체 중국어 단편에는 명절 농담과 소소한 일상, 작가의 짧은 코멘트가 담겼다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hant",
     "texts": {
       "description": {
-        "zh-Hans": "人2是台湾插画创作者，其繁体中文部落格刊载以节庆和日常生活为题材的图文短篇。",
-        "zh-Hant": "人2是臺灣插畫創作者，其繁體中文部落格刊載以節慶和日常生活為題材的圖文短篇。",
-        "en": "People2 is a Taiwanese illustrator whose Traditional Chinese blog publishes illustrated pieces about holidays and everyday life.",
-        "ja": "人2は台湾のイラストレーターで、繁体字中国語のブログに年中行事や日常生活を題材としたイラスト付きの短編を掲載する。",
-        "ko": "People2는 대만 일러스트레이터로, 번체 중국어 블로그에 명절과 일상을 소재로 한 짧은 글과 그림을 싣는다."
+        "zh-Hans": "过年轮到新生肖，人2就把它画成一场交接工作。类似的节日笑话和生活琐事，都在这位台湾作者为「人2 × 生活」标记的繁中短漫里，配着几句画后碎念。",
+        "zh-Hant": "過年換了新生肖，人2就把牠畫成一場工作交接。這類節日笑話與生活瑣事，都在這位台灣創作者為「人2 × 生活」標記的繁中短漫裡，畫完還會補上幾句碎念。",
+        "en": "When a new zodiac animal takes over for Lunar New Year, Taiwanese illustrator People2 draws it as a handover at work. These marked comics from the creator’s life blog mix holiday jokes and everyday mishaps with a few notes in Traditional Chinese.",
+        "ja": "旧正月で干支が交代すると、人2は仕事の引き継ぎに見立てて漫画にする。台湾の作者が「人2 × 生活」で漫画として公開した繁体字中国語の短編。季節の笑い話や日常の小ネタに、ひとこと感想も添えられる。",
+        "ko": "설날에 띠가 바뀌면 대만 일러스트레이터 人2는 그걸 업무 인수인계로 그린다. ‘人2 × 生活’에서 만화로 표시한 번체 중국어 단편에는 명절 농담과 소소한 일상, 작가의 짧은 코멘트가 담겼다."
       }
     }
   }

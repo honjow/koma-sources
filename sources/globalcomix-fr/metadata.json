@@ -18,11 +18,11 @@
     "defaultLocale": "en",
     "messages": {
       "source.description": {
-        "zh-Hans": "数字漫画发行平台 GlobalComix 的法语目录，收录独立创作者以该语言发表的作品。",
-        "zh-Hant": "數位漫畫發行平台 GlobalComix 的法語目錄，收錄獨立創作者以該語言發表的作品。",
-        "en": "The French-language catalogue of the digital comics platform GlobalComix includes works published by independent creators.",
-        "ja": "デジタル漫画配信プラットフォーム GlobalComix のフランス語カタログ。独立系の作家が発表した漫画を収録する。",
-        "ko": "디지털 만화 출판 플랫폼 글로벌코믹스의 프랑스어 카탈로그로, 독립 창작자가 발표한 만화를 수록한다."
+        "zh-Hans": "法语书目既有独立作者的短篇和连载，也有其他语种作品的法语版。GlobalComix 汇集出版社和独立作者发行的分页漫画及竖向条漫。公开正文和试读可读，付费章节按平台的阅读条件开放。",
+        "zh-Hant": "法語書目既有獨立作者的短篇和連載，也有其他語種作品的法語版。GlobalComix 匯集出版社和獨立作者發行的分頁漫畫及直式條漫。公開正文與試閱可讀，付費章節依平台的閱讀條件開放。",
+        "en": "The French catalogue gathers indie shorts and serials in French, plus French editions of work originally published in other languages. GlobalComix carries page-format comics and vertical webcomics from publishers and independent creators. Public chapters and previews are readable here. Paid chapters follow the platform’s access terms.",
+        "ja": "フランス語カタログには、インディー作家の短編や連載、他言語作品のフランス語版が並ぶ。GlobalComixでは、出版社や個人作家がページ形式の漫画と縦読み漫画を配信する。読めるのは公開話と試し読みで、有料話は配信元の閲覧条件に従う。",
+        "ko": "프랑스어 목록에는 독립 작가의 단편과 연재작, 다른 언어로 나온 작품의 프랑스어판이 모여 있다. GlobalComix에는 출판사와 독립 작가가 발행하는 페이지형 만화와 세로 스크롤 만화가 있다. 공개 회차와 미리보기만 읽을 수 있으며 유료 회차는 플랫폼의 열람 조건을 따른다."
       },
       "listing.popular": {
         "zh-Hans": "热门漫画",
@@ -189,11 +189,11 @@
         "ko": "GlobalComix"
       },
       "description": {
-        "zh-Hans": "数字漫画发行平台 GlobalComix 的法语目录，收录独立创作者以该语言发表的作品。",
-        "zh-Hant": "數位漫畫發行平台 GlobalComix 的法語目錄，收錄獨立創作者以該語言發表的作品。",
-        "en": "The French-language catalogue of the digital comics platform GlobalComix includes works published by independent creators.",
-        "ja": "デジタル漫画配信プラットフォーム GlobalComix のフランス語カタログ。独立系の作家が発表した漫画を収録する。",
-        "ko": "디지털 만화 출판 플랫폼 글로벌코믹스의 프랑스어 카탈로그로, 독립 창작자가 발표한 만화를 수록한다."
+        "zh-Hans": "法语书目既有独立作者的短篇和连载，也有其他语种作品的法语版。GlobalComix 汇集出版社和独立作者发行的分页漫画及竖向条漫。公开正文和试读可读，付费章节按平台的阅读条件开放。",
+        "zh-Hant": "法語書目既有獨立作者的短篇和連載，也有其他語種作品的法語版。GlobalComix 匯集出版社和獨立作者發行的分頁漫畫及直式條漫。公開正文與試閱可讀，付費章節依平台的閱讀條件開放。",
+        "en": "The French catalogue gathers indie shorts and serials in French, plus French editions of work originally published in other languages. GlobalComix carries page-format comics and vertical webcomics from publishers and independent creators. Public chapters and previews are readable here. Paid chapters follow the platform’s access terms.",
+        "ja": "フランス語カタログには、インディー作家の短編や連載、他言語作品のフランス語版が並ぶ。GlobalComixでは、出版社や個人作家がページ形式の漫画と縦読み漫画を配信する。読めるのは公開話と試し読みで、有料話は配信元の閲覧条件に従う。",
+        "ko": "프랑스어 목록에는 독립 작가의 단편과 연재작, 다른 언어로 나온 작품의 프랑스어판이 모여 있다. GlobalComix에는 출판사와 독립 작가가 발행하는 페이지형 만화와 세로 스크롤 만화가 있다. 공개 회차와 미리보기만 읽을 수 있으며 유료 회차는 플랫폼의 열람 조건을 따른다."
       },
       "author": {
         "zh-Hans": "Koma 书源贡献者",
@@ -204,12 +204,12 @@
       }
     }
   },
-  "version": "0.1.2",
+  "version": "0.1.3",
   "localizedDescriptions": {
-    "zh-Hans": "数字漫画发行平台 GlobalComix 的法语目录，收录独立创作者以该语言发表的作品。",
-    "zh-Hant": "數位漫畫發行平台 GlobalComix 的法語目錄，收錄獨立創作者以該語言發表的作品。",
-    "en": "The French-language catalogue of the digital comics platform GlobalComix includes works published by independent creators.",
-    "ja": "デジタル漫画配信プラットフォーム GlobalComix のフランス語カタログ。独立系の作家が発表した漫画を収録する。",
-    "ko": "디지털 만화 출판 플랫폼 글로벌코믹스의 프랑스어 카탈로그로, 독립 창작자가 발표한 만화를 수록한다."
+    "zh-Hans": "法语书目既有独立作者的短篇和连载，也有其他语种作品的法语版。GlobalComix 汇集出版社和独立作者发行的分页漫画及竖向条漫。公开正文和试读可读，付费章节按平台的阅读条件开放。",
+    "zh-Hant": "法語書目既有獨立作者的短篇和連載，也有其他語種作品的法語版。GlobalComix 匯集出版社和獨立作者發行的分頁漫畫及直式條漫。公開正文與試閱可讀，付費章節依平台的閱讀條件開放。",
+    "en": "The French catalogue gathers indie shorts and serials in French, plus French editions of work originally published in other languages. GlobalComix carries page-format comics and vertical webcomics from publishers and independent creators. Public chapters and previews are readable here. Paid chapters follow the platform’s access terms.",
+    "ja": "フランス語カタログには、インディー作家の短編や連載、他言語作品のフランス語版が並ぶ。GlobalComixでは、出版社や個人作家がページ形式の漫画と縦読み漫画を配信する。読めるのは公開話と試し読みで、有料話は配信元の閲覧条件に従う。",
+    "ko": "프랑스어 목록에는 독립 작가의 단편과 연재작, 다른 언어로 나온 작품의 프랑스어판이 모여 있다. GlobalComix에는 출판사와 독립 작가가 발행하는 페이지형 만화와 세로 스크롤 만화가 있다. 공개 회차와 미리보기만 읽을 수 있으며 유료 회차는 플랫폼의 열람 조건을 따른다."
   }
 }

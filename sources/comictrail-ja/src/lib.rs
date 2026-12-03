@@ -62,7 +62,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     language: "ja",
     version: env!("CARGO_PKG_VERSION"),
     api_version: "0.2",
-    description: "コミックトレイルは芳文社のウェブ漫画誌で、『妻、小学生になる。』など、家族や社会を題材にした作品を掲載する。",
+    description: "『妻、小学生になる。』では、亡くなった妻が思いがけず戻り、家族はもう一度喪失と向き合う。芳文社の漫画誌で、家族や社会を描く連載・読み切りも掲載。一部の話は有料。",
     author: "Koma source contributors",
     content_rating: "mixed",
 };

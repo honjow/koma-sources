@@ -2,25 +2,25 @@
   "id": "com.sarahburrini.de.koma",
   "sourceId": "com.sarahburrini.de.koma",
   "name": "Sarah Burrini",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "language": "de",
   "homepage": "https://sarahburrini.com/",
   "nsfw": false,
   "contentRating": "suggestive",
   "minAppVersion": "1.5.5",
   "icon": "icon.png",
-  "description": "This is the personal website of German cartoonist Sarah Burrini. It publishes the semi-autobiographical strip Das Leben ist kein Ponyhof and the superhero comic Die nebenberuflichen Abenteuer von Nerd Girl.",
+  "description": "Sarah Burrini shares her semi-autobiographical strip Das Leben ist kein Ponyhof with an elephant, a mushroom, and a pony. In Nerd Girl, superhero work is a side gig. Read the public German-language episodes of both.",
   "useSearchForFilters": false,
   "localization": {
     "version": 1,
     "defaultLocale": "en",
     "messages": {
       "source.description": {
-        "zh-Hans": "这是德国漫画家 Sarah Burrini 发表网络漫画的个人网站。作品包括半自传条漫《Das Leben ist kein Ponyhof》及超级英雄漫画《Die nebenberuflichen Abenteuer von Nerd Girl》。",
-        "zh-Hant": "這是德國漫畫家 Sarah Burrini 發表網路漫畫的個人網站。作品包括半自傳條漫《Das Leben ist kein Ponyhof》及超級英雄漫畫《Die nebenberuflichen Abenteuer von Nerd Girl》。",
-        "en": "This is the personal website of German cartoonist Sarah Burrini. It publishes the semi-autobiographical strip Das Leben ist kein Ponyhof and the superhero comic Die nebenberuflichen Abenteuer von Nerd Girl.",
-        "ja": "ドイツの漫画家サラ・ブリーニの個人サイト。半自伝的な漫画『Das Leben ist kein Ponyhof』や、スーパーヒーローを描いた『Die nebenberuflichen Abenteuer von Nerd Girl』を掲載している。",
-        "ko": "독일 만화가 자라 부리니의 개인 웹사이트다. 반자전적 만화 《Das Leben ist kein Ponyhof》와 슈퍼히어로 만화 《Die nebenberuflichen Abenteuer von Nerd Girl》를 연재했다."
+        "zh-Hans": "莎拉·布里尼在半自传条漫《Das Leben ist kein Ponyhof》里和大象、蘑菇还有小马一起过日子。《Nerd Girl》则把当超级英雄写成一份副业。两条线都能读到德语公开篇章。",
+        "zh-Hant": "莎拉・布里尼在半自傳條漫《Das Leben ist kein Ponyhof》裡和大象、蘑菇還有小馬一起過日子。《Nerd Girl》則把當超級英雄寫成一份副業。兩條故事線都有德語公開篇章。",
+        "en": "Sarah Burrini shares her semi-autobiographical strip Das Leben ist kein Ponyhof with an elephant, a mushroom, and a pony. In Nerd Girl, superhero work is a side gig. Read the public German-language episodes of both.",
+        "ja": "サラ・ブリーニの半自伝漫画『Das Leben ist kein Ponyhof』では、ゾウやキノコ、ポニーが日常に顔を出す。『Nerd Girl』は副業でスーパーヒーローをする物語。いずれもドイツ語の公開話が読める。",
+        "ko": "사라 부리니의 반자전 만화 《Das Leben ist kein Ponyhof》에서는 코끼리와 버섯, 조랑말이 일상에 끼어든다. 《Nerd Girl》에서는 슈퍼히어로가 부업이다. 두 작품의 독일어 공개 회차를 읽을 수 있다."
       },
       "listing.popular": {
         "zh-Hans": "作品",

@@ -41,7 +41,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh-Hant",
     author: "Koma",
-    description: "源自臺灣數位典藏計畫與《CCC 創作集》的繁體中文漫畫平台，刊載臺灣原創連載及本地出版社的漫畫電子版。",
+    description: "臺灣的地方歷史、民俗和社會故事，由本地漫畫家重新講述。這份書目起於數位典藏計畫和《CCC 創作集》，也收錄臺灣出版社發行的紙本漫畫電子版。部分章節須登入並具備閱讀權限。",
     content_rating: "safe",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

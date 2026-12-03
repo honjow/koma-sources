@@ -8,7 +8,7 @@ const CLIENT: &str = "Koma-Source-badmachinery/0.1.0";
 const HAS_SETTINGS: bool = true;
 const HAS_FILTERS: bool = true;
 const ORDER_KEY: &str = "chapterOrder_badmachinery";
-const DESCRIPTION: &str = "British cartoonist John Allison’s personal comics site publishes English-language webcomics about small-town life and mysteries.";
+const DESCRIPTION: &str = "Serialized comic archive by British cartoonist John Allison, collecting British-humored small-town mystery and detective stories including Circus Windows and Solver.";
 const METADATA: &[u8] = include_bytes!("../metadata.json");
 const SOURCE_INFO: SourceInfo = SourceInfo {
     id: ID,

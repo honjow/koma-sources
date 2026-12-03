@@ -35,11 +35,11 @@ static mut SELECT_BUFFER: [u8; 4096] = [0; 4096];
 const SOURCE_INFO: SourceInfo = SourceInfo {
     id: "com.webtoons.koma",
     name: "WEBTOON (English)",
-    version: "0.1.14",
+    version: "0.1.15",
     api_version: "0.2",
     language: "en",
     author: "Koma source contributors",
-    description: "WEBTOON's English edition carries contracted and translated webcomic series, alongside creator-published works on CANVAS.",
+    description: "English-language vertical comics range from translated Korean long-runners to romance, fantasy, and action series that creators publish on CANVAS. Public still-image episodes are readable here. Fast Pass episodes require Coins in the WEBTOON app.",
     content_rating: "unknown",
 };
 

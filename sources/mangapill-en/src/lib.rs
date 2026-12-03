@@ -31,7 +31,7 @@ const METADATA: &[u8] = include_bytes!("../metadata.json");
 const SOURCE_INFO: SourceInfo = SourceInfo {
     id: "com.mangapill.en.koma", name: "Mangapill", language: "en",
     version: env!("CARGO_PKG_VERSION"), api_version: "0.2",
-    description: "MangaPill is a comics site focused on English translations of Japanese manga, including ongoing and completed series, one-shots and some fan comics.",
+    description: "New chapters of Japanese manga sit alongside older completed series in English translation. There are also one-shots and fan comics when you want something you can read in one sitting.",
     author: "Koma source contributors", content_rating: "mixed",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

@@ -10,11 +10,11 @@
     "ko": "LeerCapitulo"
   },
   "localizedDescriptions": {
-    "zh-Hans": "西班牙语漫画网站，收录日本漫画、韩国条漫与中国网络漫画的西班牙语译本，涵盖冒险与奇幻等类型。",
-    "zh-Hant": "西班牙語漫畫網站，收錄日本漫畫、韓國條漫與中國網路漫畫的西班牙語譯本，涵蓋冒險與奇幻等類型。",
-    "en": "LeerCapitulo is a Spanish-language comics site with translations of Japanese manga, Korean webtoons and Chinese webcomics, including adventure and fantasy titles.",
-    "ja": "日本の漫画、韓国のウェブトゥーン、中国のウェブ漫画をスペイン語訳で掲載する漫画サイト。冒険やファンタジーなどを扱う。",
-    "ko": "일본 만화, 한국 웹툰, 중국 웹 만화의 스페인어 번역본을 수록하는 만화 사이트로, 모험과 판타지 등 여러 장르를 다룬다."
+    "zh-Hans": "西语读者能在这里读到日漫长篇，也能接着追韩国末世条漫或中国修炼连载。三地作品以西班牙语译本收录。",
+    "zh-Hant": "西語讀者在這裡能讀到日漫長篇，也能接著追韓國末日條漫或中國修練連載。三地作品都以西班牙語譯本收錄。",
+    "en": "Spanish translations run from long Japanese manga series to Korean post-apocalyptic webtoons and Chinese cultivation comics, with plenty of serialized adventure along the way.",
+    "ja": "日本の長編漫画、韓国の終末世界を描くウェブトゥーン、中国の修仙連載がスペイン語訳で読める。",
+    "ko": "일본 장편 만화부터 한국의 포스트 아포칼립스 웹툰, 중국의 수련 판타지 연재까지 스페인어 번역본으로 읽을 수 있다."
   },
   "requestLimits": [
     {
@@ -80,11 +80,11 @@
         "ko": "LeerCapitulo"
       },
       "source.description": {
-        "zh-Hans": "西班牙语漫画网站，收录日本漫画、韩国条漫与中国网络漫画的西班牙语译本，涵盖冒险与奇幻等类型。",
-        "zh-Hant": "西班牙語漫畫網站，收錄日本漫畫、韓國條漫與中國網路漫畫的西班牙語譯本，涵蓋冒險與奇幻等類型。",
-        "en": "LeerCapitulo is a Spanish-language comics site with translations of Japanese manga, Korean webtoons and Chinese webcomics, including adventure and fantasy titles.",
-        "ja": "日本の漫画、韓国のウェブトゥーン、中国のウェブ漫画をスペイン語訳で掲載する漫画サイト。冒険やファンタジーなどを扱う。",
-        "ko": "일본 만화, 한국 웹툰, 중국 웹 만화의 스페인어 번역본을 수록하는 만화 사이트로, 모험과 판타지 등 여러 장르를 다룬다."
+        "zh-Hans": "西语读者能在这里读到日漫长篇，也能接着追韩国末世条漫或中国修炼连载。三地作品以西班牙语译本收录。",
+        "zh-Hant": "西語讀者在這裡能讀到日漫長篇，也能接著追韓國末日條漫或中國修練連載。三地作品都以西班牙語譯本收錄。",
+        "en": "Spanish translations run from long Japanese manga series to Korean post-apocalyptic webtoons and Chinese cultivation comics, with plenty of serialized adventure along the way.",
+        "ja": "日本の長編漫画、韓国の終末世界を描くウェブトゥーン、中国の修仙連載がスペイン語訳で読める。",
+        "ko": "일본 장편 만화부터 한국의 포스트 아포칼립스 웹툰, 중국의 수련 판타지 연재까지 스페인어 번역본으로 읽을 수 있다."
       },
       "listing.popular": {
         "zh-Hans": "热门",
@@ -1051,13 +1051,13 @@
   "presentation": {
     "texts": {
       "description": {
-        "zh-Hans": "西班牙语漫画网站，收录日本漫画、韩国条漫与中国网络漫画的西班牙语译本，涵盖冒险与奇幻等类型。",
-        "zh-Hant": "西班牙語漫畫網站，收錄日本漫畫、韓國條漫與中國網路漫畫的西班牙語譯本，涵蓋冒險與奇幻等類型。",
-        "en": "LeerCapitulo is a Spanish-language comics site with translations of Japanese manga, Korean webtoons and Chinese webcomics, including adventure and fantasy titles.",
-        "ja": "日本の漫画、韓国のウェブトゥーン、中国のウェブ漫画をスペイン語訳で掲載する漫画サイト。冒険やファンタジーなどを扱う。",
-        "ko": "일본 만화, 한국 웹툰, 중국 웹 만화의 스페인어 번역본을 수록하는 만화 사이트로, 모험과 판타지 등 여러 장르를 다룬다."
+        "zh-Hans": "西语读者能在这里读到日漫长篇，也能接着追韩国末世条漫或中国修炼连载。三地作品以西班牙语译本收录。",
+        "zh-Hant": "西語讀者在這裡能讀到日漫長篇，也能接著追韓國末日條漫或中國修練連載。三地作品都以西班牙語譯本收錄。",
+        "en": "Spanish translations run from long Japanese manga series to Korean post-apocalyptic webtoons and Chinese cultivation comics, with plenty of serialized adventure along the way.",
+        "ja": "日本の長編漫画、韓国の終末世界を描くウェブトゥーン、中国の修仙連載がスペイン語訳で読める。",
+        "ko": "일본 장편 만화부터 한국의 포스트 아포칼립스 웹툰, 중국의 수련 판타지 연재까지 스페인어 번역본으로 읽을 수 있다."
       }
     }
   },
-  "version": "0.1.2"
+  "version": "0.1.3"
 }

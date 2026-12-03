@@ -34,7 +34,7 @@ const SITE: &str = "https://idol.gravureprincess.date";
 const LANGUAGE: &str = "ja";
 const METADATA: &[u8] = include_bytes!("../metadata.json");
 const SOURCE_INFO: SourceInfo = info("com.idolgravureprincessdate.koma", "Idol.gravureprincess.date",
-    "Idol Gravure is an archive of Japanese magazine photography, collecting idol and voice actor portraits from seinen manga magazines and voice acting publications.");
+    "Back issues of Japanese seinen manga and voice-acting magazines are the draw here, with idol photo spreads and voice-actor portraits that trace changing studio and styling trends. Includes adult content.");
 const SOURCE_CAPS: SourceCapabilities = CAPS;
 const LISTINGS: &[(&str, bool, bool)] = &[("latest", true, false)];
 const PAGE_SIZE: usize = 25;

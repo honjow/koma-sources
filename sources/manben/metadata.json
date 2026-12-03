@@ -1,38 +1,47 @@
 {
-  "version": "0.1.6",
-  "comments": {"version": 1, "scopes": ["manga"]},
- "homepage":"https://www.manben.com",
- "localizedNames":{"zh-Hans":"漫本","zh-Hant":"漫本","en":"Manben"},
+  "version": "0.1.7",
+  "comments": {
+    "version": 1,
+    "scopes": [
+      "manga"
+    ]
+  },
+  "homepage": "https://www.manben.com",
+  "localizedNames": {
+    "zh-Hans": "漫本",
+    "zh-Hant": "漫本",
+    "en": "Manben"
+  },
   "localization": {
     "version": 1,
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "漫本是中国原创网络漫画发行平台，刊载本土漫画工作室的长篇连载，题材包括武侠、玄幻与言情。",
-        "zh-Hant": "漫本是中國原創網路漫畫發行平台，刊載本土漫畫工作室的長篇連載，題材包括武俠、玄幻與言情。",
-        "en": "Manben is a Chinese publisher of original webcomics, including long-running martial arts, fantasy and romance series by local studios.",
-        "ja": "漫本は中国のオリジナルウェブ漫画配信サイト。国内の制作スタジオによる武侠、ファンタジー、恋愛などの長期連載を掲載する。",
-        "ko": "만번은 중국의 오리지널 웹 만화 발행 플랫폼으로, 현지 만화 제작사의 무협, 판타지, 로맨스 장편 연재작을 게재한다."
+        "zh-Hans": "原创连载从取材《山海经》的奇幻、修炼成长的玄幻，写到民国背景的爱情故事。许多作品是中国漫画作者和工作室创作的分话长篇。",
+        "zh-Hant": "原創連載從取材《山海經》的奇幻、修練成長的玄幻，一路寫到民國背景的愛情故事。許多作品是中國漫畫作者與工作室創作的分話長篇。",
+        "en": "Original Chinese serials range from fantasy inspired by the Classic of Mountains and Seas and tales of cultivation to romances set in Republican-era China. Many are long-form stories by Chinese creators and studios.",
+        "ja": "『山海経』に着想を得たファンタジー、修行で成長する玄幻もの、民国時代を舞台にした恋愛ものまで、中国の漫画家や制作スタジオによるオリジナル長編が並ぶ。",
+        "ko": "《산해경》에서 영감을 얻은 판타지와 수련 성장물, 중화민국 시기를 배경으로 한 로맨스까지 중국 작가와 만화 스튜디오가 만든 오리지널 장편 연재를 만날 수 있다."
       }
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "漫本是中国原创网络漫画发行平台，刊载本土漫画工作室的长篇连载，题材包括武侠、玄幻与言情。",
-    "zh-Hant": "漫本是中國原創網路漫畫發行平台，刊載本土漫畫工作室的長篇連載，題材包括武俠、玄幻與言情。",
-    "en": "Manben is a Chinese publisher of original webcomics, including long-running martial arts, fantasy and romance series by local studios.",
-    "ja": "漫本は中国のオリジナルウェブ漫画配信サイト。国内の制作スタジオによる武侠、ファンタジー、恋愛などの長期連載を掲載する。",
-    "ko": "만번은 중국의 오리지널 웹 만화 발행 플랫폼으로, 현지 만화 제작사의 무협, 판타지, 로맨스 장편 연재작을 게재한다."
+    "zh-Hans": "原创连载从取材《山海经》的奇幻、修炼成长的玄幻，写到民国背景的爱情故事。许多作品是中国漫画作者和工作室创作的分话长篇。",
+    "zh-Hant": "原創連載從取材《山海經》的奇幻、修練成長的玄幻，一路寫到民國背景的愛情故事。許多作品是中國漫畫作者與工作室創作的分話長篇。",
+    "en": "Original Chinese serials range from fantasy inspired by the Classic of Mountains and Seas and tales of cultivation to romances set in Republican-era China. Many are long-form stories by Chinese creators and studios.",
+    "ja": "『山海経』に着想を得たファンタジー、修行で成長する玄幻もの、民国時代を舞台にした恋愛ものまで、中国の漫画家や制作スタジオによるオリジナル長編が並ぶ。",
+    "ko": "《산해경》에서 영감을 얻은 판타지와 수련 성장물, 중화민국 시기를 배경으로 한 로맨스까지 중국 작가와 만화 스튜디오가 만든 오리지널 장편 연재를 만날 수 있다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hant",
     "texts": {
       "description": {
-        "zh-Hans": "漫本是中国原创网络漫画发行平台，刊载本土漫画工作室的长篇连载，题材包括武侠、玄幻与言情。",
-        "zh-Hant": "漫本是中國原創網路漫畫發行平台，刊載本土漫畫工作室的長篇連載，題材包括武俠、玄幻與言情。",
-        "en": "Manben is a Chinese publisher of original webcomics, including long-running martial arts, fantasy and romance series by local studios.",
-        "ja": "漫本は中国のオリジナルウェブ漫画配信サイト。国内の制作スタジオによる武侠、ファンタジー、恋愛などの長期連載を掲載する。",
-        "ko": "만번은 중국의 오리지널 웹 만화 발행 플랫폼으로, 현지 만화 제작사의 무협, 판타지, 로맨스 장편 연재작을 게재한다."
+        "zh-Hans": "原创连载从取材《山海经》的奇幻、修炼成长的玄幻，写到民国背景的爱情故事。许多作品是中国漫画作者和工作室创作的分话长篇。",
+        "zh-Hant": "原創連載從取材《山海經》的奇幻、修練成長的玄幻，一路寫到民國背景的愛情故事。許多作品是中國漫畫作者與工作室創作的分話長篇。",
+        "en": "Original Chinese serials range from fantasy inspired by the Classic of Mountains and Seas and tales of cultivation to romances set in Republican-era China. Many are long-form stories by Chinese creators and studios.",
+        "ja": "『山海経』に着想を得たファンタジー、修行で成長する玄幻もの、民国時代を舞台にした恋愛ものまで、中国の漫画家や制作スタジオによるオリジナル長編が並ぶ。",
+        "ko": "《산해경》에서 영감을 얻은 판타지와 수련 성장물, 중화민국 시기를 배경으로 한 로맨스까지 중국 작가와 만화 스튜디오가 만든 오리지널 장편 연재를 만날 수 있다."
       }
     }
   }

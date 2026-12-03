@@ -5,7 +5,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     language: "pt-BR",
     version: env!("CARGO_PKG_VERSION"),
     api_version: "0.2",
-    description: "The Brazilian Portuguese section of Comic Fury, an independent webcomic hosting community, lists comics published in Brazilian Portuguese on sites run by their creators.",
+    description: "Creators serialize Brazilian Portuguese originals and fan comics on their own Comic Fury sites, with stories ranging from everyday life to fantasy adventures.",
     author: "Koma source contributors",
     content_rating: "unknown",
 };

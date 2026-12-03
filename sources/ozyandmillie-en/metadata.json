@@ -2,7 +2,7 @@
   "id": "com.ozyandmillie.en.koma",
   "sourceId": "com.ozyandmillie.en.koma",
   "name": "Ozy and Millie",
-  "version": "0.1.3",
+  "version": "0.1.4",
   "language": "en",
   "homepage": "https://ozyandmillie.org/1998/index.html",
   "author": "Koma source contributors",
@@ -39,11 +39,11 @@
         "ko": "Ozy and Millie"
       },
       "description": {
-        "zh-Hans": "《Ozy and Millie》是以两只拟人狐狸为主角的英文网络漫画，题材包括校园生活、家庭关系和社会讽刺。",
-        "zh-Hant": "《Ozy and Millie》是以兩隻擬人狐狸為主角的英文網路漫畫，題材包括校園生活、家庭關係和社會諷刺。",
-        "en": "Ozy and Millie is an English-language webcomic about two anthropomorphic foxes. Its strips cover school life, family relationships, and social satire.",
-        "ja": "『Ozy and Millie』は擬人化された二匹のキツネを主人公とする英語のウェブ漫画で、学校生活や家族関係、社会風刺を扱う。",
-        "ko": "《Ozy and Millie》는 의인화된 여우 두 마리가 주인공인 영어 웹만화로, 학교생활과 가족 관계, 사회 풍자를 다룬다."
+        "zh-Hans": "狐狸米莉总爱闯祸，奥兹习惯先想一想，他那位龙养父又总有一套古怪的道理。达娜·辛普森用这群角色聊上学、长大和社会规矩。收录 1998 至 2008 年的英文条漫。",
+        "zh-Hant": "狐狸米莉總愛闖禍，奧茲習慣先想一想，他那位龍養父又總有一套古怪的道理。達娜・辛普森透過這群角色聊上學、長大和社會規矩。收錄 1998 至 2008 年的英文條漫。",
+        "en": "Millie charges into trouble, Ozy thinks things through, and his dragon dad always has an odd bit of wisdom to offer. Dana Simpson uses the two young foxes to poke at school, growing up, and grown-up rules. The English archive runs from 1998 to 2008.",
+        "ja": "トラブルに飛び込むミリーと、まず考えるオジーは二匹の子ギツネ。オジーの養父のドラゴンも、変わった人生訓を聞かせてくれる。ダナ・シンプソンが学校や成長、世間のルールを描いた1998～2008年の英語漫画。",
+        "ko": "사고를 치고 보는 밀리와 먼저 생각하는 오지는 어린 여우다. 용인 오지의 양아버지는 늘 엉뚱한 인생 지혜를 들려준다. 데이나 심프슨이 학교생활과 성장, 어른들의 규칙을 그린 1998~2008년 영어 연재를 담았다."
       }
     }
   },
@@ -241,11 +241,11 @@
         "ko": "최신순"
       },
       "source.description": {
-        "zh-Hans": "《Ozy and Millie》是以两只拟人狐狸为主角的英文网络漫画，题材包括校园生活、家庭关系和社会讽刺。",
-        "zh-Hant": "《Ozy and Millie》是以兩隻擬人狐狸為主角的英文網路漫畫，題材包括校園生活、家庭關係和社會諷刺。",
-        "en": "Ozy and Millie is an English-language webcomic about two anthropomorphic foxes. Its strips cover school life, family relationships, and social satire.",
-        "ja": "『Ozy and Millie』は擬人化された二匹のキツネを主人公とする英語のウェブ漫画で、学校生活や家族関係、社会風刺を扱う。",
-        "ko": "《Ozy and Millie》는 의인화된 여우 두 마리가 주인공인 영어 웹만화로, 학교생활과 가족 관계, 사회 풍자를 다룬다."
+        "zh-Hans": "狐狸米莉总爱闯祸，奥兹习惯先想一想，他那位龙养父又总有一套古怪的道理。达娜·辛普森用这群角色聊上学、长大和社会规矩。收录 1998 至 2008 年的英文条漫。",
+        "zh-Hant": "狐狸米莉總愛闖禍，奧茲習慣先想一想，他那位龍養父又總有一套古怪的道理。達娜・辛普森透過這群角色聊上學、長大和社會規矩。收錄 1998 至 2008 年的英文條漫。",
+        "en": "Millie charges into trouble, Ozy thinks things through, and his dragon dad always has an odd bit of wisdom to offer. Dana Simpson uses the two young foxes to poke at school, growing up, and grown-up rules. The English archive runs from 1998 to 2008.",
+        "ja": "トラブルに飛び込むミリーと、まず考えるオジーは二匹の子ギツネ。オジーの養父のドラゴンも、変わった人生訓を聞かせてくれる。ダナ・シンプソンが学校や成長、世間のルールを描いた1998～2008年の英語漫画。",
+        "ko": "사고를 치고 보는 밀리와 먼저 생각하는 오지는 어린 여우다. 용인 오지의 양아버지는 늘 엉뚱한 인생 지혜를 들려준다. 데이나 심프슨이 학교생활과 성장, 어른들의 규칙을 그린 1998~2008년 영어 연재를 담았다."
       },
       "status.unknown": {
         "zh-Hans": "未标明",
@@ -273,10 +273,10 @@
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "《Ozy and Millie》是以两只拟人狐狸为主角的英文网络漫画，题材包括校园生活、家庭关系和社会讽刺。",
-    "zh-Hant": "《Ozy and Millie》是以兩隻擬人狐狸為主角的英文網路漫畫，題材包括校園生活、家庭關係和社會諷刺。",
-    "en": "Ozy and Millie is an English-language webcomic about two anthropomorphic foxes. Its strips cover school life, family relationships, and social satire.",
-    "ja": "『Ozy and Millie』は擬人化された二匹のキツネを主人公とする英語のウェブ漫画で、学校生活や家族関係、社会風刺を扱う。",
-    "ko": "《Ozy and Millie》는 의인화된 여우 두 마리가 주인공인 영어 웹만화로, 학교생활과 가족 관계, 사회 풍자를 다룬다."
+    "zh-Hans": "狐狸米莉总爱闯祸，奥兹习惯先想一想，他那位龙养父又总有一套古怪的道理。达娜·辛普森用这群角色聊上学、长大和社会规矩。收录 1998 至 2008 年的英文条漫。",
+    "zh-Hant": "狐狸米莉總愛闖禍，奧茲習慣先想一想，他那位龍養父又總有一套古怪的道理。達娜・辛普森透過這群角色聊上學、長大和社會規矩。收錄 1998 至 2008 年的英文條漫。",
+    "en": "Millie charges into trouble, Ozy thinks things through, and his dragon dad always has an odd bit of wisdom to offer. Dana Simpson uses the two young foxes to poke at school, growing up, and grown-up rules. The English archive runs from 1998 to 2008.",
+    "ja": "トラブルに飛び込むミリーと、まず考えるオジーは二匹の子ギツネ。オジーの養父のドラゴンも、変わった人生訓を聞かせてくれる。ダナ・シンプソンが学校や成長、世間のルールを描いた1998～2008年の英語漫画。",
+    "ko": "사고를 치고 보는 밀리와 먼저 생각하는 오지는 어린 여우다. 용인 오지의 양아버지는 늘 엉뚱한 인생 지혜를 들려준다. 데이나 심프슨이 학교생활과 성장, 어른들의 규칙을 그린 1998~2008년 영어 연재를 담았다."
   }
 }
