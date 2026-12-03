@@ -4364,6 +4364,16 @@ dependencies = [
 ]
 
 [[package]]
+name = "koma_skindeep_en_source"
+version = "0.1.0"
+dependencies = [
+ "dlmalloc",
+ "koma_source_sdk",
+ "serde_json",
+ "url",
+]
+
+[[package]]
 name = "koma_skvcosplay_de_source"
 version = "0.1.2"
 dependencies = [
@@ -4508,6 +4518,16 @@ dependencies = [
 [[package]]
 name = "koma_swordscomic_en_source"
 version = "0.1.3"
+dependencies = [
+ "dlmalloc",
+ "koma_source_sdk",
+ "serde_json",
+ "url",
+]
+
+[[package]]
+name = "koma_tamberlane_en_source"
+version = "0.1.0"
 dependencies = [
  "dlmalloc",
  "koma_source_sdk",
@@ -4873,6 +4893,16 @@ dependencies = [
 [[package]]
 name = "koma_woaimanhua_source"
 version = "0.1.6"
+dependencies = [
+ "dlmalloc",
+ "koma_source_sdk",
+ "serde_json",
+ "url",
+]
+
+[[package]]
+name = "koma_wondermark_en_source"
+version = "0.1.0"
 dependencies = [
  "dlmalloc",
  "koma_source_sdk",

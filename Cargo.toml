@@ -419,5 +419,8 @@ members = [
   "sources/bloglaurel-fr",
   "sources/willtirando-pt-br",
   "sources/bichinhosdejardim-pt-br",
+  "sources/tamberlane-en",
+  "sources/wondermark-en",
+  "sources/skindeep-en",
   "image-processors/coronaex-tiles",
 ]

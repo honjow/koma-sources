@@ -434,6 +434,9 @@ freefall-en|freefall-en|false|1.5.5
 bloglaurel-fr|bloglaurel-fr|false|1.5.5
 willtirando-pt-br|willtirando-pt-br|false|1.5.5
 bichinhosdejardim-pt-br|bichinhosdejardim-pt-br|false|1.5.5
+tamberlane-en|tamberlane-en|false|1.5.5
+wondermark-en|wondermark-en|false|1.5.5
+skindeep-en|skindeep-en|false|1.5.5
 '
 
 SOURCE_APP_VERSION_RE='^(0|[1-9][0-9]{0,8})\.(0|[1-9][0-9]{0,8})\.(0|[1-9][0-9]{0,8})$'

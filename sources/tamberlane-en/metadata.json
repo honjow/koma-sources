@@ -1,0 +1,55 @@
+{
+  "id": "com.tamberlanecomic.en",
+  "sourceId": "com.tamberlanecomic.en",
+  "name": "Tamberlane",
+  "version": "0.1.0",
+  "language": "en",
+  "homepage": "https://www.tamberlanecomic.com/",
+  "nsfw": false,
+  "contentRating": "safe",
+  "minAppVersion": "1.5.5",
+  "icon": "icon.png",
+  "description": "In the woodland critter town of Treehollow, humans are spoken of only in whispers—until a storm leaves a lone human child in the care of Belfry, an anxious, big-hearted bat. As Tamberlane grows, secrets beyond the border begin to unravel. Drawn by Caytlin Vilbrandt and co-written with Ari Noble since 2016, collecting five chapters and interludes.",
+  "chapterOrder": "oldest_first",
+  "capabilities": {
+    "filters": false
+  },
+  "useSearchForFilters": false,
+  "localization": {
+    "version": 1,
+    "defaultLocale": "en",
+    "messages": {
+      "source.description": {
+        "zh-Hans": "动物小镇 Treehollow 对“人类”讳莫如深，善良又冒失的蝙蝠 Belfry 却在暴风雨夜收养了一名只会喊自己名字的人类幼童。随孩子渐渐长大，镇外禁忌“境外”与她的身世秘密也一点点浮现。由 Caytlin Vilbrandt 编绘、Ari Noble 共同编剧，自 2016 年连载至今，收录五章正篇与间页。",
+        "zh-Hant": "動物小鎮 Treehollow 對「人類」諱莫如深，善良又冒失的蝙蝠 Belfry 卻在暴風雨夜收養了一名只會喊自己名字的人類幼童。隨孩子漸漸長大，鎮外禁忌「境外」與她的身世秘密也一點點浮現。由 Caytlin Vilbrandt 編繪、Ari Noble 共同編劇，自 2016 年連載至今，收錄五章正篇與間頁。",
+        "en": "In the woodland critter town of Treehollow, humans are spoken of only in whispers—until a storm leaves a lone human child in the care of Belfry, an anxious, big-hearted bat. As Tamberlane grows, secrets beyond the border begin to unravel. Drawn by Caytlin Vilbrandt and co-written with Ari Noble since 2016, collecting five chapters and interludes.",
+        "ja": "森の動物たちが暮らすトリーホロウでは「人間」は禁忌の存在だったが、心優しいコウモリのベルフリーは嵐の夜に出会った人間の幼子タンバーレインを育てることにする。成長とともに町の境界の外に隠された謎が浮かび上がる、ケイトリン・ヴィルブラント作画・アリ・ノーブル共同脚本のファンタジー群像劇（本編5章と間話を収録）。",
+        "ko": "숲속 동물 마을 트리할로에서는 ‘인간’을 금기처럼 여기지만, 마음 여리고 서툰 박쥐 벨프리는 폭풍 치던 밤 홀로 남겨진 인간 아이 탬벌레인을 품에 거둔다. 아이가 자라며 마을 밖 금단의 땅을 둘러싼 비밀도 서서히 드러난다. 케이틀린 빌브란트·아리 노블이 2016년부터 연재 중인 본편 5장과 막간을 수록했다."
+      },
+      "listing.popular": {
+        "zh-Hans": "作品",
+        "zh-Hant": "作品",
+        "en": "Comic",
+        "ja": "作品",
+        "ko": "작품"
+      }
+    }
+  },
+  "assetProvenance": {
+    "icon": {
+      "sourceUrl": "https://www.tamberlanecomic.com/apple-touch-icon.png",
+      "originalFile": "assets/apple-touch-icon.png",
+      "originalDimensions": [
+        180,
+        180
+      ],
+      "originalSha256": "435870e2878d6e228abb27dd63314c694f6f5b675c978c7af82a420061e33b84",
+      "processing": "官网 PNG 原件逐字节保留。",
+      "outputDimensions": [
+        180,
+        180
+      ],
+      "outputSha256": "435870e2878d6e228abb27dd63314c694f6f5b675c978c7af82a420061e33b84"
+    }
+  }
+}
