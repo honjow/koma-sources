@@ -13,3 +13,8 @@
 
 - 直接逐字节恢复留存原图标 assets/previous-icon.png（192×192 RGB）为 icon.png，保留原紧凑加粗 MissKON 字标。
 - 成品：`icon.png`（192×192 RGB，SHA-256 `420b8aaccf5ae5bd2e952e56d43fc52b4450b5997ffbe11b49680818deff30ff`）。
+
+## 0.1.5 高清图标重构与版本恢复（2026-12-03）
+
+- 保持 #BF360C 砖红底，对照官网 64×64 favicon.ico 改用锁定统一基线/顶线的锐利平切无衬线字形矢量重构「MissKON」。
+- 成品：`icon.png`（512×512 RGBA，SHA-256 `79cdf0e1a2c56b90f85130b8e0ec064bcaa1d620e3acd29035a07f0f671800a3`）。

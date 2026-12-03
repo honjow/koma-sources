@@ -1449,7 +1449,7 @@ dependencies = [
 
 [[package]]
 name = "koma_baobua_source"
-version = "0.1.4"
+version = "0.1.5"
 dependencies = [
  "dlmalloc",
  "koma_source_sdk",
@@ -2082,7 +2082,7 @@ dependencies = [
 
 [[package]]
 name = "koma_cospix_en_source"
-version = "0.1.6"
+version = "0.1.7"
 dependencies = [
  "dlmalloc",
  "koma_source_sdk",
@@ -2425,7 +2425,7 @@ dependencies = [
 
 [[package]]
 name = "koma_familycouncil_zh_hant_source"
-version = "0.1.6"
+version = "0.1.7"
 dependencies = [
  "dlmalloc",
  "koma_source_sdk",
@@ -3771,7 +3771,7 @@ dependencies = [
 
 [[package]]
 name = "koma_mh160_source"
-version = "0.1.21"
+version = "0.1.22"
 dependencies = [
  "koma_source_sdk",
 ]
@@ -3795,7 +3795,7 @@ dependencies = [
 
 [[package]]
 name = "koma_misskon_source"
-version = "0.1.4"
+version = "0.1.5"
 dependencies = [
  "dlmalloc",
  "koma_source_sdk",
@@ -4295,7 +4295,7 @@ dependencies = [
 
 [[package]]
 name = "koma_questionablecontent_en_source"
-version = "0.1.6"
+version = "0.1.7"
 dependencies = [
  "dlmalloc",
  "koma_source_sdk",
@@ -4502,7 +4502,7 @@ dependencies = [
 
 [[package]]
 name = "koma_skvcosplay_de_source"
-version = "0.1.4"
+version = "0.1.5"
 dependencies = [
  "dlmalloc",
  "koma_source_sdk",
@@ -4867,7 +4867,7 @@ dependencies = [
 
 [[package]]
 name = "koma_upcomingconsphotos_en_source"
-version = "0.1.6"
+version = "0.1.7"
 dependencies = [
  "dlmalloc",
  "koma_source_sdk",
@@ -4901,7 +4901,7 @@ dependencies = [
 
 [[package]]
 name = "koma_voyceme_source"
-version = "0.1.6"
+version = "0.1.7"
 dependencies = [
  "dlmalloc",
  "koma_source_sdk",

@@ -13,3 +13,9 @@
 
 - 从官网 16×16 原件 assets/official.ico 提取原帧无损保存为 16×16 PNG，保留紧凑 skV 原始像素。
 - 成品：`icon.png`（16×16 RGB，SHA-256 `b1fbb7b3bb4e4a516607bdcb20415473e6f743cb730d16610474a09626e8d803`）。
+
+## 0.1.5 高清图标重构与版本恢复（2026-12-03）
+
+- 优先采用官网正版 android-chrome-256x256.png（#45B33B 绿底 + 22×9 官方像素方格字形，归档为 assets/official-256.png），零误差重建至 512×512 锐利方格图标。
+- 官网原件归档：[`android-chrome-256x256.png`](https://skv-net.ch/images/style-8/android-chrome-256x256.png) 保存为 `assets/official-256.png`（256×256 PNG，SHA-256 `14488a16aff22a184d5aa8f0ab5c77bf50caae46c43987e9e9c32ab525d6e605`）。
+- 成品：`icon.png`（512×512 RGBA，SHA-256 `d612bf5788039e66043caa549107d9b1c63215aa60a549a45416f0a0ae5643b4`）。

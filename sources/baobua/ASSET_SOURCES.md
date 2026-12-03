@@ -11,3 +11,8 @@ No extra rounded mask, shadow, border or background was applied. The packaged ic
 
 - 从官网 original 148×29 解码后裁取左端完整 27×29 调色板像素块，水平居中置于 29×29 RGBA 透明正方形（保留完整渐变与原始像素，停止使用歪斜矢量重绘）。
 - 成品：`icon.png`（29×29 RGBA，SHA-256 `d9467efa0ae254ff7cb4602b075b62de10fc6bb57d5b3c5febe0ca356165bd69`）。
+
+## 0.1.5 高清图标重构与版本恢复（2026-12-03）
+
+- 基于留存原件 assets/official.png（实际图案区 27×29 居中至 32×32）按 16× 整数倍最近邻无损放大重建 512×512 高清像素版本，完整保留右渐淡半透明像素。
+- 成品：`icon.png`（512×512 RGBA，SHA-256 `b222bf90efd4f09aba57a649bef115324914377975a3457acdf90f5a1b4fb1e7`）。
