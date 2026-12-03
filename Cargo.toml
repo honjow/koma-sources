@@ -425,5 +425,8 @@ members = [
   "sources/sofiaeotto-pt-br",
   "sources/hatopop-ja",
   "sources/breakingcatnews-en",
+  "sources/humorme-fr",
+  "sources/mamekichimameko-ja",
+  "sources/umsabadoqualquer-pt-br",
   "image-processors/coronaex-tiles",
 ]

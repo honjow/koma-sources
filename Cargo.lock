@@ -2968,6 +2968,17 @@ dependencies = [
 ]
 
 [[package]]
+name = "koma_humorme_fr_source"
+version = "0.1.0"
+dependencies = [
+ "dlmalloc",
+ "koma_source_sdk",
+ "serde",
+ "serde_json",
+ "url",
+]
+
+[[package]]
 name = "koma_ichicomi_ja_source"
 version = "0.1.2"
 dependencies = [
@@ -3351,6 +3362,16 @@ dependencies = [
 
 [[package]]
 name = "koma_maliki_fr_source"
+version = "0.1.0"
+dependencies = [
+ "dlmalloc",
+ "koma_source_sdk",
+ "serde_json",
+ "url",
+]
+
+[[package]]
+name = "koma_mamekichimameko_ja_source"
 version = "0.1.0"
 dependencies = [
  "dlmalloc",
@@ -4743,6 +4764,18 @@ dependencies = [
  "dlmalloc",
  "koma_source_sdk",
  "serde_json",
+ "url",
+]
+
+[[package]]
+name = "koma_umsabadoqualquer_pt_br_source"
+version = "0.1.0"
+dependencies = [
+ "dlmalloc",
+ "koma_source_sdk",
+ "serde",
+ "serde_json",
+ "unicode-normalization",
  "url",
 ]
 

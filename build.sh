@@ -440,6 +440,9 @@ skindeep-en|skindeep-en|false|1.5.5
 sofiaeotto-pt-br|sofiaeotto-pt-br|false|1.5.5
 hatopop-ja|hatopop-ja|false|1.5.5
 breakingcatnews-en|breakingcatnews-en|false|1.5.5
+humorme-fr|humorme-fr|false|1.5.5
+mamekichimameko-ja|mamekichimameko-ja|false|1.5.5
+umsabadoqualquer-pt-br|umsabadoqualquer-pt-br|false|1.5.5
 '
 
 SOURCE_APP_VERSION_RE='^(0|[1-9][0-9]{0,8})\.(0|[1-9][0-9]{0,8})\.(0|[1-9][0-9]{0,8})$'
