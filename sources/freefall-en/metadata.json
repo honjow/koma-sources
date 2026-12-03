@@ -1,0 +1,53 @@
+{
+  "id": "com.purrsia.freefall.en.koma",
+  "sourceId": "com.purrsia.freefall.en.koma",
+  "name": "Freefall",
+  "version": "0.1.0",
+  "language": "en",
+  "homepage": "https://freefall.purrsia.com/",
+  "nsfw": false,
+  "contentRating": "suggestive",
+  "minAppVersion": "1.5.5",
+  "icon": "icon.png",
+  "description": "Freefall is an English-language science fiction strip that Mark Stanley began publishing in 1998. It follows a spaceship crew that includes Florence, a wolf engineer, Sam, an alien, and Helix, a robot.",
+  "useSearchForFilters": false,
+  "localization": {
+    "version": 1,
+    "defaultLocale": "en",
+    "messages": {
+      "source.description": {
+        "zh-Hans": "《Freefall》是 Mark Stanley 自 1998 年起发表的英语科幻条漫。作品描绘飞船船员的生活，主要角色包括狼工程师 Florence、外星人 Sam 和机器人 Helix。",
+        "zh-Hant": "《Freefall》是 Mark Stanley 自 1998 年起發表的英語科幻條漫。作品描寫太空船船員的生活，主要角色包括狼工程師 Florence、外星人 Sam 和機器人 Helix。",
+        "en": "Freefall is an English-language science fiction strip that Mark Stanley began publishing in 1998. It follows a spaceship crew that includes Florence, a wolf engineer, Sam, an alien, and Helix, a robot.",
+        "ja": "『Freefall』は、マーク・スタンリーが1998年に発表を始めた英語のSFコミック・ストリップ。オオカミの技術者フローレンス、異星人のサム、ロボットのヘリックスら宇宙船の乗組員を描く。",
+        "ko": "《Freefall》은 마크 스탠리가 1998년부터 발표한 영어 SF 연재 만화다. 늑대 엔지니어 플로렌스, 외계인 샘, 로봇 헬릭스 등 우주선 승무원들의 이야기를 다룬다."
+      },
+      "listing.popular": {
+        "zh-Hans": "作品",
+        "zh-Hant": "作品",
+        "en": "Comics",
+        "es": "Catálogo",
+        "de": "Werke",
+        "ja": "作品",
+        "ko": "작품"
+      }
+    }
+  },
+  "assetProvenance": {
+    "icon": {
+      "sourceUrl": "https://freefall.purrsia.com/fflogo.gif",
+      "originalFile": "assets/fflogo.gif",
+      "originalDimensions": [
+        100,
+        90
+      ],
+      "originalSha256": "615750e1178fe32bb10446b73c456afc856b1ffa94a5bfd9163d4c41507463b6",
+      "processing": "官方 GIF 保留 100×90 原始画面、白底和字样，上下各补 5 px 透明后无损存为 PNG。",
+      "outputDimensions": [
+        100,
+        100
+      ],
+      "outputSha256": "d3d3a2f828ab2744868c61ee52855d263602c51bb2ba13463c06ee0029e47613"
+    }
+  }
+}

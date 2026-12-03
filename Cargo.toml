@@ -413,5 +413,8 @@ members = [
   "sources/gcomics-es",
   "sources/bouletcorp-fr",
   "sources/dinosaurcomics-en",
+  "sources/dashasenhaus-es",
+  "sources/sarahburrini-de",
+  "sources/freefall-en",
   "image-processors/coronaex-tiles",
 ]

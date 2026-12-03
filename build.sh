@@ -428,6 +428,9 @@ theglassscientists-en|theglassscientists-en|false|1.5.5
 gcomics-es|gcomics-es|false|1.5.5
 bouletcorp-fr|bouletcorp-fr|false|1.5.5
 dinosaurcomics-en|dinosaurcomics-en|false|1.5.5
+dashasenhaus-es|dashasenhaus-es|false|1.5.5
+sarahburrini-de|sarahburrini-de|false|1.5.5
+freefall-en|freefall-en|false|1.5.5
 '
 
 SOURCE_APP_VERSION_RE='^(0|[1-9][0-9]{0,8})\.(0|[1-9][0-9]{0,8})\.(0|[1-9][0-9]{0,8})$'

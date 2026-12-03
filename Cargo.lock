@@ -2087,6 +2087,19 @@ dependencies = [
 ]
 
 [[package]]
+name = "koma_dashasenhaus_es_source"
+version = "0.1.0"
+dependencies = [
+ "base64 0.22.1",
+ "dlmalloc",
+ "koma_source_sdk",
+ "serde",
+ "serde_json",
+ "unicode-normalization",
+ "url",
+]
+
+[[package]]
 name = "koma_daughterofthelilies_en_source"
 version = "0.1.2"
 dependencies = [
@@ -2463,6 +2476,17 @@ dependencies = [
 name = "koma_foxtrot_en_source"
 version = "0.1.2"
 dependencies = [
+ "dlmalloc",
+ "koma_source_sdk",
+ "serde_json",
+ "url",
+]
+
+[[package]]
+name = "koma_freefall_en_source"
+version = "0.1.0"
+dependencies = [
+ "base64 0.22.1",
  "dlmalloc",
  "koma_source_sdk",
  "serde_json",
@@ -4211,6 +4235,17 @@ dependencies = [
  "dlmalloc",
  "koma_source_sdk",
  "serde_json",
+ "url",
+]
+
+[[package]]
+name = "koma_sarahburrini_de_source"
+version = "0.1.0"
+dependencies = [
+ "dlmalloc",
+ "koma_source_sdk",
+ "serde_json",
+ "unicode-normalization",
  "url",
 ]
 

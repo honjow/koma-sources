@@ -1,0 +1,53 @@
+{
+  "id": "com.sarahburrini.de.koma",
+  "sourceId": "com.sarahburrini.de.koma",
+  "name": "Sarah Burrini",
+  "version": "0.1.0",
+  "language": "de",
+  "homepage": "https://sarahburrini.com/",
+  "nsfw": false,
+  "contentRating": "suggestive",
+  "minAppVersion": "1.5.5",
+  "icon": "icon.png",
+  "description": "This is the personal website of German cartoonist Sarah Burrini. It publishes the semi-autobiographical strip Das Leben ist kein Ponyhof and the superhero comic Die nebenberuflichen Abenteuer von Nerd Girl.",
+  "useSearchForFilters": false,
+  "localization": {
+    "version": 1,
+    "defaultLocale": "en",
+    "messages": {
+      "source.description": {
+        "zh-Hans": "这是德国漫画家 Sarah Burrini 发表网络漫画的个人网站。作品包括半自传条漫《Das Leben ist kein Ponyhof》及超级英雄漫画《Die nebenberuflichen Abenteuer von Nerd Girl》。",
+        "zh-Hant": "這是德國漫畫家 Sarah Burrini 發表網路漫畫的個人網站。作品包括半自傳條漫《Das Leben ist kein Ponyhof》及超級英雄漫畫《Die nebenberuflichen Abenteuer von Nerd Girl》。",
+        "en": "This is the personal website of German cartoonist Sarah Burrini. It publishes the semi-autobiographical strip Das Leben ist kein Ponyhof and the superhero comic Die nebenberuflichen Abenteuer von Nerd Girl.",
+        "ja": "ドイツの漫画家サラ・ブリーニの個人サイト。半自伝的な漫画『Das Leben ist kein Ponyhof』や、スーパーヒーローを描いた『Die nebenberuflichen Abenteuer von Nerd Girl』を掲載している。",
+        "ko": "독일 만화가 자라 부리니의 개인 웹사이트다. 반자전적 만화 《Das Leben ist kein Ponyhof》와 슈퍼히어로 만화 《Die nebenberuflichen Abenteuer von Nerd Girl》를 연재했다."
+      },
+      "listing.popular": {
+        "zh-Hans": "作品",
+        "zh-Hant": "作品",
+        "en": "Comics",
+        "es": "Catálogo",
+        "de": "Werke",
+        "ja": "作品",
+        "ko": "작품"
+      }
+    }
+  },
+  "assetProvenance": {
+    "icon": {
+      "sourceUrl": "https://sarahburrini.com/wp-content/uploads/2019/04/cropped-butterblume-512.png",
+      "originalFile": "assets/cropped-butterblume-512.png",
+      "originalDimensions": [
+        512,
+        512
+      ],
+      "originalSha256": "5c42689f80952000e8048c6686931d0611fe7ce89ea473f57e7f0cd10e16cdc5",
+      "processing": "官方 512×512 PNG 原件逐字节保留。",
+      "outputDimensions": [
+        512,
+        512
+      ],
+      "outputSha256": "5c42689f80952000e8048c6686931d0611fe7ce89ea473f57e7f0cd10e16cdc5"
+    }
+  }
+}
