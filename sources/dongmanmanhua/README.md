@@ -2,16 +2,7 @@
 
 ## 书源简介
 
-咚漫是面向中国大陆的简体中文网络漫画平台，刊载韩国网络漫画译本与中国原创彩色条漫。
-稳定 cn.dongmanmanhua.koma 和规范名称保留。原漫画/路径、章节/漫画/路径和 page:index 身份保留；无别名/迁移。仅公开源。上游 SAFE；单内容/用量未知。
-源本地状态优先、完整 20×65536 字节 UTF8/HTML 体和有界输出/节点检查；无传输重试、静默截断或占位 src 回退。搜索发布静态合同；详情限定自有作者/封面/状态；完整观察目录分页；只显式人工标题编号。图像使用原 data-url 和发布 UA/Referer/Origin 描述符。
-保留的 2026-10-18 完整 dailySchedule HTML 是 1,245,612 字节；0.1.2 只把本源 BODY 升到 20×65536 字节（严格容量余量），保留 2MiB HTTP 封套和 1MiB 结果限制。旧 1MiB curl 前缀及其显式拒绝保持历史证据；不完整前缀从不接受。这个候选仍需生产宿主验证和 App 8MiB 池/Native 验收；CLI 成功不是那个证明。未添加最新/时钟。搜索 /episodeList 别名 301 保留原身份；native 正常重定向行为未验证且离线不模拟为别名 200。Root 拥有 197 普通验收。无离线结果证明 native 可读。
-当前生产构建：`bash build.sh --source dongmanmanhua` 从规范仓库，带其当前 SDK 和校验器。历史源所有 package_candidate.py/借用构建是先前候选工具，不导入规范。当前标准编译 WASM 必须与先前 Native 验收的二进制单独绑定。原图标和 ASSET_SOURCES 保持字节精确；App 显示裁剪保持独立。这里无新解析器修复、部署或网络。
-
-0.1.3 只更正列表 DTO key 从 `label` 到文档的 `name`；`dailySchedule` 和每日连载保持不变。原 Git 源用 `name`；0.1.1 重写引入了 `label`，当前 App 在调用 get_manga_list 前丢弃那个无效描述符。这个后继保留已审 0.1.2 BODY 预算和所有业务解析/身份/顺序/图像函数。0.1.2 Native 空结果证据保持保留；更正的普通列表/真实封面/有限滚动仍需 Root 审查 Native 验证。无 App/SDK/池变化。
-
-0.1.4 只改变共享浏览/搜索卡片解析器中的卡片封面 URI 生产：对精确观察的 `https://cdn.dongmanmanhua.cn/` 卡片查询 `?x-oss-process=image/resize,w_126,limit_0/sharpen,100` 和 `?x-oss-process=image/resize,w_138,limit_0`，保留相同资产路径并选择 `?x-oss-process=image/resize,w_306,limit_0`。这是从真实同资产官方详情声明和原 126/306 JPEG 对的有界模板推断，不证明每个站点资产可用或 Native 质量被验收。完整保留卡片 DOM 只有 src/width/height/alt，无 srcset/data 替代。未知、签名、质量和更大图像查询保持字节精确。详情已消费站点显式 306 声明；章节/页/image_request 函数不变。改变发出的卡片 URI 自然使其有不同既有缓存身份；旧缓存不清除，不声称自动缓存刷新机制。App 裁剪、几何、SDK 和运行时池保持不变。只有新候选；规范/Native 需要 Root 审查。
-
+韩国 Naver 旗下中国大陆简体中文网络漫画平台，刊载正版引进韩国条漫译本与国产原创彩色条漫，保留原站评论互动。
 
 ## 2026-10-21：237 现装 0.1.4 具名普通路径
 

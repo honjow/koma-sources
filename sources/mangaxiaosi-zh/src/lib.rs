@@ -18,7 +18,7 @@ fn request_origin(r: &[u8]) -> &'static [u8] {
         _ => WEB,
     }
 }
-const SOURCE_INFO:SourceInfo=SourceInfo{id:"com.mangaxiaosi.zh.koma",name:"Manga Xiao Si",version:env!("CARGO_PKG_VERSION"),api_version:"0.2",language:"zh",author:"Koma",description:"漫小肆（MangaXiaosi）刊载韩国全彩成人条漫的中文译本，内容聚焦现代都市生活与恋爱关系。",content_rating:"nsfw"};
+const SOURCE_INFO:SourceInfo=SourceInfo{id:"com.mangaxiaosi.zh.koma",name:"Manga Xiao Si",version:env!("CARGO_PKG_VERSION"),api_version:"0.2",language:"zh",author:"Koma",description:"专注韩国全彩成人条漫中文译本的站点（支持双镜像路线切换与章节评论），题材聚焦现代都市生活与情感关系。",content_rating:"nsfw"};
 #[allow(dead_code)]
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {
     search: true,

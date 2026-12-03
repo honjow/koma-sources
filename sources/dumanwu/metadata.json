@@ -1,23 +1,23 @@
 {
-  "version": "0.1.6",
+  "version": "0.1.7",
   "supportsFilters": false,
   "localizedDescriptions": {
-    "zh-Hans": "读漫屋专注中文国产网络漫画，书目包含大量网络小说改编的玄幻、修仙与都市长篇连载及完结作品。",
-    "zh-Hant": "讀漫屋專注中文國產網路漫畫，書目包含大量網路小說改編的玄幻、修仙與都市長篇連載及完結作品。",
-    "en": "Dumanwu specializes in Chinese domestic webcomics, highlighting xuanhuan, cultivation, and urban fantasy serials adapted from web novels across ongoing and completed titles.",
-    "ja": "読漫屋（Dumanwu）は中国国産ウェブコミックに特化し、ネット小説原作の玄幻・修仙・都市系長期連載および完結作品を多数収録している。",
-    "ko": "두만우(Dumanwu)는 중국 국내 웹코믹 전문 사이트로, 웹소설 각색 현환·수선·도시 판타지 장편 연재작과 완결작을 중심으로 수록한다."
+    "zh-Hans": "专注中文国产网络漫画的连载站点，主打《万渣朝凰》《我家大师兄脑子有坑》《我真没想重生啊》等热门网文改编与玄幻重生作品。",
+    "zh-Hant": "專注中文國產網路漫畫的連載站點，主打《萬渣朝凰》《我家大師兄腦子有坑》《我真沒想重生啊》等熱門網文改編與玄幻重生作品。",
+    "en": "Chinese domestic webcomic portal highlighting web-novel adaptations, cultivation, and rebirth serials such as Cheating Men Must Die and My Senior Brother Is Too Steady.",
+    "ja": "中国国産ウェブコミックに特化し、『万渣朝凰』『我家大師兄脳子有坑』など人気ネット小説原作の修仙・転生作品を中心とするサイト。",
+    "ko": "중국 국내 웹코믹 전문 사이트로 《만사조황》《우리 사형은 머리가 이상해》 등 인기 웹소설 원작 수선·환생 장편을 다수 연재한다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hant",
     "texts": {
       "description": {
-        "zh-Hans": "读漫屋专注中文国产网络漫画，书目包含大量网络小说改编的玄幻、修仙与都市长篇连载及完结作品。",
-        "zh-Hant": "讀漫屋專注中文國產網路漫畫，書目包含大量網路小說改編的玄幻、修仙與都市長篇連載及完結作品。",
-        "en": "Dumanwu specializes in Chinese domestic webcomics, highlighting xuanhuan, cultivation, and urban fantasy serials adapted from web novels across ongoing and completed titles.",
-        "ja": "読漫屋（Dumanwu）は中国国産ウェブコミックに特化し、ネット小説原作の玄幻・修仙・都市系長期連載および完結作品を多数収録している。",
-        "ko": "두만우(Dumanwu)는 중국 국내 웹코믹 전문 사이트로, 웹소설 각색 현환·수선·도시 판타지 장편 연재작과 완결작을 중심으로 수록한다."
+        "zh-Hans": "专注中文国产网络漫画的连载站点，主打《万渣朝凰》《我家大师兄脑子有坑》《我真没想重生啊》等热门网文改编与玄幻重生作品。",
+        "zh-Hant": "專注中文國產網路漫畫的連載站點，主打《萬渣朝凰》《我家大師兄腦子有坑》《我真沒想重生啊》等熱門網文改編與玄幻重生作品。",
+        "en": "Chinese domestic webcomic portal highlighting web-novel adaptations, cultivation, and rebirth serials such as Cheating Men Must Die and My Senior Brother Is Too Steady.",
+        "ja": "中国国産ウェブコミックに特化し、『万渣朝凰』『我家大師兄脳子有坑』など人気ネット小説原作の修仙・転生作品を中心とするサイト。",
+        "ko": "중국 국내 웹코믹 전문 사이트로 《만사조황》《우리 사형은 머리가 이상해》 등 인기 웹소설 원작 수선·환생 장편을 다수 연재한다."
       }
     }
   },
@@ -32,11 +32,11 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "读漫屋专注中文国产网络漫画，书目包含大量网络小说改编的玄幻、修仙与都市长篇连载及完结作品。",
-        "zh-Hant": "讀漫屋專注中文國產網路漫畫，書目包含大量網路小說改編的玄幻、修仙與都市長篇連載及完結作品。",
-        "en": "Dumanwu specializes in Chinese domestic webcomics, highlighting xuanhuan, cultivation, and urban fantasy serials adapted from web novels across ongoing and completed titles.",
-        "ja": "読漫屋（Dumanwu）は中国国産ウェブコミックに特化し、ネット小説原作の玄幻・修仙・都市系長期連載および完結作品を多数収録している。",
-        "ko": "두만우(Dumanwu)는 중국 국내 웹코믹 전문 사이트로, 웹소설 각색 현환·수선·도시 판타지 장편 연재작과 완결작을 중심으로 수록한다."
+        "zh-Hans": "专注中文国产网络漫画的连载站点，主打《万渣朝凰》《我家大师兄脑子有坑》《我真没想重生啊》等热门网文改编与玄幻重生作品。",
+        "zh-Hant": "專注中文國產網路漫畫的連載站點，主打《萬渣朝凰》《我家大師兄腦子有坑》《我真沒想重生啊》等熱門網文改編與玄幻重生作品。",
+        "en": "Chinese domestic webcomic portal highlighting web-novel adaptations, cultivation, and rebirth serials such as Cheating Men Must Die and My Senior Brother Is Too Steady.",
+        "ja": "中国国産ウェブコミックに特化し、『万渣朝凰』『我家大師兄脳子有坑』など人気ネット小説原作の修仙・転生作品を中心とするサイト。",
+        "ko": "중국 국내 웹코믹 전문 사이트로 《만사조황》《우리 사형은 머리가 이상해》 등 인기 웹소설 원작 수선·환생 장편을 다수 연재한다."
       }
     }
   }

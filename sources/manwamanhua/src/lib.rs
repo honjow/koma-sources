@@ -76,7 +76,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "漫蛙漫畫網（ManwaManhua）以韓國條漫中文譯本為主，涵蓋耽美、百合與女性向戀愛長篇（部分作品提供台版等不同譯本），含成人向內容。",
+    description: "主打韓國女性向與純愛條漫中文譯本的站點（支援原站評論），涵蓋耽美、百合與 TL 分類（部分作品分開收錄台版與民間譯本），含成人向內容。",
     content_rating: "nsfw",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

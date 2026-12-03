@@ -5,7 +5,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     language: "all",
     version: env!("CARGO_PKG_VERSION"),
     api_version: "0.2",
-    description: "The No Text section of Comic Fury, an independent webcomic hosting community, lists wordless comics published on sites managed by their creators.",
+    description: "No-text section of an independent webcomic hosting community, indexing wordless comics hosted on creator-run sites.",
     author: "Koma source contributors",
     content_rating: "unknown",
 };

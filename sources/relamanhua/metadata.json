@@ -1,5 +1,5 @@
 {
-  "version": "0.1.7",
+  "version": "0.1.8",
   "homepage": "https://m.2024manga.com",
   "localizedNames": {
     "zh-Hans": "热辣漫画",
@@ -11,31 +11,31 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "热辣漫画收录校园恋爱、女性向奇幻、耽美与百合等中文连载；包含成人向作品，部分锁定章节须在原站解锁。",
-        "zh-Hant": "熱辣漫畫收錄校園戀愛、女性向奇幻、耽美與百合等中文連載；包含成人向作品，部分鎖定章節須在原站解鎖。",
-        "en": "RelaManhua publishes Chinese webcomic serials across school romance, josei fantasy, BL, and GL, including adult titles; locked chapters require unlocking on the origin site.",
-        "ja": "熱辣漫画は学園恋愛、女性向けファンタジー、BL・GLの中国語連載を収録し、成人向け作品やサイト内課金ロック話数を含む。",
-        "ko": "열랄만화(RelaManhua)는 학원 로맨스, 여성향 판타지, BL·GL 중국어 연재작과 성인용 작품을 수록하며 잠금 회차는 원사이트에서 해제해야 한다."
+        "zh-Hans": "女性向与纯爱向中文条漫站，收录校园恋爱、女性向奇幻、耽美与百合连载；包含成人向作品，部分锁定话数须在原站解锁。",
+        "zh-Hant": "女性向與純愛向中文條漫站，收錄校園戀愛、女性向奇幻、耽美與百合連載；包含成人向作品，部分鎖定話數須在原站解鎖。",
+        "en": "Chinese romance and BL/GL webcomic portal covering school romance, josei fantasy, and adult serials; locked chapters require unlocking on the origin site.",
+        "ja": "学園恋愛・女性向けファンタジー・BL・GLの中国語連載を扱うサイト。成人向け作品を含み、ロック話数は元サイト側での解除が必要。",
+        "ko": "학원 로맨스, 여성향 판타지, BL·GL 중국어 연재작을 다루는 사이트로 성인용 작품을 포함하며 잠금 회차는 원사이트 해제가 필요하다."
       }
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "热辣漫画收录校园恋爱、女性向奇幻、耽美与百合等中文连载；包含成人向作品，部分锁定章节须在原站解锁。",
-    "zh-Hant": "熱辣漫畫收錄校園戀愛、女性向奇幻、耽美與百合等中文連載；包含成人向作品，部分鎖定章節須在原站解鎖。",
-    "en": "RelaManhua publishes Chinese webcomic serials across school romance, josei fantasy, BL, and GL, including adult titles; locked chapters require unlocking on the origin site.",
-    "ja": "熱辣漫画は学園恋愛、女性向けファンタジー、BL・GLの中国語連載を収録し、成人向け作品やサイト内課金ロック話数を含む。",
-    "ko": "열랄만화(RelaManhua)는 학원 로맨스, 여성향 판타지, BL·GL 중국어 연재작과 성인용 작품을 수록하며 잠금 회차는 원사이트에서 해제해야 한다."
+    "zh-Hans": "女性向与纯爱向中文条漫站，收录校园恋爱、女性向奇幻、耽美与百合连载；包含成人向作品，部分锁定话数须在原站解锁。",
+    "zh-Hant": "女性向與純愛向中文條漫站，收錄校園戀愛、女性向奇幻、耽美與百合連載；包含成人向作品，部分鎖定話數須在原站解鎖。",
+    "en": "Chinese romance and BL/GL webcomic portal covering school romance, josei fantasy, and adult serials; locked chapters require unlocking on the origin site.",
+    "ja": "学園恋愛・女性向けファンタジー・BL・GLの中国語連載を扱うサイト。成人向け作品を含み、ロック話数は元サイト側での解除が必要。",
+    "ko": "학원 로맨스, 여성향 판타지, BL·GL 중국어 연재작을 다루는 사이트로 성인용 작품을 포함하며 잠금 회차는 원사이트 해제가 필요하다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hant",
     "texts": {
       "description": {
-        "zh-Hans": "热辣漫画收录校园恋爱、女性向奇幻、耽美与百合等中文连载；包含成人向作品，部分锁定章节须在原站解锁。",
-        "zh-Hant": "熱辣漫畫收錄校園戀愛、女性向奇幻、耽美與百合等中文連載；包含成人向作品，部分鎖定章節須在原站解鎖。",
-        "en": "RelaManhua publishes Chinese webcomic serials across school romance, josei fantasy, BL, and GL, including adult titles; locked chapters require unlocking on the origin site.",
-        "ja": "熱辣漫画は学園恋愛、女性向けファンタジー、BL・GLの中国語連載を収録し、成人向け作品やサイト内課金ロック話数を含む。",
-        "ko": "열랄만화(RelaManhua)는 학원 로맨스, 여성향 판타지, BL·GL 중국어 연재작과 성인용 작품을 수록하며 잠금 회차는 원사이트에서 해제해야 한다."
+        "zh-Hans": "女性向与纯爱向中文条漫站，收录校园恋爱、女性向奇幻、耽美与百合连载；包含成人向作品，部分锁定话数须在原站解锁。",
+        "zh-Hant": "女性向與純愛向中文條漫站，收錄校園戀愛、女性向奇幻、耽美與百合連載；包含成人向作品，部分鎖定話數須在原站解鎖。",
+        "en": "Chinese romance and BL/GL webcomic portal covering school romance, josei fantasy, and adult serials; locked chapters require unlocking on the origin site.",
+        "ja": "学園恋愛・女性向けファンタジー・BL・GLの中国語連載を扱うサイト。成人向け作品を含み、ロック話数は元サイト側での解除が必要。",
+        "ko": "학원 로맨스, 여성향 판타지, BL·GL 중국어 연재작을 다루는 사이트로 성인용 작품을 포함하며 잠금 회차는 원사이트 해제가 필요하다."
       }
     }
   }

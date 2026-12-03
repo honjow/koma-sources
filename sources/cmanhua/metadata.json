@@ -1,23 +1,23 @@
 {
-  "version": "0.1.16",
+  "version": "0.1.17",
   "supportsFilters": false,
   "localizedDescriptions": {
-    "zh-Hans": "CManhua 的中文书库并列华语连载及日本、欧美漫画的中文译本，部分译作由读者翻译，长篇章节目录按话数区间分段整理。",
-    "zh-Hant": "CManhua 的中文書庫並列華語連載及日本、歐美漫畫的中文譯本，部分譯作由讀者翻譯，長篇章節目錄按話數區間分段整理。",
-    "en": "CManhua combines Chinese serials with Chinese translations of Japanese and Western comics—some reader-contributed—organizing long-running series into numbered chapter ranges.",
-    "ja": "CManhua は中国語連載と日本・欧米漫画の中国語翻訳版を並べた書庫で、読者翻訳による作品を含み、長期作品の目次を話数範囲ごとに分割整理している。",
-    "ko": "CManhua는 중국어 연재작과 일본·서구 만화의 중국어 번역본을 함께 수록하며 일부 독자 번역본을 포함하고, 장편 목차를 화수 구간별로 나누어 정리한다."
+    "zh-Hans": "华语连载与日美漫画中译本并列的中文书库，收录部分读者自发翻译作品，并将长篇作品章节目录按话数区间分段整理。",
+    "zh-Hant": "華語連載與日美漫畫中譯本並列的中文書庫，收錄部分讀者自發翻譯作品，並將長篇作品章節目錄按話數區間分段整理。",
+    "en": "Chinese comic library combining domestic serials with translations of Japanese and Western comics (some reader-contributed), grouping long chapter lists into numbered ranges.",
+    "ja": "中国語連載と日本・欧米漫画の中国語訳（読者翻訳含む）を並べる書庫。長編作品の目次は話数範囲ごとに分割整理されている。",
+    "ko": "중국어 연재작과 일본·서구 만화의 중국어 번역본(독자 번역 포함)을 함께 수록하며, 장편 목차를 회차 구간별로 나누어 정리한다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hant",
     "texts": {
       "description": {
-        "zh-Hans": "CManhua 的中文书库并列华语连载及日本、欧美漫画的中文译本，部分译作由读者翻译，长篇章节目录按话数区间分段整理。",
-        "zh-Hant": "CManhua 的中文書庫並列華語連載及日本、歐美漫畫的中文譯本，部分譯作由讀者翻譯，長篇章節目錄按話數區間分段整理。",
-        "en": "CManhua combines Chinese serials with Chinese translations of Japanese and Western comics—some reader-contributed—organizing long-running series into numbered chapter ranges.",
-        "ja": "CManhua は中国語連載と日本・欧米漫画の中国語翻訳版を並べた書庫で、読者翻訳による作品を含み、長期作品の目次を話数範囲ごとに分割整理している。",
-        "ko": "CManhua는 중국어 연재작과 일본·서구 만화의 중국어 번역본을 함께 수록하며 일부 독자 번역본을 포함하고, 장편 목차를 화수 구간별로 나누어 정리한다."
+        "zh-Hans": "华语连载与日美漫画中译本并列的中文书库，收录部分读者自发翻译作品，并将长篇作品章节目录按话数区间分段整理。",
+        "zh-Hant": "華語連載與日美漫畫中譯本並列的中文書庫，收錄部分讀者自發翻譯作品，並將長篇作品章節目錄按話數區間分段整理。",
+        "en": "Chinese comic library combining domestic serials with translations of Japanese and Western comics (some reader-contributed), grouping long chapter lists into numbered ranges.",
+        "ja": "中国語連載と日本・欧米漫画の中国語訳（読者翻訳含む）を並べる書庫。長編作品の目次は話数範囲ごとに分割整理されている。",
+        "ko": "중국어 연재작과 일본·서구 만화의 중국어 번역본(독자 번역 포함)을 함께 수록하며, 장편 목차를 회차 구간별로 나누어 정리한다."
       }
     }
   },
@@ -41,11 +41,11 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "CManhua 的中文书库并列华语连载及日本、欧美漫画的中文译本，部分译作由读者翻译，长篇章节目录按话数区间分段整理。",
-        "zh-Hant": "CManhua 的中文書庫並列華語連載及日本、歐美漫畫的中文譯本，部分譯作由讀者翻譯，長篇章節目錄按話數區間分段整理。",
-        "en": "CManhua combines Chinese serials with Chinese translations of Japanese and Western comics—some reader-contributed—organizing long-running series into numbered chapter ranges.",
-        "ja": "CManhua は中国語連載と日本・欧米漫画の中国語翻訳版を並べた書庫で、読者翻訳による作品を含み、長期作品の目次を話数範囲ごとに分割整理している。",
-        "ko": "CManhua는 중국어 연재작과 일본·서구 만화의 중국어 번역본을 함께 수록하며 일부 독자 번역본을 포함하고, 장편 목차를 화수 구간별로 나누어 정리한다."
+        "zh-Hans": "华语连载与日美漫画中译本并列的中文书库，收录部分读者自发翻译作品，并将长篇作品章节目录按话数区间分段整理。",
+        "zh-Hant": "華語連載與日美漫畫中譯本並列的中文書庫，收錄部分讀者自發翻譯作品，並將長篇作品章節目錄按話數區間分段整理。",
+        "en": "Chinese comic library combining domestic serials with translations of Japanese and Western comics (some reader-contributed), grouping long chapter lists into numbered ranges.",
+        "ja": "中国語連載と日本・欧米漫画の中国語訳（読者翻訳含む）を並べる書庫。長編作品の目次は話数範囲ごとに分割整理されている。",
+        "ko": "중국어 연재작과 일본·서구 만화의 중국어 번역본(독자 번역 포함)을 함께 수록하며, 장편 목차를 회차 구간별로 나누어 정리한다."
       }
     }
   }

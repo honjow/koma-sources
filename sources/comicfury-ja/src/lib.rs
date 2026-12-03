@@ -5,7 +5,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     language: "ja",
     version: env!("CARGO_PKG_VERSION"),
     api_version: "0.2",
-    description: "The Japanese section of Comic Fury, an independent webcomic hosting community, lists comics published in Japanese on sites run by their creators.",
+    description: "Japanese section of an independent webcomic hosting community, indexing Japanese series hosted on creator-run sites.",
     author: "Koma source contributors",
     content_rating: "unknown",
 };

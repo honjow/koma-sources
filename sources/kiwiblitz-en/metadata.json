@@ -2,7 +2,7 @@
   "id": "com.kiwiblitz.en.koma",
   "sourceId": "com.kiwiblitz.en.koma",
   "name": "Kiwi Blitz",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "language": "en",
   "homepage": "https://www.kiwiblitz.com",
   "author": "Koma source contributors",
@@ -39,11 +39,11 @@
         "ko": "Kiwi Blitz"
       },
       "description": {
-        "zh-Hans": "《Kiwi Blitz》是玛丽·卡格尔创作的英文科幻网络漫画，讲述近未来的青少年借助机甲打击犯罪的故事。",
-        "zh-Hant": "《Kiwi Blitz》是瑪麗·卡格爾創作的英文科幻網路漫畫，講述近未來的青少年借助機甲打擊犯罪的故事。",
-        "en": "Kiwi Blitz is an English-language science fiction webcomic by Mary Cagle about teenagers using mecha to fight crime in the near future.",
-        "ja": "『Kiwi Blitz』はメアリー・ケイグルによる英語のSFウェブ漫画で、近未来を舞台に、少年少女がロボットを使って犯罪に立ち向かう姿を描く。",
-        "ko": "《Kiwi Blitz》는 메리 케이글의 영어 SF 웹만화로, 가까운 미래에 청소년들이 로봇을 이용해 범죄에 맞서는 이야기를 다룬다."
+        "zh-Hans": "玛丽·卡格尔创作的英语科幻网络漫画，讲述近未来青少年驾驶机甲打击犯罪的故事。",
+        "zh-Hant": "瑪麗·卡格爾創作的英語科幻網路漫畫，講述近未來青少年駕駛機甲打擊犯罪的故事。",
+        "en": "English-language sci-fi webcomic by Mary Cagle following teenagers piloting mecha to fight crime in the near future.",
+        "ja": "メアリー・ケイグルによる英語のSFウェブ漫画。近未来を舞台に、少女と若者たちがロボットで犯罪に立ち向かう姿を描く。",
+        "ko": "메리 케이글의 영어 SF 웹만화로, 가까운 미래에 십 대들이 메카를 조종해 범죄와 맞서는 이야기를 그린다."
       }
     }
   },
@@ -255,11 +255,11 @@
         "ko": "연재 상태 미표기"
       },
       "source.description": {
-        "zh-Hans": "《Kiwi Blitz》是玛丽·卡格尔创作的英文科幻网络漫画，讲述近未来的青少年借助机甲打击犯罪的故事。",
-        "zh-Hant": "《Kiwi Blitz》是瑪麗·卡格爾創作的英文科幻網路漫畫，講述近未來的青少年借助機甲打擊犯罪的故事。",
-        "en": "Kiwi Blitz is an English-language science fiction webcomic by Mary Cagle about teenagers using mecha to fight crime in the near future.",
-        "ja": "『Kiwi Blitz』はメアリー・ケイグルによる英語のSFウェブ漫画で、近未来を舞台に、少年少女がロボットを使って犯罪に立ち向かう姿を描く。",
-        "ko": "《Kiwi Blitz》는 메리 케이글의 영어 SF 웹만화로, 가까운 미래에 청소년들이 로봇을 이용해 범죄에 맞서는 이야기를 다룬다."
+        "zh-Hans": "玛丽·卡格尔创作的英语科幻网络漫画，讲述近未来青少年驾驶机甲打击犯罪的故事。",
+        "zh-Hant": "瑪麗·卡格爾創作的英語科幻網路漫畫，講述近未來青少年駕駛機甲打擊犯罪的故事。",
+        "en": "English-language sci-fi webcomic by Mary Cagle following teenagers piloting mecha to fight crime in the near future.",
+        "ja": "メアリー・ケイグルによる英語のSFウェブ漫画。近未来を舞台に、少女と若者たちがロボットで犯罪に立ち向かう姿を描く。",
+        "ko": "메리 케이글의 영어 SF 웹만화로, 가까운 미래에 십 대들이 메카를 조종해 범죄와 맞서는 이야기를 그린다."
       }
     }
   },
@@ -280,10 +280,10 @@
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "《Kiwi Blitz》是玛丽·卡格尔创作的英文科幻网络漫画，讲述近未来的青少年借助机甲打击犯罪的故事。",
-    "zh-Hant": "《Kiwi Blitz》是瑪麗·卡格爾創作的英文科幻網路漫畫，講述近未來的青少年借助機甲打擊犯罪的故事。",
-    "en": "Kiwi Blitz is an English-language science fiction webcomic by Mary Cagle about teenagers using mecha to fight crime in the near future.",
-    "ja": "『Kiwi Blitz』はメアリー・ケイグルによる英語のSFウェブ漫画で、近未来を舞台に、少年少女がロボットを使って犯罪に立ち向かう姿を描く。",
-    "ko": "《Kiwi Blitz》는 메리 케이글의 영어 SF 웹만화로, 가까운 미래에 청소년들이 로봇을 이용해 범죄에 맞서는 이야기를 다룬다."
+    "zh-Hans": "玛丽·卡格尔创作的英语科幻网络漫画，讲述近未来青少年驾驶机甲打击犯罪的故事。",
+    "zh-Hant": "瑪麗·卡格爾創作的英語科幻網路漫畫，講述近未來青少年駕駛機甲打擊犯罪的故事。",
+    "en": "English-language sci-fi webcomic by Mary Cagle following teenagers piloting mecha to fight crime in the near future.",
+    "ja": "メアリー・ケイグルによる英語のSFウェブ漫画。近未来を舞台に、少女と若者たちがロボットで犯罪に立ち向かう姿を描く。",
+    "ko": "메리 케이글의 영어 SF 웹만화로, 가까운 미래에 십 대들이 메카를 조종해 범죄와 맞서는 이야기를 그린다."
   }
 }

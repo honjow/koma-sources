@@ -23,31 +23,31 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "看漫画是以中国大陆网络漫画为主的中文平台，收录网络小说改编的玄幻长篇，以及古风和都市恋爱作品。",
-        "zh-Hant": "看漫畫是以中國大陸網路漫畫為主的中文平台，收錄網路小說改編的玄幻長篇，以及古風和都會戀愛作品。",
-        "en": "Kanman is a Chinese-language platform focused on mainland Chinese webcomics. Its catalogue includes long-form fantasy adapted from web novels and historical and contemporary romance.",
-        "ja": "看漫畫は中国大陸のウェブ漫画を中心とする中国語のサイトで、ウェブ小説を原作とする長編ファンタジーや、中華風の時代もの、現代の恋愛漫画を扱う。",
-        "ko": "칸만은 중국 본토 웹만화를 중심으로 하는 중국어 플랫폼으로, 웹소설 원작 장편 판타지와 시대물 및 현대 로맨스를 수록한다."
+        "zh-Hans": "中国大陆原创网络漫画平台，主打《斗罗大陆》《斗破苍穹》《穿越西元3000后》等网文改编玄幻、古风与都市恋爱长篇，部分章节须付费解锁。",
+        "zh-Hant": "中國大陸原創網路漫畫平台，主打《斗羅大陸》《鬥破蒼穹》《穿越西元3000後》等網文改編玄幻、古風與都市戀愛長篇，部分章節須付費解鎖。",
+        "en": "Mainland Chinese webcomic platform spotlighting long-running fantasy, historical, and urban romance adaptations like Douluo Dalu and Battle Through the Heavens; some chapters require payment.",
+        "ja": "中国大陸のオリジナルウェブ漫画サイト。『斗羅大陸』『闘破蒼穹』など小説原作のファンタジーや古風・恋愛長編を中心に掲載（一部有料）。",
+        "ko": "중국 본토 오리지널 웹만화 플랫폼으로, 《투라대륙》《투파창궁》 같은 웹소설 원작 판타지·시대극·로맨스 장편을 연재하며 일부 유료 회차가 있다."
       }
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "看漫画是以中国大陆网络漫画为主的中文平台，收录网络小说改编的玄幻长篇，以及古风和都市恋爱作品。",
-    "zh-Hant": "看漫畫是以中國大陸網路漫畫為主的中文平台，收錄網路小說改編的玄幻長篇，以及古風和都會戀愛作品。",
-    "en": "Kanman is a Chinese-language platform focused on mainland Chinese webcomics. Its catalogue includes long-form fantasy adapted from web novels and historical and contemporary romance.",
-    "ja": "看漫畫は中国大陸のウェブ漫画を中心とする中国語のサイトで、ウェブ小説を原作とする長編ファンタジーや、中華風の時代もの、現代の恋愛漫画を扱う。",
-    "ko": "칸만은 중국 본토 웹만화를 중심으로 하는 중국어 플랫폼으로, 웹소설 원작 장편 판타지와 시대물 및 현대 로맨스를 수록한다."
+    "zh-Hans": "中国大陆原创网络漫画平台，主打《斗罗大陆》《斗破苍穹》《穿越西元3000后》等网文改编玄幻、古风与都市恋爱长篇，部分章节须付费解锁。",
+    "zh-Hant": "中國大陸原創網路漫畫平台，主打《斗羅大陸》《鬥破蒼穹》《穿越西元3000後》等網文改編玄幻、古風與都市戀愛長篇，部分章節須付費解鎖。",
+    "en": "Mainland Chinese webcomic platform spotlighting long-running fantasy, historical, and urban romance adaptations like Douluo Dalu and Battle Through the Heavens; some chapters require payment.",
+    "ja": "中国大陸のオリジナルウェブ漫画サイト。『斗羅大陸』『闘破蒼穹』など小説原作のファンタジーや古風・恋愛長編を中心に掲載（一部有料）。",
+    "ko": "중국 본토 오리지널 웹만화 플랫폼으로, 《투라대륙》《투파창궁》 같은 웹소설 원작 판타지·시대극·로맨스 장편을 연재하며 일부 유료 회차가 있다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hant",
     "texts": {
       "description": {
-        "zh-Hans": "看漫画是以中国大陆网络漫画为主的中文平台，收录网络小说改编的玄幻长篇，以及古风和都市恋爱作品。",
-        "zh-Hant": "看漫畫是以中國大陸網路漫畫為主的中文平台，收錄網路小說改編的玄幻長篇，以及古風和都會戀愛作品。",
-        "en": "Kanman is a Chinese-language platform focused on mainland Chinese webcomics. Its catalogue includes long-form fantasy adapted from web novels and historical and contemporary romance.",
-        "ja": "看漫畫は中国大陸のウェブ漫画を中心とする中国語のサイトで、ウェブ小説を原作とする長編ファンタジーや、中華風の時代もの、現代の恋愛漫画を扱う。",
-        "ko": "칸만은 중국 본토 웹만화를 중심으로 하는 중국어 플랫폼으로, 웹소설 원작 장편 판타지와 시대물 및 현대 로맨스를 수록한다."
+        "zh-Hans": "中国大陆原创网络漫画平台，主打《斗罗大陆》《斗破苍穹》《穿越西元3000后》等网文改编玄幻、古风与都市恋爱长篇，部分章节须付费解锁。",
+        "zh-Hant": "中國大陸原創網路漫畫平台，主打《斗羅大陸》《鬥破蒼穹》《穿越西元3000後》等網文改編玄幻、古風與都市戀愛長篇，部分章節須付費解鎖。",
+        "en": "Mainland Chinese webcomic platform spotlighting long-running fantasy, historical, and urban romance adaptations like Douluo Dalu and Battle Through the Heavens; some chapters require payment.",
+        "ja": "中国大陸のオリジナルウェブ漫画サイト。『斗羅大陸』『闘破蒼穹』など小説原作のファンタジーや古風・恋愛長編を中心に掲載（一部有料）。",
+        "ko": "중국 본토 오리지널 웹만화 플랫폼으로, 《투라대륙》《투파창궁》 같은 웹소설 원작 판타지·시대극·로맨스 장편을 연재하며 일부 유료 회차가 있다."
       }
     }
   }

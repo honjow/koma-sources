@@ -38,7 +38,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh-Hant",
     author: "Koma",
-    description: "肉漫屋以韓國成人網路漫畫中文譯本為核心，題材涵蓋都市情感、奇幻與宮廷故事。",
+    description: "以韓國成人網路漫畫中文譯本為核心的站點（支援多鏡像網域切換），題材涵蓋現代都市情感、奇幻與宮廷故事。",
     content_rating: "nsfw",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

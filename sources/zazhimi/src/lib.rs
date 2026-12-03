@@ -28,11 +28,11 @@ static mut URL_BUF: [u8; URL_CAP] = [0; URL_CAP];
 const SOURCE_INFO: SourceInfo = SourceInfo {
     id: "com.zazhimi.koma",
     name: "杂志迷",
-    version: "0.1.9",
+    version: "0.1.11",
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "杂志迷归档日本生活与时尚杂志整期期刊，涵盖穿搭、美发与家居栏目，兼收日文原刊、往期合刊及部分中文译刊。",
+    description: "日本生活与时尚杂志整期期刊数字档案，收录《ViVi》《Non-no》等日系穿搭、美发与家居刊物，兼含日文原刊、往期合刊及部分中文译刊。",
     content_rating: "safe",
 };
 

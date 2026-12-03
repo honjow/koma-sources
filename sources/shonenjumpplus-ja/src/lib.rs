@@ -43,7 +43,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     version: env!("CARGO_PKG_VERSION"),
     api_version: "0.2",
     description:
-        "少年ジャンプ＋は集英社のウェブ漫画誌で、『SPY×FAMILY』などのオリジナル連載や読み切りを掲載する。",
+        "集英社が運営する公式日本語ウェブ漫画誌。『SPY×FAMILY』『ダンダダン』などのオリジナル連載や多数の読み切りを掲載する。",
     author: "Koma source contributors",
     content_rating: "mixed",
 };

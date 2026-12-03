@@ -43,7 +43,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "再漫畫收錄中國網路連載及日語、韓語漫畫中文譯作並設有章節評論，部分章節受原站閱讀權限限制。",
+    description: "匯集《血族Bloodline》《東西不見啦》等國產連載及日韓漫畫中文譯作的平台，支援章末吐槽與原站章節評論（部分話數受原站權限限制）。",
     content_rating: "unknown",
 };
 

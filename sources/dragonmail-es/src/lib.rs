@@ -20,7 +20,7 @@ use port::Result;
 static ALLOCATOR: dlmalloc::GlobalDlmalloc = dlmalloc::GlobalDlmalloc;
 
 const SITE: &str = "https://fadri.org/dragonmail/";
-const DESCRIPTION: &str = "Dragon Mail is a Spanish-language fantasy webcomic that Fadri began in 2005. It combines adventure and comedy, and the author's archive divides the main story into seven numbered installments and two interludes.";
+const DESCRIPTION: &str = "Spanish-language fantasy adventure comedy webcomic begun by Fadri in 2005, archived into seven numbered main chapters and two interludes.";
 const SOURCE_INFO: SourceInfo = SourceInfo {
     id: "org.fadri.dragonmail.es.koma",
     name: "Dragon Mail",

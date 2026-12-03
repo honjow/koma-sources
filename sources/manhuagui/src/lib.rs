@@ -12,7 +12,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "漫画柜收录中国原创漫画以及日本、韩国和欧美漫画中文译本，涵盖连载与完结作品。",
+    description: "历史悠久的综合性中文漫画书库，以日漫连载与单行本齐全、清晰度稳定见长，同时收录国漫、韩漫与欧美作品汉化及原站评论。",
     content_rating: "nsfw",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

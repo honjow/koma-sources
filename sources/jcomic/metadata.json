@@ -1,23 +1,23 @@
 {
-  "version": "0.1.6",
+  "version": "0.1.7",
   "supportsFilters": false,
   "localizedDescriptions": {
-    "zh-Hans": "JComic 收录中文成人漫画全彩短篇与单行本，涵盖创作者原创作品以及动漫、游戏题材同人志。",
-    "zh-Hant": "JComic 收錄中文成人漫畫全彩短篇與單行本，涵蓋創作者原創作品以及動漫、遊戲題材同人誌。",
-    "en": "JComic provides Chinese adult comics across full-color one-shots and tankōbon volumes, covering both original creator releases and anime/game dōjinshi.",
-    "ja": "JComic は中国語成人向け漫画のフルカラー短編および単行本を収録し、オリジナル作品とアニメ・ゲーム系同人誌を扱う。",
-    "ko": "JComic은 창작 오리지널과 애니메이션·게임 동인지를 아우르는 중국어 성인 만화의 풀컬러 단편 및 단행본을 수록한다."
+    "zh-Hans": "中文成人漫画图库，收录全彩短篇与单行本，兼含画师原创作品及动漫、游戏题材同人志。",
+    "zh-Hant": "中文成人漫畫圖庫，收錄全彩短篇與單行本，兼含畫師原創作品及動漫、遊戲題材同人誌。",
+    "en": "Chinese adult comics archive hosting full-color one-shots and tankōbon volumes across original artist works and anime/game dōjinshi.",
+    "ja": "中国語の成人向け漫画アーカイブ。フルカラー短編から単行本まで、オリジナル作品とアニメ・ゲーム系同人誌を網羅的に収録する。",
+    "ko": "중국어 성인 만화 아카이브로, 창작 오리지널과 애니메이션·게임 동인지를 아우르는 풀컬러 단편 및 단행본을 수록한다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hans",
     "texts": {
       "description": {
-        "zh-Hans": "JComic 收录中文成人漫画全彩短篇与单行本，涵盖创作者原创作品以及动漫、游戏题材同人志。",
-        "zh-Hant": "JComic 收錄中文成人漫畫全彩短篇與單行本，涵蓋創作者原創作品以及動漫、遊戲題材同人誌。",
-        "en": "JComic provides Chinese adult comics across full-color one-shots and tankōbon volumes, covering both original creator releases and anime/game dōjinshi.",
-        "ja": "JComic は中国語成人向け漫画のフルカラー短編および単行本を収録し、オリジナル作品とアニメ・ゲーム系同人誌を扱う。",
-        "ko": "JComic은 창작 오리지널과 애니메이션·게임 동인지를 아우르는 중국어 성인 만화의 풀컬러 단편 및 단행본을 수록한다."
+        "zh-Hans": "中文成人漫画图库，收录全彩短篇与单行本，兼含画师原创作品及动漫、游戏题材同人志。",
+        "zh-Hant": "中文成人漫畫圖庫，收錄全彩短篇與單行本，兼含畫師原創作品及動漫、遊戲題材同人誌。",
+        "en": "Chinese adult comics archive hosting full-color one-shots and tankōbon volumes across original artist works and anime/game dōjinshi.",
+        "ja": "中国語の成人向け漫画アーカイブ。フルカラー短編から単行本まで、オリジナル作品とアニメ・ゲーム系同人誌を網羅的に収録する。",
+        "ko": "중국어 성인 만화 아카이브로, 창작 오리지널과 애니메이션·게임 동인지를 아우르는 풀컬러 단편 및 단행본을 수록한다."
       }
     }
   },
@@ -28,11 +28,11 @@
     "defaultLocale": "zh-Hans",
     "messages": {
       "source.description": {
-        "zh-Hans": "JComic 收录中文成人漫画全彩短篇与单行本，涵盖创作者原创作品以及动漫、游戏题材同人志。",
-        "zh-Hant": "JComic 收錄中文成人漫畫全彩短篇與單行本，涵蓋創作者原創作品以及動漫、遊戲題材同人誌。",
-        "en": "JComic provides Chinese adult comics across full-color one-shots and tankōbon volumes, covering both original creator releases and anime/game dōjinshi.",
-        "ja": "JComic は中国語成人向け漫画のフルカラー短編および単行本を収録し、オリジナル作品とアニメ・ゲーム系同人誌を扱う。",
-        "ko": "JComic은 창작 오리지널과 애니메이션·게임 동인지를 아우르는 중국어 성인 만화의 풀컬러 단편 및 단행본을 수록한다."
+        "zh-Hans": "中文成人漫画图库，收录全彩短篇与单行本，兼含画师原创作品及动漫、游戏题材同人志。",
+        "zh-Hant": "中文成人漫畫圖庫，收錄全彩短篇與單行本，兼含畫師原創作品及動漫、遊戲題材同人誌。",
+        "en": "Chinese adult comics archive hosting full-color one-shots and tankōbon volumes across original artist works and anime/game dōjinshi.",
+        "ja": "中国語の成人向け漫画アーカイブ。フルカラー短編から単行本まで、オリジナル作品とアニメ・ゲーム系同人誌を網羅的に収録する。",
+        "ko": "중국어 성인 만화 아카이브로, 창작 오리지널과 애니메이션·게임 동인지를 아우르는 풀컬러 단편 및 단행본을 수록한다."
       }
     }
   }

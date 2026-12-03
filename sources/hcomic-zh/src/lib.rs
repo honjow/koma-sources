@@ -15,7 +15,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     language: "zh",
     author: "Koma",
     description:
-        "H-Comic 收录中文全彩成人漫画，多数作品以单册独立图集形式刊载。",
+        "中文全彩成人漫画与 CG 画集图库，多数条目以单册独立图集形式刊载并按热门标签检索。",
     content_rating: "nsfw",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {
@@ -1166,7 +1166,7 @@ pub extern "C" fn koma_source_init(ptr: u32, len: u32) -> i32 {
 }
 #[no_mangle]
 pub extern "C" fn koma_source_info() -> u32 {
-    let data=r#"{"sourceInfo":{"id":"com.hcomic.zh.koma","name":"H-Comic","version":"0.1.8","apiVersion":"0.2","language":"zh","author":"Koma","description":"以中文全彩成人漫画为主，多数作品以独立图册刊载，一册收录成组画页。","contentRating":"nsfw","localizedNames":{"zh-Hans":"H-Comic","zh-Hant":"H-Comic","en":"H-Comic"}},"capabilities":{"search":true,"mangaDetail":true,"chapters":true,"pages":true,"listings":true,"mangaList":true,"imageRequest":true,"home":false,"filters":true,"settings":false,"future":{"login":false,"auth":false,"process_page_image":false,"page_description":false,"base_url":false,"deeplink":false,"migration":false}}}"#.as_bytes();
+    let data=r#"{"sourceInfo":{"id":"com.hcomic.zh.koma","name":"H-Comic","version":"0.1.10","apiVersion":"0.2","language":"zh","author":"Koma","description":"中文全彩成人漫画与 CG 画集图库，多数条目以单册独立图集形式刊载并按热门标签检索。","contentRating":"nsfw","localizedNames":{"zh-Hans":"H-Comic","zh-Hant":"H-Comic","en":"H-Comic"}},"capabilities":{"search":true,"mangaDetail":true,"chapters":true,"pages":true,"listings":true,"mangaList":true,"imageRequest":true,"home":false,"filters":true,"settings":false,"future":{"login":false,"auth":false,"process_page_image":false,"page_description":false,"base_url":false,"deeplink":false,"migration":false}}}"#.as_bytes();
     response_buffer().write_success_parts("source_info", &[data])
 }
 macro_rules! export_op {

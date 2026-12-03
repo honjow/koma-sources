@@ -1,5 +1,5 @@
 {
-  "version": "0.1.7",
+  "version": "0.1.8",
   "homepage": "https://mikagogo.com",
   "localizedNames": {
     "zh-Hans": "米卡插画",
@@ -16,31 +16,31 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "米卡插画（次元小镇）收录画师专题、动漫与游戏同人插画、壁纸及角色扮演摄影；高清原档下载需站内会员或积分。",
-        "zh-Hant": "米卡插畫（次元小鎮）收錄畫師專題、動漫與遊戲同人插畫、桌布及角色扮演攝影；高畫質原檔下載需站內會員或積分。",
-        "en": "Mikagogo indexes Chinese illustrator collections, anime/game fan art, wallpapers, and cosplay sets; downloading full-resolution originals requires site membership or credits.",
-        "ja": "米卡插画（Mikagogo）は絵師特集やアニメ・ゲーム同人イラスト、壁紙、コスプレ写真セットを収めており、高解像度原本は会員やポイントが必要。",
-        "ko": "미카고고(Mikagogo)는 일러스트레이터 특집, 애니·게임 팬아트, 배경화면 및 코스프레 화보를 수록하며 고화질 원본은 회원 또는 포인트가 필요하다."
+        "zh-Hans": "中文ACG视觉图集社区（原次元小镇），收录 P站画师专题、同人插画、壁纸与角色扮演相册，支持原站评论（高清原档需会员或积分）。",
+        "zh-Hant": "中文ACG視覺圖集社群（原次元小鎮），收錄 P站畫師專題、同人插畫、桌布與角色扮演相冊，支援原站評論（高清原檔需會員或積分）。",
+        "en": "Chinese ACG art community indexing pixiv illustrator specials, fan art, wallpapers, and cosplay sets with site comments; original-resolution downloads require credits or VIP.",
+        "ja": "絵師特集、アニメ・ゲーム同人イラスト、壁紙、コスプレ写真集を収録する中国語ACG画像コミュニティ（コメント対応、原本取得は会員・ポイント要）。",
+        "ko": "픽시브 일러스트레이터 특집, 팬아트, 배경화면, 코스프레 화보를 수록한 중국어 ACG 커뮤니티로 댓글을 지원한다(고화질 원본은 회원/포인트 필요)."
       }
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "米卡插画（次元小镇）收录画师专题、动漫与游戏同人插画、壁纸及角色扮演摄影；高清原档下载需站内会员或积分。",
-    "zh-Hant": "米卡插畫（次元小鎮）收錄畫師專題、動漫與遊戲同人插畫、桌布及角色扮演攝影；高畫質原檔下載需站內會員或積分。",
-    "en": "Mikagogo indexes Chinese illustrator collections, anime/game fan art, wallpapers, and cosplay sets; downloading full-resolution originals requires site membership or credits.",
-    "ja": "米卡插画（Mikagogo）は絵師特集やアニメ・ゲーム同人イラスト、壁紙、コスプレ写真セットを収めており、高解像度原本は会員やポイントが必要。",
-    "ko": "미카고고(Mikagogo)는 일러스트레이터 특집, 애니·게임 팬아트, 배경화면 및 코스프레 화보를 수록하며 고화질 원본은 회원 또는 포인트가 필요하다."
+    "zh-Hans": "中文ACG视觉图集社区（原次元小镇），收录 P站画师专题、同人插画、壁纸与角色扮演相册，支持原站评论（高清原档需会员或积分）。",
+    "zh-Hant": "中文ACG視覺圖集社群（原次元小鎮），收錄 P站畫師專題、同人插畫、桌布與角色扮演相冊，支援原站評論（高清原檔需會員或積分）。",
+    "en": "Chinese ACG art community indexing pixiv illustrator specials, fan art, wallpapers, and cosplay sets with site comments; original-resolution downloads require credits or VIP.",
+    "ja": "絵師特集、アニメ・ゲーム同人イラスト、壁紙、コスプレ写真集を収録する中国語ACG画像コミュニティ（コメント対応、原本取得は会員・ポイント要）。",
+    "ko": "픽시브 일러스트레이터 특집, 팬아트, 배경화면, 코스프레 화보를 수록한 중국어 ACG 커뮤니티로 댓글을 지원한다(고화질 원본은 회원/포인트 필요)."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hant",
     "texts": {
       "description": {
-        "zh-Hans": "米卡插画（次元小镇）收录画师专题、动漫与游戏同人插画、壁纸及角色扮演摄影；高清原档下载需站内会员或积分。",
-        "zh-Hant": "米卡插畫（次元小鎮）收錄畫師專題、動漫與遊戲同人插畫、桌布及角色扮演攝影；高畫質原檔下載需站內會員或積分。",
-        "en": "Mikagogo indexes Chinese illustrator collections, anime/game fan art, wallpapers, and cosplay sets; downloading full-resolution originals requires site membership or credits.",
-        "ja": "米卡插画（Mikagogo）は絵師特集やアニメ・ゲーム同人イラスト、壁紙、コスプレ写真セットを収めており、高解像度原本は会員やポイントが必要。",
-        "ko": "미카고고(Mikagogo)는 일러스트레이터 특집, 애니·게임 팬아트, 배경화면 및 코스프레 화보를 수록하며 고화질 원본은 회원 또는 포인트가 필요하다."
+        "zh-Hans": "中文ACG视觉图集社区（原次元小镇），收录 P站画师专题、同人插画、壁纸与角色扮演相册，支持原站评论（高清原档需会员或积分）。",
+        "zh-Hant": "中文ACG視覺圖集社群（原次元小鎮），收錄 P站畫師專題、同人插畫、桌布與角色扮演相冊，支援原站評論（高清原檔需會員或積分）。",
+        "en": "Chinese ACG art community indexing pixiv illustrator specials, fan art, wallpapers, and cosplay sets with site comments; original-resolution downloads require credits or VIP.",
+        "ja": "絵師特集、アニメ・ゲーム同人イラスト、壁紙、コスプレ写真集を収録する中国語ACG画像コミュニティ（コメント対応、原本取得は会員・ポイント要）。",
+        "ko": "픽시브 일러스트레이터 특집, 팬아트, 배경화면, 코스프레 화보를 수록한 중국어 ACG 커뮤니티로 댓글을 지원한다(고화질 원본은 회원/포인트 필요)."
       }
     }
   }

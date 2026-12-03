@@ -24,7 +24,7 @@ static ALLOCATOR: dlmalloc::GlobalDlmalloc = dlmalloc::GlobalDlmalloc;
 
 const SITE: &str = "https://comicfury.com";
 const PROFILE: &str = "/comicprofile.php?url=";
-const DESCRIPTION: &str = "The English section of Comic Fury, an independent webcomic hosting community, lists comics published in English on sites run by their creators.";
+const DESCRIPTION: &str = "English section of an independent webcomic hosting community, indexing English series hosted on creator-run sites.";
 const SOURCE_INFO: SourceInfo = SourceInfo {
     id: "com.comicfury.en.koma",
     name: "Comic Fury (English)",

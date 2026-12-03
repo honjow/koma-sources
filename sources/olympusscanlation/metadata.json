@@ -1,5 +1,5 @@
 {
-  "version": "0.1.4",
+  "version": "0.1.5",
   "icon": "icon.png",
   "homepage": "https://olympusxyz.com",
   "nsfw": false,
@@ -13,11 +13,11 @@
     "ko": "Olympus Scanlation"
   },
   "localizedDescriptions": {
-    "zh-Hans": "Olympus Scanlation 是西班牙语漫画民间翻译组的网站，主要刊载奇幻和动作类条漫的西语译本。",
-    "zh-Hant": "Olympus Scanlation 是西班牙語漫畫民間翻譯組的網站，主要刊載奇幻與動作類條漫的西語譯本。",
-    "en": "Olympus Scanlation is the site of a Spanish-language fan translation group that publishes Spanish translations of webtoons, primarily fantasy and action series.",
-    "ja": "Olympus Scanlationはスペイン語のファン翻訳グループのサイトで、ファンタジーやアクション系の縦読み漫画のスペイン語訳を中心に掲載する。",
-    "ko": "Olympus Scanlation은 스페인어 만화 팬 번역팀의 사이트로, 판타지와 액션 웹툰의 스페인어 번역본을 주로 싣는다."
+    "zh-Hans": "西班牙语民间漫画翻译组站点，主要刊载奇幻重生、魔法学院与动作类韩国条漫的西语译本。",
+    "zh-Hant": "西班牙語民間漫畫翻譯組站點，主要刊載奇幻重生、魔法學院與動作類韓國條漫的西語譯本。",
+    "en": "Spanish fan-translation group site primarily publishing Spanish translations of fantasy, reincarnation, magic academy, and action webtoons.",
+    "ja": "スペイン語のファン翻訳グループによるサイト。転生ファンタジーや学園アクションなどの縦読み漫画のスペイン語訳を中心に掲載する。",
+    "ko": "스페인어 팬 번역팀 사이트로, 회귀 판타지·마법 학원·액션 장르 웹툰의 스페인어 번역본을 주로 게재한다."
   },
   "localization": {
     "version": 1,
@@ -143,11 +143,11 @@
         "ko": "Olympus Scanlation"
       },
       "source.description": {
-        "zh-Hans": "Olympus Scanlation 是西班牙语漫画民间翻译组的网站，主要刊载奇幻和动作类条漫的西语译本。",
-        "zh-Hant": "Olympus Scanlation 是西班牙語漫畫民間翻譯組的網站，主要刊載奇幻與動作類條漫的西語譯本。",
-        "en": "Olympus Scanlation is the site of a Spanish-language fan translation group that publishes Spanish translations of webtoons, primarily fantasy and action series.",
-        "ja": "Olympus Scanlationはスペイン語のファン翻訳グループのサイトで、ファンタジーやアクション系の縦読み漫画のスペイン語訳を中心に掲載する。",
-        "ko": "Olympus Scanlation은 스페인어 만화 팬 번역팀의 사이트로, 판타지와 액션 웹툰의 스페인어 번역본을 주로 싣는다."
+        "zh-Hans": "西班牙语民间漫画翻译组站点，主要刊载奇幻重生、魔法学院与动作类韩国条漫的西语译本。",
+        "zh-Hant": "西班牙語民間漫畫翻譯組站點，主要刊載奇幻重生、魔法學院與動作類韓國條漫的西語譯本。",
+        "en": "Spanish fan-translation group site primarily publishing Spanish translations of fantasy, reincarnation, magic academy, and action webtoons.",
+        "ja": "スペイン語のファン翻訳グループによるサイト。転生ファンタジーや学園アクションなどの縦読み漫画のスペイン語訳を中心に掲載する。",
+        "ko": "스페인어 팬 번역팀 사이트로, 회귀 판타지·마법 학원·액션 장르 웹툰의 스페인어 번역본을 주로 게재한다."
       },
       "filter.order": {
         "zh-Hans": "排序",
@@ -757,11 +757,11 @@
         "ko": "Olympus Scanlation"
       },
       "description": {
-        "zh-Hans": "Olympus Scanlation 是西班牙语漫画民间翻译组的网站，主要刊载奇幻和动作类条漫的西语译本。",
-        "zh-Hant": "Olympus Scanlation 是西班牙語漫畫民間翻譯組的網站，主要刊載奇幻與動作類條漫的西語譯本。",
-        "en": "Olympus Scanlation is the site of a Spanish-language fan translation group that publishes Spanish translations of webtoons, primarily fantasy and action series.",
-        "ja": "Olympus Scanlationはスペイン語のファン翻訳グループのサイトで、ファンタジーやアクション系の縦読み漫画のスペイン語訳を中心に掲載する。",
-        "ko": "Olympus Scanlation은 스페인어 만화 팬 번역팀의 사이트로, 판타지와 액션 웹툰의 스페인어 번역본을 주로 싣는다."
+        "zh-Hans": "西班牙语民间漫画翻译组站点，主要刊载奇幻重生、魔法学院与动作类韩国条漫的西语译本。",
+        "zh-Hant": "西班牙語民間漫畫翻譯組站點，主要刊載奇幻重生、魔法學院與動作類韓國條漫的西語譯本。",
+        "en": "Spanish fan-translation group site primarily publishing Spanish translations of fantasy, reincarnation, magic academy, and action webtoons.",
+        "ja": "スペイン語のファン翻訳グループによるサイト。転生ファンタジーや学園アクションなどの縦読み漫画のスペイン語訳を中心に掲載する。",
+        "ko": "스페인어 팬 번역팀 사이트로, 회귀 판타지·마법 학원·액션 장르 웹툰의 스페인어 번역본을 주로 게재한다."
       }
     }
   },

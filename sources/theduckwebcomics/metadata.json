@@ -1,5 +1,5 @@
 {
-  "version": "0.1.4",
+  "version": "0.1.5",
   "icon": "icon.png",
   "homepage": "https://www.theduckwebcomics.com",
   "nsfw": false,
@@ -14,11 +14,11 @@
     "ko": "The Duck (전체 이용가 만화)"
   },
   "localizedDescriptions": {
-    "zh-Hans": "The Duck 是原名 DrunkDuck 的英语独立网漫社区，为创作者托管原创连载和短篇漫画。",
-    "zh-Hant": "The Duck 是原名 DrunkDuck 的英語獨立網漫社群，為創作者託管原創連載與短篇漫畫。",
-    "en": "The Duck, formerly DrunkDuck, is an English-language webcomics community that hosts independent creators’ original serials and short comics.",
-    "ja": "The Duckは旧称DrunkDuckの英語圏ウェブ漫画コミュニティで、独立系作家のオリジナル連載や短編漫画を掲載する。",
-    "ko": "The Duck은 DrunkDuck이라는 이름으로 출범한 영어 웹코믹 커뮤니티로, 독립 창작자의 오리지널 연재작과 단편을 호스팅한다."
+    "zh-Hans": "英语独立网络漫画社区（原名 DrunkDuck），由创作者自行托管并更新原创长篇连载与短篇漫画。",
+    "zh-Hant": "英語獨立網路漫畫社群（原名 DrunkDuck），由創作者自行託管並更新原創長篇連載與短篇漫畫。",
+    "en": "English-language independent webcomic community (formerly DrunkDuck) where creators host and update original serials and short strips.",
+    "ja": "旧称DrunkDuckの英語圏インディーズ漫画コミュニティ。作家自身がオリジナル連載や短編漫画をホスト・公開している。",
+    "ko": "옛 DrunkDuck에서 이어진 영어권 독립 웹코믹 커뮤니티로, 창작자가 직접 오리지널 연재작과 단편을 연재한다."
   },
   "localization": {
     "version": 1,
@@ -144,11 +144,11 @@
         "ko": "이 콘텐츠를 이용할 수 없습니다."
       },
       "source.description": {
-        "zh-Hans": "The Duck 是原名 DrunkDuck 的英语独立网漫社区，为创作者托管原创连载和短篇漫画。",
-        "zh-Hant": "The Duck 是原名 DrunkDuck 的英語獨立網漫社群，為創作者託管原創連載與短篇漫畫。",
-        "en": "The Duck, formerly DrunkDuck, is an English-language webcomics community that hosts independent creators’ original serials and short comics.",
-        "ja": "The Duckは旧称DrunkDuckの英語圏ウェブ漫画コミュニティで、独立系作家のオリジナル連載や短編漫画を掲載する。",
-        "ko": "The Duck은 DrunkDuck이라는 이름으로 출범한 영어 웹코믹 커뮤니티로, 독립 창작자의 오리지널 연재작과 단편을 호스팅한다."
+        "zh-Hans": "英语独立网络漫画社区（原名 DrunkDuck），由创作者自行托管并更新原创长篇连载与短篇漫画。",
+        "zh-Hant": "英語獨立網路漫畫社群（原名 DrunkDuck），由創作者自行託管並更新原創長篇連載與短篇漫畫。",
+        "en": "English-language independent webcomic community (formerly DrunkDuck) where creators host and update original serials and short strips.",
+        "ja": "旧称DrunkDuckの英語圏インディーズ漫画コミュニティ。作家自身がオリジナル連載や短編漫画をホスト・公開している。",
+        "ko": "옛 DrunkDuck에서 이어진 영어권 독립 웹코믹 커뮤니티로, 창작자가 직접 오리지널 연재작과 단편을 연재한다."
       },
       "listing.popular": {
         "zh-Hans": "作品目录",
@@ -457,11 +457,11 @@
         "ko": "The Duck (전체 이용가 만화)"
       },
       "description": {
-        "zh-Hans": "The Duck 是原名 DrunkDuck 的英语独立网漫社区，为创作者托管原创连载和短篇漫画。",
-        "zh-Hant": "The Duck 是原名 DrunkDuck 的英語獨立網漫社群，為創作者託管原創連載與短篇漫畫。",
-        "en": "The Duck, formerly DrunkDuck, is an English-language webcomics community that hosts independent creators’ original serials and short comics.",
-        "ja": "The Duckは旧称DrunkDuckの英語圏ウェブ漫画コミュニティで、独立系作家のオリジナル連載や短編漫画を掲載する。",
-        "ko": "The Duck은 DrunkDuck이라는 이름으로 출범한 영어 웹코믹 커뮤니티로, 독립 창작자의 오리지널 연재작과 단편을 호스팅한다."
+        "zh-Hans": "英语独立网络漫画社区（原名 DrunkDuck），由创作者自行托管并更新原创长篇连载与短篇漫画。",
+        "zh-Hant": "英語獨立網路漫畫社群（原名 DrunkDuck），由創作者自行託管並更新原創長篇連載與短篇漫畫。",
+        "en": "English-language independent webcomic community (formerly DrunkDuck) where creators host and update original serials and short strips.",
+        "ja": "旧称DrunkDuckの英語圏インディーズ漫画コミュニティ。作家自身がオリジナル連載や短編漫画をホスト・公開している。",
+        "ko": "옛 DrunkDuck에서 이어진 영어권 독립 웹코믹 커뮤니티로, 창작자가 직접 오리지널 연재작과 단편을 연재한다."
       }
     }
   },

@@ -1,22 +1,22 @@
 {
-  "version": "0.1.8",
+  "version": "0.1.9",
   "localizedDescriptions": {
-    "zh-Hans": "极速漫画的繁体中文目录收录日本长篇漫画译本及香港武侠、功夫漫画，含成人向作品，部分章节在原站锁定。",
-    "zh-Hant": "極速漫畫的繁體中文目錄收錄日本長篇漫畫譯本及香港武俠、功夫漫畫，含成人向作品，部分章節在原站鎖定。",
-    "en": "JisuManhua’s Traditional Chinese catalogue pairs long-running Japanese manga translations with Hong Kong wuxia and kung-fu comics; includes adult works and locked origin chapters.",
-    "ja": "極速漫画は日本の長期連載漫画の繁体字中国語訳と香港の武侠・カンフー漫画を掲載。成人向け作品を含み、一部話数は元サイト側でロックされている。",
-    "ko": "지수만화는 일본 장편 만화의 번체 중국어 번역본과 홍콩 무협·쿵후 만화를 수록하며 성인용 작품 및 원사이트 잠금 회차를 포함한다."
+    "zh-Hans": "老牌繁体中文漫画目录站（1kkk 系，支持原站评论），兼具日本长篇漫画汉化与经典香港武侠、功夫连载，含成人向作品且部分话数在原站锁定。",
+    "zh-Hant": "老牌繁體中文漫畫目錄站（1kkk 系，支援原站評論），兼具日本長篇漫畫漢化與經典香港武俠、功夫連載，含成人向作品且部分話數在原站鎖定。",
+    "en": "Veteran Traditional Chinese catalog (1kkk family, with comments) pairing long-running Japanese manga with classic Hong Kong wuxia and kung-fu serials; includes adult and locked chapters.",
+    "ja": "1kkk系の老舗繁体字中国語漫画サイト（コメント対応）。日本の長期連載と香港武侠・カンフー漫画を併載し、成人向けやロック話数を含む。",
+    "ko": "1kkk 계열의 전통 있는 번체 중국어 만화 목록 사이트(댓글 지원)로, 일본 장편 만화와 홍콩 무협·쿵후 연재작을 함께 수록한다(성인·잠금 회차 포함)."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hant",
     "texts": {
       "description": {
-        "zh-Hans": "极速漫画的繁体中文目录收录日本长篇漫画译本及香港武侠、功夫漫画，含成人向作品，部分章节在原站锁定。",
-        "zh-Hant": "極速漫畫的繁體中文目錄收錄日本長篇漫畫譯本及香港武俠、功夫漫畫，含成人向作品，部分章節在原站鎖定。",
-        "en": "JisuManhua’s Traditional Chinese catalogue pairs long-running Japanese manga translations with Hong Kong wuxia and kung-fu comics; includes adult works and locked origin chapters.",
-        "ja": "極速漫画は日本の長期連載漫画の繁体字中国語訳と香港の武侠・カンフー漫画を掲載。成人向け作品を含み、一部話数は元サイト側でロックされている。",
-        "ko": "지수만화는 일본 장편 만화의 번체 중국어 번역본과 홍콩 무협·쿵후 만화를 수록하며 성인용 작품 및 원사이트 잠금 회차를 포함한다."
+        "zh-Hans": "老牌繁体中文漫画目录站（1kkk 系，支持原站评论），兼具日本长篇漫画汉化与经典香港武侠、功夫连载，含成人向作品且部分话数在原站锁定。",
+        "zh-Hant": "老牌繁體中文漫畫目錄站（1kkk 系，支援原站評論），兼具日本長篇漫畫漢化與經典香港武俠、功夫連載，含成人向作品且部分話數在原站鎖定。",
+        "en": "Veteran Traditional Chinese catalog (1kkk family, with comments) pairing long-running Japanese manga with classic Hong Kong wuxia and kung-fu serials; includes adult and locked chapters.",
+        "ja": "1kkk系の老舗繁体字中国語漫画サイト（コメント対応）。日本の長期連載と香港武侠・カンフー漫画を併載し、成人向けやロック話数を含む。",
+        "ko": "1kkk 계열의 전통 있는 번체 중국어 만화 목록 사이트(댓글 지원)로, 일본 장편 만화와 홍콩 무협·쿵후 연재작을 함께 수록한다(성인·잠금 회차 포함)."
       }
     }
   },
@@ -37,11 +37,11 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "极速漫画的繁体中文目录收录日本长篇漫画译本及香港武侠、功夫漫画，含成人向作品，部分章节在原站锁定。",
-        "zh-Hant": "極速漫畫的繁體中文目錄收錄日本長篇漫畫譯本及香港武俠、功夫漫畫，含成人向作品，部分章節在原站鎖定。",
-        "en": "JisuManhua’s Traditional Chinese catalogue pairs long-running Japanese manga translations with Hong Kong wuxia and kung-fu comics; includes adult works and locked origin chapters.",
-        "ja": "極速漫画は日本の長期連載漫画の繁体字中国語訳と香港の武侠・カンフー漫画を掲載。成人向け作品を含み、一部話数は元サイト側でロックされている。",
-        "ko": "지수만화는 일본 장편 만화의 번체 중국어 번역본과 홍콩 무협·쿵후 만화를 수록하며 성인용 작품 및 원사이트 잠금 회차를 포함한다."
+        "zh-Hans": "老牌繁体中文漫画目录站（1kkk 系，支持原站评论），兼具日本长篇漫画汉化与经典香港武侠、功夫连载，含成人向作品且部分话数在原站锁定。",
+        "zh-Hant": "老牌繁體中文漫畫目錄站（1kkk 系，支援原站評論），兼具日本長篇漫畫漢化與經典香港武俠、功夫連載，含成人向作品且部分話數在原站鎖定。",
+        "en": "Veteran Traditional Chinese catalog (1kkk family, with comments) pairing long-running Japanese manga with classic Hong Kong wuxia and kung-fu serials; includes adult and locked chapters.",
+        "ja": "1kkk系の老舗繁体字中国語漫画サイト（コメント対応）。日本の長期連載と香港武侠・カンフー漫画を併載し、成人向けやロック話数を含む。",
+        "ko": "1kkk 계열의 전통 있는 번체 중국어 만화 목록 사이트(댓글 지원)로, 일본 장편 만화와 홍콩 무협·쿵후 연재작을 함께 수록한다(성인·잠금 회차 포함)."
       }
     }
   }

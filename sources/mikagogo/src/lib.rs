@@ -51,7 +51,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "米卡插畫（次元小鎮）收錄畫師專題、動漫與遊戲同人插畫、桌布及角色扮演攝影；高畫質原檔下載需站內會員或積分。",
+    description: "中文ACG視覺圖集社群（原次元小鎮），收錄 P站畫師專題、同人插畫、桌布與角色扮演相冊，支援原站評論（高清原檔需會員或積分）。",
     content_rating: "nsfw",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

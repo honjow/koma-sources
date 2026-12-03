@@ -63,7 +63,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "92漫畫（九二漫畫）的中文目錄以日本漫畫譯本為主，包含連載分話、單行本與番外篇，書庫內含成人向作品。",
+    description: "按少年、少女、青年等讀者分類整理的中文日本漫畫目錄，分別列出連載分話、單行本與番外篇（書庫包含成人向作品）。",
     content_rating: "nsfw",
 };
 

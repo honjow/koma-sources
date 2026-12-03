@@ -1,6 +1,6 @@
 # Das Hasenhaus
 
-《Das Hasenhaus》是 J. C. Estrada 创作的西班牙语网络条漫，又名《La Casa de los Conejos》。故事围绕兔子 Hans、Greta 和仙女 Gaby 等角色展开。
+J. C. Estrada 创作的西班牙语网络条漫（又名《La Casa de los Conejos》），围绕兔子 Hans、Greta 与仙女 Gaby 展开幽默日常。
 
 ## 移植前的源码对照
 

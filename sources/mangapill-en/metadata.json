@@ -11,11 +11,11 @@
     "ko": "Mangapill"
   },
   "localizedDescriptions": {
-    "zh-Hans": "MangaPill 刊载日本漫画英文译本，书目收录连载新作、完结系列、独立短篇与部分同人作品。",
-    "zh-Hant": "MangaPill 刊載日本漫畫英文譯本，書目收錄連載新作、完結系列、獨立短篇與部分同人作品。",
-    "en": "MangaPill hosts English translations of Japanese manga across active serials, completed runs, one-shots, and selected dōjin works.",
-    "ja": "MangaPill は日本漫画の英語翻訳版を扱い、連載中の新作から完結シリーズ、読み切り、一部同人作品まで収録している。",
-    "ko": "MangaPill은 연재 신작, 완결 시리즈, 단편 및 일부 동인 작품을 포함한 일본 만화 영어 번역본을 제공한다."
+    "zh-Hans": "界面清爽的英语日本漫画站点，书目涵盖连载新话、完结长篇、独立短篇与部分同人作品。",
+    "zh-Hant": "介面清爽的英語日本漫畫站點，書目涵蓋連載新話、完結長篇、獨立短篇與部分同人作品。",
+    "en": "Streamlined English Japanese-manga archive spanning ongoing weekly serials, completed long runs, one-shots, and selected dōjinshi.",
+    "ja": "見やすい構成の英語向け日本漫画サイト。連載中の最新話から完結長編、読み切り、一部同人誌まで収録している。",
+    "ko": "깔끔한 구성의 영어 일본 만화 사이트로, 연재 신작부터 완결 장편·단편·일부 동인 작품까지 수록한다."
   },
   "localization": {
     "version": 1,
@@ -540,11 +540,11 @@
         "ko": "Mangapill"
       },
       "source.description": {
-        "zh-Hans": "MangaPill 刊载日本漫画英文译本，书目收录连载新作、完结系列、独立短篇与部分同人作品。",
-        "zh-Hant": "MangaPill 刊載日本漫畫英文譯本，書目收錄連載新作、完結系列、獨立短篇與部分同人作品。",
-        "en": "MangaPill hosts English translations of Japanese manga across active serials, completed runs, one-shots, and selected dōjin works.",
-        "ja": "MangaPill は日本漫画の英語翻訳版を扱い、連載中の新作から完結シリーズ、読み切り、一部同人作品まで収録している。",
-        "ko": "MangaPill은 연재 신작, 완결 시리즈, 단편 및 일부 동인 작품을 포함한 일본 만화 영어 번역본을 제공한다."
+        "zh-Hans": "界面清爽的英语日本漫画站点，书目涵盖连载新话、完结长篇、独立短篇与部分同人作品。",
+        "zh-Hant": "介面清爽的英語日本漫畫站點，書目涵蓋連載新話、完結長篇、獨立短篇與部分同人作品。",
+        "en": "Streamlined English Japanese-manga archive spanning ongoing weekly serials, completed long runs, one-shots, and selected dōjinshi.",
+        "ja": "見やすい構成の英語向け日本漫画サイト。連載中の最新話から完結長編、読み切り、一部同人誌まで収録している。",
+        "ko": "깔끔한 구성의 영어 일본 만화 사이트로, 연재 신작부터 완결 장편·단편·일부 동인 작품까지 수록한다."
       }
     }
   },
@@ -561,13 +561,13 @@
   "presentation": {
     "texts": {
       "description": {
-        "zh-Hans": "MangaPill 刊载日本漫画英文译本，书目收录连载新作、完结系列、独立短篇与部分同人作品。",
-        "zh-Hant": "MangaPill 刊載日本漫畫英文譯本，書目收錄連載新作、完結系列、獨立短篇與部分同人作品。",
-        "en": "MangaPill hosts English translations of Japanese manga across active serials, completed runs, one-shots, and selected dōjin works.",
-        "ja": "MangaPill は日本漫画の英語翻訳版を扱い、連載中の新作から完結シリーズ、読み切り、一部同人作品まで収録している。",
-        "ko": "MangaPill은 연재 신작, 완결 시리즈, 단편 및 일부 동인 작품을 포함한 일본 만화 영어 번역본을 제공한다."
+        "zh-Hans": "界面清爽的英语日本漫画站点，书目涵盖连载新话、完结长篇、独立短篇与部分同人作品。",
+        "zh-Hant": "介面清爽的英語日本漫畫站點，書目涵蓋連載新話、完結長篇、獨立短篇與部分同人作品。",
+        "en": "Streamlined English Japanese-manga archive spanning ongoing weekly serials, completed long runs, one-shots, and selected dōjinshi.",
+        "ja": "見やすい構成の英語向け日本漫画サイト。連載中の最新話から完結長編、読み切り、一部同人誌まで収録している。",
+        "ko": "깔끔한 구성의 영어 일본 만화 사이트로, 연재 신작부터 완결 장편·단편·일부 동인 작품까지 수록한다."
       }
     }
   },
-  "version": "0.1.4"
+  "version": "0.1.5"
 }

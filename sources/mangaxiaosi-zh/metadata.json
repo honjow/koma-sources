@@ -48,32 +48,32 @@
     "defaultLocale": "zh-Hans",
     "messages": {
       "source.description": {
-        "zh-Hans": "漫小肆（MangaXiaosi）刊载韩国全彩成人条漫的中文译本，内容聚焦现代都市生活与恋爱关系。",
-        "zh-Hant": "漫小肆（MangaXiaosi）刊載韓國全彩成人條漫的中文譯本，內容聚焦現代都市生活與戀愛關係。",
-        "en": "MangaXiaosi focuses on Chinese translations of Korean full-color adult webtoons centered on contemporary urban life and relationships.",
-        "ja": "漫小肆（MangaXiaosi）は韓国フルカラー成人向けウェブトゥーンの中国語翻訳版を中心に、現代都市生活や恋愛関係を描く作品を掲載。",
-        "ko": "만샤오쓰(MangaXiaosi)는 현대 도시 생활과 연애 관계를 다룬 한국 풀컬러 성인 웹툰의 중국어 번역본을 게재한다."
+        "zh-Hans": "专注韩国全彩成人条漫中文译本的站点（支持双镜像路线切换与章节评论），题材聚焦现代都市生活与情感关系。",
+        "zh-Hant": "專注韓國全彩成人條漫中文譯本的站點（支援雙鏡像路線切換與章節評論），題材聚焦現代都市生活與情感關係。",
+        "en": "Site dedicated to Chinese translations of Korean full-color adult webtoons centered on contemporary urban life and relationships, with mirror selection and comments.",
+        "ja": "現代都市の恋愛関係を描く韓国フルカラー成人ウェブトゥーン中国語訳サイト。ミラー選択およびコメント欄に対応。",
+        "ko": "현대 도시의 연애 관계를 다룬 한국 풀컬러 성인 웹툰 중국어 번역 사이트로, 미러 전환과 댓글을 지원한다."
       }
     }
   },
-  "version": "0.1.15",
+  "version": "0.1.16",
   "localizedDescriptions": {
-    "zh-Hans": "漫小肆（MangaXiaosi）刊载韩国全彩成人条漫的中文译本，内容聚焦现代都市生活与恋爱关系。",
-    "zh-Hant": "漫小肆（MangaXiaosi）刊載韓國全彩成人條漫的中文譯本，內容聚焦現代都市生活與戀愛關係。",
-    "en": "MangaXiaosi focuses on Chinese translations of Korean full-color adult webtoons centered on contemporary urban life and relationships.",
-    "ja": "漫小肆（MangaXiaosi）は韓国フルカラー成人向けウェブトゥーンの中国語翻訳版を中心に、現代都市生活や恋愛関係を描く作品を掲載。",
-    "ko": "만샤오쓰(MangaXiaosi)는 현대 도시 생활과 연애 관계를 다룬 한국 풀컬러 성인 웹툰의 중국어 번역본을 게재한다."
+    "zh-Hans": "专注韩国全彩成人条漫中文译本的站点（支持双镜像路线切换与章节评论），题材聚焦现代都市生活与情感关系。",
+    "zh-Hant": "專注韓國全彩成人條漫中文譯本的站點（支援雙鏡像路線切換與章節評論），題材聚焦現代都市生活與情感關係。",
+    "en": "Site dedicated to Chinese translations of Korean full-color adult webtoons centered on contemporary urban life and relationships, with mirror selection and comments.",
+    "ja": "現代都市の恋愛関係を描く韓国フルカラー成人ウェブトゥーン中国語訳サイト。ミラー選択およびコメント欄に対応。",
+    "ko": "현대 도시의 연애 관계를 다룬 한국 풀컬러 성인 웹툰 중국어 번역 사이트로, 미러 전환과 댓글을 지원한다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hans",
     "texts": {
       "description": {
-        "zh-Hans": "漫小肆（MangaXiaosi）刊载韩国全彩成人条漫的中文译本，内容聚焦现代都市生活与恋爱关系。",
-        "zh-Hant": "漫小肆（MangaXiaosi）刊載韓國全彩成人條漫的中文譯本，內容聚焦現代都市生活與戀愛關係。",
-        "en": "MangaXiaosi focuses on Chinese translations of Korean full-color adult webtoons centered on contemporary urban life and relationships.",
-        "ja": "漫小肆（MangaXiaosi）は韓国フルカラー成人向けウェブトゥーンの中国語翻訳版を中心に、現代都市生活や恋愛関係を描く作品を掲載。",
-        "ko": "만샤오쓰(MangaXiaosi)는 현대 도시 생활과 연애 관계를 다룬 한국 풀컬러 성인 웹툰의 중국어 번역본을 게재한다."
+        "zh-Hans": "专注韩国全彩成人条漫中文译本的站点（支持双镜像路线切换与章节评论），题材聚焦现代都市生活与情感关系。",
+        "zh-Hant": "專注韓國全彩成人條漫中文譯本的站點（支援雙鏡像路線切換與章節評論），題材聚焦現代都市生活與情感關係。",
+        "en": "Site dedicated to Chinese translations of Korean full-color adult webtoons centered on contemporary urban life and relationships, with mirror selection and comments.",
+        "ja": "現代都市の恋愛関係を描く韓国フルカラー成人ウェブトゥーン中国語訳サイト。ミラー選択およびコメント欄に対応。",
+        "ko": "현대 도시의 연애 관계를 다룬 한국 풀컬러 성인 웹툰 중국어 번역 사이트로, 미러 전환과 댓글을 지원한다."
       }
     }
   }

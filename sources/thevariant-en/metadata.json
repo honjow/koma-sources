@@ -4,27 +4,27 @@
     "defaultLocale": "en",
     "texts": {
       "description": {
-        "zh-Hans": "The Variant 的英语角色扮演摄影专栏，按月发布扮演者肖像特辑，收录不同角色的主题组照。",
-        "zh-Hant": "The Variant 的英語角色扮演攝影專欄，按月發表扮演者肖像專題，收錄不同角色的主題組照。",
-        "en": "The Variant’s English-language cosplay photography column publishes monthly portrait features and character-themed photo sets.",
-        "ja": "The Variantの英語コスプレ写真コラム。コスプレイヤーのポートレート特集を毎月掲載し、キャラクターを題材にした写真シリーズを収録する。",
-        "ko": "The Variant의 영어 코스프레 사진 코너로, 매월 코스플레이어 인물 특집과 캐릭터를 주제로 한 사진 시리즈를 싣는다."
+        "zh-Hans": "英语角色扮演摄影月刊专栏，按月发布 LuminaLuxe、Foggy Knight 等扮演者的角色肖像特辑与主题组照。",
+        "zh-Hant": "英語角色扮演攝影月刊專欄，按月發布 LuminaLuxe、Foggy Knight 等扮演者的角色肖像特輯與主題組照。",
+        "en": "English monthly cosplay photography feature publishing spotlight portraits and character-themed galleries for featured cosplayers.",
+        "ja": "月替わりで注目コスプレイヤーのポートレート特集やキャラクター別写真セットを公開する英語のコスプレ写真コラム。",
+        "ko": "매월 주목할 만한 코스플레이어의 인물 특집과 캐릭터 테마 화보 세트를 연재하는 영어 코스프레 사진 칼럼이다."
       }
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "The Variant 的英语角色扮演摄影专栏，按月发布扮演者肖像特辑，收录不同角色的主题组照。",
-    "zh-Hant": "The Variant 的英語角色扮演攝影專欄，按月發表扮演者肖像專題，收錄不同角色的主題組照。",
-    "en": "The Variant’s English-language cosplay photography column publishes monthly portrait features and character-themed photo sets.",
-    "ja": "The Variantの英語コスプレ写真コラム。コスプレイヤーのポートレート特集を毎月掲載し、キャラクターを題材にした写真シリーズを収録する。",
-    "ko": "The Variant의 영어 코스프레 사진 코너로, 매월 코스플레이어 인물 특집과 캐릭터를 주제로 한 사진 시리즈를 싣는다."
+    "zh-Hans": "英语角色扮演摄影月刊专栏，按月发布 LuminaLuxe、Foggy Knight 等扮演者的角色肖像特辑与主题组照。",
+    "zh-Hant": "英語角色扮演攝影月刊專欄，按月發布 LuminaLuxe、Foggy Knight 等扮演者的角色肖像特輯與主題組照。",
+    "en": "English monthly cosplay photography feature publishing spotlight portraits and character-themed galleries for featured cosplayers.",
+    "ja": "月替わりで注目コスプレイヤーのポートレート特集やキャラクター別写真セットを公開する英語のコスプレ写真コラム。",
+    "ko": "매월 주목할 만한 코스플레이어의 인물 특집과 캐릭터 테마 화보 세트를 연재하는 영어 코스프레 사진 칼럼이다."
   },
   "id": "com.thevariant.en.koma",
   "name": "The Variant",
   "homepage": "https://www.the-variant.com/previous-spotlights/",
   "language": "en",
   "author": "Koma source contributors",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "nsfw": false,
   "contentRating": "suggestive",
   "minAppVersion": "1.5.5",
@@ -214,11 +214,11 @@
         "ko": "The Variant 코스프레 사진"
       },
       "source.description": {
-        "zh-Hans": "The Variant 的英语角色扮演摄影专栏，按月发布扮演者肖像特辑，收录不同角色的主题组照。",
-        "zh-Hant": "The Variant 的英語角色扮演攝影專欄，按月發表扮演者肖像專題，收錄不同角色的主題組照。",
-        "en": "The Variant’s English-language cosplay photography column publishes monthly portrait features and character-themed photo sets.",
-        "ja": "The Variantの英語コスプレ写真コラム。コスプレイヤーのポートレート特集を毎月掲載し、キャラクターを題材にした写真シリーズを収録する。",
-        "ko": "The Variant의 영어 코스프레 사진 코너로, 매월 코스플레이어 인물 특집과 캐릭터를 주제로 한 사진 시리즈를 싣는다."
+        "zh-Hans": "英语角色扮演摄影月刊专栏，按月发布 LuminaLuxe、Foggy Knight 等扮演者的角色肖像特辑与主题组照。",
+        "zh-Hant": "英語角色扮演攝影月刊專欄，按月發布 LuminaLuxe、Foggy Knight 等扮演者的角色肖像特輯與主題組照。",
+        "en": "English monthly cosplay photography feature publishing spotlight portraits and character-themed galleries for featured cosplayers.",
+        "ja": "月替わりで注目コスプレイヤーのポートレート特集やキャラクター別写真セットを公開する英語のコスプレ写真コラム。",
+        "ko": "매월 주목할 만한 코스플레이어의 인물 특집과 캐릭터 테마 화보 세트를 연재하는 영어 코스프레 사진 칼럼이다."
       }
     }
   },

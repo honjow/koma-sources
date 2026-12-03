@@ -16,32 +16,32 @@
     "defaultLocale": "zh-Hans",
     "messages": {
       "source.description": {
-        "zh-Hans": "咚漫是面向中国大陆的简体中文网络漫画平台，刊载韩国网络漫画译本与中国原创彩色条漫。",
-        "zh-Hant": "咚漫是面向中國大陸的簡體中文網路漫畫平台，刊載韓國網路漫畫譯本與中國原創彩色條漫。",
-        "en": "Dongman is a Simplified Chinese webcomics platform for mainland China. It publishes Korean webtoons in translation and original Chinese full-color vertical comics.",
-        "ja": "咚漫は中国大陸向けの簡体字中国語ウェブ漫画プラットフォームで、韓国ウェブトゥーンの翻訳版と中国のオリジナル縦読みカラー漫画を掲載する。",
-        "ko": "둥만은 중국 본토를 대상으로 하는 간체 중국어 웹툰 플랫폼으로, 한국 웹툰의 번역본과 중국 오리지널 컬러 웹툰을 연재한다."
+        "zh-Hans": "韩国 Naver 旗下中国大陆简体中文网络漫画平台，刊载正版引进韩国条漫译本与国产原创彩色条漫，保留原站评论互动。",
+        "zh-Hant": "韓國 Naver 旗下中國大陸簡體中文網路漫畫平台，刊載正版引進韓國條漫譯本與國產原創彩色條漫，保留原站評論互動。",
+        "en": "Naver's Simplified Chinese webcomic platform in mainland China, publishing licensed Korean webtoons alongside Chinese full-color originals, with site comments.",
+        "ja": "韓国Naver傘下の中国大陸向け簡体字ウェブ漫画サイト。韓国作品の正規翻訳版と中国オリジナルカラー縦読み連載を掲載し、コメントに対応。",
+        "ko": "네이버 산하 중국 본토용 간체 중국어 웹툰 플랫폼으로, 정식 수입 한국 웹툰 번역본과 중국 창작 컬러 웹툰을 연재하며 댓글을 지원한다."
       }
     }
   },
-  "version": "0.1.14",
+  "version": "0.1.15",
   "localizedDescriptions": {
-    "zh-Hans": "咚漫是面向中国大陆的简体中文网络漫画平台，刊载韩国网络漫画译本与中国原创彩色条漫。",
-    "zh-Hant": "咚漫是面向中國大陸的簡體中文網路漫畫平台，刊載韓國網路漫畫譯本與中國原創彩色條漫。",
-    "en": "Dongman is a Simplified Chinese webcomics platform for mainland China. It publishes Korean webtoons in translation and original Chinese full-color vertical comics.",
-    "ja": "咚漫は中国大陸向けの簡体字中国語ウェブ漫画プラットフォームで、韓国ウェブトゥーンの翻訳版と中国のオリジナル縦読みカラー漫画を掲載する。",
-    "ko": "둥만은 중국 본토를 대상으로 하는 간체 중국어 웹툰 플랫폼으로, 한국 웹툰의 번역본과 중국 오리지널 컬러 웹툰을 연재한다."
+    "zh-Hans": "韩国 Naver 旗下中国大陆简体中文网络漫画平台，刊载正版引进韩国条漫译本与国产原创彩色条漫，保留原站评论互动。",
+    "zh-Hant": "韓國 Naver 旗下中國大陸簡體中文網路漫畫平台，刊載正版引進韓國條漫譯本與國產原創彩色條漫，保留原站評論互動。",
+    "en": "Naver's Simplified Chinese webcomic platform in mainland China, publishing licensed Korean webtoons alongside Chinese full-color originals, with site comments.",
+    "ja": "韓国Naver傘下の中国大陸向け簡体字ウェブ漫画サイト。韓国作品の正規翻訳版と中国オリジナルカラー縦読み連載を掲載し、コメントに対応。",
+    "ko": "네이버 산하 중국 본토용 간체 중국어 웹툰 플랫폼으로, 정식 수입 한국 웹툰 번역본과 중국 창작 컬러 웹툰을 연재하며 댓글을 지원한다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hans",
     "texts": {
       "description": {
-        "zh-Hans": "咚漫是面向中国大陆的简体中文网络漫画平台，刊载韩国网络漫画译本与中国原创彩色条漫。",
-        "zh-Hant": "咚漫是面向中國大陸的簡體中文網路漫畫平台，刊載韓國網路漫畫譯本與中國原創彩色條漫。",
-        "en": "Dongman is a Simplified Chinese webcomics platform for mainland China. It publishes Korean webtoons in translation and original Chinese full-color vertical comics.",
-        "ja": "咚漫は中国大陸向けの簡体字中国語ウェブ漫画プラットフォームで、韓国ウェブトゥーンの翻訳版と中国のオリジナル縦読みカラー漫画を掲載する。",
-        "ko": "둥만은 중국 본토를 대상으로 하는 간체 중국어 웹툰 플랫폼으로, 한국 웹툰의 번역본과 중국 오리지널 컬러 웹툰을 연재한다."
+        "zh-Hans": "韩国 Naver 旗下中国大陆简体中文网络漫画平台，刊载正版引进韩国条漫译本与国产原创彩色条漫，保留原站评论互动。",
+        "zh-Hant": "韓國 Naver 旗下中國大陸簡體中文網路漫畫平台，刊載正版引進韓國條漫譯本與國產原創彩色條漫，保留原站評論互動。",
+        "en": "Naver's Simplified Chinese webcomic platform in mainland China, publishing licensed Korean webtoons alongside Chinese full-color originals, with site comments.",
+        "ja": "韓国Naver傘下の中国大陸向け簡体字ウェブ漫画サイト。韓国作品の正規翻訳版と中国オリジナルカラー縦読み連載を掲載し、コメントに対応。",
+        "ko": "네이버 산하 중국 본토용 간체 중국어 웹툰 플랫폼으로, 정식 수입 한국 웹툰 번역본과 중국 창작 컬러 웹툰을 연재하며 댓글을 지원한다."
       }
     }
   }

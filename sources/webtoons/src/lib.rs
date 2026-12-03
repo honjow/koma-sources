@@ -35,11 +35,11 @@ static mut SELECT_BUFFER: [u8; 4096] = [0; 4096];
 const SOURCE_INFO: SourceInfo = SourceInfo {
     id: "com.webtoons.koma",
     name: "WEBTOON (English)",
-    version: "0.1.14",
+    version: "0.1.17",
     api_version: "0.2",
     language: "en",
     author: "Koma source contributors",
-    description: "WEBTOON's English edition carries contracted and translated webcomic series, alongside creator-published works on CANVAS.",
+    description: "English edition of Naver's global vertical-scroll webtoon platform, featuring contracted originals, translations, and creator-published CANVAS series, with site comments.",
     content_rating: "unknown",
 };
 

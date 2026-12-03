@@ -46,7 +46,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     language: "ja",
     version: env!("CARGO_PKG_VERSION"),
     api_version: "0.2",
-    description: "カドコミはKADOKAWAの公式ウェブ漫画サイトで、同社の漫画誌やレーベルの連載に加え、カドコミオリジナル作品を掲載する。",
+    description: "KADOKAWA公式の日本語ウェブ漫画プラットフォーム。同社漫画誌やレーベル作品、ガンダム外伝、ライトノベル原作のコミカライズを掲載する。",
     author: "Koma source contributors",
     content_rating: "mixed",
 };

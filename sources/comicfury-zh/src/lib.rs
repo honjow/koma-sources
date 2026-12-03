@@ -15,7 +15,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     language: "zh",
     author: "Koma",
     description:
-        "独立网络漫画托管社区 Comic Fury 的中文分区，收录创作者在自建站点发布的中文网络漫画。",
+        "独立网络漫画托管社区的中文分区，收录创作者在自建站点发布的中文网络漫画，支持章节评论。",
     content_rating: "nsfw",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

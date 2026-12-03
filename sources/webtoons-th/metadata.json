@@ -1,5 +1,5 @@
 {
-  "version": "0.1.4",
+  "version": "0.1.5",
   "localizedNames": {
     "zh-Hans": "WEBTOON（泰语）",
     "zh-Hant": "WEBTOON（泰語）",
@@ -20,11 +20,11 @@
     "defaultLocale": "en",
     "messages": {
       "source.description": {
-        "zh-Hans": "WEBTOON 的泰语网络漫画分区，刊载平台签约连载和翻译作品，并收录 CANVAS 的作者投稿。",
-        "zh-Hant": "WEBTOON 的泰語網路漫畫分區，刊載平台簽約連載和翻譯作品，並收錄 CANVAS 的創作者投稿。",
-        "en": "WEBTOON's Thai edition carries contracted and translated webcomic series, alongside creator-published works on CANVAS.",
-        "ja": "WEBTOONのタイ語版。契約作家の連載や翻訳作品に加え、CANVASで作家が自主公開する作品を掲載する。",
-        "ko": "WEBTOON의 태국어판으로, 계약 연재작과 번역 웹툰을 싣고 CANVAS에 창작자가 직접 공개한 작품도 수록한다."
+        "zh-Hans": "韩国 Naver 旗下数字条漫平台的泰语分区，刊载官方签约连载、多语译作与 CANVAS 作者投稿，支持原站评论。",
+        "zh-Hant": "韓國 Naver 旗下數位條漫平台的泰語分區，刊載官方簽約連載、多語譯作與 CANVAS 作者投稿，支援原站評論。",
+        "en": "Thai edition of Naver's global vertical-scroll webtoon platform, featuring contracted originals, translations, and creator-published CANVAS series, with site comments.",
+        "ja": "韓国Naver傘下の縦読み漫画プラットフォームのタイ語版。契約連載や翻訳作品に加え、CANVASへの作家投稿を掲載、サイトコメントに対応。",
+        "ko": "네이버 산하 글로벌 웹툰 플랫폼의 태국어판으로, 정식 연재작·번역작과 CANVAS 창작자 투고작을 함께 제공한며 원사이트 댓글을 지원한다."
       },
       "error.locked": {
         "zh-Hans": "该章节当前未公开。",
@@ -539,11 +539,11 @@
         "ko": "WEBTOON (태국어)"
       },
       "description": {
-        "zh-Hans": "WEBTOON 的泰语网络漫画分区，刊载平台签约连载和翻译作品，并收录 CANVAS 的作者投稿。",
-        "zh-Hant": "WEBTOON 的泰語網路漫畫分區，刊載平台簽約連載和翻譯作品，並收錄 CANVAS 的創作者投稿。",
-        "en": "WEBTOON's Thai edition carries contracted and translated webcomic series, alongside creator-published works on CANVAS.",
-        "ja": "WEBTOONのタイ語版。契約作家の連載や翻訳作品に加え、CANVASで作家が自主公開する作品を掲載する。",
-        "ko": "WEBTOON의 태국어판으로, 계약 연재작과 번역 웹툰을 싣고 CANVAS에 창작자가 직접 공개한 작품도 수록한다."
+        "zh-Hans": "韩国 Naver 旗下数字条漫平台的泰语分区，刊载官方签约连载、多语译作与 CANVAS 作者投稿，支持原站评论。",
+        "zh-Hant": "韓國 Naver 旗下數位條漫平台的泰語分區，刊載官方簽約連載、多語譯作與 CANVAS 作者投稿，支援原站評論。",
+        "en": "Thai edition of Naver's global vertical-scroll webtoon platform, featuring contracted originals, translations, and creator-published CANVAS series, with site comments.",
+        "ja": "韓国Naver傘下の縦読み漫画プラットフォームのタイ語版。契約連載や翻訳作品に加え、CANVASへの作家投稿を掲載、サイトコメントに対応。",
+        "ko": "네이버 산하 글로벌 웹툰 플랫폼의 태국어판으로, 정식 연재작·번역작과 CANVAS 창작자 투고작을 함께 제공한며 원사이트 댓글을 지원한다."
       },
       "author": {
         "zh-Hans": "Koma 书源贡献者",
@@ -570,10 +570,10 @@
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "WEBTOON 的泰语网络漫画分区，刊载平台签约连载和翻译作品，并收录 CANVAS 的作者投稿。",
-    "zh-Hant": "WEBTOON 的泰語網路漫畫分區，刊載平台簽約連載和翻譯作品，並收錄 CANVAS 的創作者投稿。",
-    "en": "WEBTOON's Thai edition carries contracted and translated webcomic series, alongside creator-published works on CANVAS.",
-    "ja": "WEBTOONのタイ語版。契約作家の連載や翻訳作品に加え、CANVASで作家が自主公開する作品を掲載する。",
-    "ko": "WEBTOON의 태국어판으로, 계약 연재작과 번역 웹툰을 싣고 CANVAS에 창작자가 직접 공개한 작품도 수록한다."
+    "zh-Hans": "韩国 Naver 旗下数字条漫平台的泰语分区，刊载官方签约连载、多语译作与 CANVAS 作者投稿，支持原站评论。",
+    "zh-Hant": "韓國 Naver 旗下數位條漫平台的泰語分區，刊載官方簽約連載、多語譯作與 CANVAS 作者投稿，支援原站評論。",
+    "en": "Thai edition of Naver's global vertical-scroll webtoon platform, featuring contracted originals, translations, and creator-published CANVAS series, with site comments.",
+    "ja": "韓国Naver傘下の縦読み漫画プラットフォームのタイ語版。契約連載や翻訳作品に加え、CANVASへの作家投稿を掲載、サイトコメントに対応。",
+    "ko": "네이버 산하 글로벌 웹툰 플랫폼의 태국어판으로, 정식 연재작·번역작과 CANVAS 창작자 투고작을 함께 제공한며 원사이트 댓글을 지원한다."
   }
 }

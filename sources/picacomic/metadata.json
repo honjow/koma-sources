@@ -47,11 +47,11 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "哔咔漫画是中文成人漫画社区，书目涵盖单册同人志、原创连载与海外漫画的中文译本。",
-        "zh-Hant": "嗶咔漫畫是中文成人漫畫社群，書目涵蓋單冊同人誌、原創連載與海外漫畫的中文譯本。",
-        "en": "PicaComic is a Chinese-language adult comics community whose catalog includes single-volume dōjinshi, original serials, and Chinese translations of overseas comics.",
-        "ja": "嗶咔漫画は中国語の成人向け漫画コミュニティで、単冊の同人誌、オリジナル連載、海外漫画の中国語訳を収録する。",
-        "ko": "피카코믹은 중국어 성인 만화 커뮤니티로, 단권 동인지와 창작 연재물, 해외 만화의 중국어 번역본을 수록한다."
+        "zh-Hans": "高人气中文成人向 ACG 漫画社区（主站客户端社区，区分于同名网页站），需登录账号浏览，收录同人志、单行本与多语汉化作品，支持作者/画师搜索与作品评论。",
+        "zh-Hant": "高人氣中文成人向 ACG 漫畫社群（主站用戶端社群，區分於同名網頁站），須登入帳號瀏覽，收錄同人誌、單行本與多語漢化作品，支援作者／畫師搜尋與作品評論。",
+        "en": "Popular Chinese adult ACG comics community (main app service, distinct from the web clone) requiring account login, featuring dōjinshi, volumes, artist search, and work comments.",
+        "ja": "同名ウェブ版とは異なる本家コミュニティアプリ系の中国語成人向けACG漫画サイト。ログイン必須で、同人誌・単行本を収め作家検索と作品コメントに対応。",
+        "ko": "동명 웹 복제 사이트와 구별되는 본가 앱 커뮤니티 기반의 중국어 성인 ACG 만화 플랫폼으로, 로그인이 필요하며 동인지·단행본과 작가 검색 및 댓글을 지원한다."
       }
     }
   },
@@ -61,24 +61,24 @@
       "manga"
     ]
   },
-  "version": "0.1.12",
+  "version": "0.1.13",
   "localizedDescriptions": {
-    "zh-Hans": "哔咔漫画是中文成人漫画社区，书目涵盖单册同人志、原创连载与海外漫画的中文译本。",
-    "zh-Hant": "嗶咔漫畫是中文成人漫畫社群，書目涵蓋單冊同人誌、原創連載與海外漫畫的中文譯本。",
-    "en": "PicaComic is a Chinese-language adult comics community whose catalog includes single-volume dōjinshi, original serials, and Chinese translations of overseas comics.",
-    "ja": "嗶咔漫画は中国語の成人向け漫画コミュニティで、単冊の同人誌、オリジナル連載、海外漫画の中国語訳を収録する。",
-    "ko": "피카코믹은 중국어 성인 만화 커뮤니티로, 단권 동인지와 창작 연재물, 해외 만화의 중국어 번역본을 수록한다."
+    "zh-Hans": "高人气中文成人向 ACG 漫画社区（主站客户端社区，区分于同名网页站），需登录账号浏览，收录同人志、单行本与多语汉化作品，支持作者/画师搜索与作品评论。",
+    "zh-Hant": "高人氣中文成人向 ACG 漫畫社群（主站用戶端社群，區分於同名網頁站），須登入帳號瀏覽，收錄同人誌、單行本與多語漢化作品，支援作者／畫師搜尋與作品評論。",
+    "en": "Popular Chinese adult ACG comics community (main app service, distinct from the web clone) requiring account login, featuring dōjinshi, volumes, artist search, and work comments.",
+    "ja": "同名ウェブ版とは異なる本家コミュニティアプリ系の中国語成人向けACG漫画サイト。ログイン必須で、同人誌・単行本を収め作家検索と作品コメントに対応。",
+    "ko": "동명 웹 복제 사이트와 구별되는 본가 앱 커뮤니티 기반의 중국어 성인 ACG 만화 플랫폼으로, 로그인이 필요하며 동인지·단행본과 작가 검색 및 댓글을 지원한다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hant",
     "texts": {
       "description": {
-        "zh-Hans": "哔咔漫画是中文成人漫画社区，书目涵盖单册同人志、原创连载与海外漫画的中文译本。",
-        "zh-Hant": "嗶咔漫畫是中文成人漫畫社群，書目涵蓋單冊同人誌、原創連載與海外漫畫的中文譯本。",
-        "en": "PicaComic is a Chinese-language adult comics community whose catalog includes single-volume dōjinshi, original serials, and Chinese translations of overseas comics.",
-        "ja": "嗶咔漫画は中国語の成人向け漫画コミュニティで、単冊の同人誌、オリジナル連載、海外漫画の中国語訳を収録する。",
-        "ko": "피카코믹은 중국어 성인 만화 커뮤니티로, 단권 동인지와 창작 연재물, 해외 만화의 중국어 번역본을 수록한다."
+        "zh-Hans": "高人气中文成人向 ACG 漫画社区（主站客户端社区，区分于同名网页站），需登录账号浏览，收录同人志、单行本与多语汉化作品，支持作者/画师搜索与作品评论。",
+        "zh-Hant": "高人氣中文成人向 ACG 漫畫社群（主站用戶端社群，區分於同名網頁站），須登入帳號瀏覽，收錄同人誌、單行本與多語漢化作品，支援作者／畫師搜尋與作品評論。",
+        "en": "Popular Chinese adult ACG comics community (main app service, distinct from the web clone) requiring account login, featuring dōjinshi, volumes, artist search, and work comments.",
+        "ja": "同名ウェブ版とは異なる本家コミュニティアプリ系の中国語成人向けACG漫画サイト。ログイン必須で、同人誌・単行本を収め作家検索と作品コメントに対応。",
+        "ko": "동명 웹 복제 사이트와 구별되는 본가 앱 커뮤니티 기반의 중국어 성인 ACG 만화 플랫폼으로, 로그인이 필요하며 동인지·단행본과 작가 검색 및 댓글을 지원한다."
       }
     }
   }

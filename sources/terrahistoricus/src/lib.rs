@@ -30,7 +30,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "泰拉记事社是鹰角网络旗下中文漫画平台，刊载《明日方舟》世界观衍生的官方连载与短篇漫画。",
+    description: "鹰角网络旗下《明日方舟》官方中文漫画平台，刊载《123罗德岛！？》及莱茵生命剧情向等世界观衍生连载与短篇。",
     content_rating: "safe",
 };
 

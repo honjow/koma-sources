@@ -29,32 +29,32 @@
     "defaultLocale": "zh-Hans",
     "messages": {
       "source.description": {
-        "zh-Hans": "无限动漫（ComicABC）的繁体中文书目收录香港武侠与格斗漫画、日本漫画连载及早年作品。",
-        "zh-Hant": "無限動漫（ComicABC）的繁體中文書目收錄香港武俠與格鬥漫畫、日本漫畫連載及早年作品。",
-        "en": "ComicABC’s Traditional Chinese catalog preserves Hong Kong wuxia and martial arts comics alongside ongoing and classic Japanese manga translations.",
-        "ja": "無限動漫（ComicABC）の繁体字中国語カタログは、香港の武侠・格闘漫画や日本の連載作品・初期作品まで幅広く収録している。",
-        "ko": "무한동만(ComicABC)의 번체 중국어 목록은 홍콩 무협·격투 만화와 함께 일본 만화 연재작 및 고전 작품을 폭넓게 수록한다."
+        "zh-Hans": "老牌繁体中文综合漫画站点（原 8comic，支持原站评论），兼具港产武侠与格斗漫画、日本长篇连载与早年经典旧作。",
+        "zh-Hant": "老牌繁體中文綜合漫畫站點（原 8comic，支援原站評論），兼具港產武俠與格鬥漫畫、日本長篇連載與早年經典舊作。",
+        "en": "Veteran Traditional Chinese manga site (8comic, with comments) combining Hong Kong wuxia and fighting comics with long-running Japanese serials and vintage classics.",
+        "ja": "香港の武侠・格闘漫画や日本の長期連載、往年の名作を幅広く収める老舗繁体字中国語サイト（旧8comic、サイトコメント対応）。",
+        "ko": "홍콩 무협·격투 만화와 일본 장편 연재작, 고전 명작을 수록하는 전통의 번체 중국어 사이트(구 8comic)로 원사이트 댓글을 지원한다."
       }
     }
   },
-  "version": "0.1.22",
+  "version": "0.1.23",
   "localizedDescriptions": {
-    "zh-Hans": "无限动漫（ComicABC）的繁体中文书目收录香港武侠与格斗漫画、日本漫画连载及早年作品。",
-    "zh-Hant": "無限動漫（ComicABC）的繁體中文書目收錄香港武俠與格鬥漫畫、日本漫畫連載及早年作品。",
-    "en": "ComicABC’s Traditional Chinese catalog preserves Hong Kong wuxia and martial arts comics alongside ongoing and classic Japanese manga translations.",
-    "ja": "無限動漫（ComicABC）の繁体字中国語カタログは、香港の武侠・格闘漫画や日本の連載作品・初期作品まで幅広く収録している。",
-    "ko": "무한동만(ComicABC)의 번체 중국어 목록은 홍콩 무협·격투 만화와 함께 일본 만화 연재작 및 고전 작품을 폭넓게 수록한다."
+    "zh-Hans": "老牌繁体中文综合漫画站点（原 8comic，支持原站评论），兼具港产武侠与格斗漫画、日本长篇连载与早年经典旧作。",
+    "zh-Hant": "老牌繁體中文綜合漫畫站點（原 8comic，支援原站評論），兼具港產武俠與格鬥漫畫、日本長篇連載與早年經典舊作。",
+    "en": "Veteran Traditional Chinese manga site (8comic, with comments) combining Hong Kong wuxia and fighting comics with long-running Japanese serials and vintage classics.",
+    "ja": "香港の武侠・格闘漫画や日本の長期連載、往年の名作を幅広く収める老舗繁体字中国語サイト（旧8comic、サイトコメント対応）。",
+    "ko": "홍콩 무협·격투 만화와 일본 장편 연재작, 고전 명작을 수록하는 전통의 번체 중국어 사이트(구 8comic)로 원사이트 댓글을 지원한다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hans",
     "texts": {
       "description": {
-        "zh-Hans": "无限动漫（ComicABC）的繁体中文书目收录香港武侠与格斗漫画、日本漫画连载及早年作品。",
-        "zh-Hant": "無限動漫（ComicABC）的繁體中文書目收錄香港武俠與格鬥漫畫、日本漫畫連載及早年作品。",
-        "en": "ComicABC’s Traditional Chinese catalog preserves Hong Kong wuxia and martial arts comics alongside ongoing and classic Japanese manga translations.",
-        "ja": "無限動漫（ComicABC）の繁体字中国語カタログは、香港の武侠・格闘漫画や日本の連載作品・初期作品まで幅広く収録している。",
-        "ko": "무한동만(ComicABC)의 번체 중국어 목록은 홍콩 무협·격투 만화와 함께 일본 만화 연재작 및 고전 작품을 폭넓게 수록한다."
+        "zh-Hans": "老牌繁体中文综合漫画站点（原 8comic，支持原站评论），兼具港产武侠与格斗漫画、日本长篇连载与早年经典旧作。",
+        "zh-Hant": "老牌繁體中文綜合漫畫站點（原 8comic，支援原站評論），兼具港產武俠與格鬥漫畫、日本長篇連載與早年經典舊作。",
+        "en": "Veteran Traditional Chinese manga site (8comic, with comments) combining Hong Kong wuxia and fighting comics with long-running Japanese serials and vintage classics.",
+        "ja": "香港の武侠・格闘漫画や日本の長期連載、往年の名作を幅広く収める老舗繁体字中国語サイト（旧8comic、サイトコメント対応）。",
+        "ko": "홍콩 무협·격투 만화와 일본 장편 연재작, 고전 명작을 수록하는 전통의 번체 중국어 사이트(구 8comic)로 원사이트 댓글을 지원한다."
       }
     }
   }

@@ -18,11 +18,11 @@
     "defaultLocale": "en",
     "messages": {
       "source.description": {
-        "zh-Hans": "数字漫画发行平台 GlobalComix 的法语目录，收录独立创作者以该语言发表的作品。",
-        "zh-Hant": "數位漫畫發行平台 GlobalComix 的法語目錄，收錄獨立創作者以該語言發表的作品。",
-        "en": "The French-language catalogue of the digital comics platform GlobalComix includes works published by independent creators.",
-        "ja": "デジタル漫画配信プラットフォーム GlobalComix のフランス語カタログ。独立系の作家が発表した漫画を収録する。",
-        "ko": "디지털 만화 출판 플랫폼 글로벌코믹스의 프랑스어 카탈로그로, 독립 창작자가 발표한 만화를 수록한다."
+        "zh-Hans": "数字漫画发行平台的法语目录，收录独立创作者以该语言发表的作品，支持原站评论。",
+        "zh-Hant": "數位漫畫發行平台的法語目錄，收錄獨立創作者以該語言發表的作品，支援原站評論。",
+        "en": "French-language catalogue of the digital comics publishing platform featuring works by independent creators, with site comments.",
+        "ja": "デジタル漫画配信プラットフォームのフランス語カタログ。独立系作家が同言語で発表した作品を収録し、コメントに対応。",
+        "ko": "디지털 만화 유통 플랫폼의 프랑스어 카탈로그로, 독립 창작자가 해당 언어로 발표한 작품을 수록하며 원사이트 댓글을 지원한다."
       },
       "listing.popular": {
         "zh-Hans": "热门漫画",
@@ -189,11 +189,11 @@
         "ko": "GlobalComix"
       },
       "description": {
-        "zh-Hans": "数字漫画发行平台 GlobalComix 的法语目录，收录独立创作者以该语言发表的作品。",
-        "zh-Hant": "數位漫畫發行平台 GlobalComix 的法語目錄，收錄獨立創作者以該語言發表的作品。",
-        "en": "The French-language catalogue of the digital comics platform GlobalComix includes works published by independent creators.",
-        "ja": "デジタル漫画配信プラットフォーム GlobalComix のフランス語カタログ。独立系の作家が発表した漫画を収録する。",
-        "ko": "디지털 만화 출판 플랫폼 글로벌코믹스의 프랑스어 카탈로그로, 독립 창작자가 발표한 만화를 수록한다."
+        "zh-Hans": "数字漫画发行平台的法语目录，收录独立创作者以该语言发表的作品，支持原站评论。",
+        "zh-Hant": "數位漫畫發行平台的法語目錄，收錄獨立創作者以該語言發表的作品，支援原站評論。",
+        "en": "French-language catalogue of the digital comics publishing platform featuring works by independent creators, with site comments.",
+        "ja": "デジタル漫画配信プラットフォームのフランス語カタログ。独立系作家が同言語で発表した作品を収録し、コメントに対応。",
+        "ko": "디지털 만화 유통 플랫폼의 프랑스어 카탈로그로, 독립 창작자가 해당 언어로 발표한 작품을 수록하며 원사이트 댓글을 지원한다."
       },
       "author": {
         "zh-Hans": "Koma 书源贡献者",
@@ -204,12 +204,12 @@
       }
     }
   },
-  "version": "0.1.4",
+  "version": "0.1.5",
   "localizedDescriptions": {
-    "zh-Hans": "数字漫画发行平台 GlobalComix 的法语目录，收录独立创作者以该语言发表的作品。",
-    "zh-Hant": "數位漫畫發行平台 GlobalComix 的法語目錄，收錄獨立創作者以該語言發表的作品。",
-    "en": "The French-language catalogue of the digital comics platform GlobalComix includes works published by independent creators.",
-    "ja": "デジタル漫画配信プラットフォーム GlobalComix のフランス語カタログ。独立系の作家が発表した漫画を収録する。",
-    "ko": "디지털 만화 출판 플랫폼 글로벌코믹스의 프랑스어 카탈로그로, 독립 창작자가 발표한 만화를 수록한다."
+    "zh-Hans": "数字漫画发行平台的法语目录，收录独立创作者以该语言发表的作品，支持原站评论。",
+    "zh-Hant": "數位漫畫發行平台的法語目錄，收錄獨立創作者以該語言發表的作品，支援原站評論。",
+    "en": "French-language catalogue of the digital comics publishing platform featuring works by independent creators, with site comments.",
+    "ja": "デジタル漫画配信プラットフォームのフランス語カタログ。独立系作家が同言語で発表した作品を収録し、コメントに対応。",
+    "ko": "디지털 만화 유통 플랫폼의 프랑스어 카탈로그로, 독립 창작자가 해당 언어로 발표한 작품을 수록하며 원사이트 댓글을 지원한다."
   }
 }

@@ -2,7 +2,7 @@
   "id": "com.howtobeawerewolf.en.koma",
   "sourceId": "com.howtobeawerewolf.en.koma",
   "name": "How to Be a Werewolf",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "language": "en",
   "homepage": "https://www.howtobeawerewolf.com/comic/archive",
   "author": "Koma source contributors",
@@ -39,11 +39,11 @@
         "ko": "How to Be a Werewolf"
       },
       "description": {
-        "zh-Hans": "《How to Be a Werewolf》是肖恩·莱诺尔创作的英文奇幻漫画，讲述狼人玛拉雅与当地狼人群体的关系。",
-        "zh-Hant": "《How to Be a Werewolf》是肖恩·萊諾爾創作的英文奇幻漫畫，講述狼人瑪拉雅與當地狼人群體的關係。",
-        "en": "How to Be a Werewolf is an English-language fantasy webcomic by Shawn Lenore about Malaya and her relationship with the local werewolf community.",
-        "ja": "『How to Be a Werewolf』はショーン・レノアによる英語のファンタジー漫画で、狼女マラヤと地元の人狼たちとの関係を描く。",
-        "ko": "《How to Be a Werewolf》는 숀 레노어의 영어 판타지 웹만화로, 늑대인간 말라야와 지역 늑대인간 공동체의 관계를 그린다."
+        "zh-Hans": "肖恩·莱诺尔创作的英语都市奇幻网络漫画，围绕年轻女狼人玛拉雅与当地狼人社群的相处展开。",
+        "zh-Hant": "肖恩·萊諾爾創作的英語都市奇幻網路漫畫，圍繞年輕女狼人瑪拉雅與當地狼人社群的相處展開。",
+        "en": "English urban fantasy webcomic by Shawn Lenore following young werewolf Malaya as she navigates her local werewolf community.",
+        "ja": "ショーン・レノアによる英語の都市ファンタジー漫画。人狼の少女マラヤと地元の人狼コミュニティとの関わりを描く。",
+        "ko": "숀 레노어의 영어 도시 판타지 웹만화로, 늑대인간 말라야가 지역 늑대인간 무리와 어울리며 겪는 이야기를 그린다."
       }
     }
   },
@@ -241,11 +241,11 @@
         "ko": "최신순"
       },
       "source.description": {
-        "zh-Hans": "《How to Be a Werewolf》是肖恩·莱诺尔创作的英文奇幻漫画，讲述狼人玛拉雅与当地狼人群体的关系。",
-        "zh-Hant": "《How to Be a Werewolf》是肖恩·萊諾爾創作的英文奇幻漫畫，講述狼人瑪拉雅與當地狼人群體的關係。",
-        "en": "How to Be a Werewolf is an English-language fantasy webcomic by Shawn Lenore about Malaya and her relationship with the local werewolf community.",
-        "ja": "『How to Be a Werewolf』はショーン・レノアによる英語のファンタジー漫画で、狼女マラヤと地元の人狼たちとの関係を描く。",
-        "ko": "《How to Be a Werewolf》는 숀 레노어의 영어 판타지 웹만화로, 늑대인간 말라야와 지역 늑대인간 공동체의 관계를 그린다."
+        "zh-Hans": "肖恩·莱诺尔创作的英语都市奇幻网络漫画，围绕年轻女狼人玛拉雅与当地狼人社群的相处展开。",
+        "zh-Hant": "肖恩·萊諾爾創作的英語都市奇幻網路漫畫，圍繞年輕女狼人瑪拉雅與當地狼人社群的相處展開。",
+        "en": "English urban fantasy webcomic by Shawn Lenore following young werewolf Malaya as she navigates her local werewolf community.",
+        "ja": "ショーン・レノアによる英語の都市ファンタジー漫画。人狼の少女マラヤと地元の人狼コミュニティとの関わりを描く。",
+        "ko": "숀 레노어의 영어 도시 판타지 웹만화로, 늑대인간 말라야가 지역 늑대인간 무리와 어울리며 겪는 이야기를 그린다."
       },
       "status.ongoing": {
         "zh-Hans": "连载中",
@@ -273,10 +273,10 @@
     "sha256": "b23ebbd2e71ad54938f4137e326ccbd9a480e9ff4ec9f781411aa8636e337165"
   },
   "localizedDescriptions": {
-    "zh-Hans": "《How to Be a Werewolf》是肖恩·莱诺尔创作的英文奇幻漫画，讲述狼人玛拉雅与当地狼人群体的关系。",
-    "zh-Hant": "《How to Be a Werewolf》是肖恩·萊諾爾創作的英文奇幻漫畫，講述狼人瑪拉雅與當地狼人群體的關係。",
-    "en": "How to Be a Werewolf is an English-language fantasy webcomic by Shawn Lenore about Malaya and her relationship with the local werewolf community.",
-    "ja": "『How to Be a Werewolf』はショーン・レノアによる英語のファンタジー漫画で、狼女マラヤと地元の人狼たちとの関係を描く。",
-    "ko": "《How to Be a Werewolf》는 숀 레노어의 영어 판타지 웹만화로, 늑대인간 말라야와 지역 늑대인간 공동체의 관계를 그린다."
+    "zh-Hans": "肖恩·莱诺尔创作的英语都市奇幻网络漫画，围绕年轻女狼人玛拉雅与当地狼人社群的相处展开。",
+    "zh-Hant": "肖恩·萊諾爾創作的英語都市奇幻網路漫畫，圍繞年輕女狼人瑪拉雅與當地狼人社群的相處展開。",
+    "en": "English urban fantasy webcomic by Shawn Lenore following young werewolf Malaya as she navigates her local werewolf community.",
+    "ja": "ショーン・レノアによる英語の都市ファンタジー漫画。人狼の少女マラヤと地元の人狼コミュニティとの関わりを描く。",
+    "ko": "숀 레노어의 영어 도시 판타지 웹만화로, 늑대인간 말라야가 지역 늑대인간 무리와 어울리며 겪는 이야기를 그린다."
   }
 }

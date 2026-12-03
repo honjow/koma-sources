@@ -13,7 +13,7 @@ const INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "HentaiHand 的中文成人漫画书目包含全彩漫画与无对白短篇，作品以独立图册形式刊载。",
+    description: "中文成人漫画与图册书库，兼收全彩成人漫画与无对白短篇作品，以单册独立图集形式刊载。",
     content_rating: "nsfw",
 };
 const CAPS: SourceCapabilities = SourceCapabilities {
@@ -933,7 +933,7 @@ fn run_get_settings(_: &[u8]) -> u32 {
     write_error("get_settings", "not_supported", "not supported")
 }
 
-const INFO_JSON: &str = r#"{"sourceInfo":{"id":"com.hentaihand.zh.koma","name":"HentaiHand","version":"0.1.8","apiVersion":"0.2","language":"zh","author":"Koma","contentRating":"nsfw","description":"HentaiHand 的中文成人漫画书目包含全彩漫画与无对白短篇，作品以独立图册形式刊载。","localizedNames":{"zh-Hans":"HentaiHand","zh-Hant":"HentaiHand","en":"HentaiHand"}},"capabilities":{"search":true,"mangaDetail":true,"chapters":true,"pages":true,"listings":true,"mangaList":true,"imageRequest":true,"home":false,"filters":true,"settings":false,"future":{"login":false,"auth":false,"process_page_image":false,"page_description":false,"base_url":false,"deeplink":false,"migration":false}}}"#;
+const INFO_JSON: &str = r#"{"sourceInfo":{"id":"com.hentaihand.zh.koma","name":"HentaiHand","version":"0.1.9","apiVersion":"0.2","language":"zh","author":"Koma","contentRating":"nsfw","description":"中文成人漫画与图册书库，兼收全彩成人漫画与无对白短篇作品，以单册独立图集形式刊载。","localizedNames":{"zh-Hans":"HentaiHand","zh-Hant":"HentaiHand","en":"HentaiHand"}},"capabilities":{"search":true,"mangaDetail":true,"chapters":true,"pages":true,"listings":true,"mangaList":true,"imageRequest":true,"home":false,"filters":true,"settings":false,"future":{"login":false,"auth":false,"process_page_image":false,"page_description":false,"base_url":false,"deeplink":false,"migration":false}}}"#;
 // Source-local ABI gate; SDK remains byte-identical. Check before helper forms a slice.
 fn checked_request(ptr: u32, len: u32) -> Option<&'static [u8]> {
     let cap = core::arch::wasm32::memory_size::<0>().checked_mul(65536)?;

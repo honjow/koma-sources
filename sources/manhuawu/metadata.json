@@ -40,33 +40,33 @@
     "defaultLocale": "zh-Hans",
     "messages": {
       "source.description": {
-        "zh-Hans": "漫画屋以中文网络漫画为主，收录修仙、玄幻及穿越题材的长篇连载作品。",
-        "zh-Hant": "漫畫屋以中文網路漫畫為主，收錄修仙、玄幻及穿越題材的長篇連載作品。",
-        "en": "ManhuaWu focuses on Chinese webcomics, cataloging ongoing serials in xianxia cultivation, eastern fantasy, and transmigration genres.",
-        "ja": "漫画屋（ManhuaWu）は中国語ウェブコミックを中心に、修仙・玄幻・異世界転生ジャンルの長期連載を収録している。",
-        "ko": "만화옥(ManhuaWu)은 중국어 웹코믹을 중심으로 수선·현환·회귀 장르의 장편 연재작을 수록한다."
+        "zh-Hans": "专注国产中文网络漫画的站点，按题材汇集修仙、玄幻及穿越逆袭题材的长篇连载作品。",
+        "zh-Hant": "專注國產中文網路漫畫的站點，按題材匯集修仙、玄幻及穿越逆襲題材的長篇連載作品。",
+        "en": "Chinese domestic webcomic site concentrating on ongoing long-form serials in xianxia cultivation, eastern fantasy, and transmigration genres.",
+        "ja": "中国国産の修仙・玄幻・異世界転生ジャンルの長期連載ウェブコミックを中心に取り扱う中国語サイト。",
+        "ko": "중국 국내 수선·현환·회귀 장르의 장편 웹코믹 연재작에 집중한 중국어 만화 사이트다."
       }
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "漫画屋以中文网络漫画为主，收录修仙、玄幻及穿越题材的长篇连载作品。",
-    "zh-Hant": "漫畫屋以中文網路漫畫為主，收錄修仙、玄幻及穿越題材的長篇連載作品。",
-    "en": "ManhuaWu focuses on Chinese webcomics, cataloging ongoing serials in xianxia cultivation, eastern fantasy, and transmigration genres.",
-    "ja": "漫画屋（ManhuaWu）は中国語ウェブコミックを中心に、修仙・玄幻・異世界転生ジャンルの長期連載を収録している。",
-    "ko": "만화옥(ManhuaWu)은 중국어 웹코믹을 중심으로 수선·현환·회귀 장르의 장편 연재작을 수록한다."
+    "zh-Hans": "专注国产中文网络漫画的站点，按题材汇集修仙、玄幻及穿越逆袭题材的长篇连载作品。",
+    "zh-Hant": "專注國產中文網路漫畫的站點，按題材匯集修仙、玄幻及穿越逆襲題材的長篇連載作品。",
+    "en": "Chinese domestic webcomic site concentrating on ongoing long-form serials in xianxia cultivation, eastern fantasy, and transmigration genres.",
+    "ja": "中国国産の修仙・玄幻・異世界転生ジャンルの長期連載ウェブコミックを中心に取り扱う中国語サイト。",
+    "ko": "중국 국내 수선·현환·회귀 장르의 장편 웹코믹 연재작에 집중한 중국어 만화 사이트다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hans",
     "texts": {
       "description": {
-        "zh-Hans": "漫画屋以中文网络漫画为主，收录修仙、玄幻及穿越题材的长篇连载作品。",
-        "zh-Hant": "漫畫屋以中文網路漫畫為主，收錄修仙、玄幻及穿越題材的長篇連載作品。",
-        "en": "ManhuaWu focuses on Chinese webcomics, cataloging ongoing serials in xianxia cultivation, eastern fantasy, and transmigration genres.",
-        "ja": "漫画屋（ManhuaWu）は中国語ウェブコミックを中心に、修仙・玄幻・異世界転生ジャンルの長期連載を収録している。",
-        "ko": "만화옥(ManhuaWu)은 중국어 웹코믹을 중심으로 수선·현환·회귀 장르의 장편 연재작을 수록한다."
+        "zh-Hans": "专注国产中文网络漫画的站点，按题材汇集修仙、玄幻及穿越逆袭题材的长篇连载作品。",
+        "zh-Hant": "專注國產中文網路漫畫的站點，按題材匯集修仙、玄幻及穿越逆襲題材的長篇連載作品。",
+        "en": "Chinese domestic webcomic site concentrating on ongoing long-form serials in xianxia cultivation, eastern fantasy, and transmigration genres.",
+        "ja": "中国国産の修仙・玄幻・異世界転生ジャンルの長期連載ウェブコミックを中心に取り扱う中国語サイト。",
+        "ko": "중국 국내 수선·현환·회귀 장르의 장편 웹코믹 연재작에 집중한 중국어 만화 사이트다."
       }
     }
   },
-  "version": "0.1.23"
+  "version": "0.1.24"
 }

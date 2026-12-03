@@ -57,7 +57,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "Komiic 提供日本漫畫繁體中文譯本，將同一作品的連載分話與單行本分別編目；圖片瀏覽受原站每日額度限制。",
+    description: "繁體中文日本漫畫書庫（如《堀桑與宮村君》），將同一作品的連載分話與單行本分別編目；支援雙網域鏡像、登入與原站評論，瀏覽受每日圖片額度限制。",
     content_rating: "nsfw",
 };
 

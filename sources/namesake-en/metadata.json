@@ -2,7 +2,7 @@
   "id": "com.namesake.en.koma",
   "sourceId": "com.namesake.en.koma",
   "name": "Namesake",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "language": "en",
   "homepage": "https://www.namesakecomic.com",
   "nsfw": false,
@@ -27,11 +27,11 @@
         "ko": "Namesake"
       },
       "description": {
-        "zh-Hans": "《Namesake》是以奥兹国等童话世界为背景的英文奇幻网络漫画，围绕两姐妹与童话人物展开。",
-        "zh-Hant": "《Namesake》是以奧茲國等童話世界為背景的英文奇幻網路漫畫，圍繞兩姊妹與童話人物展開。",
-        "en": "Namesake is an English-language fantasy webcomic about two sisters and fairy-tale characters, set in literary worlds including Oz.",
-        "ja": "『Namesake』は、オズの国などの童話世界を舞台に、姉妹と童話の登場人物を描く英語のファンタジーウェブ漫画である。",
-        "ko": "《Namesake》는 오즈를 비롯한 동화 속 세계를 배경으로 두 자매와 동화 인물들을 그린 영어 판타지 웹만화다."
+        "zh-Hans": "英语奇幻网络漫画连载，以奥兹国等经典童话世界为舞台，围绕两姐妹穿梭不同故事国度的冒险展开。",
+        "zh-Hant": "英語奇幻網路漫畫連載，以奧茲國等經典童話世界為舞台，圍繞兩姊妹穿梭不同故事國度的冒險展開。",
+        "en": "English-language fantasy webcomic set across classic fairy-tale realms such as Oz, following two sisters caught between literary worlds.",
+        "ja": "オズの国などの童話世界を舞台に、物語の世界を渡り歩く姉妹の冒険を描く英語のファンタジーウェブ漫画。",
+        "ko": "오즈의 나라 등 고전 동화 세계를 무대로, 이야기 세계를 넘나드는 두 자매의 모험을 그린 영어 판타지 웹만화다."
       }
     }
   },
@@ -264,11 +264,11 @@
         "ko": "Namesake"
       },
       "source.description": {
-        "zh-Hans": "《Namesake》是以奥兹国等童话世界为背景的英文奇幻网络漫画，围绕两姐妹与童话人物展开。",
-        "zh-Hant": "《Namesake》是以奧茲國等童話世界為背景的英文奇幻網路漫畫，圍繞兩姊妹與童話人物展開。",
-        "en": "Namesake is an English-language fantasy webcomic about two sisters and fairy-tale characters, set in literary worlds including Oz.",
-        "ja": "『Namesake』は、オズの国などの童話世界を舞台に、姉妹と童話の登場人物を描く英語のファンタジーウェブ漫画である。",
-        "ko": "《Namesake》는 오즈를 비롯한 동화 속 세계를 배경으로 두 자매와 동화 인물들을 그린 영어 판타지 웹만화다."
+        "zh-Hans": "英语奇幻网络漫画连载，以奥兹国等经典童话世界为舞台，围绕两姐妹穿梭不同故事国度的冒险展开。",
+        "zh-Hant": "英語奇幻網路漫畫連載，以奧茲國等經典童話世界為舞台，圍繞兩姊妹穿梭不同故事國度的冒險展開。",
+        "en": "English-language fantasy webcomic set across classic fairy-tale realms such as Oz, following two sisters caught between literary worlds.",
+        "ja": "オズの国などの童話世界を舞台に、物語の世界を渡り歩く姉妹の冒険を描く英語のファンタジーウェブ漫画。",
+        "ko": "오즈의 나라 등 고전 동화 세계를 무대로, 이야기 세계를 넘나드는 두 자매의 모험을 그린 영어 판타지 웹만화다."
       }
     }
   },
@@ -301,10 +301,10 @@
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "《Namesake》是以奥兹国等童话世界为背景的英文奇幻网络漫画，围绕两姐妹与童话人物展开。",
-    "zh-Hant": "《Namesake》是以奧茲國等童話世界為背景的英文奇幻網路漫畫，圍繞兩姊妹與童話人物展開。",
-    "en": "Namesake is an English-language fantasy webcomic about two sisters and fairy-tale characters, set in literary worlds including Oz.",
-    "ja": "『Namesake』は、オズの国などの童話世界を舞台に、姉妹と童話の登場人物を描く英語のファンタジーウェブ漫画である。",
-    "ko": "《Namesake》는 오즈를 비롯한 동화 속 세계를 배경으로 두 자매와 동화 인물들을 그린 영어 판타지 웹만화다."
+    "zh-Hans": "英语奇幻网络漫画连载，以奥兹国等经典童话世界为舞台，围绕两姐妹穿梭不同故事国度的冒险展开。",
+    "zh-Hant": "英語奇幻網路漫畫連載，以奧茲國等經典童話世界為舞台，圍繞兩姊妹穿梭不同故事國度的冒險展開。",
+    "en": "English-language fantasy webcomic set across classic fairy-tale realms such as Oz, following two sisters caught between literary worlds.",
+    "ja": "オズの国などの童話世界を舞台に、物語の世界を渡り歩く姉妹の冒険を描く英語のファンタジーウェブ漫画。",
+    "ko": "오즈의 나라 등 고전 동화 세계를 무대로, 이야기 세계를 넘나드는 두 자매의 모험을 그린 영어 판타지 웹만화다."
   }
 }

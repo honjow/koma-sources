@@ -2,7 +2,7 @@
   "id": "com.theglassscientists.en.koma",
   "sourceId": "com.theglassscientists.en.koma",
   "name": "The Glass Scientists",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "language": "en",
   "homepage": "https://www.theglassscientists.com",
   "nsfw": false,
@@ -17,11 +17,11 @@
     "ko": "The Glass Scientists"
   },
   "localizedDescriptions": {
-    "zh-Hans": "《The Glass Scientists》是 Sage Cotugno 创作的英语历史奇幻网络漫画。作品以维多利亚时代的伦敦为背景，借用《化身博士》等文学作品中的人物，描写亨利·杰基尔与一群科学家的经历。",
-    "zh-Hant": "《The Glass Scientists》是 Sage Cotugno 創作的英語歷史奇幻網路漫畫。作品以維多利亞時代的倫敦為背景，借用《化身博士》等文學作品中的人物，描寫亨利・傑基爾與一群科學家的經歷。",
-    "en": "The Glass Scientists is an English-language historical fantasy webcomic by Sage Cotugno. Set in Victorian London, it follows Henry Jekyll and a group of scientists and draws on characters from works including Strange Case of Dr Jekyll and Mr Hyde.",
-    "ja": "『The Glass Scientists』は、Sage Cotugnoによる英語の歴史ファンタジーウェブ漫画。ヴィクトリア朝のロンドンを舞台に、『ジキル博士とハイド氏』などの文学作品の登場人物を取り入れ、ヘンリー・ジキルと科学者たちを描く。",
-    "ko": "《The Glass Scientists》는 세이지 코투뇨가 창작한 영어 역사 판타지 웹 만화다. 빅토리아 시대 런던을 배경으로 《지킬 박사와 하이드 씨》 등의 등장인물을 차용해 헨리 지킬과 과학자들의 이야기를 그린다."
+    "zh-Hans": "Sage Cotugno 创作的英语维多利亚时代奇幻网络漫画，融合《化身博士》等经典文学角色描写亨利·杰基尔与另类科学家学会的故事。",
+    "zh-Hant": "Sage Cotugno 創作的英語維多利亞時代奇幻網路漫畫，融合《化身博士》等經典文學角色描寫亨利·傑基爾與另類科學家學會的故事。",
+    "en": "English Victorian historical-fantasy webcomic by Sage Cotugno centered on Henry Jekyll and a rogue scientific society inspired by classic Gothic literature.",
+    "ja": "セージ・コトゥーニョによる英語のヴィクトリア朝歴史ファンタジー漫画。『ジキル博士とハイド氏』などの古典文学人物を交え、ジキルと科学者たちの物語を描く。",
+    "ko": "세이지 코투뇨의 영어 빅토리아 시대 판타지 웹만화로, 《지킬 박사와 하이드 씨》 등 고전 문학 인물을 차용해 헨리 지킬과 과학자 협회의 이야기를 그린다."
   },
   "presentation": {
     "version": 1,
@@ -34,11 +34,11 @@
         "ko": "The Glass Scientists"
       },
       "description": {
-        "zh-Hans": "《The Glass Scientists》是 Sage Cotugno 创作的英语历史奇幻网络漫画。作品以维多利亚时代的伦敦为背景，借用《化身博士》等文学作品中的人物，描写亨利·杰基尔与一群科学家的经历。",
-        "zh-Hant": "《The Glass Scientists》是 Sage Cotugno 創作的英語歷史奇幻網路漫畫。作品以維多利亞時代的倫敦為背景，借用《化身博士》等文學作品中的人物，描寫亨利・傑基爾與一群科學家的經歷。",
-        "en": "The Glass Scientists is an English-language historical fantasy webcomic by Sage Cotugno. Set in Victorian London, it follows Henry Jekyll and a group of scientists and draws on characters from works including Strange Case of Dr Jekyll and Mr Hyde.",
-        "ja": "『The Glass Scientists』は、Sage Cotugnoによる英語の歴史ファンタジーウェブ漫画。ヴィクトリア朝のロンドンを舞台に、『ジキル博士とハイド氏』などの文学作品の登場人物を取り入れ、ヘンリー・ジキルと科学者たちを描く。",
-        "ko": "《The Glass Scientists》는 세이지 코투뇨가 창작한 영어 역사 판타지 웹 만화다. 빅토리아 시대 런던을 배경으로 《지킬 박사와 하이드 씨》 등의 등장인물을 차용해 헨리 지킬과 과학자들의 이야기를 그린다."
+        "zh-Hans": "Sage Cotugno 创作的英语维多利亚时代奇幻网络漫画，融合《化身博士》等经典文学角色描写亨利·杰基尔与另类科学家学会的故事。",
+        "zh-Hant": "Sage Cotugno 創作的英語維多利亞時代奇幻網路漫畫，融合《化身博士》等經典文學角色描寫亨利·傑基爾與另類科學家學會的故事。",
+        "en": "English Victorian historical-fantasy webcomic by Sage Cotugno centered on Henry Jekyll and a rogue scientific society inspired by classic Gothic literature.",
+        "ja": "セージ・コトゥーニョによる英語のヴィクトリア朝歴史ファンタジー漫画。『ジキル博士とハイド氏』などの古典文学人物を交え、ジキルと科学者たちの物語を描く。",
+        "ko": "세이지 코투뇨의 영어 빅토리아 시대 판타지 웹만화로, 《지킬 박사와 하이드 씨》 등 고전 문학 인물을 차용해 헨리 지킬과 과학자 협회의 이야기를 그린다."
       }
     }
   },
@@ -54,11 +54,11 @@
         "ko": "The Glass Scientists"
       },
       "source.description": {
-        "zh-Hans": "《The Glass Scientists》是 Sage Cotugno 创作的英语历史奇幻网络漫画。作品以维多利亚时代的伦敦为背景，借用《化身博士》等文学作品中的人物，描写亨利·杰基尔与一群科学家的经历。",
-        "zh-Hant": "《The Glass Scientists》是 Sage Cotugno 創作的英語歷史奇幻網路漫畫。作品以維多利亞時代的倫敦為背景，借用《化身博士》等文學作品中的人物，描寫亨利・傑基爾與一群科學家的經歷。",
-        "en": "The Glass Scientists is an English-language historical fantasy webcomic by Sage Cotugno. Set in Victorian London, it follows Henry Jekyll and a group of scientists and draws on characters from works including Strange Case of Dr Jekyll and Mr Hyde.",
-        "ja": "『The Glass Scientists』は、Sage Cotugnoによる英語の歴史ファンタジーウェブ漫画。ヴィクトリア朝のロンドンを舞台に、『ジキル博士とハイド氏』などの文学作品の登場人物を取り入れ、ヘンリー・ジキルと科学者たちを描く。",
-        "ko": "《The Glass Scientists》는 세이지 코투뇨가 창작한 영어 역사 판타지 웹 만화다. 빅토리아 시대 런던을 배경으로 《지킬 박사와 하이드 씨》 등의 등장인물을 차용해 헨리 지킬과 과학자들의 이야기를 그린다."
+        "zh-Hans": "Sage Cotugno 创作的英语维多利亚时代奇幻网络漫画，融合《化身博士》等经典文学角色描写亨利·杰基尔与另类科学家学会的故事。",
+        "zh-Hant": "Sage Cotugno 創作的英語維多利亞時代奇幻網路漫畫，融合《化身博士》等經典文學角色描寫亨利·傑基爾與另類科學家學會的故事。",
+        "en": "English Victorian historical-fantasy webcomic by Sage Cotugno centered on Henry Jekyll and a rogue scientific society inspired by classic Gothic literature.",
+        "ja": "セージ・コトゥーニョによる英語のヴィクトリア朝歴史ファンタジー漫画。『ジキル博士とハイド氏』などの古典文学人物を交え、ジキルと科学者たちの物語を描く。",
+        "ko": "세이지 코투뇨의 영어 빅토리아 시대 판타지 웹만화로, 《지킬 박사와 하이드 씨》 등 고전 문학 인물을 차용해 헨리 지킬과 과학자 협회의 이야기를 그린다."
       }
     }
   },

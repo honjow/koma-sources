@@ -20,11 +20,11 @@
         "ko": "소년 점프+"
       },
       "source.description": {
-        "zh-Hans": "少年 Jump＋是集英社的日语网络漫画杂志，以平台原创连载和独立短篇为主，包括《间谍过家家》。",
-        "zh-Hant": "少年 Jump＋是集英社的日語網路漫畫雜誌，以平台原創連載和獨立短篇為主，包括《SPY×FAMILY 間諜家家酒》。",
-        "en": "Shōnen Jump+ is Shueisha’s Japanese digital manga magazine, publishing original series such as Spy × Family alongside one-shots.",
-        "ja": "少年ジャンプ＋は集英社のウェブ漫画誌で、『SPY×FAMILY』などのオリジナル連載や読み切りを掲載する。",
-        "ko": "소년 점프+는 슈에이샤의 일본어 웹 만화 잡지로, 《스파이 패밀리》 등 오리지널 연재작과 단편을 싣는다."
+        "zh-Hans": "日本集英社运营的官方日语网络漫画杂志，刊载《间谍过家家》《胆大党》等平台原创连载及众多独立短篇。",
+        "zh-Hant": "日本集英社營運的官方日語網路漫畫雜誌，刊載《間諜家家酒》《膽大黨》等平台原創連載及眾多獨立短篇。",
+        "en": "Shueisha's official Japanese digital manga magazine publishing platform originals such as Spy × Family and Dandadan alongside standalone one-shots.",
+        "ja": "集英社が運営する公式日本語ウェブ漫画誌。『SPY×FAMILY』『ダンダダン』などのオリジナル連載や多数の読み切りを掲載する。",
+        "ko": "일본 슈에이샤가 운영하는 공식 일본어 웹만화 잡지로, 《스파이 패밀리》《단다단》 등 오리지널 연재작과 다수의 단편을 게재한다."
       },
       "listing.serial": {
         "zh-Hans": "连载作品",
@@ -92,22 +92,22 @@
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "少年 Jump＋是集英社的日语网络漫画杂志，以平台原创连载和独立短篇为主，包括《间谍过家家》。",
-    "zh-Hant": "少年 Jump＋是集英社的日語網路漫畫雜誌，以平台原創連載和獨立短篇為主，包括《SPY×FAMILY 間諜家家酒》。",
-    "en": "Shōnen Jump+ is Shueisha’s Japanese digital manga magazine, publishing original series such as Spy × Family alongside one-shots.",
-    "ja": "少年ジャンプ＋は集英社のウェブ漫画誌で、『SPY×FAMILY』などのオリジナル連載や読み切りを掲載する。",
-    "ko": "소년 점프+는 슈에이샤의 일본어 웹 만화 잡지로, 《스파이 패밀리》 등 오리지널 연재작과 단편을 싣는다."
+    "zh-Hans": "日本集英社运营的官方日语网络漫画杂志，刊载《间谍过家家》《胆大党》等平台原创连载及众多独立短篇。",
+    "zh-Hant": "日本集英社營運的官方日語網路漫畫雜誌，刊載《間諜家家酒》《膽大黨》等平台原創連載及眾多獨立短篇。",
+    "en": "Shueisha's official Japanese digital manga magazine publishing platform originals such as Spy × Family and Dandadan alongside standalone one-shots.",
+    "ja": "集英社が運営する公式日本語ウェブ漫画誌。『SPY×FAMILY』『ダンダダン』などのオリジナル連載や多数の読み切りを掲載する。",
+    "ko": "일본 슈에이샤가 운영하는 공식 일본어 웹만화 잡지로, 《스파이 패밀리》《단다단》 등 오리지널 연재작과 다수의 단편을 게재한다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "ja",
     "texts": {
       "description": {
-        "zh-Hans": "少年 Jump＋是集英社的日语网络漫画杂志，以平台原创连载和独立短篇为主，包括《间谍过家家》。",
-        "zh-Hant": "少年 Jump＋是集英社的日語網路漫畫雜誌，以平台原創連載和獨立短篇為主，包括《SPY×FAMILY 間諜家家酒》。",
-        "en": "Shōnen Jump+ is Shueisha’s Japanese digital manga magazine, publishing original series such as Spy × Family alongside one-shots.",
-        "ja": "少年ジャンプ＋は集英社のウェブ漫画誌で、『SPY×FAMILY』などのオリジナル連載や読み切りを掲載する。",
-        "ko": "소년 점프+는 슈에이샤의 일본어 웹 만화 잡지로, 《스파이 패밀리》 등 오리지널 연재작과 단편을 싣는다."
+        "zh-Hans": "日本集英社运营的官方日语网络漫画杂志，刊载《间谍过家家》《胆大党》等平台原创连载及众多独立短篇。",
+        "zh-Hant": "日本集英社營運的官方日語網路漫畫雜誌，刊載《間諜家家酒》《膽大黨》等平台原創連載及眾多獨立短篇。",
+        "en": "Shueisha's official Japanese digital manga magazine publishing platform originals such as Spy × Family and Dandadan alongside standalone one-shots.",
+        "ja": "集英社が運営する公式日本語ウェブ漫画誌。『SPY×FAMILY』『ダンダダン』などのオリジナル連載や多数の読み切りを掲載する。",
+        "ko": "일본 슈에이샤가 운영하는 공식 일본어 웹만화 잡지로, 《스파이 패밀리》《단다단》 등 오리지널 연재작과 다수의 단편을 게재한다."
       }
     }
   }

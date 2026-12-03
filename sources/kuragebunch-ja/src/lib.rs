@@ -38,7 +38,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     language: "ja",
     version: env!("CARGO_PKG_VERSION"),
     api_version: "0.2",
-    description: "くらげバンチは新潮社が運営するウェブ漫画誌で、『極主夫道』『働かないふたり』などのオリジナル連載を掲載する。",
+    description: "新潮社が運営する日本語ウェブ漫画誌。『極主夫道』『働かないふたり』などのオリジナル連載を掲載する。",
     author: "Koma source contributors",
     content_rating: "mixed",
 };

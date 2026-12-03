@@ -8,7 +8,7 @@ const CLIENT: &str = "Koma-Source-ozyandmillie-en/0.1.0";
 const HAS_SETTINGS: bool = true;
 const HAS_FILTERS: bool = true;
 const ORDER_KEY: &str = "chapterOrder_om";
-const DESCRIPTION: &str = "Ozy and Millie is an English-language webcomic about two anthropomorphic foxes. Its strips cover school life, family relationships, and social satire.";
+const DESCRIPTION: &str = "English-language comic strip by Dana Simpson starring two anthropomorphic foxes in stories blending school life, family, and social satire.";
 const METADATA: &[u8] = include_bytes!("../metadata.json");
 const SOURCE_INFO: SourceInfo = SourceInfo {
     id: ID,

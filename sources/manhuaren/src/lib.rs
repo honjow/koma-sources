@@ -44,7 +44,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "漫画人（ManhuaRen）在中文漫画目录中专设港台漫画栏目，收录香港武侠、格斗漫画及部分单行本与番外；部分章节需付费。",
+    description: "中文移动漫画目录（与动漫屋同源），专设港台漫画栏目收录香港武侠与格斗名作及部分单行本番外；部分收费章节须付费解锁。",
     content_rating: "unknown",
 };
 

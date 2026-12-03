@@ -1,23 +1,23 @@
 {
-  "version": "0.1.17",
+  "version": "0.1.18",
   "supportsFilters": false,
   "localizedDescriptions": {
-    "zh-Hans": "瓜子漫画主打中国大陆奇幻、修炼与重生题材的长篇网络连载，同时也收录日本与韩国漫画的中文译本。",
-    "zh-Hant": "瓜子漫畫主打中國大陸奇幻、修煉與重生題材的長篇網路連載，同時也收錄日本與韓國漫畫的中文譯本。",
-    "en": "GuaziManhua highlights long-form Chinese fantasy, cultivation, and rebirth webcomics while also listing Chinese translations of Japanese and Korean series.",
-    "ja": "瓜子漫画（Guazi）は中国本土のファンタジー・修練・転生系長期ウェブ連載を中心に据え、日韓漫画の中国語訳も併せて収録している。",
-    "ko": "과자만화(Guazi)는 중국 본토 판타지·수련·환생 장르 장편 웹연재물을 주력으로 하며 한·일 만화의 중국어 번역본도 수록한다."
+    "zh-Hans": "主打中国大陆奇幻、修炼与系统逆袭长篇的中文漫画网（如《一人之下》《斗罗大陆4终极斗罗》《我是大神仙》），并收日韩漫画中文译本。",
+    "zh-Hant": "主打中國大陸奇幻、修煉與系統逆襲長篇的中文漫畫網（如《一人之下》《斗羅大陸4終極鬥羅》《我是大神仙》），並收日韓漫畫中文譯本。",
+    "en": "Chinese webcomic portal spotlighting mainland cultivation, fantasy, and system-progression serials such as Under One Person alongside Japanese and Korean translations.",
+    "ja": "『一人之下』『闘羅大陸4』『我是大神仙』など中国本土の修練・システム転生系長編を中心に日韓作品の中国語訳も収めるサイト。",
+    "ko": "《일인지하》《투라대륙4》《나는 대선선》 등 중국 본토 수련·시스템 역전 장편을 주력으로 하며 한·일 만화 번역본도 수록한다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hans",
     "texts": {
       "description": {
-        "zh-Hans": "瓜子漫画主打中国大陆奇幻、修炼与重生题材的长篇网络连载，同时也收录日本与韩国漫画的中文译本。",
-        "zh-Hant": "瓜子漫畫主打中國大陸奇幻、修煉與重生題材的長篇網路連載，同時也收錄日本與韓國漫畫的中文譯本。",
-        "en": "GuaziManhua highlights long-form Chinese fantasy, cultivation, and rebirth webcomics while also listing Chinese translations of Japanese and Korean series.",
-        "ja": "瓜子漫画（Guazi）は中国本土のファンタジー・修練・転生系長期ウェブ連載を中心に据え、日韓漫画の中国語訳も併せて収録している。",
-        "ko": "과자만화(Guazi)는 중국 본토 판타지·수련·환생 장르 장편 웹연재물을 주력으로 하며 한·일 만화의 중국어 번역본도 수록한다."
+        "zh-Hans": "主打中国大陆奇幻、修炼与系统逆袭长篇的中文漫画网（如《一人之下》《斗罗大陆4终极斗罗》《我是大神仙》），并收日韩漫画中文译本。",
+        "zh-Hant": "主打中國大陸奇幻、修煉與系統逆襲長篇的中文漫畫網（如《一人之下》《斗羅大陸4終極鬥羅》《我是大神仙》），並收日韓漫畫中文譯本。",
+        "en": "Chinese webcomic portal spotlighting mainland cultivation, fantasy, and system-progression serials such as Under One Person alongside Japanese and Korean translations.",
+        "ja": "『一人之下』『闘羅大陸4』『我是大神仙』など中国本土の修練・システム転生系長編を中心に日韓作品の中国語訳も収めるサイト。",
+        "ko": "《일인지하》《투라대륙4》《나는 대선선》 등 중국 본토 수련·시스템 역전 장편을 주력으로 하며 한·일 만화 번역본도 수록한다."
       }
     }
   },
@@ -48,11 +48,11 @@
     "defaultLocale": "zh-Hans",
     "messages": {
       "source.description": {
-        "zh-Hans": "瓜子漫画主打中国大陆奇幻、修炼与重生题材的长篇网络连载，同时也收录日本与韩国漫画的中文译本。",
-        "zh-Hant": "瓜子漫畫主打中國大陸奇幻、修煉與重生題材的長篇網路連載，同時也收錄日本與韓國漫畫的中文譯本。",
-        "en": "GuaziManhua highlights long-form Chinese fantasy, cultivation, and rebirth webcomics while also listing Chinese translations of Japanese and Korean series.",
-        "ja": "瓜子漫画（Guazi）は中国本土のファンタジー・修練・転生系長期ウェブ連載を中心に据え、日韓漫画の中国語訳も併せて収録している。",
-        "ko": "과자만화(Guazi)는 중국 본토 판타지·수련·환생 장르 장편 웹연재물을 주력으로 하며 한·일 만화의 중국어 번역본도 수록한다."
+        "zh-Hans": "主打中国大陆奇幻、修炼与系统逆袭长篇的中文漫画网（如《一人之下》《斗罗大陆4终极斗罗》《我是大神仙》），并收日韩漫画中文译本。",
+        "zh-Hant": "主打中國大陸奇幻、修煉與系統逆襲長篇的中文漫畫網（如《一人之下》《斗羅大陸4終極鬥羅》《我是大神仙》），並收日韓漫畫中文譯本。",
+        "en": "Chinese webcomic portal spotlighting mainland cultivation, fantasy, and system-progression serials such as Under One Person alongside Japanese and Korean translations.",
+        "ja": "『一人之下』『闘羅大陸4』『我是大神仙』など中国本土の修練・システム転生系長編を中心に日韓作品の中国語訳も収めるサイト。",
+        "ko": "《일인지하》《투라대륙4》《나는 대선선》 등 중국 본토 수련·시스템 역전 장편을 주력으로 하며 한·일 만화 번역본도 수록한다."
       }
     }
   }

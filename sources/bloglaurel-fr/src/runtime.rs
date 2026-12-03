@@ -8,7 +8,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     version: env!("CARGO_PKG_VERSION"),
     api_version: "0.2",
     author: "Koma source contributors",
-    description: "Le blog de Laurel is the personal blog of French cartoonist Laurel, who began publishing it in 2003. Her comics include Comme convenu, about the founding of a video game studio, and Californid, about a French family living in California.",
+    description: "Personal French comic blog run by Laurel since 2003, serializing her game-studio startup memoir Comme convenu and California family diary Californid.",
     content_rating: "suggestive",
 };
 const METADATA: &[u8] = include_bytes!("../metadata.json");

@@ -15,7 +15,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh-Hans",
     author: "Koma",
-    description: "咚漫是面向中国大陆的简体中文网络漫画平台，刊载韩国网络漫画译本与中国原创彩色条漫。",
+    description: "韩国 Naver 旗下中国大陆简体中文网络漫画平台，刊载正版引进韩国条漫译本与国产原创彩色条漫，保留原站评论互动。",
     content_rating: "safe",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

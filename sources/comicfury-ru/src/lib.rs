@@ -5,7 +5,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     language: "ru",
     version: env!("CARGO_PKG_VERSION"),
     api_version: "0.2",
-    description: "The Russian section of Comic Fury, an independent webcomic hosting community, lists comics published in Russian on sites run by their creators.",
+    description: "Russian section of an independent webcomic hosting community, indexing Russian series hosted on creator-run sites.",
     author: "Koma source contributors",
     content_rating: "unknown",
 };

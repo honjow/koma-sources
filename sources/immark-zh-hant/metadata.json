@@ -11,32 +11,32 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "我是马克是台湾漫画家马克的繁体中文图文博客，收录《今周刊》专栏「图文并靠」等职场漫画。",
-        "zh-Hant": "我是馬克是台灣漫畫家馬克的繁體中文圖文部落格，收錄《今周刊》專欄「圖文並靠」等職場漫畫。",
-        "en": "I’m Mark is the Traditional Chinese illustrated blog of Taiwanese cartoonist Mark. It includes his workplace comics from the Business Today column Tu Wen Bing Kao.",
-        "ja": "「我是馬克」は台湾の漫画家・馬克の繁体字中国語ブログで、『今周刊』のコラム「圖文並靠」など、職場を題材とした漫画を掲載する。",
-        "ko": "‘나는 마크’는 대만 만화가 마크의 중국어 번체 그림 블로그로, 《금주간》의 ‘圖文並靠’ 연재분 등 직장 생활을 다룬 만화를 수록한다."
+        "zh-Hans": "台湾漫画家马克的繁体中文职场讽刺图文博客，收录《今周刊》「图文并靠」专栏连载。",
+        "zh-Hant": "台灣漫畫家馬克的繁體中文職場諷刺圖文部落格，收錄《今週刊》「圖文並靠」專欄連載。",
+        "en": "Traditional Chinese workplace-satire comic blog by Taiwanese cartoonist Mark, including his long-running Business Today column Tu Wen Bing Kao.",
+        "ja": "台湾の漫画家・馬克による繁体字中国語の職場風刺イラストブログ。『今周刊』コラム「圖文並靠」の連載を収録する。",
+        "ko": "대만 만화가 마크의 번체 중국어 직장 풍자 그림 블로그로, 《금주간》 연재 칼럼 ‘圖文並靠’를 수록한다."
       }
     }
   },
-  "version": "0.1.9",
+  "version": "0.1.10",
   "localizedDescriptions": {
-    "zh-Hans": "我是马克是台湾漫画家马克的繁体中文图文博客，收录《今周刊》专栏「图文并靠」等职场漫画。",
-    "zh-Hant": "我是馬克是台灣漫畫家馬克的繁體中文圖文部落格，收錄《今周刊》專欄「圖文並靠」等職場漫畫。",
-    "en": "I’m Mark is the Traditional Chinese illustrated blog of Taiwanese cartoonist Mark. It includes his workplace comics from the Business Today column Tu Wen Bing Kao.",
-    "ja": "「我是馬克」は台湾の漫画家・馬克の繁体字中国語ブログで、『今周刊』のコラム「圖文並靠」など、職場を題材とした漫画を掲載する。",
-    "ko": "‘나는 마크’는 대만 만화가 마크의 중국어 번체 그림 블로그로, 《금주간》의 ‘圖文並靠’ 연재분 등 직장 생활을 다룬 만화를 수록한다."
+    "zh-Hans": "台湾漫画家马克的繁体中文职场讽刺图文博客，收录《今周刊》「图文并靠」专栏连载。",
+    "zh-Hant": "台灣漫畫家馬克的繁體中文職場諷刺圖文部落格，收錄《今週刊》「圖文並靠」專欄連載。",
+    "en": "Traditional Chinese workplace-satire comic blog by Taiwanese cartoonist Mark, including his long-running Business Today column Tu Wen Bing Kao.",
+    "ja": "台湾の漫画家・馬克による繁体字中国語の職場風刺イラストブログ。『今周刊』コラム「圖文並靠」の連載を収録する。",
+    "ko": "대만 만화가 마크의 번체 중국어 직장 풍자 그림 블로그로, 《금주간》 연재 칼럼 ‘圖文並靠’를 수록한다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hant",
     "texts": {
       "description": {
-        "zh-Hans": "我是马克是台湾漫画家马克的繁体中文图文博客，收录《今周刊》专栏「图文并靠」等职场漫画。",
-        "zh-Hant": "我是馬克是台灣漫畫家馬克的繁體中文圖文部落格，收錄《今周刊》專欄「圖文並靠」等職場漫畫。",
-        "en": "I’m Mark is the Traditional Chinese illustrated blog of Taiwanese cartoonist Mark. It includes his workplace comics from the Business Today column Tu Wen Bing Kao.",
-        "ja": "「我是馬克」は台湾の漫画家・馬克の繁体字中国語ブログで、『今周刊』のコラム「圖文並靠」など、職場を題材とした漫画を掲載する。",
-        "ko": "‘나는 마크’는 대만 만화가 마크의 중국어 번체 그림 블로그로, 《금주간》의 ‘圖文並靠’ 연재분 등 직장 생활을 다룬 만화를 수록한다."
+        "zh-Hans": "台湾漫画家马克的繁体中文职场讽刺图文博客，收录《今周刊》「图文并靠」专栏连载。",
+        "zh-Hant": "台灣漫畫家馬克的繁體中文職場諷刺圖文部落格，收錄《今週刊》「圖文並靠」專欄連載。",
+        "en": "Traditional Chinese workplace-satire comic blog by Taiwanese cartoonist Mark, including his long-running Business Today column Tu Wen Bing Kao.",
+        "ja": "台湾の漫画家・馬克による繁体字中国語の職場風刺イラストブログ。『今周刊』コラム「圖文並靠」の連載を収録する。",
+        "ko": "대만 만화가 마크의 번체 중국어 직장 풍자 그림 블로그로, 《금주간》 연재 칼럼 ‘圖文並靠’를 수록한다."
       }
     }
   }

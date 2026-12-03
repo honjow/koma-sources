@@ -30,7 +30,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     language: "zh",
     author: "Koma",
     description:
-        "極速漫畫的繁體中文目錄收錄日本長篇漫畫譯本及香港武俠、功夫漫畫，含成人向作品，部分章節在原站鎖定。",
+        "老牌繁體中文漫畫目錄站（1kkk 系，支援原站評論），兼具日本長篇漫畫漢化與經典香港武俠、功夫連載，含成人向作品且部分話數在原站鎖定。",
     content_rating: "nsfw",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

@@ -45,7 +45,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "如漫画同名站（rumanhua.org）的中文漫画目录收录中国历史与玄幻连载、日本少年漫画及韩国条漫译本。",
+    description: "同名中文漫画站（m.rumanhua.org，区分于 rumanhua2.com），榜单同时涵盖《神印王座》《绍宋》等国漫及《海贼王》《神之塔》等日韩译本。",
     content_rating: "safe",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

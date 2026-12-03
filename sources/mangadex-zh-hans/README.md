@@ -2,27 +2,7 @@
 
 ## 书源简介
 
-多语言漫画平台 MangaDex 的简体中文分区，收录社区上传的简体中文译本，并标注各章节的译组。
-
-独立源 `org.mangadex.zh-hans.koma`，API 0.2，内容语言 zh-Hans，提供方 API 语言 `zh`。其他语言源 ID 保持独立；无别名或迁移。提供方语言元数据不保证每张图像的书写系统。实现/许可和原官方图标归属保留在 NOTICE/LICENSE；图标字节/背景/遮罩不变。
-
-列表 关注较多 是全时段 followedCount，不是 30 天热度或用量。搜索/列表要求有可用提供方语言章节并默认 safe/suggestive 标题。原本地化标题/别名/摘要回退和实际逐标题分级保持。完整自有源流分页、UUID/语言/总数/重复检查和整操作边界保持；外部和零页章节保持省略；不可用章节默认隐藏。null/小数/零章节和卷元数据不用序号猜测替换。
-
-`thumbnailQuality_zh` 遵循固定 Keiyoushi 949dea252eb8e867b7b40834a26e13088764ff55：original（默认宿主值 `original`，编码上游空后缀）、medium `.512.jpg`、low `.256.jpg`。列表/搜索/详情只把所选发布后缀追加到实际封面文件名。缺失/未知设置保留原封面。
-
-`dataSaverV5_zh` 默认 false。只有显式 true 选择实际 `chapter.dataSaver` 文件名和 `/data-saver/`；否则原有序 `chapter.data` 和 `/data/` 保持。get_pages 仍校验完整自有源流和声明页计数；稳定页 ID 携带原章节 UUID/索引。每个图像请求仍做其既有新鲜普通 at-home GET 并按索引解析所选质量。所选和原文件集都保留安全文件名、容量和重复守卫；不猜文件名。
-
-图像 HTTPS 宿主保持 uploads.mangadex.org 或实际描述符提供的 mangadex.network 子域。封面请求保持绑定同一漫画 UUID。无 token、Cookie 处理、统计 POST、认证/重试回退、新宿主授权或 App/样式变化。标准构建：`bash build.sh --source mangadex-zh-hans`。运行时/crate/包版本对齐到 0.1.10。
-
-`altTitlesInDesc_zh` 默认 false，只被漫画详情描述消费。显式 true 追加固定参考 `Alternative titles:` 块：扩展语言或原语言罗马化映射，每个映射恰好一个非空值，提供方顺序，不排序/去重。共享 SDK 纯文本助手解码一次 JSON Unicode 和 HTML 实体同时保留字面标记；原基础描述保留。缺失/false 保持先前描述字节、标题回退和所有其他字段不变。标题优先级和最终章节文本有下面独立的设置。
-
-`usePort443_zh`（仅使用 HTTPS 端口 443）默认 false。沿固定 Keiyoushi 949dea 的实际消费者，只在显式开启时给 at-home 服务器查询追加 `?forcePort443=true`；默认请求原样。图片 URL、页 ID/序和校验仍取真实响应，不向 URL 硬写端口，不改其它 API、封面、认证、网络、超时或重试。中文图片请求复用同一 descriptor/settings 合同。
-
-`tryUsingFirstVolumeCover_zh` 默认 false。显式 true 遵循固定参考的按卷排序批量 `/cover` 查询，为每个返回的漫画选择与其原语言 locale 相关的第一张封面。搜索/列表/详情在应用既有封面质量后缀前消费它。缺失 locale、无匹配封面、不安全文件名或可选 HTTP/解析失败保留原封面。默认请求和封面 URL 保持不变；不重写章节/页/身份或 Library 数据。既有 library 封面需要其普通显式刷新。共享提供方实现是 `sources/mangadex/first_volume_cover.rs`。
-
-`originalLanguage_zh` 是固定原出版语言多选（日/中/韩），默认空。只过滤公开列表/搜索请求；中文同时包含 `zh` 和 `zh-hk`。它不选择翻译章节语言、不重写 ID 或 Library 标题，也不过滤精确详情/章节/图像恢复。缺失/空选择保留先前请求和输出。
-
-`contentRating_zh` 遵循固定四选项内容分级多选；缺失设置默认 `["safe","suggestive"]`，保留先前列表/搜索请求和守卫。显式选择只提供那些 API 查询值并接受其已知返回分级。显式空选择省略这个 API 筛选，如同参考；未知/缺失分级数据仍被拒绝。精确详情、完整章节源流（包括其既有全分级查询）、页、图像权限、ID 和既有 Library 数据不受影响。不添加账号/登录或权限绕过。
+多语言社区漫画平台的简体中文分区，收录译者与汉化组上传的中译作品，并按章节标注译组。
 
 ## 完结卷章说明
 

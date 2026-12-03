@@ -1,6 +1,6 @@
 # El Goonish Shive
 
-《El Goonish Shive》是 Dan Shive 于 2002 年开始发表的英语网络漫画，讲述一群青少年的日常生活与超自然经历。作者官网还收录短篇栏目 EGS:NP 和以独立漫画、速写为主的 Sketchbook。[作者建议读者年龄为 13 岁以上](https://www.egscomics.com/faq)。
+Dan Shive 自 2002 年起发表的英语超自然青春网络漫画，另在官网收录日常短篇栏目 EGS:NP 与独立插画速写栏目 Sketchbook。[作者建议读者年龄为 13 岁以上](https://www.egscomics.com/faq)。
 
 ## 移植前的源码对照
 

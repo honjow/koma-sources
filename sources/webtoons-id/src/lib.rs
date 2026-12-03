@@ -19,7 +19,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "id",
     author: "Koma source contributors",
-    description: "WEBTOON's Indonesian edition carries contracted and translated webcomic series, alongside creator-published works on CANVAS.",
+    description: "Indonesian edition of Naver's global vertical-scroll webtoon platform, featuring contracted originals, translations, and creator-published CANVAS series, with site comments.",
     content_rating: "safe",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

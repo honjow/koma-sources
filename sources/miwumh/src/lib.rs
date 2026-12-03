@@ -39,7 +39,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "迷雾漫画收录韩国耽美与百合条漫中文译本（部分含番外及作者后记）；需登录原站浏览，部分付费章节按账号权限开放，含成人向内容。",
+    description: "专注韩国耽美与百合条漫中文译本的站点（部分附番外及作者后记）；须登录原站账号浏览，付费章节按账号权限开放且含成人向内容。",
     content_rating: "nsfw",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

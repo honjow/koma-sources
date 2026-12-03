@@ -21,33 +21,33 @@
     "defaultLocale": "zh-Hans",
     "messages": {
       "source.description": {
-        "zh-Hans": "喵趣漫画提供国产仙侠漫画、韩国条漫与日本连载的中文目录，部分长篇包含番外与特别篇。",
-        "zh-Hant": "喵趣漫畫提供國產仙俠漫畫、韓國條漫與日本連載的中文目錄，部分長篇包含番外與特別篇。",
-        "en": "Miaoqu Manhua presents a Chinese catalogue of domestic xianxia comics, Korean webtoons, and Japanese serials, often attaching bonus and special chapters.",
-        "ja": "喵趣漫画は中国の仙侠連載、韓国ウェブトゥーン、日本漫画の中国語版を提供し、一部作品には番外編や特別編も収録されている。",
-        "ko": "묘취만화는 중국 선협 연재작, 한국 웹툰, 일본 만화의 중국어 목록을 제공하며 일부 장편에는 번외편과 특별편이 포함된다."
+        "zh-Hans": "聚合国产仙侠漫画、韩国条漫与日本连载的中文目录，更新卡片标注季数与话次，长篇条目兼附番外与特别篇。",
+        "zh-Hant": "聚合國產仙俠漫畫、韓國條漫與日本連載的中文目錄，更新卡片標註季數與話次，長篇條目兼附番外與特別篇。",
+        "en": "Chinese aggregator combining domestic xianxia comics, Korean webtoons, and Japanese serials, tagging season/episode updates with bonus and special chapters.",
+        "ja": "中国の仙侠連載、韓国ウェブトゥーン、日本漫画をまとめる中国語目録。シーズン・話数表記のほか番外編や特別編も収録。",
+        "ko": "중국 선협 연재작, 한국 웹툰, 일본 만화를 아우르는 중국어 목록으로 시즌·회차 표기와 번외·특별편을 함께 수록한다."
       }
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "喵趣漫画提供国产仙侠漫画、韩国条漫与日本连载的中文目录，部分长篇包含番外与特别篇。",
-    "zh-Hant": "喵趣漫畫提供國產仙俠漫畫、韓國條漫與日本連載的中文目錄，部分長篇包含番外與特別篇。",
-    "en": "Miaoqu Manhua presents a Chinese catalogue of domestic xianxia comics, Korean webtoons, and Japanese serials, often attaching bonus and special chapters.",
-    "ja": "喵趣漫画は中国の仙侠連載、韓国ウェブトゥーン、日本漫画の中国語版を提供し、一部作品には番外編や特別編も収録されている。",
-    "ko": "묘취만화는 중국 선협 연재작, 한국 웹툰, 일본 만화의 중국어 목록을 제공하며 일부 장편에는 번외편과 특별편이 포함된다."
+    "zh-Hans": "聚合国产仙侠漫画、韩国条漫与日本连载的中文目录，更新卡片标注季数与话次，长篇条目兼附番外与特别篇。",
+    "zh-Hant": "聚合國產仙俠漫畫、韓國條漫與日本連載的中文目錄，更新卡片標註季數與話次，長篇條目兼附番外與特別篇。",
+    "en": "Chinese aggregator combining domestic xianxia comics, Korean webtoons, and Japanese serials, tagging season/episode updates with bonus and special chapters.",
+    "ja": "中国の仙侠連載、韓国ウェブトゥーン、日本漫画をまとめる中国語目録。シーズン・話数表記のほか番外編や特別編も収録。",
+    "ko": "중국 선협 연재작, 한국 웹툰, 일본 만화를 아우르는 중국어 목록으로 시즌·회차 표기와 번외·특별편을 함께 수록한다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hans",
     "texts": {
       "description": {
-        "zh-Hans": "喵趣漫画提供国产仙侠漫画、韩国条漫与日本连载的中文目录，部分长篇包含番外与特别篇。",
-        "zh-Hant": "喵趣漫畫提供國產仙俠漫畫、韓國條漫與日本連載的中文目錄，部分長篇包含番外與特別篇。",
-        "en": "Miaoqu Manhua presents a Chinese catalogue of domestic xianxia comics, Korean webtoons, and Japanese serials, often attaching bonus and special chapters.",
-        "ja": "喵趣漫画は中国の仙侠連載、韓国ウェブトゥーン、日本漫画の中国語版を提供し、一部作品には番外編や特別編も収録されている。",
-        "ko": "묘취만화는 중국 선협 연재작, 한국 웹툰, 일본 만화의 중국어 목록을 제공하며 일부 장편에는 번외편과 특별편이 포함된다."
+        "zh-Hans": "聚合国产仙侠漫画、韩国条漫与日本连载的中文目录，更新卡片标注季数与话次，长篇条目兼附番外与特别篇。",
+        "zh-Hant": "聚合國產仙俠漫畫、韓國條漫與日本連載的中文目錄，更新卡片標註季數與話次，長篇條目兼附番外與特別篇。",
+        "en": "Chinese aggregator combining domestic xianxia comics, Korean webtoons, and Japanese serials, tagging season/episode updates with bonus and special chapters.",
+        "ja": "中国の仙侠連載、韓国ウェブトゥーン、日本漫画をまとめる中国語目録。シーズン・話数表記のほか番外編や特別編も収録。",
+        "ko": "중국 선협 연재작, 한국 웹툰, 일본 만화를 아우르는 중국어 목록으로 시즌·회차 표기와 번외·특별편을 함께 수록한다."
       }
     }
   },
-  "version": "0.1.14"
+  "version": "0.1.15"
 }

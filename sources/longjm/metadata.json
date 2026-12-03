@@ -1,22 +1,22 @@
 {
-  "version": "0.1.10",
+  "version": "0.1.11",
   "localizedDescriptions": {
-    "zh-Hans": "龙禁漫收录中文成人向连载与完结漫画，其中部分短篇采用三维渲染画面制作。",
-    "zh-Hant": "龍禁漫收錄中文成人向連載與完結漫畫，其中部分短篇採用三維算圖畫面製作。",
-    "en": "LongJM archives Chinese adult comics across ongoing serials and completed titles, with several short works rendered in 3D CGI.",
-    "ja": "龍禁漫（LongJM）は中国語の成人向け連載・完結作品を収録し、一部短編では3Dレンダリング表現の作品を掲載している。",
-    "ko": "룽진만(LongJM)은 중국어 성인 연재작과 완결작을 수록하며 일부 단편은 3D 렌더링 그래픽으로 제작되었다."
+    "zh-Hans": "中文成人向漫画书库，收录连载与完结成人漫画及大量采用 3D 渲染画面制作的短篇作品。",
+    "zh-Hant": "中文成人向漫畫書庫，收錄連載與完結成人漫畫及大量採用 3D 渲染畫面製作的短篇作品。",
+    "en": "Chinese adult comics library covering ongoing serials, completed stories, and a notable catalog of 3D CGI rendered adult shorts.",
+    "ja": "中国語成人向け漫画ライブラリ。連載・完結作品に加え、3Dレンダリング表現を用いた成人向け短編作品を多く収録する。",
+    "ko": "중국어 성인 만화 라이브러리로, 연재작과 완결작은 물론 3D 렌더링 그래픽 기반의 성인 단편 작품을 다수 수록한다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hans",
     "texts": {
       "description": {
-        "zh-Hans": "龙禁漫收录中文成人向连载与完结漫画，其中部分短篇采用三维渲染画面制作。",
-        "zh-Hant": "龍禁漫收錄中文成人向連載與完結漫畫，其中部分短篇採用三維算圖畫面製作。",
-        "en": "LongJM archives Chinese adult comics across ongoing serials and completed titles, with several short works rendered in 3D CGI.",
-        "ja": "龍禁漫（LongJM）は中国語の成人向け連載・完結作品を収録し、一部短編では3Dレンダリング表現の作品を掲載している。",
-        "ko": "룽진만(LongJM)은 중국어 성인 연재작과 완결작을 수록하며 일부 단편은 3D 렌더링 그래픽으로 제작되었다."
+        "zh-Hans": "中文成人向漫画书库，收录连载与完结成人漫画及大量采用 3D 渲染画面制作的短篇作品。",
+        "zh-Hant": "中文成人向漫畫書庫，收錄連載與完結成人漫畫及大量採用 3D 渲染畫面製作的短篇作品。",
+        "en": "Chinese adult comics library covering ongoing serials, completed stories, and a notable catalog of 3D CGI rendered adult shorts.",
+        "ja": "中国語成人向け漫画ライブラリ。連載・完結作品に加え、3Dレンダリング表現を用いた成人向け短編作品を多く収録する。",
+        "ko": "중국어 성인 만화 라이브러리로, 연재작과 완결작은 물론 3D 렌더링 그래픽 기반의 성인 단편 작품을 다수 수록한다."
       }
     }
   },
@@ -39,11 +39,11 @@
     "defaultLocale": "zh-Hans",
     "messages": {
       "source.description": {
-        "zh-Hans": "龙禁漫收录中文成人向连载与完结漫画，其中部分短篇采用三维渲染画面制作。",
-        "zh-Hant": "龍禁漫收錄中文成人向連載與完結漫畫，其中部分短篇採用三維算圖畫面製作。",
-        "en": "LongJM archives Chinese adult comics across ongoing serials and completed titles, with several short works rendered in 3D CGI.",
-        "ja": "龍禁漫（LongJM）は中国語の成人向け連載・完結作品を収録し、一部短編では3Dレンダリング表現の作品を掲載している。",
-        "ko": "룽진만(LongJM)은 중국어 성인 연재작과 완결작을 수록하며 일부 단편은 3D 렌더링 그래픽으로 제작되었다."
+        "zh-Hans": "中文成人向漫画书库，收录连载与完结成人漫画及大量采用 3D 渲染画面制作的短篇作品。",
+        "zh-Hant": "中文成人向漫畫書庫，收錄連載與完結成人漫畫及大量採用 3D 渲染畫面製作的短篇作品。",
+        "en": "Chinese adult comics library covering ongoing serials, completed stories, and a notable catalog of 3D CGI rendered adult shorts.",
+        "ja": "中国語成人向け漫画ライブラリ。連載・完結作品に加え、3Dレンダリング表現を用いた成人向け短編作品を多く収録する。",
+        "ko": "중국어 성인 만화 라이브러리로, 연재작과 완결작은 물론 3D 렌더링 그래픽 기반의 성인 단편 작품을 다수 수록한다."
       }
     }
   }

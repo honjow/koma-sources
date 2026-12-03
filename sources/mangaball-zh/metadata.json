@@ -1,23 +1,23 @@
 {
-  "version": "0.1.14",
+  "version": "0.1.15",
   "supportsFilters": false,
   "localizedDescriptions": {
-    "zh-Hans": "漫画社区 MangaBall 的中文内容分区，收录中国漫画及日本漫画、韩国条漫的中文译本，并注明译组。",
-    "zh-Hant": "漫畫社群 MangaBall 的中文內容分區，收錄中國漫畫及日本漫畫、韓國條漫的中文譯本，並註明譯組。",
-    "en": "The Chinese-language section of the MangaBall comics community lists Chinese comics and Chinese translations of Japanese manga and Korean webtoons, with chapter credits for translation groups.",
-    "ja": "漫画コミュニティ MangaBall の中国語部門。中国漫画や日本の漫画・韓国のウェブトゥーンの中国語訳を掲載し、各話に翻訳グループを記載する。",
-    "ko": "만화 커뮤니티 MangaBall의 중국어 섹션으로, 중국 만화와 일본 만화·한국 웹툰의 중국어 번역본을 수록하고 회차별 번역팀을 표기한다."
+    "zh-Hans": "多语种漫画社区的中文内容分区（支持原站评论），收录国产漫画及日本、韩国作品中文译本，同一作品按章节语言筛选并标注汉化译组。",
+    "zh-Hant": "多語種漫畫社群的中文內容分區（支援原站評論），收錄國產漫畫及日本、韓國作品中文譯本，同一作品按章節語言篩選並標註漢化譯組。",
+    "en": "Chinese chapter section of an international manga community (with site comments) aggregating Chinese comics and Japanese/Korean translations while crediting scanlation groups.",
+    "ja": "多言語漫画コミュニティの中国語部門（コメント対応）。中国漫画と日韓作品の中国語訳を話単位の言語で抽出し翻訳グループを併記する。",
+    "ko": "다국어 만화 커뮤니티의 중국어 섹션(댓글 지원)으로, 중국 만화와 한·일 만화 번역본을 회차 언어 기준으로 분류해 번역팀을 표기한다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hant",
     "texts": {
       "description": {
-        "zh-Hans": "漫画社区 MangaBall 的中文内容分区，收录中国漫画及日本漫画、韩国条漫的中文译本，并注明译组。",
-        "zh-Hant": "漫畫社群 MangaBall 的中文內容分區，收錄中國漫畫及日本漫畫、韓國條漫的中文譯本，並註明譯組。",
-        "en": "The Chinese-language section of the MangaBall comics community lists Chinese comics and Chinese translations of Japanese manga and Korean webtoons, with chapter credits for translation groups.",
-        "ja": "漫画コミュニティ MangaBall の中国語部門。中国漫画や日本の漫画・韓国のウェブトゥーンの中国語訳を掲載し、各話に翻訳グループを記載する。",
-        "ko": "만화 커뮤니티 MangaBall의 중국어 섹션으로, 중국 만화와 일본 만화·한국 웹툰의 중국어 번역본을 수록하고 회차별 번역팀을 표기한다."
+        "zh-Hans": "多语种漫画社区的中文内容分区（支持原站评论），收录国产漫画及日本、韩国作品中文译本，同一作品按章节语言筛选并标注汉化译组。",
+        "zh-Hant": "多語種漫畫社群的中文內容分區（支援原站評論），收錄國產漫畫及日本、韓國作品中文譯本，同一作品按章節語言篩選並標註漢化譯組。",
+        "en": "Chinese chapter section of an international manga community (with site comments) aggregating Chinese comics and Japanese/Korean translations while crediting scanlation groups.",
+        "ja": "多言語漫画コミュニティの中国語部門（コメント対応）。中国漫画と日韓作品の中国語訳を話単位の言語で抽出し翻訳グループを併記する。",
+        "ko": "다국어 만화 커뮤니티의 중국어 섹션(댓글 지원)으로, 중국 만화와 한·일 만화 번역본을 회차 언어 기준으로 분류해 번역팀을 표기한다."
       }
     }
   },
@@ -26,18 +26,24 @@
     "zh-Hant": "MangaBall",
     "en": "MangaBall"
   },
-  "comments": {"version": 1, "scopes": ["manga", "chapter"]},
+  "comments": {
+    "version": 1,
+    "scopes": [
+      "manga",
+      "chapter"
+    ]
+  },
   "homepage": "https://mangaball.com",
   "localization": {
     "version": 1,
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "漫画社区 MangaBall 的中文内容分区，收录中国漫画及日本漫画、韩国条漫的中文译本，并注明译组。",
-        "zh-Hant": "漫畫社群 MangaBall 的中文內容分區，收錄中國漫畫及日本漫畫、韓國條漫的中文譯本，並註明譯組。",
-        "en": "The Chinese-language section of the MangaBall comics community lists Chinese comics and Chinese translations of Japanese manga and Korean webtoons, with chapter credits for translation groups.",
-        "ja": "漫画コミュニティ MangaBall の中国語部門。中国漫画や日本の漫画・韓国のウェブトゥーンの中国語訳を掲載し、各話に翻訳グループを記載する。",
-        "ko": "만화 커뮤니티 MangaBall의 중국어 섹션으로, 중국 만화와 일본 만화·한국 웹툰의 중국어 번역본을 수록하고 회차별 번역팀을 표기한다."
+        "zh-Hans": "多语种漫画社区的中文内容分区（支持原站评论），收录国产漫画及日本、韩国作品中文译本，同一作品按章节语言筛选并标注汉化译组。",
+        "zh-Hant": "多語種漫畫社群的中文內容分區（支援原站評論），收錄國產漫畫及日本、韓國作品中文譯本，同一作品按章節語言篩選並標註漢化譯組。",
+        "en": "Chinese chapter section of an international manga community (with site comments) aggregating Chinese comics and Japanese/Korean translations while crediting scanlation groups.",
+        "ja": "多言語漫画コミュニティの中国語部門（コメント対応）。中国漫画と日韓作品の中国語訳を話単位の言語で抽出し翻訳グループを併記する。",
+        "ko": "다국어 만화 커뮤니티의 중국어 섹션(댓글 지원)으로, 중국 만화와 한·일 만화 번역본을 회차 언어 기준으로 분류해 번역팀을 표기한다."
       }
     }
   }

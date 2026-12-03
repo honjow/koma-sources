@@ -13,11 +13,11 @@
         "ko": "인터넷 아카이브"
       },
       "source.description": {
-        "zh-Hans": "互联网档案馆是美国非营利数字图书馆，其印刷品馆藏包括公开的历史漫画、插图书和杂志扫描件。",
-        "zh-Hant": "網際網路檔案館是美國非營利數位圖書館，其印刷品館藏包括公開的歷史漫畫、插圖書和雜誌掃描檔。",
-        "en": "The Internet Archive is a U.S. nonprofit digital library whose print collections include publicly accessible scans of historical comics, illustrated books and magazines.",
-        "ja": "インターネット・アーカイブは米国の非営利電子図書館で、印刷物のコレクションには漫画、挿絵入り書籍、雑誌の公開スキャン資料が含まれる。",
-        "ko": "인터넷 아카이브는 미국의 비영리 디지털 도서관이다. 인쇄물 소장 자료에는 옛 만화와 삽화 도서, 잡지의 공개 스캔본이 포함된다."
+        "zh-Hans": "美国非营利数字图书馆的公开印刷品馆藏，收录《Blue Beetle》等历史漫画、绝版插图书与老期刊扫描件，可按馆藏合集检索。",
+        "zh-Hant": "美國非營利數位圖書館的公開印刷品館藏，收錄《Blue Beetle》等歷史漫畫、絕版插圖書與老期刊掃描件，可按館藏合集檢索。",
+        "en": "Public print collections of the U.S. nonprofit digital library archiving historical comics like Blue Beetle, illustrated books, and vintage magazines with collection filtering.",
+        "ja": "米国の非営利電子図書館が公開する印刷物アーカイブ。『Blue Beetle』などの歴史的コミックや挿絵本、古い雑誌のスキャン資料を所蔵コレクション別に収録する。",
+        "ko": "미국 비영리 디지털 도서관의 공개 인쇄물 소장고로, 《블루 비틀》 같은 고전 만화와 삽화 도서, 옛 잡지 스캔본을 컬렉션별로 수록한다."
       },
       "listing.picture_books": {
         "zh-Hans": "公版绘本",
@@ -63,24 +63,24 @@
       }
     }
   },
-  "version": "0.1.4",
+  "version": "0.1.5",
   "localizedDescriptions": {
-    "zh-Hans": "互联网档案馆是美国非营利数字图书馆，其印刷品馆藏包括公开的历史漫画、插图书和杂志扫描件。",
-    "zh-Hant": "網際網路檔案館是美國非營利數位圖書館，其印刷品館藏包括公開的歷史漫畫、插圖書和雜誌掃描檔。",
-    "en": "The Internet Archive is a U.S. nonprofit digital library whose print collections include publicly accessible scans of historical comics, illustrated books and magazines.",
-    "ja": "インターネット・アーカイブは米国の非営利電子図書館で、印刷物のコレクションには漫画、挿絵入り書籍、雑誌の公開スキャン資料が含まれる。",
-    "ko": "인터넷 아카이브는 미국의 비영리 디지털 도서관이다. 인쇄물 소장 자료에는 옛 만화와 삽화 도서, 잡지의 공개 스캔본이 포함된다."
+    "zh-Hans": "美国非营利数字图书馆的公开印刷品馆藏，收录《Blue Beetle》等历史漫画、绝版插图书与老期刊扫描件，可按馆藏合集检索。",
+    "zh-Hant": "美國非營利數位圖書館的公開印刷品館藏，收錄《Blue Beetle》等歷史漫畫、絕版插圖書與老期刊掃描件，可按館藏合集檢索。",
+    "en": "Public print collections of the U.S. nonprofit digital library archiving historical comics like Blue Beetle, illustrated books, and vintage magazines with collection filtering.",
+    "ja": "米国の非営利電子図書館が公開する印刷物アーカイブ。『Blue Beetle』などの歴史的コミックや挿絵本、古い雑誌のスキャン資料を所蔵コレクション別に収録する。",
+    "ko": "미국 비영리 디지털 도서관의 공개 인쇄물 소장고로, 《블루 비틀》 같은 고전 만화와 삽화 도서, 옛 잡지 스캔본을 컬렉션별로 수록한다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "en",
     "texts": {
       "description": {
-        "zh-Hans": "互联网档案馆是美国非营利数字图书馆，其印刷品馆藏包括公开的历史漫画、插图书和杂志扫描件。",
-        "zh-Hant": "網際網路檔案館是美國非營利數位圖書館，其印刷品館藏包括公開的歷史漫畫、插圖書和雜誌掃描檔。",
-        "en": "The Internet Archive is a U.S. nonprofit digital library whose print collections include publicly accessible scans of historical comics, illustrated books and magazines.",
-        "ja": "インターネット・アーカイブは米国の非営利電子図書館で、印刷物のコレクションには漫画、挿絵入り書籍、雑誌の公開スキャン資料が含まれる。",
-        "ko": "인터넷 아카이브는 미국의 비영리 디지털 도서관이다. 인쇄물 소장 자료에는 옛 만화와 삽화 도서, 잡지의 공개 스캔본이 포함된다."
+        "zh-Hans": "美国非营利数字图书馆的公开印刷品馆藏，收录《Blue Beetle》等历史漫画、绝版插图书与老期刊扫描件，可按馆藏合集检索。",
+        "zh-Hant": "美國非營利數位圖書館的公開印刷品館藏，收錄《Blue Beetle》等歷史漫畫、絕版插圖書與老期刊掃描件，可按館藏合集檢索。",
+        "en": "Public print collections of the U.S. nonprofit digital library archiving historical comics like Blue Beetle, illustrated books, and vintage magazines with collection filtering.",
+        "ja": "米国の非営利電子図書館が公開する印刷物アーカイブ。『Blue Beetle』などの歴史的コミックや挿絵本、古い雑誌のスキャン資料を所蔵コレクション別に収録する。",
+        "ko": "미국 비영리 디지털 도서관의 공개 인쇄물 소장고로, 《블루 비틀》 같은 고전 만화와 삽화 도서, 옛 잡지 스캔본을 컬렉션별로 수록한다."
       }
     }
   }

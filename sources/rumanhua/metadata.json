@@ -17,32 +17,32 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "如漫画收录中国国产玄幻与都市题材长篇网络连载，并刊载多部短篇漫画。",
-        "zh-Hant": "如漫畫收錄中國國產玄幻與都市題材長篇網路連載，並刊載多部短篇漫畫。",
-        "en": "RuManhua provides a Chinese library of domestic fantasy and urban long-running webcomics alongside shorter multi-chapter works.",
-        "ja": "如漫画は中国オリジナルの玄幻・都市系長期ウェブ連載に加え、短い話数で完結する短編作品も掲載している。",
-        "ko": "루만화(RuManhua)는 중국 오리지널 현환·도시 장르 장편 웹코믹과 함께 단편 만화를 함께 수록한다."
+        "zh-Hans": "国内玄幻与都市题材中文网络漫画站点（rumanhua2.com，支持原站章节评论），汇集长篇连载与节奏轻快的短篇漫画。",
+        "zh-Hant": "國內玄幻與都市題材中文網路漫畫站點（rumanhua2.com，支援原站章節評論），匯集長篇連載與節奏輕快的短篇漫畫。",
+        "en": "Chinese webcomic site (rumanhua2.com, with comments) gathering domestic fantasy and urban long-form serials alongside lighter short comics.",
+        "ja": "中国国内の玄幻・都市系ウェブ連載と短編漫画を並べて掲載する中国語サイト（rumanhua2.com、サイトコメント対応）。",
+        "ko": "중국 국내 현환·도시 장르 장편 웹코믹과 단편 만화를 수록하는 사이트(rumanhua2.com)로 원사이트 댓글을 지원한다."
       }
     }
   },
-  "version": "0.1.6",
+  "version": "0.1.7",
   "localizedDescriptions": {
-    "zh-Hans": "如漫画收录中国国产玄幻与都市题材长篇网络连载，并刊载多部短篇漫画。",
-    "zh-Hant": "如漫畫收錄中國國產玄幻與都市題材長篇網路連載，並刊載多部短篇漫畫。",
-    "en": "RuManhua provides a Chinese library of domestic fantasy and urban long-running webcomics alongside shorter multi-chapter works.",
-    "ja": "如漫画は中国オリジナルの玄幻・都市系長期ウェブ連載に加え、短い話数で完結する短編作品も掲載している。",
-    "ko": "루만화(RuManhua)는 중국 오리지널 현환·도시 장르 장편 웹코믹과 함께 단편 만화를 함께 수록한다."
+    "zh-Hans": "国内玄幻与都市题材中文网络漫画站点（rumanhua2.com，支持原站章节评论），汇集长篇连载与节奏轻快的短篇漫画。",
+    "zh-Hant": "國內玄幻與都市題材中文網路漫畫站點（rumanhua2.com，支援原站章節評論），匯集長篇連載與節奏輕快的短篇漫畫。",
+    "en": "Chinese webcomic site (rumanhua2.com, with comments) gathering domestic fantasy and urban long-form serials alongside lighter short comics.",
+    "ja": "中国国内の玄幻・都市系ウェブ連載と短編漫画を並べて掲載する中国語サイト（rumanhua2.com、サイトコメント対応）。",
+    "ko": "중국 국내 현환·도시 장르 장편 웹코믹과 단편 만화를 수록하는 사이트(rumanhua2.com)로 원사이트 댓글을 지원한다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hant",
     "texts": {
       "description": {
-        "zh-Hans": "如漫画收录中国国产玄幻与都市题材长篇网络连载，并刊载多部短篇漫画。",
-        "zh-Hant": "如漫畫收錄中國國產玄幻與都市題材長篇網路連載，並刊載多部短篇漫畫。",
-        "en": "RuManhua provides a Chinese library of domestic fantasy and urban long-running webcomics alongside shorter multi-chapter works.",
-        "ja": "如漫画は中国オリジナルの玄幻・都市系長期ウェブ連載に加え、短い話数で完結する短編作品も掲載している。",
-        "ko": "루만화(RuManhua)는 중국 오리지널 현환·도시 장르 장편 웹코믹과 함께 단편 만화를 함께 수록한다."
+        "zh-Hans": "国内玄幻与都市题材中文网络漫画站点（rumanhua2.com，支持原站章节评论），汇集长篇连载与节奏轻快的短篇漫画。",
+        "zh-Hant": "國內玄幻與都市題材中文網路漫畫站點（rumanhua2.com，支援原站章節評論），匯集長篇連載與節奏輕快的短篇漫畫。",
+        "en": "Chinese webcomic site (rumanhua2.com, with comments) gathering domestic fantasy and urban long-form serials alongside lighter short comics.",
+        "ja": "中国国内の玄幻・都市系ウェブ連載と短編漫画を並べて掲載する中国語サイト（rumanhua2.com、サイトコメント対応）。",
+        "ko": "중국 국내 현환·도시 장르 장편 웹코믹과 단편 만화를 수록하는 사이트(rumanhua2.com)로 원사이트 댓글을 지원한다."
       }
     }
   }

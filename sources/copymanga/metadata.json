@@ -64,11 +64,11 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "拷贝漫画的繁体中文书库收录日本漫画译本及中国原创连载，部分作品同时提供连载分话、单行本与番外篇。",
-        "zh-Hant": "拷貝漫畫的繁體中文書庫收錄日本漫畫譯本及中國原創連載，部分作品同時提供連載分話、單行本與番外篇。",
-        "en": "CopyManga maintains a Traditional Chinese library of Japanese manga translations and original Chinese serials, frequently listing separate tankōbon volumes and side chapters.",
-        "ja": "コピー漫画（CopyManga）は日本の漫画翻訳版や中国オリジナル連載を扱う繁体字中国語書庫で、連載話に加えて単行本や番外編も個別に収録する。",
-        "ko": "카피망가(CopyManga)는 일본 만화 번역본과 중국 오리지널 연재작을 제공하는 번체 중국어 서고로, 일부 작품은 단행본과 번외편도 별도로 제공한다."
+        "zh-Hans": "高人气繁体中文漫画书库（支持简繁书目显示切换、多镜像线路与原站评论），主力更新《海贼王》《咒术回战》等日漫汉化及单行本分卷与番外，并收国产连载。",
+        "zh-Hant": "高人氣繁體中文漫畫書庫（支援簡繁書目顯示切換、多鏡像線路與原站評論），主力更新《航海王》《咒術迴戰》等日漫漢化及單行本分卷與番外，並收國產連載。",
+        "en": "Popular Traditional Chinese manga hub (with SC/TC display toggle, mirrors, and comments) pairing Japanese manga like One Piece and Jujutsu Kaisen with volume/extra tabs and Chinese serials.",
+        "ja": "簡繁表示切替・複数ミラー・コメント対応の人気繁体字中国語書庫。『ONE PIECE』『呪術廻戦』などの日漫翻訳を中心に連載・単行本・番外を分け、中国連載も収録。",
+        "ko": "간번체 전환·다중 미러·댓글을 지원하는 대형 번체 중국어 만화 서고로, 《원피스》《주술회전》 등 일본 만화 연재분·단행본·번외편과 중국 연재작을 함께 수록한다."
       }
     }
   },
@@ -79,24 +79,24 @@
       "chapter"
     ]
   },
-  "version": "0.1.15",
+  "version": "0.1.16",
   "localizedDescriptions": {
-    "zh-Hans": "拷贝漫画的繁体中文书库收录日本漫画译本及中国原创连载，部分作品同时提供连载分话、单行本与番外篇。",
-    "zh-Hant": "拷貝漫畫的繁體中文書庫收錄日本漫畫譯本及中國原創連載，部分作品同時提供連載分話、單行本與番外篇。",
-    "en": "CopyManga maintains a Traditional Chinese library of Japanese manga translations and original Chinese serials, frequently listing separate tankōbon volumes and side chapters.",
-    "ja": "コピー漫画（CopyManga）は日本の漫画翻訳版や中国オリジナル連載を扱う繁体字中国語書庫で、連載話に加えて単行本や番外編も個別に収録する。",
-    "ko": "카피망가(CopyManga)는 일본 만화 번역본과 중국 오리지널 연재작을 제공하는 번체 중국어 서고로, 일부 작품은 단행본과 번외편도 별도로 제공한다."
+    "zh-Hans": "高人气繁体中文漫画书库（支持简繁书目显示切换、多镜像线路与原站评论），主力更新《海贼王》《咒术回战》等日漫汉化及单行本分卷与番外，并收国产连载。",
+    "zh-Hant": "高人氣繁體中文漫畫書庫（支援簡繁書目顯示切換、多鏡像線路與原站評論），主力更新《航海王》《咒術迴戰》等日漫漢化及單行本分卷與番外，並收國產連載。",
+    "en": "Popular Traditional Chinese manga hub (with SC/TC display toggle, mirrors, and comments) pairing Japanese manga like One Piece and Jujutsu Kaisen with volume/extra tabs and Chinese serials.",
+    "ja": "簡繁表示切替・複数ミラー・コメント対応の人気繁体字中国語書庫。『ONE PIECE』『呪術廻戦』などの日漫翻訳を中心に連載・単行本・番外を分け、中国連載も収録。",
+    "ko": "간번체 전환·다중 미러·댓글을 지원하는 대형 번체 중국어 만화 서고로, 《원피스》《주술회전》 등 일본 만화 연재분·단행본·번외편과 중국 연재작을 함께 수록한다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hant",
     "texts": {
       "description": {
-        "zh-Hans": "拷贝漫画的繁体中文书库收录日本漫画译本及中国原创连载，部分作品同时提供连载分话、单行本与番外篇。",
-        "zh-Hant": "拷貝漫畫的繁體中文書庫收錄日本漫畫譯本及中國原創連載，部分作品同時提供連載分話、單行本與番外篇。",
-        "en": "CopyManga maintains a Traditional Chinese library of Japanese manga translations and original Chinese serials, frequently listing separate tankōbon volumes and side chapters.",
-        "ja": "コピー漫画（CopyManga）は日本の漫画翻訳版や中国オリジナル連載を扱う繁体字中国語書庫で、連載話に加えて単行本や番外編も個別に収録する。",
-        "ko": "카피망가(CopyManga)는 일본 만화 번역본과 중국 오리지널 연재작을 제공하는 번체 중국어 서고로, 일부 작품은 단행본과 번외편도 별도로 제공한다."
+        "zh-Hans": "高人气繁体中文漫画书库（支持简繁书目显示切换、多镜像线路与原站评论），主力更新《海贼王》《咒术回战》等日漫汉化及单行本分卷与番外，并收国产连载。",
+        "zh-Hant": "高人氣繁體中文漫畫書庫（支援簡繁書目顯示切換、多鏡像線路與原站評論），主力更新《航海王》《咒術迴戰》等日漫漢化及單行本分卷與番外，並收國產連載。",
+        "en": "Popular Traditional Chinese manga hub (with SC/TC display toggle, mirrors, and comments) pairing Japanese manga like One Piece and Jujutsu Kaisen with volume/extra tabs and Chinese serials.",
+        "ja": "簡繁表示切替・複数ミラー・コメント対応の人気繁体字中国語書庫。『ONE PIECE』『呪術廻戦』などの日漫翻訳を中心に連載・単行本・番外を分け、中国連載も収録。",
+        "ko": "간번체 전환·다중 미러·댓글을 지원하는 대형 번체 중국어 만화 서고로, 《원피스》《주술회전》 등 일본 만화 연재분·단행본·번외편과 중국 연재작을 함께 수록한다."
       }
     }
   }

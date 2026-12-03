@@ -31,32 +31,32 @@
     "defaultLocale": "zh-Hans",
     "messages": {
       "source.description": {
-        "zh-Hans": "Hikarinagi 是日本漫画中文书目网站，作品条目记录日文原名、连载刊物和出版社等出版资料。",
-        "zh-Hant": "Hikarinagi 是日本漫畫中文書目網站，作品條目記錄日文原名、連載刊物和出版社等出版資料。",
-        "en": "Hikarinagi is a Chinese-language catalogue of Japanese manga. Its entries list publication details such as original Japanese titles, serialization magazines and publishers.",
-        "ja": "Hikarinagiは日本漫画を扱う中国語の書誌サイトで、各作品の日本語原題、連載誌、出版社などの出版情報を掲載する。",
-        "ko": "Hikarinagi는 일본 만화를 다루는 중국어 서지 사이트로, 작품별 일본어 원제와 연재지, 출판사 등의 출판 정보를 기록한다."
+        "zh-Hans": "日本漫画中文书目数据库站点，作品条目详录日文原名、连载刊物、发行年份与出版社等出版资料。",
+        "zh-Hant": "日本漫畫中文書目資料庫站點，作品條目詳錄日文原名、連載刊物、發行年份與出版社等出版資料。",
+        "en": "Chinese-language Japanese manga bibliographic database recording original Japanese titles, serialization magazines, and publishers.",
+        "ja": "日本漫画の中国語書誌データベースサイト。作品ごとに日本語原題、連載誌、出版社などの出版情報を収録する。",
+        "ko": "일본 만화 중국어 서지 데이터베이스 사이트로, 일본어 원제와 연재 잡지, 출판사 등 출판 정보를 상세히 기록한다."
       }
     }
   },
-  "version": "0.1.8",
+  "version": "0.1.9",
   "localizedDescriptions": {
-    "zh-Hans": "Hikarinagi 是日本漫画中文书目网站，作品条目记录日文原名、连载刊物和出版社等出版资料。",
-    "zh-Hant": "Hikarinagi 是日本漫畫中文書目網站，作品條目記錄日文原名、連載刊物和出版社等出版資料。",
-    "en": "Hikarinagi is a Chinese-language catalogue of Japanese manga. Its entries list publication details such as original Japanese titles, serialization magazines and publishers.",
-    "ja": "Hikarinagiは日本漫画を扱う中国語の書誌サイトで、各作品の日本語原題、連載誌、出版社などの出版情報を掲載する。",
-    "ko": "Hikarinagi는 일본 만화를 다루는 중국어 서지 사이트로, 작품별 일본어 원제와 연재지, 출판사 등의 출판 정보를 기록한다."
+    "zh-Hans": "日本漫画中文书目数据库站点，作品条目详录日文原名、连载刊物、发行年份与出版社等出版资料。",
+    "zh-Hant": "日本漫畫中文書目資料庫站點，作品條目詳錄日文原名、連載刊物、發行年份與出版社等出版資料。",
+    "en": "Chinese-language Japanese manga bibliographic database recording original Japanese titles, serialization magazines, and publishers.",
+    "ja": "日本漫画の中国語書誌データベースサイト。作品ごとに日本語原題、連載誌、出版社などの出版情報を収録する。",
+    "ko": "일본 만화 중국어 서지 데이터베이스 사이트로, 일본어 원제와 연재 잡지, 출판사 등 출판 정보를 상세히 기록한다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hans",
     "texts": {
       "description": {
-        "zh-Hans": "Hikarinagi 是日本漫画中文书目网站，作品条目记录日文原名、连载刊物和出版社等出版资料。",
-        "zh-Hant": "Hikarinagi 是日本漫畫中文書目網站，作品條目記錄日文原名、連載刊物和出版社等出版資料。",
-        "en": "Hikarinagi is a Chinese-language catalogue of Japanese manga. Its entries list publication details such as original Japanese titles, serialization magazines and publishers.",
-        "ja": "Hikarinagiは日本漫画を扱う中国語の書誌サイトで、各作品の日本語原題、連載誌、出版社などの出版情報を掲載する。",
-        "ko": "Hikarinagi는 일본 만화를 다루는 중국어 서지 사이트로, 작품별 일본어 원제와 연재지, 출판사 등의 출판 정보를 기록한다."
+        "zh-Hans": "日本漫画中文书目数据库站点，作品条目详录日文原名、连载刊物、发行年份与出版社等出版资料。",
+        "zh-Hant": "日本漫畫中文書目資料庫站點，作品條目詳錄日文原名、連載刊物、發行年份與出版社等出版資料。",
+        "en": "Chinese-language Japanese manga bibliographic database recording original Japanese titles, serialization magazines, and publishers.",
+        "ja": "日本漫画の中国語書誌データベースサイト。作品ごとに日本語原題、連載誌、出版社などの出版情報を収録する。",
+        "ko": "일본 만화 중국어 서지 데이터베이스 사이트로, 일본어 원제와 연재 잡지, 출판사 등 출판 정보를 상세히 기록한다."
       }
     }
   }

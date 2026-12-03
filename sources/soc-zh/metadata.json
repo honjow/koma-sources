@@ -1,22 +1,22 @@
 {
-  "version": "0.1.6",
+  "version": "0.1.7",
   "localizedDescriptions": {
-    "zh-Hans": "《伊利亚没问题！》是游戏《铃兰之剑》的官方中文连载漫画，在 TapTap 刊载，内容以游戏角色的日常为主。",
-    "zh-Hant": "《伊利亞沒問題！》是遊戲《鈴蘭之劍》的官方中文連載漫畫，於 TapTap 刊載，內容以遊戲角色的日常為主。",
-    "en": "《伊利亚没问题！》 is the official Chinese-language comic serial for Sword of Convallaria. It runs on TapTap and focuses on the characters’ daily lives.",
-    "ja": "『伊利亚没问题！』はゲーム『鈴蘭の剣』の公式中国語連載漫画で、TapTapで公開され、ゲームの登場人物の日常を描く。",
-    "ko": "《伊利亚没问题！》는 게임 《소드 오브 콘발라리아》의 공식 중국어 연재 만화로, TapTap에서 게임 캐릭터들의 일상을 다룬다."
+    "zh-Hans": "TapTap 连载的游戏《铃兰之剑》官方中文四格漫画《伊利亚没问题！》，描绘战棋原作角色们的日常趣事。",
+    "zh-Hant": "TapTap 連載的遊戲《鈴蘭之劍》官方中文四格漫畫《伊利亞沒問題！》，描繪戰棋原作角色們的日常趣事。",
+    "en": "Official Chinese four-panel slice-of-life manga for the tactical RPG Sword of Convallaria published on TapTap.",
+    "ja": "タクティカルRPG『鈴蘭の剣』の公式中国語4コマ漫画。TapTapにて連載され、登場人物の日常を描く。",
+    "ko": "전략 RPG 《소드 오브 콘발라리아》의 공식 중국어 네 컷 만화로, TapTap에서 게임 캐릭터들의 일상을 그린다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hans",
     "texts": {
       "description": {
-        "zh-Hans": "《伊利亚没问题！》是游戏《铃兰之剑》的官方中文连载漫画，在 TapTap 刊载，内容以游戏角色的日常为主。",
-        "zh-Hant": "《伊利亞沒問題！》是遊戲《鈴蘭之劍》的官方中文連載漫畫，於 TapTap 刊載，內容以遊戲角色的日常為主。",
-        "en": "《伊利亚没问题！》 is the official Chinese-language comic serial for Sword of Convallaria. It runs on TapTap and focuses on the characters’ daily lives.",
-        "ja": "『伊利亚没问题！』はゲーム『鈴蘭の剣』の公式中国語連載漫画で、TapTapで公開され、ゲームの登場人物の日常を描く。",
-        "ko": "《伊利亚没问题！》는 게임 《소드 오브 콘발라리아》의 공식 중국어 연재 만화로, TapTap에서 게임 캐릭터들의 일상을 다룬다."
+        "zh-Hans": "TapTap 连载的游戏《铃兰之剑》官方中文四格漫画《伊利亚没问题！》，描绘战棋原作角色们的日常趣事。",
+        "zh-Hant": "TapTap 連載的遊戲《鈴蘭之劍》官方中文四格漫畫《伊利亞沒問題！》，描繪戰棋原作角色們的日常趣事。",
+        "en": "Official Chinese four-panel slice-of-life manga for the tactical RPG Sword of Convallaria published on TapTap.",
+        "ja": "タクティカルRPG『鈴蘭の剣』の公式中国語4コマ漫画。TapTapにて連載され、登場人物の日常を描く。",
+        "ko": "전략 RPG 《소드 오브 콘발라리아》의 공식 중국어 네 컷 만화로, TapTap에서 게임 캐릭터들의 일상을 그린다."
       }
     }
   },
@@ -26,11 +26,11 @@
     "defaultLocale": "zh-Hans",
     "messages": {
       "source.description": {
-        "zh-Hans": "《伊利亚没问题！》是游戏《铃兰之剑》的官方中文连载漫画，在 TapTap 刊载，内容以游戏角色的日常为主。",
-        "zh-Hant": "《伊利亞沒問題！》是遊戲《鈴蘭之劍》的官方中文連載漫畫，於 TapTap 刊載，內容以遊戲角色的日常為主。",
-        "en": "《伊利亚没问题！》 is the official Chinese-language comic serial for Sword of Convallaria. It runs on TapTap and focuses on the characters’ daily lives.",
-        "ja": "『伊利亚没问题！』はゲーム『鈴蘭の剣』の公式中国語連載漫画で、TapTapで公開され、ゲームの登場人物の日常を描く。",
-        "ko": "《伊利亚没问题！》는 게임 《소드 오브 콘발라리아》의 공식 중국어 연재 만화로, TapTap에서 게임 캐릭터들의 일상을 다룬다."
+        "zh-Hans": "TapTap 连载的游戏《铃兰之剑》官方中文四格漫画《伊利亚没问题！》，描绘战棋原作角色们的日常趣事。",
+        "zh-Hant": "TapTap 連載的遊戲《鈴蘭之劍》官方中文四格漫畫《伊利亞沒問題！》，描繪戰棋原作角色們的日常趣事。",
+        "en": "Official Chinese four-panel slice-of-life manga for the tactical RPG Sword of Convallaria published on TapTap.",
+        "ja": "タクティカルRPG『鈴蘭の剣』の公式中国語4コマ漫画。TapTapにて連載され、登場人物の日常を描く。",
+        "ko": "전략 RPG 《소드 오브 콘발라리아》의 공식 중국어 네 컷 만화로, TapTap에서 게임 캐릭터들의 일상을 그린다."
       }
     }
   }

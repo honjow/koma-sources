@@ -2,9 +2,7 @@
 
 ## 书源简介
 
-独立网络漫画托管社区 Comic Fury 的中文分区，收录创作者在自建站点发布的中文网络漫画。
-
-稳定身份 `com.comicfury.zh.koma`，版本 `0.1.8`，语言 `zh`，规范 origin `https://comicfury.com`。MIXED 保守映射为 `nsfw=true`；这不把每部漫画标为成人。源行为遵循保留的 Keiyoushi ComicFury 实现和固定设置参考 `949dea252eb8e867b7b40834a26e13088764ff55`。
+独立网络漫画托管社区的中文分区，收录创作者在自建站点发布的中文网络漫画，支持章节评论。
 
 ## 公开行为
 

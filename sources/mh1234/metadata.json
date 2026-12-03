@@ -42,32 +42,32 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "漫画1234（一二三四）收录中国长篇漫画及日本、韩国与欧美漫画中文译本，并设四格与同人漫画专区。",
-        "zh-Hant": "漫畫1234（一二三四）收錄中國長篇漫畫及日本、韓國與歐美漫畫中文譯本，並設四格與同人漫畫專區。",
-        "en": "MH1234 collects long Chinese comics alongside Chinese translations of Japanese, Korean, and Western works, plus dedicated four-panel and dōjin sections.",
-        "ja": "漫画1234は中国長編漫画や日韓・欧米作品の中国語訳を収めるほか、4コマや同人漫画の専用コーナーも設けている。",
-        "ko": "만화1234는 중국 장편 만화와 일본·한국·서구 만화의 중국어 번역본 외에 네 컷 만화 및 동인 코너를 운영한다."
+        "zh-Hans": "综合性中文漫画站点，汇集国产长篇网络漫画与日本、韩国、欧美漫画译本，并单独设有四格与同人漫画专区。",
+        "zh-Hant": "綜合性中文漫畫站點，匯集國產長篇網路漫畫與日本、韓國、歐美漫畫譯本，並單獨設有四格與同人漫畫專區。",
+        "en": "Comprehensive Chinese comic portal pairing domestic long serials with Japanese, Korean, and Western translations, alongside dedicated four-panel and dōjin sections.",
+        "ja": "中国長編ウェブ漫画と日本・韓国・欧米作品の中国語訳に加え、4コマ漫画と同人漫画の専用コーナーを備えた総合サイト。",
+        "ko": "중국 장편 웹코믹과 일본·한국·서구 만화의 중국어 번역본 외에도 네 컷 만화와 동인 전용 코너를 운영하는 종합 사이트다."
       }
     }
   },
-  "version": "0.1.21",
+  "version": "0.1.22",
   "localizedDescriptions": {
-    "zh-Hans": "漫画1234（一二三四）收录中国长篇漫画及日本、韩国与欧美漫画中文译本，并设四格与同人漫画专区。",
-    "zh-Hant": "漫畫1234（一二三四）收錄中國長篇漫畫及日本、韓國與歐美漫畫中文譯本，並設四格與同人漫畫專區。",
-    "en": "MH1234 collects long Chinese comics alongside Chinese translations of Japanese, Korean, and Western works, plus dedicated four-panel and dōjin sections.",
-    "ja": "漫画1234は中国長編漫画や日韓・欧米作品の中国語訳を収めるほか、4コマや同人漫画の専用コーナーも設けている。",
-    "ko": "만화1234는 중국 장편 만화와 일본·한국·서구 만화의 중국어 번역본 외에 네 컷 만화 및 동인 코너를 운영한다."
+    "zh-Hans": "综合性中文漫画站点，汇集国产长篇网络漫画与日本、韩国、欧美漫画译本，并单独设有四格与同人漫画专区。",
+    "zh-Hant": "綜合性中文漫畫站點，匯集國產長篇網路漫畫與日本、韓國、歐美漫畫譯本，並單獨設有四格與同人漫畫專區。",
+    "en": "Comprehensive Chinese comic portal pairing domestic long serials with Japanese, Korean, and Western translations, alongside dedicated four-panel and dōjin sections.",
+    "ja": "中国長編ウェブ漫画と日本・韓国・欧米作品の中国語訳に加え、4コマ漫画と同人漫画の専用コーナーを備えた総合サイト。",
+    "ko": "중국 장편 웹코믹과 일본·한국·서구 만화의 중국어 번역본 외에도 네 컷 만화와 동인 전용 코너를 운영하는 종합 사이트다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hant",
     "texts": {
       "description": {
-        "zh-Hans": "漫画1234（一二三四）收录中国长篇漫画及日本、韩国与欧美漫画中文译本，并设四格与同人漫画专区。",
-        "zh-Hant": "漫畫1234（一二三四）收錄中國長篇漫畫及日本、韓國與歐美漫畫中文譯本，並設四格與同人漫畫專區。",
-        "en": "MH1234 collects long Chinese comics alongside Chinese translations of Japanese, Korean, and Western works, plus dedicated four-panel and dōjin sections.",
-        "ja": "漫画1234は中国長編漫画や日韓・欧米作品の中国語訳を収めるほか、4コマや同人漫画の専用コーナーも設けている。",
-        "ko": "만화1234는 중국 장편 만화와 일본·한국·서구 만화의 중국어 번역본 외에 네 컷 만화 및 동인 코너를 운영한다."
+        "zh-Hans": "综合性中文漫画站点，汇集国产长篇网络漫画与日本、韩国、欧美漫画译本，并单独设有四格与同人漫画专区。",
+        "zh-Hant": "綜合性中文漫畫站點，匯集國產長篇網路漫畫與日本、韓國、歐美漫畫譯本，並單獨設有四格與同人漫畫專區。",
+        "en": "Comprehensive Chinese comic portal pairing domestic long serials with Japanese, Korean, and Western translations, alongside dedicated four-panel and dōjin sections.",
+        "ja": "中国長編ウェブ漫画と日本・韓国・欧米作品の中国語訳に加え、4コマ漫画と同人漫画の専用コーナーを備えた総合サイト。",
+        "ko": "중국 장편 웹코믹과 일본·한국·서구 만화의 중국어 번역본 외에도 네 컷 만화와 동인 전용 코너를 운영하는 종합 사이트다."
       }
     }
   }

@@ -22,7 +22,7 @@ static ALLOCATOR: dlmalloc::GlobalDlmalloc = dlmalloc::GlobalDlmalloc;
 
 const SITE: &str = "https://www.qwantz.com/";
 const RATING: &str = "safe";
-const DESCRIPTION: &str = "Dinosaur Comics is an English-language comic strip that Canadian cartoonist Ryan North began publishing in 2003. It reuses the same panels of dinosaurs, with changing dialogue about language, popular culture, and other subjects.";
+const DESCRIPTION: &str = "English constrained-art comic strip begun by Canadian writer Ryan North in 2003, reusing identical dinosaur panels with ever-changing dialogue on language, pop culture, and philosophy.";
 const SOURCE_INFO: SourceInfo = SourceInfo {
     id: "com.qwantz.dinosaurcomics.en.koma",
     name: "Dinosaur Comics",

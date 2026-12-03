@@ -15,7 +15,7 @@ fn selected_base(r: &[u8]) -> &'static [u8] {
         _ => BASE,
     }
 }
-const SOURCE_INFO: SourceInfo = SourceInfo { id:"com.manhuashe.koma", name:"漫画社 (Manhuashe)", version:env!("CARGO_PKG_VERSION"), api_version:"0.2",language:"zh",author:"Koma",description: "漫畫社以國產長篇網路漫畫為主打，收錄網路小說改編的修真、末世題材連載及完結作品，含成人向內容。",content_rating:"nsfw" };
+const SOURCE_INFO: SourceInfo = SourceInfo { id:"com.manhuashe.koma", name:"漫画社 (Manhuashe)", version:env!("CARGO_PKG_VERSION"), api_version:"0.2",language:"zh",author:"Koma",description: "以國產長篇網漫為主的站點（支援雙鏡像站點切換），收錄《風起蒼嵐》《絕世武神》《精衛》等修真、末世與玄幻連載及完結作，含成人向內容。",content_rating:"nsfw" };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {
     search: true,
     manga_detail: true,

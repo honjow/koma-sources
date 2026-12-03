@@ -2,25 +2,25 @@
   "id": "com.gcomics.online.es.koma",
   "sourceId": "com.gcomics.online.es.koma",
   "name": "Gcomics",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "language": "es",
   "homepage": "https://gcomics.online/",
   "nsfw": false,
   "contentRating": "suggestive",
   "minAppVersion": "1.5.5",
   "icon": "icon.png",
-  "description": "Gcomics is an Argentine Spanish-language comics site that publishes serials and standalone works by Latin American creators. It also features Spanish editions of classic comics, including Winsor McCay’s Little Nemo.",
+  "description": "Argentine Spanish-language comics archive publishing Latin American creators' serials and standalone works alongside classic reprints such as Winsor McCay's Little Nemo.",
   "useSearchForFilters": true,
   "localization": {
     "version": 1,
     "defaultLocale": "en",
     "messages": {
       "source.description": {
-        "zh-Hans": "Gcomics 是阿根廷的西班牙语漫画网站，刊载拉美创作者的连载和独立作品。站内也收录经典漫画的西班牙语版本，例如温瑟·麦凯的《Little Nemo》。",
-        "zh-Hant": "Gcomics 是阿根廷的西班牙語漫畫網站，刊載拉丁美洲創作者的連載與獨立作品。站內也收錄經典漫畫的西班牙語版本，例如溫瑟・麥凱的《Little Nemo》。",
-        "en": "Gcomics is an Argentine Spanish-language comics site that publishes serials and standalone works by Latin American creators. It also features Spanish editions of classic comics, including Winsor McCay’s Little Nemo.",
-        "ja": "Gcomicsはアルゼンチンのスペイン語漫画サイト。ラテンアメリカの作家による連載や独立作品のほか、ウィンザー・マッケイの『リトル・ニモ』など往年の漫画のスペイン語版も掲載している。",
-        "ko": "Gcomics는 라틴아메리카 작가들의 연재 만화와 개별 작품을 싣는 아르헨티나의 스페인어 만화 사이트다. 윈저 매케이의 《리틀 니모》 같은 고전 만화의 스페인어판도 실려 있다."
+        "zh-Hans": "阿根廷西班牙语数字漫画站点，刊载拉美本土创作者连载与独立短篇，并收录温瑟·麦凯《Little Nemo》等世界经典漫画西语译本。",
+        "zh-Hant": "阿根廷西班牙語數位漫畫站點，刊載拉美本土創作者連載與獨立短篇，並收錄溫瑟·麥凱《Little Nemo》等世界經典漫畫西語譯本。",
+        "en": "Argentine Spanish-language comics archive publishing Latin American creators' serials and standalone works alongside classic reprints such as Winsor McCay's Little Nemo.",
+        "ja": "アルゼンチンのスペイン語漫画サイト。中南米作家の連載・単発作品に加え、ウィンザー・マッケイ『リトル・ニモ』など古典名作のスペイン語版も収録する。",
+        "ko": "아르헨티나의 스페인어 만화 사이트로, 중남미 창작자의 연재작과 단편 외에도 윈저 매케이의 《리틀 니모》 같은 고전 명작의 스페인어판을 수록한다."
       },
       "filter.section": {
         "zh-Hans": "栏目",

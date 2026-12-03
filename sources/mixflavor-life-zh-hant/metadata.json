@@ -11,32 +11,32 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "综合口味是台湾创作者小莓与大轩共用的笔名，其繁体中文漫画以伴侣生活与养猫为题材。",
-        "zh-Hant": "綜合口味是臺灣創作者小莓與大軒共用的筆名，其繁體中文漫畫以伴侶生活與養貓為題材。",
-        "en": "MixFlavor is the shared pen name of Taiwanese creators Xiaomei and Daxuan, whose Traditional Chinese comics depict life as a couple and living with cats.",
-        "ja": "綜合口味は台湾の小莓と大軒の共同ペンネームで、二人の暮らしや飼い猫を題材とする繁体字中国語の漫画を発表している。",
-        "ko": "종합구미는 대만 창작자 샤오메이와 다쉬안의 공동 필명으로, 두 사람의 일상과 반려묘를 소재로 한 번체 중국어 만화를 발표한다."
+        "zh-Hans": "台湾创作搭档小莓与大轩的繁体中文生活漫画专栏，以伴侣日常与养猫趣事为主（不含开箱与食记），支持评论。",
+        "zh-Hant": "台灣創作搭檔小莓與大軒的繁體中文生活漫畫專欄，以伴侶日常與養貓趣事為主（不含開箱與食記），支援評論。",
+        "en": "Traditional Chinese slice-of-life comic column by Taiwanese duo Xiaomei and Daxuan focusing on couple life and cats (excluding food and unboxing posts), with comments.",
+        "ja": "台湾のクリエイター・小莓と大軒による繁体字中国語の日常漫画コラム。カップルの暮らしや猫との日々を描き、コメントに対応。",
+        "ko": "대만 창작 듀오 샤오메이와 다쉬안의 번체 중국어 일상 만화 칼럼으로, 연인 생활과 반려묘 이야기를 다루며 댓글을 지원한다."
       }
     }
   },
-  "version": "0.1.10",
+  "version": "0.1.11",
   "localizedDescriptions": {
-    "zh-Hans": "综合口味是台湾创作者小莓与大轩共用的笔名，其繁体中文漫画以伴侣生活与养猫为题材。",
-    "zh-Hant": "綜合口味是臺灣創作者小莓與大軒共用的筆名，其繁體中文漫畫以伴侶生活與養貓為題材。",
-    "en": "MixFlavor is the shared pen name of Taiwanese creators Xiaomei and Daxuan, whose Traditional Chinese comics depict life as a couple and living with cats.",
-    "ja": "綜合口味は台湾の小莓と大軒の共同ペンネームで、二人の暮らしや飼い猫を題材とする繁体字中国語の漫画を発表している。",
-    "ko": "종합구미는 대만 창작자 샤오메이와 다쉬안의 공동 필명으로, 두 사람의 일상과 반려묘를 소재로 한 번체 중국어 만화를 발표한다."
+    "zh-Hans": "台湾创作搭档小莓与大轩的繁体中文生活漫画专栏，以伴侣日常与养猫趣事为主（不含开箱与食记），支持评论。",
+    "zh-Hant": "台灣創作搭檔小莓與大軒的繁體中文生活漫畫專欄，以伴侶日常與養貓趣事為主（不含開箱與食記），支援評論。",
+    "en": "Traditional Chinese slice-of-life comic column by Taiwanese duo Xiaomei and Daxuan focusing on couple life and cats (excluding food and unboxing posts), with comments.",
+    "ja": "台湾のクリエイター・小莓と大軒による繁体字中国語の日常漫画コラム。カップルの暮らしや猫との日々を描き、コメントに対応。",
+    "ko": "대만 창작 듀오 샤오메이와 다쉬안의 번체 중국어 일상 만화 칼럼으로, 연인 생활과 반려묘 이야기를 다루며 댓글을 지원한다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hant",
     "texts": {
       "description": {
-        "zh-Hans": "综合口味是台湾创作者小莓与大轩共用的笔名，其繁体中文漫画以伴侣生活与养猫为题材。",
-        "zh-Hant": "綜合口味是臺灣創作者小莓與大軒共用的筆名，其繁體中文漫畫以伴侶生活與養貓為題材。",
-        "en": "MixFlavor is the shared pen name of Taiwanese creators Xiaomei and Daxuan, whose Traditional Chinese comics depict life as a couple and living with cats.",
-        "ja": "綜合口味は台湾の小莓と大軒の共同ペンネームで、二人の暮らしや飼い猫を題材とする繁体字中国語の漫画を発表している。",
-        "ko": "종합구미는 대만 창작자 샤오메이와 다쉬안의 공동 필명으로, 두 사람의 일상과 반려묘를 소재로 한 번체 중국어 만화를 발표한다."
+        "zh-Hans": "台湾创作搭档小莓与大轩的繁体中文生活漫画专栏，以伴侣日常与养猫趣事为主（不含开箱与食记），支持评论。",
+        "zh-Hant": "台灣創作搭檔小莓與大軒的繁體中文生活漫畫專欄，以伴侶日常與養貓趣事為主（不含開箱與食記），支援評論。",
+        "en": "Traditional Chinese slice-of-life comic column by Taiwanese duo Xiaomei and Daxuan focusing on couple life and cats (excluding food and unboxing posts), with comments.",
+        "ja": "台湾のクリエイター・小莓と大軒による繁体字中国語の日常漫画コラム。カップルの暮らしや猫との日々を描き、コメントに対応。",
+        "ko": "대만 창작 듀오 샤오메이와 다쉬안의 번체 중국어 일상 만화 칼럼으로, 연인 생활과 반려묘 이야기를 다루며 댓글을 지원한다."
       }
     }
   }

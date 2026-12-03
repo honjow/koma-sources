@@ -26,7 +26,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "紳士會所收錄動畫與遊戲角色主題的中文真人角色扮演攝影圖集，包含 R-15 與 R-18 成人向內容。",
+    description: "中文角色扮演與二次元主題成人攝影圖庫，按題材標籤劃分 R-15 與 R-18 分區，每部套圖整冊打包瀏覽。",
     content_rating: "unknown",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

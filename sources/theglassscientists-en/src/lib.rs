@@ -5,7 +5,7 @@ const NAME: &str = "The Glass Scientists";
 const BASE: &str = "https://www.theglassscientists.com";
 const AUTHOR: &str = "Sage Cotugno";
 const RATING: &str = "suggestive";
-const DESCRIPTION: &str = "The Glass Scientists is an English-language historical fantasy webcomic by Sage Cotugno. Set in Victorian London, it follows Henry Jekyll and a group of scientists and draws on characters from works including Strange Case of Dr Jekyll and Mr Hyde.";
+const DESCRIPTION: &str = "English Victorian historical-fantasy webcomic by Sage Cotugno centered on Henry Jekyll and a rogue scientific society inspired by classic Gothic literature.";
 
 extern crate alloc;
 

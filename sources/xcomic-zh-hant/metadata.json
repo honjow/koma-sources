@@ -1,23 +1,23 @@
 {
-  "version": "0.1.26",
+  "version": "0.1.27",
   "supportsFilters": false,
   "localizedDescriptions": {
-    "zh-Hans": "XCOMIC 的繁体中文漫画目录，收录日本漫画及韩国条漫译作，涵盖分页漫画与全彩纵向连载。",
-    "zh-Hant": "XCOMIC 的繁體中文漫畫目錄，收錄日本漫畫及韓國條漫譯作，涵蓋分頁漫畫與全彩直式連載。",
-    "en": "XCOMIC's Traditional Chinese catalog carries translations of Japanese manga and Korean webtoons in paginated and full-color vertical formats.",
-    "ja": "XCOMICの繁体字中国語版。日本漫画と韓国ウェブ漫画の翻訳を、ページ形式やフルカラーの縦読み形式で掲載する。",
-    "ko": "XCOMIC의 번체 중국어 목록은 일본 만화와 한국 웹툰 번역본을 수록하며, 페이지형 만화와 컬러 세로 스크롤 연재작을 함께 다룬다."
+    "zh-Hans": "同时收录日本分页漫画与韩国全彩纵向条漫译作的繁体中文目录，部分章节保留多个发布版本供切换阅读。",
+    "zh-Hant": "同時收錄日本分頁漫畫與韓國全彩縱向條漫譯作的繁體中文目錄，部分章節保留多個發布版本供切換閱讀。",
+    "en": "Traditional Chinese comic catalog carrying translated Japanese paginated manga and Korean full-color webtoons, preserving multiple release editions on selected chapters.",
+    "ja": "ページ形式の日本漫画とフルカラー縦読みの韓国ウェブトゥーン翻訳版を扱う繁体字中国語目録。複数エディションを保持する章あり。",
+    "ko": "페이지형 일본 만화와 컬러 세로형 한국 웹툰 번역본을 수록한 번체 중국어 목록으로, 일부 회차는 여러 발행 판본을 유지한다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hant",
     "texts": {
       "description": {
-        "zh-Hans": "XCOMIC 的繁体中文漫画目录，收录日本漫画及韩国条漫译作，涵盖分页漫画与全彩纵向连载。",
-        "zh-Hant": "XCOMIC 的繁體中文漫畫目錄，收錄日本漫畫及韓國條漫譯作，涵蓋分頁漫畫與全彩直式連載。",
-        "en": "XCOMIC's Traditional Chinese catalog carries translations of Japanese manga and Korean webtoons in paginated and full-color vertical formats.",
-        "ja": "XCOMICの繁体字中国語版。日本漫画と韓国ウェブ漫画の翻訳を、ページ形式やフルカラーの縦読み形式で掲載する。",
-        "ko": "XCOMIC의 번체 중국어 목록은 일본 만화와 한국 웹툰 번역본을 수록하며, 페이지형 만화와 컬러 세로 스크롤 연재작을 함께 다룬다."
+        "zh-Hans": "同时收录日本分页漫画与韩国全彩纵向条漫译作的繁体中文目录，部分章节保留多个发布版本供切换阅读。",
+        "zh-Hant": "同時收錄日本分頁漫畫與韓國全彩縱向條漫譯作的繁體中文目錄，部分章節保留多個發布版本供切換閱讀。",
+        "en": "Traditional Chinese comic catalog carrying translated Japanese paginated manga and Korean full-color webtoons, preserving multiple release editions on selected chapters.",
+        "ja": "ページ形式の日本漫画とフルカラー縦読みの韓国ウェブトゥーン翻訳版を扱う繁体字中国語目録。複数エディションを保持する章あり。",
+        "ko": "페이지형 일본 만화와 컬러 세로형 한국 웹툰 번역본을 수록한 번체 중국어 목록으로, 일부 회차는 여러 발행 판본을 유지한다."
       }
     }
   },
@@ -48,11 +48,11 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "XCOMIC 的繁体中文漫画目录，收录日本漫画及韩国条漫译作，涵盖分页漫画与全彩纵向连载。",
-        "zh-Hant": "XCOMIC 的繁體中文漫畫目錄，收錄日本漫畫及韓國條漫譯作，涵蓋分頁漫畫與全彩直式連載。",
-        "en": "XCOMIC's Traditional Chinese catalog carries translations of Japanese manga and Korean webtoons in paginated and full-color vertical formats.",
-        "ja": "XCOMICの繁体字中国語版。日本漫画と韓国ウェブ漫画の翻訳を、ページ形式やフルカラーの縦読み形式で掲載する。",
-        "ko": "XCOMIC의 번체 중국어 목록은 일본 만화와 한국 웹툰 번역본을 수록하며, 페이지형 만화와 컬러 세로 스크롤 연재작을 함께 다룬다."
+        "zh-Hans": "同时收录日本分页漫画与韩国全彩纵向条漫译作的繁体中文目录，部分章节保留多个发布版本供切换阅读。",
+        "zh-Hant": "同時收錄日本分頁漫畫與韓國全彩縱向條漫譯作的繁體中文目錄，部分章節保留多個發布版本供切換閱讀。",
+        "en": "Traditional Chinese comic catalog carrying translated Japanese paginated manga and Korean full-color webtoons, preserving multiple release editions on selected chapters.",
+        "ja": "ページ形式の日本漫画とフルカラー縦読みの韓国ウェブトゥーン翻訳版を扱う繁体字中国語目録。複数エディションを保持する章あり。",
+        "ko": "페이지형 일본 만화와 컬러 세로형 한국 웹툰 번역본을 수록한 번체 중국어 목록으로, 일부 회차는 여러 발행 판본을 유지한다."
       }
     }
   }

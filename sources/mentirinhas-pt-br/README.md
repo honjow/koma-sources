@@ -4,11 +4,7 @@
 
 ## 书源简介
 
-- **zh-Hans**　《Mentirinhas》汇集巴西漫画家 Fábio Coala 的日常动物四格短漫（已编号逾 2360 期），并有《IO》《O Monstro》等剧情向系列，均为巴西葡萄牙语原版。
-- **zh-Hant**　《Mentirinhas》收錄巴西漫畫家 Fábio Coala 的日常動物四格短漫（已編號逾 2360 期），並有《IO》《O Monstro》等劇情向系列，均為巴西葡萄牙語原版。
-- **en**　Brazilian comic site by Fábio Coala, featuring over 2,360 numbered everyday animal gag strips alongside ongoing story serials like IO and O Monstro in Brazilian Portuguese.
-- **ja**　ブラジルの漫画家ファビオ・コアラによるサイト。2,360回を超える日常の動物4コマに加え、『IO』『O Monstro』などのストーリー連載をブラジル・ポルトガル語で公開。
-- **ko**　브라질 만화가 파비우 코알라의 개인 사이트. 2,360편이 넘는 일상 동물 네 컷 만화와 《IO》《O Monstro》 같은 장편 시리즈를 브라질 포르투갈어로 볼 수 있다.
+巴西漫画家 Fábio Coala 的个人葡萄牙语条漫站，归档逾 2360 期日常动物四格短漫及《IO》《O Monstro》等剧情向系列。
 
 ## 移植前的源码对照
 

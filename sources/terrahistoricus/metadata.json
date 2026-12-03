@@ -21,33 +21,33 @@
     "defaultLocale": "zh-Hans",
     "messages": {
       "source.description": {
-        "zh-Hans": "泰拉记事社是鹰角网络旗下中文漫画平台，刊载《明日方舟》世界观衍生的官方连载与短篇漫画。",
-        "zh-Hant": "泰拉記事社是鷹角網路旗下中文漫畫平台，刊載《明日方舟》世界觀衍生的官方連載與短篇漫畫。",
-        "en": "Terra Historicus is Hypergryph’s Chinese-language comics platform for official serials and short comics set in the Arknights universe.",
-        "ja": "「泰拉記事社」はHypergryphの中国語漫画プラットフォームで、『アークナイツ』の世界を舞台とした公式連載や短編漫画を掲載する。",
-        "ko": "테라 히스토리쿠스는 하이퍼그리프의 중국어 만화 플랫폼으로, 《명일방주》 세계관을 바탕으로 한 공식 연재작과 단편을 싣는다."
+        "zh-Hans": "鹰角网络旗下《明日方舟》官方中文漫画平台，刊载《123罗德岛！？》及莱茵生命剧情向等世界观衍生连载与短篇。",
+        "zh-Hant": "鷹角網路旗下《明日方舟》官方中文漫畫平台，刊載《123羅德島！？》及萊茵生命劇情向等世界觀衍生連載與短篇。",
+        "en": "Hypergryph's official Chinese comics portal for Arknights, publishing official spin-offs and shorts ranging from Rhine Lab drama to 123 Rhodes Island!?",
+        "ja": "Hypergryphによる『アークナイツ』の公式中国語漫画サイト。『123ロドスアイランド！？』やライン生命関連の公式連載・短編を掲載する。",
+        "ko": "하이퍼그리프의 《명일방주》 공식 중국어 만화 플랫폼으로, 《123 로도스 아일랜드!?》와 라인 랩 외전 등 공식 연재작과 단편을 싣는다."
       }
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "泰拉记事社是鹰角网络旗下中文漫画平台，刊载《明日方舟》世界观衍生的官方连载与短篇漫画。",
-    "zh-Hant": "泰拉記事社是鷹角網路旗下中文漫畫平台，刊載《明日方舟》世界觀衍生的官方連載與短篇漫畫。",
-    "en": "Terra Historicus is Hypergryph’s Chinese-language comics platform for official serials and short comics set in the Arknights universe.",
-    "ja": "「泰拉記事社」はHypergryphの中国語漫画プラットフォームで、『アークナイツ』の世界を舞台とした公式連載や短編漫画を掲載する。",
-    "ko": "테라 히스토리쿠스는 하이퍼그리프의 중국어 만화 플랫폼으로, 《명일방주》 세계관을 바탕으로 한 공식 연재작과 단편을 싣는다."
+    "zh-Hans": "鹰角网络旗下《明日方舟》官方中文漫画平台，刊载《123罗德岛！？》及莱茵生命剧情向等世界观衍生连载与短篇。",
+    "zh-Hant": "鷹角網路旗下《明日方舟》官方中文漫畫平台，刊載《123羅德島！？》及萊茵生命劇情向等世界觀衍生連載與短篇。",
+    "en": "Hypergryph's official Chinese comics portal for Arknights, publishing official spin-offs and shorts ranging from Rhine Lab drama to 123 Rhodes Island!?",
+    "ja": "Hypergryphによる『アークナイツ』の公式中国語漫画サイト。『123ロドスアイランド！？』やライン生命関連の公式連載・短編を掲載する。",
+    "ko": "하이퍼그리프의 《명일방주》 공식 중국어 만화 플랫폼으로, 《123 로도스 아일랜드!?》와 라인 랩 외전 등 공식 연재작과 단편을 싣는다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hans",
     "texts": {
       "description": {
-        "zh-Hans": "泰拉记事社是鹰角网络旗下中文漫画平台，刊载《明日方舟》世界观衍生的官方连载与短篇漫画。",
-        "zh-Hant": "泰拉記事社是鷹角網路旗下中文漫畫平台，刊載《明日方舟》世界觀衍生的官方連載與短篇漫畫。",
-        "en": "Terra Historicus is Hypergryph’s Chinese-language comics platform for official serials and short comics set in the Arknights universe.",
-        "ja": "「泰拉記事社」はHypergryphの中国語漫画プラットフォームで、『アークナイツ』の世界を舞台とした公式連載や短編漫画を掲載する。",
-        "ko": "테라 히스토리쿠스는 하이퍼그리프의 중국어 만화 플랫폼으로, 《명일방주》 세계관을 바탕으로 한 공식 연재작과 단편을 싣는다."
+        "zh-Hans": "鹰角网络旗下《明日方舟》官方中文漫画平台，刊载《123罗德岛！？》及莱茵生命剧情向等世界观衍生连载与短篇。",
+        "zh-Hant": "鷹角網路旗下《明日方舟》官方中文漫畫平台，刊載《123羅德島！？》及萊茵生命劇情向等世界觀衍生連載與短篇。",
+        "en": "Hypergryph's official Chinese comics portal for Arknights, publishing official spin-offs and shorts ranging from Rhine Lab drama to 123 Rhodes Island!?",
+        "ja": "Hypergryphによる『アークナイツ』の公式中国語漫画サイト。『123ロドスアイランド！？』やライン生命関連の公式連載・短編を掲載する。",
+        "ko": "하이퍼그리프의 《명일방주》 공식 중국어 만화 플랫폼으로, 《123 로도스 아일랜드!?》와 라인 랩 외전 등 공식 연재작과 단편을 싣는다."
       }
     }
   },
-  "version": "0.1.15"
+  "version": "0.1.16"
 }

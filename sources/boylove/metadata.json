@@ -60,32 +60,32 @@
     "defaultLocale": "zh-Hans",
     "messages": {
       "source.description": {
-        "zh-Hans": "香香腐宅收录韩国彩色耽美条漫中文汉化版，兼含一般向与成人向作品（部分内容需站内 VIP）。",
-        "zh-Hant": "香香腐宅收錄韓國彩色耽美條漫中文漢化版，兼含一般向與成人向作品（部分內容需站內 VIP）。",
-        "en": "Xiangxiang Fuzhai (BoyLove) collects Chinese fan translations of Korean full-color BL webtoons across general and adult categories (some content requires site VIP).",
-        "ja": "香香腐宅（BoyLove）は韓国フルカラーBLウェブトゥーンの中国語翻訳版を収録しており、一般向けと成人向け作品を含む（一部コンテンツはサイト内VIPが必要）。",
-        "ko": "샹샹푸자이(BoyLove)는 한국 풀컬러 BL 웹툰의 중국어 번역본을 수록하며 전체이용가와 성인용 작품을 함께 제공한다(일부 콘텐츠는 사이트 VIP 필요)."
+        "zh-Hans": "专注韩国彩色耽美条漫中文汉化的站点，涵盖校园清水恋爱到成人向长篇，支持多镜像切换与原站登录（部分内容需站内 VIP）。",
+        "zh-Hant": "專注韓國彩色耽美條漫中文漢化的站點，涵蓋校園清水戀愛到成人向長篇，支援多鏡像切換與原站登入（部分內容需站內 VIP）。",
+        "en": "Chinese Korean full-color BL webtoon archive spanning sweet school romance to mature serials, supporting mirror switching and account login (some entries require site VIP).",
+        "ja": "爽やかな学園恋愛から成人向け長編まで韓国フルカラーBLウェブトゥーンの中国語訳を集めたサイト（ミラー切替・ログイン対応、一部VIP要）。",
+        "ko": "청량한 학원물부터 성인용 장편까지 한국 풀컬러 BL 웹툰 중국어 번역본을 제공하며 미러 전환과 로그인을 지원한다(일부 VIP 전용)."
       }
     }
   },
-  "version": "0.1.8",
+  "version": "0.1.9",
   "localizedDescriptions": {
-    "zh-Hans": "香香腐宅收录韩国彩色耽美条漫中文汉化版，兼含一般向与成人向作品（部分内容需站内 VIP）。",
-    "zh-Hant": "香香腐宅收錄韓國彩色耽美條漫中文漢化版，兼含一般向與成人向作品（部分內容需站內 VIP）。",
-    "en": "Xiangxiang Fuzhai (BoyLove) collects Chinese fan translations of Korean full-color BL webtoons across general and adult categories (some content requires site VIP).",
-    "ja": "香香腐宅（BoyLove）は韓国フルカラーBLウェブトゥーンの中国語翻訳版を収録しており、一般向けと成人向け作品を含む（一部コンテンツはサイト内VIPが必要）。",
-    "ko": "샹샹푸자이(BoyLove)는 한국 풀컬러 BL 웹툰의 중국어 번역본을 수록하며 전체이용가와 성인용 작품을 함께 제공한다(일부 콘텐츠는 사이트 VIP 필요)."
+    "zh-Hans": "专注韩国彩色耽美条漫中文汉化的站点，涵盖校园清水恋爱到成人向长篇，支持多镜像切换与原站登录（部分内容需站内 VIP）。",
+    "zh-Hant": "專注韓國彩色耽美條漫中文漢化的站點，涵蓋校園清水戀愛到成人向長篇，支援多鏡像切換與原站登入（部分內容需站內 VIP）。",
+    "en": "Chinese Korean full-color BL webtoon archive spanning sweet school romance to mature serials, supporting mirror switching and account login (some entries require site VIP).",
+    "ja": "爽やかな学園恋愛から成人向け長編まで韓国フルカラーBLウェブトゥーンの中国語訳を集めたサイト（ミラー切替・ログイン対応、一部VIP要）。",
+    "ko": "청량한 학원물부터 성인용 장편까지 한국 풀컬러 BL 웹툰 중국어 번역본을 제공하며 미러 전환과 로그인을 지원한다(일부 VIP 전용)."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hans",
     "texts": {
       "description": {
-        "zh-Hans": "香香腐宅收录韩国彩色耽美条漫中文汉化版，兼含一般向与成人向作品（部分内容需站内 VIP）。",
-        "zh-Hant": "香香腐宅收錄韓國彩色耽美條漫中文漢化版，兼含一般向與成人向作品（部分內容需站內 VIP）。",
-        "en": "Xiangxiang Fuzhai (BoyLove) collects Chinese fan translations of Korean full-color BL webtoons across general and adult categories (some content requires site VIP).",
-        "ja": "香香腐宅（BoyLove）は韓国フルカラーBLウェブトゥーンの中国語翻訳版を収録しており、一般向けと成人向け作品を含む（一部コンテンツはサイト内VIPが必要）。",
-        "ko": "샹샹푸자이(BoyLove)는 한국 풀컬러 BL 웹툰의 중국어 번역본을 수록하며 전체이용가와 성인용 작품을 함께 제공한다(일부 콘텐츠는 사이트 VIP 필요)."
+        "zh-Hans": "专注韩国彩色耽美条漫中文汉化的站点，涵盖校园清水恋爱到成人向长篇，支持多镜像切换与原站登录（部分内容需站内 VIP）。",
+        "zh-Hant": "專注韓國彩色耽美條漫中文漢化的站點，涵蓋校園清水戀愛到成人向長篇，支援多鏡像切換與原站登入（部分內容需站內 VIP）。",
+        "en": "Chinese Korean full-color BL webtoon archive spanning sweet school romance to mature serials, supporting mirror switching and account login (some entries require site VIP).",
+        "ja": "爽やかな学園恋愛から成人向け長編まで韓国フルカラーBLウェブトゥーンの中国語訳を集めたサイト（ミラー切替・ログイン対応、一部VIP要）。",
+        "ko": "청량한 학원물부터 성인용 장편까지 한국 풀컬러 BL 웹툰 중국어 번역본을 제공하며 미러 전환과 로그인을 지원한다(일부 VIP 전용)."
       }
     }
   }

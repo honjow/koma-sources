@@ -2,7 +2,7 @@
   "id": "com.ozyandmillie.en.koma",
   "sourceId": "com.ozyandmillie.en.koma",
   "name": "Ozy and Millie",
-  "version": "0.1.5",
+  "version": "0.1.6",
   "language": "en",
   "homepage": "https://ozyandmillie.org/1998/index.html",
   "author": "Koma source contributors",
@@ -39,11 +39,11 @@
         "ko": "Ozy and Millie"
       },
       "description": {
-        "zh-Hans": "《Ozy and Millie》是以两只拟人狐狸为主角的英文网络漫画，题材包括校园生活、家庭关系和社会讽刺。",
-        "zh-Hant": "《Ozy and Millie》是以兩隻擬人狐狸為主角的英文網路漫畫，題材包括校園生活、家庭關係和社會諷刺。",
-        "en": "Ozy and Millie is an English-language webcomic about two anthropomorphic foxes. Its strips cover school life, family relationships, and social satire.",
-        "ja": "『Ozy and Millie』は擬人化された二匹のキツネを主人公とする英語のウェブ漫画で、学校生活や家族関係、社会風刺を扱う。",
-        "ko": "《Ozy and Millie》는 의인화된 여우 두 마리가 주인공인 영어 웹만화로, 학교생활과 가족 관계, 사회 풍자를 다룬다."
+        "zh-Hans": "Dana Simpson 创作的英语校园讽刺条漫，以两只拟人狐狸为主角探讨校园生活、家庭关系与社会议题。",
+        "zh-Hant": "Dana Simpson 創作的英語校園諷刺條漫，以兩隻擬人狐狸為主角探討校園生活、家庭關係與社會議題。",
+        "en": "English-language comic strip by Dana Simpson starring two anthropomorphic foxes in stories blending school life, family, and social satire.",
+        "ja": "ダナ・シンプソンによる英語のコミック・ストリップ。擬人化された二匹のキツネを通して学校生活や家族、社会風刺を描く。",
+        "ko": "다나 심슨의 영어 연재 만화로, 의인화된 두 여우를 중심으로 학교생활과 가족 관계, 사회 풍자를 다룬다."
       }
     }
   },
@@ -241,11 +241,11 @@
         "ko": "최신순"
       },
       "source.description": {
-        "zh-Hans": "《Ozy and Millie》是以两只拟人狐狸为主角的英文网络漫画，题材包括校园生活、家庭关系和社会讽刺。",
-        "zh-Hant": "《Ozy and Millie》是以兩隻擬人狐狸為主角的英文網路漫畫，題材包括校園生活、家庭關係和社會諷刺。",
-        "en": "Ozy and Millie is an English-language webcomic about two anthropomorphic foxes. Its strips cover school life, family relationships, and social satire.",
-        "ja": "『Ozy and Millie』は擬人化された二匹のキツネを主人公とする英語のウェブ漫画で、学校生活や家族関係、社会風刺を扱う。",
-        "ko": "《Ozy and Millie》는 의인화된 여우 두 마리가 주인공인 영어 웹만화로, 학교생활과 가족 관계, 사회 풍자를 다룬다."
+        "zh-Hans": "Dana Simpson 创作的英语校园讽刺条漫，以两只拟人狐狸为主角探讨校园生活、家庭关系与社会议题。",
+        "zh-Hant": "Dana Simpson 創作的英語校園諷刺條漫，以兩隻擬人狐狸為主角探討校園生活、家庭關係與社會議題。",
+        "en": "English-language comic strip by Dana Simpson starring two anthropomorphic foxes in stories blending school life, family, and social satire.",
+        "ja": "ダナ・シンプソンによる英語のコミック・ストリップ。擬人化された二匹のキツネを通して学校生活や家族、社会風刺を描く。",
+        "ko": "다나 심슨의 영어 연재 만화로, 의인화된 두 여우를 중심으로 학교생활과 가족 관계, 사회 풍자를 다룬다."
       },
       "status.unknown": {
         "zh-Hans": "未标明",
@@ -273,10 +273,10 @@
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "《Ozy and Millie》是以两只拟人狐狸为主角的英文网络漫画，题材包括校园生活、家庭关系和社会讽刺。",
-    "zh-Hant": "《Ozy and Millie》是以兩隻擬人狐狸為主角的英文網路漫畫，題材包括校園生活、家庭關係和社會諷刺。",
-    "en": "Ozy and Millie is an English-language webcomic about two anthropomorphic foxes. Its strips cover school life, family relationships, and social satire.",
-    "ja": "『Ozy and Millie』は擬人化された二匹のキツネを主人公とする英語のウェブ漫画で、学校生活や家族関係、社会風刺を扱う。",
-    "ko": "《Ozy and Millie》는 의인화된 여우 두 마리가 주인공인 영어 웹만화로, 학교생활과 가족 관계, 사회 풍자를 다룬다."
+    "zh-Hans": "Dana Simpson 创作的英语校园讽刺条漫，以两只拟人狐狸为主角探讨校园生活、家庭关系与社会议题。",
+    "zh-Hant": "Dana Simpson 創作的英語校園諷刺條漫，以兩隻擬人狐狸為主角探討校園生活、家庭關係與社會議題。",
+    "en": "English-language comic strip by Dana Simpson starring two anthropomorphic foxes in stories blending school life, family, and social satire.",
+    "ja": "ダナ・シンプソンによる英語のコミック・ストリップ。擬人化された二匹のキツネを通して学校生活や家族、社会風刺を描く。",
+    "ko": "다나 심슨의 영어 연재 만화로, 의인화된 두 여우를 중심으로 학교생활과 가족 관계, 사회 풍자를 다룬다."
   }
 }

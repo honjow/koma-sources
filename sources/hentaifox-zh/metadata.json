@@ -51,32 +51,32 @@
     "defaultLocale": "zh-Hans",
     "messages": {
       "source.description": {
-        "zh-Hans": "HentaiFox 的中文书目以日本成人同人志和短篇漫画译本为主，作品标题常附原作或社团名称。",
-        "zh-Hant": "HentaiFox 的中文書目以日本成人同人誌和短篇漫畫譯本為主，作品標題常附原作或社團名稱。",
-        "en": "HentaiFox’s Chinese-language catalogue focuses on translations of Japanese adult dōjinshi and short manga. Titles often identify the original franchise or creator circle.",
-        "ja": "HentaiFoxの中国語版は日本の成人向け同人誌や短編漫画の翻訳を中心に収録し、作品名に原作名やサークル名が添えられることが多い。",
-        "ko": "HentaiFox의 중국어 작품 목록은 일본 성인 동인지와 단편 만화 번역판이 중심이다. 제목에는 원작이나 창작 서클 이름이 자주 함께 표시된다."
+        "zh-Hans": "英文成人图库的中文汉化书目，以日本成人同人志及短篇漫画译本为主，条目标题常附原作作品或社团名称。",
+        "zh-Hant": "英文成人圖庫的中文漢化書目，以日本成人同人誌及短篇漫畫譯本為主，條目標題常附原作作品或社團名稱。",
+        "en": "Chinese-language catalog of translated Japanese adult dōjinshi and short manga, typically crediting the source series and creator circle in titles.",
+        "ja": "日本の成人向け同人誌や短編漫画の中国語訳カタログ。タイトルに原作名やサークル名が併記されることが多い。",
+        "ko": "일본 성인 동인지와 단편 만화 중국어 번역본 목록으로, 제목에 원작 작품명이나 창작 서클명이 함께 표기되는 경우가 많다."
       }
     }
   },
-  "version": "0.1.11",
+  "version": "0.1.12",
   "localizedDescriptions": {
-    "zh-Hans": "HentaiFox 的中文书目以日本成人同人志和短篇漫画译本为主，作品标题常附原作或社团名称。",
-    "zh-Hant": "HentaiFox 的中文書目以日本成人同人誌和短篇漫畫譯本為主，作品標題常附原作或社團名稱。",
-    "en": "HentaiFox’s Chinese-language catalogue focuses on translations of Japanese adult dōjinshi and short manga. Titles often identify the original franchise or creator circle.",
-    "ja": "HentaiFoxの中国語版は日本の成人向け同人誌や短編漫画の翻訳を中心に収録し、作品名に原作名やサークル名が添えられることが多い。",
-    "ko": "HentaiFox의 중국어 작품 목록은 일본 성인 동인지와 단편 만화 번역판이 중심이다. 제목에는 원작이나 창작 서클 이름이 자주 함께 표시된다."
+    "zh-Hans": "英文成人图库的中文汉化书目，以日本成人同人志及短篇漫画译本为主，条目标题常附原作作品或社团名称。",
+    "zh-Hant": "英文成人圖庫的中文漢化書目，以日本成人同人誌及短篇漫畫譯本為主，條目標題常附原作作品或社團名稱。",
+    "en": "Chinese-language catalog of translated Japanese adult dōjinshi and short manga, typically crediting the source series and creator circle in titles.",
+    "ja": "日本の成人向け同人誌や短編漫画の中国語訳カタログ。タイトルに原作名やサークル名が併記されることが多い。",
+    "ko": "일본 성인 동인지와 단편 만화 중국어 번역본 목록으로, 제목에 원작 작품명이나 창작 서클명이 함께 표기되는 경우가 많다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hans",
     "texts": {
       "description": {
-        "zh-Hans": "HentaiFox 的中文书目以日本成人同人志和短篇漫画译本为主，作品标题常附原作或社团名称。",
-        "zh-Hant": "HentaiFox 的中文書目以日本成人同人誌和短篇漫畫譯本為主，作品標題常附原作或社團名稱。",
-        "en": "HentaiFox’s Chinese-language catalogue focuses on translations of Japanese adult dōjinshi and short manga. Titles often identify the original franchise or creator circle.",
-        "ja": "HentaiFoxの中国語版は日本の成人向け同人誌や短編漫画の翻訳を中心に収録し、作品名に原作名やサークル名が添えられることが多い。",
-        "ko": "HentaiFox의 중국어 작품 목록은 일본 성인 동인지와 단편 만화 번역판이 중심이다. 제목에는 원작이나 창작 서클 이름이 자주 함께 표시된다."
+        "zh-Hans": "英文成人图库的中文汉化书目，以日本成人同人志及短篇漫画译本为主，条目标题常附原作作品或社团名称。",
+        "zh-Hant": "英文成人圖庫的中文漢化書目，以日本成人同人誌及短篇漫畫譯本為主，條目標題常附原作作品或社團名稱。",
+        "en": "Chinese-language catalog of translated Japanese adult dōjinshi and short manga, typically crediting the source series and creator circle in titles.",
+        "ja": "日本の成人向け同人誌や短編漫画の中国語訳カタログ。タイトルに原作名やサークル名が併記されることが多い。",
+        "ko": "일본 성인 동인지와 단편 만화 중국어 번역본 목록으로, 제목에 원작 작품명이나 창작 서클명이 함께 표기되는 경우가 많다."
       }
     }
   }

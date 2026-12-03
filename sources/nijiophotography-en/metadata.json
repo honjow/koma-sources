@@ -4,7 +4,7 @@
   "homepage": "https://www.nijiophotography.com/portfolio.php",
   "language": "en",
   "author": "Koma source contributors",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "nsfw": false,
   "contentRating": "suggestive",
   "minAppVersion": "1.5.5",
@@ -172,11 +172,11 @@
         "ko": "Nijio Photography"
       },
       "source.description": {
-        "zh-Hans": "Nijio Photography 是捷克摄影师的英文作品集，以角色扮演肖像为主，采用实景布置和特效妆容。",
-        "zh-Hant": "Nijio Photography 是捷克攝影師的英文作品集，以角色扮演肖像為主，採用實景布置與特效妝容。",
-        "en": "Nijio Photography is the English-language portfolio of a Czech photographer specializing in cosplay portraits that use location settings and special-effects makeup.",
-        "ja": "Nijio Photographyはチェコの写真家の英語版作品集で、ロケ撮影や特殊メイクを用いたコスプレポートレートを中心に掲載する。",
-        "ko": "Nijio Photography는 체코 사진가의 영어 포트폴리오로, 현장 촬영과 특수 분장을 활용한 코스프레 인물 사진이 중심이다."
+        "zh-Hans": "捷克摄影师的英文角色扮演摄影作品集，以实景外拍布置和特效妆容打造角色造型肖像。",
+        "zh-Hant": "捷克攝影師的英文角色扮演攝影作品集，以實景外拍佈置和特效妝容打造角色造型肖像。",
+        "en": "English-language portfolio by a Czech cosplay photographer specializing in character portraits crafted with location shoots and SFX makeup.",
+        "ja": "チェコのフォトグラファーによる英語コスプレ作品集。現地ロケセットや特殊メイクを取り入れたキャラクターポートレートを掲載。",
+        "ko": "체코 사진작가의 영어 코스프레 포트폴리오로, 로케이션 연출과 특수 분장을 활용한 캐릭터 인물 사진이 특징이다."
       },
       "source.author": {
         "zh-Hans": "Koma source contributors",
@@ -244,22 +244,22 @@
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "Nijio Photography 是捷克摄影师的英文作品集，以角色扮演肖像为主，采用实景布置和特效妆容。",
-    "zh-Hant": "Nijio Photography 是捷克攝影師的英文作品集，以角色扮演肖像為主，採用實景布置與特效妝容。",
-    "en": "Nijio Photography is the English-language portfolio of a Czech photographer specializing in cosplay portraits that use location settings and special-effects makeup.",
-    "ja": "Nijio Photographyはチェコの写真家の英語版作品集で、ロケ撮影や特殊メイクを用いたコスプレポートレートを中心に掲載する。",
-    "ko": "Nijio Photography는 체코 사진가의 영어 포트폴리오로, 현장 촬영과 특수 분장을 활용한 코스프레 인물 사진이 중심이다."
+    "zh-Hans": "捷克摄影师的英文角色扮演摄影作品集，以实景外拍布置和特效妆容打造角色造型肖像。",
+    "zh-Hant": "捷克攝影師的英文角色扮演攝影作品集，以實景外拍佈置和特效妝容打造角色造型肖像。",
+    "en": "English-language portfolio by a Czech cosplay photographer specializing in character portraits crafted with location shoots and SFX makeup.",
+    "ja": "チェコのフォトグラファーによる英語コスプレ作品集。現地ロケセットや特殊メイクを取り入れたキャラクターポートレートを掲載。",
+    "ko": "체코 사진작가의 영어 코스프레 포트폴리오로, 로케이션 연출과 특수 분장을 활용한 캐릭터 인물 사진이 특징이다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "en",
     "texts": {
       "description": {
-        "zh-Hans": "Nijio Photography 是捷克摄影师的英文作品集，以角色扮演肖像为主，采用实景布置和特效妆容。",
-        "zh-Hant": "Nijio Photography 是捷克攝影師的英文作品集，以角色扮演肖像為主，採用實景布置與特效妝容。",
-        "en": "Nijio Photography is the English-language portfolio of a Czech photographer specializing in cosplay portraits that use location settings and special-effects makeup.",
-        "ja": "Nijio Photographyはチェコの写真家の英語版作品集で、ロケ撮影や特殊メイクを用いたコスプレポートレートを中心に掲載する。",
-        "ko": "Nijio Photography는 체코 사진가의 영어 포트폴리오로, 현장 촬영과 특수 분장을 활용한 코스프레 인물 사진이 중심이다."
+        "zh-Hans": "捷克摄影师的英文角色扮演摄影作品集，以实景外拍布置和特效妆容打造角色造型肖像。",
+        "zh-Hant": "捷克攝影師的英文角色扮演攝影作品集，以實景外拍佈置和特效妝容打造角色造型肖像。",
+        "en": "English-language portfolio by a Czech cosplay photographer specializing in character portraits crafted with location shoots and SFX makeup.",
+        "ja": "チェコのフォトグラファーによる英語コスプレ作品集。現地ロケセットや特殊メイクを取り入れたキャラクターポートレートを掲載。",
+        "ko": "체코 사진작가의 영어 코스프레 포트폴리오로, 로케이션 연출과 특수 분장을 활용한 캐릭터 인물 사진이 특징이다."
       }
     }
   }

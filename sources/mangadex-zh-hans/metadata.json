@@ -1,23 +1,23 @@
 {
-  "version": "0.1.23",
+  "version": "0.1.24",
   "supportsFilters": false,
   "localizedDescriptions": {
-    "zh-Hans": "多语言漫画平台 MangaDex 的简体中文分区，收录社区上传的简体中文译本，并标注各章节的译组。",
-    "zh-Hant": "多語言漫畫平台 MangaDex 的簡體中文分區，收錄社群上傳的簡體中文譯本，並標註各章節的譯組。",
-    "en": "The Simplified Chinese section of MangaDex lists community-uploaded translations and credits their translation groups by chapter.",
-    "ja": "多言語漫画プラットフォーム MangaDex の簡体字中国語部門。コミュニティが投稿した翻訳版を掲載し、各話に翻訳グループを記載する。",
-    "ko": "다국어 만화 플랫폼 MangaDex의 중국어 간체 섹션으로, 커뮤니티가 올린 간체 번역본을 수록하고 회차별 번역팀을 표기한다."
+    "zh-Hans": "多语言社区漫画平台的简体中文分区，收录译者与汉化组上传的中译作品，并按章节标注译组。",
+    "zh-Hant": "多語言社群漫畫平台的簡體中文分區，收錄譯者與漢化組上傳的中譯作品，並按章節標註譯組。",
+    "en": "Simplified Chinese section of the community-driven multilingual manga archive, crediting scanlation groups per chapter.",
+    "ja": "多言語対応のコミュニティ漫画サイトの簡体字中国語部門。翻訳チーム投稿作品を収録し、各話に翻訳グループを明記。",
+    "ko": "다국어 커뮤니티 만화 아카이브의 중국어 간체 섹션으로, 번역팀이 올린 중문 번역본을 수록하고 회차별 번역팀을 표기한다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hans",
     "texts": {
       "description": {
-        "zh-Hans": "多语言漫画平台 MangaDex 的简体中文分区，收录社区上传的简体中文译本，并标注各章节的译组。",
-        "zh-Hant": "多語言漫畫平台 MangaDex 的簡體中文分區，收錄社群上傳的簡體中文譯本，並標註各章節的譯組。",
-        "en": "The Simplified Chinese section of MangaDex lists community-uploaded translations and credits their translation groups by chapter.",
-        "ja": "多言語漫画プラットフォーム MangaDex の簡体字中国語部門。コミュニティが投稿した翻訳版を掲載し、各話に翻訳グループを記載する。",
-        "ko": "다국어 만화 플랫폼 MangaDex의 중국어 간체 섹션으로, 커뮤니티가 올린 간체 번역본을 수록하고 회차별 번역팀을 표기한다."
+        "zh-Hans": "多语言社区漫画平台的简体中文分区，收录译者与汉化组上传的中译作品，并按章节标注译组。",
+        "zh-Hant": "多語言社群漫畫平台的簡體中文分區，收錄譯者與漢化組上傳的中譯作品，並按章節標註譯組。",
+        "en": "Simplified Chinese section of the community-driven multilingual manga archive, crediting scanlation groups per chapter.",
+        "ja": "多言語対応のコミュニティ漫画サイトの簡体字中国語部門。翻訳チーム投稿作品を収録し、各話に翻訳グループを明記。",
+        "ko": "다국어 커뮤니티 만화 아카이브의 중국어 간체 섹션으로, 번역팀이 올린 중문 번역본을 수록하고 회차별 번역팀을 표기한다."
       }
     }
   },
@@ -49,11 +49,11 @@
     "defaultLocale": "zh-Hans",
     "messages": {
       "source.description": {
-        "zh-Hans": "多语言漫画平台 MangaDex 的简体中文分区，收录社区上传的简体中文译本，并标注各章节的译组。",
-        "zh-Hant": "多語言漫畫平台 MangaDex 的簡體中文分區，收錄社群上傳的簡體中文譯本，並標註各章節的譯組。",
-        "en": "The Simplified Chinese section of MangaDex lists community-uploaded translations and credits their translation groups by chapter.",
-        "ja": "多言語漫画プラットフォーム MangaDex の簡体字中国語部門。コミュニティが投稿した翻訳版を掲載し、各話に翻訳グループを記載する。",
-        "ko": "다국어 만화 플랫폼 MangaDex의 중국어 간체 섹션으로, 커뮤니티가 올린 간체 번역본을 수록하고 회차별 번역팀을 표기한다."
+        "zh-Hans": "多语言社区漫画平台的简体中文分区，收录译者与汉化组上传的中译作品，并按章节标注译组。",
+        "zh-Hant": "多語言社群漫畫平台的簡體中文分區，收錄譯者與漢化組上傳的中譯作品，並按章節標註譯組。",
+        "en": "Simplified Chinese section of the community-driven multilingual manga archive, crediting scanlation groups per chapter.",
+        "ja": "多言語対応のコミュニティ漫画サイトの簡体字中国語部門。翻訳チーム投稿作品を収録し、各話に翻訳グループを明記。",
+        "ko": "다국어 커뮤니티 만화 아카이브의 중국어 간체 섹션으로, 번역팀이 올린 중문 번역본을 수록하고 회차별 번역팀을 표기한다."
       }
     }
   }

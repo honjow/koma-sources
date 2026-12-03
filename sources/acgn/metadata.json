@@ -33,32 +33,32 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "动漫戏说的繁体中文书库涵盖连载漫画、高清单行本专栏，以及插画集与四格漫画，题材包括冒险、科幻、恋爱及推理。",
-        "zh-Hant": "動漫戲說的繁體中文書庫涵蓋連載漫畫、高畫質單行本專欄，以及插畫集與四格漫畫，題材包括冒險、科幻、戀愛及推理。",
-        "en": "ACGN is a Traditional Chinese manga archive featuring serialized comics, HD tankōbon collections, four-panel strips, and artbooks across adventure, sci-fi, romance, and mystery.",
-        "ja": "動漫戯説（ACGN）は、連載漫画や高画質単行本コーナーのほか、画集や4コマ漫画も扱う繁体字中国語漫画アーカイブ。冒険・SF・恋愛・ミステリーなどのジャンルを掲載。",
-        "ko": "ACGN은 연재 만화와 고화질 단행본 코너를 비롯해 화집과 네 컷 만화도 수록한 번체 중국어 만화 아카이브로, 모험·SF·로맨스·추리 등 다양한 장르를 다룬다."
+        "zh-Hans": "繁体中文综合性漫画书库，涵盖连载长篇、高清单行本专栏、画集与四格漫画，题材细分至机战、竞技、推理与美食。",
+        "zh-Hant": "繁體中文綜合性漫畫書庫，涵蓋連載長篇、高清單行本專欄、畫集與四格漫畫，題材細分至機戰、競技、推理與美食。",
+        "en": "Traditional Chinese comic archive spanning serialized manga, an HD tankōbon section, artbooks, and four-panel strips across mecha, sports, mystery, and gourmet.",
+        "ja": "連載漫画や高画質単行本コーナーに加え、画集・4コマ漫画も扱い、ロボット・スポーツ・推理・グルメまで細かく分類する繁体字中国語書庫。",
+        "ko": "연재 만화와 고화질 단행본 코너, 화집, 네 컷 만화를 아우르며 메카·스포츠·추리·미식 등 세분화된 장르를 제공하는 번체 중국어 서고다."
       }
     }
   },
-  "version": "0.1.9",
+  "version": "0.1.10",
   "localizedDescriptions": {
-    "zh-Hans": "动漫戏说的繁体中文书库涵盖连载漫画、高清单行本专栏，以及插画集与四格漫画，题材包括冒险、科幻、恋爱及推理。",
-    "zh-Hant": "動漫戲說的繁體中文書庫涵蓋連載漫畫、高畫質單行本專欄，以及插畫集與四格漫畫，題材包括冒險、科幻、戀愛及推理。",
-    "en": "ACGN is a Traditional Chinese manga archive featuring serialized comics, HD tankōbon collections, four-panel strips, and artbooks across adventure, sci-fi, romance, and mystery.",
-    "ja": "動漫戯説（ACGN）は、連載漫画や高画質単行本コーナーのほか、画集や4コマ漫画も扱う繁体字中国語漫画アーカイブ。冒険・SF・恋愛・ミステリーなどのジャンルを掲載。",
-    "ko": "ACGN은 연재 만화와 고화질 단행본 코너를 비롯해 화집과 네 컷 만화도 수록한 번체 중국어 만화 아카이브로, 모험·SF·로맨스·추리 등 다양한 장르를 다룬다."
+    "zh-Hans": "繁体中文综合性漫画书库，涵盖连载长篇、高清单行本专栏、画集与四格漫画，题材细分至机战、竞技、推理与美食。",
+    "zh-Hant": "繁體中文綜合性漫畫書庫，涵蓋連載長篇、高清單行本專欄、畫集與四格漫畫，題材細分至機戰、競技、推理與美食。",
+    "en": "Traditional Chinese comic archive spanning serialized manga, an HD tankōbon section, artbooks, and four-panel strips across mecha, sports, mystery, and gourmet.",
+    "ja": "連載漫画や高画質単行本コーナーに加え、画集・4コマ漫画も扱い、ロボット・スポーツ・推理・グルメまで細かく分類する繁体字中国語書庫。",
+    "ko": "연재 만화와 고화질 단행본 코너, 화집, 네 컷 만화를 아우르며 메카·스포츠·추리·미식 등 세분화된 장르를 제공하는 번체 중국어 서고다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hant",
     "texts": {
       "description": {
-        "zh-Hans": "动漫戏说的繁体中文书库涵盖连载漫画、高清单行本专栏，以及插画集与四格漫画，题材包括冒险、科幻、恋爱及推理。",
-        "zh-Hant": "動漫戲說的繁體中文書庫涵蓋連載漫畫、高畫質單行本專欄，以及插畫集與四格漫畫，題材包括冒險、科幻、戀愛及推理。",
-        "en": "ACGN is a Traditional Chinese manga archive featuring serialized comics, HD tankōbon collections, four-panel strips, and artbooks across adventure, sci-fi, romance, and mystery.",
-        "ja": "動漫戯説（ACGN）は、連載漫画や高画質単行本コーナーのほか、画集や4コマ漫画も扱う繁体字中国語漫画アーカイブ。冒険・SF・恋愛・ミステリーなどのジャンルを掲載。",
-        "ko": "ACGN은 연재 만화와 고화질 단행본 코너를 비롯해 화집과 네 컷 만화도 수록한 번체 중국어 만화 아카이브로, 모험·SF·로맨스·추리 등 다양한 장르를 다룬다."
+        "zh-Hans": "繁体中文综合性漫画书库，涵盖连载长篇、高清单行本专栏、画集与四格漫画，题材细分至机战、竞技、推理与美食。",
+        "zh-Hant": "繁體中文綜合性漫畫書庫，涵蓋連載長篇、高清單行本專欄、畫集與四格漫畫，題材細分至機戰、競技、推理與美食。",
+        "en": "Traditional Chinese comic archive spanning serialized manga, an HD tankōbon section, artbooks, and four-panel strips across mecha, sports, mystery, and gourmet.",
+        "ja": "連載漫画や高画質単行本コーナーに加え、画集・4コマ漫画も扱い、ロボット・スポーツ・推理・グルメまで細かく分類する繁体字中国語書庫。",
+        "ko": "연재 만화와 고화질 단행본 코너, 화집, 네 컷 만화를 아우르며 메카·스포츠·추리·미식 등 세분화된 장르를 제공하는 번체 중국어 서고다."
       }
     }
   }

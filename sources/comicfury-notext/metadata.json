@@ -1,11 +1,11 @@
 {
-  "version": "0.1.4",
+  "version": "0.1.5",
   "localizedDescriptions": {
-    "zh-Hans": "独立网络漫画托管社区 Comic Fury 的无文字分区，收录作者在各自站点发布的无文字漫画。",
-    "zh-Hant": "獨立網路漫畫代管社群 Comic Fury 的無文字分區，收錄作者在各自站點發表的無文字漫畫。",
-    "en": "The No Text section of Comic Fury, an independent webcomic hosting community, lists wordless comics published on sites managed by their creators.",
-    "ja": "独立系ウェブ漫画のホスティングコミュニティComic Furyの文字なし部門。作者が個別のサイトで公開する文字のない漫画を掲載する。",
-    "ko": "독립 웹 만화 호스팅 커뮤니티 코믹 퓨리의 무문자 분류로, 창작자가 각자의 사이트에 공개한 글자 없는 만화를 수록한다."
+    "zh-Hans": "独立网络漫画托管社区的无文字分区，汇集作者在自建站点发布的无对白漫画。",
+    "zh-Hant": "獨立網路漫畫託管社群的無文字分區，匯集作者在自建站點發布的無對白漫畫。",
+    "en": "No-text section of an independent webcomic hosting community, indexing wordless comics hosted on creator-run sites.",
+    "ja": "独立系ウェブ漫画ホスティングコミュニティの文字なし部門。作家が個別サイトで公開する台詞なし作品を収録。",
+    "ko": "독립 웹만화 호스팅 커뮤니티의 무대사 분류로, 창작자가 개인 사이트에 공개한 글자 없는 만화를 수록한다."
   },
   "icon": "icon.png",
   "localizedNames": {
@@ -21,11 +21,11 @@
     "defaultLocale": "en",
     "messages": {
       "source.description": {
-        "zh-Hans": "独立网络漫画托管社区 Comic Fury 的无文字分区，收录作者在各自站点发布的无文字漫画。",
-        "zh-Hant": "獨立網路漫畫代管社群 Comic Fury 的無文字分區，收錄作者在各自站點發表的無文字漫畫。",
-        "en": "The No Text section of Comic Fury, an independent webcomic hosting community, lists wordless comics published on sites managed by their creators.",
-        "ja": "独立系ウェブ漫画のホスティングコミュニティComic Furyの文字なし部門。作者が個別のサイトで公開する文字のない漫画を掲載する。",
-        "ko": "독립 웹 만화 호스팅 커뮤니티 코믹 퓨리의 무문자 분류로, 창작자가 각자의 사이트에 공개한 글자 없는 만화를 수록한다."
+        "zh-Hans": "独立网络漫画托管社区的无文字分区，汇集作者在自建站点发布的无对白漫画。",
+        "zh-Hant": "獨立網路漫畫託管社群的無文字分區，匯集作者在自建站點發布的無對白漫畫。",
+        "en": "No-text section of an independent webcomic hosting community, indexing wordless comics hosted on creator-run sites.",
+        "ja": "独立系ウェブ漫画ホスティングコミュニティの文字なし部門。作家が個別サイトで公開する台詞なし作品を収録。",
+        "ko": "독립 웹만화 호스팅 커뮤니티의 무대사 분류로, 창작자가 개인 사이트에 공개한 글자 없는 만화를 수록한다."
       },
       "listing.popular": {
         "zh-Hans": "热门",
@@ -366,11 +366,11 @@
         "ko": "Comic Fury (글 없는 만화)"
       },
       "description": {
-        "zh-Hans": "独立网络漫画托管社区 Comic Fury 的无文字分区，收录作者在各自站点发布的无文字漫画。",
-        "zh-Hant": "獨立網路漫畫代管社群 Comic Fury 的無文字分區，收錄作者在各自站點發表的無文字漫畫。",
-        "en": "The No Text section of Comic Fury, an independent webcomic hosting community, lists wordless comics published on sites managed by their creators.",
-        "ja": "独立系ウェブ漫画のホスティングコミュニティComic Furyの文字なし部門。作者が個別のサイトで公開する文字のない漫画を掲載する。",
-        "ko": "독립 웹 만화 호스팅 커뮤니티 코믹 퓨리의 무문자 분류로, 창작자가 각자의 사이트에 공개한 글자 없는 만화를 수록한다."
+        "zh-Hans": "独立网络漫画托管社区的无文字分区，汇集作者在自建站点发布的无对白漫画。",
+        "zh-Hant": "獨立網路漫畫託管社群的無文字分區，匯集作者在自建站點發布的無對白漫畫。",
+        "en": "No-text section of an independent webcomic hosting community, indexing wordless comics hosted on creator-run sites.",
+        "ja": "独立系ウェブ漫画ホスティングコミュニティの文字なし部門。作家が個別サイトで公開する台詞なし作品を収録。",
+        "ko": "독립 웹만화 호스팅 커뮤니티의 무대사 분류로, 창작자가 개인 사이트에 공개한 글자 없는 만화를 수록한다."
       }
     }
   }

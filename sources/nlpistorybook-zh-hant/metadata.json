@@ -4,7 +4,7 @@
   "homepage": "https://storybook.nlpi.edu.tw/",
   "language": "zh-Hant",
   "author": "Koma source contributors",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "nsfw": false,
   "contentRating": "safe",
   "minAppVersion": "1.5.5",
@@ -212,11 +212,11 @@
         "ko": "위안멍 그림책"
       },
       "source.description": {
-        "zh-Hans": "圆梦绘本是台湾国立公共资讯图书馆的绘本数据库，收录学生创作、地方题材及评选获奖作品。",
-        "zh-Hant": "圓夢繪本是臺灣國立公共資訊圖書館的繪本資料庫，收錄學生創作、地方題材及評選獲獎作品。",
-        "en": "Dream Picture Books is a database run by Taiwan’s National Library of Public Information. It collects student work, picture books on local themes, and award-winning titles.",
-        "ja": "圓夢繪本は台湾の国立公共資訊図書館が運営する絵本データベースで、学生の創作絵本、地域を題材とした絵本、受賞作を収録する。",
-        "ko": "위안멍 그림책은 대만 국립공공정보도서관의 그림책 데이터베이스로, 학생 창작물과 지역 소재 그림책, 수상작을 수록한다."
+        "zh-Hans": "台湾国立公共资讯图书馆运营的繁体中文原创绘本数字库，收录学生创作、台湾地方题材及历届评选获奖作品。",
+        "zh-Hant": "台灣國立公共資訊圖書館營運的繁體中文原創繪本數位庫，收錄學生創作、台灣地方題材及歷屆評選獲獎作品。",
+        "en": "Traditional Chinese original picture book archive run by Taiwan's National Library of Public Information, featuring student works, local culture themes, and award winners.",
+        "ja": "台湾の国立公共資訊図書館が運営する繁体字中国語オリジナル絵本データベース。学生作品や郷土題材、受賞作を収録する。",
+        "ko": "대만 국립공공정보도서관이 운영하는 번체 중국어 창작 그림책 아카이브로, 학생 창작물과 지역 문화 소재, 공모전 수상작을 수록한다."
       },
       "source.author": {
         "zh-Hans": "Koma source contributors",
@@ -235,22 +235,22 @@
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "圆梦绘本是台湾国立公共资讯图书馆的绘本数据库，收录学生创作、地方题材及评选获奖作品。",
-    "zh-Hant": "圓夢繪本是臺灣國立公共資訊圖書館的繪本資料庫，收錄學生創作、地方題材及評選獲獎作品。",
-    "en": "Dream Picture Books is a database run by Taiwan’s National Library of Public Information. It collects student work, picture books on local themes, and award-winning titles.",
-    "ja": "圓夢繪本は台湾の国立公共資訊図書館が運営する絵本データベースで、学生の創作絵本、地域を題材とした絵本、受賞作を収録する。",
-    "ko": "위안멍 그림책은 대만 국립공공정보도서관의 그림책 데이터베이스로, 학생 창작물과 지역 소재 그림책, 수상작을 수록한다."
+    "zh-Hans": "台湾国立公共资讯图书馆运营的繁体中文原创绘本数字库，收录学生创作、台湾地方题材及历届评选获奖作品。",
+    "zh-Hant": "台灣國立公共資訊圖書館營運的繁體中文原創繪本數位庫，收錄學生創作、台灣地方題材及歷屆評選獲獎作品。",
+    "en": "Traditional Chinese original picture book archive run by Taiwan's National Library of Public Information, featuring student works, local culture themes, and award winners.",
+    "ja": "台湾の国立公共資訊図書館が運営する繁体字中国語オリジナル絵本データベース。学生作品や郷土題材、受賞作を収録する。",
+    "ko": "대만 국립공공정보도서관이 운영하는 번체 중국어 창작 그림책 아카이브로, 학생 창작물과 지역 문화 소재, 공모전 수상작을 수록한다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hant",
     "texts": {
       "description": {
-        "zh-Hans": "圆梦绘本是台湾国立公共资讯图书馆的绘本数据库，收录学生创作、地方题材及评选获奖作品。",
-        "zh-Hant": "圓夢繪本是臺灣國立公共資訊圖書館的繪本資料庫，收錄學生創作、地方題材及評選獲獎作品。",
-        "en": "Dream Picture Books is a database run by Taiwan’s National Library of Public Information. It collects student work, picture books on local themes, and award-winning titles.",
-        "ja": "圓夢繪本は台湾の国立公共資訊図書館が運営する絵本データベースで、学生の創作絵本、地域を題材とした絵本、受賞作を収録する。",
-        "ko": "위안멍 그림책은 대만 국립공공정보도서관의 그림책 데이터베이스로, 학생 창작물과 지역 소재 그림책, 수상작을 수록한다."
+        "zh-Hans": "台湾国立公共资讯图书馆运营的繁体中文原创绘本数字库，收录学生创作、台湾地方题材及历届评选获奖作品。",
+        "zh-Hant": "台灣國立公共資訊圖書館營運的繁體中文原創繪本數位庫，收錄學生創作、台灣地方題材及歷屆評選獲獎作品。",
+        "en": "Traditional Chinese original picture book archive run by Taiwan's National Library of Public Information, featuring student works, local culture themes, and award winners.",
+        "ja": "台湾の国立公共資訊図書館が運営する繁体字中国語オリジナル絵本データベース。学生作品や郷土題材、受賞作を収録する。",
+        "ko": "대만 국립공공정보도서관이 운영하는 번체 중국어 창작 그림책 아카이브로, 학생 창작물과 지역 문화 소재, 공모전 수상작을 수록한다."
       }
     }
   }

@@ -1,5 +1,5 @@
 {
-  "version": "0.1.5",
+  "version": "0.1.6",
   "homepage": "https://m.90mh.cc",
   "localizedNames": {
     "zh-Hans": "90漫画网",
@@ -21,31 +21,31 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "90漫画网汇集日本漫画单行本与独立短篇，并收录韩国条漫与国产连载的中文版本，题材涵盖恋爱、冒险与科幻，含成人向作品。",
-        "zh-Hant": "90漫畫網匯集日本漫畫單行本與獨立短篇，並收錄韓國條漫與國產連載的中文版本，題材涵蓋戀愛、冒險與科幻，含成人向作品。",
-        "en": "90Manhua gathers Japanese tankōbon and one-shots alongside Chinese editions of Korean webtoons and domestic serials across romance, adventure, and sci-fi, including adult titles.",
-        "ja": "90漫画網は日本漫画の単行本・読み切りに加え、韓国ウェブトゥーンや中国連載を中国語で収録し、恋愛・冒険・SFおよび成人向け作品を扱う。",
-        "ko": "90만화망은 일본 만화 단행본·단편과 함께 한국 웹툰 및 중국 연재작의 중국어판을 수록하며 로맨스·모험·SF와 성인용 작품을 포함한다."
+        "zh-Hans": "按日本、大陆、港台与欧美地区及点击更新编排的中文漫画网，汇集日漫单行本、韩漫与国产连载（书库包含成人向作品）。",
+        "zh-Hant": "按日本、大陸、港台與歐美地區及點擊更新編排的中文漫畫網，匯集日漫單行本、韓漫與國產連載（書庫包含成人向作品）。",
+        "en": "Chinese manga site categorized by Japan, Mainland China, HK/Taiwan, and Western regions, collecting tankōbon, one-shots, Korean webtoons, and adult works.",
+        "ja": "日本・中国本土・港台・欧米などの地域や閲覧数で整理された中国語漫画サイト。日本漫画単行本や韓漫・中国連載を扱う（成人向け含む）。",
+        "ko": "일본·중국 본토·홍콩대만·서구 지역 및 조회수 기준으로 정리된 중국어 만화 사이트로, 일본 단행본과 한·중 연재작 및 성인용 작품을 수록한다."
       }
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "90漫画网汇集日本漫画单行本与独立短篇，并收录韩国条漫与国产连载的中文版本，题材涵盖恋爱、冒险与科幻，含成人向作品。",
-    "zh-Hant": "90漫畫網匯集日本漫畫單行本與獨立短篇，並收錄韓國條漫與國產連載的中文版本，題材涵蓋戀愛、冒險與科幻，含成人向作品。",
-    "en": "90Manhua gathers Japanese tankōbon and one-shots alongside Chinese editions of Korean webtoons and domestic serials across romance, adventure, and sci-fi, including adult titles.",
-    "ja": "90漫画網は日本漫画の単行本・読み切りに加え、韓国ウェブトゥーンや中国連載を中国語で収録し、恋愛・冒険・SFおよび成人向け作品を扱う。",
-    "ko": "90만화망은 일본 만화 단행본·단편과 함께 한국 웹툰 및 중국 연재작의 중국어판을 수록하며 로맨스·모험·SF와 성인용 작품을 포함한다."
+    "zh-Hans": "按日本、大陆、港台与欧美地区及点击更新编排的中文漫画网，汇集日漫单行本、韩漫与国产连载（书库包含成人向作品）。",
+    "zh-Hant": "按日本、大陸、港台與歐美地區及點擊更新編排的中文漫畫網，匯集日漫單行本、韓漫與國產連載（書庫包含成人向作品）。",
+    "en": "Chinese manga site categorized by Japan, Mainland China, HK/Taiwan, and Western regions, collecting tankōbon, one-shots, Korean webtoons, and adult works.",
+    "ja": "日本・中国本土・港台・欧米などの地域や閲覧数で整理された中国語漫画サイト。日本漫画単行本や韓漫・中国連載を扱う（成人向け含む）。",
+    "ko": "일본·중국 본토·홍콩대만·서구 지역 및 조회수 기준으로 정리된 중국어 만화 사이트로, 일본 단행본과 한·중 연재작 및 성인용 작품을 수록한다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hant",
     "texts": {
       "description": {
-        "zh-Hans": "90漫画网汇集日本漫画单行本与独立短篇，并收录韩国条漫与国产连载的中文版本，题材涵盖恋爱、冒险与科幻，含成人向作品。",
-        "zh-Hant": "90漫畫網匯集日本漫畫單行本與獨立短篇，並收錄韓國條漫與國產連載的中文版本，題材涵蓋戀愛、冒險與科幻，含成人向作品。",
-        "en": "90Manhua gathers Japanese tankōbon and one-shots alongside Chinese editions of Korean webtoons and domestic serials across romance, adventure, and sci-fi, including adult titles.",
-        "ja": "90漫画網は日本漫画の単行本・読み切りに加え、韓国ウェブトゥーンや中国連載を中国語で収録し、恋愛・冒険・SFおよび成人向け作品を扱う。",
-        "ko": "90만화망은 일본 만화 단행본·단편과 함께 한국 웹툰 및 중국 연재작의 중국어판을 수록하며 로맨스·모험·SF와 성인용 작품을 포함한다."
+        "zh-Hans": "按日本、大陆、港台与欧美地区及点击更新编排的中文漫画网，汇集日漫单行本、韩漫与国产连载（书库包含成人向作品）。",
+        "zh-Hant": "按日本、大陸、港台與歐美地區及點擊更新編排的中文漫畫網，匯集日漫單行本、韓漫與國產連載（書庫包含成人向作品）。",
+        "en": "Chinese manga site categorized by Japan, Mainland China, HK/Taiwan, and Western regions, collecting tankōbon, one-shots, Korean webtoons, and adult works.",
+        "ja": "日本・中国本土・港台・欧米などの地域や閲覧数で整理された中国語漫画サイト。日本漫画単行本や韓漫・中国連載を扱う（成人向け含む）。",
+        "ko": "일본·중국 본토·홍콩대만·서구 지역 및 조회수 기준으로 정리된 중국어 만화 사이트로, 일본 단행본과 한·중 연재작 및 성인용 작품을 수록한다."
       }
     }
   }

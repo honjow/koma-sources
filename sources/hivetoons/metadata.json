@@ -339,11 +339,11 @@
         "ko": "현재 호스트에서 필요한 이미지 복원을 지원하지 않습니다."
       },
       "source.description": {
-        "zh-Hans": "Hive Toon 刊载韩国校园动作、武侠与奇幻条漫的英文译本，部分连载章节需在原站付费解锁。",
-        "zh-Hant": "Hive Toon 刊載韓國校園動作、武俠與奇幻條漫的英文譯本，部分連載章節須在原站付費解鎖。",
-        "en": "Hive Toon publishes English translations of Korean webtoons spanning school action, murim martial arts, and fantasy; selected chapters require paid unlocking on the site.",
-        "ja": "Hive Toon は韓国の学園アクション・武侠・ファンタジーウェブトゥーンの英訳版を掲載しており、一部話数はサイトでの有料アンロックが必要。",
-        "ko": "Hive Toon은 학원 액션·무협·판타지 장르 한국 웹툰의 영어 번역본을 게재하며 일부 회차는 원사이트에서 유료 잠금 해제가 필요하다."
+        "zh-Hans": "英语韩国条漫翻译站，主打校园群架、武侠江湖与奇幻动作连载英译本，部分抢先话数须在原站付费解锁。",
+        "zh-Hant": "英語韓國條漫翻譯站，主打校園群架、武俠江湖與奇幻動作連載英譯本，部分搶先話數須在原站付費解鎖。",
+        "en": "English Korean webtoon translation site spotlighting school action, murim martial arts, and dark fantasy series, with early-access chapters paywalled on site.",
+        "ja": "学園アクション、武侠、ダークファンタジー系の韓国ウェブトゥーン英訳サイト。先行配信話などはサイト上で有料アンロックが必要。",
+        "ko": "학원 액션, 무협, 다크 판타지 장르 한국 웹툰 영어 번역 사이트로, 일부 선공개 회차는 원사이트 유료 결제가 필요하다."
       },
       "filter.provider": {
         "zh-Hans": "原站顺序",
@@ -365,11 +365,11 @@
         "ko": "Hive Toon"
       },
       "description": {
-        "zh-Hans": "Hive Toon 刊载韩国校园动作、武侠与奇幻条漫的英文译本，部分连载章节需在原站付费解锁。",
-        "zh-Hant": "Hive Toon 刊載韓國校園動作、武俠與奇幻條漫的英文譯本，部分連載章節須在原站付費解鎖。",
-        "en": "Hive Toon publishes English translations of Korean webtoons spanning school action, murim martial arts, and fantasy; selected chapters require paid unlocking on the site.",
-        "ja": "Hive Toon は韓国の学園アクション・武侠・ファンタジーウェブトゥーンの英訳版を掲載しており、一部話数はサイトでの有料アンロックが必要。",
-        "ko": "Hive Toon은 학원 액션·무협·판타지 장르 한국 웹툰의 영어 번역본을 게재하며 일부 회차는 원사이트에서 유료 잠금 해제가 필요하다."
+        "zh-Hans": "英语韩国条漫翻译站，主打校园群架、武侠江湖与奇幻动作连载英译本，部分抢先话数须在原站付费解锁。",
+        "zh-Hant": "英語韓國條漫翻譯站，主打校園群架、武俠江湖與奇幻動作連載英譯本，部分搶先話數須在原站付費解鎖。",
+        "en": "English Korean webtoon translation site spotlighting school action, murim martial arts, and dark fantasy series, with early-access chapters paywalled on site.",
+        "ja": "学園アクション、武侠、ダークファンタジー系の韓国ウェブトゥーン英訳サイト。先行配信話などはサイト上で有料アンロックが必要。",
+        "ko": "학원 액션, 무협, 다크 판타지 장르 한국 웹툰 영어 번역 사이트로, 일부 선공개 회차는 원사이트 유료 결제가 필요하다."
       }
     }
   },
@@ -411,12 +411,12 @@
       "processing": "Use the official native 512x527 header mark, not the blurred 180px/PWA derivatives. Flood-fill only background connected to the outer image border, stopping at the complete original red ring; remove outside matte/shadow, retain inner black/red artwork. Crop transparent exterior and center at native resolution, no upscaling or redraw."
     }
   },
-  "version": "0.1.4",
+  "version": "0.1.5",
   "localizedDescriptions": {
-    "zh-Hans": "Hive Toon 刊载韩国校园动作、武侠与奇幻条漫的英文译本，部分连载章节需在原站付费解锁。",
-    "zh-Hant": "Hive Toon 刊載韓國校園動作、武俠與奇幻條漫的英文譯本，部分連載章節須在原站付費解鎖。",
-    "en": "Hive Toon publishes English translations of Korean webtoons spanning school action, murim martial arts, and fantasy; selected chapters require paid unlocking on the site.",
-    "ja": "Hive Toon は韓国の学園アクション・武侠・ファンタジーウェブトゥーンの英訳版を掲載しており、一部話数はサイトでの有料アンロックが必要。",
-    "ko": "Hive Toon은 학원 액션·무협·판타지 장르 한국 웹툰의 영어 번역본을 게재하며 일부 회차는 원사이트에서 유료 잠금 해제가 필요하다."
+    "zh-Hans": "英语韩国条漫翻译站，主打校园群架、武侠江湖与奇幻动作连载英译本，部分抢先话数须在原站付费解锁。",
+    "zh-Hant": "英語韓國條漫翻譯站，主打校園群架、武俠江湖與奇幻動作連載英譯本，部分搶先話數須在原站付費解鎖。",
+    "en": "English Korean webtoon translation site spotlighting school action, murim martial arts, and dark fantasy series, with early-access chapters paywalled on site.",
+    "ja": "学園アクション、武侠、ダークファンタジー系の韓国ウェブトゥーン英訳サイト。先行配信話などはサイト上で有料アンロックが必要。",
+    "ko": "학원 액션, 무협, 다크 판타지 장르 한국 웹툰 영어 번역 사이트로, 일부 선공개 회차는 원사이트 유료 결제가 필요하다."
   }
 }

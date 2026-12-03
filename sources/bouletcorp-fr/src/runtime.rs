@@ -22,7 +22,7 @@ static ALLOCATOR: dlmalloc::GlobalDlmalloc = dlmalloc::GlobalDlmalloc;
 
 const SITE: &str = "https://www.bouletcorp.com/";
 const RATING: &str = "suggestive";
-const DESCRIPTION: &str = "Bouletcorp is a French-language comics blog launched in 2004 by the French cartoonist Boulet. It publishes the comics series Notes and the short strips Rogatons.";
+const DESCRIPTION: &str = "French comic blog launched by cartoonist Boulet in 2004, collecting his illustrated essay series Notes alongside short humor strips Rogatons.";
 const SOURCE_INFO: SourceInfo = SourceInfo {
     id: "com.bouletcorp.fr.koma",
     name: "Bouletcorp",

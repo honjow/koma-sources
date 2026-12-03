@@ -13,11 +13,11 @@
     "ko": "Flame Comics"
   },
   "localizedDescriptions": {
-    "zh-Hans": "Flame Comics 由英语民间翻译团队维护，刊载韩国奇幻、动作、末日与回归题材网络条漫的英文译本。",
-    "zh-Hant": "Flame Comics 由英語民間翻譯團隊維護，刊載韓國奇幻、動作、末日與回歸題材網路條漫的英文譯本。",
-    "en": "Flame Comics is a fan translation site publishing English editions of Korean webtoons focused on fantasy, action, apocalypse, and regression series.",
-    "ja": "Flame Comics は英語圏の翻訳グループによるサイトで、ファンタジー、アクション、終末・回帰ものを中心とした韓国ウェブトゥーンの英訳版を公開している。",
-    "ko": "Flame Comics는 팬 번역 팀이 운영하는 영문 사이트로 판타지·액션·아포칼립스·회귀물 중심의 한국 웹툰 영어 번역본을 제공한다."
+    "zh-Hans": "英语民间汉化团队运营的条漫发布站，专注韩国奇幻、末日求生、塔防与回归逆袭题材网络漫画的英文译本。",
+    "zh-Hant": "英語民間漢化團隊營運的條漫發布站，專注韓國奇幻、末日求生、塔防與回歸逆襲題材網路漫畫的英文譯本。",
+    "en": "English scanlation group site focusing on fast translations of Korean webtoons across fantasy, apocalypse survival, tower climbing, and regression.",
+    "ja": "英語圏の翻訳チームが運営するサイト。ファンタジー、終末サバイバル、塔攻略、回帰系など韓国ウェブトゥーンの英訳を配信する。",
+    "ko": "영미권 번역 팀이 운영하는 사이트로, 판타지·아포칼립스·탑 등반·회귀물 중심의 한국 웹툰 영어 번역본을 제공한다."
   },
   "localization": {
     "version": 1,
@@ -339,11 +339,11 @@
         "ko": "{name}: 전체 이용가 정지 이미지 {count}장."
       },
       "source.description": {
-        "zh-Hans": "Flame Comics 由英语民间翻译团队维护，刊载韩国奇幻、动作、末日与回归题材网络条漫的英文译本。",
-        "zh-Hant": "Flame Comics 由英語民間翻譯團隊維護，刊載韓國奇幻、動作、末日與回歸題材網路條漫的英文譯本。",
-        "en": "Flame Comics is a fan translation site publishing English editions of Korean webtoons focused on fantasy, action, apocalypse, and regression series.",
-        "ja": "Flame Comics は英語圏の翻訳グループによるサイトで、ファンタジー、アクション、終末・回帰ものを中心とした韓国ウェブトゥーンの英訳版を公開している。",
-        "ko": "Flame Comics는 팬 번역 팀이 운영하는 영문 사이트로 판타지·액션·아포칼립스·회귀물 중심의 한국 웹툰 영어 번역본을 제공한다."
+        "zh-Hans": "英语民间汉化团队运营的条漫发布站，专注韩国奇幻、末日求生、塔防与回归逆袭题材网络漫画的英文译本。",
+        "zh-Hant": "英語民間漢化團隊營運的條漫發布站，專注韓國奇幻、末日求生、塔防與回歸逆襲題材網路漫畫的英文譯本。",
+        "en": "English scanlation group site focusing on fast translations of Korean webtoons across fantasy, apocalypse survival, tower climbing, and regression.",
+        "ja": "英語圏の翻訳チームが運営するサイト。ファンタジー、終末サバイバル、塔攻略、回帰系など韓国ウェブトゥーンの英訳を配信する。",
+        "ko": "영미권 번역 팀이 운영하는 사이트로, 판타지·아포칼립스·탑 등반·회귀물 중심의 한국 웹툰 영어 번역본을 제공한다."
       },
       "error.client_error": {
         "zh-Hans": "原站返回了无法读取的响应。",
@@ -365,11 +365,11 @@
         "ko": "Flame Comics"
       },
       "description": {
-        "zh-Hans": "Flame Comics 由英语民间翻译团队维护，刊载韩国奇幻、动作、末日与回归题材网络条漫的英文译本。",
-        "zh-Hant": "Flame Comics 由英語民間翻譯團隊維護，刊載韓國奇幻、動作、末日與回歸題材網路條漫的英文譯本。",
-        "en": "Flame Comics is a fan translation site publishing English editions of Korean webtoons focused on fantasy, action, apocalypse, and regression series.",
-        "ja": "Flame Comics は英語圏の翻訳グループによるサイトで、ファンタジー、アクション、終末・回帰ものを中心とした韓国ウェブトゥーンの英訳版を公開している。",
-        "ko": "Flame Comics는 팬 번역 팀이 운영하는 영문 사이트로 판타지·액션·아포칼립스·회귀물 중심의 한국 웹툰 영어 번역본을 제공한다."
+        "zh-Hans": "英语民间汉化团队运营的条漫发布站，专注韩国奇幻、末日求生、塔防与回归逆袭题材网络漫画的英文译本。",
+        "zh-Hant": "英語民間漢化團隊營運的條漫發布站，專注韓國奇幻、末日求生、塔防與回歸逆襲題材網路漫畫的英文譯本。",
+        "en": "English scanlation group site focusing on fast translations of Korean webtoons across fantasy, apocalypse survival, tower climbing, and regression.",
+        "ja": "英語圏の翻訳チームが運営するサイト。ファンタジー、終末サバイバル、塔攻略、回帰系など韓国ウェブトゥーンの英訳を配信する。",
+        "ko": "영미권 번역 팀이 운영하는 사이트로, 판타지·아포칼립스·탑 등반·회귀물 중심의 한국 웹툰 영어 번역본을 제공한다."
       }
     }
   },
@@ -410,5 +410,5 @@
       "samePageOrder": true
     }
   },
-  "version": "0.1.4"
+  "version": "0.1.5"
 }

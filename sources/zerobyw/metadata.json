@@ -26,33 +26,33 @@
     "defaultLocale": "zh-Hans",
     "messages": {
       "source.description": {
-        "zh-Hans": "Zero搬运网提供日本漫画中文译本，兼收汉化组译作与机器翻译版本的单行本及连载，含成人向作品，部分章节须登录或持 VIP 资格。",
-        "zh-Hant": "Zero搬運網提供日本漫畫中文譯本，兼收漢化組譯作與機器翻譯版本的單行本及連載，含成人向作品，部分章節須登入或持 VIP 資格。",
-        "en": "ZeroBYW gathers Chinese editions of Japanese manga spanning fan group translations and machine-translated releases across tankōbon and serials, including adult works and login/VIP-gated chapters.",
-        "ja": "Zero搬運網は有志翻訳と機械翻訳を含む日本漫画の中国語単行本・連載を収録し、成人向け作品やログイン・VIP限定の回次を含む。",
-        "ko": "ZeroBYW는 팬 번역본과 기계 번역본을 포함한 일본 만화 중국어 단행본 및 연재작을 수록하며 성인용 작품과 로그인·VIP 전용 회차를 포함한다."
+        "zh-Hans": "面向日漫同好的中文汉化与搬运站，兼收汉化组译作与机翻版单行本及连载（含成人向作品），部分章节须登录账号或持 VIP 资格。",
+        "zh-Hant": "面向日漫同好的中文漢化與搬運站，兼收漢化組譯作與機翻版單行本及連載（含成人向作品），部分章節須登入帳號或持 VIP 資格。",
+        "en": "Chinese Japanese-manga hub pairing fan scanlations with machine-translated tankōbon and serials (including adult works); selected chapters require login or VIP.",
+        "ja": "有志翻訳と機械翻訳を含む日本漫画の単行本・連載を扱う中国語サイト（成人向け含む）。一部話数はログインまたはVIP資格が必要。",
+        "ko": "팬 번역본과 기계 번역본이 포함된 일본 만화 단행본 및 연재작을 수록하는 중국어 허브(성인용 포함)로, 일부 회차는 로그인 또는 VIP 권한이 필요하다."
       }
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "Zero搬运网提供日本漫画中文译本，兼收汉化组译作与机器翻译版本的单行本及连载，含成人向作品，部分章节须登录或持 VIP 资格。",
-    "zh-Hant": "Zero搬運網提供日本漫畫中文譯本，兼收漢化組譯作與機器翻譯版本的單行本及連載，含成人向作品，部分章節須登入或持 VIP 資格。",
-    "en": "ZeroBYW gathers Chinese editions of Japanese manga spanning fan group translations and machine-translated releases across tankōbon and serials, including adult works and login/VIP-gated chapters.",
-    "ja": "Zero搬運網は有志翻訳と機械翻訳を含む日本漫画の中国語単行本・連載を収録し、成人向け作品やログイン・VIP限定の回次を含む。",
-    "ko": "ZeroBYW는 팬 번역본과 기계 번역본을 포함한 일본 만화 중국어 단행본 및 연재작을 수록하며 성인용 작품과 로그인·VIP 전용 회차를 포함한다."
+    "zh-Hans": "面向日漫同好的中文汉化与搬运站，兼收汉化组译作与机翻版单行本及连载（含成人向作品），部分章节须登录账号或持 VIP 资格。",
+    "zh-Hant": "面向日漫同好的中文漢化與搬運站，兼收漢化組譯作與機翻版單行本及連載（含成人向作品），部分章節須登入帳號或持 VIP 資格。",
+    "en": "Chinese Japanese-manga hub pairing fan scanlations with machine-translated tankōbon and serials (including adult works); selected chapters require login or VIP.",
+    "ja": "有志翻訳と機械翻訳を含む日本漫画の単行本・連載を扱う中国語サイト（成人向け含む）。一部話数はログインまたはVIP資格が必要。",
+    "ko": "팬 번역본과 기계 번역본이 포함된 일본 만화 단행본 및 연재작을 수록하는 중국어 허브(성인용 포함)로, 일부 회차는 로그인 또는 VIP 권한이 필요하다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hans",
     "texts": {
       "description": {
-        "zh-Hans": "Zero搬运网提供日本漫画中文译本，兼收汉化组译作与机器翻译版本的单行本及连载，含成人向作品，部分章节须登录或持 VIP 资格。",
-        "zh-Hant": "Zero搬運網提供日本漫畫中文譯本，兼收漢化組譯作與機器翻譯版本的單行本及連載，含成人向作品，部分章節須登入或持 VIP 資格。",
-        "en": "ZeroBYW gathers Chinese editions of Japanese manga spanning fan group translations and machine-translated releases across tankōbon and serials, including adult works and login/VIP-gated chapters.",
-        "ja": "Zero搬運網は有志翻訳と機械翻訳を含む日本漫画の中国語単行本・連載を収録し、成人向け作品やログイン・VIP限定の回次を含む。",
-        "ko": "ZeroBYW는 팬 번역본과 기계 번역본을 포함한 일본 만화 중국어 단행본 및 연재작을 수록하며 성인용 작품과 로그인·VIP 전용 회차를 포함한다."
+        "zh-Hans": "面向日漫同好的中文汉化与搬运站，兼收汉化组译作与机翻版单行本及连载（含成人向作品），部分章节须登录账号或持 VIP 资格。",
+        "zh-Hant": "面向日漫同好的中文漢化與搬運站，兼收漢化組譯作與機翻版單行本及連載（含成人向作品），部分章節須登入帳號或持 VIP 資格。",
+        "en": "Chinese Japanese-manga hub pairing fan scanlations with machine-translated tankōbon and serials (including adult works); selected chapters require login or VIP.",
+        "ja": "有志翻訳と機械翻訳を含む日本漫画の単行本・連載を扱う中国語サイト（成人向け含む）。一部話数はログインまたはVIP資格が必要。",
+        "ko": "팬 번역본과 기계 번역본이 포함된 일본 만화 단행본 및 연재작을 수록하는 중국어 허브(성인용 포함)로, 일부 회차는 로그인 또는 VIP 권한이 필요하다."
       }
     }
   },
-  "version": "0.1.19"
+  "version": "0.1.20"
 }

@@ -1,23 +1,23 @@
 {
-  "version": "0.1.7",
+  "version": "0.1.8",
   "supportsFilters": false,
   "localizedDescriptions": {
-    "zh-Hans": "布丁漫画收录日本漫画与韩国条漫的繁体中文译本，兼含国产连载，常见异世界冒险、穿越恋爱与校园日常题材。",
-    "zh-Hant": "布丁漫畫收錄日本漫畫與韓國條漫的繁體中文譯本，兼含國產連載，常見異世界冒險、穿越戀愛與校園日常題材。",
-    "en": "BudingManhua provides Traditional Chinese translations of Japanese manga and Korean webtoons alongside Chinese serials, featuring isekai adventure, time-travel romance, and school-life series.",
-    "ja": "布丁漫画（BudingManhua）は日本の漫画と韓国ウェブトゥーンの繁体字中国語訳に加え中国連載作品も掲載し、異世界冒険・転生恋愛・学園日常などを扱う。",
-    "ko": "부딩만화는 일본 만화와 한국 웹툰의 번체 중국어 번역판 및 중국 연재작을 수록하며, 이세계 모험·회귀 로맨스·학원 일상물을 주로 다룬다."
+    "zh-Hans": "繁体中文综合性网络漫画站点，收录日本异世界、穿越恋爱及校园日常漫画与韩国条漫译本，兼含国产连载与原站章节评论。",
+    "zh-Hant": "繁體中文綜合性網路漫畫站點，收錄日本異世界、穿越戀愛及校園日常漫畫與韓國條漫譯本，兼含國產連載與原站章節評論。",
+    "en": "Traditional Chinese webcomic site with chapter comments, combining isekai adventure, time-travel romance, and slice-of-life translations of Japanese and Korean works with Chinese serials.",
+    "ja": "異世界冒険・転生恋愛・学園日常などの日本漫画・韓国ウェブトゥーン繁体字訳と中国連載を並べる総合サイト（コメント対応）。",
+    "ko": "이세계 모험·회귀 로맨스·학원 일상물 등 일본 만화 및 한국 웹툰의 번체 중국어 번역본과 중국 연재작을 함께 싣는다(댓글 지원)."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hant",
     "texts": {
       "description": {
-        "zh-Hans": "布丁漫画收录日本漫画与韩国条漫的繁体中文译本，兼含国产连载，常见异世界冒险、穿越恋爱与校园日常题材。",
-        "zh-Hant": "布丁漫畫收錄日本漫畫與韓國條漫的繁體中文譯本，兼含國產連載，常見異世界冒險、穿越戀愛與校園日常題材。",
-        "en": "BudingManhua provides Traditional Chinese translations of Japanese manga and Korean webtoons alongside Chinese serials, featuring isekai adventure, time-travel romance, and school-life series.",
-        "ja": "布丁漫画（BudingManhua）は日本の漫画と韓国ウェブトゥーンの繁体字中国語訳に加え中国連載作品も掲載し、異世界冒険・転生恋愛・学園日常などを扱う。",
-        "ko": "부딩만화는 일본 만화와 한국 웹툰의 번체 중국어 번역판 및 중국 연재작을 수록하며, 이세계 모험·회귀 로맨스·학원 일상물을 주로 다룬다."
+        "zh-Hans": "繁体中文综合性网络漫画站点，收录日本异世界、穿越恋爱及校园日常漫画与韩国条漫译本，兼含国产连载与原站章节评论。",
+        "zh-Hant": "繁體中文綜合性網路漫畫站點，收錄日本異世界、穿越戀愛及校園日常漫畫與韓國條漫譯本，兼含國產連載與原站章節評論。",
+        "en": "Traditional Chinese webcomic site with chapter comments, combining isekai adventure, time-travel romance, and slice-of-life translations of Japanese and Korean works with Chinese serials.",
+        "ja": "異世界冒険・転生恋愛・学園日常などの日本漫画・韓国ウェブトゥーン繁体字訳と中国連載を並べる総合サイト（コメント対応）。",
+        "ko": "이세계 모험·회귀 로맨스·학원 일상물 등 일본 만화 및 한국 웹툰의 번체 중국어 번역본과 중국 연재작을 함께 싣는다(댓글 지원)."
       }
     }
   },
@@ -37,11 +37,11 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "布丁漫画收录日本漫画与韩国条漫的繁体中文译本，兼含国产连载，常见异世界冒险、穿越恋爱与校园日常题材。",
-        "zh-Hant": "布丁漫畫收錄日本漫畫與韓國條漫的繁體中文譯本，兼含國產連載，常見異世界冒險、穿越戀愛與校園日常題材。",
-        "en": "BudingManhua provides Traditional Chinese translations of Japanese manga and Korean webtoons alongside Chinese serials, featuring isekai adventure, time-travel romance, and school-life series.",
-        "ja": "布丁漫画（BudingManhua）は日本の漫画と韓国ウェブトゥーンの繁体字中国語訳に加え中国連載作品も掲載し、異世界冒険・転生恋愛・学園日常などを扱う。",
-        "ko": "부딩만화는 일본 만화와 한국 웹툰의 번체 중국어 번역판 및 중국 연재작을 수록하며, 이세계 모험·회귀 로맨스·학원 일상물을 주로 다룬다."
+        "zh-Hans": "繁体中文综合性网络漫画站点，收录日本异世界、穿越恋爱及校园日常漫画与韩国条漫译本，兼含国产连载与原站章节评论。",
+        "zh-Hant": "繁體中文綜合性網路漫畫站點，收錄日本異世界、穿越戀愛及校園日常漫畫與韓國條漫譯本，兼含國產連載與原站章節評論。",
+        "en": "Traditional Chinese webcomic site with chapter comments, combining isekai adventure, time-travel romance, and slice-of-life translations of Japanese and Korean works with Chinese serials.",
+        "ja": "異世界冒険・転生恋愛・学園日常などの日本漫画・韓国ウェブトゥーン繁体字訳と中国連載を並べる総合サイト（コメント対応）。",
+        "ko": "이세계 모험·회귀 로맨스·학원 일상물 등 일본 만화 및 한국 웹툰의 번체 중국어 번역본과 중국 연재작을 함께 싣는다(댓글 지원)."
       }
     }
   }

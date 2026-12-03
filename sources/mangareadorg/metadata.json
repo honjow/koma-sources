@@ -339,11 +339,11 @@
         "ko": "현재 호스트에서 필요한 이미지 복원을 지원하지 않습니다."
       },
       "source.description": {
-        "zh-Hans": "MangaRead.org 提供英语漫画目录，收录日本漫画、韩国条漫与中国网络漫画译本，题材涵盖武侠、奇幻与异世界。",
-        "zh-Hant": "MangaRead.org 提供英語漫畫目錄，收錄日本漫畫、韓國條漫與中國網路漫畫譯本，題材涵蓋武俠、奇幻與異世界。",
-        "en": "MangaRead.org indexes English translations of Japanese manga, Korean webtoons, and Chinese webcomics across martial arts, fantasy, and isekai.",
-        "ja": "MangaRead.org は日本漫画・韓国ウェブトゥーン・中国ウェブコミックの英訳版を収録し、武侠・ファンタジー・異世界作品を扱う。",
-        "ko": "MangaRead.org는 무협·판타지·이세계 장르를 아우르는 일본 만화, 한국 웹툰, 중국 웹코믹의 영어 번역본을 색인한다."
+        "zh-Hans": "综合英语漫画目录站点，聚合日本冒险长篇、韩国武侠与异世界条漫及中国修仙网络漫画的英文译本。",
+        "zh-Hant": "綜合英語漫畫目錄站點，聚合日本冒險長篇、韓國武俠與異世界條漫及中國修仙網路漫畫的英文譯本。",
+        "en": "English manga aggregator uniting Japanese adventure serials, Korean murim/isekai webtoons, and Chinese cultivation webcomics under one catalog.",
+        "ja": "日本の長編漫画、韓国の武侠・異世界ウェブトゥーン、中国の修仙ウェブコミックの英訳版を幅広く収録する英語総合カタログ。",
+        "ko": "일본 모험 장편, 한국 무협·이세계 웹툰, 중국 수선 웹코믹의 영어 번역본을 한데 모은 종합 영어 만화 디렉터리다."
       },
       "filter.provider": {
         "zh-Hans": "原站顺序",
@@ -372,11 +372,11 @@
         "ko": "MangaRead.org"
       },
       "description": {
-        "zh-Hans": "MangaRead.org 提供英语漫画目录，收录日本漫画、韩国条漫与中国网络漫画译本，题材涵盖武侠、奇幻与异世界。",
-        "zh-Hant": "MangaRead.org 提供英語漫畫目錄，收錄日本漫畫、韓國條漫與中國網路漫畫譯本，題材涵蓋武俠、奇幻與異世界。",
-        "en": "MangaRead.org indexes English translations of Japanese manga, Korean webtoons, and Chinese webcomics across martial arts, fantasy, and isekai.",
-        "ja": "MangaRead.org は日本漫画・韓国ウェブトゥーン・中国ウェブコミックの英訳版を収録し、武侠・ファンタジー・異世界作品を扱う。",
-        "ko": "MangaRead.org는 무협·판타지·이세계 장르를 아우르는 일본 만화, 한국 웹툰, 중국 웹코믹의 영어 번역본을 색인한다."
+        "zh-Hans": "综合英语漫画目录站点，聚合日本冒险长篇、韩国武侠与异世界条漫及中国修仙网络漫画的英文译本。",
+        "zh-Hant": "綜合英語漫畫目錄站點，聚合日本冒險長篇、韓國武俠與異世界條漫及中國修仙網路漫畫的英文譯本。",
+        "en": "English manga aggregator uniting Japanese adventure serials, Korean murim/isekai webtoons, and Chinese cultivation webcomics under one catalog.",
+        "ja": "日本の長編漫画、韓国の武侠・異世界ウェブトゥーン、中国の修仙ウェブコミックの英訳版を幅広く収録する英語総合カタログ。",
+        "ko": "일본 모험 장편, 한국 무협·이세계 웹툰, 중국 수선 웹코믹의 영어 번역본을 한데 모은 종합 영어 만화 디렉터리다."
       }
     }
   },
@@ -419,12 +419,12 @@
       "processing": "Extract the complete independent 197x197 M emblem from the official 1039x197 header logo without resampling; matches the official favicon identity. No redraw, upscaling, white removal or added mask."
     }
   },
-  "version": "0.1.4",
+  "version": "0.1.5",
   "localizedDescriptions": {
-    "zh-Hans": "MangaRead.org 提供英语漫画目录，收录日本漫画、韩国条漫与中国网络漫画译本，题材涵盖武侠、奇幻与异世界。",
-    "zh-Hant": "MangaRead.org 提供英語漫畫目錄，收錄日本漫畫、韓國條漫與中國網路漫畫譯本，題材涵蓋武俠、奇幻與異世界。",
-    "en": "MangaRead.org indexes English translations of Japanese manga, Korean webtoons, and Chinese webcomics across martial arts, fantasy, and isekai.",
-    "ja": "MangaRead.org は日本漫画・韓国ウェブトゥーン・中国ウェブコミックの英訳版を収録し、武侠・ファンタジー・異世界作品を扱う。",
-    "ko": "MangaRead.org는 무협·판타지·이세계 장르를 아우르는 일본 만화, 한국 웹툰, 중국 웹코믹의 영어 번역본을 색인한다."
+    "zh-Hans": "综合英语漫画目录站点，聚合日本冒险长篇、韩国武侠与异世界条漫及中国修仙网络漫画的英文译本。",
+    "zh-Hant": "綜合英語漫畫目錄站點，聚合日本冒險長篇、韓國武俠與異世界條漫及中國修仙網路漫畫的英文譯本。",
+    "en": "English manga aggregator uniting Japanese adventure serials, Korean murim/isekai webtoons, and Chinese cultivation webcomics under one catalog.",
+    "ja": "日本の長編漫画、韓国の武侠・異世界ウェブトゥーン、中国の修仙ウェブコミックの英訳版を幅広く収録する英語総合カタログ。",
+    "ko": "일본 모험 장편, 한국 무협·이세계 웹툰, 중국 수선 웹코믹의 영어 번역본을 한데 모은 종합 영어 만화 디렉터리다."
   }
 }

@@ -4,7 +4,7 @@
   "homepage": "https://www.ichigokitty.com/gallery.html",
   "language": "en",
   "author": "Koma source contributors",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "nsfw": false,
   "contentRating": "suggestive",
   "minAppVersion": "1.5.5",
@@ -165,11 +165,11 @@
         "ko": "공개 접근이 허용되지 않은 콘텐츠입니다."
       },
       "source.description": {
-        "zh-Hans": "Ichigokitty 是角色扮演创作者的个人作品网站，收录以日本动画和游戏角色为题材的扮装摄影。",
-        "zh-Hant": "Ichigokitty 是角色扮演創作者的個人作品網站，收錄以日本動畫和遊戲角色為題材的扮裝攝影。",
-        "en": "Ichigokitty is a cosplayer’s personal portfolio featuring photographs of costumes based on Japanese anime and video game characters.",
-        "ja": "Ichigokittyはコスプレイヤーの個人作品サイトで、日本のアニメやゲームのキャラクターを題材にしたコスプレ写真を掲載する。",
-        "ko": "Ichigokitty는 코스프레 창작자의 개인 작품 사이트로, 일본 애니메이션과 게임 캐릭터를 소재로 한 코스프레 사진을 수록한다."
+        "zh-Hans": "角色扮演创作者个人摄影作品网站，收录以日本动画、漫画与电子游戏角色为主题的扮装写真集。",
+        "zh-Hant": "角色扮演創作者個人攝影作品網站，收錄以日本動畫、漫畫與電子遊戲角色為主題的扮裝寫真集。",
+        "en": "Cosplayer's personal photography website showcasing costume galleries inspired by Japanese anime, manga, and video game characters.",
+        "ja": "日本のアニメ・漫画・ゲームキャラクターの衣装製作とコスプレ写真セットを公開する個人ポートフォリオサイト。",
+        "ko": "일본 애니메이션과 만화, 비디오 게임 캐릭터를 테마로 한 코스프레 의상 화보를 선보이는 창작자 개인 포트폴리오 사이트다."
       },
       "source.name": {
         "zh-Hans": "Ichigokitty Cosplay",
@@ -223,22 +223,22 @@
     "ko": "Ichigokitty Cosplay"
   },
   "localizedDescriptions": {
-    "zh-Hans": "Ichigokitty 是角色扮演创作者的个人作品网站，收录以日本动画和游戏角色为题材的扮装摄影。",
-    "zh-Hant": "Ichigokitty 是角色扮演創作者的個人作品網站，收錄以日本動畫和遊戲角色為題材的扮裝攝影。",
-    "en": "Ichigokitty is a cosplayer’s personal portfolio featuring photographs of costumes based on Japanese anime and video game characters.",
-    "ja": "Ichigokittyはコスプレイヤーの個人作品サイトで、日本のアニメやゲームのキャラクターを題材にしたコスプレ写真を掲載する。",
-    "ko": "Ichigokitty는 코스프레 창작자의 개인 작품 사이트로, 일본 애니메이션과 게임 캐릭터를 소재로 한 코스프레 사진을 수록한다."
+    "zh-Hans": "角色扮演创作者个人摄影作品网站，收录以日本动画、漫画与电子游戏角色为主题的扮装写真集。",
+    "zh-Hant": "角色扮演創作者個人攝影作品網站，收錄以日本動畫、漫畫與電子遊戲角色為主題的扮裝寫真集。",
+    "en": "Cosplayer's personal photography website showcasing costume galleries inspired by Japanese anime, manga, and video game characters.",
+    "ja": "日本のアニメ・漫画・ゲームキャラクターの衣装製作とコスプレ写真セットを公開する個人ポートフォリオサイト。",
+    "ko": "일본 애니메이션과 만화, 비디오 게임 캐릭터를 테마로 한 코스프레 의상 화보를 선보이는 창작자 개인 포트폴리오 사이트다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "en",
     "texts": {
       "description": {
-        "zh-Hans": "Ichigokitty 是角色扮演创作者的个人作品网站，收录以日本动画和游戏角色为题材的扮装摄影。",
-        "zh-Hant": "Ichigokitty 是角色扮演創作者的個人作品網站，收錄以日本動畫和遊戲角色為題材的扮裝攝影。",
-        "en": "Ichigokitty is a cosplayer’s personal portfolio featuring photographs of costumes based on Japanese anime and video game characters.",
-        "ja": "Ichigokittyはコスプレイヤーの個人作品サイトで、日本のアニメやゲームのキャラクターを題材にしたコスプレ写真を掲載する。",
-        "ko": "Ichigokitty는 코스프레 창작자의 개인 작품 사이트로, 일본 애니메이션과 게임 캐릭터를 소재로 한 코스프레 사진을 수록한다."
+        "zh-Hans": "角色扮演创作者个人摄影作品网站，收录以日本动画、漫画与电子游戏角色为主题的扮装写真集。",
+        "zh-Hant": "角色扮演創作者個人攝影作品網站，收錄以日本動畫、漫畫與電子遊戲角色為主題的扮裝寫真集。",
+        "en": "Cosplayer's personal photography website showcasing costume galleries inspired by Japanese anime, manga, and video game characters.",
+        "ja": "日本のアニメ・漫画・ゲームキャラクターの衣装製作とコスプレ写真セットを公開する個人ポートフォリオサイト。",
+        "ko": "일본 애니메이션과 만화, 비디오 게임 캐릭터를 테마로 한 코스프레 의상 화보를 선보이는 창작자 개인 포트폴리오 사이트다."
       }
     }
   }

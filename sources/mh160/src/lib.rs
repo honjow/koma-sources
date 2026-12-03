@@ -18,7 +18,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     language: "zh",
     author: "Koma",
     description:
-        "漫画160（MH160）的中文书库收录中国网络小说改编长篇与日本少年漫画译本，部分章节受原站访问限制。",
+        "老牌中文漫画书库，按内地、港台、日韩与欧美分类收录网络小说改编长篇与日本少年漫画译本（部分章节受原站访问限制）。",
     content_rating: "unknown",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

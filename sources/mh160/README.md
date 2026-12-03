@@ -2,17 +2,7 @@
 
 ## 书源简介
 
-漫画160（MH160）的中文书库收录中国网络小说改编长篇与日本少年漫画译本，部分章节受原站访问限制。
-
-简介资料见[原站](https://www.mh160mh.com/)。
-
-公开合同参考：Keiyoushi extensions-source `src/zh/mh160/.../Mh160.kt`，修订 `10f06eb833af5990bc5470c84c5e93edc159ad4e`，Apache-2.0：https://github.com/keiyoushi/extensions-source/blob/10f06eb833af5990bc5470c84c5e93edc159ad4e/LICENSE 。保留上游归因。适配器代码使用 Koma 源 SDK 和源助手模式。
-
-上游评级 SAFE；实际源内容未验证，故 Koma 源/内容评级为 unknown。实际使用率未知。无账号、任意 JavaScript 求值或匿名注册。只有显式引用的读者字面量；不受支持/缺失/含糊/溢出的输入失败。声明的能力描述已实现的公开合同，不隐含宿主或 native 验收。
-
-规范源 ID `com.mh160.koma`；漫画身份 `mh160:<原 slug>`，章节身份 `mh160ch:<原公开路径>`，页身份 `page:mh160:<原章节路径>:<1基索引>`。上游目录顺序保留，chapterNumber 保持 null。
-
-图片请求使用源官网的 Referer 和 Origin，封面与正文共用该请求合同；图片 URL 与作品、章节身份保持不变。
+老牌中文漫画书库，按内地、港台、日韩与欧美分类收录网络小说改编长篇与日本少年漫画译本（部分章节受原站访问限制）。
 
 ## 0.1.5 原源序与首次未读
 

@@ -28,7 +28,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "数码宝贝官网发布的《DIGIMON DREAMERS》中文版，由薮野展也绘制，以少年鼓堂律与脉冲兽为主角。",
+    description: "万代数码宝贝官网连载的《DIGIMON DREAMERS》官方中文版，由薮野展也绘制，围绕少年鼓堂律与脉冲兽的搭档日常展开。",
     content_rating: "safe",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

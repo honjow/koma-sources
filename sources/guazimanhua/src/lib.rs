@@ -21,7 +21,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "瓜子漫画主打中国大陆奇幻、修炼与重生题材的长篇网络连载，同时也收录日本与韩国漫画的中文译本。",
+    description: "主打中国大陆奇幻、修炼与系统逆袭长篇的中文漫画网（如《一人之下》《斗罗大陆4终极斗罗》《我是大神仙》），并收日韩漫画中文译本。",
     content_rating: "safe",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

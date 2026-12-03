@@ -8,7 +8,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     version: env!("CARGO_PKG_VERSION"),
     api_version: "0.2",
     author: "Koma source contributors",
-    description: "Bichinhos de Jardim is a Portuguese-language comic strip by Brazilian cartoonist Clara Gomes. Its characters are small creatures found in a garden. The strip appeared in Tribuna de Petrópolis and Diário do Vale and began running in O Globo in 2010.",
+    description: "Portuguese-language comic strip by Brazilian cartoonist Clara Gomes starring garden insects and small creatures, syndicated in O Globo since 2010.",
     content_rating: "safe",
 };
 const METADATA: &[u8] = include_bytes!("../metadata.json");

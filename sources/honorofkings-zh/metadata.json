@@ -4,11 +4,11 @@
     "defaultLocale": "zh-Hans",
     "texts": {
       "description": {
-        "zh-Hans": "《王者荣耀》世界观体验站是腾讯的官方中文设定网站，刊载以游戏角色及其背景为主题的漫画短篇与连载。",
-        "zh-Hant": "《王者榮耀》世界觀體驗站是騰訊的官方中文設定網站，刊載以遊戲角色及其背景為主題的漫畫短篇與連載。",
-        "en": "Tencent’s official Chinese-language Honor of Kings lore site publishes comic shorts and serials about the game’s characters and their backstories.",
-        "ja": "テンセントの『Honor of Kings』公式世界観サイトは、中国語でゲームの登場人物とその背景を描く漫画の短編や連載を掲載する。",
-        "ko": "텐센트의 《왕자영요》 공식 중국어 세계관 사이트는 게임 캐릭터와 그 배경을 다룬 단편 만화와 연재작을 게재한다."
+        "zh-Hans": "腾讯《王者荣耀》官方中文世界观设定站，刊载围绕游戏英雄人物与阵营背景展开的官方漫画短篇与连载。",
+        "zh-Hant": "騰訊《王者榮耀》官方中文世界觀設定站，刊載圍繞遊戲英雄人物與陣營背景展開的官方漫畫短篇與連載。",
+        "en": "Tencent's official Chinese Honor of Kings lore portal publishing official short comics and serials on game heroes and regional backstories.",
+        "ja": "テンセント『Honor of Kings（王者栄耀）』の公式中国語世界観サイト。ゲーム英雄や陣営の背景を描く公式漫画を掲載する。",
+        "ko": "텐센트 《왕자영요》 공식 중국어 세계관 포털로, 게임 영웅과 진영의 배경 이야기를 다룬 공식 만화 단편과 연재작을 게재한다."
       }
     }
   },
@@ -17,21 +17,21 @@
     "defaultLocale": "zh-Hans",
     "messages": {
       "source.description": {
-        "zh-Hans": "《王者荣耀》世界观体验站是腾讯的官方中文设定网站，刊载以游戏角色及其背景为主题的漫画短篇与连载。",
-        "zh-Hant": "《王者榮耀》世界觀體驗站是騰訊的官方中文設定網站，刊載以遊戲角色及其背景為主題的漫畫短篇與連載。",
-        "en": "Tencent’s official Chinese-language Honor of Kings lore site publishes comic shorts and serials about the game’s characters and their backstories.",
-        "ja": "テンセントの『Honor of Kings』公式世界観サイトは、中国語でゲームの登場人物とその背景を描く漫画の短編や連載を掲載する。",
-        "ko": "텐센트의 《왕자영요》 공식 중국어 세계관 사이트는 게임 캐릭터와 그 배경을 다룬 단편 만화와 연재작을 게재한다."
+        "zh-Hans": "腾讯《王者荣耀》官方中文世界观设定站，刊载围绕游戏英雄人物与阵营背景展开的官方漫画短篇与连载。",
+        "zh-Hant": "騰訊《王者榮耀》官方中文世界觀設定站，刊載圍繞遊戲英雄人物與陣營背景展開的官方漫畫短篇與連載。",
+        "en": "Tencent's official Chinese Honor of Kings lore portal publishing official short comics and serials on game heroes and regional backstories.",
+        "ja": "テンセント『Honor of Kings（王者栄耀）』の公式中国語世界観サイト。ゲーム英雄や陣営の背景を描く公式漫画を掲載する。",
+        "ko": "텐센트 《왕자영요》 공식 중국어 세계관 포털로, 게임 영웅과 진영의 배경 이야기를 다룬 공식 만화 단편과 연재작을 게재한다."
       }
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "《王者荣耀》世界观体验站是腾讯的官方中文设定网站，刊载以游戏角色及其背景为主题的漫画短篇与连载。",
-    "zh-Hant": "《王者榮耀》世界觀體驗站是騰訊的官方中文設定網站，刊載以遊戲角色及其背景為主題的漫畫短篇與連載。",
-    "en": "Tencent’s official Chinese-language Honor of Kings lore site publishes comic shorts and serials about the game’s characters and their backstories.",
-    "ja": "テンセントの『Honor of Kings』公式世界観サイトは、中国語でゲームの登場人物とその背景を描く漫画の短編や連載を掲載する。",
-    "ko": "텐센트의 《왕자영요》 공식 중국어 세계관 사이트는 게임 캐릭터와 그 배경을 다룬 단편 만화와 연재작을 게재한다."
+    "zh-Hans": "腾讯《王者荣耀》官方中文世界观设定站，刊载围绕游戏英雄人物与阵营背景展开的官方漫画短篇与连载。",
+    "zh-Hant": "騰訊《王者榮耀》官方中文世界觀設定站，刊載圍繞遊戲英雄人物與陣營背景展開的官方漫畫短篇與連載。",
+    "en": "Tencent's official Chinese Honor of Kings lore portal publishing official short comics and serials on game heroes and regional backstories.",
+    "ja": "テンセント『Honor of Kings（王者栄耀）』の公式中国語世界観サイト。ゲーム英雄や陣営の背景を描く公式漫画を掲載する。",
+    "ko": "텐센트 《왕자영요》 공식 중국어 세계관 포털로, 게임 영웅과 진영의 배경 이야기를 다룬 공식 만화 단편과 연재작을 게재한다."
   },
-  "version": "0.1.6",
+  "version": "0.1.7",
   "homepage": "https://pvp.qq.com/ip/"
 }

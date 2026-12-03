@@ -30,7 +30,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "動漫屋（DM5）收錄中國原創網路漫畫、香港武俠漫畫及日本漫畫中文譯本，兼顧更新連載與完結舊作。",
+    description: "歷史悠久的綜合中文漫畫站點，匯集《妖神記》等國產仙俠長篇、《王者天下》等日漫漢化與《古惑仔》等香港武俠連載，支援原站章節評論。",
     content_rating: "nsfw",
 };
 

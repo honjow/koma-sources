@@ -1,5 +1,5 @@
 {
-  "version": "0.1.8",
+  "version": "0.1.9",
   "comments": {
     "version": 1,
     "scopes": [
@@ -17,31 +17,31 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "漫本是中国原创网络漫画发行平台，刊载本土漫画工作室的长篇连载，题材包括武侠、玄幻与言情。",
-        "zh-Hant": "漫本是中國原創網路漫畫發行平台，刊載本土漫畫工作室的長篇連載，題材包括武俠、玄幻與言情。",
-        "en": "Manben is a Chinese publisher of original webcomics, including long-running martial arts, fantasy and romance series by local studios.",
-        "ja": "漫本は中国のオリジナルウェブ漫画配信サイト。国内の制作スタジオによる武侠、ファンタジー、恋愛などの長期連載を掲載する。",
-        "ko": "만번은 중국의 오리지널 웹 만화 발행 플랫폼으로, 현지 만화 제작사의 무협, 판타지, 로맨스 장편 연재작을 게재한다."
+        "zh-Hans": "中国原创网络漫画发行平台，刊载《山海逆战》《妖神记》《少帅你老婆又跑了》等本土工作室武侠、玄幻与言情长篇，附带章节评论。",
+        "zh-Hant": "中國原創網路漫畫發行平台，刊載《山海逆戰》《妖神記》《少帥你老婆又跑了》等本土工作室武俠、玄幻與言情長篇，附帶章節評論。",
+        "en": "Chinese original webcomic publisher carrying studio-produced martial arts, fantasy, and romance serials such as Tales of Demons and Gods, with site comments.",
+        "ja": "中国オリジナルウェブ漫画配信プラットフォーム。『妖神記』『山海逆戦』など国内スタジオによる武侠・ファンタジー・恋愛長編を掲載し、コメントに対応。",
+        "ko": "중국 오리지널 웹만화 발행 플랫폼으로, 《요신기》《산해역전》 등 현지 스튜디오의 무협·판타지·로맨스 장편을 연재하며 댓글을 지원한다."
       }
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "漫本是中国原创网络漫画发行平台，刊载本土漫画工作室的长篇连载，题材包括武侠、玄幻与言情。",
-    "zh-Hant": "漫本是中國原創網路漫畫發行平台，刊載本土漫畫工作室的長篇連載，題材包括武俠、玄幻與言情。",
-    "en": "Manben is a Chinese publisher of original webcomics, including long-running martial arts, fantasy and romance series by local studios.",
-    "ja": "漫本は中国のオリジナルウェブ漫画配信サイト。国内の制作スタジオによる武侠、ファンタジー、恋愛などの長期連載を掲載する。",
-    "ko": "만번은 중국의 오리지널 웹 만화 발행 플랫폼으로, 현지 만화 제작사의 무협, 판타지, 로맨스 장편 연재작을 게재한다."
+    "zh-Hans": "中国原创网络漫画发行平台，刊载《山海逆战》《妖神记》《少帅你老婆又跑了》等本土工作室武侠、玄幻与言情长篇，附带章节评论。",
+    "zh-Hant": "中國原創網路漫畫發行平台，刊載《山海逆戰》《妖神記》《少帥你老婆又跑了》等本土工作室武俠、玄幻與言情長篇，附帶章節評論。",
+    "en": "Chinese original webcomic publisher carrying studio-produced martial arts, fantasy, and romance serials such as Tales of Demons and Gods, with site comments.",
+    "ja": "中国オリジナルウェブ漫画配信プラットフォーム。『妖神記』『山海逆戦』など国内スタジオによる武侠・ファンタジー・恋愛長編を掲載し、コメントに対応。",
+    "ko": "중국 오리지널 웹만화 발행 플랫폼으로, 《요신기》《산해역전》 등 현지 스튜디오의 무협·판타지·로맨스 장편을 연재하며 댓글을 지원한다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hant",
     "texts": {
       "description": {
-        "zh-Hans": "漫本是中国原创网络漫画发行平台，刊载本土漫画工作室的长篇连载，题材包括武侠、玄幻与言情。",
-        "zh-Hant": "漫本是中國原創網路漫畫發行平台，刊載本土漫畫工作室的長篇連載，題材包括武俠、玄幻與言情。",
-        "en": "Manben is a Chinese publisher of original webcomics, including long-running martial arts, fantasy and romance series by local studios.",
-        "ja": "漫本は中国のオリジナルウェブ漫画配信サイト。国内の制作スタジオによる武侠、ファンタジー、恋愛などの長期連載を掲載する。",
-        "ko": "만번은 중국의 오리지널 웹 만화 발행 플랫폼으로, 현지 만화 제작사의 무협, 판타지, 로맨스 장편 연재작을 게재한다."
+        "zh-Hans": "中国原创网络漫画发行平台，刊载《山海逆战》《妖神记》《少帅你老婆又跑了》等本土工作室武侠、玄幻与言情长篇，附带章节评论。",
+        "zh-Hant": "中國原創網路漫畫發行平台，刊載《山海逆戰》《妖神記》《少帥你老婆又跑了》等本土工作室武俠、玄幻與言情長篇，附帶章節評論。",
+        "en": "Chinese original webcomic publisher carrying studio-produced martial arts, fantasy, and romance serials such as Tales of Demons and Gods, with site comments.",
+        "ja": "中国オリジナルウェブ漫画配信プラットフォーム。『妖神記』『山海逆戦』など国内スタジオによる武侠・ファンタジー・恋愛長編を掲載し、コメントに対応。",
+        "ko": "중국 오리지널 웹만화 발행 플랫폼으로, 《요신기》《산해역전》 등 현지 스튜디오의 무협·판타지·로맨스 장편을 연재하며 댓글을 지원한다."
       }
     }
   }

@@ -35,32 +35,32 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "绅士会所收录动画与游戏角色主题的中文真人角色扮演摄影图集，包含 R-15 与 R-18 成人向内容。",
-        "zh-Hant": "紳士會所收錄動畫與遊戲角色主題的中文真人角色扮演攝影圖集，包含 R-15 與 R-18 成人向內容。",
-        "en": "HentaiClub publishes Chinese cosplay photography galleries featuring anime and game characters across R-15 and R-18 adult ratings.",
-        "ja": "紳士会所（HentaiClub）はアニメ・ゲームキャラクターのコスプレ写真集を収録する中国語ギャラリーで、R-15およびR-18指定の成人向けセットを含む。",
-        "ko": "신사회소(HentaiClub)는 애니메이션·게임 캐릭터 코스프레 화보집을 수록한 중국어 갤러리로 R-15 및 R-18 성인용 콘텐츠를 포함한다."
+        "zh-Hans": "中文角色扮演与二次元主题成人摄影图库，按题材标签划分 R-15 与 R-18 分区，每部套图整册打包浏览。",
+        "zh-Hant": "中文角色扮演與二次元主題成人攝影圖庫，按題材標籤劃分 R-15 與 R-18 分區，每部套圖整冊打包瀏覽。",
+        "en": "Chinese cosplay and ACG-themed adult photography archive tagged across R-15 and R-18 ratings, presenting each photo set as a single volume.",
+        "ja": "アニメ・ゲームキャラクターのコスプレ写真集をタグおよびR-15／R-18区分で整理した中国語ギャラリー。セット単位で一冊として収録。",
+        "ko": "애니·게임 캐릭터 코스프레 화보 세트를 태그와 R-15/R-18 등급별로 분류해 권 단위로 제공하는 중국어 사진 아카이브다."
       }
     }
   },
-  "version": "0.1.12",
+  "version": "0.1.13",
   "localizedDescriptions": {
-    "zh-Hans": "绅士会所收录动画与游戏角色主题的中文真人角色扮演摄影图集，包含 R-15 与 R-18 成人向内容。",
-    "zh-Hant": "紳士會所收錄動畫與遊戲角色主題的中文真人角色扮演攝影圖集，包含 R-15 與 R-18 成人向內容。",
-    "en": "HentaiClub publishes Chinese cosplay photography galleries featuring anime and game characters across R-15 and R-18 adult ratings.",
-    "ja": "紳士会所（HentaiClub）はアニメ・ゲームキャラクターのコスプレ写真集を収録する中国語ギャラリーで、R-15およびR-18指定の成人向けセットを含む。",
-    "ko": "신사회소(HentaiClub)는 애니메이션·게임 캐릭터 코스프레 화보집을 수록한 중국어 갤러리로 R-15 및 R-18 성인용 콘텐츠를 포함한다."
+    "zh-Hans": "中文角色扮演与二次元主题成人摄影图库，按题材标签划分 R-15 与 R-18 分区，每部套图整册打包浏览。",
+    "zh-Hant": "中文角色扮演與二次元主題成人攝影圖庫，按題材標籤劃分 R-15 與 R-18 分區，每部套圖整冊打包瀏覽。",
+    "en": "Chinese cosplay and ACG-themed adult photography archive tagged across R-15 and R-18 ratings, presenting each photo set as a single volume.",
+    "ja": "アニメ・ゲームキャラクターのコスプレ写真集をタグおよびR-15／R-18区分で整理した中国語ギャラリー。セット単位で一冊として収録。",
+    "ko": "애니·게임 캐릭터 코스프레 화보 세트를 태그와 R-15/R-18 등급별로 분류해 권 단위로 제공하는 중국어 사진 아카이브다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hant",
     "texts": {
       "description": {
-        "zh-Hans": "绅士会所收录动画与游戏角色主题的中文真人角色扮演摄影图集，包含 R-15 与 R-18 成人向内容。",
-        "zh-Hant": "紳士會所收錄動畫與遊戲角色主題的中文真人角色扮演攝影圖集，包含 R-15 與 R-18 成人向內容。",
-        "en": "HentaiClub publishes Chinese cosplay photography galleries featuring anime and game characters across R-15 and R-18 adult ratings.",
-        "ja": "紳士会所（HentaiClub）はアニメ・ゲームキャラクターのコスプレ写真集を収録する中国語ギャラリーで、R-15およびR-18指定の成人向けセットを含む。",
-        "ko": "신사회소(HentaiClub)는 애니메이션·게임 캐릭터 코스프레 화보집을 수록한 중국어 갤러리로 R-15 및 R-18 성인용 콘텐츠를 포함한다."
+        "zh-Hans": "中文角色扮演与二次元主题成人摄影图库，按题材标签划分 R-15 与 R-18 分区，每部套图整册打包浏览。",
+        "zh-Hant": "中文角色扮演與二次元主題成人攝影圖庫，按題材標籤劃分 R-15 與 R-18 分區，每部套圖整冊打包瀏覽。",
+        "en": "Chinese cosplay and ACG-themed adult photography archive tagged across R-15 and R-18 ratings, presenting each photo set as a single volume.",
+        "ja": "アニメ・ゲームキャラクターのコスプレ写真集をタグおよびR-15／R-18区分で整理した中国語ギャラリー。セット単位で一冊として収録。",
+        "ko": "애니·게임 캐릭터 코스프레 화보 세트를 태그와 R-15/R-18 등급별로 분류해 권 단위로 제공하는 중국어 사진 아카이브다."
       }
     }
   }

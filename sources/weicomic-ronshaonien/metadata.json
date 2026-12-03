@@ -14,33 +14,33 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "《隆少年》是台湾漫画作者 ULTIMATE 创作的繁体中文短篇，发表于创意漫画大乱斗平台。",
-        "zh-Hant": "《隆少年》是臺灣漫畫作者 ULTIMATE 創作的繁體中文短篇，發表於創意漫畫大亂鬥平台。",
-        "en": "Rong Shao Nien is a short Traditional Chinese comic by Taiwanese artist ULTIMATE, published on the WeiComic platform.",
-        "ja": "『隆少年』は台湾の漫画家ULTIMATEによる繁体字中国語の短編漫画。創意漫畫大亂鬥で発表された。",
-        "ko": "《隆少年》은 대만 만화가 ULTIMATE가 창의만화대난투에 발표한 번체 중국어 단편 만화다."
+        "zh-Hans": "台湾漫画作者 ULTIMATE 发表于创意漫画大乱斗（WeiComic）平台的繁体中文短篇漫画《隆少年》。",
+        "zh-Hant": "台灣漫畫作者 ULTIMATE 發表於創意漫畫大亂鬥（WeiComic）平台的繁體中文短篇漫畫《隆少年》。",
+        "en": "Traditional Chinese short comic Rong Shao Nien by Taiwanese creator ULTIMATE, published on the WeiComic platform.",
+        "ja": "台湾の漫画家ULTIMATEが創意漫畫大亂鬥（WeiComic）で発表した繁体字中国語の短編漫画『隆少年』。",
+        "ko": "대만 만화가 ULTIMATE가 창의만화대난투(WeiComic) 플랫폼에 발표한 번체 중국어 단편 만화 《융소년》이다."
       }
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "《隆少年》是台湾漫画作者 ULTIMATE 创作的繁体中文短篇，发表于创意漫画大乱斗平台。",
-    "zh-Hant": "《隆少年》是臺灣漫畫作者 ULTIMATE 創作的繁體中文短篇，發表於創意漫畫大亂鬥平台。",
-    "en": "Rong Shao Nien is a short Traditional Chinese comic by Taiwanese artist ULTIMATE, published on the WeiComic platform.",
-    "ja": "『隆少年』は台湾の漫画家ULTIMATEによる繁体字中国語の短編漫画。創意漫畫大亂鬥で発表された。",
-    "ko": "《隆少年》은 대만 만화가 ULTIMATE가 창의만화대난투에 발표한 번체 중국어 단편 만화다."
+    "zh-Hans": "台湾漫画作者 ULTIMATE 发表于创意漫画大乱斗（WeiComic）平台的繁体中文短篇漫画《隆少年》。",
+    "zh-Hant": "台灣漫畫作者 ULTIMATE 發表於創意漫畫大亂鬥（WeiComic）平台的繁體中文短篇漫畫《隆少年》。",
+    "en": "Traditional Chinese short comic Rong Shao Nien by Taiwanese creator ULTIMATE, published on the WeiComic platform.",
+    "ja": "台湾の漫画家ULTIMATEが創意漫畫大亂鬥（WeiComic）で発表した繁体字中国語の短編漫画『隆少年』。",
+    "ko": "대만 만화가 ULTIMATE가 창의만화대난투(WeiComic) 플랫폼에 발표한 번체 중국어 단편 만화 《융소년》이다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hant",
     "texts": {
       "description": {
-        "zh-Hans": "《隆少年》是台湾漫画作者 ULTIMATE 创作的繁体中文短篇，发表于创意漫画大乱斗平台。",
-        "zh-Hant": "《隆少年》是臺灣漫畫作者 ULTIMATE 創作的繁體中文短篇，發表於創意漫畫大亂鬥平台。",
-        "en": "Rong Shao Nien is a short Traditional Chinese comic by Taiwanese artist ULTIMATE, published on the WeiComic platform.",
-        "ja": "『隆少年』は台湾の漫画家ULTIMATEによる繁体字中国語の短編漫画。創意漫畫大亂鬥で発表された。",
-        "ko": "《隆少年》은 대만 만화가 ULTIMATE가 창의만화대난투에 발표한 번체 중국어 단편 만화다."
+        "zh-Hans": "台湾漫画作者 ULTIMATE 发表于创意漫画大乱斗（WeiComic）平台的繁体中文短篇漫画《隆少年》。",
+        "zh-Hant": "台灣漫畫作者 ULTIMATE 發表於創意漫畫大亂鬥（WeiComic）平台的繁體中文短篇漫畫《隆少年》。",
+        "en": "Traditional Chinese short comic Rong Shao Nien by Taiwanese creator ULTIMATE, published on the WeiComic platform.",
+        "ja": "台湾の漫画家ULTIMATEが創意漫畫大亂鬥（WeiComic）で発表した繁体字中国語の短編漫画『隆少年』。",
+        "ko": "대만 만화가 ULTIMATE가 창의만화대난투(WeiComic) 플랫폼에 발표한 번체 중국어 단편 만화 《융소년》이다."
       }
     }
   },
-  "version": "0.1.9"
+  "version": "0.1.10"
 }

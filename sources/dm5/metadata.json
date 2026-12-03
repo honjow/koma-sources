@@ -1,22 +1,22 @@
 {
-  "version": "0.1.38",
+  "version": "0.1.39",
   "localizedDescriptions": {
-    "zh-Hans": "动漫屋（DM5）收录中国原创网络漫画、香港武侠漫画及日本漫画中文译本，兼顾更新连载与完结旧作。",
-    "zh-Hant": "動漫屋（DM5）收錄中國原創網路漫畫、香港武俠漫畫及日本漫畫中文譯本，兼顧更新連載與完結舊作。",
-    "en": "DM5 is a Chinese manga library collecting original Chinese webcomics, Hong Kong martial-arts titles, and Japanese manga translations across both ongoing and completed series.",
-    "ja": "動漫屋（DM5）は中国オリジナルウェブコミック、香港武侠漫画、日本漫画の中国語翻訳版を収録し、連載中作品と完結済み旧作の両方を扱う。",
-    "ko": "동만옥(DM5)은 중국 오리지널 웹코믹, 홍콩 무협 만화, 일본 만화의 중국어 번역본을 수록하며 연재작과 완결 구작을 모두 제공한다."
+    "zh-Hans": "历史悠久的综合中文漫画站点，汇集《妖神记》等国产仙侠长篇、《王者天下》等日漫汉化与《古惑仔》等香港武侠连载，支持原站章节评论。",
+    "zh-Hant": "歷史悠久的綜合中文漫畫站點，匯集《妖神記》等國產仙俠長篇、《王者天下》等日漫漢化與《古惑仔》等香港武俠連載，支援原站章節評論。",
+    "en": "Long-standing Chinese manga portal uniting Chinese xianxia serials (Tales of Demons and Gods), Japanese manga (Kingdom), and Hong Kong wuxia (Teddy Boy), with chapter comments.",
+    "ja": "『妖神記』などの中国長編、『キングダム』等の日本漫画、『古惑仔』などの香港武侠連載を網羅する老舗総合サイト（章別コメント対応）。",
+    "ko": "《요신기》 같은 중국 선협 장편, 《킹덤》 등 일본 만화, 《고혹자》 등 홍콩 무협 연재작을 아우르는 종합 포털로 회차 댓글을 지원한다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hant",
     "texts": {
       "description": {
-        "zh-Hans": "动漫屋（DM5）收录中国原创网络漫画、香港武侠漫画及日本漫画中文译本，兼顾更新连载与完结旧作。",
-        "zh-Hant": "動漫屋（DM5）收錄中國原創網路漫畫、香港武俠漫畫及日本漫畫中文譯本，兼顧更新連載與完結舊作。",
-        "en": "DM5 is a Chinese manga library collecting original Chinese webcomics, Hong Kong martial-arts titles, and Japanese manga translations across both ongoing and completed series.",
-        "ja": "動漫屋（DM5）は中国オリジナルウェブコミック、香港武侠漫画、日本漫画の中国語翻訳版を収録し、連載中作品と完結済み旧作の両方を扱う。",
-        "ko": "동만옥(DM5)은 중국 오리지널 웹코믹, 홍콩 무협 만화, 일본 만화의 중국어 번역본을 수록하며 연재작과 완결 구작을 모두 제공한다."
+        "zh-Hans": "历史悠久的综合中文漫画站点，汇集《妖神记》等国产仙侠长篇、《王者天下》等日漫汉化与《古惑仔》等香港武侠连载，支持原站章节评论。",
+        "zh-Hant": "歷史悠久的綜合中文漫畫站點，匯集《妖神記》等國產仙俠長篇、《王者天下》等日漫漢化與《古惑仔》等香港武俠連載，支援原站章節評論。",
+        "en": "Long-standing Chinese manga portal uniting Chinese xianxia serials (Tales of Demons and Gods), Japanese manga (Kingdom), and Hong Kong wuxia (Teddy Boy), with chapter comments.",
+        "ja": "『妖神記』などの中国長編、『キングダム』等の日本漫画、『古惑仔』などの香港武侠連載を網羅する老舗総合サイト（章別コメント対応）。",
+        "ko": "《요신기》 같은 중국 선협 장편, 《킹덤》 등 일본 만화, 《고혹자》 등 홍콩 무협 연재작을 아우르는 종합 포털로 회차 댓글을 지원한다."
       }
     }
   },
@@ -56,11 +56,11 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "动漫屋（DM5）收录中国原创网络漫画、香港武侠漫画及日本漫画中文译本，兼顾更新连载与完结旧作。",
-        "zh-Hant": "動漫屋（DM5）收錄中國原創網路漫畫、香港武俠漫畫及日本漫畫中文譯本，兼顧更新連載與完結舊作。",
-        "en": "DM5 is a Chinese manga library collecting original Chinese webcomics, Hong Kong martial-arts titles, and Japanese manga translations across both ongoing and completed series.",
-        "ja": "動漫屋（DM5）は中国オリジナルウェブコミック、香港武侠漫画、日本漫画の中国語翻訳版を収録し、連載中作品と完結済み旧作の両方を扱う。",
-        "ko": "동만옥(DM5)은 중국 오리지널 웹코믹, 홍콩 무협 만화, 일본 만화의 중국어 번역본을 수록하며 연재작과 완결 구작을 모두 제공한다."
+        "zh-Hans": "历史悠久的综合中文漫画站点，汇集《妖神记》等国产仙侠长篇、《王者天下》等日漫汉化与《古惑仔》等香港武侠连载，支持原站章节评论。",
+        "zh-Hant": "歷史悠久的綜合中文漫畫站點，匯集《妖神記》等國產仙俠長篇、《王者天下》等日漫漢化與《古惑仔》等香港武俠連載，支援原站章節評論。",
+        "en": "Long-standing Chinese manga portal uniting Chinese xianxia serials (Tales of Demons and Gods), Japanese manga (Kingdom), and Hong Kong wuxia (Teddy Boy), with chapter comments.",
+        "ja": "『妖神記』などの中国長編、『キングダム』等の日本漫画、『古惑仔』などの香港武侠連載を網羅する老舗総合サイト（章別コメント対応）。",
+        "ko": "《요신기》 같은 중국 선협 장편, 《킹덤》 등 일본 만화, 《고혹자》 등 홍콩 무협 연재작을 아우르는 종합 포털로 회차 댓글을 지원한다."
       }
     }
   }

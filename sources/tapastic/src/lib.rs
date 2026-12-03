@@ -36,7 +36,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "en",
     author: "Koma",
-    description: "Tapas 是以英語為主的數位漫畫與小說平台，刊載獨立創作者投稿、平台原創及小說改編條漫。",
+    description: "以英語為主的數位漫畫與網文平台，刊載《The Beginning After the End》等小說改編條漫、簽約原創及作者投稿，支援原站評論，部分話數須付費解鎖。",
     content_rating: "unknown",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

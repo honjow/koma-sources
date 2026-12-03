@@ -15,7 +15,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     language: "zh",
     author: "Koma",
     description:
-        "MYCOMIC 彙集日本漫畫單行本與韓國條漫的簡體及繁體中文譯本，部分日漫包含卷末附篇或番外，書庫含成人向內容。",
+        "支援簡繁切換的中文漫畫書庫，兼收日本漫畫單行本（含卷末附篇或番外）與韓國長篇條漫譯本，書庫包含成人向作品。",
     content_rating: "nsfw",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

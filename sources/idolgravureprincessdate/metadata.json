@@ -10,11 +10,11 @@
     "ko": "Idol.gravureprincess.date"
   },
   "localizedDescriptions": {
-    "zh-Hans": "Idol Gravure 是日本杂志写真资料网站，收录青年漫画杂志及声优刊物的偶像与声优写真。",
-    "zh-Hant": "Idol Gravure 是日本雜誌寫真資料網站，收錄青年漫畫雜誌及聲優刊物的偶像與聲優寫真。",
-    "en": "Idol Gravure is an archive of Japanese magazine photography, collecting idol and voice actor portraits from seinen manga magazines and voice acting publications.",
-    "ja": "Idol Gravureは日本の雑誌グラビアの資料サイトで、青年漫画誌や声優誌に掲載されたアイドルや声優の写真を収録する。",
-    "ko": "Idol Gravure는 일본 잡지 화보 자료 사이트로, 청년 만화 잡지와 성우 전문지에 실린 아이돌과 성우의 사진을 수록한다."
+    "zh-Hans": "日本杂志写真资料档案站，整理青年漫画杂志及声优刊物中登场的偶像与声优成套写真。",
+    "zh-Hant": "日本雜誌寫真資料檔案站，整理青年漫畫雜誌及聲優刊物中登場的偶像與聲優成套寫真。",
+    "en": "Japanese magazine gravure archive cataloging idol and voice-actor photo spreads from seinen manga magazines and voice-acting periodicals.",
+    "ja": "青年漫画誌や声優誌に掲載されたアイドル・声優のグラビア写真を号数や人物別に整理した日本の写真資料サイト。",
+    "ko": "청년 만화 잡지와 성우 전문지에 실린 아이돌·성우 그라비아 화보를 인물과 호수별로 정리한 일본 잡지 화보 아카이브다."
   },
   "requestLimits": [
     {
@@ -38,11 +38,11 @@
         "ko": "Idol.gravureprincess.date"
       },
       "source.description": {
-        "zh-Hans": "Idol Gravure 是日本杂志写真资料网站，收录青年漫画杂志及声优刊物的偶像与声优写真。",
-        "zh-Hant": "Idol Gravure 是日本雜誌寫真資料網站，收錄青年漫畫雜誌及聲優刊物的偶像與聲優寫真。",
-        "en": "Idol Gravure is an archive of Japanese magazine photography, collecting idol and voice actor portraits from seinen manga magazines and voice acting publications.",
-        "ja": "Idol Gravureは日本の雑誌グラビアの資料サイトで、青年漫画誌や声優誌に掲載されたアイドルや声優の写真を収録する。",
-        "ko": "Idol Gravure는 일본 잡지 화보 자료 사이트로, 청년 만화 잡지와 성우 전문지에 실린 아이돌과 성우의 사진을 수록한다."
+        "zh-Hans": "日本杂志写真资料档案站，整理青年漫画杂志及声优刊物中登场的偶像与声优成套写真。",
+        "zh-Hant": "日本雜誌寫真資料檔案站，整理青年漫畫雜誌及聲優刊物中登場的偶像與聲優成套寫真。",
+        "en": "Japanese magazine gravure archive cataloging idol and voice-actor photo spreads from seinen manga magazines and voice-acting periodicals.",
+        "ja": "青年漫画誌や声優誌に掲載されたアイドル・声優のグラビア写真を号数や人物別に整理した日本の写真資料サイト。",
+        "ko": "청년 만화 잡지와 성우 전문지에 실린 아이돌·성우 그라비아 화보를 인물과 호수별로 정리한 일본 잡지 화보 아카이브다."
       },
       "listing.latest": {
         "zh-Hans": "最新发布",
@@ -130,17 +130,17 @@
       }
     }
   },
-  "version": "0.1.5",
+  "version": "0.1.6",
   "presentation": {
     "version": 1,
     "defaultLocale": "ja",
     "texts": {
       "description": {
-        "zh-Hans": "Idol Gravure 是日本杂志写真资料网站，收录青年漫画杂志及声优刊物的偶像与声优写真。",
-        "zh-Hant": "Idol Gravure 是日本雜誌寫真資料網站，收錄青年漫畫雜誌及聲優刊物的偶像與聲優寫真。",
-        "en": "Idol Gravure is an archive of Japanese magazine photography, collecting idol and voice actor portraits from seinen manga magazines and voice acting publications.",
-        "ja": "Idol Gravureは日本の雑誌グラビアの資料サイトで、青年漫画誌や声優誌に掲載されたアイドルや声優の写真を収録する。",
-        "ko": "Idol Gravure는 일본 잡지 화보 자료 사이트로, 청년 만화 잡지와 성우 전문지에 실린 아이돌과 성우의 사진을 수록한다."
+        "zh-Hans": "日本杂志写真资料档案站，整理青年漫画杂志及声优刊物中登场的偶像与声优成套写真。",
+        "zh-Hant": "日本雜誌寫真資料檔案站，整理青年漫畫雜誌及聲優刊物中登場的偶像與聲優成套寫真。",
+        "en": "Japanese magazine gravure archive cataloging idol and voice-actor photo spreads from seinen manga magazines and voice-acting periodicals.",
+        "ja": "青年漫画誌や声優誌に掲載されたアイドル・声優のグラビア写真を号数や人物別に整理した日本の写真資料サイト。",
+        "ko": "청년 만화 잡지와 성우 전문지에 실린 아이돌·성우 그라비아 화보를 인물과 호수별로 정리한 일본 잡지 화보 아카이브다."
       }
     }
   }

@@ -2,7 +2,7 @@
   "id": "com.housepets.en.koma",
   "sourceId": "com.housepets.en.koma",
   "name": "Housepets!",
-  "version": "0.1.5",
+  "version": "0.1.6",
   "language": "en",
   "homepage": "https://rickgriffinstudios.com/housepets/archive/",
   "author": "Koma source contributors",
@@ -39,11 +39,11 @@
         "ko": "Housepets!"
       },
       "description": {
-        "zh-Hans": "《Housepets!》是里克·格里芬创作的英文网络漫画，以拟人化猫狗和其他家养动物的日常生活为题材。",
-        "zh-Hant": "《Housepets!》是里克·格里芬創作的英文網路漫畫，以擬人化貓狗和其他家養動物的日常生活為題材。",
-        "en": "Housepets! is an English-language webcomic by Rick Griffin about the daily lives of anthropomorphic cats, dogs and other pets.",
-        "ja": "『Housepets!』はリック・グリフィンによる英語のウェブ漫画で、擬人化した犬や猫などのペットの日常を描く。",
-        "ko": "《Housepets!》는 릭 그리핀이 창작한 영어 웹만화로, 의인화된 개와 고양이 등 반려동물의 일상을 그린다."
+        "zh-Hans": "里克·格里芬创作的英语长期连载网络漫画，以拟人化猫狗和宠物在郊区社区的日常及超自然冒险为题材。",
+        "zh-Hant": "里克·格里芬創作的英語長期連載網路漫畫，以擬人化貓狗和寵物在郊區社區的日常及超自然冒險為題材。",
+        "en": "Long-running English webcomic by Rick Griffin following anthropomorphic cats, dogs, and neighborhood pets through daily life and supernatural arcs.",
+        "ja": "リック・グリフィンによる英語の長期連載ウェブ漫画。擬人化された犬や猫などペットたちの日常と超常的な出来事を描く。",
+        "ko": "릭 그리핀의 영어 장기 연재 웹만화로, 의인화된 개와 고양이 등 반려동물들의 일상과 초자연적 사건을 그린다."
       }
     }
   },
@@ -241,11 +241,11 @@
         "ko": "최신순"
       },
       "source.description": {
-        "zh-Hans": "《Housepets!》是里克·格里芬创作的英文网络漫画，以拟人化猫狗和其他家养动物的日常生活为题材。",
-        "zh-Hant": "《Housepets!》是里克·格里芬創作的英文網路漫畫，以擬人化貓狗和其他家養動物的日常生活為題材。",
-        "en": "Housepets! is an English-language webcomic by Rick Griffin about the daily lives of anthropomorphic cats, dogs and other pets.",
-        "ja": "『Housepets!』はリック・グリフィンによる英語のウェブ漫画で、擬人化した犬や猫などのペットの日常を描く。",
-        "ko": "《Housepets!》는 릭 그리핀이 창작한 영어 웹만화로, 의인화된 개와 고양이 등 반려동물의 일상을 그린다."
+        "zh-Hans": "里克·格里芬创作的英语长期连载网络漫画，以拟人化猫狗和宠物在郊区社区的日常及超自然冒险为题材。",
+        "zh-Hant": "里克·格里芬創作的英語長期連載網路漫畫，以擬人化貓狗和寵物在郊區社區的日常及超自然冒險為題材。",
+        "en": "Long-running English webcomic by Rick Griffin following anthropomorphic cats, dogs, and neighborhood pets through daily life and supernatural arcs.",
+        "ja": "リック・グリフィンによる英語の長期連載ウェブ漫画。擬人化された犬や猫などペットたちの日常と超常的な出来事を描く。",
+        "ko": "릭 그리핀의 영어 장기 연재 웹만화로, 의인화된 개와 고양이 등 반려동물들의 일상과 초자연적 사건을 그린다."
       },
       "status.ongoing": {
         "zh-Hans": "连载中",
@@ -280,10 +280,10 @@
     "sha256": "47b0672278dd1721220bea11ecbac1dede7e3bf0aa4128364ddced6622e78a8f"
   },
   "localizedDescriptions": {
-    "zh-Hans": "《Housepets!》是里克·格里芬创作的英文网络漫画，以拟人化猫狗和其他家养动物的日常生活为题材。",
-    "zh-Hant": "《Housepets!》是里克·格里芬創作的英文網路漫畫，以擬人化貓狗和其他家養動物的日常生活為題材。",
-    "en": "Housepets! is an English-language webcomic by Rick Griffin about the daily lives of anthropomorphic cats, dogs and other pets.",
-    "ja": "『Housepets!』はリック・グリフィンによる英語のウェブ漫画で、擬人化した犬や猫などのペットの日常を描く。",
-    "ko": "《Housepets!》는 릭 그리핀이 창작한 영어 웹만화로, 의인화된 개와 고양이 등 반려동물의 일상을 그린다."
+    "zh-Hans": "里克·格里芬创作的英语长期连载网络漫画，以拟人化猫狗和宠物在郊区社区的日常及超自然冒险为题材。",
+    "zh-Hant": "里克·格里芬創作的英語長期連載網路漫畫，以擬人化貓狗和寵物在郊區社區的日常及超自然冒險為題材。",
+    "en": "Long-running English webcomic by Rick Griffin following anthropomorphic cats, dogs, and neighborhood pets through daily life and supernatural arcs.",
+    "ja": "リック・グリフィンによる英語の長期連載ウェブ漫画。擬人化された犬や猫などペットたちの日常と超常的な出来事を描く。",
+    "ko": "릭 그리핀의 영어 장기 연재 웹만화로, 의인화된 개와 고양이 등 반려동물들의 일상과 초자연적 사건을 그린다."
   }
 }

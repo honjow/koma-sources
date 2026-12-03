@@ -74,32 +74,32 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "MangaBz 的中文目录以日本漫画译本为核心，涵盖仍在更新的长篇、已完结系列及单卷作品。",
-        "zh-Hant": "MangaBz 的中文目錄以日本漫畫譯本為核心，涵蓋仍在更新的長篇、已完結系列及單卷作品。",
-        "en": "MangaBz maintains a Chinese library focused on Japanese manga translations, spanning ongoing long serials, completed series, and single-volume releases.",
-        "ja": "MangaBz は日本漫画の中国語翻訳版を中心に、連載中の長編、完結シリーズ、単巻作品を収録している。",
-        "ko": "MangaBz는 일본 만화 중국어 번역본을 중심으로 연재 중인 장편, 완결 시리즈, 단권 작품을 수록한다."
+        "zh-Hans": "日本漫画中文汉化主站，紧跟周刊与月刊进度更新《海贼王》《一拳超人》等连载长篇、已完结系列及单卷作品。",
+        "zh-Hant": "日本漫畫中文漢化主站，緊跟週刊與月刊進度更新《海賊王》《一拳超人》等連載長篇、已完結系列及單卷作品。",
+        "en": "Chinese Japanese-manga hub keeping pace with weekly and monthly serials like One Piece and One-Punch Man alongside completed series and single volumes.",
+        "ja": "『ONE PIECE』『ワンパンマン』など週刊・月刊連載の日本漫画を中心に、完結シリーズや単巻作品まで更新の早い中国語翻訳サイト。",
+        "ko": "《원피스》《원펀맨》 등 일본 주간·월간 연재작을 빠르게 업데이트하며 완결 시리즈와 단권 작품까지 폭넓게 수록하는 일본 만화 중문 허브다."
       }
     }
   },
-  "version": "0.1.24",
+  "version": "0.1.25",
   "localizedDescriptions": {
-    "zh-Hans": "MangaBz 的中文目录以日本漫画译本为核心，涵盖仍在更新的长篇、已完结系列及单卷作品。",
-    "zh-Hant": "MangaBz 的中文目錄以日本漫畫譯本為核心，涵蓋仍在更新的長篇、已完結系列及單卷作品。",
-    "en": "MangaBz maintains a Chinese library focused on Japanese manga translations, spanning ongoing long serials, completed series, and single-volume releases.",
-    "ja": "MangaBz は日本漫画の中国語翻訳版を中心に、連載中の長編、完結シリーズ、単巻作品を収録している。",
-    "ko": "MangaBz는 일본 만화 중국어 번역본을 중심으로 연재 중인 장편, 완결 시리즈, 단권 작품을 수록한다."
+    "zh-Hans": "日本漫画中文汉化主站，紧跟周刊与月刊进度更新《海贼王》《一拳超人》等连载长篇、已完结系列及单卷作品。",
+    "zh-Hant": "日本漫畫中文漢化主站，緊跟週刊與月刊進度更新《海賊王》《一拳超人》等連載長篇、已完結系列及單卷作品。",
+    "en": "Chinese Japanese-manga hub keeping pace with weekly and monthly serials like One Piece and One-Punch Man alongside completed series and single volumes.",
+    "ja": "『ONE PIECE』『ワンパンマン』など週刊・月刊連載の日本漫画を中心に、完結シリーズや単巻作品まで更新の早い中国語翻訳サイト。",
+    "ko": "《원피스》《원펀맨》 등 일본 주간·월간 연재작을 빠르게 업데이트하며 완결 시리즈와 단권 작품까지 폭넓게 수록하는 일본 만화 중문 허브다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hant",
     "texts": {
       "description": {
-        "zh-Hans": "MangaBz 的中文目录以日本漫画译本为核心，涵盖仍在更新的长篇、已完结系列及单卷作品。",
-        "zh-Hant": "MangaBz 的中文目錄以日本漫畫譯本為核心，涵蓋仍在更新的長篇、已完結系列及單卷作品。",
-        "en": "MangaBz maintains a Chinese library focused on Japanese manga translations, spanning ongoing long serials, completed series, and single-volume releases.",
-        "ja": "MangaBz は日本漫画の中国語翻訳版を中心に、連載中の長編、完結シリーズ、単巻作品を収録している。",
-        "ko": "MangaBz는 일본 만화 중국어 번역본을 중심으로 연재 중인 장편, 완결 시리즈, 단권 작품을 수록한다."
+        "zh-Hans": "日本漫画中文汉化主站，紧跟周刊与月刊进度更新《海贼王》《一拳超人》等连载长篇、已完结系列及单卷作品。",
+        "zh-Hant": "日本漫畫中文漢化主站，緊跟週刊與月刊進度更新《海賊王》《一拳超人》等連載長篇、已完結系列及單卷作品。",
+        "en": "Chinese Japanese-manga hub keeping pace with weekly and monthly serials like One Piece and One-Punch Man alongside completed series and single volumes.",
+        "ja": "『ONE PIECE』『ワンパンマン』など週刊・月刊連載の日本漫画を中心に、完結シリーズや単巻作品まで更新の早い中国語翻訳サイト。",
+        "ko": "《원피스》《원펀맨》 등 일본 주간·월간 연재작을 빠르게 업데이트하며 완결 시리즈와 단권 작품까지 폭넓게 수록하는 일본 만화 중문 허브다."
       }
     }
   }

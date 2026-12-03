@@ -16,32 +16,32 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "Tapas 是以英语为主的数字漫画与小说平台，刊载独立创作者投稿、平台原创及小说改编条漫。",
-        "zh-Hant": "Tapas 是以英語為主的數位漫畫與小說平台，刊載獨立創作者投稿、平台原創及小說改編條漫。",
-        "en": "Tapas is a primarily English-language digital comics and fiction platform that publishes community submissions, Tapas Originals and webcomic adaptations of novels.",
-        "ja": "Tapasは英語を主とするデジタル漫画・小説プラットフォームで、個人作家の投稿作品、独自の連載、小説を原作とする縦読み漫画を掲載する。",
-        "ko": "Tapas는 영어를 주로 사용하는 디지털 만화·소설 플랫폼으로, 독립 창작자의 투고작과 자체 오리지널, 소설을 각색한 웹툰을 싣는다."
+        "zh-Hans": "以英语为主的数字漫画与网文平台，刊载《The Beginning After the End》等小说改编条漫、签约原创及作者投稿，支持原站评论，部分话数须付费解锁。",
+        "zh-Hant": "以英語為主的數位漫畫與網文平台，刊載《The Beginning After the End》等小說改編條漫、簽約原創及作者投稿，支援原站評論，部分話數須付費解鎖。",
+        "en": "Primarily English-language webcomic and fiction platform carrying Tapas Originals, creator submissions, and novel adaptations such as The Beginning After the End, with comments and paid episodes.",
+        "ja": "英語圏中心のデジタル漫画・小説プラットフォーム。『The Beginning After the End』などの小説コミカライズやオリジナル連載を掲載（有料話・コメント対応）。",
+        "ko": "영어권 중심 디지털 만화·웹소설 플랫폼으로, 《끝이 아닌 시작》 등 소설 각색 웹툰과 오리지널·투고작을 수록하며 댓글과 유료 회차가 있다."
       }
     }
   },
-  "version": "0.1.9",
+  "version": "0.1.10",
   "localizedDescriptions": {
-    "zh-Hans": "Tapas 是以英语为主的数字漫画与小说平台，刊载独立创作者投稿、平台原创及小说改编条漫。",
-    "zh-Hant": "Tapas 是以英語為主的數位漫畫與小說平台，刊載獨立創作者投稿、平台原創及小說改編條漫。",
-    "en": "Tapas is a primarily English-language digital comics and fiction platform that publishes community submissions, Tapas Originals and webcomic adaptations of novels.",
-    "ja": "Tapasは英語を主とするデジタル漫画・小説プラットフォームで、個人作家の投稿作品、独自の連載、小説を原作とする縦読み漫画を掲載する。",
-    "ko": "Tapas는 영어를 주로 사용하는 디지털 만화·소설 플랫폼으로, 독립 창작자의 투고작과 자체 오리지널, 소설을 각색한 웹툰을 싣는다."
+    "zh-Hans": "以英语为主的数字漫画与网文平台，刊载《The Beginning After the End》等小说改编条漫、签约原创及作者投稿，支持原站评论，部分话数须付费解锁。",
+    "zh-Hant": "以英語為主的數位漫畫與網文平台，刊載《The Beginning After the End》等小說改編條漫、簽約原創及作者投稿，支援原站評論，部分話數須付費解鎖。",
+    "en": "Primarily English-language webcomic and fiction platform carrying Tapas Originals, creator submissions, and novel adaptations such as The Beginning After the End, with comments and paid episodes.",
+    "ja": "英語圏中心のデジタル漫画・小説プラットフォーム。『The Beginning After the End』などの小説コミカライズやオリジナル連載を掲載（有料話・コメント対応）。",
+    "ko": "영어권 중심 디지털 만화·웹소설 플랫폼으로, 《끝이 아닌 시작》 등 소설 각색 웹툰과 오리지널·투고작을 수록하며 댓글과 유료 회차가 있다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hant",
     "texts": {
       "description": {
-        "zh-Hans": "Tapas 是以英语为主的数字漫画与小说平台，刊载独立创作者投稿、平台原创及小说改编条漫。",
-        "zh-Hant": "Tapas 是以英語為主的數位漫畫與小說平台，刊載獨立創作者投稿、平台原創及小說改編條漫。",
-        "en": "Tapas is a primarily English-language digital comics and fiction platform that publishes community submissions, Tapas Originals and webcomic adaptations of novels.",
-        "ja": "Tapasは英語を主とするデジタル漫画・小説プラットフォームで、個人作家の投稿作品、独自の連載、小説を原作とする縦読み漫画を掲載する。",
-        "ko": "Tapas는 영어를 주로 사용하는 디지털 만화·소설 플랫폼으로, 독립 창작자의 투고작과 자체 오리지널, 소설을 각색한 웹툰을 싣는다."
+        "zh-Hans": "以英语为主的数字漫画与网文平台，刊载《The Beginning After the End》等小说改编条漫、签约原创及作者投稿，支持原站评论，部分话数须付费解锁。",
+        "zh-Hant": "以英語為主的數位漫畫與網文平台，刊載《The Beginning After the End》等小說改編條漫、簽約原創及作者投稿，支援原站評論，部分話數須付費解鎖。",
+        "en": "Primarily English-language webcomic and fiction platform carrying Tapas Originals, creator submissions, and novel adaptations such as The Beginning After the End, with comments and paid episodes.",
+        "ja": "英語圏中心のデジタル漫画・小説プラットフォーム。『The Beginning After the End』などの小説コミカライズやオリジナル連載を掲載（有料話・コメント対応）。",
+        "ko": "영어권 중심 디지털 만화·웹소설 플랫폼으로, 《끝이 아닌 시작》 등 소설 각색 웹툰과 오리지널·투고작을 수록하며 댓글과 유료 회차가 있다."
       }
     }
   }

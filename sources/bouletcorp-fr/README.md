@@ -1,6 +1,6 @@
 # Bouletcorp
 
-Bouletcorp 是法国漫画家 Boulet 于 2004 年创办的法语漫画博客。站内收录图文漫画《Notes》和短篇条漫《Rogatons》。
+法国漫画家 Boulet 于 2004 年创办的法语个人漫画博客，收录长期随笔日记《Notes》与短篇四格/条漫集锦《Rogatons》。
 
 ## 移植前的源码对照
 

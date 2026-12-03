@@ -23,32 +23,32 @@
     "defaultLocale": "zh-Hans",
     "messages": {
       "source.description": {
-        "zh-Hans": "爱看漫（IKMMH）的中文目录收录中国玄幻连载与韩国奇幻条漫译本，包含成人向作品，部分地区受原站访问限制。",
-        "zh-Hant": "愛看漫（IKMMH）的中文目錄收錄中國玄幻連載與韓國奇幻條漫譯本，包含成人向作品，部分地區受原站訪問限制。",
-        "en": "IKMMH lists Chinese xuanhuan webcomics and translated Korean fantasy webtoons, including adult titles, with regional access restrictions applied by the origin host.",
-        "ja": "愛看漫（IKMMH）は中国の玄幻連載および韓国ファンタジー・ウェブトゥーンの中国語訳を収め、成人向け作品や一部地域のアクセス制限がある。",
-        "ko": "아이칸만(IKMMH)은 중국 현환 연재작과 한국 판타지 웹툰 번역본을 수록하며 성인용 작품과 일부 지역 접근 제한을 포함한다."
+        "zh-Hans": "中文综合及成人向漫画目录，收录中国玄幻长篇连载与韩国奇幻条漫译本，部分地区受原站访问限制。",
+        "zh-Hant": "中文綜合及成人向漫畫目錄，收錄中國玄幻長篇連載與韓國奇幻條漫譯本，部分地區受原站訪問限制。",
+        "en": "Chinese manga catalog containing adult titles, Chinese xuanhuan serials, and translated Korean fantasy webtoons, subject to regional restrictions on the origin host.",
+        "ja": "中国の玄幻連載や韓国ファンタジー縦読み漫画の中国語訳を収録する成人向け含む漫画目録（一部地域でアクセス制限あり）。",
+        "ko": "중국 현환 연재작과 한국 판타지 웹툰 번역본을 수록한 성인 등급 포함 중국어 만화 목록이다(일부 지역 원사이트 제한 있음)."
       }
     }
   },
-  "version": "0.1.9",
+  "version": "0.1.10",
   "localizedDescriptions": {
-    "zh-Hans": "爱看漫（IKMMH）的中文目录收录中国玄幻连载与韩国奇幻条漫译本，包含成人向作品，部分地区受原站访问限制。",
-    "zh-Hant": "愛看漫（IKMMH）的中文目錄收錄中國玄幻連載與韓國奇幻條漫譯本，包含成人向作品，部分地區受原站訪問限制。",
-    "en": "IKMMH lists Chinese xuanhuan webcomics and translated Korean fantasy webtoons, including adult titles, with regional access restrictions applied by the origin host.",
-    "ja": "愛看漫（IKMMH）は中国の玄幻連載および韓国ファンタジー・ウェブトゥーンの中国語訳を収め、成人向け作品や一部地域のアクセス制限がある。",
-    "ko": "아이칸만(IKMMH)은 중국 현환 연재작과 한국 판타지 웹툰 번역본을 수록하며 성인용 작품과 일부 지역 접근 제한을 포함한다."
+    "zh-Hans": "中文综合及成人向漫画目录，收录中国玄幻长篇连载与韩国奇幻条漫译本，部分地区受原站访问限制。",
+    "zh-Hant": "中文綜合及成人向漫畫目錄，收錄中國玄幻長篇連載與韓國奇幻條漫譯本，部分地區受原站訪問限制。",
+    "en": "Chinese manga catalog containing adult titles, Chinese xuanhuan serials, and translated Korean fantasy webtoons, subject to regional restrictions on the origin host.",
+    "ja": "中国の玄幻連載や韓国ファンタジー縦読み漫画の中国語訳を収録する成人向け含む漫画目録（一部地域でアクセス制限あり）。",
+    "ko": "중국 현환 연재작과 한국 판타지 웹툰 번역본을 수록한 성인 등급 포함 중국어 만화 목록이다(일부 지역 원사이트 제한 있음)."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hans",
     "texts": {
       "description": {
-        "zh-Hans": "爱看漫（IKMMH）的中文目录收录中国玄幻连载与韩国奇幻条漫译本，包含成人向作品，部分地区受原站访问限制。",
-        "zh-Hant": "愛看漫（IKMMH）的中文目錄收錄中國玄幻連載與韓國奇幻條漫譯本，包含成人向作品，部分地區受原站訪問限制。",
-        "en": "IKMMH lists Chinese xuanhuan webcomics and translated Korean fantasy webtoons, including adult titles, with regional access restrictions applied by the origin host.",
-        "ja": "愛看漫（IKMMH）は中国の玄幻連載および韓国ファンタジー・ウェブトゥーンの中国語訳を収め、成人向け作品や一部地域のアクセス制限がある。",
-        "ko": "아이칸만(IKMMH)은 중국 현환 연재작과 한국 판타지 웹툰 번역본을 수록하며 성인용 작품과 일부 지역 접근 제한을 포함한다."
+        "zh-Hans": "中文综合及成人向漫画目录，收录中国玄幻长篇连载与韩国奇幻条漫译本，部分地区受原站访问限制。",
+        "zh-Hant": "中文綜合及成人向漫畫目錄，收錄中國玄幻長篇連載與韓國奇幻條漫譯本，部分地區受原站訪問限制。",
+        "en": "Chinese manga catalog containing adult titles, Chinese xuanhuan serials, and translated Korean fantasy webtoons, subject to regional restrictions on the origin host.",
+        "ja": "中国の玄幻連載や韓国ファンタジー縦読み漫画の中国語訳を収録する成人向け含む漫画目録（一部地域でアクセス制限あり）。",
+        "ko": "중국 현환 연재작과 한국 판타지 웹툰 번역본을 수록한 성인 등급 포함 중국어 만화 목록이다(일부 지역 원사이트 제한 있음)."
       }
     }
   }

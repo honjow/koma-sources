@@ -50,7 +50,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "如漫畫收錄中國國產玄幻與都市題材長篇網路連載，並刊載多部短篇漫畫。",
+    description: "國內玄幻與都市題材中文網路漫畫站點（rumanhua2.com，支援原站章節評論），匯集長篇連載與節奏輕快的短篇漫畫。",
     content_rating: "safe",
 };
 

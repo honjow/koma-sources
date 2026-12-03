@@ -34,7 +34,7 @@ const LANGUAGE: &str = "all";
 const METADATA: &[u8] = include_bytes!("../metadata.json");
 const SOURCE_INFO: koma_source_sdk::source::SourceInfo = info(
     "com.jjcos.koma", "JJCOS",
-    "JJCOS archives anime and video game cosplay photography alongside Japanese magazine spreads and Korean portrait sets, including adult galleries.",
+    "Chinese cosplay and Asian glamour photo archive organized into anime/game cosplay, Japan, Korea, and R-18 adult sections.",
 );
 const SOURCE_CAPS: SourceCapabilities = CAPS;
 const LISTINGS: &[(&str, bool, bool)] = &[

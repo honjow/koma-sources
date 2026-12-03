@@ -5,11 +5,11 @@ use koma_source_sdk::{build_get_request, decode_json_body_into, host};
 const SOURCE_INFO: SourceInfo = SourceInfo {
     id: "com.weicomic.ronshaonien.zh-hant.koma",
     name: "創漫繁中・隆少年",
-    version: "0.1.7",
+    version: "0.1.10",
     api_version: "0.2",
     language: "zh-Hant",
     author: "Koma",
-    description: "《隆少年》是臺灣漫畫作者 ULTIMATE 創作的繁體中文短篇，發表於創意漫畫大亂鬥平台。",
+    description: "台灣漫畫作者 ULTIMATE 發表於創意漫畫大亂鬥（WeiComic）平台的繁體中文短篇漫畫《隆少年》。",
     content_rating: "unknown",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

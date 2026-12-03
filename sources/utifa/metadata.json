@@ -22,32 +22,32 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "UTIFA 按卷次编排中文漫画目录，收录漫画单行本、完全版及部分作品的全彩版本。",
-        "zh-Hant": "UTIFA 按卷次編排中文漫畫目錄，收錄漫畫單行本、完全版及部分作品的全彩版本。",
-        "en": "UTIFA organizes Chinese manga editions by volume, focusing on tankōbon, kanzenban, and full-color editions where available.",
-        "ja": "UTIFA は単行本・完全版および一部作品のフルカラー版を中心に巻単位で整理した中国語漫画カタログである。",
-        "ko": "UTIFA는 단행본, 완전판 및 일부 작품의 풀컬러 판본을 권 단위로 편성해 제공하는 중국어 만화 목록이다."
+        "zh-Hans": "按卷次编排的中文漫画收藏目录，以单行本、完全版与全彩重制版整理经典日漫，适合整卷连贯阅读。",
+        "zh-Hant": "按卷次編排的中文漫畫收藏目錄，以單行本、完全版與全彩重製版整理經典日漫，適合整卷連貫閱讀。",
+        "en": "Volume-oriented Chinese manga library organizing classic Japanese series into tankōbon, kanzenban, and full-color editions.",
+        "ja": "単行本・完全版・フルカラー版などの巻構成で日本の名作漫画を整理した中国語漫画カタログサイト。",
+        "ko": "단행본, 완전판, 풀컬러판 등 권 단위로 일본 명작 만화를 편성해 제공하는 중국어 만화 아카이브다."
       }
     }
   },
-  "version": "0.1.6",
+  "version": "0.1.7",
   "localizedDescriptions": {
-    "zh-Hans": "UTIFA 按卷次编排中文漫画目录，收录漫画单行本、完全版及部分作品的全彩版本。",
-    "zh-Hant": "UTIFA 按卷次編排中文漫畫目錄，收錄漫畫單行本、完全版及部分作品的全彩版本。",
-    "en": "UTIFA organizes Chinese manga editions by volume, focusing on tankōbon, kanzenban, and full-color editions where available.",
-    "ja": "UTIFA は単行本・完全版および一部作品のフルカラー版を中心に巻単位で整理した中国語漫画カタログである。",
-    "ko": "UTIFA는 단행본, 완전판 및 일부 작품의 풀컬러 판본을 권 단위로 편성해 제공하는 중국어 만화 목록이다."
+    "zh-Hans": "按卷次编排的中文漫画收藏目录，以单行本、完全版与全彩重制版整理经典日漫，适合整卷连贯阅读。",
+    "zh-Hant": "按卷次編排的中文漫畫收藏目錄，以單行本、完全版與全彩重製版整理經典日漫，適合整卷連貫閱讀。",
+    "en": "Volume-oriented Chinese manga library organizing classic Japanese series into tankōbon, kanzenban, and full-color editions.",
+    "ja": "単行本・完全版・フルカラー版などの巻構成で日本の名作漫画を整理した中国語漫画カタログサイト。",
+    "ko": "단행본, 완전판, 풀컬러판 등 권 단위로 일본 명작 만화를 편성해 제공하는 중국어 만화 아카이브다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hant",
     "texts": {
       "description": {
-        "zh-Hans": "UTIFA 按卷次编排中文漫画目录，收录漫画单行本、完全版及部分作品的全彩版本。",
-        "zh-Hant": "UTIFA 按卷次編排中文漫畫目錄，收錄漫畫單行本、完全版及部分作品的全彩版本。",
-        "en": "UTIFA organizes Chinese manga editions by volume, focusing on tankōbon, kanzenban, and full-color editions where available.",
-        "ja": "UTIFA は単行本・完全版および一部作品のフルカラー版を中心に巻単位で整理した中国語漫画カタログである。",
-        "ko": "UTIFA는 단행본, 완전판 및 일부 작품의 풀컬러 판본을 권 단위로 편성해 제공하는 중국어 만화 목록이다."
+        "zh-Hans": "按卷次编排的中文漫画收藏目录，以单行本、完全版与全彩重制版整理经典日漫，适合整卷连贯阅读。",
+        "zh-Hant": "按卷次編排的中文漫畫收藏目錄，以單行本、完全版與全彩重製版整理經典日漫，適合整卷連貫閱讀。",
+        "en": "Volume-oriented Chinese manga library organizing classic Japanese series into tankōbon, kanzenban, and full-color editions.",
+        "ja": "単行本・完全版・フルカラー版などの巻構成で日本の名作漫画を整理した中国語漫画カタログサイト。",
+        "ko": "단행본, 완전판, 풀컬러판 등 권 단위로 일본 명작 만화를 편성해 제공하는 중국어 만화 아카이브다."
       }
     }
   }

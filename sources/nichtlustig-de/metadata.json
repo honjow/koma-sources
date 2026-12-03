@@ -2,14 +2,14 @@
   "id": "com.nichtlustig.de.koma",
   "sourceId": "com.nichtlustig.de.koma",
   "name": "NICHTLUSTIG",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "language": "de",
   "homepage": "https://joscha.com/nichtlustig/",
   "nsfw": false,
   "contentRating": "suggestive",
   "minAppVersion": "1.5.5",
   "icon": "icon.png",
-  "description": "NICHTLUSTIG is a German-language cartoon series by Joscha Sauer, first published online in 2000. Its standalone cartoons often use absurd situations and dark humor, and have been collected in print.",
+  "description": "German-language single-panel and short gag comic series launched online by Joscha Sauer in 2000, known for absurd dark humor starring lemmings, Death, and yetis.",
   "localization": {
     "version": 1,
     "defaultLocale": "en",
@@ -162,11 +162,11 @@
         "ko": "전체 만화"
       },
       "source.description": {
-        "zh-Hans": "《NICHTLUSTIG》是德国漫画家约沙·绍尔创作的德语漫画系列，自 2000 年起在网上发表。作品以独立短篇为主，常用荒诞情境和黑色幽默，也有纸本合集。",
-        "zh-Hant": "《NICHTLUSTIG》是德國漫畫家約沙・紹爾創作的德語漫畫系列，自 2000 年起在網路發表。作品以獨立短篇為主，常用荒誕情境與黑色幽默，也有紙本合集。",
-        "en": "NICHTLUSTIG is a German-language cartoon series by Joscha Sauer, first published online in 2000. Its standalone cartoons often use absurd situations and dark humor, and have been collected in print.",
-        "ja": "『NICHTLUSTIG』は、ドイツの漫画家ヨシャ・ザウアーによるドイツ語の漫画シリーズ。2000年にウェブで発表が始まり、不条理な状況やブラックユーモアを描く独立した短編を中心に、書籍にもまとめられている。",
-        "ko": "《NICHTLUSTIG》는 독일 만화가 요샤 자우어의 독일어 만화 시리즈다. 2000년부터 온라인에서 발표되었으며, 부조리한 상황과 블랙 유머를 담은 독립 단편이 중심이다. 단행본으로도 출간되었다."
+        "zh-Hans": "德国漫画家约沙·绍尔自 2000 年起在网上连载的德语单格/短篇讽刺漫画，以旅鼠、死神、雪人等固定配角与荒诞黑色幽默见长，另出版有纸本合集。",
+        "zh-Hant": "德國漫畫家約沙·紹爾自 2000 年起在網上連載的德語單格／短篇諷刺漫畫，以旅鼠、死神、雪人等固定配角與荒誕黑色幽默見長，另出版有紙本合集。",
+        "en": "German-language single-panel and short gag comic series launched online by Joscha Sauer in 2000, known for absurd dark humor starring lemmings, Death, and yetis.",
+        "ja": "ドイツの漫画家ヨシャ・ザウアーが2000年からウェブ公開しているドイツ語の風刺一コマ・短編漫画。不条理な状況とブラックユーモアが特徴で書籍化もされている。",
+        "ko": "독일 만화가 요샤 자우어가 2000년부터 온라인에서 연재해 온 독일어 단컷·단편 풍자 만화로, 나그네쥐와 사신 등 고정 캐릭터가 등장하는 부조리한 블랙 유머가 특징이다."
       },
       "source.name": {
         "zh-Hans": "NICHTLUSTIG",
@@ -178,11 +178,11 @@
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "《NICHTLUSTIG》是德国漫画家约沙·绍尔创作的德语漫画系列，自 2000 年起在网上发表。作品以独立短篇为主，常用荒诞情境和黑色幽默，也有纸本合集。",
-    "zh-Hant": "《NICHTLUSTIG》是德國漫畫家約沙・紹爾創作的德語漫畫系列，自 2000 年起在網路發表。作品以獨立短篇為主，常用荒誕情境與黑色幽默，也有紙本合集。",
-    "en": "NICHTLUSTIG is a German-language cartoon series by Joscha Sauer, first published online in 2000. Its standalone cartoons often use absurd situations and dark humor, and have been collected in print.",
-    "ja": "『NICHTLUSTIG』は、ドイツの漫画家ヨシャ・ザウアーによるドイツ語の漫画シリーズ。2000年にウェブで発表が始まり、不条理な状況やブラックユーモアを描く独立した短編を中心に、書籍にもまとめられている。",
-    "ko": "《NICHTLUSTIG》는 독일 만화가 요샤 자우어의 독일어 만화 시리즈다. 2000년부터 온라인에서 발표되었으며, 부조리한 상황과 블랙 유머를 담은 독립 단편이 중심이다. 단행본으로도 출간되었다."
+    "zh-Hans": "德国漫画家约沙·绍尔自 2000 年起在网上连载的德语单格/短篇讽刺漫画，以旅鼠、死神、雪人等固定配角与荒诞黑色幽默见长，另出版有纸本合集。",
+    "zh-Hant": "德國漫畫家約沙·紹爾自 2000 年起在網上連載的德語單格／短篇諷刺漫畫，以旅鼠、死神、雪人等固定配角與荒誕黑色幽默見長，另出版有紙本合集。",
+    "en": "German-language single-panel and short gag comic series launched online by Joscha Sauer in 2000, known for absurd dark humor starring lemmings, Death, and yetis.",
+    "ja": "ドイツの漫画家ヨシャ・ザウアーが2000年からウェブ公開しているドイツ語の風刺一コマ・短編漫画。不条理な状況とブラックユーモアが特徴で書籍化もされている。",
+    "ko": "독일 만화가 요샤 자우어가 2000년부터 온라인에서 연재해 온 독일어 단컷·단편 풍자 만화로, 나그네쥐와 사신 등 고정 캐릭터가 등장하는 부조리한 블랙 유머가 특징이다."
   },
   "useSearchForFilters": false,
   "contentRatingReason": "Unrated original archive featuring dark humor. Explicit boundary tags are excluded from the public main-cartoon selection.",

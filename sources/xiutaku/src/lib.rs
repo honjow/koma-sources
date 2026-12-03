@@ -14,7 +14,7 @@ mod source_metadata {
 
     // Only this source's display copy overrides the shared metadata template.
     const SOURCE_INFO: SourceInfo = SourceInfo {
-        description: "秀人網成人向攝影圖集目錄，收錄旗下畫語界、尤蜜薈等品牌的編號寫真及成套模特兒人像攝影。",
+        description: "亞洲模特成人向攝影圖集目錄，收錄秀人旗下畫語界、尤蜜薈等廠牌的編號寫真及成套棚拍人像。",
         ..super::SOURCE_INFO
     };
 

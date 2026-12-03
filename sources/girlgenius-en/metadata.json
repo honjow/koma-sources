@@ -2,14 +2,14 @@
   "id": "com.girlgenius.en.koma",
   "sourceId": "com.girlgenius.en.koma",
   "name": "Girl Genius",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "language": "en",
   "homepage": "https://www.girlgeniusonline.com/comic.php",
   "nsfw": false,
   "contentRating": "suggestive",
   "minAppVersion": "1.5.5",
   "icon": "icon.png",
-  "description": "Girl Genius is an English-language fantasy comic by Phil and Kaja Foglio. Originally published as a periodical, it continued online and follows Agatha Heterodyne in a world of airships, elaborate machinery, and experimental science.",
+  "description": "English gaslamp fantasy comic by Phil and Kaja Foglio that evolved from print to a long-running webcomic starring Agatha Heterodyne amid airships and mad science.",
   "localization": {
     "version": 1,
     "defaultLocale": "en",
@@ -162,11 +162,11 @@
         "ko": "권별"
       },
       "source.description": {
-        "zh-Hans": "《Girl Genius》是菲尔·福格利奥和卡娅·福格利奥创作的英语奇幻漫画。作品由纸本期刊发展为网络连载，以阿加莎·赫特罗戴恩为主角，描绘一个拥有飞艇、复杂机械和实验科学的世界。",
-        "zh-Hant": "《Girl Genius》是菲爾・福格利奧與卡婭・福格利奧創作的英語奇幻漫畫。作品由紙本期刊發展為網路連載，以阿加莎・赫特羅戴恩為主角，描繪一個擁有飛船、複雜機械與實驗科學的世界。",
-        "en": "Girl Genius is an English-language fantasy comic by Phil and Kaja Foglio. Originally published as a periodical, it continued online and follows Agatha Heterodyne in a world of airships, elaborate machinery, and experimental science.",
-        "ja": "『Girl Genius』は、フィル・フォグリオとカジャ・フォグリオによる英語のファンタジー漫画。冊子形式で刊行された後にウェブ連載となり、飛行船や精巧な機械、実験科学が登場する世界でアガサ・ヘテロダインを描く。",
-        "ko": "《Girl Genius》는 필 폴리오와 카야 폴리오가 창작한 영어 판타지 만화다. 정기간행물로 처음 출간된 뒤 웹 연재로 이어졌으며, 비행선과 정교한 기계, 실험 과학이 등장하는 세계에서 아가사 헤테로다인의 이야기를 그린다."
+        "zh-Hans": "菲尔与卡娅·福格利奥夫妇创作的英语蒸汽朋克奇幻漫画，由纸本期刊发展为长期网络连载，围绕女发明家阿加莎·赫特罗戴恩在飞艇与狂想科学统治下的欧洲冒险展开。",
+        "zh-Hant": "菲爾與卡婭·福格利奧夫婦創作的英語蒸氣龐克奇幻漫畫，由紙本期刊發展為長期網路連載，圍繞女發明家阿加莎·赫特羅戴恩在飛艇與狂想科學統治下的歐洲冒險展開。",
+        "en": "English gaslamp fantasy comic by Phil and Kaja Foglio that evolved from print to a long-running webcomic starring Agatha Heterodyne amid airships and mad science.",
+        "ja": "フィル＆カジャ・フォグリオ夫妻による英語のガスランプ・ファンタジー漫画。冊子版からウェブ連載へ移行し、飛行船とマッドサイエンスが支配する世界でアガサを描く。",
+        "ko": "필·카야 폴리오 부부가 창작한 영어 스팀펑크 판타지 만화로, 인쇄 잡지에서 웹 연재로 이어지며 비행선과 기상천외한 과학이 지배하는 세계의 아가사 헤테로다인을 그린다."
       },
       "source.name": {
         "zh-Hans": "Girl Genius",
@@ -185,11 +185,11 @@
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "《Girl Genius》是菲尔·福格利奥和卡娅·福格利奥创作的英语奇幻漫画。作品由纸本期刊发展为网络连载，以阿加莎·赫特罗戴恩为主角，描绘一个拥有飞艇、复杂机械和实验科学的世界。",
-    "zh-Hant": "《Girl Genius》是菲爾・福格利奧與卡婭・福格利奧創作的英語奇幻漫畫。作品由紙本期刊發展為網路連載，以阿加莎・赫特羅戴恩為主角，描繪一個擁有飛船、複雜機械與實驗科學的世界。",
-    "en": "Girl Genius is an English-language fantasy comic by Phil and Kaja Foglio. Originally published as a periodical, it continued online and follows Agatha Heterodyne in a world of airships, elaborate machinery, and experimental science.",
-    "ja": "『Girl Genius』は、フィル・フォグリオとカジャ・フォグリオによる英語のファンタジー漫画。冊子形式で刊行された後にウェブ連載となり、飛行船や精巧な機械、実験科学が登場する世界でアガサ・ヘテロダインを描く。",
-    "ko": "《Girl Genius》는 필 폴리오와 카야 폴리오가 창작한 영어 판타지 만화다. 정기간행물로 처음 출간된 뒤 웹 연재로 이어졌으며, 비행선과 정교한 기계, 실험 과학이 등장하는 세계에서 아가사 헤테로다인의 이야기를 그린다."
+    "zh-Hans": "菲尔与卡娅·福格利奥夫妇创作的英语蒸汽朋克奇幻漫画，由纸本期刊发展为长期网络连载，围绕女发明家阿加莎·赫特罗戴恩在飞艇与狂想科学统治下的欧洲冒险展开。",
+    "zh-Hant": "菲爾與卡婭·福格利奧夫婦創作的英語蒸氣龐克奇幻漫畫，由紙本期刊發展為長期網路連載，圍繞女發明家阿加莎·赫特羅戴恩在飛艇與狂想科學統治下的歐洲冒險展開。",
+    "en": "English gaslamp fantasy comic by Phil and Kaja Foglio that evolved from print to a long-running webcomic starring Agatha Heterodyne amid airships and mad science.",
+    "ja": "フィル＆カジャ・フォグリオ夫妻による英語のガスランプ・ファンタジー漫画。冊子版からウェブ連載へ移行し、飛行船とマッドサイエンスが支配する世界でアガサを描く。",
+    "ko": "필·카야 폴리오 부부가 창작한 영어 스팀펑크 판타지 만화로, 인쇄 잡지에서 웹 연재로 이어지며 비행선과 기상천외한 과학이 지배하는 세계의 아가사 헤테로다인을 그린다."
   },
   "useSearchForFilters": false,
   "contentRatingReason": "Studio Foglio recommends the comic for teens and up and notes violence, mild sexual innuendo, and occasional bad language.",

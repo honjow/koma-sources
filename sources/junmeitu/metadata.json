@@ -4,15 +4,15 @@
     "defaultLocale": "zh-Hans",
     "texts": {
       "description": {
-        "zh-Hans": "俊美图的中文摄影图库收录街拍、古风人像、日韩杂志写真与角色扮演套图，部分内容为成人向。",
-        "zh-Hant": "俊美圖的中文攝影圖庫收錄街拍、古風人像、日韓雜誌寫真與角色扮演套圖，部分內容為成人向。",
-        "en": "Junmeitu is a Chinese portrait photography gallery covering street fashion, historical-costume portraits, Japanese/Korean magazine spreads, and cosplay sets, with adult content.",
-        "ja": "俊美図はストリートスナップ、古風ポートレート、日韓グラビア、コスプレ写真セットを収める中国語写真ギャラリーで、成人向け作品を含む。",
-        "ko": "준메이투(Junmeitu)는 스트리트 스냅, 고풍 인물 사진, 한·일 잡지 화보, 코스프레 세트를 수록한 중국어 사진 갤러리로 성인용 콘텐츠를 포함한다."
+        "zh-Hans": "中文人像摄影图库，划分女士（beauty）、男士（handsome）与街头穿搭（street）等栏目，兼收古风、日韩杂志与角色扮演套图（部分成人向）。",
+        "zh-Hant": "中文人像攝影圖庫，劃分女士（beauty）、男士（handsome）與街頭穿搭（street）等欄目，兼收古風、日韓雜誌與角色扮演套圖（部分成人向）。",
+        "en": "Chinese portrait photography archive divided into beauty, handsome, street style, historical-costume, Japanese/Korean magazine spreads, and cosplay sets (includes adult content).",
+        "ja": "女性（beauty）・男性（handsome）・街拍（street）の各部門に加え、古風や日韓グラビア、コスプレを収める中国語写真庫（一部成人向け）。",
+        "ko": "여성(beauty)·남성(handsome)·스트리트(street) 부문을 중심으로 고풍 인물, 한·일 잡지 화보, 코스프레 세트를 수록한 중국어 사진 라이브러리다(일부 성인용)."
       }
     }
   },
-  "version": "0.1.6",
+  "version": "0.1.7",
   "icon": "icon.png",
   "homepage": "https://www.junmeitu.com/",
   "minAppVersion": "1.5.5",
@@ -25,11 +25,11 @@
     "ko": "준메이투"
   },
   "localizedDescriptions": {
-    "zh-Hans": "俊美图的中文摄影图库收录街拍、古风人像、日韩杂志写真与角色扮演套图，部分内容为成人向。",
-    "zh-Hant": "俊美圖的中文攝影圖庫收錄街拍、古風人像、日韓雜誌寫真與角色扮演套圖，部分內容為成人向。",
-    "en": "Junmeitu is a Chinese portrait photography gallery covering street fashion, historical-costume portraits, Japanese/Korean magazine spreads, and cosplay sets, with adult content.",
-    "ja": "俊美図はストリートスナップ、古風ポートレート、日韓グラビア、コスプレ写真セットを収める中国語写真ギャラリーで、成人向け作品を含む。",
-    "ko": "준메이투(Junmeitu)는 스트리트 스냅, 고풍 인물 사진, 한·일 잡지 화보, 코스프레 세트를 수록한 중국어 사진 갤러리로 성인용 콘텐츠를 포함한다."
+    "zh-Hans": "中文人像摄影图库，划分女士（beauty）、男士（handsome）与街头穿搭（street）等栏目，兼收古风、日韩杂志与角色扮演套图（部分成人向）。",
+    "zh-Hant": "中文人像攝影圖庫，劃分女士（beauty）、男士（handsome）與街頭穿搭（street）等欄目，兼收古風、日韓雜誌與角色扮演套圖（部分成人向）。",
+    "en": "Chinese portrait photography archive divided into beauty, handsome, street style, historical-costume, Japanese/Korean magazine spreads, and cosplay sets (includes adult content).",
+    "ja": "女性（beauty）・男性（handsome）・街拍（street）の各部門に加え、古風や日韓グラビア、コスプレを収める中国語写真庫（一部成人向け）。",
+    "ko": "여성(beauty)·남성(handsome)·스트리트(street) 부문을 중심으로 고풍 인물, 한·일 잡지 화보, 코스프레 세트를 수록한 중국어 사진 라이브러리다(일부 성인용)."
   },
   "localization": {
     "version": 1,
@@ -148,11 +148,11 @@
         "ko": "준메이투"
       },
       "source.description": {
-        "zh-Hans": "俊美图的中文摄影图库收录街拍、古风人像、日韩杂志写真与角色扮演套图，部分内容为成人向。",
-        "zh-Hant": "俊美圖的中文攝影圖庫收錄街拍、古風人像、日韓雜誌寫真與角色扮演套圖，部分內容為成人向。",
-        "en": "Junmeitu is a Chinese portrait photography gallery covering street fashion, historical-costume portraits, Japanese/Korean magazine spreads, and cosplay sets, with adult content.",
-        "ja": "俊美図はストリートスナップ、古風ポートレート、日韓グラビア、コスプレ写真セットを収める中国語写真ギャラリーで、成人向け作品を含む。",
-        "ko": "준메이투(Junmeitu)는 스트리트 스냅, 고풍 인물 사진, 한·일 잡지 화보, 코스프레 세트를 수록한 중국어 사진 갤러리로 성인용 콘텐츠를 포함한다."
+        "zh-Hans": "中文人像摄影图库，划分女士（beauty）、男士（handsome）与街头穿搭（street）等栏目，兼收古风、日韩杂志与角色扮演套图（部分成人向）。",
+        "zh-Hant": "中文人像攝影圖庫，劃分女士（beauty）、男士（handsome）與街頭穿搭（street）等欄目，兼收古風、日韓雜誌與角色扮演套圖（部分成人向）。",
+        "en": "Chinese portrait photography archive divided into beauty, handsome, street style, historical-costume, Japanese/Korean magazine spreads, and cosplay sets (includes adult content).",
+        "ja": "女性（beauty）・男性（handsome）・街拍（street）の各部門に加え、古風や日韓グラビア、コスプレを収める中国語写真庫（一部成人向け）。",
+        "ko": "여성(beauty)·남성(handsome)·스트리트(street) 부문을 중심으로 고풍 인물, 한·일 잡지 화보, 코스프레 세트를 수록한 중국어 사진 라이브러리다(일부 성인용)."
       },
       "option.category.beauty": {
         "zh-Hans": "女性写真",

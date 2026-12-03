@@ -19,7 +19,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "de",
     author: "Koma source contributors",
-    description: "WEBTOON's German edition carries contracted and translated webcomic series, alongside creator-published works on CANVAS.",
+    description: "German edition of Naver's global vertical-scroll webtoon platform, featuring contracted originals, translations, and creator-published CANVAS series, with site comments.",
     content_rating: "safe",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

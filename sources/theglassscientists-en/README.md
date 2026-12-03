@@ -1,6 +1,6 @@
 # The Glass Scientists
 
-《The Glass Scientists》是 Sage Cotugno 创作的英语历史奇幻网络漫画。作品以维多利亚时代的伦敦为背景，借用《化身博士》等文学作品中的人物，描写亨利·杰基尔与一群科学家的经历。[作者建议读者年龄为 13 岁以上](https://www.theglassscientists.com/about)。
+Sage Cotugno 创作的英语维多利亚时代奇幻网络漫画，融合《化身博士》等经典文学角色描写亨利·杰基尔与另类科学家学会的故事。[作者建议读者年龄为 13 岁以上](https://www.theglassscientists.com/about)。
 
 ## 移植前的源码对照
 

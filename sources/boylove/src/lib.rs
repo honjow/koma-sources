@@ -44,7 +44,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh-Hans",
     author: "Koma",
-    description: "香香腐宅收录韩国彩色耽美条漫中文汉化版，兼含一般向与成人向作品（部分内容需站内 VIP）。",
+    description: "专注韩国彩色耽美条漫中文汉化的站点，涵盖校园清水恋爱到成人向长篇，支持多镜像切换与原站登录（部分内容需站内 VIP）。",
     content_rating: "nsfw",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

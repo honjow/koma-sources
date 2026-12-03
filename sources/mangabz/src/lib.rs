@@ -49,7 +49,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "MangaBz 的中文目錄以日本漫畫譯本為核心，涵蓋仍在更新的長篇、已完結系列及單卷作品。",
+    description: "日本漫畫中文漢化主站，緊跟週刊與月刊進度更新《海賊王》《一拳超人》等連載長篇、已完結系列及單卷作品。",
     content_rating: "safe",
 };
 

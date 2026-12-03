@@ -32,32 +32,32 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "快看是中国大陆的中文漫画平台，主要刊载原创全彩竖屏条漫，题材包括青春恋爱、悬疑和民俗奇幻。",
-        "zh-Hant": "快看是中國大陸的中文漫畫平台，主要刊載原創全彩直式條漫，題材包括青春戀愛、懸疑和民俗奇幻。",
-        "en": "Kuaikan is a mainland Chinese comics platform that primarily publishes original full-color vertical-scroll comics in Chinese, including young adult romance, suspense and folklore-based fantasy.",
-        "ja": "快看は中国大陸の中国語漫画プラットフォームで、青春恋愛、サスペンス、民間伝承を題材としたファンタジーなど、オリジナルのフルカラー縦読み漫画を中心に掲載する。",
-        "ko": "콰이칸은 중국 본토의 중국어 만화 플랫폼으로, 청춘 로맨스·서스펜스·민간설화 판타지 등 오리지널 풀컬러 세로 스크롤 만화를 주로 게재한다."
+        "zh-Hans": "中国大陆原创全彩竖屏条漫平台，刊载《怦然心动》《甜美的咬痕》《谷围南亭》等青春恋爱、悬疑与民俗奇幻连载，支持原站评论，部分章节须购买。",
+        "zh-Hant": "中國大陸原創全彩豎屏條漫平台，刊載《怦然心動》《甜美的咬痕》《谷圍南亭》等青春戀愛、懸疑與民俗奇幻連載，支援原站評論，部分章節須購買。",
+        "en": "Mainland Chinese original full-color vertical-scroll webtoon platform carrying hits like Sweet Bite Marks and Valley of Southern Pavilion, with site comments and paid chapters.",
+        "ja": "中国大陸のオリジナル縦読みカラー漫画プラットフォーム。『怦然心動』『谷囲南亭』などの恋愛・サスペンス・民俗ファンタジーを掲載（有料話・コメント対応）。",
+        "ko": "중국 본토 오리지널 풀컬러 세로 웹툰 플랫폼으로, 《두근거려!》《달콤한 흔적》《곡위남정》 등 청춘 로맨스·민속 판타지를 연재하며 댓글을 지원한다."
       }
     }
   },
-  "version": "0.1.18",
+  "version": "0.1.19",
   "localizedDescriptions": {
-    "zh-Hans": "快看是中国大陆的中文漫画平台，主要刊载原创全彩竖屏条漫，题材包括青春恋爱、悬疑和民俗奇幻。",
-    "zh-Hant": "快看是中國大陸的中文漫畫平台，主要刊載原創全彩直式條漫，題材包括青春戀愛、懸疑和民俗奇幻。",
-    "en": "Kuaikan is a mainland Chinese comics platform that primarily publishes original full-color vertical-scroll comics in Chinese, including young adult romance, suspense and folklore-based fantasy.",
-    "ja": "快看は中国大陸の中国語漫画プラットフォームで、青春恋愛、サスペンス、民間伝承を題材としたファンタジーなど、オリジナルのフルカラー縦読み漫画を中心に掲載する。",
-    "ko": "콰이칸은 중국 본토의 중국어 만화 플랫폼으로, 청춘 로맨스·서스펜스·민간설화 판타지 등 오리지널 풀컬러 세로 스크롤 만화를 주로 게재한다."
+    "zh-Hans": "中国大陆原创全彩竖屏条漫平台，刊载《怦然心动》《甜美的咬痕》《谷围南亭》等青春恋爱、悬疑与民俗奇幻连载，支持原站评论，部分章节须购买。",
+    "zh-Hant": "中國大陸原創全彩豎屏條漫平台，刊載《怦然心動》《甜美的咬痕》《谷圍南亭》等青春戀愛、懸疑與民俗奇幻連載，支援原站評論，部分章節須購買。",
+    "en": "Mainland Chinese original full-color vertical-scroll webtoon platform carrying hits like Sweet Bite Marks and Valley of Southern Pavilion, with site comments and paid chapters.",
+    "ja": "中国大陸のオリジナル縦読みカラー漫画プラットフォーム。『怦然心動』『谷囲南亭』などの恋愛・サスペンス・民俗ファンタジーを掲載（有料話・コメント対応）。",
+    "ko": "중국 본토 오리지널 풀컬러 세로 웹툰 플랫폼으로, 《두근거려!》《달콤한 흔적》《곡위남정》 등 청춘 로맨스·민속 판타지를 연재하며 댓글을 지원한다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hant",
     "texts": {
       "description": {
-        "zh-Hans": "快看是中国大陆的中文漫画平台，主要刊载原创全彩竖屏条漫，题材包括青春恋爱、悬疑和民俗奇幻。",
-        "zh-Hant": "快看是中國大陸的中文漫畫平台，主要刊載原創全彩直式條漫，題材包括青春戀愛、懸疑和民俗奇幻。",
-        "en": "Kuaikan is a mainland Chinese comics platform that primarily publishes original full-color vertical-scroll comics in Chinese, including young adult romance, suspense and folklore-based fantasy.",
-        "ja": "快看は中国大陸の中国語漫画プラットフォームで、青春恋愛、サスペンス、民間伝承を題材としたファンタジーなど、オリジナルのフルカラー縦読み漫画を中心に掲載する。",
-        "ko": "콰이칸은 중국 본토의 중국어 만화 플랫폼으로, 청춘 로맨스·서스펜스·민간설화 판타지 등 오리지널 풀컬러 세로 스크롤 만화를 주로 게재한다."
+        "zh-Hans": "中国大陆原创全彩竖屏条漫平台，刊载《怦然心动》《甜美的咬痕》《谷围南亭》等青春恋爱、悬疑与民俗奇幻连载，支持原站评论，部分章节须购买。",
+        "zh-Hant": "中國大陸原創全彩豎屏條漫平台，刊載《怦然心動》《甜美的咬痕》《谷圍南亭》等青春戀愛、懸疑與民俗奇幻連載，支援原站評論，部分章節須購買。",
+        "en": "Mainland Chinese original full-color vertical-scroll webtoon platform carrying hits like Sweet Bite Marks and Valley of Southern Pavilion, with site comments and paid chapters.",
+        "ja": "中国大陸のオリジナル縦読みカラー漫画プラットフォーム。『怦然心動』『谷囲南亭』などの恋愛・サスペンス・民俗ファンタジーを掲載（有料話・コメント対応）。",
+        "ko": "중국 본토 오리지널 풀컬러 세로 웹툰 플랫폼으로, 《두근거려!》《달콤한 흔적》《곡위남정》 등 청춘 로맨스·민속 판타지를 연재하며 댓글을 지원한다."
       }
     }
   }

@@ -31,32 +31,32 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "再漫画收录中国网络连载及日语、韩语漫画中文译作并设有章节评论，部分章节受原站阅读权限限制。",
-        "zh-Hant": "再漫畫收錄中國網路連載及日語、韓語漫畫中文譯作並設有章節評論，部分章節受原站閱讀權限限制。",
-        "en": "ZaiManhua carries Chinese webcomics alongside Chinese translations of Japanese and Korean manga with chapter comments; selected chapters have origin access restrictions.",
-        "ja": "再漫画は中国のウェブ連載および日韓漫画の中国語翻訳版と各話コメントを収録しており、一部話数にはサイト側の閲覧制限がある。",
-        "ko": "자이만화(ZaiManhua)는 중국 웹연재작과 한·일 만화의 중국어 번역본 및 회차 댓글을 제공하며 일부 회차에는 원사이트 열람 제한이 있다."
+        "zh-Hans": "汇集《血族Bloodline》《东西不见啦》等国产连载及日韩漫画中文译作的平台，支持章末吐槽与原站章节评论（部分话数受原站权限限制）。",
+        "zh-Hant": "匯集《血族Bloodline》《東西不見啦》等國產連載及日韓漫畫中文譯作的平台，支援章末吐槽與原站章節評論（部分話數受原站權限限制）。",
+        "en": "Chinese manga community hosting domestic series like Bloodline alongside Japanese/Korean translations with chapter danmaku-style comments; some chapters are access-gated.",
+        "ja": "『血族Bloodline』などの中国連載と日韓漫画の中国語訳を収め、章末コメント・原サイトコメント欄に対応したサイト（一部制限あり）。",
+        "ko": "《혈족 Bloodline》 등 중국 연재물과 한·일 만화 번역본을 수록하며, 화별 댓글 및 탄막 기능을 지원한다(일부 회차 원사이트 제한)."
       }
     }
   },
-  "version": "0.1.19",
+  "version": "0.1.20",
   "localizedDescriptions": {
-    "zh-Hans": "再漫画收录中国网络连载及日语、韩语漫画中文译作并设有章节评论，部分章节受原站阅读权限限制。",
-    "zh-Hant": "再漫畫收錄中國網路連載及日語、韓語漫畫中文譯作並設有章節評論，部分章節受原站閱讀權限限制。",
-    "en": "ZaiManhua carries Chinese webcomics alongside Chinese translations of Japanese and Korean manga with chapter comments; selected chapters have origin access restrictions.",
-    "ja": "再漫画は中国のウェブ連載および日韓漫画の中国語翻訳版と各話コメントを収録しており、一部話数にはサイト側の閲覧制限がある。",
-    "ko": "자이만화(ZaiManhua)는 중국 웹연재작과 한·일 만화의 중국어 번역본 및 회차 댓글을 제공하며 일부 회차에는 원사이트 열람 제한이 있다."
+    "zh-Hans": "汇集《血族Bloodline》《东西不见啦》等国产连载及日韩漫画中文译作的平台，支持章末吐槽与原站章节评论（部分话数受原站权限限制）。",
+    "zh-Hant": "匯集《血族Bloodline》《東西不見啦》等國產連載及日韓漫畫中文譯作的平台，支援章末吐槽與原站章節評論（部分話數受原站權限限制）。",
+    "en": "Chinese manga community hosting domestic series like Bloodline alongside Japanese/Korean translations with chapter danmaku-style comments; some chapters are access-gated.",
+    "ja": "『血族Bloodline』などの中国連載と日韓漫画の中国語訳を収め、章末コメント・原サイトコメント欄に対応したサイト（一部制限あり）。",
+    "ko": "《혈족 Bloodline》 등 중국 연재물과 한·일 만화 번역본을 수록하며, 화별 댓글 및 탄막 기능을 지원한다(일부 회차 원사이트 제한)."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hant",
     "texts": {
       "description": {
-        "zh-Hans": "再漫画收录中国网络连载及日语、韩语漫画中文译作并设有章节评论，部分章节受原站阅读权限限制。",
-        "zh-Hant": "再漫畫收錄中國網路連載及日語、韓語漫畫中文譯作並設有章節評論，部分章節受原站閱讀權限限制。",
-        "en": "ZaiManhua carries Chinese webcomics alongside Chinese translations of Japanese and Korean manga with chapter comments; selected chapters have origin access restrictions.",
-        "ja": "再漫画は中国のウェブ連載および日韓漫画の中国語翻訳版と各話コメントを収録しており、一部話数にはサイト側の閲覧制限がある。",
-        "ko": "자이만화(ZaiManhua)는 중국 웹연재작과 한·일 만화의 중국어 번역본 및 회차 댓글을 제공하며 일부 회차에는 원사이트 열람 제한이 있다."
+        "zh-Hans": "汇集《血族Bloodline》《东西不见啦》等国产连载及日韩漫画中文译作的平台，支持章末吐槽与原站章节评论（部分话数受原站权限限制）。",
+        "zh-Hant": "匯集《血族Bloodline》《東西不見啦》等國產連載及日韓漫畫中文譯作的平台，支援章末吐槽與原站章節評論（部分話數受原站權限限制）。",
+        "en": "Chinese manga community hosting domestic series like Bloodline alongside Japanese/Korean translations with chapter danmaku-style comments; some chapters are access-gated.",
+        "ja": "『血族Bloodline』などの中国連載と日韓漫画の中国語訳を収め、章末コメント・原サイトコメント欄に対応したサイト（一部制限あり）。",
+        "ko": "《혈족 Bloodline》 등 중국 연재물과 한·일 만화 번역본을 수록하며, 화별 댓글 및 탄막 기능을 지원한다(일부 회차 원사이트 제한)."
       }
     }
   }

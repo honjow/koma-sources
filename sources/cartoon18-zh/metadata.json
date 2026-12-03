@@ -1,23 +1,23 @@
 {
-  "version": "0.1.9",
+  "version": "0.1.10",
   "supportsFilters": false,
   "localizedDescriptions": {
-    "zh-Hans": "色漫网（Cartoon18）收录韩国全彩成人条漫连载及日本成人向同人志，部分正文保留各作品原语言。",
-    "zh-Hant": "色漫網（Cartoon18）收錄韓國全彩成人條漫連載及日本成人向同人誌，部分正文保留各作品原語言。",
-    "en": "Cartoon18 hosts adult comic libraries combining Korean full-color webtoon serials and Japanese adult dōjinshi, keeping original source text on unlocalized entries.",
-    "ja": "Cartoon18 は韓国のフルカラー成人向けウェブトゥーン連載および日本の成人向け同人誌を収録するライブラリで、一部作品は原文のまま掲載される。",
-    "ko": "Cartoon18은 한국 풀컬러 성인 웹툰 연재작과 일본 성인 동인지를 수록한 라이브러리로, 일부 작품은 원문 그대로 제공한다."
+    "zh-Hans": "中韩日成人向漫画混合图库，汇集韩国全彩成人条漫连载与日本成人向同人志，部分条目保留原版语言。",
+    "zh-Hant": "中韓日成人向漫畫混合圖庫，匯集韓國全彩成人條漫連載與日本成人向同人誌，部分條目保留原版語言。",
+    "en": "Adult comics library combining Korean full-color adult webtoon serials and Japanese adult dōjinshi, keeping original language on unlocalized entries.",
+    "ja": "韓国フルカラー成人ウェブトゥーン連載と日本の成人向け同人誌を混載するライブラリ。一部作品は原語のまま掲載されている。",
+    "ko": "한국 풀컬러 성인 웹툰 연재작과 일본 성인 동인지를 함께 수록한 라이브러리로, 일부 작품은 원문 언어 그대로 제공된다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hans",
     "texts": {
       "description": {
-        "zh-Hans": "色漫网（Cartoon18）收录韩国全彩成人条漫连载及日本成人向同人志，部分正文保留各作品原语言。",
-        "zh-Hant": "色漫網（Cartoon18）收錄韓國全彩成人條漫連載及日本成人向同人誌，部分正文保留各作品原語言。",
-        "en": "Cartoon18 hosts adult comic libraries combining Korean full-color webtoon serials and Japanese adult dōjinshi, keeping original source text on unlocalized entries.",
-        "ja": "Cartoon18 は韓国のフルカラー成人向けウェブトゥーン連載および日本の成人向け同人誌を収録するライブラリで、一部作品は原文のまま掲載される。",
-        "ko": "Cartoon18은 한국 풀컬러 성인 웹툰 연재작과 일본 성인 동인지를 수록한 라이브러리로, 일부 작품은 원문 그대로 제공한다."
+        "zh-Hans": "中韩日成人向漫画混合图库，汇集韩国全彩成人条漫连载与日本成人向同人志，部分条目保留原版语言。",
+        "zh-Hant": "中韓日成人向漫畫混合圖庫，匯集韓國全彩成人條漫連載與日本成人向同人誌，部分條目保留原版語言。",
+        "en": "Adult comics library combining Korean full-color adult webtoon serials and Japanese adult dōjinshi, keeping original language on unlocalized entries.",
+        "ja": "韓国フルカラー成人ウェブトゥーン連載と日本の成人向け同人誌を混載するライブラリ。一部作品は原語のまま掲載されている。",
+        "ko": "한국 풀컬러 성인 웹툰 연재작과 일본 성인 동인지를 함께 수록한 라이브러리로, 일부 작품은 원문 언어 그대로 제공된다."
       }
     }
   },
@@ -44,11 +44,11 @@
     "defaultLocale": "zh-Hans",
     "messages": {
       "source.description": {
-        "zh-Hans": "色漫网（Cartoon18）收录韩国全彩成人条漫连载及日本成人向同人志，部分正文保留各作品原语言。",
-        "zh-Hant": "色漫網（Cartoon18）收錄韓國全彩成人條漫連載及日本成人向同人誌，部分正文保留各作品原語言。",
-        "en": "Cartoon18 hosts adult comic libraries combining Korean full-color webtoon serials and Japanese adult dōjinshi, keeping original source text on unlocalized entries.",
-        "ja": "Cartoon18 は韓国のフルカラー成人向けウェブトゥーン連載および日本の成人向け同人誌を収録するライブラリで、一部作品は原文のまま掲載される。",
-        "ko": "Cartoon18은 한국 풀컬러 성인 웹툰 연재작과 일본 성인 동인지를 수록한 라이브러리로, 일부 작품은 원문 그대로 제공한다."
+        "zh-Hans": "中韩日成人向漫画混合图库，汇集韩国全彩成人条漫连载与日本成人向同人志，部分条目保留原版语言。",
+        "zh-Hant": "中韓日成人向漫畫混合圖庫，匯集韓國全彩成人條漫連載與日本成人向同人誌，部分條目保留原版語言。",
+        "en": "Adult comics library combining Korean full-color adult webtoon serials and Japanese adult dōjinshi, keeping original language on unlocalized entries.",
+        "ja": "韓国フルカラー成人ウェブトゥーン連載と日本の成人向け同人誌を混載するライブラリ。一部作品は原語のまま掲載されている。",
+        "ko": "한국 풀컬러 성인 웹툰 연재작과 일본 성인 동인지를 함께 수록한 라이브러리로, 일부 작품은 원문 언어 그대로 제공된다."
       }
     }
   }

@@ -135,11 +135,11 @@
         "ko": "NovelCool"
       },
       "source.description": {
-        "zh-Hans": "NovelCool 是收录网络小说与漫画的网站，其英文漫画书目包含亚洲网络小说改编作品。",
-        "zh-Hant": "NovelCool 是收錄網路小說與漫畫的網站，其英文漫畫書目包含亞洲網路小說改編作品。",
-        "en": "NovelCool is a web fiction and comics site whose English-language comics catalog includes adaptations of Asian web novels.",
-        "ja": "NovelCoolはウェブ小説と漫画を収録するサイトで、英語版漫画の作品一覧にはアジアのウェブ小説を原作とする作品が含まれる。",
-        "ko": "NovelCool은 웹소설과 만화를 수록하는 사이트로, 영어 만화 목록에는 아시아 웹소설을 원작으로 한 작품이 포함된다."
+        "zh-Hans": "同时刊载网络小说与漫画的英文站点，漫画书库以亚洲网文改编奇幻长篇及游戏衍生作品为主。",
+        "zh-Hant": "同時刊載網路小說與漫畫的英文站點，漫畫書庫以亞洲網文改編奇幻長篇及遊戲衍生作品為主。",
+        "en": "English-language web fiction and comics site whose manga catalog focuses on long-form adaptations of Asian web novels and game-derived series.",
+        "ja": "ウェブ小説と漫画を扱う英語サイト。漫画部門ではアジアのウェブ小説を原作とする長編ファンタジーやゲーム派生作品を中心に収録する。",
+        "ko": "웹소설과 만화를 함께 다루는 영어 사이트로, 만화 목록에는 아시아 웹소설 원작 장편 판타지와 게임 파생 작품이 수록된다."
       },
       "filter.order": {
         "zh-Hans": "排序",
@@ -287,11 +287,11 @@
         "ko": "NovelCool"
       },
       "description": {
-        "zh-Hans": "NovelCool 是收录网络小说与漫画的网站，其英文漫画书目包含亚洲网络小说改编作品。",
-        "zh-Hant": "NovelCool 是收錄網路小說與漫畫的網站，其英文漫畫書目包含亞洲網路小說改編作品。",
-        "en": "NovelCool is a web fiction and comics site whose English-language comics catalog includes adaptations of Asian web novels.",
-        "ja": "NovelCoolはウェブ小説と漫画を収録するサイトで、英語版漫画の作品一覧にはアジアのウェブ小説を原作とする作品が含まれる。",
-        "ko": "NovelCool은 웹소설과 만화를 수록하는 사이트로, 영어 만화 목록에는 아시아 웹소설을 원작으로 한 작품이 포함된다."
+        "zh-Hans": "同时刊载网络小说与漫画的英文站点，漫画书库以亚洲网文改编奇幻长篇及游戏衍生作品为主。",
+        "zh-Hant": "同時刊載網路小說與漫畫的英文站點，漫畫書庫以亞洲網文改編奇幻長篇及遊戲衍生作品為主。",
+        "en": "English-language web fiction and comics site whose manga catalog focuses on long-form adaptations of Asian web novels and game-derived series.",
+        "ja": "ウェブ小説と漫画を扱う英語サイト。漫画部門ではアジアのウェブ小説を原作とする長編ファンタジーやゲーム派生作品を中心に収録する。",
+        "ko": "웹소설과 만화를 함께 다루는 영어 사이트로, 만화 목록에는 아시아 웹소설 원작 장편 판타지와 게임 파생 작품이 수록된다."
       }
     }
   },
@@ -317,11 +317,11 @@
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "NovelCool 是收录网络小说与漫画的网站，其英文漫画书目包含亚洲网络小说改编作品。",
-    "zh-Hant": "NovelCool 是收錄網路小說與漫畫的網站，其英文漫畫書目包含亞洲網路小說改編作品。",
-    "en": "NovelCool is a web fiction and comics site whose English-language comics catalog includes adaptations of Asian web novels.",
-    "ja": "NovelCoolはウェブ小説と漫画を収録するサイトで、英語版漫画の作品一覧にはアジアのウェブ小説を原作とする作品が含まれる。",
-    "ko": "NovelCool은 웹소설과 만화를 수록하는 사이트로, 영어 만화 목록에는 아시아 웹소설을 원작으로 한 작품이 포함된다."
+    "zh-Hans": "同时刊载网络小说与漫画的英文站点，漫画书库以亚洲网文改编奇幻长篇及游戏衍生作品为主。",
+    "zh-Hant": "同時刊載網路小說與漫畫的英文站點，漫畫書庫以亞洲網文改編奇幻長篇及遊戲衍生作品為主。",
+    "en": "English-language web fiction and comics site whose manga catalog focuses on long-form adaptations of Asian web novels and game-derived series.",
+    "ja": "ウェブ小説と漫画を扱う英語サイト。漫画部門ではアジアのウェブ小説を原作とする長編ファンタジーやゲーム派生作品を中心に収録する。",
+    "ko": "웹소설과 만화를 함께 다루는 영어 사이트로, 만화 목록에는 아시아 웹소설 원작 장편 판타지와 게임 파생 작품이 수록된다."
   },
-  "version": "0.1.5"
+  "version": "0.1.6"
 }

@@ -1,23 +1,23 @@
 {
-  "version": "0.1.8",
+  "version": "0.1.9",
   "supportsFilters": false,
   "localizedDescriptions": {
-    "zh-Hans": "我爱漫画主要刊载韩国全彩条漫的中文译本，以奇幻恋爱与宫廷题材连载为主，部分章节仅对站内会员开放。",
-    "zh-Hant": "我愛漫畫主要刊載韓國全彩條漫的中文譯本，以奇幻戀愛與宮廷題材連載為主，部分章節僅對站內會員開放。",
-    "en": "WoAiManhua focuses on Chinese translations of Korean full-color webtoons in fantasy romance and court drama, with selected chapters restricted to site members.",
-    "ja": "我愛漫画はファンタジー恋愛や宮廷題材を中心とした韓国フルカラーウェブトゥーンの中国語翻訳版を掲載しており、一部話数は会員限定。",
-    "ko": "워아이만화는 판타지 로맨스와 궁정물을 중심으로 한국 풀컬러 웹툰의 중국어 번역본을 제공하며 일부 회차는 회원 전용이다."
+    "zh-Hans": "专注韩国女性向全彩条漫中文译本的站点（支持原站评论），首页常见《守护女主的哥哥》《妈妈的契约婚姻》等宫廷奇幻恋爱长篇，部分章节限会员。",
+    "zh-Hant": "專注韓國女性向全彩條漫中文譯本的站點（支援原站評論），首頁常見《守護女主的哥哥》《媽媽的契約婚姻》等宮廷奇幻戀愛長篇，部分章節限會員。",
+    "en": "Site specializing in Chinese translations of Korean josei/otome full-color webtoons like Roxana and Mother's Contract Marriage, with comments and member-only chapters.",
+    "ja": "『悪女の兄が過保護すぎる』など韓国の女性向け宮廷ファンタジー・恋愛フルカラー連載を中心に扱う中国語訳サイト（コメント対応・一部会員限定）。",
+    "ko": "《여주인공의 오빠를 지키는 방법》《엄마가 계약결혼 했다》 등 한국 여성향 궁정 판타지 로맨스 웹툰 번역본에 특화된 사이트다(댓글 지원, 일부 회원 전용)."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hant",
     "texts": {
       "description": {
-        "zh-Hans": "我爱漫画主要刊载韩国全彩条漫的中文译本，以奇幻恋爱与宫廷题材连载为主，部分章节仅对站内会员开放。",
-        "zh-Hant": "我愛漫畫主要刊載韓國全彩條漫的中文譯本，以奇幻戀愛與宮廷題材連載為主，部分章節僅對站內會員開放。",
-        "en": "WoAiManhua focuses on Chinese translations of Korean full-color webtoons in fantasy romance and court drama, with selected chapters restricted to site members.",
-        "ja": "我愛漫画はファンタジー恋愛や宮廷題材を中心とした韓国フルカラーウェブトゥーンの中国語翻訳版を掲載しており、一部話数は会員限定。",
-        "ko": "워아이만화는 판타지 로맨스와 궁정물을 중심으로 한국 풀컬러 웹툰의 중국어 번역본을 제공하며 일부 회차는 회원 전용이다."
+        "zh-Hans": "专注韩国女性向全彩条漫中文译本的站点（支持原站评论），首页常见《守护女主的哥哥》《妈妈的契约婚姻》等宫廷奇幻恋爱长篇，部分章节限会员。",
+        "zh-Hant": "專注韓國女性向全彩條漫中文譯本的站點（支援原站評論），首頁常見《守護女主的哥哥》《媽媽的契約婚姻》等宮廷奇幻戀愛長篇，部分章節限會員。",
+        "en": "Site specializing in Chinese translations of Korean josei/otome full-color webtoons like Roxana and Mother's Contract Marriage, with comments and member-only chapters.",
+        "ja": "『悪女の兄が過保護すぎる』など韓国の女性向け宮廷ファンタジー・恋愛フルカラー連載を中心に扱う中国語訳サイト（コメント対応・一部会員限定）。",
+        "ko": "《여주인공의 오빠를 지키는 방법》《엄마가 계약결혼 했다》 등 한국 여성향 궁정 판타지 로맨스 웹툰 번역본에 특화된 사이트다(댓글 지원, 일부 회원 전용)."
       }
     }
   },
@@ -37,11 +37,11 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "我爱漫画主要刊载韩国全彩条漫的中文译本，以奇幻恋爱与宫廷题材连载为主，部分章节仅对站内会员开放。",
-        "zh-Hant": "我愛漫畫主要刊載韓國全彩條漫的中文譯本，以奇幻戀愛與宮廷題材連載為主，部分章節僅對站內會員開放。",
-        "en": "WoAiManhua focuses on Chinese translations of Korean full-color webtoons in fantasy romance and court drama, with selected chapters restricted to site members.",
-        "ja": "我愛漫画はファンタジー恋愛や宮廷題材を中心とした韓国フルカラーウェブトゥーンの中国語翻訳版を掲載しており、一部話数は会員限定。",
-        "ko": "워아이만화는 판타지 로맨스와 궁정물을 중심으로 한국 풀컬러 웹툰의 중국어 번역본을 제공하며 일부 회차는 회원 전용이다."
+        "zh-Hans": "专注韩国女性向全彩条漫中文译本的站点（支持原站评论），首页常见《守护女主的哥哥》《妈妈的契约婚姻》等宫廷奇幻恋爱长篇，部分章节限会员。",
+        "zh-Hant": "專注韓國女性向全彩條漫中文譯本的站點（支援原站評論），首頁常見《守護女主的哥哥》《媽媽的契約婚姻》等宮廷奇幻戀愛長篇，部分章節限會員。",
+        "en": "Site specializing in Chinese translations of Korean josei/otome full-color webtoons like Roxana and Mother's Contract Marriage, with comments and member-only chapters.",
+        "ja": "『悪女の兄が過保護すぎる』など韓国の女性向け宮廷ファンタジー・恋愛フルカラー連載を中心に扱う中国語訳サイト（コメント対応・一部会員限定）。",
+        "ko": "《여주인공의 오빠를 지키는 방법》《엄마가 계약결혼 했다》 등 한국 여성향 궁정 판타지 로맨스 웹툰 번역본에 특화된 사이트다(댓글 지원, 일부 회원 전용)."
       }
     }
   }

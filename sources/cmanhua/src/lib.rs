@@ -17,7 +17,7 @@ const INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "CManhua 的中文書庫並列華語連載及日本、歐美漫畫的中文譯本，部分譯作由讀者翻譯，長篇章節目錄按話數區間分段整理。",
+    description: "華語連載與日美漫畫中譯本並列的中文書庫，收錄部分讀者自發翻譯作品，並將長篇作品章節目錄按話數區間分段整理。",
     content_rating: "nsfw",
 };
 const SOURCE_INFO: SourceInfo = INFO;

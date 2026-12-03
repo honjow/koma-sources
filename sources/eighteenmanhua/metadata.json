@@ -33,11 +33,11 @@
     "defaultLocale": "zh-Hans",
     "messages": {
       "source.description": {
-        "zh-Hans": "18漫画刊载《秘密教学》《美丽新世界》等韩国成人条漫的繁体中文译本，按季编目并包含部分作品外传与后记。",
-        "zh-Hant": "18漫畫刊載《秘密教學》《美麗新世界》等韓國成人條漫的繁體中文譯本，按季編目並包含部分作品外傳與後記。",
-        "en": "18Manhua publishes Traditional Chinese translations of Korean adult webtoons such as Secret Class and Beautiful New World, indexed by season with side stories and afterwords where available.",
-        "ja": "18漫画は『秘密の授業』『美しい新世界』などの韓国成人向けウェブトゥーンの繁体字中国語訳を掲載し、シーズン別の目次に加え外伝やあとがきを収録する作品もある。",
-        "ko": "18만화는 《비밀수업》《신세계》 등 한국 성인 웹툰의 번체 중국어 번역본을 시즌별로 분류해 게재하며 일부 외전 및 후기도 포함한다."
+        "zh-Hans": "繁体中文韩国成人条漫站，刊载《秘密教学》《美丽新世界》等分季长篇译本，并单独列出外传与作者后记。",
+        "zh-Hant": "繁體中文韓國成人條漫站，刊載《秘密教學》《美麗新世界》等分季長篇譯本，並單獨列出外傳與作者後記。",
+        "en": "Traditional Chinese Korean adult webtoon site carrying multi-season series such as Secret Class and Beautiful New World alongside separate side stories and afterwords.",
+        "ja": "『秘密の授業』『美しい新世界』などの韓国成人向けウェブトゥーンをシーズン別に繁体字中国語で掲載し、外伝やあとがきも収録。",
+        "ko": "《비밀수업》《신세계》 같은 한국 성인 웹툰의 번체 중국어 번역본을 시즌별로 정리하고 외전과 작가 후기도 함께 수록한다."
       }
     }
   },
@@ -46,19 +46,19 @@
     "defaultLocale": "zh-Hans",
     "texts": {
       "description": {
-        "zh-Hans": "18漫画刊载《秘密教学》《美丽新世界》等韩国成人条漫的繁体中文译本，按季编目并包含部分作品外传与后记。",
-        "zh-Hant": "18漫畫刊載《秘密教學》《美麗新世界》等韓國成人條漫的繁體中文譯本，按季編目並包含部分作品外傳與後記。",
-        "en": "18Manhua publishes Traditional Chinese translations of Korean adult webtoons such as Secret Class and Beautiful New World, indexed by season with side stories and afterwords where available.",
-        "ja": "18漫画は『秘密の授業』『美しい新世界』などの韓国成人向けウェブトゥーンの繁体字中国語訳を掲載し、シーズン別の目次に加え外伝やあとがきを収録する作品もある。",
-        "ko": "18만화는 《비밀수업》《신세계》 등 한국 성인 웹툰의 번체 중국어 번역본을 시즌별로 분류해 게재하며 일부 외전 및 후기도 포함한다."
+        "zh-Hans": "繁体中文韩国成人条漫站，刊载《秘密教学》《美丽新世界》等分季长篇译本，并单独列出外传与作者后记。",
+        "zh-Hant": "繁體中文韓國成人條漫站，刊載《秘密教學》《美麗新世界》等分季長篇譯本，並單獨列出外傳與作者後記。",
+        "en": "Traditional Chinese Korean adult webtoon site carrying multi-season series such as Secret Class and Beautiful New World alongside separate side stories and afterwords.",
+        "ja": "『秘密の授業』『美しい新世界』などの韓国成人向けウェブトゥーンをシーズン別に繁体字中国語で掲載し、外伝やあとがきも収録。",
+        "ko": "《비밀수업》《신세계》 같은 한국 성인 웹툰의 번체 중국어 번역본을 시즌별로 정리하고 외전과 작가 후기도 함께 수록한다."
       }
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "18漫画刊载《秘密教学》《美丽新世界》等韩国成人条漫的繁体中文译本，按季编目并包含部分作品外传与后记。",
-    "zh-Hant": "18漫畫刊載《秘密教學》《美麗新世界》等韓國成人條漫的繁體中文譯本，按季編目並包含部分作品外傳與後記。",
-    "en": "18Manhua publishes Traditional Chinese translations of Korean adult webtoons such as Secret Class and Beautiful New World, indexed by season with side stories and afterwords where available.",
-    "ja": "18漫画は『秘密の授業』『美しい新世界』などの韓国成人向けウェブトゥーンの繁体字中国語訳を掲載し、シーズン別の目次に加え外伝やあとがきを収録する作品もある。",
-    "ko": "18만화는 《비밀수업》《신세계》 등 한국 성인 웹툰의 번체 중국어 번역본을 시즌별로 분류해 게재하며 일부 외전 및 후기도 포함한다."
+    "zh-Hans": "繁体中文韩国成人条漫站，刊载《秘密教学》《美丽新世界》等分季长篇译本，并单独列出外传与作者后记。",
+    "zh-Hant": "繁體中文韓國成人條漫站，刊載《秘密教學》《美麗新世界》等分季長篇譯本，並單獨列出外傳與作者後記。",
+    "en": "Traditional Chinese Korean adult webtoon site carrying multi-season series such as Secret Class and Beautiful New World alongside separate side stories and afterwords.",
+    "ja": "『秘密の授業』『美しい新世界』などの韓国成人向けウェブトゥーンをシーズン別に繁体字中国語で掲載し、外伝やあとがきも収録。",
+    "ko": "《비밀수업》《신세계》 같은 한국 성인 웹툰의 번체 중국어 번역본을 시즌별로 정리하고 외전과 작가 후기도 함께 수록한다."
   }
 }

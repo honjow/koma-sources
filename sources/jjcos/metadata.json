@@ -10,11 +10,11 @@
     "ko": "JJCOS"
   },
   "localizedDescriptions": {
-    "zh-Hans": "JJCOS 汇集动漫与游戏角色扮演摄影、日本杂志写真及韩国人像套图，包含成人向内容。",
-    "zh-Hant": "JJCOS 匯集動漫與遊戲角色扮演攝影、日本雜誌寫真及韓國人像套圖，包含成人向內容。",
-    "en": "JJCOS archives anime and video game cosplay photography alongside Japanese magazine spreads and Korean portrait sets, including adult galleries.",
-    "ja": "JJCOS はアニメ・ゲーム系コスプレ写真に加え、日本のグラビア誌や韓国のポートレート写真集を掲載するギャラリーで、成人向けセットを含む。",
-    "ko": "JJCOS는 애니메이션·게임 코스프레 사진과 일본 잡지 화보, 한국 인물 화보 세트를 수록하며 성인용 갤러리를 포함한다."
+    "zh-Hans": "中文成人向及 Cosplay 摄影图库，划分动漫游戏扮演、日本（japan）、韩国（korea）与成人（r18）四大专栏。",
+    "zh-Hant": "中文成人向及 Cosplay 攝影圖庫，劃分動漫遊戲扮演、日本（japan）、韓國（korea）與成人（r18）四大專欄。",
+    "en": "Chinese cosplay and Asian glamour photo archive organized into anime/game cosplay, Japan, Korea, and R-18 adult sections.",
+    "ja": "アニメ・ゲームのコスプレ、日本（japan）、韓国（korea）、成人（r18）の4部門で構成された中国語フォトアーカイブ。",
+    "ko": "애니·게임 코스프레와 일본(japan), 한국(korea), 성인(r18) 4개 섹션으로 구성된 중국어 포토 아카이브다."
   },
   "requestLimits": [
     {
@@ -80,11 +80,11 @@
         "ko": "JJCOS"
       },
       "source.description": {
-        "zh-Hans": "JJCOS 汇集动漫与游戏角色扮演摄影、日本杂志写真及韩国人像套图，包含成人向内容。",
-        "zh-Hant": "JJCOS 匯集動漫與遊戲角色扮演攝影、日本雜誌寫真及韓國人像套圖，包含成人向內容。",
-        "en": "JJCOS archives anime and video game cosplay photography alongside Japanese magazine spreads and Korean portrait sets, including adult galleries.",
-        "ja": "JJCOS はアニメ・ゲーム系コスプレ写真に加え、日本のグラビア誌や韓国のポートレート写真集を掲載するギャラリーで、成人向けセットを含む。",
-        "ko": "JJCOS는 애니메이션·게임 코스프레 사진과 일본 잡지 화보, 한국 인물 화보 세트를 수록하며 성인용 갤러리를 포함한다."
+        "zh-Hans": "中文成人向及 Cosplay 摄影图库，划分动漫游戏扮演、日本（japan）、韩国（korea）与成人（r18）四大专栏。",
+        "zh-Hant": "中文成人向及 Cosplay 攝影圖庫，劃分動漫遊戲扮演、日本（japan）、韓國（korea）與成人（r18）四大專欄。",
+        "en": "Chinese cosplay and Asian glamour photo archive organized into anime/game cosplay, Japan, Korea, and R-18 adult sections.",
+        "ja": "アニメ・ゲームのコスプレ、日本（japan）、韓国（korea）、成人（r18）の4部門で構成された中国語フォトアーカイブ。",
+        "ko": "애니·게임 코스프레와 일본(japan), 한국(korea), 성인(r18) 4개 섹션으로 구성된 중국어 포토 아카이브다."
       },
       "listing.latest": {
         "zh-Hans": "最新相册",
@@ -163,11 +163,11 @@
     "defaultLocale": "en",
     "texts": {
       "description": {
-        "zh-Hans": "JJCOS 汇集动漫与游戏角色扮演摄影、日本杂志写真及韩国人像套图，包含成人向内容。",
-        "zh-Hant": "JJCOS 匯集動漫與遊戲角色扮演攝影、日本雜誌寫真及韓國人像套圖，包含成人向內容。",
-        "en": "JJCOS archives anime and video game cosplay photography alongside Japanese magazine spreads and Korean portrait sets, including adult galleries.",
-        "ja": "JJCOS はアニメ・ゲーム系コスプレ写真に加え、日本のグラビア誌や韓国のポートレート写真集を掲載するギャラリーで、成人向けセットを含む。",
-        "ko": "JJCOS는 애니메이션·게임 코스프레 사진과 일본 잡지 화보, 한국 인물 화보 세트를 수록하며 성인용 갤러리를 포함한다."
+        "zh-Hans": "中文成人向及 Cosplay 摄影图库，划分动漫游戏扮演、日本（japan）、韩国（korea）与成人（r18）四大专栏。",
+        "zh-Hant": "中文成人向及 Cosplay 攝影圖庫，劃分動漫遊戲扮演、日本（japan）、韓國（korea）與成人（r18）四大專欄。",
+        "en": "Chinese cosplay and Asian glamour photo archive organized into anime/game cosplay, Japan, Korea, and R-18 adult sections.",
+        "ja": "アニメ・ゲームのコスプレ、日本（japan）、韓国（korea）、成人（r18）の4部門で構成された中国語フォトアーカイブ。",
+        "ko": "애니·게임 코스프레와 일본(japan), 한국(korea), 성인(r18) 4개 섹션으로 구성된 중국어 포토 아카이브다."
       }
     }
   }

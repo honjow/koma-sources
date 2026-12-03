@@ -1,23 +1,23 @@
 {
-  "version": "0.1.16",
+  "version": "0.1.17",
   "supportsFilters": false,
   "localizedDescriptions": {
-    "zh-Hans": "Simply Hentai 是成人漫画与插画图库，收录成人向同人志、漫画及角色题材插画图集。",
-    "zh-Hant": "Simply Hentai 是成人漫畫與插畫圖庫，收錄成人向同人誌、漫畫及角色題材插畫圖集。",
-    "en": "Simply Hentai is an adult comics and illustration archive covering dōjinshi, manga and character illustration galleries.",
-    "ja": "Simply Hentaiは成人向けの漫画・イラスト資料サイトで、成人向け同人誌、漫画、キャラクターイラスト集を収録する。",
-    "ko": "Simply Hentai는 성인용 만화와 일러스트 자료 사이트로, 성인 동인지와 만화, 캐릭터 일러스트 모음을 수록한다."
+    "zh-Hans": "多语种成人漫画与插画图库（中文筛选入口），收录成人向同人志、单行本及动漫角色题材插画套图。",
+    "zh-Hant": "多語種成人漫畫與插畫圖庫（中文篩選入口），收錄成人向同人誌、單行本及動漫角色題材插畫套圖。",
+    "en": "Chinese-filtered entry to a multilingual adult comics and illustration archive indexing dōjinshi, manga, and character illustration sets.",
+    "ja": "多言語成人向け漫画・イラストアーカイブの中国語フィルター版。同人誌、単行本、キャラクターイラスト集を収録する。",
+    "ko": "다국어 성인 만화 및 일러스트 아카이브의 중국어 필터 섹션으로, 동인지와 단행본, 캐릭터 일러스트 세트를 수록한다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hans",
     "texts": {
       "description": {
-        "zh-Hans": "Simply Hentai 是成人漫画与插画图库，收录成人向同人志、漫画及角色题材插画图集。",
-        "zh-Hant": "Simply Hentai 是成人漫畫與插畫圖庫，收錄成人向同人誌、漫畫及角色題材插畫圖集。",
-        "en": "Simply Hentai is an adult comics and illustration archive covering dōjinshi, manga and character illustration galleries.",
-        "ja": "Simply Hentaiは成人向けの漫画・イラスト資料サイトで、成人向け同人誌、漫画、キャラクターイラスト集を収録する。",
-        "ko": "Simply Hentai는 성인용 만화와 일러스트 자료 사이트로, 성인 동인지와 만화, 캐릭터 일러스트 모음을 수록한다."
+        "zh-Hans": "多语种成人漫画与插画图库（中文筛选入口），收录成人向同人志、单行本及动漫角色题材插画套图。",
+        "zh-Hant": "多語種成人漫畫與插畫圖庫（中文篩選入口），收錄成人向同人誌、單行本及動漫角色題材插畫套圖。",
+        "en": "Chinese-filtered entry to a multilingual adult comics and illustration archive indexing dōjinshi, manga, and character illustration sets.",
+        "ja": "多言語成人向け漫画・イラストアーカイブの中国語フィルター版。同人誌、単行本、キャラクターイラスト集を収録する。",
+        "ko": "다국어 성인 만화 및 일러스트 아카이브의 중국어 필터 섹션으로, 동인지와 단행본, 캐릭터 일러스트 세트를 수록한다."
       }
     }
   },
@@ -41,11 +41,11 @@
     "defaultLocale": "zh-Hans",
     "messages": {
       "source.description": {
-        "zh-Hans": "Simply Hentai 是成人漫画与插画图库，收录成人向同人志、漫画及角色题材插画图集。",
-        "zh-Hant": "Simply Hentai 是成人漫畫與插畫圖庫，收錄成人向同人誌、漫畫及角色題材插畫圖集。",
-        "en": "Simply Hentai is an adult comics and illustration archive covering dōjinshi, manga and character illustration galleries.",
-        "ja": "Simply Hentaiは成人向けの漫画・イラスト資料サイトで、成人向け同人誌、漫画、キャラクターイラスト集を収録する。",
-        "ko": "Simply Hentai는 성인용 만화와 일러스트 자료 사이트로, 성인 동인지와 만화, 캐릭터 일러스트 모음을 수록한다."
+        "zh-Hans": "多语种成人漫画与插画图库（中文筛选入口），收录成人向同人志、单行本及动漫角色题材插画套图。",
+        "zh-Hant": "多語種成人漫畫與插畫圖庫（中文篩選入口），收錄成人向同人誌、單行本及動漫角色題材插畫套圖。",
+        "en": "Chinese-filtered entry to a multilingual adult comics and illustration archive indexing dōjinshi, manga, and character illustration sets.",
+        "ja": "多言語成人向け漫画・イラストアーカイブの中国語フィルター版。同人誌、単行本、キャラクターイラスト集を収録する。",
+        "ko": "다국어 성인 만화 및 일러스트 아카이브의 중국어 필터 섹션으로, 동인지와 단행본, 캐릭터 일러스트 세트를 수록한다."
       }
     }
   }

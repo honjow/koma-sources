@@ -2,7 +2,7 @@
   "id": "com.journeyupstream.en.koma",
   "sourceId": "com.journeyupstream.en.koma",
   "name": "Journey Upstream",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "language": "en",
   "homepage": "https://www.journeyupstreamcomic.com/",
   "author": "Koma source contributors",
@@ -39,11 +39,11 @@
         "ko": "Journey Upstream"
       },
       "description": {
-        "zh-Hans": "《Journey Upstream》是明娜·松德贝里创作的英文全彩网络漫画，以拟人动物的旅程探讨基督教信仰。",
-        "zh-Hant": "《Journey Upstream》是明娜·松德貝里創作的英文全彩網路漫畫，以擬人動物的旅程探討基督教信仰。",
-        "en": "Journey Upstream is an English-language full-color webcomic by Minna Sundberg that explores Christian faith through the journey of anthropomorphic animals.",
-        "ja": "『Journey Upstream』はミンナ・スンドベリによる英語のフルカラーウェブ漫画で、擬人化された動物たちの旅を通してキリスト教の信仰を扱う。",
-        "ko": "《Journey Upstream》은 민나 순드베리의 영어 풀컬러 웹만화로, 의인화된 동물들의 여정을 통해 기독교 신앙을 다룬다."
+        "zh-Hans": "明娜·松德贝里创作的英语全彩网络漫画，通过拟人化动物的漫长迁徙旅程探讨基督教信仰。",
+        "zh-Hant": "明娜·松德貝里創作的英語全彩網路漫畫，透過擬人化動物的漫長遷徙旅程探討基督教信仰。",
+        "en": "English-language full-color webcomic by Minna Sundberg exploring Christian faith through an allegorical journey of anthropomorphic animals.",
+        "ja": "ミンナ・スンドベリによる英語のフルカラーウェブ漫画。擬人化された動物たちの旅路を通してキリスト教の信仰を描く。",
+        "ko": "민나 순드베리가 그린 영어 풀컬러 웹만화로, 의인화된 동물들의 여정을 통해 기독교 신앙을 탐구한다."
       }
     }
   },
@@ -241,11 +241,11 @@
         "ko": "최신순"
       },
       "source.description": {
-        "zh-Hans": "《Journey Upstream》是明娜·松德贝里创作的英文全彩网络漫画，以拟人动物的旅程探讨基督教信仰。",
-        "zh-Hant": "《Journey Upstream》是明娜·松德貝里創作的英文全彩網路漫畫，以擬人動物的旅程探討基督教信仰。",
-        "en": "Journey Upstream is an English-language full-color webcomic by Minna Sundberg that explores Christian faith through the journey of anthropomorphic animals.",
-        "ja": "『Journey Upstream』はミンナ・スンドベリによる英語のフルカラーウェブ漫画で、擬人化された動物たちの旅を通してキリスト教の信仰を扱う。",
-        "ko": "《Journey Upstream》은 민나 순드베리의 영어 풀컬러 웹만화로, 의인화된 동물들의 여정을 통해 기독교 신앙을 다룬다."
+        "zh-Hans": "明娜·松德贝里创作的英语全彩网络漫画，通过拟人化动物的漫长迁徙旅程探讨基督教信仰。",
+        "zh-Hant": "明娜·松德貝里創作的英語全彩網路漫畫，透過擬人化動物的漫長遷徙旅程探討基督教信仰。",
+        "en": "English-language full-color webcomic by Minna Sundberg exploring Christian faith through an allegorical journey of anthropomorphic animals.",
+        "ja": "ミンナ・スンドベリによる英語のフルカラーウェブ漫画。擬人化された動物たちの旅路を通してキリスト教の信仰を描く。",
+        "ko": "민나 순드베리가 그린 영어 풀컬러 웹만화로, 의인화된 동물들의 여정을 통해 기독교 신앙을 탐구한다."
       },
       "status.ongoing": {
         "zh-Hans": "连载中",
@@ -280,10 +280,10 @@
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "《Journey Upstream》是明娜·松德贝里创作的英文全彩网络漫画，以拟人动物的旅程探讨基督教信仰。",
-    "zh-Hant": "《Journey Upstream》是明娜·松德貝里創作的英文全彩網路漫畫，以擬人動物的旅程探討基督教信仰。",
-    "en": "Journey Upstream is an English-language full-color webcomic by Minna Sundberg that explores Christian faith through the journey of anthropomorphic animals.",
-    "ja": "『Journey Upstream』はミンナ・スンドベリによる英語のフルカラーウェブ漫画で、擬人化された動物たちの旅を通してキリスト教の信仰を扱う。",
-    "ko": "《Journey Upstream》은 민나 순드베리의 영어 풀컬러 웹만화로, 의인화된 동물들의 여정을 통해 기독교 신앙을 다룬다."
+    "zh-Hans": "明娜·松德贝里创作的英语全彩网络漫画，通过拟人化动物的漫长迁徙旅程探讨基督教信仰。",
+    "zh-Hant": "明娜·松德貝里創作的英語全彩網路漫畫，透過擬人化動物的漫長遷徙旅程探討基督教信仰。",
+    "en": "English-language full-color webcomic by Minna Sundberg exploring Christian faith through an allegorical journey of anthropomorphic animals.",
+    "ja": "ミンナ・スンドベリによる英語のフルカラーウェブ漫画。擬人化された動物たちの旅路を通してキリスト教の信仰を描く。",
+    "ko": "민나 순드베리가 그린 영어 풀컬러 웹만화로, 의인화된 동물들의 여정을 통해 기독교 신앙을 탐구한다."
   }
 }

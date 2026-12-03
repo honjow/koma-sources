@@ -26,31 +26,31 @@
     "defaultLocale": "zh-Hans",
     "messages": {
       "source.description": {
-        "zh-Hans": "如漫画同名站（rumanhua.org）的中文漫画目录收录中国历史与玄幻连载、日本少年漫画及韩国条漫译本。",
-        "zh-Hant": "如漫畫同名站（rumanhua.org）的中文漫畫目錄收錄中國歷史與玄幻連載、日本少年漫畫及韓國條漫譯本。",
-        "en": "The rumanhua.org mirror site hosts a separate Chinese catalogue combining Chinese historical/fantasy serials, Japanese shōnen manga, and Korean webtoons.",
-        "ja": "同名サイト rumanhua.org が独立運営する中国語漫画目録で、中国の歴史・玄幻連載、日本少年漫画、韓国ウェブトゥーンの翻訳版を扱う。",
-        "ko": "동명 사이트 rumanhua.org의 별도 중국어 만화 목록으로 중국 역사·현환 연재물, 일본 소년 만화, 한국 웹툰 번역본을 수록한다."
+        "zh-Hans": "同名中文漫画站（m.rumanhua.org，区分于 rumanhua2.com），榜单同时涵盖《神印王座》《绍宋》等国漫及《海贼王》《神之塔》等日韩译本。",
+        "zh-Hant": "同名中文漫畫站（m.rumanhua.org，區分於 rumanhua2.com），榜單同時涵蓋《神印王座》《紹宋》等國漫及《海賊王》《神之塔》等日韓譯本。",
+        "en": "Independent same-named portal (m.rumanhua.org, separate from rumanhua2.com) pairing Chinese serials like Throne of Seal and Shao Song with One Piece and Tower of God.",
+        "ja": "同名別サイト（m.rumanhua.org、rumanhua2.comとは独立）。『神印王座』『紹宋』などの中国連載と『ONE PIECE』『神之塔』を併載する。",
+        "ko": "동명 별도 사이트(m.rumanhua.org, rumanhua2.com과 별개)로 《신인왕좌》《소송》 등 중국 연재물과 《원피스》《신의 탑》을 함께 수록한다."
       }
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "如漫画同名站（rumanhua.org）的中文漫画目录收录中国历史与玄幻连载、日本少年漫画及韩国条漫译本。",
-    "zh-Hant": "如漫畫同名站（rumanhua.org）的中文漫畫目錄收錄中國歷史與玄幻連載、日本少年漫畫及韓國條漫譯本。",
-    "en": "The rumanhua.org mirror site hosts a separate Chinese catalogue combining Chinese historical/fantasy serials, Japanese shōnen manga, and Korean webtoons.",
-    "ja": "同名サイト rumanhua.org が独立運営する中国語漫画目録で、中国の歴史・玄幻連載、日本少年漫画、韓国ウェブトゥーンの翻訳版を扱う。",
-    "ko": "동명 사이트 rumanhua.org의 별도 중국어 만화 목록으로 중국 역사·현환 연재물, 일본 소년 만화, 한국 웹툰 번역본을 수록한다."
+    "zh-Hans": "同名中文漫画站（m.rumanhua.org，区分于 rumanhua2.com），榜单同时涵盖《神印王座》《绍宋》等国漫及《海贼王》《神之塔》等日韩译本。",
+    "zh-Hant": "同名中文漫畫站（m.rumanhua.org，區分於 rumanhua2.com），榜單同時涵蓋《神印王座》《紹宋》等國漫及《海賊王》《神之塔》等日韓譯本。",
+    "en": "Independent same-named portal (m.rumanhua.org, separate from rumanhua2.com) pairing Chinese serials like Throne of Seal and Shao Song with One Piece and Tower of God.",
+    "ja": "同名別サイト（m.rumanhua.org、rumanhua2.comとは独立）。『神印王座』『紹宋』などの中国連載と『ONE PIECE』『神之塔』を併載する。",
+    "ko": "동명 별도 사이트(m.rumanhua.org, rumanhua2.com과 별개)로 《신인왕좌》《소송》 등 중국 연재물과 《원피스》《신의 탑》을 함께 수록한다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hans",
     "texts": {
       "description": {
-        "zh-Hans": "如漫画同名站（rumanhua.org）的中文漫画目录收录中国历史与玄幻连载、日本少年漫画及韩国条漫译本。",
-        "zh-Hant": "如漫畫同名站（rumanhua.org）的中文漫畫目錄收錄中國歷史與玄幻連載、日本少年漫畫及韓國條漫譯本。",
-        "en": "The rumanhua.org mirror site hosts a separate Chinese catalogue combining Chinese historical/fantasy serials, Japanese shōnen manga, and Korean webtoons.",
-        "ja": "同名サイト rumanhua.org が独立運営する中国語漫画目録で、中国の歴史・玄幻連載、日本少年漫画、韓国ウェブトゥーンの翻訳版を扱う。",
-        "ko": "동명 사이트 rumanhua.org의 별도 중국어 만화 목록으로 중국 역사·현환 연재물, 일본 소년 만화, 한국 웹툰 번역본을 수록한다."
+        "zh-Hans": "同名中文漫画站（m.rumanhua.org，区分于 rumanhua2.com），榜单同时涵盖《神印王座》《绍宋》等国漫及《海贼王》《神之塔》等日韩译本。",
+        "zh-Hant": "同名中文漫畫站（m.rumanhua.org，區分於 rumanhua2.com），榜單同時涵蓋《神印王座》《紹宋》等國漫及《海賊王》《神之塔》等日韓譯本。",
+        "en": "Independent same-named portal (m.rumanhua.org, separate from rumanhua2.com) pairing Chinese serials like Throne of Seal and Shao Song with One Piece and Tower of God.",
+        "ja": "同名別サイト（m.rumanhua.org、rumanhua2.comとは独立）。『神印王座』『紹宋』などの中国連載と『ONE PIECE』『神之塔』を併載する。",
+        "ko": "동명 별도 사이트(m.rumanhua.org, rumanhua2.com과 별개)로 《신인왕좌》《소송》 등 중국 연재물과 《원피스》《신의 탑》을 함께 수록한다."
       }
     }
   }

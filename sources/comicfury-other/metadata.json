@@ -1,11 +1,11 @@
 {
-  "version": "0.1.4",
+  "version": "0.1.5",
   "localizedDescriptions": {
-    "zh-Hans": "独立网络漫画托管社区 Comic Fury 的其他语言分区，作品由作者在各自的漫画站点发表。",
-    "zh-Hant": "獨立網路漫畫代管社群 Comic Fury 的其他語言分區，作品由作者在各自的漫畫站點發表。",
-    "en": "Comic Fury is an independent webcomic hosting community. Its Other Languages section lists comics published on sites managed by their creators.",
-    "ja": "独立系ウェブ漫画のホスティングコミュニティComic Furyの「その他の言語」部門。作者が個別のサイトで公開する作品を収録する。",
-    "ko": "독립 웹 만화 호스팅 커뮤니티 코믹 퓨리의 기타 언어 분류로, 창작자가 각자의 사이트에 공개한 만화를 수록한다."
+    "zh-Hans": "独立网络漫画托管社区的其他语种分区，汇集创作者在自建站点发表的小语种网络漫画。",
+    "zh-Hant": "獨立網路漫畫託管社群的其他語種分區，匯集創作者在自建站點發表的小語種網路漫畫。",
+    "en": "Other-languages section of an independent webcomic hosting community, indexing series hosted on creator-run sites.",
+    "ja": "独立系ウェブ漫画ホスティングコミュニティのその他言語部門。作家が個別サイトで公開する作品を収録。",
+    "ko": "독립 웹만화 호스팅 커뮤니티의 기타 언어 분류로, 창작자가 개인 사이트에 공개한 만화를 수록한다."
   },
   "icon": "icon.png",
   "localizedNames": {
@@ -21,11 +21,11 @@
     "defaultLocale": "en",
     "messages": {
       "source.description": {
-        "zh-Hans": "独立网络漫画托管社区 Comic Fury 的其他语言分区，作品由作者在各自的漫画站点发表。",
-        "zh-Hant": "獨立網路漫畫代管社群 Comic Fury 的其他語言分區，作品由作者在各自的漫畫站點發表。",
-        "en": "Comic Fury is an independent webcomic hosting community. Its Other Languages section lists comics published on sites managed by their creators.",
-        "ja": "独立系ウェブ漫画のホスティングコミュニティComic Furyの「その他の言語」部門。作者が個別のサイトで公開する作品を収録する。",
-        "ko": "독립 웹 만화 호스팅 커뮤니티 코믹 퓨리의 기타 언어 분류로, 창작자가 각자의 사이트에 공개한 만화를 수록한다."
+        "zh-Hans": "独立网络漫画托管社区的其他语种分区，汇集创作者在自建站点发表的小语种网络漫画。",
+        "zh-Hant": "獨立網路漫畫託管社群的其他語種分區，匯集創作者在自建站點發表的小語種網路漫畫。",
+        "en": "Other-languages section of an independent webcomic hosting community, indexing series hosted on creator-run sites.",
+        "ja": "独立系ウェブ漫画ホスティングコミュニティのその他言語部門。作家が個別サイトで公開する作品を収録。",
+        "ko": "독립 웹만화 호스팅 커뮤니티의 기타 언어 분류로, 창작자가 개인 사이트에 공개한 만화를 수록한다."
       },
       "listing.popular": {
         "zh-Hans": "热门",
@@ -366,11 +366,11 @@
         "ko": "Comic Fury (기타 언어)"
       },
       "description": {
-        "zh-Hans": "独立网络漫画托管社区 Comic Fury 的其他语言分区，作品由作者在各自的漫画站点发表。",
-        "zh-Hant": "獨立網路漫畫代管社群 Comic Fury 的其他語言分區，作品由作者在各自的漫畫站點發表。",
-        "en": "Comic Fury is an independent webcomic hosting community. Its Other Languages section lists comics published on sites managed by their creators.",
-        "ja": "独立系ウェブ漫画のホスティングコミュニティComic Furyの「その他の言語」部門。作者が個別のサイトで公開する作品を収録する。",
-        "ko": "독립 웹 만화 호스팅 커뮤니티 코믹 퓨리의 기타 언어 분류로, 창작자가 각자의 사이트에 공개한 만화를 수록한다."
+        "zh-Hans": "独立网络漫画托管社区的其他语种分区，汇集创作者在自建站点发表的小语种网络漫画。",
+        "zh-Hant": "獨立網路漫畫託管社群的其他語種分區，匯集創作者在自建站點發表的小語種網路漫畫。",
+        "en": "Other-languages section of an independent webcomic hosting community, indexing series hosted on creator-run sites.",
+        "ja": "独立系ウェブ漫画ホスティングコミュニティのその他言語部門。作家が個別サイトで公開する作品を収録。",
+        "ko": "독립 웹만화 호스팅 커뮤니티의 기타 언어 분류로, 창작자가 개인 사이트에 공개한 만화를 수록한다."
       }
     }
   }

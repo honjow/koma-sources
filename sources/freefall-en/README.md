@@ -1,6 +1,6 @@
 # Freefall
 
-《Freefall》是 Mark Stanley 自 1998 年起发表的英语科幻条漫。作品描绘飞船船员的生活，主要角色包括狼工程师 Florence、外星人 Sam 和机器人 Helix。
+Mark Stanley 自 1998 年起长期连载的英语硬科幻条漫，围绕工程狼少女 Florence、外星人 Sam 与机器人 Helix 的太空船生活展开。
 
 ## 移植前的源码对照
 

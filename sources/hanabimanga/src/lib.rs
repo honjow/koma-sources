@@ -83,7 +83,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "花火漫画以日本漫画中文译本为核心，聚焦轻小说改编作及校园、音乐与体育题材连载；游客每日可读取的图片数量设有限额。",
+    description: "以日本漫画中文译本为主的站点（收有《孤独摇滚！》《败犬女主太多了！》《赛马娘：芦毛灰姑娘》），设日周月人气榜并支持原站评论与登录；游客每日看图受限。",
     content_rating: "mixed",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

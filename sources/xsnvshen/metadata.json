@@ -1,5 +1,5 @@
 {
-  "version": "0.1.7",
+  "version": "0.1.8",
   "homepage": "https://m.xsnvshen.com",
   "localizedNames": {
     "zh-Hans": "秀色女神",
@@ -11,11 +11,11 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "秀色女神的中文成人向摄影图库收录亚洲模特成套写真，包括中港台摄影机构棚拍套图及日本杂志编号特辑。",
-        "zh-Hant": "秀色女神的中文成人向攝影圖庫收錄亞洲模特成套寫真，包括中港台攝影機構棚拍套圖及日本雜誌編號特輯。",
-        "en": "Xsnvshen provides a Chinese adult photography archive of Asian models, spanning studio shoots from Mainland China, Hong Kong, and Taiwan as well as numbered Japanese magazine gravure.",
-        "ja": "秀色女神（Xsnvshen）はアジア人モデルの成人向け写真セットを収録し、中華圏スタジオ撮影や日本の雑誌番号別グラビア特集を掲載している。",
-        "ko": "수색여신(Xsnvshen)은 중국어권 스튜디오 화보와 일본 잡지 번호별 그라비아 특집 등 아시아 모델 성인 화보 세트를 수록한다."
+        "zh-Hans": "中文成人向亚洲模特写真库，按出镜模特、服饰专题（如旗袍、泳装）以及中港台机构与日本杂志编号编排成套棚拍图集。",
+        "zh-Hant": "中文成人向亞洲模特寫真庫，按出鏡模特、服飾專題（如旗袍、泳裝）以及中港台機構與日本雜誌編號編排成套棚拍圖集。",
+        "en": "Chinese adult photography archive of Asian models indexed by model, outfit themes, Mainland/HK/Taiwan studio codes, and Japanese magazine issue numbers.",
+        "ja": "モデル別・衣装テーマ別・中華圏スタジオおよび日本グラビア雑誌番号別に整理された中国語のアジア系成人写真アーカイブ。",
+        "ko": "모델, 의상 테마, 중화권 스튜디오 및 일본 잡지 호수별로 정리된 아시아 모델 성인 화보 아카이브다."
       }
     }
   },
@@ -24,19 +24,19 @@
     "defaultLocale": "zh-Hant",
     "texts": {
       "description": {
-        "zh-Hans": "秀色女神的中文成人向摄影图库收录亚洲模特成套写真，包括中港台摄影机构棚拍套图及日本杂志编号特辑。",
-        "zh-Hant": "秀色女神的中文成人向攝影圖庫收錄亞洲模特成套寫真，包括中港台攝影機構棚拍套圖及日本雜誌編號特輯。",
-        "en": "Xsnvshen provides a Chinese adult photography archive of Asian models, spanning studio shoots from Mainland China, Hong Kong, and Taiwan as well as numbered Japanese magazine gravure.",
-        "ja": "秀色女神（Xsnvshen）はアジア人モデルの成人向け写真セットを収録し、中華圏スタジオ撮影や日本の雑誌番号別グラビア特集を掲載している。",
-        "ko": "수색여신(Xsnvshen)은 중국어권 스튜디오 화보와 일본 잡지 번호별 그라비아 특집 등 아시아 모델 성인 화보 세트를 수록한다."
+        "zh-Hans": "中文成人向亚洲模特写真库，按出镜模特、服饰专题（如旗袍、泳装）以及中港台机构与日本杂志编号编排成套棚拍图集。",
+        "zh-Hant": "中文成人向亞洲模特寫真庫，按出鏡模特、服飾專題（如旗袍、泳裝）以及中港台機構與日本雜誌編號編排成套棚拍圖集。",
+        "en": "Chinese adult photography archive of Asian models indexed by model, outfit themes, Mainland/HK/Taiwan studio codes, and Japanese magazine issue numbers.",
+        "ja": "モデル別・衣装テーマ別・中華圏スタジオおよび日本グラビア雑誌番号別に整理された中国語のアジア系成人写真アーカイブ。",
+        "ko": "모델, 의상 테마, 중화권 스튜디오 및 일본 잡지 호수별로 정리된 아시아 모델 성인 화보 아카이브다."
       }
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "秀色女神的中文成人向摄影图库收录亚洲模特成套写真，包括中港台摄影机构棚拍套图及日本杂志编号特辑。",
-    "zh-Hant": "秀色女神的中文成人向攝影圖庫收錄亞洲模特成套寫真，包括中港台攝影機構棚拍套圖及日本雜誌編號特輯。",
-    "en": "Xsnvshen provides a Chinese adult photography archive of Asian models, spanning studio shoots from Mainland China, Hong Kong, and Taiwan as well as numbered Japanese magazine gravure.",
-    "ja": "秀色女神（Xsnvshen）はアジア人モデルの成人向け写真セットを収録し、中華圏スタジオ撮影や日本の雑誌番号別グラビア特集を掲載している。",
-    "ko": "수색여신(Xsnvshen)은 중국어권 스튜디오 화보와 일본 잡지 번호별 그라비아 특집 등 아시아 모델 성인 화보 세트를 수록한다."
+    "zh-Hans": "中文成人向亚洲模特写真库，按出镜模特、服饰专题（如旗袍、泳装）以及中港台机构与日本杂志编号编排成套棚拍图集。",
+    "zh-Hant": "中文成人向亞洲模特寫真庫，按出鏡模特、服飾專題（如旗袍、泳裝）以及中港台機構與日本雜誌編號編排成套棚拍圖集。",
+    "en": "Chinese adult photography archive of Asian models indexed by model, outfit themes, Mainland/HK/Taiwan studio codes, and Japanese magazine issue numbers.",
+    "ja": "モデル別・衣装テーマ別・中華圏スタジオおよび日本グラビア雑誌番号別に整理された中国語のアジア系成人写真アーカイブ。",
+    "ko": "모델, 의상 테마, 중화권 스튜디오 및 일본 잡지 호수별로 정리된 아시아 모델 성인 화보 아카이브다."
   }
 }

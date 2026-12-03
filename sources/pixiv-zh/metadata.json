@@ -1,23 +1,23 @@
 {
-  "version": "0.1.23",
+  "version": "0.1.24",
   "supportsFilters": false,
   "localizedDescriptions": {
-    "zh-Hans": "pixiv 是日本插画与漫画投稿社区，此漫画目录收录创作者发布的全年龄单篇与原创系列。",
-    "zh-Hant": "pixiv 是日本插畫與漫畫投稿社群，此漫畫目錄收錄創作者發表的全年齡單篇與原創系列。",
-    "en": "pixiv is a Japanese illustration and manga community. This comics catalog includes all-ages one-shots and original series posted by creators.",
-    "ja": "pixivは日本のイラスト・漫画投稿コミュニティで、この漫画コーナーには投稿者による全年齢向けの読み切りやオリジナルシリーズが掲載されている。",
-    "ko": "pixiv는 일본의 일러스트·만화 투고 커뮤니티다. 이 만화 목록은 창작자가 올린 전 연령 단편과 오리지널 연재작을 수록한다."
+    "zh-Hans": "日本大型插画与漫画投稿社区的公开全年龄漫画目录（不含 R-18 及仅限登录阅读作品），收录作者发布的单篇与原创系列并开放作品评论。",
+    "zh-Hant": "日本大型插畫與漫畫投稿社群的公開全年齡漫畫目錄（不含 R-18 及僅限登入閱讀作品），收錄作者發布的單篇與原創系列並開放作品評論。",
+    "en": "Public all-ages manga directory from Japan's leading illustration and comic community (excluding R-18 and login-only posts), carrying creator one-shots and series with comments.",
+    "ja": "日本の大手イラスト・漫画投稿コミュニティの公開全年齢向け漫画ディレクトリ（R-18・ログイン限定除く）。個人投稿の読み切りや連載を収めコメントに対応。",
+    "ko": "일본 대형 일러스트·만화 커뮤니티의 공개 전체이용가 만화 목록(R-18 및 로그인 전용 제외)으로, 창작 단편과 연재작을 수록하며 댓글을 지원한다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hant",
     "texts": {
       "description": {
-        "zh-Hans": "pixiv 是日本插画与漫画投稿社区，此漫画目录收录创作者发布的全年龄单篇与原创系列。",
-        "zh-Hant": "pixiv 是日本插畫與漫畫投稿社群，此漫畫目錄收錄創作者發表的全年齡單篇與原創系列。",
-        "en": "pixiv is a Japanese illustration and manga community. This comics catalog includes all-ages one-shots and original series posted by creators.",
-        "ja": "pixivは日本のイラスト・漫画投稿コミュニティで、この漫画コーナーには投稿者による全年齢向けの読み切りやオリジナルシリーズが掲載されている。",
-        "ko": "pixiv는 일본의 일러스트·만화 투고 커뮤니티다. 이 만화 목록은 창작자가 올린 전 연령 단편과 오리지널 연재작을 수록한다."
+        "zh-Hans": "日本大型插画与漫画投稿社区的公开全年龄漫画目录（不含 R-18 及仅限登录阅读作品），收录作者发布的单篇与原创系列并开放作品评论。",
+        "zh-Hant": "日本大型插畫與漫畫投稿社群的公開全年齡漫畫目錄（不含 R-18 及僅限登入閱讀作品），收錄作者發布的單篇與原創系列並開放作品評論。",
+        "en": "Public all-ages manga directory from Japan's leading illustration and comic community (excluding R-18 and login-only posts), carrying creator one-shots and series with comments.",
+        "ja": "日本の大手イラスト・漫画投稿コミュニティの公開全年齢向け漫画ディレクトリ（R-18・ログイン限定除く）。個人投稿の読み切りや連載を収めコメントに対応。",
+        "ko": "일본 대형 일러스트·만화 커뮤니티의 공개 전체이용가 만화 목록(R-18 및 로그인 전용 제외)으로, 창작 단편과 연재작을 수록하며 댓글을 지원한다."
       }
     }
   },
@@ -53,11 +53,11 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "pixiv 是日本插画与漫画投稿社区，此漫画目录收录创作者发布的全年龄单篇与原创系列。",
-        "zh-Hant": "pixiv 是日本插畫與漫畫投稿社群，此漫畫目錄收錄創作者發表的全年齡單篇與原創系列。",
-        "en": "pixiv is a Japanese illustration and manga community. This comics catalog includes all-ages one-shots and original series posted by creators.",
-        "ja": "pixivは日本のイラスト・漫画投稿コミュニティで、この漫画コーナーには投稿者による全年齢向けの読み切りやオリジナルシリーズが掲載されている。",
-        "ko": "pixiv는 일본의 일러스트·만화 투고 커뮤니티다. 이 만화 목록은 창작자가 올린 전 연령 단편과 오리지널 연재작을 수록한다."
+        "zh-Hans": "日本大型插画与漫画投稿社区的公开全年龄漫画目录（不含 R-18 及仅限登录阅读作品），收录作者发布的单篇与原创系列并开放作品评论。",
+        "zh-Hant": "日本大型插畫與漫畫投稿社群的公開全年齡漫畫目錄（不含 R-18 及僅限登入閱讀作品），收錄作者發布的單篇與原創系列並開放作品評論。",
+        "en": "Public all-ages manga directory from Japan's leading illustration and comic community (excluding R-18 and login-only posts), carrying creator one-shots and series with comments.",
+        "ja": "日本の大手イラスト・漫画投稿コミュニティの公開全年齢向け漫画ディレクトリ（R-18・ログイン限定除く）。個人投稿の読み切りや連載を収めコメントに対応。",
+        "ko": "일본 대형 일러스트·만화 커뮤니티의 공개 전체이용가 만화 목록(R-18 및 로그인 전용 제외)으로, 창작 단편과 연재작을 수록하며 댓글을 지원한다."
       }
     }
   }

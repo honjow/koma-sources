@@ -1,5 +1,5 @@
 {
-  "version": "0.1.4",
+  "version": "0.1.5",
   "icon": "icon.png",
   "homepage": "https://pmatehunter.com",
   "nsfw": true,
@@ -199,11 +199,11 @@
         "ko": "응답이 너무 커서 전체를 불러올 수 없습니다."
       },
       "source.description": {
-        "zh-Hans": "Playmate Hunter 是成人摄影资料站，按模特整理《花花公子》杂志中页写真与主题组照。",
-        "zh-Hant": "Playmate Hunter 是成人攝影資料站，依模特兒整理《花花公子》雜誌跨頁寫真與主題組照。",
-        "en": "Playmate Hunter is an adult photography archive organized by model, with Playboy centerfolds and themed photo sets.",
-        "ja": "Playmate Hunterは、『プレイボーイ』の折り込みグラビアやテーマ別の写真シリーズをモデルごとに収録する成人向け写真資料サイトである。",
-        "ko": "Playmate Hunter는 《플레이보이》의 접지 화보와 주제별 사진 시리즈를 모델별로 정리한 성인 사진 자료 사이트다."
+        "zh-Hans": "英语成人摄影历史资料站，按出镜模特整理《花花公子》杂志经典中页插页写真与主题组照。",
+        "zh-Hant": "英語成人攝影歷史資料站，按出鏡模特整理《花花公子》雜誌經典中頁插頁寫真與主題組照。",
+        "en": "English adult photography archive indexing Playboy magazine Playmate centerfolds and themed photo series by model.",
+        "ja": "『プレイボーイ』誌のセンターフォールドグラビアやテーマ別フォトセットをモデルごとに記録した英語の成人向け資料サイト。",
+        "ko": "《플레이보이》 잡지의 센터폴드 화보와 테마별 사진 시리즈를 모델별로 정리한 영어 성인 사진 아카이브다."
       },
       "source.name": {
         "zh-Hans": "Playmate Hunter",
@@ -241,19 +241,19 @@
         "ko": "Playmate Hunter"
       },
       "description": {
-        "zh-Hans": "Playmate Hunter 是成人摄影资料站，按模特整理《花花公子》杂志中页写真与主题组照。",
-        "zh-Hant": "Playmate Hunter 是成人攝影資料站，依模特兒整理《花花公子》雜誌跨頁寫真與主題組照。",
-        "en": "Playmate Hunter is an adult photography archive organized by model, with Playboy centerfolds and themed photo sets.",
-        "ja": "Playmate Hunterは、『プレイボーイ』の折り込みグラビアやテーマ別の写真シリーズをモデルごとに収録する成人向け写真資料サイトである。",
-        "ko": "Playmate Hunter는 《플레이보이》의 접지 화보와 주제별 사진 시리즈를 모델별로 정리한 성인 사진 자료 사이트다."
+        "zh-Hans": "英语成人摄影历史资料站，按出镜模特整理《花花公子》杂志经典中页插页写真与主题组照。",
+        "zh-Hant": "英語成人攝影歷史資料站，按出鏡模特整理《花花公子》雜誌經典中頁插頁寫真與主題組照。",
+        "en": "English adult photography archive indexing Playboy magazine Playmate centerfolds and themed photo series by model.",
+        "ja": "『プレイボーイ』誌のセンターフォールドグラビアやテーマ別フォトセットをモデルごとに記録した英語の成人向け資料サイト。",
+        "ko": "《플레이보이》 잡지의 센터폴드 화보와 테마별 사진 시리즈를 모델별로 정리한 영어 성인 사진 아카이브다."
       }
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "Playmate Hunter 是成人摄影资料站，按模特整理《花花公子》杂志中页写真与主题组照。",
-    "zh-Hant": "Playmate Hunter 是成人攝影資料站，依模特兒整理《花花公子》雜誌跨頁寫真與主題組照。",
-    "en": "Playmate Hunter is an adult photography archive organized by model, with Playboy centerfolds and themed photo sets.",
-    "ja": "Playmate Hunterは、『プレイボーイ』の折り込みグラビアやテーマ別の写真シリーズをモデルごとに収録する成人向け写真資料サイトである。",
-    "ko": "Playmate Hunter는 《플레이보이》의 접지 화보와 주제별 사진 시리즈를 모델별로 정리한 성인 사진 자료 사이트다."
+    "zh-Hans": "英语成人摄影历史资料站，按出镜模特整理《花花公子》杂志经典中页插页写真与主题组照。",
+    "zh-Hant": "英語成人攝影歷史資料站，按出鏡模特整理《花花公子》雜誌經典中頁插頁寫真與主題組照。",
+    "en": "English adult photography archive indexing Playboy magazine Playmate centerfolds and themed photo series by model.",
+    "ja": "『プレイボーイ』誌のセンターフォールドグラビアやテーマ別フォトセットをモデルごとに記録した英語の成人向け資料サイト。",
+    "ko": "《플레이보이》 잡지의 센터폴드 화보와 테마별 사진 시리즈를 모델별로 정리한 영어 성인 사진 아카이브다."
   }
 }

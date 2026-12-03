@@ -2,25 +2,25 @@
   "id": "com.bloglaurel.fr.koma",
   "sourceId": "com.bloglaurel.fr.koma",
   "name": "Le blog de Laurel",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "language": "fr",
   "homepage": "https://bloglaurel.com/",
   "nsfw": false,
   "contentRating": "suggestive",
   "minAppVersion": "1.5.5",
   "icon": "icon.png",
-  "description": "Le blog de Laurel is the personal blog of French cartoonist Laurel, who began publishing it in 2003. Her comics include Comme convenu, about the founding of a video game studio, and Californid, about a French family living in California.",
+  "description": "Personal French comic blog run by Laurel since 2003, serializing her game-studio startup memoir Comme convenu and California family diary Californid.",
   "useSearchForFilters": false,
   "localization": {
     "version": 1,
     "defaultLocale": "en",
     "messages": {
       "source.description": {
-        "zh-Hans": "Le blog de Laurel 是法国漫画家 Laurel 自 2003 年起撰写的个人博客。她的漫画《Comme convenu》描写一家电子游戏工作室的创办过程，《Californid》描写一个法国家庭在加利福尼亚州的生活。",
-        "zh-Hant": "Le blog de Laurel 是法國漫畫家 Laurel 自 2003 年起撰寫的個人部落格。她的漫畫《Comme convenu》描寫一間電子遊戲工作室的創辦過程，《Californid》描寫一個法國家庭在加利福尼亞州的生活。",
-        "en": "Le blog de Laurel is the personal blog of French cartoonist Laurel, who began publishing it in 2003. Her comics include Comme convenu, about the founding of a video game studio, and Californid, about a French family living in California.",
-        "ja": "Le blog de Laurelは、フランスの漫画家ローレルが2003年に開設した個人ブログ。著作には、ゲーム制作会社の設立を描く『Comme convenu』と、カリフォルニアに暮らすフランス人一家を描く『Californid』がある。",
-        "ko": "Le blog de Laurel은 프랑스 만화가 로렐이 2003년에 시작한 개인 블로그다. 로렐의 만화 《Comme convenu》는 비디오 게임 제작사의 창업을, 《Californid》는 캘리포니아에 사는 프랑스인 가족의 생활을 다룬다."
+        "zh-Hans": "法国漫画家 Laurel 自 2003 年运营的法语个人漫画博客，刊载电子游戏创业纪实《Comme convenu》及旅美家庭生活漫画《Californid》。",
+        "zh-Hant": "法國漫畫家 Laurel 自 2003 年營運的法語個人漫畫部落格，刊載電子遊戲創業紀實《Comme convenu》及旅美家庭生活漫畫《Californid》。",
+        "en": "Personal French comic blog run by Laurel since 2003, serializing her game-studio startup memoir Comme convenu and California family diary Californid.",
+        "ja": "フランスの漫画家ローレルが2003年から続ける個人漫画ブログ。ゲーム会社起業の実録『Comme convenu』やカリフォルニア生活記『Californid』を掲載。",
+        "ko": "프랑스 만화가 로렐이 2003년부터 운영한 개인 블로그로, 게임 스튜디오 창업기 《Comme convenu》와 미국 캘리포니아 생활기 《Californid》를 연재했다."
       },
       "listing.popular": {
         "zh-Hans": "作品",

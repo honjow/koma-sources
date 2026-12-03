@@ -1,22 +1,22 @@
 {
-  "version": "0.1.8",
+  "version": "0.1.9",
   "localizedDescriptions": {
-    "zh-Hans": "《DOTA2》中国官网刊载的官方漫画《我们是英雄了吗？秘密店铺之传说》中文版。",
-    "zh-Hant": "《DOTA2》中國官網刊載的官方漫畫《我們是英雄了嗎？秘密店鋪之傳說》中文版。",
-    "en": "The Chinese Dota 2 website publishes the official comic Are We Heroes Yet? A Tale of the Secret Shop in Chinese.",
-    "ja": "『Dota 2』中国公式サイトに掲載された公式漫画の中国語版で、ゲーム内のシークレットショップを舞台とする。",
-    "ko": "《도타 2》 중국 공식 사이트에 실린 공식 만화의 중국어판으로, 게임 속 비밀 상점을 배경으로 한다."
+    "zh-Hans": "Valve 游戏《DOTA2》中国官网刊载的官方中文漫画《我们是英雄了吗？秘密店铺之传说》。",
+    "zh-Hant": "Valve 遊戲《DOTA2》中國官網刊載的官方中文漫畫《我們是英雄了嗎？秘密店鋪之傳說》。",
+    "en": "Official Chinese edition of Valve's Dota 2 tie-in comic Are We Heroes Yet? A Tale of the Secret Shop, hosted on the Chinese Dota 2 site.",
+    "ja": "Valveのゲーム『Dota 2』中国公式サイトで公開されている公式中国語漫画『Are We Heroes Yet? A Tale of the Secret Shop』。",
+    "ko": "밸브 《도타 2》 중국 공식 웹사이트에 게재된 공식 중국어 만화 《Are We Heroes Yet? A Tale of the Secret Shop》이다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hans",
     "texts": {
       "description": {
-        "zh-Hans": "《DOTA2》中国官网刊载的官方漫画《我们是英雄了吗？秘密店铺之传说》中文版。",
-        "zh-Hant": "《DOTA2》中國官網刊載的官方漫畫《我們是英雄了嗎？秘密店鋪之傳說》中文版。",
-        "en": "The Chinese Dota 2 website publishes the official comic Are We Heroes Yet? A Tale of the Secret Shop in Chinese.",
-        "ja": "『Dota 2』中国公式サイトに掲載された公式漫画の中国語版で、ゲーム内のシークレットショップを舞台とする。",
-        "ko": "《도타 2》 중국 공식 사이트에 실린 공식 만화의 중국어판으로, 게임 속 비밀 상점을 배경으로 한다."
+        "zh-Hans": "Valve 游戏《DOTA2》中国官网刊载的官方中文漫画《我们是英雄了吗？秘密店铺之传说》。",
+        "zh-Hant": "Valve 遊戲《DOTA2》中國官網刊載的官方中文漫畫《我們是英雄了嗎？秘密店鋪之傳說》。",
+        "en": "Official Chinese edition of Valve's Dota 2 tie-in comic Are We Heroes Yet? A Tale of the Secret Shop, hosted on the Chinese Dota 2 site.",
+        "ja": "Valveのゲーム『Dota 2』中国公式サイトで公開されている公式中国語漫画『Are We Heroes Yet? A Tale of the Secret Shop』。",
+        "ko": "밸브 《도타 2》 중국 공식 웹사이트에 게재된 공식 중국어 만화 《Are We Heroes Yet? A Tale of the Secret Shop》이다."
       }
     }
   },
@@ -26,11 +26,11 @@
     "defaultLocale": "zh-Hans",
     "messages": {
       "source.description": {
-        "zh-Hans": "《DOTA2》中国官网刊载的官方漫画《我们是英雄了吗？秘密店铺之传说》中文版。",
-        "zh-Hant": "《DOTA2》中國官網刊載的官方漫畫《我們是英雄了嗎？秘密店鋪之傳說》中文版。",
-        "en": "The Chinese Dota 2 website publishes the official comic Are We Heroes Yet? A Tale of the Secret Shop in Chinese.",
-        "ja": "『Dota 2』中国公式サイトに掲載された公式漫画の中国語版で、ゲーム内のシークレットショップを舞台とする。",
-        "ko": "《도타 2》 중국 공식 사이트에 실린 공식 만화의 중국어판으로, 게임 속 비밀 상점을 배경으로 한다."
+        "zh-Hans": "Valve 游戏《DOTA2》中国官网刊载的官方中文漫画《我们是英雄了吗？秘密店铺之传说》。",
+        "zh-Hant": "Valve 遊戲《DOTA2》中國官網刊載的官方中文漫畫《我們是英雄了嗎？秘密店鋪之傳說》。",
+        "en": "Official Chinese edition of Valve's Dota 2 tie-in comic Are We Heroes Yet? A Tale of the Secret Shop, hosted on the Chinese Dota 2 site.",
+        "ja": "Valveのゲーム『Dota 2』中国公式サイトで公開されている公式中国語漫画『Are We Heroes Yet? A Tale of the Secret Shop』。",
+        "ko": "밸브 《도타 2》 중국 공식 웹사이트에 게재된 공식 중국어 만화 《Are We Heroes Yet? A Tale of the Secret Shop》이다."
       }
     }
   }

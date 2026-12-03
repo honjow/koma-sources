@@ -22,32 +22,32 @@
     "defaultLocale": "zh-Hans",
     "messages": {
       "source.description": {
-        "zh-Hans": "鸟鸟韩漫刊载韩国成人网络漫画中文译本，以分话连载的校园与职场情感长篇为主。",
-        "zh-Hant": "鳥鳥韓漫刊載韓國成人網路漫畫中文譯本，以分話連載的校園與職場情感長篇為主。",
-        "en": "NNHanman focuses on Chinese translations of Korean adult webtoons, particularly multi-season campus and workplace romance serials.",
-        "ja": "鳥鳥韓漫（NNHanman）は韓国成人向けウェブトゥーンの中国語翻訳版を掲載し、学園や職場を舞台とした長期連載が中心。",
-        "ko": "니아오니아오 한만은 캠퍼스·직장 로맨스 중심의 한국 성인 웹툰 중국어 번역본을 회차별 장편 연재로 제공한다."
+        "zh-Hans": "中文韩国成人网络漫画站，按分话连载编排，主打校园与职场情感长篇（如《Setup!排球少女》）及高人气韩漫译本。",
+        "zh-Hant": "中文韓國成人網路漫畫站，按分話連載編排，主打校園與職場情感長篇（如《Setup!排球少女》）及高人氣韓漫譯本。",
+        "en": "Chinese Korean adult webtoon archive organized by episodic chapters, spotlighting long-running campus and workplace romance serials.",
+        "ja": "韓国の成人向けウェブトゥーンの中国語翻訳版を話数別に掲載するサイト。学園や職場を舞台とした恋愛長編が中心。",
+        "ko": "캠퍼스와 직장을 배경으로 한 한국 성인 웹툰의 중국어 번역본을 회차별 장편 연재로 제공하는 사이트다."
       }
     }
   },
-  "version": "0.1.11",
+  "version": "0.1.12",
   "localizedDescriptions": {
-    "zh-Hans": "鸟鸟韩漫刊载韩国成人网络漫画中文译本，以分话连载的校园与职场情感长篇为主。",
-    "zh-Hant": "鳥鳥韓漫刊載韓國成人網路漫畫中文譯本，以分話連載的校園與職場情感長篇為主。",
-    "en": "NNHanman focuses on Chinese translations of Korean adult webtoons, particularly multi-season campus and workplace romance serials.",
-    "ja": "鳥鳥韓漫（NNHanman）は韓国成人向けウェブトゥーンの中国語翻訳版を掲載し、学園や職場を舞台とした長期連載が中心。",
-    "ko": "니아오니아오 한만은 캠퍼스·직장 로맨스 중심의 한국 성인 웹툰 중국어 번역본을 회차별 장편 연재로 제공한다."
+    "zh-Hans": "中文韩国成人网络漫画站，按分话连载编排，主打校园与职场情感长篇（如《Setup!排球少女》）及高人气韩漫译本。",
+    "zh-Hant": "中文韓國成人網路漫畫站，按分話連載編排，主打校園與職場情感長篇（如《Setup!排球少女》）及高人氣韓漫譯本。",
+    "en": "Chinese Korean adult webtoon archive organized by episodic chapters, spotlighting long-running campus and workplace romance serials.",
+    "ja": "韓国の成人向けウェブトゥーンの中国語翻訳版を話数別に掲載するサイト。学園や職場を舞台とした恋愛長編が中心。",
+    "ko": "캠퍼스와 직장을 배경으로 한 한국 성인 웹툰의 중국어 번역본을 회차별 장편 연재로 제공하는 사이트다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hans",
     "texts": {
       "description": {
-        "zh-Hans": "鸟鸟韩漫刊载韩国成人网络漫画中文译本，以分话连载的校园与职场情感长篇为主。",
-        "zh-Hant": "鳥鳥韓漫刊載韓國成人網路漫畫中文譯本，以分話連載的校園與職場情感長篇為主。",
-        "en": "NNHanman focuses on Chinese translations of Korean adult webtoons, particularly multi-season campus and workplace romance serials.",
-        "ja": "鳥鳥韓漫（NNHanman）は韓国成人向けウェブトゥーンの中国語翻訳版を掲載し、学園や職場を舞台とした長期連載が中心。",
-        "ko": "니아오니아오 한만은 캠퍼스·직장 로맨스 중심의 한국 성인 웹툰 중국어 번역본을 회차별 장편 연재로 제공한다."
+        "zh-Hans": "中文韩国成人网络漫画站，按分话连载编排，主打校园与职场情感长篇（如《Setup!排球少女》）及高人气韩漫译本。",
+        "zh-Hant": "中文韓國成人網路漫畫站，按分話連載編排，主打校園與職場情感長篇（如《Setup!排球少女》）及高人氣韓漫譯本。",
+        "en": "Chinese Korean adult webtoon archive organized by episodic chapters, spotlighting long-running campus and workplace romance serials.",
+        "ja": "韓国の成人向けウェブトゥーンの中国語翻訳版を話数別に掲載するサイト。学園や職場を舞台とした恋愛長編が中心。",
+        "ko": "캠퍼스와 직장을 배경으로 한 한국 성인 웹툰의 중국어 번역본을 회차별 장편 연재로 제공하는 사이트다."
       }
     }
   }

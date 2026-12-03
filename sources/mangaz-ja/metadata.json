@@ -2,14 +2,14 @@
   "id": "com.mangaz.ja.koma",
   "sourceId": "com.mangaz.ja.koma",
   "name": "マンガ図書館Z",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "language": "ja",
   "homepage": "https://www.mangaz.com",
   "nsfw": false,
   "contentRating": "safe",
   "minAppVersion": "1.5.5",
   "icon": "icon.png",
-  "description": "Manga Library Z is a Japanese digital manga service run by J Comic Terrace. It grew out of Ken Akamatsu’s J-Comi and republishes licensed manga, including out-of-print titles.",
+  "description": "Japanese digital archive run by J Comic Terrace (evolved from Ken Akamatsu's J-Comi) republishing authorized out-of-print and classic manga.",
   "localization": {
     "version": 1,
     "defaultLocale": "en",
@@ -190,11 +190,11 @@
         "ko": "전체 조회 순위"
       },
       "source.description": {
-        "zh-Hans": "前身为赤松健创办的 J-Comi，由 J Comic Terrace 运营，收录授权再发行的日语漫画。",
-        "zh-Hant": "前身為赤松健創辦的 J-Comi，由 J Comic Terrace 營運，收錄授權再發行的日語漫畫。",
-        "en": "Manga Library Z is a Japanese digital manga service run by J Comic Terrace. It grew out of Ken Akamatsu’s J-Comi and republishes licensed manga, including out-of-print titles.",
-        "ja": "マンガ図書館Zは赤松健が設立したJコミを前身とし、Jコミックテラスが運営する。絶版作品を含む許諾済みの漫画を電子配信する。",
-        "ko": "만화도서관 Z는 아카마쓰 겐이 설립한 J-Comi에서 출발했으며, J Comic Terrace가 절판작을 포함한 허가받은 일본 만화를 전자판으로 다시 제공한다."
+        "zh-Hans": "由赤松健创办的 J-Comi 演进而来的日语合法漫画复刻站点（现由 J Comic Terrace 运营），提供获作者授权再发行的绝版及早期漫画，支持还原防拆拼图。",
+        "zh-Hant": "由赤松健創辦的 J-Comi 演進而來的日語合法漫畫復刻站點（現由 J Comic Terrace 營運），提供獲作者授權再發行的絕版及早期漫畫，支援還原防拆拼圖。",
+        "en": "Japanese digital archive run by J Comic Terrace (evolved from Ken Akamatsu's J-Comi) republishing authorized out-of-print and classic manga.",
+        "ja": "赤松健が設立したJコミを前身とし、Jコミックテラスが運営する日本語電子配信サイト。絶版作品を含む著作者許諾済み漫画を公開している。",
+        "ko": "아카마쓰 겐이 세운 J-Comi에서 이어진 일본어 합법 복간 플랫폼으로, J Comic Terrace가 저작권자 허락을 받아 절판 만화 등을 다시 서비스한다."
       },
       "source.name": {
         "zh-Hans": "マンガ図書館Z",
@@ -206,11 +206,11 @@
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "前身为赤松健创办的 J-Comi，由 J Comic Terrace 运营，收录授权再发行的日语漫画。",
-    "zh-Hant": "前身為赤松健創辦的 J-Comi，由 J Comic Terrace 營運，收錄授權再發行的日語漫畫。",
-    "en": "Manga Library Z is a Japanese digital manga service run by J Comic Terrace. It grew out of Ken Akamatsu’s J-Comi and republishes licensed manga, including out-of-print titles.",
-    "ja": "マンガ図書館Zは赤松健が設立したJコミを前身とし、Jコミックテラスが運営する。絶版作品を含む許諾済みの漫画を電子配信する。",
-    "ko": "만화도서관 Z는 아카마쓰 겐이 설립한 J-Comi에서 출발했으며, J Comic Terrace가 절판작을 포함한 허가받은 일본 만화를 전자판으로 다시 제공한다."
+    "zh-Hans": "由赤松健创办的 J-Comi 演进而来的日语合法漫画复刻站点（现由 J Comic Terrace 运营），提供获作者授权再发行的绝版及早期漫画，支持还原防拆拼图。",
+    "zh-Hant": "由赤松健創辦的 J-Comi 演進而來的日語合法漫畫復刻站點（現由 J Comic Terrace 營運），提供獲作者授權再發行的絕版及早期漫畫，支援還原防拆拼圖。",
+    "en": "Japanese digital archive run by J Comic Terrace (evolved from Ken Akamatsu's J-Comi) republishing authorized out-of-print and classic manga.",
+    "ja": "赤松健が設立したJコミを前身とし、Jコミックテラスが運営する日本語電子配信サイト。絶版作品を含む著作者許諾済み漫画を公開している。",
+    "ko": "아카마쓰 겐이 세운 J-Comi에서 이어진 일본어 합법 복간 플랫폼으로, J Comic Terrace가 저작권자 허락을 받아 절판 만화 등을 다시 서비스한다."
   },
   "useSearchForFilters": false,
   "assetProvenance": {

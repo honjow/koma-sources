@@ -1,22 +1,22 @@
 {
-  "version": "0.1.8",
+  "version": "0.1.9",
   "localizedDescriptions": {
-    "zh-Hans": "《天气家族》是香港天文台发布的繁体中文气象科普漫画，以拟人角色介绍天气现象和防灾知识。",
-    "zh-Hant": "《天氣家族》是香港天文台發布的繁體中文氣象科普漫畫，以擬人角色介紹天氣現象和防災知識。",
-    "en": "Weather Family is a Traditional Chinese educational comic from the Hong Kong Observatory. Its personified characters explain weather phenomena and safety precautions.",
-    "ja": "『天氣家族』は香港天文台が公開する繁体字中国語の気象啓発漫画で、擬人化したキャラクターを通じて気象現象や防災を解説する。",
-    "ko": "《날씨 가족》은 홍콩 천문대가 공개한 중국어 번체 기상 교육 만화로, 의인화한 캐릭터를 통해 기상 현상과 재해 예방을 설명한다."
+    "zh-Hans": "香港天文台发布的繁体中文气象科普漫画《天气家族》，收录《谈天说地》第 77 至 82 期精选篇目，以拟人化角色讲解天气与防灾。",
+    "zh-Hant": "香港天文台發布的繁體中文氣象科普漫畫《天氣家族》，收錄《談天說地》第 77 至 82 期精選篇目，以擬人化角色講解天氣與防災。",
+    "en": "Traditional Chinese weather-education comic from the Hong Kong Observatory featuring issues 77 to 82 of Weather Family on meteorology and disaster preparedness.",
+    "ja": "香港天文台が公開する繁体字中国語の気象啓発漫画『天氣家族』。第77〜82号を収録し、擬人化キャラで気象と防災を解説する。",
+    "ko": "홍콩 천문대가 발간한 번체 중국어 기상 교육 만화 《날씨 가족》으로, 77~82호 선집을 통해 기상 현상과 재난 대비를 설명한다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hant",
     "texts": {
       "description": {
-        "zh-Hans": "《天气家族》是香港天文台发布的繁体中文气象科普漫画，以拟人角色介绍天气现象和防灾知识。",
-        "zh-Hant": "《天氣家族》是香港天文台發布的繁體中文氣象科普漫畫，以擬人角色介紹天氣現象和防災知識。",
-        "en": "Weather Family is a Traditional Chinese educational comic from the Hong Kong Observatory. Its personified characters explain weather phenomena and safety precautions.",
-        "ja": "『天氣家族』は香港天文台が公開する繁体字中国語の気象啓発漫画で、擬人化したキャラクターを通じて気象現象や防災を解説する。",
-        "ko": "《날씨 가족》은 홍콩 천문대가 공개한 중국어 번체 기상 교육 만화로, 의인화한 캐릭터를 통해 기상 현상과 재해 예방을 설명한다."
+        "zh-Hans": "香港天文台发布的繁体中文气象科普漫画《天气家族》，收录《谈天说地》第 77 至 82 期精选篇目，以拟人化角色讲解天气与防灾。",
+        "zh-Hant": "香港天文台發布的繁體中文氣象科普漫畫《天氣家族》，收錄《談天說地》第 77 至 82 期精選篇目，以擬人化角色講解天氣與防災。",
+        "en": "Traditional Chinese weather-education comic from the Hong Kong Observatory featuring issues 77 to 82 of Weather Family on meteorology and disaster preparedness.",
+        "ja": "香港天文台が公開する繁体字中国語の気象啓発漫画『天氣家族』。第77〜82号を収録し、擬人化キャラで気象と防災を解説する。",
+        "ko": "홍콩 천문대가 발간한 번체 중국어 기상 교육 만화 《날씨 가족》으로, 77~82호 선집을 통해 기상 현상과 재난 대비를 설명한다."
       }
     }
   },
@@ -26,11 +26,11 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "《天气家族》是香港天文台发布的繁体中文气象科普漫画，以拟人角色介绍天气现象和防灾知识。",
-        "zh-Hant": "《天氣家族》是香港天文台發布的繁體中文氣象科普漫畫，以擬人角色介紹天氣現象和防災知識。",
-        "en": "Weather Family is a Traditional Chinese educational comic from the Hong Kong Observatory. Its personified characters explain weather phenomena and safety precautions.",
-        "ja": "『天氣家族』は香港天文台が公開する繁体字中国語の気象啓発漫画で、擬人化したキャラクターを通じて気象現象や防災を解説する。",
-        "ko": "《날씨 가족》은 홍콩 천문대가 공개한 중국어 번체 기상 교육 만화로, 의인화한 캐릭터를 통해 기상 현상과 재해 예방을 설명한다."
+        "zh-Hans": "香港天文台发布的繁体中文气象科普漫画《天气家族》，收录《谈天说地》第 77 至 82 期精选篇目，以拟人化角色讲解天气与防灾。",
+        "zh-Hant": "香港天文台發布的繁體中文氣象科普漫畫《天氣家族》，收錄《談天說地》第 77 至 82 期精選篇目，以擬人化角色講解天氣與防災。",
+        "en": "Traditional Chinese weather-education comic from the Hong Kong Observatory featuring issues 77 to 82 of Weather Family on meteorology and disaster preparedness.",
+        "ja": "香港天文台が公開する繁体字中国語の気象啓発漫画『天氣家族』。第77〜82号を収録し、擬人化キャラで気象と防災を解説する。",
+        "ko": "홍콩 천문대가 발간한 번체 중국어 기상 교육 만화 《날씨 가족》으로, 77~82호 선집을 통해 기상 현상과 재난 대비를 설명한다."
       }
     }
   }

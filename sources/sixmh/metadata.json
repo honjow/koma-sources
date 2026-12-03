@@ -1,23 +1,23 @@
 {
-  "version": "0.1.16",
+  "version": "0.1.17",
   "supportsFilters": false,
   "localizedDescriptions": {
-    "zh-Hans": "六漫画刊载中国都市异能与玄幻网络连载，以及日本异世界漫画中文译本（部分下架作品仅余标题，整体标为成人向）。",
-    "zh-Hant": "六漫畫刊載中國都市異能與玄幻網路連載，以及日本異世界漫畫中文譯本（部分下架作品僅餘標題，整體標為成人向）。",
-    "en": "SixMH lists Chinese urban ability and fantasy webcomics alongside Chinese translations of Japanese isekai series; some removed titles remain as stubs and the library is rated adult.",
-    "ja": "六漫画は中国の都市異能・玄幻ウェブ連載および日本の異世界漫画中国語訳を掲載。一部削除済みタイトルの記載が残るほか、全体が成人向け区分となっている。",
-    "ko": "식스만화(SixMH)는 중국 도시 이능력·현환 웹코믹과 일본 이세계 만화 중국어 번역본을 수록하며 일부 삭제된 작품은 제목만 남아 있고 전체 성인 등급으로 분류된다."
+    "zh-Hans": "专注中国都市异能、玄幻长篇与日本异世界漫画译本的中文网站（部分早期下架作品仅余标题，整站按成人向分级处理）。",
+    "zh-Hant": "專注中國都市異能、玄幻長篇與日本異世界漫畫譯本的中文網站（部分早期下架作品僅餘標題，整站按成人向分級處理）。",
+    "en": "Chinese manga site combining domestic urban-ability/fantasy serials with Japanese isekai translations; some removed titles remain as stubs and the source carries an adult rating.",
+    "ja": "中国の都市異能・玄幻長編と日本異世界漫画の中国語訳を掲載するサイト（一部削除済みの枠が残り、サイト全体が成人向け区分）。",
+    "ko": "중국 도시 이능력·현환 장편과 일본 이세계 만화 번역본을 수록하는 사이트로, 일부 삭제된 작품이 제목만 남아 있으며 전체 성인 등급이다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hans",
     "texts": {
       "description": {
-        "zh-Hans": "六漫画刊载中国都市异能与玄幻网络连载，以及日本异世界漫画中文译本（部分下架作品仅余标题，整体标为成人向）。",
-        "zh-Hant": "六漫畫刊載中國都市異能與玄幻網路連載，以及日本異世界漫畫中文譯本（部分下架作品僅餘標題，整體標為成人向）。",
-        "en": "SixMH lists Chinese urban ability and fantasy webcomics alongside Chinese translations of Japanese isekai series; some removed titles remain as stubs and the library is rated adult.",
-        "ja": "六漫画は中国の都市異能・玄幻ウェブ連載および日本の異世界漫画中国語訳を掲載。一部削除済みタイトルの記載が残るほか、全体が成人向け区分となっている。",
-        "ko": "식스만화(SixMH)는 중국 도시 이능력·현환 웹코믹과 일본 이세계 만화 중국어 번역본을 수록하며 일부 삭제된 작품은 제목만 남아 있고 전체 성인 등급으로 분류된다."
+        "zh-Hans": "专注中国都市异能、玄幻长篇与日本异世界漫画译本的中文网站（部分早期下架作品仅余标题，整站按成人向分级处理）。",
+        "zh-Hant": "專注中國都市異能、玄幻長篇與日本異世界漫畫譯本的中文網站（部分早期下架作品僅餘標題，整站按成人向分級處理）。",
+        "en": "Chinese manga site combining domestic urban-ability/fantasy serials with Japanese isekai translations; some removed titles remain as stubs and the source carries an adult rating.",
+        "ja": "中国の都市異能・玄幻長編と日本異世界漫画の中国語訳を掲載するサイト（一部削除済みの枠が残り、サイト全体が成人向け区分）。",
+        "ko": "중국 도시 이능력·현환 장편과 일본 이세계 만화 번역본을 수록하는 사이트로, 일부 삭제된 작품이 제목만 남아 있으며 전체 성인 등급이다."
       }
     }
   },
@@ -50,11 +50,11 @@
     "defaultLocale": "zh-Hans",
     "messages": {
       "source.description": {
-        "zh-Hans": "六漫画刊载中国都市异能与玄幻网络连载，以及日本异世界漫画中文译本（部分下架作品仅余标题，整体标为成人向）。",
-        "zh-Hant": "六漫畫刊載中國都市異能與玄幻網路連載，以及日本異世界漫畫中文譯本（部分下架作品僅餘標題，整體標為成人向）。",
-        "en": "SixMH lists Chinese urban ability and fantasy webcomics alongside Chinese translations of Japanese isekai series; some removed titles remain as stubs and the library is rated adult.",
-        "ja": "六漫画は中国の都市異能・玄幻ウェブ連載および日本の異世界漫画中国語訳を掲載。一部削除済みタイトルの記載が残るほか、全体が成人向け区分となっている。",
-        "ko": "식스만화(SixMH)는 중국 도시 이능력·현환 웹코믹과 일본 이세계 만화 중국어 번역본을 수록하며 일부 삭제된 작품은 제목만 남아 있고 전체 성인 등급으로 분류된다."
+        "zh-Hans": "专注中国都市异能、玄幻长篇与日本异世界漫画译本的中文网站（部分早期下架作品仅余标题，整站按成人向分级处理）。",
+        "zh-Hant": "專注中國都市異能、玄幻長篇與日本異世界漫畫譯本的中文網站（部分早期下架作品僅餘標題，整站按成人向分級處理）。",
+        "en": "Chinese manga site combining domestic urban-ability/fantasy serials with Japanese isekai translations; some removed titles remain as stubs and the source carries an adult rating.",
+        "ja": "中国の都市異能・玄幻長編と日本異世界漫画の中国語訳を掲載するサイト（一部削除済みの枠が残り、サイト全体が成人向け区分）。",
+        "ko": "중국 도시 이능력·현환 장편과 일본 이세계 만화 번역본을 수록하는 사이트로, 일부 삭제된 작품이 제목만 남아 있으며 전체 성인 등급이다."
       }
     }
   }

@@ -5,11 +5,11 @@ use koma_source_sdk::{build_get_request, decode_json_body_into, host};
 const SOURCE_INFO: SourceInfo = SourceInfo {
     id: "com.soc.zh.koma",
     name: "铃兰之剑中文・官方漫画",
-    version: "0.1.4",
+    version: "0.1.7",
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "《伊利亚没问题！》是游戏《铃兰之剑》的官方中文连载漫画，在 TapTap 刊载，内容以游戏角色的日常为主。",
+    description: "TapTap 连载的游戏《铃兰之剑》官方中文四格漫画《伊利亚没问题！》，描绘战棋原作角色们的日常趣事。",
     content_rating: "unknown",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

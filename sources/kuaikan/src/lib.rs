@@ -13,7 +13,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "快看是中國大陸的中文漫畫平台，主要刊載原創全彩直式條漫，題材包括青春戀愛、懸疑和民俗奇幻。",
+    description: "中國大陸原創全彩豎屏條漫平台，刊載《怦然心動》《甜美的咬痕》《谷圍南亭》等青春戀愛、懸疑與民俗奇幻連載，支援原站評論，部分章節須購買。",
     content_rating: "safe",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

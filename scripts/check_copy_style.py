@@ -14,16 +14,21 @@ from pathlib import Path
 REQUIRED_LOCALES = ("zh-Hans", "zh-Hant", "en", "ja", "ko")
 
 ALLOWED_EXCLAMATION_QUESTION_BRANDS = (
+    "123 Rhodes Island!?",
     "acosta!",
     "Anime! Anime!",
     "Are We Heroes Yet? A Tale of the Secret Shop",
+    "Bocchi the Rock!",
     "Check, Please!",
     "COMIC OGYAAA!!",
     "Dropkick on My Devil!",
     "GANMA!",
+    "Grandma Is Back!",
     "Housepets!",
     "Jump Rookie!",
+    "Seitokai ni mo Ana wa Aru!",
     "Shonen Jump+!",
+    "Too Many Losing Heroines!",
     "Tu sais quoi ?",
     "Viva Intensamente!",
     "Yahoo!",
@@ -70,6 +75,98 @@ BOILERPLATE_EN_RE = re.compile(
 ELLIPSIS_RE = re.compile(r"……|\.\.\.")
 QUOTED_SPAN_RE = re.compile(r"《[^》]*》|「[^」]*」|『[^』]*』|“[^”]*”|\"[^\"]*\"")
 WEBSITE_OPEN_RE = re.compile(r"是[^，。]{0,18}网站")
+COPULA_SAFE_WEI_RE = re.compile(
+    r"(?:以[^，。]{1,30}(?:为|為)(?:主|主题|主題|背景|题材|題材|基础|基礎|核心|原型|中心|线索|線索)|"
+    r"主角(?:是|为|為)|主线(?:是|为|為)|主線(?:是|为|為)|故事(?:围绕|圍繞|以|为|為)|"
+    r"(?:成|变|變|作|名|称|稱|分|定|化|列|设|設|译|譯|标|標)(?:为|為)|(?:为|為)(?:期|止|限))"
+)
+COPULA_OPEN_ZH_RE = re.compile(r"^[^，。！？]{0,40}(?:是|为|為)[^，。]{2,}")
+
+# Map common Traditional Chinese characters to Simplified for self-name matching
+_T2S_MAP = str.maketrans(
+    "動漫戲說紳士圖庫畫網館樂飛龍鳳東門問團夢灘韓繁體國點閱讀萬區號誌社雜選集編譯版學講談創台書條",
+    "动漫戏说绅士图库画网馆乐飞龙凤东门问团梦滩韩繁体国点阅读万区号志社杂选集编译版学讲谈创台书条",
+)
+
+
+def to_simp_basic(text: str) -> str:
+    return text.translate(_T2S_MAP)
+
+
+def collect_self_name_tokens(src_dir: Path, meta: dict) -> list[str]:
+    raw_names: set[str] = set()
+    if isinstance(meta.get("name"), str) and meta["name"].strip():
+        raw_names.add(meta["name"].strip())
+    for container in (
+        meta.get("localizedNames"),
+        meta.get("localization", {}).get("messages", {}).get("source.name"),
+    ):
+        if isinstance(container, dict):
+            for val in container.values():
+                if isinstance(val, str) and val.strip():
+                    raw_names.add(val.strip())
+    src_rs_dir = src_dir / "src"
+    if src_rs_dir.is_dir():
+        for rs_file in src_rs_dir.glob("*.rs"):
+            rs_txt = rs_file.read_text(encoding="utf-8", errors="ignore")
+            for m in re.finditer(r'\bname:\s*"([^"]{2,48})"', rs_txt):
+                raw_names.add(m.group(1).strip())
+    readme_path = src_dir / "README.md"
+    if readme_path.is_file():
+        first_line = readme_path.read_text(encoding="utf-8", errors="ignore").splitlines()[0]
+        if first_line.startswith("#"):
+            heading = first_line.lstrip("# ").split("：", 1)[0].split(":", 1)[0].strip()
+            if heading:
+                raw_names.add(heading)
+
+    generic_skip = {
+        "zh", "en", "ja", "fr", "es", "de", "it", "pt", "ru", "th", "id", "ar", "pl", "nl", "tr", "vi", "ko", "fi", "hu", "bg",
+        "汉化", "中文", "简体中文", "繁体中文", "英语", "英文", "日语", "法语", "德语", "韩语", "官方", "同名站", "漫画", "原创漫画",
+        "网络漫画", "摄影", "漫展摄影", "月度摄影", "活动摄影", "全部语言", "其他语言", "无文字", "成人", "sort by",
+        "讲谈社", "小学馆", "集英社", "角川", "新潮社", "星海社", "秋田书店", "line", "comic", "comics", "manga", "photo", "photos",
+    }
+    tokens: set[str] = set()
+    for raw in raw_names:
+        s = to_simp_basic(raw)
+        for cand in (s, re.sub(r"[（(][^）)]*[）)]", "", s).strip()):
+            c = cand.strip()
+            if len(c) >= 2 and c.lower() not in generic_skip:
+                tokens.add(c)
+        for part in re.split(r"[（()）/|·•：:]", s):
+            p = part.strip()
+            if len(p) >= 3 and p.lower() not in generic_skip:
+                tokens.add(p)
+        for word in s.split():
+            w = word.strip("（）()《》「」")
+            if len(w) >= 5 and w.lower() not in generic_skip and w.isascii():
+                tokens.add(w)
+    return sorted(tokens, key=lambda x: len(x), reverse=True)
+
+
+def find_redundant_self_name(txt: str, tokens: list[str]) -> str | None:
+    if not txt or not tokens:
+        return None
+    head_simp = to_simp_basic(txt[:42])
+    head_stripped = re.sub(r"^[《「『“\"'\s]+", "", head_simp)
+    first_clause = re.split(r"[，。！？；]", head_simp, maxsplit=1)[0]
+    for tok in tokens:
+        tn = re.sub(r"[《》「」『』\s]+", "", tok.lower())
+        if len(tn) < 2:
+            continue
+        # 1) Directly opening with the card's own name (with optional brackets)
+        head_stripped_norm = re.sub(r"[《》「」『』\s]+", "", head_stripped.lower())
+        if head_stripped_norm.startswith(tn):
+            next_idx = len(tn)
+            if tn.isascii() and next_idx < len(head_stripped_norm) and head_stripped_norm[next_idx].isascii() and head_stripped_norm[next_idx].isalnum():
+                continue
+            return tok
+        # 2) "<Pattern> <Brand> 的(简体|繁体)?中文(目录|书库|分区|书目)" inside first clause
+        #    (exempt "[国籍]漫画家/作者/创作者/摄影师 <Name> 的个人...")
+        esc = re.escape(tok.lower())
+        if re.search(rf"{esc}\s*的(?:[^\s，。]{{0,8}})?(?:分区|目录|书库|书目|网站|站点|平台)", first_clause.lower()):
+            if not re.search(rf"(?:漫画家|插画家|作者|创作者|摄影师|画师)[^，。]{{0,24}}{esc}\s*的", first_clause.lower()):
+                return tok
+    return None
 
 FAMILY_PREFIXES = (
     "globalcomix-",
@@ -141,6 +238,8 @@ def validate_single_source(src_dir: Path) -> tuple[list[str], str]:
     if en and not (25 <= len(en) <= 450):
         errors.append(f"{name}: en length {len(en)} out of bounds [25, 450]")
 
+    self_tokens = collect_self_name_tokens(src_dir, meta)
+
     # Style checks on zh-Hans and zh-Hant
     for loc, txt in (("zh-Hans", zh_hans), ("zh-Hant", zh_hant)):
         if not txt:
@@ -158,6 +257,12 @@ def validate_single_source(src_dir: Path) -> tuple[list[str], str]:
             errors.append(f"{name} [{loc}]: boilerplate capability/promo phrase forbidden: {txt}")
         if WEAK_START_ZH_RE.search(txt):
             errors.append(f"{name} [{loc}]: subjectless or weak opening forbidden: {txt}")
+        self_hit = find_redundant_self_name(txt, self_tokens)
+        if self_hit:
+            errors.append(f"{name} [{loc}]: redundant own source name '{self_hit}' in opening: {txt}")
+        first_clause_out = re.split(r"[，。！？]", outside, maxsplit=1)[0].strip()
+        if COPULA_OPEN_ZH_RE.match(first_clause_out) and not COPULA_SAFE_WEI_RE.search(first_clause_out):
+            errors.append(f"{name} [{loc}]: copula 'XXX是/为XXXX' opening forbidden: {txt}")
 
     # Style checks on English
     if en:
@@ -221,9 +326,9 @@ def check_catalog_diversity(zh_by_dir: dict[str, str]) -> list[str]:
         if len(fams) >= 5:
             errors.append(f"Cross-catalog tail repetition ({len(fams)} families >= 5): '{tail}'")
 
-    if len(website_open_families) > 15:
+    if website_open_families:
         errors.append(
-            f"Cross-catalog '是...网站' opening template too frequent: {len(website_open_families)} families (> 15)"
+            f"Cross-catalog '是...网站' opening template forbidden: {len(website_open_families)} families"
         )
 
     return errors

@@ -2,25 +2,25 @@
   "id": "com.qwantz.dinosaurcomics.en.koma",
   "sourceId": "com.qwantz.dinosaurcomics.en.koma",
   "name": "Dinosaur Comics",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "language": "en",
   "homepage": "https://www.qwantz.com/",
   "nsfw": false,
   "contentRating": "safe",
   "minAppVersion": "1.5.5",
   "icon": "icon.png",
-  "description": "Dinosaur Comics is an English-language comic strip that Canadian cartoonist Ryan North began publishing in 2003. It reuses the same panels of dinosaurs, with changing dialogue about language, popular culture, and other subjects.",
+  "description": "English constrained-art comic strip begun by Canadian writer Ryan North in 2003, reusing identical dinosaur panels with ever-changing dialogue on language, pop culture, and philosophy.",
   "useSearchForFilters": false,
   "localization": {
     "version": 1,
     "defaultLocale": "en",
     "messages": {
       "source.description": {
-        "zh-Hans": "《Dinosaur Comics》是加拿大漫画家 Ryan North 自 2003 年起发表的英语条漫。作品反复使用同一组恐龙分镜，通过改变对白讨论语言、流行文化及其他话题。",
-        "zh-Hant": "《Dinosaur Comics》是加拿大漫畫家 Ryan North 自 2003 年起發表的英語條漫。作品反覆使用同一組恐龍分鏡，藉由變換對白談論語言、流行文化及其他主題。",
-        "en": "Dinosaur Comics is an English-language comic strip that Canadian cartoonist Ryan North began publishing in 2003. It reuses the same panels of dinosaurs, with changing dialogue about language, popular culture, and other subjects.",
-        "ja": "『Dinosaur Comics』は、カナダの漫画家ライアン・ノースが2003年に発表を始めた英語のコミック・ストリップ。恐竜が登場する同じコマを繰り返し使い、せりふを変えながら言葉や大衆文化などを題材にしている。",
-        "ko": "《Dinosaur Comics》는 캐나다 만화가 라이언 노스가 2003년부터 발표한 영어 연재 만화다. 공룡들이 등장하는 같은 그림 칸을 반복해서 사용하고, 대사를 바꾸어 언어와 대중문화 등 여러 주제를 다룬다."
+        "zh-Hans": "加拿大漫画家 Ryan North 自 2003 年起发表的英语固定分镜条漫，每话复用同一组恐龙剪影画面，借对白探讨语言学、流行文化与哲学。",
+        "zh-Hant": "加拿大漫畫家 Ryan North 自 2003 年起發表的英語固定分鏡條漫，每話複用同一組恐龍剪影畫面，藉對白探討語言學、流行文化與哲學。",
+        "en": "English constrained-art comic strip begun by Canadian writer Ryan North in 2003, reusing identical dinosaur panels with ever-changing dialogue on language, pop culture, and philosophy.",
+        "ja": "カナダの漫画家ライアン・ノースが2003年から連載する英語コミック・ストリップ。恐竜の同じ6コマを使い回し、台詞だけで言語学や大衆文化、哲学を語る。",
+        "ko": "캐나다 작가 라이언 노스가 2003년부터 연재 중인 영어 고정 컷 웹만화로, 매회 똑같은 공룡 컷을 재사용하며 대사만으로 언어학과 대중문화, 철학을 다룬다."
       },
       "listing.popular": {
         "zh-Hans": "热门",

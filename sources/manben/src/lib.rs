@@ -61,7 +61,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "漫本是中國原創網路漫畫發行平台，刊載本土漫畫工作室的長篇連載，題材包括武俠、玄幻與言情。",
+    description: "中國原創網路漫畫發行平台，刊載《山海逆戰》《妖神記》《少帥你老婆又跑了》等本土工作室武俠、玄幻與言情長篇，附帶章節評論。",
     content_rating: "safe",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

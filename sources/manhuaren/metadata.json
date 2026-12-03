@@ -29,32 +29,32 @@
     "defaultLocale": "zh-Hans",
     "messages": {
       "source.description": {
-        "zh-Hans": "漫画人（ManhuaRen）在中文漫画目录中专设港台漫画栏目，收录香港武侠、格斗漫画及部分单行本与番外；部分章节需付费。",
-        "zh-Hant": "漫畫人（ManhuaRen）在中文漫畫目錄中專設港台漫畫欄目，收錄香港武俠、格鬥漫畫及部分單行本與番外；部分章節需付費。",
-        "en": "ManhuaRen runs a Chinese manga library with a dedicated Hong Kong/Taiwan section featuring wuxia and fighting comics alongside tankōbon and side stories; selected chapters are paid.",
-        "ja": "漫画人（ManhuaRen）は香港・台湾漫画の専用欄を設け、香港の武侠・格闘漫画や一部単行本・番外編を収録。一部話数は有料。",
-        "ko": "만화인(ManhuaRen)은 홍콩·대만 전용 코너를 운영해 홍콩 무협·격투 만화와 일부 단행본·번외편을 수록하며, 일부 회차는 유료다."
+        "zh-Hans": "中文移动漫画目录（与动漫屋同源），专设港台漫画栏目收录香港武侠与格斗名作及部分单行本番外；部分收费章节须付费解锁。",
+        "zh-Hant": "中文行動漫畫目錄（與動漫屋同源），專設港台漫畫欄目收錄香港武俠與格鬥名作及部分單行本番外；部分收費章節須付費解鎖。",
+        "en": "Chinese mobile manga portal (DM5 sister platform) featuring a dedicated HK/Taiwan wuxia and fighting section alongside tankōbon extras, with paid chapters gated.",
+        "ja": "動漫屋と同系列のモバイル向け中国語漫画サイト。香港の武侠・格闘漫画専用枠や単行本番外編を収録（一部有料話あり）。",
+        "ko": "동만옥과 계열을 같이하는 모바일 중심 중국어 만화 포털로, 홍콩 무협·격투 만화 전용관과 단행본 번외편을 수록한다(일부 유료 회차)."
       }
     }
   },
-  "version": "0.1.18",
+  "version": "0.1.19",
   "localizedDescriptions": {
-    "zh-Hans": "漫画人（ManhuaRen）在中文漫画目录中专设港台漫画栏目，收录香港武侠、格斗漫画及部分单行本与番外；部分章节需付费。",
-    "zh-Hant": "漫畫人（ManhuaRen）在中文漫畫目錄中專設港台漫畫欄目，收錄香港武俠、格鬥漫畫及部分單行本與番外；部分章節需付費。",
-    "en": "ManhuaRen runs a Chinese manga library with a dedicated Hong Kong/Taiwan section featuring wuxia and fighting comics alongside tankōbon and side stories; selected chapters are paid.",
-    "ja": "漫画人（ManhuaRen）は香港・台湾漫画の専用欄を設け、香港の武侠・格闘漫画や一部単行本・番外編を収録。一部話数は有料。",
-    "ko": "만화인(ManhuaRen)은 홍콩·대만 전용 코너를 운영해 홍콩 무협·격투 만화와 일부 단행본·번외편을 수록하며, 일부 회차는 유료다."
+    "zh-Hans": "中文移动漫画目录（与动漫屋同源），专设港台漫画栏目收录香港武侠与格斗名作及部分单行本番外；部分收费章节须付费解锁。",
+    "zh-Hant": "中文行動漫畫目錄（與動漫屋同源），專設港台漫畫欄目收錄香港武俠與格鬥名作及部分單行本番外；部分收費章節須付費解鎖。",
+    "en": "Chinese mobile manga portal (DM5 sister platform) featuring a dedicated HK/Taiwan wuxia and fighting section alongside tankōbon extras, with paid chapters gated.",
+    "ja": "動漫屋と同系列のモバイル向け中国語漫画サイト。香港の武侠・格闘漫画専用枠や単行本番外編を収録（一部有料話あり）。",
+    "ko": "동만옥과 계열을 같이하는 모바일 중심 중국어 만화 포털로, 홍콩 무협·격투 만화 전용관과 단행본 번외편을 수록한다(일부 유료 회차)."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hans",
     "texts": {
       "description": {
-        "zh-Hans": "漫画人（ManhuaRen）在中文漫画目录中专设港台漫画栏目，收录香港武侠、格斗漫画及部分单行本与番外；部分章节需付费。",
-        "zh-Hant": "漫畫人（ManhuaRen）在中文漫畫目錄中專設港台漫畫欄目，收錄香港武俠、格鬥漫畫及部分單行本與番外；部分章節需付費。",
-        "en": "ManhuaRen runs a Chinese manga library with a dedicated Hong Kong/Taiwan section featuring wuxia and fighting comics alongside tankōbon and side stories; selected chapters are paid.",
-        "ja": "漫画人（ManhuaRen）は香港・台湾漫画の専用欄を設け、香港の武侠・格闘漫画や一部単行本・番外編を収録。一部話数は有料。",
-        "ko": "만화인(ManhuaRen)은 홍콩·대만 전용 코너를 운영해 홍콩 무협·격투 만화와 일부 단행본·번외편을 수록하며, 일부 회차는 유료다."
+        "zh-Hans": "中文移动漫画目录（与动漫屋同源），专设港台漫画栏目收录香港武侠与格斗名作及部分单行本番外；部分收费章节须付费解锁。",
+        "zh-Hant": "中文行動漫畫目錄（與動漫屋同源），專設港台漫畫欄目收錄香港武俠與格鬥名作及部分單行本番外；部分收費章節須付費解鎖。",
+        "en": "Chinese mobile manga portal (DM5 sister platform) featuring a dedicated HK/Taiwan wuxia and fighting section alongside tankōbon extras, with paid chapters gated.",
+        "ja": "動漫屋と同系列のモバイル向け中国語漫画サイト。香港の武侠・格闘漫画専用枠や単行本番外編を収録（一部有料話あり）。",
+        "ko": "동만옥과 계열을 같이하는 모바일 중심 중국어 만화 포털로, 홍콩 무협·격투 만화 전용관과 단행본 번외편을 수록한다(일부 유료 회차)."
       }
     }
   }

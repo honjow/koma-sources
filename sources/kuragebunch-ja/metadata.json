@@ -279,11 +279,11 @@
         "ko": "くらげバンチ"
       },
       "source.description": {
-        "zh-Hans": "くらげバンチ是新潮社旗下的日语网络漫画杂志，刊载《极主夫道》《不工作的两人》等原创连载。",
-        "zh-Hant": "くらげバンチ是新潮社旗下的日語網路漫畫雜誌，刊載《極道主夫》《不工作的兩人》等原創連載。",
-        "en": "Kurage Bunch is Shinchosha’s Japanese-language web manga magazine. Its original serials include The Way of the Househusband and Hatarakanai Futari.",
-        "ja": "くらげバンチは新潮社が運営するウェブ漫画誌で、『極主夫道』『働かないふたり』などのオリジナル連載を掲載する。",
-        "ko": "쿠라게 번치는 신초샤가 운영하는 일본어 웹만화 잡지로, 《극주부도》와 《일하지 않는 두 사람》 등의 오리지널 연재작을 게재한다."
+        "zh-Hans": "日本新潮社旗下日语网络漫画杂志，刊载《极主夫道》《不工作的两人》等原创连载。",
+        "zh-Hant": "日本新潮社旗下日語網路漫畫雜誌，刊載《極主夫道》《不工作的兩人》等原創連載。",
+        "en": "Shinchosha's Japanese-language web manga magazine publishing original serials including The Way of the Househusband and Hatarakanai Futari.",
+        "ja": "新潮社が運営する日本語ウェブ漫画誌。『極主夫道』『働かないふたり』などのオリジナル連載を掲載する。",
+        "ko": "일본 신초샤가 운영하는 일본어 웹만화 잡지로, 《극주부도》《일하지 않는 두 사람》 등 오리지널 연재작을 게재한다."
       },
       "source.author": {
         "zh-Hans": "Koma 书源贡献者",
@@ -302,11 +302,11 @@
     "ko": "くらげバンチ"
   },
   "localizedDescriptions": {
-    "zh-Hans": "くらげバンチ是新潮社旗下的日语网络漫画杂志，刊载《极主夫道》《不工作的两人》等原创连载。",
-    "zh-Hant": "くらげバンチ是新潮社旗下的日語網路漫畫雜誌，刊載《極道主夫》《不工作的兩人》等原創連載。",
-    "en": "Kurage Bunch is Shinchosha’s Japanese-language web manga magazine. Its original serials include The Way of the Househusband and Hatarakanai Futari.",
-    "ja": "くらげバンチは新潮社が運営するウェブ漫画誌で、『極主夫道』『働かないふたり』などのオリジナル連載を掲載する。",
-    "ko": "쿠라게 번치는 신초샤가 운영하는 일본어 웹만화 잡지로, 《극주부도》와 《일하지 않는 두 사람》 등의 오리지널 연재작을 게재한다."
+    "zh-Hans": "日本新潮社旗下日语网络漫画杂志，刊载《极主夫道》《不工作的两人》等原创连载。",
+    "zh-Hant": "日本新潮社旗下日語網路漫畫雜誌，刊載《極主夫道》《不工作的兩人》等原創連載。",
+    "en": "Shinchosha's Japanese-language web manga magazine publishing original serials including The Way of the Househusband and Hatarakanai Futari.",
+    "ja": "新潮社が運営する日本語ウェブ漫画誌。『極主夫道』『働かないふたり』などのオリジナル連載を掲載する。",
+    "ko": "일본 신초샤가 운영하는 일본어 웹만화 잡지로, 《극주부도》《일하지 않는 두 사람》 등 오리지널 연재작을 게재한다."
   },
   "requestLimits": [
     {
@@ -318,17 +318,17 @@
       ]
     }
   ],
-  "version": "0.1.4",
+  "version": "0.1.5",
   "presentation": {
     "version": 1,
     "defaultLocale": "ja",
     "texts": {
       "description": {
-        "zh-Hans": "くらげバンチ是新潮社旗下的日语网络漫画杂志，刊载《极主夫道》《不工作的两人》等原创连载。",
-        "zh-Hant": "くらげバンチ是新潮社旗下的日語網路漫畫雜誌，刊載《極道主夫》《不工作的兩人》等原創連載。",
-        "en": "Kurage Bunch is Shinchosha’s Japanese-language web manga magazine. Its original serials include The Way of the Househusband and Hatarakanai Futari.",
-        "ja": "くらげバンチは新潮社が運営するウェブ漫画誌で、『極主夫道』『働かないふたり』などのオリジナル連載を掲載する。",
-        "ko": "쿠라게 번치는 신초샤가 운영하는 일본어 웹만화 잡지로, 《극주부도》와 《일하지 않는 두 사람》 등의 오리지널 연재작을 게재한다."
+        "zh-Hans": "日本新潮社旗下日语网络漫画杂志，刊载《极主夫道》《不工作的两人》等原创连载。",
+        "zh-Hant": "日本新潮社旗下日語網路漫畫雜誌，刊載《極主夫道》《不工作的兩人》等原創連載。",
+        "en": "Shinchosha's Japanese-language web manga magazine publishing original serials including The Way of the Househusband and Hatarakanai Futari.",
+        "ja": "新潮社が運営する日本語ウェブ漫画誌。『極主夫道』『働かないふたり』などのオリジナル連載を掲載する。",
+        "ko": "일본 신초샤가 운영하는 일본어 웹만화 잡지로, 《극주부도》《일하지 않는 두 사람》 등 오리지널 연재작을 게재한다."
       }
     }
   }

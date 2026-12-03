@@ -4,11 +4,11 @@
     "defaultLocale": "zh-Hans",
     "texts": {
       "description": {
-        "zh-Hans": "网易《阴阳师》漫画屋是游戏的中文漫画栏目，收录以平安京和式神为题材的官方漫画及同人作品。",
-        "zh-Hant": "網易《陰陽師》漫畫屋是遊戲的中文漫畫專欄，收錄以平安京和式神為題材的官方漫畫及同人作品。",
-        "en": "NetEase’s Onmyoji Comics is the game’s Chinese-language comics section. It collects official and fan works featuring Heian-kyō and the game’s shikigami.",
-        "ja": "NetEaseの『陰陽師』漫画コーナーは、平安京や式神を題材にした公式漫画と二次創作を掲載する中国語のサイトである。",
-        "ko": "넷이즈의 《음양사》 만화 코너는 헤이안쿄와 식신을 소재로 한 공식 만화와 2차 창작물을 수록하는 중국어 사이트다."
+        "zh-Hans": "网易旗下游戏《阴阳师》的官方中文漫画栏目，收录以平安京与式神为主题的官方衍生漫画及玩家同人作品，设有原站讨论区。",
+        "zh-Hant": "網易旗下遊戲《陰陽師》的官方中文漫畫欄目，收錄以平安京與式神為主題的官方衍生漫畫及玩家同人作品，設有原站討論區。",
+        "en": "NetEase's official Chinese comics portal for Onmyoji, gathering official tie-ins and fan works about Heian-kyō and shikigami, with site comments.",
+        "ja": "NetEaseのゲーム『陰陽師』公式中国語漫画コーナー。平安京や式神を題材とする公式作品とファン創作を掲載し、コメントに対応。",
+        "ko": "넷이즈 《음양사》의 공식 중국어 만화 코너로, 헤이안쿄와 식신을 소재로 한 공식 만화 및 팬 창작물을 수록하며 댓글을 지원한다."
       }
     }
   },
@@ -17,22 +17,28 @@
     "defaultLocale": "zh-Hans",
     "messages": {
       "source.description": {
-        "zh-Hans": "网易《阴阳师》漫画屋是游戏的中文漫画栏目，收录以平安京和式神为题材的官方漫画及同人作品。",
-        "zh-Hant": "網易《陰陽師》漫畫屋是遊戲的中文漫畫專欄，收錄以平安京和式神為題材的官方漫畫及同人作品。",
-        "en": "NetEase’s Onmyoji Comics is the game’s Chinese-language comics section. It collects official and fan works featuring Heian-kyō and the game’s shikigami.",
-        "ja": "NetEaseの『陰陽師』漫画コーナーは、平安京や式神を題材にした公式漫画と二次創作を掲載する中国語のサイトである。",
-        "ko": "넷이즈의 《음양사》 만화 코너는 헤이안쿄와 식신을 소재로 한 공식 만화와 2차 창작물을 수록하는 중국어 사이트다."
+        "zh-Hans": "网易旗下游戏《阴阳师》的官方中文漫画栏目，收录以平安京与式神为主题的官方衍生漫画及玩家同人作品，设有原站讨论区。",
+        "zh-Hant": "網易旗下遊戲《陰陽師》的官方中文漫畫欄目，收錄以平安京與式神為主題的官方衍生漫畫及玩家同人作品，設有原站討論區。",
+        "en": "NetEase's official Chinese comics portal for Onmyoji, gathering official tie-ins and fan works about Heian-kyō and shikigami, with site comments.",
+        "ja": "NetEaseのゲーム『陰陽師』公式中国語漫画コーナー。平安京や式神を題材とする公式作品とファン創作を掲載し、コメントに対応。",
+        "ko": "넷이즈 《음양사》의 공식 중국어 만화 코너로, 헤이안쿄와 식신을 소재로 한 공식 만화 및 팬 창작물을 수록하며 댓글을 지원한다."
       }
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "网易《阴阳师》漫画屋是游戏的中文漫画栏目，收录以平安京和式神为题材的官方漫画及同人作品。",
-    "zh-Hant": "網易《陰陽師》漫畫屋是遊戲的中文漫畫專欄，收錄以平安京和式神為題材的官方漫畫及同人作品。",
-    "en": "NetEase’s Onmyoji Comics is the game’s Chinese-language comics section. It collects official and fan works featuring Heian-kyō and the game’s shikigami.",
-    "ja": "NetEaseの『陰陽師』漫画コーナーは、平安京や式神を題材にした公式漫画と二次創作を掲載する中国語のサイトである。",
-    "ko": "넷이즈의 《음양사》 만화 코너는 헤이안쿄와 식신을 소재로 한 공식 만화와 2차 창작물을 수록하는 중국어 사이트다."
+    "zh-Hans": "网易旗下游戏《阴阳师》的官方中文漫画栏目，收录以平安京与式神为主题的官方衍生漫画及玩家同人作品，设有原站讨论区。",
+    "zh-Hant": "網易旗下遊戲《陰陽師》的官方中文漫畫欄目，收錄以平安京與式神為主題的官方衍生漫畫及玩家同人作品，設有原站討論區。",
+    "en": "NetEase's official Chinese comics portal for Onmyoji, gathering official tie-ins and fan works about Heian-kyō and shikigami, with site comments.",
+    "ja": "NetEaseのゲーム『陰陽師』公式中国語漫画コーナー。平安京や式神を題材とする公式作品とファン創作を掲載し、コメントに対応。",
+    "ko": "넷이즈 《음양사》의 공식 중국어 만화 코너로, 헤이안쿄와 식신을 소재로 한 공식 만화 및 팬 창작물을 수록하며 댓글을 지원한다."
   },
-  "version": "0.1.5",
-  "comments": {"version": 1, "scopes": ["manga", "chapter"]},
+  "version": "0.1.6",
+  "comments": {
+    "version": 1,
+    "scopes": [
+      "manga",
+      "chapter"
+    ]
+  },
   "homepage": "https://comic.163.com/"
 }

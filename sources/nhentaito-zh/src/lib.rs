@@ -13,7 +13,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "NHentai.to 的中文書目收錄成人同人誌與漫畫譯本，並標註作者、創作社團及原作來源。",
+    description: "成人圖庫的中文同人誌書目，收錄漢化成人漫畫與單行本，條目標註作者、社團及原作處。",
     content_rating: "adult",
 };
 koma_source_sdk::koma_source_buffers! {payload:1048000,http_out:MAX,body:MAX,http_req:32768,scratch:8192,}

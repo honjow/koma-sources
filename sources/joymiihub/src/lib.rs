@@ -1,6 +1,6 @@
 #![no_std]
 const SOURCE_INFO: SourceInfo = SourceInfo {
- id: "com.joymiihub.koma", name: "Joymii Hub", language: "all", version: env!("CARGO_PKG_VERSION"), api_version: "0.2", author: "Koma source contributors", description: "Joymii Hub is a gallery of work by the European adult photography label Joymii. Its portrait series use warm lighting, staged interiors and sequential framing.", content_rating: "nsfw",
+ id: "com.joymiihub.koma", name: "Joymii Hub", language: "all", version: env!("CARGO_PKG_VERSION"), api_version: "0.2", author: "Koma source contributors", description: "Gallery archiving European adult studio Joymii's photographic sets, known for warm natural lighting, interior staging, and sequential framing.", content_rating: "nsfw",
 };
 const BASE: &str = "https://www.joymiihub.com";
 const IMAGE_HOST: &str = "cdn.joymiihub.com";

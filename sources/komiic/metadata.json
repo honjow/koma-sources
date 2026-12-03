@@ -56,11 +56,11 @@
         "en": "Komiic"
       },
       "source.description": {
-        "zh-Hans": "Komiic 提供日本漫画繁体中文译本，将同一作品的连载分话与单行本分别编目；图片浏览受原站每日额度限制。",
-        "zh-Hant": "Komiic 提供日本漫畫繁體中文譯本，將同一作品的連載分話與單行本分別編目；圖片瀏覽受原站每日額度限制。",
-        "en": "Komiic offers Traditional Chinese translations of Japanese manga, cataloging serialized chapters and tankōbon volumes separately under daily image limits.",
-        "ja": "Komiic は日本漫画の繁体字中国語訳を掲載し、連載話と単行本を別々に整理している。画像閲覧にはサイト側の1日あたり上限がある。",
-        "ko": "Komiic은 일본 만화의 번체 중국어 번역본을 제공하며 연재 회차와 단행본을 별도 목록으로 관리한다. 이미지 열람에는 사이트 일일 제한이 적용된다."
+        "zh-Hans": "繁体中文日本漫画书库（如《堀桑与宫村君》），将同一作品的连载分话与单行本分别编目；支持双域名镜像、登录与原站评论，浏览受每日图片额度限制。",
+        "zh-Hant": "繁體中文日本漫畫書庫（如《堀桑與宮村君》），將同一作品的連載分話與單行本分別編目；支援雙網域鏡像、登入與原站評論，瀏覽受每日圖片額度限制。",
+        "en": "Traditional Chinese Japanese-manga library (e.g., Hori-san to Miyamura-kun) separating serial chapters from tankōbon volumes, with dual mirrors, login, comments, and daily image quotas.",
+        "ja": "『堀さんと宮村くん』などの日本漫画を連載話と単行本に分けて収録する繁体字中国語サイト。2ミラー・ログイン・コメント対応、日次画像制限あり。",
+        "ko": "《호리씨와 미야무라군》 등 일본 만화의 연재 회차와 단행본을 분리 수록하는 번체 중국어 서고로, 이중 미러·로그인·댓글을 지원하며 일일 이미지 제한이 있다."
       },
       "authentication.usernameLabel": {
         "zh-Hant": "電子郵件",
@@ -199,24 +199,24 @@
       }
     }
   },
-  "version": "0.1.31",
+  "version": "0.1.32",
   "localizedDescriptions": {
-    "zh-Hans": "Komiic 提供日本漫画繁体中文译本，将同一作品的连载分话与单行本分别编目；图片浏览受原站每日额度限制。",
-    "zh-Hant": "Komiic 提供日本漫畫繁體中文譯本，將同一作品的連載分話與單行本分別編目；圖片瀏覽受原站每日額度限制。",
-    "en": "Komiic offers Traditional Chinese translations of Japanese manga, cataloging serialized chapters and tankōbon volumes separately under daily image limits.",
-    "ja": "Komiic は日本漫画の繁体字中国語訳を掲載し、連載話と単行本を別々に整理している。画像閲覧にはサイト側の1日あたり上限がある。",
-    "ko": "Komiic은 일본 만화의 번체 중국어 번역본을 제공하며 연재 회차와 단행본을 별도 목록으로 관리한다. 이미지 열람에는 사이트 일일 제한이 적용된다."
+    "zh-Hans": "繁体中文日本漫画书库（如《堀桑与宫村君》），将同一作品的连载分话与单行本分别编目；支持双域名镜像、登录与原站评论，浏览受每日图片额度限制。",
+    "zh-Hant": "繁體中文日本漫畫書庫（如《堀桑與宮村君》），將同一作品的連載分話與單行本分別編目；支援雙網域鏡像、登入與原站評論，瀏覽受每日圖片額度限制。",
+    "en": "Traditional Chinese Japanese-manga library (e.g., Hori-san to Miyamura-kun) separating serial chapters from tankōbon volumes, with dual mirrors, login, comments, and daily image quotas.",
+    "ja": "『堀さんと宮村くん』などの日本漫画を連載話と単行本に分けて収録する繁体字中国語サイト。2ミラー・ログイン・コメント対応、日次画像制限あり。",
+    "ko": "《호리씨와 미야무라군》 등 일본 만화의 연재 회차와 단행본을 분리 수록하는 번체 중국어 서고로, 이중 미러·로그인·댓글을 지원하며 일일 이미지 제한이 있다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hant",
     "texts": {
       "description": {
-        "zh-Hans": "Komiic 提供日本漫画繁体中文译本，将同一作品的连载分话与单行本分别编目；图片浏览受原站每日额度限制。",
-        "zh-Hant": "Komiic 提供日本漫畫繁體中文譯本，將同一作品的連載分話與單行本分別編目；圖片瀏覽受原站每日額度限制。",
-        "en": "Komiic offers Traditional Chinese translations of Japanese manga, cataloging serialized chapters and tankōbon volumes separately under daily image limits.",
-        "ja": "Komiic は日本漫画の繁体字中国語訳を掲載し、連載話と単行本を別々に整理している。画像閲覧にはサイト側の1日あたり上限がある。",
-        "ko": "Komiic은 일본 만화의 번체 중국어 번역본을 제공하며 연재 회차와 단행본을 별도 목록으로 관리한다. 이미지 열람에는 사이트 일일 제한이 적용된다."
+        "zh-Hans": "繁体中文日本漫画书库（如《堀桑与宫村君》），将同一作品的连载分话与单行本分别编目；支持双域名镜像、登录与原站评论，浏览受每日图片额度限制。",
+        "zh-Hant": "繁體中文日本漫畫書庫（如《堀桑與宮村君》），將同一作品的連載分話與單行本分別編目；支援雙網域鏡像、登入與原站評論，瀏覽受每日圖片額度限制。",
+        "en": "Traditional Chinese Japanese-manga library (e.g., Hori-san to Miyamura-kun) separating serial chapters from tankōbon volumes, with dual mirrors, login, comments, and daily image quotas.",
+        "ja": "『堀さんと宮村くん』などの日本漫画を連載話と単行本に分けて収録する繁体字中国語サイト。2ミラー・ログイン・コメント対応、日次画像制限あり。",
+        "ko": "《호리씨와 미야무라군》 등 일본 만화의 연재 회차와 단행본을 분리 수록하는 번체 중국어 서고로, 이중 미러·로그인·댓글을 지원하며 일일 이미지 제한이 있다."
       }
     }
   }

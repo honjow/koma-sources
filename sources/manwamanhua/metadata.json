@@ -1,5 +1,5 @@
 {
-  "version": "0.1.7",
+  "version": "0.1.8",
   "homepage": "https://manwacn.cc",
   "chapterOrder": "newest_first",
   "requiredImageDecodes": [
@@ -29,31 +29,31 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "漫蛙漫画网（ManwaManhua）以韩国条漫中文译本为主，涵盖耽美、百合与女性向恋爱长篇（部分作品提供台版等不同译本），含成人向内容。",
-        "zh-Hant": "漫蛙漫畫網（ManwaManhua）以韓國條漫中文譯本為主，涵蓋耽美、百合與女性向戀愛長篇（部分作品提供台版等不同譯本），含成人向內容。",
-        "en": "ManwaManhua catalogs Chinese translations of Korean BL, GL, and romance webtoons—sometimes preserving Taiwan and alternate translations—and includes adult works.",
-        "ja": "漫蛙漫画網は韓国のBL・GL・恋愛系長編ウェブトゥーンの中国語訳を扱い、作品によっては台湾版など複数翻訳版や成人向け作品を収録。",
-        "ko": "만와만화망은 한국 BL·GL·로맨스 장편 웹툰의 중국어 번역본을 제공하며 일부 작품은 대만판 등 여러 번역본과 성인용 작품을 포함한다."
+        "zh-Hans": "主打韩国女性向与纯爱条漫中文译本的站点（支持原站评论），涵盖耽美、百合与 TL 分类（部分作品分开收录台版与民间译本），含成人向内容。",
+        "zh-Hant": "主打韓國女性向與純愛條漫中文譯本的站點（支援原站評論），涵蓋耽美、百合與 TL 分類（部分作品分開收錄台版與民間譯本），含成人向內容。",
+        "en": "Site dedicated to Chinese Korean webtoons across BL, GL, and TL romance (often listing Taiwan official vs fan editions separately), with comments and adult material.",
+        "ja": "韓国のBL・GL・TL恋愛ウェブトゥーン中国語訳を中心に扱うサイト（台湾公式版と民間訳を別収録することあり、コメント対応・成人向け含む）。",
+        "ko": "한국 BL·GL·TL 로맨스 웹툰 중국어 번역본을 다루며(대만판과 팬 번역본을 구분 수록하기도 함) 댓글을 지원하고 성인용 작품을 포함한다."
       }
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "漫蛙漫画网（ManwaManhua）以韩国条漫中文译本为主，涵盖耽美、百合与女性向恋爱长篇（部分作品提供台版等不同译本），含成人向内容。",
-    "zh-Hant": "漫蛙漫畫網（ManwaManhua）以韓國條漫中文譯本為主，涵蓋耽美、百合與女性向戀愛長篇（部分作品提供台版等不同譯本），含成人向內容。",
-    "en": "ManwaManhua catalogs Chinese translations of Korean BL, GL, and romance webtoons—sometimes preserving Taiwan and alternate translations—and includes adult works.",
-    "ja": "漫蛙漫画網は韓国のBL・GL・恋愛系長編ウェブトゥーンの中国語訳を扱い、作品によっては台湾版など複数翻訳版や成人向け作品を収録。",
-    "ko": "만와만화망은 한국 BL·GL·로맨스 장편 웹툰의 중국어 번역본을 제공하며 일부 작품은 대만판 등 여러 번역본과 성인용 작품을 포함한다."
+    "zh-Hans": "主打韩国女性向与纯爱条漫中文译本的站点（支持原站评论），涵盖耽美、百合与 TL 分类（部分作品分开收录台版与民间译本），含成人向内容。",
+    "zh-Hant": "主打韓國女性向與純愛條漫中文譯本的站點（支援原站評論），涵蓋耽美、百合與 TL 分類（部分作品分開收錄台版與民間譯本），含成人向內容。",
+    "en": "Site dedicated to Chinese Korean webtoons across BL, GL, and TL romance (often listing Taiwan official vs fan editions separately), with comments and adult material.",
+    "ja": "韓国のBL・GL・TL恋愛ウェブトゥーン中国語訳を中心に扱うサイト（台湾公式版と民間訳を別収録することあり、コメント対応・成人向け含む）。",
+    "ko": "한국 BL·GL·TL 로맨스 웹툰 중국어 번역본을 다루며(대만판과 팬 번역본을 구분 수록하기도 함) 댓글을 지원하고 성인용 작품을 포함한다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hant",
     "texts": {
       "description": {
-        "zh-Hans": "漫蛙漫画网（ManwaManhua）以韩国条漫中文译本为主，涵盖耽美、百合与女性向恋爱长篇（部分作品提供台版等不同译本），含成人向内容。",
-        "zh-Hant": "漫蛙漫畫網（ManwaManhua）以韓國條漫中文譯本為主，涵蓋耽美、百合與女性向戀愛長篇（部分作品提供台版等不同譯本），含成人向內容。",
-        "en": "ManwaManhua catalogs Chinese translations of Korean BL, GL, and romance webtoons—sometimes preserving Taiwan and alternate translations—and includes adult works.",
-        "ja": "漫蛙漫画網は韓国のBL・GL・恋愛系長編ウェブトゥーンの中国語訳を扱い、作品によっては台湾版など複数翻訳版や成人向け作品を収録。",
-        "ko": "만와만화망은 한국 BL·GL·로맨스 장편 웹툰의 중국어 번역본을 제공하며 일부 작품은 대만판 등 여러 번역본과 성인용 작품을 포함한다."
+        "zh-Hans": "主打韩国女性向与纯爱条漫中文译本的站点（支持原站评论），涵盖耽美、百合与 TL 分类（部分作品分开收录台版与民间译本），含成人向内容。",
+        "zh-Hant": "主打韓國女性向與純愛條漫中文譯本的站點（支援原站評論），涵蓋耽美、百合與 TL 分類（部分作品分開收錄台版與民間譯本），含成人向內容。",
+        "en": "Site dedicated to Chinese Korean webtoons across BL, GL, and TL romance (often listing Taiwan official vs fan editions separately), with comments and adult material.",
+        "ja": "韓国のBL・GL・TL恋愛ウェブトゥーン中国語訳を中心に扱うサイト（台湾公式版と民間訳を別収録することあり、コメント対応・成人向け含む）。",
+        "ko": "한국 BL·GL·TL 로맨스 웹툰 중국어 번역본을 다루며(대만판과 팬 번역본을 구분 수록하기도 함) 댓글을 지원하고 성인용 작품을 포함한다."
       }
     }
   }

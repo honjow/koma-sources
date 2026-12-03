@@ -28,32 +28,32 @@
     "defaultLocale": "zh-Hans",
     "messages": {
       "source.description": {
-        "zh-Hans": "独立网络漫画托管社区 Comic Fury 的中文分区，收录创作者在自建站点发布的中文网络漫画。",
-        "zh-Hant": "獨立網路漫畫代管社群 Comic Fury 的中文分區，收錄創作者在自建站點發表的中文網路漫畫。",
-        "en": "The Chinese section of Comic Fury, an independent webcomic hosting community, lists comics published in Chinese on sites run by their creators.",
-        "ja": "独立系ウェブ漫画のホスティングコミュニティComic Furyの中国語部門。作者が個別のサイトで公開する中国語のウェブ漫画を収録する。",
-        "ko": "독립 웹 만화 호스팅 커뮤니티 코믹 퓨리의 중국어 분류로, 창작자가 각자의 사이트에 공개한 중국어 웹 만화를 수록한다."
+        "zh-Hans": "独立网络漫画托管社区的中文分区，收录创作者在自建站点发布的中文网络漫画，支持章节评论。",
+        "zh-Hant": "獨立網路漫畫託管社群的中文分區，收錄創作者在自建站點發布的中文網路漫畫，支援章節評論。",
+        "en": "Chinese section of an independent webcomic hosting community, indexing Chinese series hosted on creator-run sites, with chapter comments.",
+        "ja": "独立系ウェブ漫画ホスティングコミュニティの中国語部門。作家が個別サイトで公開する中国語ウェブ漫画を収録、話別コメントに対応。",
+        "ko": "독립 웹만화 호스팅 커뮤니티의 중국어 분류로, 창작자가 개인 사이트에 공개한 중국어 웹만화를 수록한며 회차 댓글을 지원한다."
       }
     }
   },
-  "version": "0.1.16",
+  "version": "0.1.17",
   "localizedDescriptions": {
-    "zh-Hans": "独立网络漫画托管社区 Comic Fury 的中文分区，收录创作者在自建站点发布的中文网络漫画。",
-    "zh-Hant": "獨立網路漫畫代管社群 Comic Fury 的中文分區，收錄創作者在自建站點發表的中文網路漫畫。",
-    "en": "The Chinese section of Comic Fury, an independent webcomic hosting community, lists comics published in Chinese on sites run by their creators.",
-    "ja": "独立系ウェブ漫画のホスティングコミュニティComic Furyの中国語部門。作者が個別のサイトで公開する中国語のウェブ漫画を収録する。",
-    "ko": "독립 웹 만화 호스팅 커뮤니티 코믹 퓨리의 중국어 분류로, 창작자가 각자의 사이트에 공개한 중국어 웹 만화를 수록한다."
+    "zh-Hans": "独立网络漫画托管社区的中文分区，收录创作者在自建站点发布的中文网络漫画，支持章节评论。",
+    "zh-Hant": "獨立網路漫畫託管社群的中文分區，收錄創作者在自建站點發布的中文網路漫畫，支援章節評論。",
+    "en": "Chinese section of an independent webcomic hosting community, indexing Chinese series hosted on creator-run sites, with chapter comments.",
+    "ja": "独立系ウェブ漫画ホスティングコミュニティの中国語部門。作家が個別サイトで公開する中国語ウェブ漫画を収録、話別コメントに対応。",
+    "ko": "독립 웹만화 호스팅 커뮤니티의 중국어 분류로, 창작자가 개인 사이트에 공개한 중국어 웹만화를 수록한며 회차 댓글을 지원한다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hans",
     "texts": {
       "description": {
-        "zh-Hans": "独立网络漫画托管社区 Comic Fury 的中文分区，收录创作者在自建站点发布的中文网络漫画。",
-        "zh-Hant": "獨立網路漫畫代管社群 Comic Fury 的中文分區，收錄創作者在自建站點發表的中文網路漫畫。",
-        "en": "The Chinese section of Comic Fury, an independent webcomic hosting community, lists comics published in Chinese on sites run by their creators.",
-        "ja": "独立系ウェブ漫画のホスティングコミュニティComic Furyの中国語部門。作者が個別のサイトで公開する中国語のウェブ漫画を収録する。",
-        "ko": "독립 웹 만화 호스팅 커뮤니티 코믹 퓨리의 중국어 분류로, 창작자가 각자의 사이트에 공개한 중국어 웹 만화를 수록한다."
+        "zh-Hans": "独立网络漫画托管社区的中文分区，收录创作者在自建站点发布的中文网络漫画，支持章节评论。",
+        "zh-Hant": "獨立網路漫畫託管社群的中文分區，收錄創作者在自建站點發布的中文網路漫畫，支援章節評論。",
+        "en": "Chinese section of an independent webcomic hosting community, indexing Chinese series hosted on creator-run sites, with chapter comments.",
+        "ja": "独立系ウェブ漫画ホスティングコミュニティの中国語部門。作家が個別サイトで公開する中国語ウェブ漫画を収録、話別コメントに対応。",
+        "ko": "독립 웹만화 호스팅 커뮤니티의 중국어 분류로, 창작자가 개인 사이트에 공개한 중국어 웹만화를 수록한며 회차 댓글을 지원한다."
       }
     }
   }

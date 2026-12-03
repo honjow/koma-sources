@@ -11,32 +11,32 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "人2是台湾插画创作者，其繁体中文部落格刊载以节庆和日常生活为题材的图文短篇。",
-        "zh-Hant": "人2是臺灣插畫創作者，其繁體中文部落格刊載以節慶和日常生活為題材的圖文短篇。",
-        "en": "People2 is a Taiwanese illustrator whose Traditional Chinese blog publishes illustrated pieces about holidays and everyday life.",
-        "ja": "人2は台湾のイラストレーターで、繁体字中国語のブログに年中行事や日常生活を題材としたイラスト付きの短編を掲載する。",
-        "ko": "People2는 대만 일러스트레이터로, 번체 중국어 블로그에 명절과 일상을 소재로 한 짧은 글과 그림을 싣는다."
+        "zh-Hans": "台湾插画创作者的繁体中文部落格，刊载「◎人2 x 生活」等以节庆和日常见闻为主题的图文短漫，支持原站评论。",
+        "zh-Hant": "台灣插畫創作者的繁體中文部落格，刊載「◎人2 x 生活」等以節慶和日常見聞為主題的圖文短漫，支援原站評論。",
+        "en": "Traditional Chinese illustrated blog by Taiwanese creator People2, featuring holiday and everyday life short strips with site comments.",
+        "ja": "台湾のイラストレーターによる繁体字中国語ブログ。年中行事や日常をテーマにした絵日記・短編漫画を掲載し、コメントに対応。",
+        "ko": "대만 일러스트레이터의 번체 중국어 블로그로, 명절과 일상을 소재로 한 짧은 글과 그림을 연재하며 원사이트 댓글을 지원한다."
       }
     }
   },
-  "version": "0.1.9",
+  "version": "0.1.10",
   "localizedDescriptions": {
-    "zh-Hans": "人2是台湾插画创作者，其繁体中文部落格刊载以节庆和日常生活为题材的图文短篇。",
-    "zh-Hant": "人2是臺灣插畫創作者，其繁體中文部落格刊載以節慶和日常生活為題材的圖文短篇。",
-    "en": "People2 is a Taiwanese illustrator whose Traditional Chinese blog publishes illustrated pieces about holidays and everyday life.",
-    "ja": "人2は台湾のイラストレーターで、繁体字中国語のブログに年中行事や日常生活を題材としたイラスト付きの短編を掲載する。",
-    "ko": "People2는 대만 일러스트레이터로, 번체 중국어 블로그에 명절과 일상을 소재로 한 짧은 글과 그림을 싣는다."
+    "zh-Hans": "台湾插画创作者的繁体中文部落格，刊载「◎人2 x 生活」等以节庆和日常见闻为主题的图文短漫，支持原站评论。",
+    "zh-Hant": "台灣插畫創作者的繁體中文部落格，刊載「◎人2 x 生活」等以節慶和日常見聞為主題的圖文短漫，支援原站評論。",
+    "en": "Traditional Chinese illustrated blog by Taiwanese creator People2, featuring holiday and everyday life short strips with site comments.",
+    "ja": "台湾のイラストレーターによる繁体字中国語ブログ。年中行事や日常をテーマにした絵日記・短編漫画を掲載し、コメントに対応。",
+    "ko": "대만 일러스트레이터의 번체 중국어 블로그로, 명절과 일상을 소재로 한 짧은 글과 그림을 연재하며 원사이트 댓글을 지원한다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hant",
     "texts": {
       "description": {
-        "zh-Hans": "人2是台湾插画创作者，其繁体中文部落格刊载以节庆和日常生活为题材的图文短篇。",
-        "zh-Hant": "人2是臺灣插畫創作者，其繁體中文部落格刊載以節慶和日常生活為題材的圖文短篇。",
-        "en": "People2 is a Taiwanese illustrator whose Traditional Chinese blog publishes illustrated pieces about holidays and everyday life.",
-        "ja": "人2は台湾のイラストレーターで、繁体字中国語のブログに年中行事や日常生活を題材としたイラスト付きの短編を掲載する。",
-        "ko": "People2는 대만 일러스트레이터로, 번체 중국어 블로그에 명절과 일상을 소재로 한 짧은 글과 그림을 싣는다."
+        "zh-Hans": "台湾插画创作者的繁体中文部落格，刊载「◎人2 x 生活」等以节庆和日常见闻为主题的图文短漫，支持原站评论。",
+        "zh-Hant": "台灣插畫創作者的繁體中文部落格，刊載「◎人2 x 生活」等以節慶和日常見聞為主題的圖文短漫，支援原站評論。",
+        "en": "Traditional Chinese illustrated blog by Taiwanese creator People2, featuring holiday and everyday life short strips with site comments.",
+        "ja": "台湾のイラストレーターによる繁体字中国語ブログ。年中行事や日常をテーマにした絵日記・短編漫画を掲載し、コメントに対応。",
+        "ko": "대만 일러스트레이터의 번체 중국어 블로그로, 명절과 일상을 소재로 한 짧은 글과 그림을 연재하며 원사이트 댓글을 지원한다."
       }
     }
   }

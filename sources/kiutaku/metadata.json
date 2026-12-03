@@ -6,32 +6,32 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "Kiutaku 收录以动画和游戏角色为主题的真人角色扮演摄影套图，包含成人向作品。",
-        "zh-Hant": "Kiutaku 收錄以動畫和遊戲角色為主題的真人角色扮演攝影套圖，包含成人向作品。",
-        "en": "Kiutaku collects live-action cosplay photography galleries based on anime and video game characters, including adult photo sets.",
-        "ja": "Kiutaku はアニメ・ゲームキャラクターをテーマにした実写コスプレ写真セットを収録しており、成人向け作品を含む。",
-        "ko": "Kiutaku는 애니메이션·게임 캐릭터를 주제로 한 실사 코스프레 화보 세트를 수록하며 성인용 작품을 포함한다."
+        "zh-Hans": "角色扮演主题成人摄影图集目录，收录以日本动画、漫画与游戏角色为题材的真人扮装套图（包含成人向内容）。",
+        "zh-Hant": "角色扮演主題成人攝影圖集目錄，收錄以日本動畫、漫畫與遊戲角色為題材的真人扮裝套圖（包含成人向內容）。",
+        "en": "Cosplay photography catalog collecting live-action galleries inspired by anime, manga, and video game characters, including adult sets.",
+        "ja": "アニメ・漫画・ゲームキャラクターを題材にした実写コスプレ写真カタログ。成人向け撮影セットを含む。",
+        "ko": "애니메이션·만화·게임 캐릭터를 소재로 한 실사 코스프레 화보 카탈로그로 성인용 세트를 포함한다."
       }
     }
   },
-  "version": "0.1.7",
+  "version": "0.1.8",
   "localizedDescriptions": {
-    "zh-Hans": "Kiutaku 收录以动画和游戏角色为主题的真人角色扮演摄影套图，包含成人向作品。",
-    "zh-Hant": "Kiutaku 收錄以動畫和遊戲角色為主題的真人角色扮演攝影套圖，包含成人向作品。",
-    "en": "Kiutaku collects live-action cosplay photography galleries based on anime and video game characters, including adult photo sets.",
-    "ja": "Kiutaku はアニメ・ゲームキャラクターをテーマにした実写コスプレ写真セットを収録しており、成人向け作品を含む。",
-    "ko": "Kiutaku는 애니메이션·게임 캐릭터를 주제로 한 실사 코스프레 화보 세트를 수록하며 성인용 작품을 포함한다."
+    "zh-Hans": "角色扮演主题成人摄影图集目录，收录以日本动画、漫画与游戏角色为题材的真人扮装套图（包含成人向内容）。",
+    "zh-Hant": "角色扮演主題成人攝影圖集目錄，收錄以日本動畫、漫畫與遊戲角色為題材的真人扮裝套圖（包含成人向內容）。",
+    "en": "Cosplay photography catalog collecting live-action galleries inspired by anime, manga, and video game characters, including adult sets.",
+    "ja": "アニメ・漫画・ゲームキャラクターを題材にした実写コスプレ写真カタログ。成人向け撮影セットを含む。",
+    "ko": "애니메이션·만화·게임 캐릭터를 소재로 한 실사 코스프레 화보 카탈로그로 성인용 세트를 포함한다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hant",
     "texts": {
       "description": {
-        "zh-Hans": "Kiutaku 收录以动画和游戏角色为主题的真人角色扮演摄影套图，包含成人向作品。",
-        "zh-Hant": "Kiutaku 收錄以動畫和遊戲角色為主題的真人角色扮演攝影套圖，包含成人向作品。",
-        "en": "Kiutaku collects live-action cosplay photography galleries based on anime and video game characters, including adult photo sets.",
-        "ja": "Kiutaku はアニメ・ゲームキャラクターをテーマにした実写コスプレ写真セットを収録しており、成人向け作品を含む。",
-        "ko": "Kiutaku는 애니메이션·게임 캐릭터를 주제로 한 실사 코스프레 화보 세트를 수록하며 성인용 작품을 포함한다."
+        "zh-Hans": "角色扮演主题成人摄影图集目录，收录以日本动画、漫画与游戏角色为题材的真人扮装套图（包含成人向内容）。",
+        "zh-Hant": "角色扮演主題成人攝影圖集目錄，收錄以日本動畫、漫畫與遊戲角色為題材的真人扮裝套圖（包含成人向內容）。",
+        "en": "Cosplay photography catalog collecting live-action galleries inspired by anime, manga, and video game characters, including adult sets.",
+        "ja": "アニメ・漫画・ゲームキャラクターを題材にした実写コスプレ写真カタログ。成人向け撮影セットを含む。",
+        "ko": "애니메이션·만화·게임 캐릭터를 소재로 한 실사 코스프레 화보 카탈로그로 성인용 세트를 포함한다."
       }
     }
   }

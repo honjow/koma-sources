@@ -2,25 +2,25 @@
   "id": "com.dashasenhaus.es.koma",
   "sourceId": "com.dashasenhaus.es.koma",
   "name": "Das Hasenhaus",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "language": "es",
   "homepage": "https://www.dashasenhaus.com/",
   "nsfw": false,
   "contentRating": "safe",
   "minAppVersion": "1.5.5",
   "icon": "icon.png",
-  "description": "Das Hasenhaus, also known as La Casa de los Conejos, is a Spanish-language webcomic by J. C. Estrada. Its characters include the rabbits Hans and Greta and a fairy named Gaby.",
+  "description": "Spanish-language webcomic by J. C. Estrada (also titled La Casa de los Conejos) following the comedic everyday life of rabbits Hans, Greta, and fairy Gaby.",
   "useSearchForFilters": false,
   "localization": {
     "version": 1,
     "defaultLocale": "en",
     "messages": {
       "source.description": {
-        "zh-Hans": "《Das Hasenhaus》是 J. C. Estrada 创作的西班牙语网络条漫，又名《La Casa de los Conejos》。故事围绕兔子 Hans、Greta 和仙女 Gaby 等角色展开。",
-        "zh-Hant": "《Das Hasenhaus》是 J. C. Estrada 創作的西班牙語網路條漫，又名《La Casa de los Conejos》。故事圍繞兔子 Hans、Greta 和小仙女 Gaby 等角色展開。",
-        "en": "Das Hasenhaus, also known as La Casa de los Conejos, is a Spanish-language webcomic by J. C. Estrada. Its characters include the rabbits Hans and Greta and a fairy named Gaby.",
-        "ja": "『Das Hasenhaus』（別題『La Casa de los Conejos』）は、J・C・エストラーダによるスペイン語のウェブ漫画。ウサギのハンスとグレタ、妖精のガビらが登場する。",
-        "ko": "《Das Hasenhaus》는 J. C. 에스트라다가 그린 스페인어 웹만화로, 《La Casa de los Conejos》라는 제목으로도 알려져 있다. 토끼 한스와 그레타, 요정 가비 등이 등장한다."
+        "zh-Hans": "J. C. Estrada 创作的西班牙语网络条漫（又名《La Casa de los Conejos》），围绕兔子 Hans、Greta 与仙女 Gaby 展开幽默日常。",
+        "zh-Hant": "J. C. Estrada 創作的西班牙語網路條漫（又名《La Casa de los Conejos》），圍繞兔子 Hans、Greta 與仙女 Gaby 展開幽默日常。",
+        "en": "Spanish-language webcomic by J. C. Estrada (also titled La Casa de los Conejos) following the comedic everyday life of rabbits Hans, Greta, and fairy Gaby.",
+        "ja": "J・C・エストラーダによるスペイン語のウェブ漫画（別題『La Casa de los Conejos』）。ウサギのハンスやグレタ、妖精ガビの日常を描く。",
+        "ko": "J. C. 에스트라다가 창작한 스페인어 웹만화(별제 《La Casa de los Conejos》)로, 토끼 한스와 그레타, 요정 가비의 유쾌한 일상을 그린다."
       },
       "listing.popular": {
         "zh-Hans": "作品",

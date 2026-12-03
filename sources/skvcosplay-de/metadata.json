@@ -3,7 +3,7 @@
   "name": "skV-NET Cosplay",
   "language": "de",
   "homepage": "https://skv-net.ch/mobilegallery/allgallery.php",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "author": "Koma source contributors",
   "contentRating": "suggestive",
   "nsfw": false,
@@ -162,11 +162,11 @@
         "ko": "skV-NET 코스프레 사진"
       },
       "source.description": {
-        "zh-Hans": "skV-NET 的瑞士角色扮演活动摄影档案，收录伯尔尼英雄节等活动的舞台比赛、走秀与人物照片。",
-        "zh-Hant": "skV-NET 的瑞士角色扮演活動攝影檔案，收錄伯恩英雄節等活動的舞台比賽、走秀與人物照片。",
-        "en": "skV-NET’s Swiss cosplay photo archive covers contests, runway shows and portraits from events such as HeroFest in Bern.",
-        "ja": "skV-NETのスイスのコスプレ写真アーカイブ。ベルンのHeroFestなどで撮影されたコンテスト、ランウェイ、ポートレートの写真を収録する。",
-        "ko": "skV-NET의 스위스 코스프레 사진 아카이브로, 베른의 히어로페스트 등에서 촬영한 경연, 런웨이, 인물 사진을 수록한다."
+        "zh-Hans": "瑞士角色扮演活动摄影档案站点，收录伯尔尼英雄节等展会的舞台比赛、走秀与扮演者人像。",
+        "zh-Hant": "瑞士角色扮演活動攝影檔案站點，收錄伯恩英雄節等展會的舞台比賽、走秀與扮演者人像。",
+        "en": "Swiss cosplay event photography archive documenting contests, stage shows, and character portraits at conventions like Bern's HeroFest.",
+        "ja": "スイスのコスプレイベント写真アーカイブ。ベルンのHeroFestなどで撮影されたコンテスト、ステージショー、人物写真を収録する。",
+        "ko": "스위스 코스프레 행사 사진 아카이브로, 베른 히어로페스트 등에서 촬영한 무대 경연, 런웨이, 인물 사진을 수록한다."
       },
       "source.author": {
         "zh-Hans": "Koma source contributors",
@@ -216,22 +216,22 @@
     }
   ],
   "localizedDescriptions": {
-    "zh-Hans": "skV-NET 的瑞士角色扮演活动摄影档案，收录伯尔尼英雄节等活动的舞台比赛、走秀与人物照片。",
-    "zh-Hant": "skV-NET 的瑞士角色扮演活動攝影檔案，收錄伯恩英雄節等活動的舞台比賽、走秀與人物照片。",
-    "en": "skV-NET’s Swiss cosplay photo archive covers contests, runway shows and portraits from events such as HeroFest in Bern.",
-    "ja": "skV-NETのスイスのコスプレ写真アーカイブ。ベルンのHeroFestなどで撮影されたコンテスト、ランウェイ、ポートレートの写真を収録する。",
-    "ko": "skV-NET의 스위스 코스프레 사진 아카이브로, 베른의 히어로페스트 등에서 촬영한 경연, 런웨이, 인물 사진을 수록한다."
+    "zh-Hans": "瑞士角色扮演活动摄影档案站点，收录伯尔尼英雄节等展会的舞台比赛、走秀与扮演者人像。",
+    "zh-Hant": "瑞士角色扮演活動攝影檔案站點，收錄伯恩英雄節等展會的舞台比賽、走秀與扮演者人像。",
+    "en": "Swiss cosplay event photography archive documenting contests, stage shows, and character portraits at conventions like Bern's HeroFest.",
+    "ja": "スイスのコスプレイベント写真アーカイブ。ベルンのHeroFestなどで撮影されたコンテスト、ステージショー、人物写真を収録する。",
+    "ko": "스위스 코스프레 행사 사진 아카이브로, 베른 히어로페스트 등에서 촬영한 무대 경연, 런웨이, 인물 사진을 수록한다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "en",
     "texts": {
       "description": {
-        "zh-Hans": "skV-NET 的瑞士角色扮演活动摄影档案，收录伯尔尼英雄节等活动的舞台比赛、走秀与人物照片。",
-        "zh-Hant": "skV-NET 的瑞士角色扮演活動攝影檔案，收錄伯恩英雄節等活動的舞台比賽、走秀與人物照片。",
-        "en": "skV-NET’s Swiss cosplay photo archive covers contests, runway shows and portraits from events such as HeroFest in Bern.",
-        "ja": "skV-NETのスイスのコスプレ写真アーカイブ。ベルンのHeroFestなどで撮影されたコンテスト、ランウェイ、ポートレートの写真を収録する。",
-        "ko": "skV-NET의 스위스 코스프레 사진 아카이브로, 베른의 히어로페스트 등에서 촬영한 경연, 런웨이, 인물 사진을 수록한다."
+        "zh-Hans": "瑞士角色扮演活动摄影档案站点，收录伯尔尼英雄节等展会的舞台比赛、走秀与扮演者人像。",
+        "zh-Hant": "瑞士角色扮演活動攝影檔案站點，收錄伯恩英雄節等展會的舞台比賽、走秀與扮演者人像。",
+        "en": "Swiss cosplay event photography archive documenting contests, stage shows, and character portraits at conventions like Bern's HeroFest.",
+        "ja": "スイスのコスプレイベント写真アーカイブ。ベルンのHeroFestなどで撮影されたコンテスト、ステージショー、人物写真を収録する。",
+        "ko": "스위스 코스프레 행사 사진 아카이브로, 베른 히어로페스트 등에서 촬영한 무대 경연, 런웨이, 인물 사진을 수록한다."
       }
     }
   }

@@ -1,5 +1,5 @@
 {
-  "version": "0.1.4",
+  "version": "0.1.5",
   "icon": "icon.png",
   "homepage": "https://mangataro.org/",
   "minAppVersion": "1.5.5",
@@ -11,11 +11,11 @@
     "ko": "MangaTaro"
   },
   "localizedDescriptions": {
-    "zh-Hans": "MangaTaro 的英语书库汇集日本冒险漫画、韩国武侠条漫及中国修仙连载译本，兼顾连载与完结作品。",
-    "zh-Hant": "MangaTaro 的英語書庫彙集日本冒險漫畫、韓國武俠條漫及中國修仙連載譯本，兼顧連載與完結作品。",
-    "en": "MangaTaro compiles English translations of Japanese adventure manga, Korean martial-arts webtoons, and Chinese cultivation serials across ongoing and completed titles.",
-    "ja": "MangaTaro は日本の冒険漫画、韓国の武侠ウェブトゥーン、中国の修仙連載の英訳版を連載中・完結作ともに揃えている。",
-    "ko": "MangaTaro는 일본 모험 만화, 한국 무협 웹툰, 중국 수선 연재물의 영어 번역본을 연재작과 완결작 모두 수록한다."
+    "zh-Hans": "英语跨地区漫画书库，汇集《海贼王》《Gachiakuta》等日本冒险漫画、韩国武侠条漫及中国修仙连载译本，按题材与连载状态分类（不含小说）。",
+    "zh-Hant": "英語跨地區漫畫書庫，匯集《航海王》《Gachiakuta》等日本冒險漫畫、韓國武俠條漫及中國修仙連載譯本，按題材與連載狀態分類（不含小說）。",
+    "en": "English multi-region manga library compiling ongoing and completed translations of Japanese manga (e.g., One Piece, Gachiakuta), Korean murim webtoons, and Chinese cultivation series (novels excluded).",
+    "ja": "『ONE PIECE』『ガチアクタ』などの日本の冒険漫画、韓国の武侠ウェブトゥーン、中国の修仙連載の英訳版をジャンル・完結状態別に収める英語書庫（小説除く）。",
+    "ko": "《원피스》《가치아쿠타》 같은 일본 모험 만화, 한국 무협 웹툰, 중국 수선 연재물의 영어 번역본을 장르 및 완결 상태별로 정리한 영어 서고(소설 제외)."
   },
   "localization": {
     "version": 1,
@@ -120,11 +120,11 @@
         "ko": "MangaTaro"
       },
       "source.description": {
-        "zh-Hans": "MangaTaro 的英语书库汇集日本冒险漫画、韩国武侠条漫及中国修仙连载译本，兼顾连载与完结作品。",
-        "zh-Hant": "MangaTaro 的英語書庫彙集日本冒險漫畫、韓國武俠條漫及中國修仙連載譯本，兼顧連載與完結作品。",
-        "en": "MangaTaro compiles English translations of Japanese adventure manga, Korean martial-arts webtoons, and Chinese cultivation serials across ongoing and completed titles.",
-        "ja": "MangaTaro は日本の冒険漫画、韓国の武侠ウェブトゥーン、中国の修仙連載の英訳版を連載中・完結作ともに揃えている。",
-        "ko": "MangaTaro는 일본 모험 만화, 한국 무협 웹툰, 중국 수선 연재물의 영어 번역본을 연재작과 완결작 모두 수록한다."
+        "zh-Hans": "英语跨地区漫画书库，汇集《海贼王》《Gachiakuta》等日本冒险漫画、韩国武侠条漫及中国修仙连载译本，按题材与连载状态分类（不含小说）。",
+        "zh-Hant": "英語跨地區漫畫書庫，匯集《航海王》《Gachiakuta》等日本冒險漫畫、韓國武俠條漫及中國修仙連載譯本，按題材與連載狀態分類（不含小說）。",
+        "en": "English multi-region manga library compiling ongoing and completed translations of Japanese manga (e.g., One Piece, Gachiakuta), Korean murim webtoons, and Chinese cultivation series (novels excluded).",
+        "ja": "『ONE PIECE』『ガチアクタ』などの日本の冒険漫画、韓国の武侠ウェブトゥーン、中国の修仙連載の英訳版をジャンル・完結状態別に収める英語書庫（小説除く）。",
+        "ko": "《원피스》《가치아쿠타》 같은 일본 모험 만화, 한국 무협 웹툰, 중국 수선 연재물의 영어 번역본을 장르 및 완결 상태별로 정리한 영어 서고(소설 제외)."
       },
       "filter.genre": {
         "zh-Hans": "类型题材",
@@ -389,11 +389,11 @@
     "defaultLocale": "en",
     "texts": {
       "description": {
-        "zh-Hans": "MangaTaro 的英语书库汇集日本冒险漫画、韩国武侠条漫及中国修仙连载译本，兼顾连载与完结作品。",
-        "zh-Hant": "MangaTaro 的英語書庫彙集日本冒險漫畫、韓國武俠條漫及中國修仙連載譯本，兼顧連載與完結作品。",
-        "en": "MangaTaro compiles English translations of Japanese adventure manga, Korean martial-arts webtoons, and Chinese cultivation serials across ongoing and completed titles.",
-        "ja": "MangaTaro は日本の冒険漫画、韓国の武侠ウェブトゥーン、中国の修仙連載の英訳版を連載中・完結作ともに揃えている。",
-        "ko": "MangaTaro는 일본 모험 만화, 한국 무협 웹툰, 중국 수선 연재물의 영어 번역본을 연재작과 완결작 모두 수록한다."
+        "zh-Hans": "英语跨地区漫画书库，汇集《海贼王》《Gachiakuta》等日本冒险漫画、韩国武侠条漫及中国修仙连载译本，按题材与连载状态分类（不含小说）。",
+        "zh-Hant": "英語跨地區漫畫書庫，匯集《航海王》《Gachiakuta》等日本冒險漫畫、韓國武俠條漫及中國修仙連載譯本，按題材與連載狀態分類（不含小說）。",
+        "en": "English multi-region manga library compiling ongoing and completed translations of Japanese manga (e.g., One Piece, Gachiakuta), Korean murim webtoons, and Chinese cultivation series (novels excluded).",
+        "ja": "『ONE PIECE』『ガチアクタ』などの日本の冒険漫画、韓国の武侠ウェブトゥーン、中国の修仙連載の英訳版をジャンル・完結状態別に収める英語書庫（小説除く）。",
+        "ko": "《원피스》《가치아쿠타》 같은 일본 모험 만화, 한국 무협 웹툰, 중국 수선 연재물의 영어 번역본을 장르 및 완결 상태별로 정리한 영어 서고(소설 제외)."
       }
     }
   }

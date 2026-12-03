@@ -34,7 +34,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "秀色女神的中文成人向攝影圖庫收錄亞洲模特成套寫真，包括中港台攝影機構棚拍套圖及日本雜誌編號特輯。",
+    description: "中文成人向亞洲模特寫真庫，按出鏡模特、服飾專題（如旗袍、泳裝）以及中港台機構與日本雜誌編號編排成套棚拍圖集。",
     content_rating: "nsfw",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

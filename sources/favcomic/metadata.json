@@ -4,11 +4,11 @@
     "defaultLocale": "zh-Hans",
     "texts": {
       "description": {
-        "zh-Hans": "喜漫漫画收录华语连载及日韩漫画中文译本，并设成人漫画与写真栏目；未登录游客设每日阅读额度，部分章节需站内金币购买。",
-        "zh-Hant": "喜漫漫畫收錄華語連載及日韓漫畫中文譯本，並設成人漫畫與寫真欄目；未登入遊客設每日閱讀額度，部分章節需站內金幣購買。",
-        "en": "FavComic provides Chinese serials and translations of Japanese and Korean comics alongside adult manga and photo sections; guests face daily reading quotas and selected chapters require site coins.",
-        "ja": "喜漫漫画（FavComic）は華語連載と日韓漫画の中国語訳に加え成人向け漫画・写真欄も設ける。ゲストには日次閲覧上限があり、一部話数はサイト内コイン購入が必要。",
-        "ko": "시만만화(FavComic)는 중화권 연재작과 한·일 만화 중국어 번역본 외에 성인 만화·화보 섹션을 운영하며, 비로그인 사용자는 일일 열람 한도가 있고 일부 회차는 코인 결제가 필요하다."
+        "zh-Hans": "综合华语与日韩漫画站点（支持多镜像域名与网页账号登录），另设成人漫画与写真栏目；未登录游客受每日阅读额度限制，部分话数需站内金币购买。",
+        "zh-Hant": "綜合華語與日韓漫畫站點（支援多鏡像網域與網頁帳號登入），另設成人漫畫與寫真欄目；未登入遊客受每日閱讀額度限制，部分話數需站內金幣購買。",
+        "en": "Chinese/Japanese/Korean comic portal with mirror switching, account login, and adult manga/photo shelves; guests face daily reading quotas and paid chapters require coins.",
+        "ja": "華語・日韓漫画に加え成人漫画・写真欄を備えたサイト（ミラー切替・ログイン対応）。ゲストは日次閲覧制限があり一部話数はコイン課金制。",
+        "ko": "중화권·한일 만화와 성인 만화·화보 섹션을 운영하며 미러 전환·로그인을 지원하는 사이트로, 게스트 일일 열람 한도와 코인 유료 회차가 있다."
       }
     }
   },
@@ -17,22 +17,22 @@
     "defaultLocale": "zh-Hans",
     "messages": {
       "source.description": {
-        "zh-Hans": "喜漫漫画收录华语连载及日韩漫画中文译本，并设成人漫画与写真栏目；未登录游客设每日阅读额度，部分章节需站内金币购买。",
-        "zh-Hant": "喜漫漫畫收錄華語連載及日韓漫畫中文譯本，並設成人漫畫與寫真欄目；未登入遊客設每日閱讀額度，部分章節需站內金幣購買。",
-        "en": "FavComic provides Chinese serials and translations of Japanese and Korean comics alongside adult manga and photo sections; guests face daily reading quotas and selected chapters require site coins.",
-        "ja": "喜漫漫画（FavComic）は華語連載と日韓漫画の中国語訳に加え成人向け漫画・写真欄も設ける。ゲストには日次閲覧上限があり、一部話数はサイト内コイン購入が必要。",
-        "ko": "시만만화(FavComic)는 중화권 연재작과 한·일 만화 중국어 번역본 외에 성인 만화·화보 섹션을 운영하며, 비로그인 사용자는 일일 열람 한도가 있고 일부 회차는 코인 결제가 필요하다."
+        "zh-Hans": "综合华语与日韩漫画站点（支持多镜像域名与网页账号登录），另设成人漫画与写真栏目；未登录游客受每日阅读额度限制，部分话数需站内金币购买。",
+        "zh-Hant": "綜合華語與日韓漫畫站點（支援多鏡像網域與網頁帳號登入），另設成人漫畫與寫真欄目；未登入遊客受每日閱讀額度限制，部分話數需站內金幣購買。",
+        "en": "Chinese/Japanese/Korean comic portal with mirror switching, account login, and adult manga/photo shelves; guests face daily reading quotas and paid chapters require coins.",
+        "ja": "華語・日韓漫画に加え成人漫画・写真欄を備えたサイト（ミラー切替・ログイン対応）。ゲストは日次閲覧制限があり一部話数はコイン課金制。",
+        "ko": "중화권·한일 만화와 성인 만화·화보 섹션을 운영하며 미러 전환·로그인을 지원하는 사이트로, 게스트 일일 열람 한도와 코인 유료 회차가 있다."
       }
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "喜漫漫画收录华语连载及日韩漫画中文译本，并设成人漫画与写真栏目；未登录游客设每日阅读额度，部分章节需站内金币购买。",
-    "zh-Hant": "喜漫漫畫收錄華語連載及日韓漫畫中文譯本，並設成人漫畫與寫真欄目；未登入遊客設每日閱讀額度，部分章節需站內金幣購買。",
-    "en": "FavComic provides Chinese serials and translations of Japanese and Korean comics alongside adult manga and photo sections; guests face daily reading quotas and selected chapters require site coins.",
-    "ja": "喜漫漫画（FavComic）は華語連載と日韓漫画の中国語訳に加え成人向け漫画・写真欄も設ける。ゲストには日次閲覧上限があり、一部話数はサイト内コイン購入が必要。",
-    "ko": "시만만화(FavComic)는 중화권 연재작과 한·일 만화 중국어 번역본 외에 성인 만화·화보 섹션을 운영하며, 비로그인 사용자는 일일 열람 한도가 있고 일부 회차는 코인 결제가 필요하다."
+    "zh-Hans": "综合华语与日韩漫画站点（支持多镜像域名与网页账号登录），另设成人漫画与写真栏目；未登录游客受每日阅读额度限制，部分话数需站内金币购买。",
+    "zh-Hant": "綜合華語與日韓漫畫站點（支援多鏡像網域與網頁帳號登入），另設成人漫畫與寫真欄目；未登入遊客受每日閱讀額度限制，部分話數需站內金幣購買。",
+    "en": "Chinese/Japanese/Korean comic portal with mirror switching, account login, and adult manga/photo shelves; guests face daily reading quotas and paid chapters require coins.",
+    "ja": "華語・日韓漫画に加え成人漫画・写真欄を備えたサイト（ミラー切替・ログイン対応）。ゲストは日次閲覧制限があり一部話数はコイン課金制。",
+    "ko": "중화권·한일 만화와 성인 만화·화보 섹션을 운영하며 미러 전환·로그인을 지원하는 사이트로, 게스트 일일 열람 한도와 코인 유료 회차가 있다."
   },
-  "version": "0.1.4",
+  "version": "0.1.5",
   "homepage": "https://www.favcomic.com",
   "chapterOrder": "newest_first",
   "requiredImageDecodes": [

@@ -2,25 +2,25 @@
   "id": "com.purrsia.freefall.en.koma",
   "sourceId": "com.purrsia.freefall.en.koma",
   "name": "Freefall",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "language": "en",
   "homepage": "https://freefall.purrsia.com/",
   "nsfw": false,
   "contentRating": "suggestive",
   "minAppVersion": "1.5.5",
   "icon": "icon.png",
-  "description": "Freefall is an English-language science fiction strip that Mark Stanley began publishing in 1998. It follows a spaceship crew that includes Florence, a wolf engineer, Sam, an alien, and Helix, a robot.",
+  "description": "Long-running English hard sci-fi webcomic begun by Mark Stanley in 1998, following spaceship engineer Florence, alien Sam, and robot Helix.",
   "useSearchForFilters": false,
   "localization": {
     "version": 1,
     "defaultLocale": "en",
     "messages": {
       "source.description": {
-        "zh-Hans": "《Freefall》是 Mark Stanley 自 1998 年起发表的英语科幻条漫。作品描绘飞船船员的生活，主要角色包括狼工程师 Florence、外星人 Sam 和机器人 Helix。",
-        "zh-Hant": "《Freefall》是 Mark Stanley 自 1998 年起發表的英語科幻條漫。作品描寫太空船船員的生活，主要角色包括狼工程師 Florence、外星人 Sam 和機器人 Helix。",
-        "en": "Freefall is an English-language science fiction strip that Mark Stanley began publishing in 1998. It follows a spaceship crew that includes Florence, a wolf engineer, Sam, an alien, and Helix, a robot.",
-        "ja": "『Freefall』は、マーク・スタンリーが1998年に発表を始めた英語のSFコミック・ストリップ。オオカミの技術者フローレンス、異星人のサム、ロボットのヘリックスら宇宙船の乗組員を描く。",
-        "ko": "《Freefall》은 마크 스탠리가 1998년부터 발표한 영어 SF 연재 만화다. 늑대 엔지니어 플로렌스, 외계인 샘, 로봇 헬릭스 등 우주선 승무원들의 이야기를 다룬다."
+        "zh-Hans": "Mark Stanley 自 1998 年起长期连载的英语硬科幻条漫，围绕工程狼少女 Florence、外星人 Sam 与机器人 Helix 的太空船生活展开。",
+        "zh-Hant": "Mark Stanley 自 1998 年起長期連載的英語硬科幻條漫，圍繞工程狼少女 Florence、外星人 Sam 與機器人 Helix 的太空船生活展開。",
+        "en": "Long-running English hard sci-fi webcomic begun by Mark Stanley in 1998, following spaceship engineer Florence, alien Sam, and robot Helix.",
+        "ja": "マーク・スタンリーが1998年から長期連載する英語のSFコミック・ストリップ。狼の技術者フローレンス、異星人サム、ロボットのヘリックスを描く。",
+        "ko": "마크 스탠리가 1998년부터 연재 중인 영어 하드 SF 웹만화로, 늑대 엔지니어 플로렌스와 외계인 샘, 로봇 헬릭스의 우주선 생활을 다룬다."
       },
       "listing.popular": {
         "zh-Hans": "作品",

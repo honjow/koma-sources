@@ -30,11 +30,11 @@ const UA: &str = "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:121.0) Gecko/2010
 const SOURCE_INFO: SourceInfo = SourceInfo {
     id: "com.utifa.koma",
     name: "Utifa",
-    version: "0.1.5",
+    version: "0.1.7",
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "UTIFA 按卷次編排中文漫畫目錄，收錄漫畫單行本、完全版及部分作品的全彩版本。",
+    description: "按卷次編排的中文漫畫收藏目錄，以單行本、完全版與全彩重製版整理經典日漫，適合整卷連貫閱讀。",
     content_rating: "unknown",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

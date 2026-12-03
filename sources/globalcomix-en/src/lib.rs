@@ -19,7 +19,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "en",
     author: "Koma",
-    description: "The English-language catalogue of the digital comics platform GlobalComix includes works from commercial publishers and independent creators.",
+    description: "English-language catalogue of the digital comics publishing platform featuring commercial publishers and independent creators, with site comments.",
     content_rating: "nsfw",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

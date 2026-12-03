@@ -1,6 +1,6 @@
 # Bichinhos de Jardim
 
-《Bichinhos de Jardim》是巴西漫画家 Clara Gomes 创作的葡萄牙语条漫，以花园里的小动物为主要角色。该作曾在《Tribuna de Petrópolis》和《Diário do Vale》刊载，自 2010 年起在《O Globo》发表。
+巴西漫画家 Clara Gomes 创作的葡萄牙语花园昆虫日常条漫，曾刊于《Tribuna de Petrópolis》等报刊并自 2010 年起在《O Globo》连载。
 
 ## 移植前的源码对照
 

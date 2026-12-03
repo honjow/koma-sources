@@ -38,32 +38,32 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "MYCOMIC 汇集日本漫画单行本与韩国条漫的简体及繁体中文译本，部分日漫包含卷末附篇或番外，书库含成人向内容。",
-        "zh-Hant": "MYCOMIC 彙集日本漫畫單行本與韓國條漫的簡體及繁體中文譯本，部分日漫包含卷末附篇或番外，書庫含成人向內容。",
-        "en": "MYCOMIC gathers Simplified and Traditional Chinese translations of Japanese manga tankōbon and Korean webtoons, including volume omake and adult sections.",
-        "ja": "MYCOMIC は日本漫画の単行本や韓国ウェブトゥーンの簡体字・繁体字中国語訳を揃えており、巻末おまけや番外編、成人向け作品を含む。",
-        "ko": "MYCOMIC은 일본 만화 단행본과 한국 웹툰의 간체·번체 중국어 번역본을 모았으며 권말 부록·번외편 및 성인용 작품을 포함한다."
+        "zh-Hans": "支持简繁切换的中文漫画书库，兼收日本漫画单行本（含卷末附篇或番外）与韩国长篇条漫译本，书库包含成人向作品。",
+        "zh-Hant": "支援簡繁切換的中文漫畫書庫，兼收日本漫畫單行本（含卷末附篇或番外）與韓國長篇條漫譯本，書庫包含成人向作品。",
+        "en": "Chinese manga library with Simplified/Traditional catalog switching, compiling Japanese tankōbon (often with volume extras) and Korean webtoons, including adult titles.",
+        "ja": "簡体字・繁体字切替に対応した中国語書庫。巻末おまけ付き日本漫画単行本や韓国長編ウェブトゥーンの翻訳を収める（成人向け含む）。",
+        "ko": "간체·번체 전환을 지원하는 중국어 만화 서고로, 권말 부록이 포함된 일본 단행본과 한국 장편 웹툰 번역본 및 성인용 작품을 수록한다."
       }
     }
   },
-  "version": "0.1.40",
+  "version": "0.1.41",
   "localizedDescriptions": {
-    "zh-Hans": "MYCOMIC 汇集日本漫画单行本与韩国条漫的简体及繁体中文译本，部分日漫包含卷末附篇或番外，书库含成人向内容。",
-    "zh-Hant": "MYCOMIC 彙集日本漫畫單行本與韓國條漫的簡體及繁體中文譯本，部分日漫包含卷末附篇或番外，書庫含成人向內容。",
-    "en": "MYCOMIC gathers Simplified and Traditional Chinese translations of Japanese manga tankōbon and Korean webtoons, including volume omake and adult sections.",
-    "ja": "MYCOMIC は日本漫画の単行本や韓国ウェブトゥーンの簡体字・繁体字中国語訳を揃えており、巻末おまけや番外編、成人向け作品を含む。",
-    "ko": "MYCOMIC은 일본 만화 단행본과 한국 웹툰의 간체·번체 중국어 번역본을 모았으며 권말 부록·번외편 및 성인용 작품을 포함한다."
+    "zh-Hans": "支持简繁切换的中文漫画书库，兼收日本漫画单行本（含卷末附篇或番外）与韩国长篇条漫译本，书库包含成人向作品。",
+    "zh-Hant": "支援簡繁切換的中文漫畫書庫，兼收日本漫畫單行本（含卷末附篇或番外）與韓國長篇條漫譯本，書庫包含成人向作品。",
+    "en": "Chinese manga library with Simplified/Traditional catalog switching, compiling Japanese tankōbon (often with volume extras) and Korean webtoons, including adult titles.",
+    "ja": "簡体字・繁体字切替に対応した中国語書庫。巻末おまけ付き日本漫画単行本や韓国長編ウェブトゥーンの翻訳を収める（成人向け含む）。",
+    "ko": "간체·번체 전환을 지원하는 중국어 만화 서고로, 권말 부록이 포함된 일본 단행본과 한국 장편 웹툰 번역본 및 성인용 작품을 수록한다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hant",
     "texts": {
       "description": {
-        "zh-Hans": "MYCOMIC 汇集日本漫画单行本与韩国条漫的简体及繁体中文译本，部分日漫包含卷末附篇或番外，书库含成人向内容。",
-        "zh-Hant": "MYCOMIC 彙集日本漫畫單行本與韓國條漫的簡體及繁體中文譯本，部分日漫包含卷末附篇或番外，書庫含成人向內容。",
-        "en": "MYCOMIC gathers Simplified and Traditional Chinese translations of Japanese manga tankōbon and Korean webtoons, including volume omake and adult sections.",
-        "ja": "MYCOMIC は日本漫画の単行本や韓国ウェブトゥーンの簡体字・繁体字中国語訳を揃えており、巻末おまけや番外編、成人向け作品を含む。",
-        "ko": "MYCOMIC은 일본 만화 단행본과 한국 웹툰의 간체·번체 중국어 번역본을 모았으며 권말 부록·번외편 및 성인용 작품을 포함한다."
+        "zh-Hans": "支持简繁切换的中文漫画书库，兼收日本漫画单行本（含卷末附篇或番外）与韩国长篇条漫译本，书库包含成人向作品。",
+        "zh-Hant": "支援簡繁切換的中文漫畫書庫，兼收日本漫畫單行本（含卷末附篇或番外）與韓國長篇條漫譯本，書庫包含成人向作品。",
+        "en": "Chinese manga library with Simplified/Traditional catalog switching, compiling Japanese tankōbon (often with volume extras) and Korean webtoons, including adult titles.",
+        "ja": "簡体字・繁体字切替に対応した中国語書庫。巻末おまけ付き日本漫画単行本や韓国長編ウェブトゥーンの翻訳を収める（成人向け含む）。",
+        "ko": "간체·번체 전환을 지원하는 중국어 만화 서고로, 권말 부록이 포함된 일본 단행본과 한국 장편 웹툰 번역본 및 성인용 작품을 수록한다."
       }
     }
   }

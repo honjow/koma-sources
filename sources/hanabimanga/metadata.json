@@ -22,32 +22,32 @@
     "defaultLocale": "zh-Hans",
     "messages": {
       "source.description": {
-        "zh-Hans": "花火漫画以日本漫画中文译本为核心，聚焦轻小说改编作及校园、音乐与体育题材连载；游客每日可读取的图片数量设有限额。",
-        "zh-Hant": "花火漫畫以日本漫畫中文譯本為核心，聚焦輕小說改編作及校園、音樂與體育題材連載；遊客每日可讀取的圖片數量設有限額。",
-        "en": "HanabiManga centers on Chinese translations of Japanese manga—especially light-novel adaptations alongside school, music, and sports serials—with a daily image quota for guest readers.",
-        "ja": "花火漫画（Hanabi）は日本漫画の中国語翻訳版を中心に、ライトノベル原作や学園・音楽・スポーツ連載を掲載。ゲスト閲覧には日次画像枚数制限がある。",
-        "ko": "하나비망가(Hanabi)는 일본 만화의 중국어 번역판을 중심으로 라이트 노벨 각색작과 학원·음악·스포츠 연재를 다루며, 게스트 열람 시 일일 이미지 제한이 있다."
+        "zh-Hans": "以日本漫画中文译本为主的站点（收有《孤独摇滚！》《败犬女主太多了！》《赛马娘：芦毛灰姑娘》），设日周月人气榜并支持原站评论与登录；游客每日看图受限。",
+        "zh-Hant": "以日本漫畫中文譯本為主的站點（收有《孤獨搖滾！》《敗犬女主太多了！》《賽馬娘：蘆毛灰姑娘》），設日週月人氣榜並支援原站評論與登入；遊客每日看圖受限。",
+        "en": "Chinese Japanese-manga hub featuring Bocchi the Rock! and Too Many Losing Heroines!, offering daily/weekly/monthly charts, login, comments, and guest daily image quotas.",
+        "ja": "『ぼっち・ざ・ろっく！』『負けヒロインが多すぎる！』など日本漫画の中国語訳を中心に、日・週・月ランキングやコメント、ログイン機能を備える（ゲスト画像制限あり）。",
+        "ko": "《봇치 더 록!》《패배 히로인이 너무 많아!》 등 일본 만화 중국어 번역본에 주력하며 일·주·월간 랭킹과 로그인·댓글을 지원한다(게스트 이미지 제한 있음)."
       }
     }
   },
-  "version": "0.1.9",
+  "version": "0.1.10",
   "localizedDescriptions": {
-    "zh-Hans": "花火漫画以日本漫画中文译本为核心，聚焦轻小说改编作及校园、音乐与体育题材连载；游客每日可读取的图片数量设有限额。",
-    "zh-Hant": "花火漫畫以日本漫畫中文譯本為核心，聚焦輕小說改編作及校園、音樂與體育題材連載；遊客每日可讀取的圖片數量設有限額。",
-    "en": "HanabiManga centers on Chinese translations of Japanese manga—especially light-novel adaptations alongside school, music, and sports serials—with a daily image quota for guest readers.",
-    "ja": "花火漫画（Hanabi）は日本漫画の中国語翻訳版を中心に、ライトノベル原作や学園・音楽・スポーツ連載を掲載。ゲスト閲覧には日次画像枚数制限がある。",
-    "ko": "하나비망가(Hanabi)는 일본 만화의 중국어 번역판을 중심으로 라이트 노벨 각색작과 학원·음악·스포츠 연재를 다루며, 게스트 열람 시 일일 이미지 제한이 있다."
+    "zh-Hans": "以日本漫画中文译本为主的站点（收有《孤独摇滚！》《败犬女主太多了！》《赛马娘：芦毛灰姑娘》），设日周月人气榜并支持原站评论与登录；游客每日看图受限。",
+    "zh-Hant": "以日本漫畫中文譯本為主的站點（收有《孤獨搖滾！》《敗犬女主太多了！》《賽馬娘：蘆毛灰姑娘》），設日週月人氣榜並支援原站評論與登入；遊客每日看圖受限。",
+    "en": "Chinese Japanese-manga hub featuring Bocchi the Rock! and Too Many Losing Heroines!, offering daily/weekly/monthly charts, login, comments, and guest daily image quotas.",
+    "ja": "『ぼっち・ざ・ろっく！』『負けヒロインが多すぎる！』など日本漫画の中国語訳を中心に、日・週・月ランキングやコメント、ログイン機能を備える（ゲスト画像制限あり）。",
+    "ko": "《봇치 더 록!》《패배 히로인이 너무 많아!》 등 일본 만화 중국어 번역본에 주력하며 일·주·월간 랭킹과 로그인·댓글을 지원한다(게스트 이미지 제한 있음)."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hans",
     "texts": {
       "description": {
-        "zh-Hans": "花火漫画以日本漫画中文译本为核心，聚焦轻小说改编作及校园、音乐与体育题材连载；游客每日可读取的图片数量设有限额。",
-        "zh-Hant": "花火漫畫以日本漫畫中文譯本為核心，聚焦輕小說改編作及校園、音樂與體育題材連載；遊客每日可讀取的圖片數量設有限額。",
-        "en": "HanabiManga centers on Chinese translations of Japanese manga—especially light-novel adaptations alongside school, music, and sports serials—with a daily image quota for guest readers.",
-        "ja": "花火漫画（Hanabi）は日本漫画の中国語翻訳版を中心に、ライトノベル原作や学園・音楽・スポーツ連載を掲載。ゲスト閲覧には日次画像枚数制限がある。",
-        "ko": "하나비망가(Hanabi)는 일본 만화의 중국어 번역판을 중심으로 라이트 노벨 각색작과 학원·음악·스포츠 연재를 다루며, 게스트 열람 시 일일 이미지 제한이 있다."
+        "zh-Hans": "以日本漫画中文译本为主的站点（收有《孤独摇滚！》《败犬女主太多了！》《赛马娘：芦毛灰姑娘》），设日周月人气榜并支持原站评论与登录；游客每日看图受限。",
+        "zh-Hant": "以日本漫畫中文譯本為主的站點（收有《孤獨搖滾！》《敗犬女主太多了！》《賽馬娘：蘆毛灰姑娘》），設日週月人氣榜並支援原站評論與登入；遊客每日看圖受限。",
+        "en": "Chinese Japanese-manga hub featuring Bocchi the Rock! and Too Many Losing Heroines!, offering daily/weekly/monthly charts, login, comments, and guest daily image quotas.",
+        "ja": "『ぼっち・ざ・ろっく！』『負けヒロインが多すぎる！』など日本漫画の中国語訳を中心に、日・週・月ランキングやコメント、ログイン機能を備える（ゲスト画像制限あり）。",
+        "ko": "《봇치 더 록!》《패배 히로인이 너무 많아!》 등 일본 만화 중국어 번역본에 주력하며 일·주·월간 랭킹과 로그인·댓글을 지원한다(게스트 이미지 제한 있음)."
       }
     }
   }

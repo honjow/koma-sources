@@ -18,7 +18,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     language: "zh",
     author: "Koma",
     description:
-        "爱看漫（IKMMH）的中文目录收录中国玄幻连载与韩国奇幻条漫译本，包含成人向作品，部分地区受原站访问限制。",
+        "中文综合及成人向漫画目录，收录中国玄幻长篇连载与韩国奇幻条漫译本，部分地区受原站访问限制。",
     content_rating: "nsfw",
 };
 #[allow(dead_code)]

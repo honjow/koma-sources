@@ -131,11 +131,11 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "绅士漫画（WNACG）收录中文汉化成人同人志、成人漫画及多册合集，另有插画集与真人角色扮演摄影。",
-        "zh-Hant": "紳士漫畫（WNACG）收錄中文漢化成人同人誌、成人漫畫及多冊合集，另有插畫集與真人角色扮演攝影。",
-        "en": "WNACG indexes Chinese-translated adult dōjinshi and manga collections alongside artbooks and live-action cosplay photography galleries.",
-        "ja": "紳士漫画（WNACG）は中国語に翻訳された成人向け同人誌や漫画合本を中心に、イラスト集やコスプレ写真集も収録している。",
-        "ko": "신사만화(WNACG)는 중국어로 번역된 성인 동인지와 단편·합본 만화를 중심으로 일러스트집과 코스프레 화보집도 수록한다."
+        "zh-Hans": "中文老牌成人同人漫画社区，按同人志、单行本、CG 画集与 Cosplay 写真分馆编目，支持多镜像切换、账号登录与原站评论。",
+        "zh-Hant": "中文老牌成人同人漫畫社群，按同人誌、單行本、CG 畫集與 Cosplay 寫真分館編目，支援多鏡像切換、帳號登入與原站評論。",
+        "en": "Established Chinese adult dōjinshi archive divided across manga, tankōbon, CG artbooks, and cosplay photography, supporting mirror switching, account login, and comments.",
+        "ja": "同人誌・単行本・CG画集・コスプレ写真集に分類された老舗中国語成人コミックコミュニティ。ミラー切替、ログイン、コメントに対応。",
+        "ko": "동인지, 단행본, CG 화보집, 코스프레 사진관 등으로 분류된 중국어권 성인 만화 커뮤니티로, 미러 전환·로그인·댓글을 지원한다."
       }
     }
   },
@@ -146,24 +146,24 @@
     ]
   },
   "localizedDescriptions": {
-    "zh-Hans": "绅士漫画（WNACG）收录中文汉化成人同人志、成人漫画及多册合集，另有插画集与真人角色扮演摄影。",
-    "zh-Hant": "紳士漫畫（WNACG）收錄中文漢化成人同人誌、成人漫畫及多冊合集，另有插畫集與真人角色扮演攝影。",
-    "en": "WNACG indexes Chinese-translated adult dōjinshi and manga collections alongside artbooks and live-action cosplay photography galleries.",
-    "ja": "紳士漫画（WNACG）は中国語に翻訳された成人向け同人誌や漫画合本を中心に、イラスト集やコスプレ写真集も収録している。",
-    "ko": "신사만화(WNACG)는 중국어로 번역된 성인 동인지와 단편·합본 만화를 중심으로 일러스트집과 코스프레 화보집도 수록한다."
+    "zh-Hans": "中文老牌成人同人漫画社区，按同人志、单行本、CG 画集与 Cosplay 写真分馆编目，支持多镜像切换、账号登录与原站评论。",
+    "zh-Hant": "中文老牌成人同人漫畫社群，按同人誌、單行本、CG 畫集與 Cosplay 寫真分館編目，支援多鏡像切換、帳號登入與原站評論。",
+    "en": "Established Chinese adult dōjinshi archive divided across manga, tankōbon, CG artbooks, and cosplay photography, supporting mirror switching, account login, and comments.",
+    "ja": "同人誌・単行本・CG画集・コスプレ写真集に分類された老舗中国語成人コミックコミュニティ。ミラー切替、ログイン、コメントに対応。",
+    "ko": "동인지, 단행본, CG 화보집, 코스프레 사진관 등으로 분류된 중국어권 성인 만화 커뮤니티로, 미러 전환·로그인·댓글을 지원한다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hant",
     "texts": {
       "description": {
-        "zh-Hans": "绅士漫画（WNACG）收录中文汉化成人同人志、成人漫画及多册合集，另有插画集与真人角色扮演摄影。",
-        "zh-Hant": "紳士漫畫（WNACG）收錄中文漢化成人同人誌、成人漫畫及多冊合集，另有插畫集與真人角色扮演攝影。",
-        "en": "WNACG indexes Chinese-translated adult dōjinshi and manga collections alongside artbooks and live-action cosplay photography galleries.",
-        "ja": "紳士漫画（WNACG）は中国語に翻訳された成人向け同人誌や漫画合本を中心に、イラスト集やコスプレ写真集も収録している。",
-        "ko": "신사만화(WNACG)는 중국어로 번역된 성인 동인지와 단편·합본 만화를 중심으로 일러스트집과 코스프레 화보집도 수록한다."
+        "zh-Hans": "中文老牌成人同人漫画社区，按同人志、单行本、CG 画集与 Cosplay 写真分馆编目，支持多镜像切换、账号登录与原站评论。",
+        "zh-Hant": "中文老牌成人同人漫畫社群，按同人誌、單行本、CG 畫集與 Cosplay 寫真分館編目，支援多鏡像切換、帳號登入與原站評論。",
+        "en": "Established Chinese adult dōjinshi archive divided across manga, tankōbon, CG artbooks, and cosplay photography, supporting mirror switching, account login, and comments.",
+        "ja": "同人誌・単行本・CG画集・コスプレ写真集に分類された老舗中国語成人コミックコミュニティ。ミラー切替、ログイン、コメントに対応。",
+        "ko": "동인지, 단행본, CG 화보집, 코스프레 사진관 등으로 분류된 중국어권 성인 만화 커뮤니티로, 미러 전환·로그인·댓글을 지원한다."
       }
     }
   },
-  "version": "0.1.16"
+  "version": "0.1.17"
 }

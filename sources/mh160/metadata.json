@@ -34,32 +34,32 @@
     "defaultLocale": "zh-Hans",
     "messages": {
       "source.description": {
-        "zh-Hans": "漫画160（MH160）的中文书库收录中国网络小说改编长篇与日本少年漫画译本，部分章节受原站访问限制。",
-        "zh-Hant": "漫畫160（MH160）的中文書庫收錄中國網路小說改編長篇與日本少年漫畫譯本，部分章節受原站訪問限制。",
-        "en": "MH160 gathers Chinese web-novel comic adaptations and Chinese translations of Japanese shōnen manga, with selected chapters gated by the origin host.",
-        "ja": "漫画160（MH160）は中国のネット小説原作長編と日本少年漫画の中国語訳を掲載しており、一部話数はサイト側のアクセス制限を受ける。",
-        "ko": "만화160(MH160)은 중국 웹소설 각색 장편과 일본 소년 만화의 중국어 번역본을 수록하며 일부 회차는 원사이트 접근 제한이 적용된다."
+        "zh-Hans": "老牌中文漫画书库，按内地、港台、日韩与欧美分类收录网络小说改编长篇与日本少年漫画译本（部分章节受原站访问限制）。",
+        "zh-Hant": "老牌中文漫畫書庫，按內地、港台、日韓與歐美分類收錄網路小說改編長篇與日本少年漫畫譯本（部分章節受原站訪問限制）。",
+        "en": "Long-running Chinese comic catalog organized by Mainland, HK/TW, Japan/Korea, and Western sections covering web-novel adaptations and shōnen manga (some chapters restricted on origin).",
+        "ja": "中国本土・港台・日韓・欧米別にネット小説原作長編と日本少年漫画の中国語訳を収める老舗書庫（一部話数は元サイト制限あり）。",
+        "ko": "중국 본토·홍콩대만·한일·서구 지역별로 웹소설 각색 장편과 일본 소년 만화 번역본을 수록한 서고다(일부 회차 원사이트 제한 있음)."
       }
     }
   },
-  "version": "0.1.19",
+  "version": "0.1.20",
   "localizedDescriptions": {
-    "zh-Hans": "漫画160（MH160）的中文书库收录中国网络小说改编长篇与日本少年漫画译本，部分章节受原站访问限制。",
-    "zh-Hant": "漫畫160（MH160）的中文書庫收錄中國網路小說改編長篇與日本少年漫畫譯本，部分章節受原站訪問限制。",
-    "en": "MH160 gathers Chinese web-novel comic adaptations and Chinese translations of Japanese shōnen manga, with selected chapters gated by the origin host.",
-    "ja": "漫画160（MH160）は中国のネット小説原作長編と日本少年漫画の中国語訳を掲載しており、一部話数はサイト側のアクセス制限を受ける。",
-    "ko": "만화160(MH160)은 중국 웹소설 각색 장편과 일본 소년 만화의 중국어 번역본을 수록하며 일부 회차는 원사이트 접근 제한이 적용된다."
+    "zh-Hans": "老牌中文漫画书库，按内地、港台、日韩与欧美分类收录网络小说改编长篇与日本少年漫画译本（部分章节受原站访问限制）。",
+    "zh-Hant": "老牌中文漫畫書庫，按內地、港台、日韓與歐美分類收錄網路小說改編長篇與日本少年漫畫譯本（部分章節受原站訪問限制）。",
+    "en": "Long-running Chinese comic catalog organized by Mainland, HK/TW, Japan/Korea, and Western sections covering web-novel adaptations and shōnen manga (some chapters restricted on origin).",
+    "ja": "中国本土・港台・日韓・欧米別にネット小説原作長編と日本少年漫画の中国語訳を収める老舗書庫（一部話数は元サイト制限あり）。",
+    "ko": "중국 본토·홍콩대만·한일·서구 지역별로 웹소설 각색 장편과 일본 소년 만화 번역본을 수록한 서고다(일부 회차 원사이트 제한 있음)."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hans",
     "texts": {
       "description": {
-        "zh-Hans": "漫画160（MH160）的中文书库收录中国网络小说改编长篇与日本少年漫画译本，部分章节受原站访问限制。",
-        "zh-Hant": "漫畫160（MH160）的中文書庫收錄中國網路小說改編長篇與日本少年漫畫譯本，部分章節受原站訪問限制。",
-        "en": "MH160 gathers Chinese web-novel comic adaptations and Chinese translations of Japanese shōnen manga, with selected chapters gated by the origin host.",
-        "ja": "漫画160（MH160）は中国のネット小説原作長編と日本少年漫画の中国語訳を掲載しており、一部話数はサイト側のアクセス制限を受ける。",
-        "ko": "만화160(MH160)은 중국 웹소설 각색 장편과 일본 소년 만화의 중국어 번역본을 수록하며 일부 회차는 원사이트 접근 제한이 적용된다."
+        "zh-Hans": "老牌中文漫画书库，按内地、港台、日韩与欧美分类收录网络小说改编长篇与日本少年漫画译本（部分章节受原站访问限制）。",
+        "zh-Hant": "老牌中文漫畫書庫，按內地、港台、日韓與歐美分類收錄網路小說改編長篇與日本少年漫畫譯本（部分章節受原站訪問限制）。",
+        "en": "Long-running Chinese comic catalog organized by Mainland, HK/TW, Japan/Korea, and Western sections covering web-novel adaptations and shōnen manga (some chapters restricted on origin).",
+        "ja": "中国本土・港台・日韓・欧米別にネット小説原作長編と日本少年漫画の中国語訳を収める老舗書庫（一部話数は元サイト制限あり）。",
+        "ko": "중국 본토·홍콩대만·한일·서구 지역별로 웹소설 각색 장편과 일본 소년 만화 번역본을 수록한 서고다(일부 회차 원사이트 제한 있음)."
       }
     }
   }

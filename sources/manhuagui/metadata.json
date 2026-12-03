@@ -61,33 +61,33 @@
     "defaultLocale": "zh-Hans",
     "messages": {
       "source.description": {
-        "zh-Hans": "漫画柜收录中国原创漫画以及日本、韩国和欧美漫画中文译本，涵盖连载与完结作品。",
-        "zh-Hant": "漫畫櫃收錄中國原創漫畫以及日本、韓國和歐美漫畫中文譯本，涵蓋連載與完結作品。",
-        "en": "ManhuaGui archives original Chinese comics alongside Chinese translations of Japanese, Korean, and Western comics across ongoing and finished runs.",
-        "ja": "漫画櫃（ManhuaGui）は中国オリジナル漫画のほか、日本・韓国・欧米作品の中国語翻訳版を連載中および完結作品ともに掲載している。",
-        "ko": "만화궤(ManhuaGui)는 중국 오리지널 만화 및 일본·한국·서구 만화의 중국어 번역본을 연재작과 완결작 전반에 걸쳐 수록한다."
+        "zh-Hans": "历史悠久的综合性中文漫画书库，以日漫连载与单行本齐全、清晰度稳定见长，同时收录国漫、韩漫与欧美作品汉化及原站评论。",
+        "zh-Hant": "歷史悠久的綜合性中文漫畫書庫，以日漫連載與單行本齊全、清晰度穩定見長，同時收錄國漫、韓漫與歐美作品漢化及原站評論。",
+        "en": "Veteran Chinese manga archive prized for comprehensive Japanese manga serials and tankōbon scans alongside Chinese, Korean, and Western translations, with site comments.",
+        "ja": "日本漫画の連載・単行本スキャンの充実度と高画質で知られる老舗総合書庫。中国・韓国・欧米作品の中国語訳も収めコメントに対応。",
+        "ko": "일본 만화 연재작과 단행본 스캔본의 방대한 보유량과 안정적 화질로 알려진 종합 중문 서고로, 중·한·서구 만화와 댓글을 지원한다."
       }
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "漫画柜收录中国原创漫画以及日本、韩国和欧美漫画中文译本，涵盖连载与完结作品。",
-    "zh-Hant": "漫畫櫃收錄中國原創漫畫以及日本、韓國和歐美漫畫中文譯本，涵蓋連載與完結作品。",
-    "en": "ManhuaGui archives original Chinese comics alongside Chinese translations of Japanese, Korean, and Western comics across ongoing and finished runs.",
-    "ja": "漫画櫃（ManhuaGui）は中国オリジナル漫画のほか、日本・韓国・欧米作品の中国語翻訳版を連載中および完結作品ともに掲載している。",
-    "ko": "만화궤(ManhuaGui)는 중국 오리지널 만화 및 일본·한국·서구 만화의 중국어 번역본을 연재작과 완결작 전반에 걸쳐 수록한다."
+    "zh-Hans": "历史悠久的综合性中文漫画书库，以日漫连载与单行本齐全、清晰度稳定见长，同时收录国漫、韩漫与欧美作品汉化及原站评论。",
+    "zh-Hant": "歷史悠久的綜合性中文漫畫書庫，以日漫連載與單行本齊全、清晰度穩定見長，同時收錄國漫、韓漫與歐美作品漢化及原站評論。",
+    "en": "Veteran Chinese manga archive prized for comprehensive Japanese manga serials and tankōbon scans alongside Chinese, Korean, and Western translations, with site comments.",
+    "ja": "日本漫画の連載・単行本スキャンの充実度と高画質で知られる老舗総合書庫。中国・韓国・欧米作品の中国語訳も収めコメントに対応。",
+    "ko": "일본 만화 연재작과 단행본 스캔본의 방대한 보유량과 안정적 화질로 알려진 종합 중문 서고로, 중·한·서구 만화와 댓글을 지원한다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hans",
     "texts": {
       "description": {
-        "zh-Hans": "漫画柜收录中国原创漫画以及日本、韩国和欧美漫画中文译本，涵盖连载与完结作品。",
-        "zh-Hant": "漫畫櫃收錄中國原創漫畫以及日本、韓國和歐美漫畫中文譯本，涵蓋連載與完結作品。",
-        "en": "ManhuaGui archives original Chinese comics alongside Chinese translations of Japanese, Korean, and Western comics across ongoing and finished runs.",
-        "ja": "漫画櫃（ManhuaGui）は中国オリジナル漫画のほか、日本・韓国・欧米作品の中国語翻訳版を連載中および完結作品ともに掲載している。",
-        "ko": "만화궤(ManhuaGui)는 중국 오리지널 만화 및 일본·한국·서구 만화의 중국어 번역본을 연재작과 완결작 전반에 걸쳐 수록한다."
+        "zh-Hans": "历史悠久的综合性中文漫画书库，以日漫连载与单行本齐全、清晰度稳定见长，同时收录国漫、韩漫与欧美作品汉化及原站评论。",
+        "zh-Hant": "歷史悠久的綜合性中文漫畫書庫，以日漫連載與單行本齊全、清晰度穩定見長，同時收錄國漫、韓漫與歐美作品漢化及原站評論。",
+        "en": "Veteran Chinese manga archive prized for comprehensive Japanese manga serials and tankōbon scans alongside Chinese, Korean, and Western translations, with site comments.",
+        "ja": "日本漫画の連載・単行本スキャンの充実度と高画質で知られる老舗総合書庫。中国・韓国・欧米作品の中国語訳も収めコメントに対応。",
+        "ko": "일본 만화 연재작과 단행본 스캔본의 방대한 보유량과 안정적 화질로 알려진 종합 중문 서고로, 중·한·서구 만화와 댓글을 지원한다."
       }
     }
   },
-  "version": "0.1.21"
+  "version": "0.1.22"
 }

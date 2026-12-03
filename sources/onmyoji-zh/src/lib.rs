@@ -9,7 +9,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "网易《阴阳师》漫画屋是游戏的中文漫画栏目，收录以平安京和式神为题材的官方漫画及同人作品。",
+    description: "网易旗下游戏《阴阳师》的官方中文漫画栏目，收录以平安京与式神为主题的官方衍生漫画及玩家同人作品，设有原站讨论区。",
     content_rating: "unknown",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

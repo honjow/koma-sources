@@ -198,11 +198,11 @@
         "ko": "응답이 너무 커서 전체를 불러올 수 없습니다."
       },
       "source.description": {
-        "zh-Hans": "Joymii Hub 是欧洲成人摄影厂牌 Joymii 的作品图库，收录采用暖色布光、室内布景和分镜式构图的人像。",
-        "zh-Hant": "Joymii Hub 是歐洲成人攝影品牌 Joymii 的作品圖庫，收錄採用暖色布光、室內布景和分鏡式構圖的人像。",
-        "en": "Joymii Hub is a gallery of work by the European adult photography label Joymii. Its portrait series use warm lighting, staged interiors and sequential framing.",
-        "ja": "Joymii Hubは欧州の成人向け写真レーベルJoymiiの作品ギャラリーで、暖色の照明、室内セット、連続カットを用いたポートレートを掲載する。",
-        "ko": "Joymii Hub는 유럽의 성인 사진 브랜드 Joymii의 작품 갤러리로, 따뜻한 색조의 조명과 실내 세트, 연속 구도를 사용한 인물 사진 시리즈를 수록한다."
+        "zh-Hans": "欧洲成人艺术摄影厂牌 Joymii 的专题图库，收录以暖色自然光、室内布景与电影感分镜构图拍摄的人像套图。",
+        "zh-Hant": "歐洲成人藝術攝影廠牌 Joymii 的專題圖庫，收錄以暖色自然光、室內佈景與電影感分鏡構圖拍攝的人像套圖。",
+        "en": "Gallery archiving European adult studio Joymii's photographic sets, known for warm natural lighting, interior staging, and sequential framing.",
+        "ja": "欧州のアダルト写真ブランドJoymiiの作品ギャラリー。暖色光や室内セット、シネマティックな連続構図のポートレートを収録する。",
+        "ko": "유럽 성인 사진 스튜디오 Joymii의 화보 갤러리로, 따뜻한 색감의 조명과 실내 세트, 연속 컷 구도의 인물 사진을 수록한다."
       },
       "source.name": {
         "zh-Hans": "Joymii Hub",
@@ -240,20 +240,20 @@
         "ko": "Joymii Hub"
       },
       "description": {
-        "zh-Hans": "Joymii Hub 是欧洲成人摄影厂牌 Joymii 的作品图库，收录采用暖色布光、室内布景和分镜式构图的人像。",
-        "zh-Hant": "Joymii Hub 是歐洲成人攝影品牌 Joymii 的作品圖庫，收錄採用暖色布光、室內布景和分鏡式構圖的人像。",
-        "en": "Joymii Hub is a gallery of work by the European adult photography label Joymii. Its portrait series use warm lighting, staged interiors and sequential framing.",
-        "ja": "Joymii Hubは欧州の成人向け写真レーベルJoymiiの作品ギャラリーで、暖色の照明、室内セット、連続カットを用いたポートレートを掲載する。",
-        "ko": "Joymii Hub는 유럽의 성인 사진 브랜드 Joymii의 작품 갤러리로, 따뜻한 색조의 조명과 실내 세트, 연속 구도를 사용한 인물 사진 시리즈를 수록한다."
+        "zh-Hans": "欧洲成人艺术摄影厂牌 Joymii 的专题图库，收录以暖色自然光、室内布景与电影感分镜构图拍摄的人像套图。",
+        "zh-Hant": "歐洲成人藝術攝影廠牌 Joymii 的專題圖庫，收錄以暖色自然光、室內佈景與電影感分鏡構圖拍攝的人像套圖。",
+        "en": "Gallery archiving European adult studio Joymii's photographic sets, known for warm natural lighting, interior staging, and sequential framing.",
+        "ja": "欧州のアダルト写真ブランドJoymiiの作品ギャラリー。暖色光や室内セット、シネマティックな連続構図のポートレートを収録する。",
+        "ko": "유럽 성인 사진 스튜디오 Joymii의 화보 갤러리로, 따뜻한 색감의 조명과 실내 세트, 연속 컷 구도의 인물 사진을 수록한다."
       }
     }
   },
-  "version": "0.1.4",
+  "version": "0.1.5",
   "localizedDescriptions": {
-    "zh-Hans": "Joymii Hub 是欧洲成人摄影厂牌 Joymii 的作品图库，收录采用暖色布光、室内布景和分镜式构图的人像。",
-    "zh-Hant": "Joymii Hub 是歐洲成人攝影品牌 Joymii 的作品圖庫，收錄採用暖色布光、室內布景和分鏡式構圖的人像。",
-    "en": "Joymii Hub is a gallery of work by the European adult photography label Joymii. Its portrait series use warm lighting, staged interiors and sequential framing.",
-    "ja": "Joymii Hubは欧州の成人向け写真レーベルJoymiiの作品ギャラリーで、暖色の照明、室内セット、連続カットを用いたポートレートを掲載する。",
-    "ko": "Joymii Hub는 유럽의 성인 사진 브랜드 Joymii의 작품 갤러리로, 따뜻한 색조의 조명과 실내 세트, 연속 구도를 사용한 인물 사진 시리즈를 수록한다."
+    "zh-Hans": "欧洲成人艺术摄影厂牌 Joymii 的专题图库，收录以暖色自然光、室内布景与电影感分镜构图拍摄的人像套图。",
+    "zh-Hant": "歐洲成人藝術攝影廠牌 Joymii 的專題圖庫，收錄以暖色自然光、室內佈景與電影感分鏡構圖拍攝的人像套圖。",
+    "en": "Gallery archiving European adult studio Joymii's photographic sets, known for warm natural lighting, interior staging, and sequential framing.",
+    "ja": "欧州のアダルト写真ブランドJoymiiの作品ギャラリー。暖色光や室内セット、シネマティックな連続構図のポートレートを収録する。",
+    "ko": "유럽 성인 사진 스튜디오 Joymii의 화보 갤러리로, 따뜻한 색감의 조명과 실내 세트, 연속 컷 구도의 인물 사진을 수록한다."
   }
 }

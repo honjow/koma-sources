@@ -25,11 +25,11 @@
     "defaultLocale": "zh-Hans",
     "messages": {
       "source.description": {
-        "zh-Hans": "《Pepper & Carrot》是以女巫与猫为主角的奇幻网络漫画，采用知识共享署名许可，由志愿者制作多语种译本。",
-        "zh-Hant": "《Pepper & Carrot》是以女巫與貓為主角的奇幻網路漫畫，採用創用 CC 姓名標示授權，由志工製作多語種譯本。",
-        "en": "Pepper & Carrot is a fantasy webcomic about a witch and her cat. It is published under a Creative Commons Attribution license and translated into multiple languages by volunteers.",
-        "ja": "『Pepper & Carrot』は魔女と猫を主人公とするファンタジーウェブ漫画で、クリエイティブ・コモンズの表示ライセンスで公開され、有志による多言語訳がある。",
-        "ko": "《Pepper & Carrot》은 마녀와 고양이를 주인공으로 한 판타지 웹만화다. 크리에이티브 커먼즈 저작자표시 라이선스로 공개되며 자원봉사자가 여러 언어로 번역한다."
+        "zh-Hans": "法国创作者 David Revoy 绘制的知识共享（CC BY）自由许可奇幻条漫，围绕年轻女巫 Pepper 与黑猫 Carrot 展开，由社区志愿译为多语种版本。",
+        "zh-Hant": "法國創作者 David Revoy 繪製的創用 CC（CC BY）自由授權奇幻條漫，圍繞年輕女巫 Pepper 與黑貓 Carrot 展開，由社群志願譯為多語種版本。",
+        "en": "Creative Commons Attribution fantasy webcomic created by David Revoy about young witch Pepper and her cat Carrot, translated into dozens of languages by volunteers.",
+        "ja": "フランスの作家ダヴィッド・ルヴォワによるCC BYライセンスのファンタジーウェブ漫画。見習い魔女ペッパーと飼い猫キャロットの日常を描き、有志による多言語訳がある。",
+        "ko": "프랑스 창작자 다비드 르부아가 크리에이티브 커먼즈(CC BY) 라이선스로 공개한 판타지 웹만화로, 마녀 페퍼와 고양이 캐롯의 이야기를 다국어 자원봉사 번역과 함께 제공한다."
       },
       "listing.comics": {
         "zh-Hans": "主线漫画",
@@ -98,24 +98,24 @@
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "《Pepper & Carrot》是以女巫与猫为主角的奇幻网络漫画，采用知识共享署名许可，由志愿者制作多语种译本。",
-    "zh-Hant": "《Pepper & Carrot》是以女巫與貓為主角的奇幻網路漫畫，採用創用 CC 姓名標示授權，由志工製作多語種譯本。",
-    "en": "Pepper & Carrot is a fantasy webcomic about a witch and her cat. It is published under a Creative Commons Attribution license and translated into multiple languages by volunteers.",
-    "ja": "『Pepper & Carrot』は魔女と猫を主人公とするファンタジーウェブ漫画で、クリエイティブ・コモンズの表示ライセンスで公開され、有志による多言語訳がある。",
-    "ko": "《Pepper & Carrot》은 마녀와 고양이를 주인공으로 한 판타지 웹만화다. 크리에이티브 커먼즈 저작자표시 라이선스로 공개되며 자원봉사자가 여러 언어로 번역한다."
+    "zh-Hans": "法国创作者 David Revoy 绘制的知识共享（CC BY）自由许可奇幻条漫，围绕年轻女巫 Pepper 与黑猫 Carrot 展开，由社区志愿译为多语种版本。",
+    "zh-Hant": "法國創作者 David Revoy 繪製的創用 CC（CC BY）自由授權奇幻條漫，圍繞年輕女巫 Pepper 與黑貓 Carrot 展開，由社群志願譯為多語種版本。",
+    "en": "Creative Commons Attribution fantasy webcomic created by David Revoy about young witch Pepper and her cat Carrot, translated into dozens of languages by volunteers.",
+    "ja": "フランスの作家ダヴィッド・ルヴォワによるCC BYライセンスのファンタジーウェブ漫画。見習い魔女ペッパーと飼い猫キャロットの日常を描き、有志による多言語訳がある。",
+    "ko": "프랑스 창작자 다비드 르부아가 크리에이티브 커먼즈(CC BY) 라이선스로 공개한 판타지 웹만화로, 마녀 페퍼와 고양이 캐롯의 이야기를 다국어 자원봉사 번역과 함께 제공한다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hans",
     "texts": {
       "description": {
-        "zh-Hans": "《Pepper & Carrot》是以女巫与猫为主角的奇幻网络漫画，采用知识共享署名许可，由志愿者制作多语种译本。",
-        "zh-Hant": "《Pepper & Carrot》是以女巫與貓為主角的奇幻網路漫畫，採用創用 CC 姓名標示授權，由志工製作多語種譯本。",
-        "en": "Pepper & Carrot is a fantasy webcomic about a witch and her cat. It is published under a Creative Commons Attribution license and translated into multiple languages by volunteers.",
-        "ja": "『Pepper & Carrot』は魔女と猫を主人公とするファンタジーウェブ漫画で、クリエイティブ・コモンズの表示ライセンスで公開され、有志による多言語訳がある。",
-        "ko": "《Pepper & Carrot》은 마녀와 고양이를 주인공으로 한 판타지 웹만화다. 크리에이티브 커먼즈 저작자표시 라이선스로 공개되며 자원봉사자가 여러 언어로 번역한다."
+        "zh-Hans": "法国创作者 David Revoy 绘制的知识共享（CC BY）自由许可奇幻条漫，围绕年轻女巫 Pepper 与黑猫 Carrot 展开，由社区志愿译为多语种版本。",
+        "zh-Hant": "法國創作者 David Revoy 繪製的創用 CC（CC BY）自由授權奇幻條漫，圍繞年輕女巫 Pepper 與黑貓 Carrot 展開，由社群志願譯為多語種版本。",
+        "en": "Creative Commons Attribution fantasy webcomic created by David Revoy about young witch Pepper and her cat Carrot, translated into dozens of languages by volunteers.",
+        "ja": "フランスの作家ダヴィッド・ルヴォワによるCC BYライセンスのファンタジーウェブ漫画。見習い魔女ペッパーと飼い猫キャロットの日常を描き、有志による多言語訳がある。",
+        "ko": "프랑스 창작자 다비드 르부아가 크리에이티브 커먼즈(CC BY) 라이선스로 공개한 판타지 웹만화로, 마녀 페퍼와 고양이 캐롯의 이야기를 다국어 자원봉사 번역과 함께 제공한다."
       }
     }
   },
-  "version": "0.1.5"
+  "version": "0.1.6"
 }

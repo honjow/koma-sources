@@ -62,32 +62,32 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "哔哩漫画侧重日本漫画中文汉化版，书目以轻小说改编漫画及已动画化作品较为集中。",
-        "zh-Hant": "嗶哩漫畫側重日本漫畫中文漢化版，書目以輕小說改編漫畫及已動畫化作品較為集中。",
-        "en": "BiliManga focuses on Chinese translations of Japanese manga, with a catalogue concentrated on light-novel adaptations and series with anime counterparts.",
-        "ja": "BiliManga は日本漫画の中国語翻訳版を中心とし、ライトノベル原作のコミカライズやアニメ化作品のラインナップが充実している。",
-        "ko": "빌리망가는 일본 만화의 중국어 번역판을 중심으로 하며, 라이트 노벨 원작 코믹스와 애니메이션화 작품이 다수 수록되어 있다."
+        "zh-Hans": "侧重日本漫画中文汉化的站点（如《王者天下》《学生会也有洞！》），尤以轻小说改编与已动画化作品为多，设周荐榜、周鲜花榜与新书榜并附章节评论。",
+        "zh-Hant": "側重日本漫畫中文漢化的站點（如《王者天下》《學生會也有洞！》），尤以輕小說改編與已動畫化作品為多，設週薦榜、週鮮花榜與新書榜並附章節評論。",
+        "en": "Chinese Japanese-manga hub concentrated on light-novel adaptations and anime tie-ins (e.g., Kingdom, Seitokai ni mo Ana wa Aru!), featuring weekly recommendation/flower/new-book charts and comments.",
+        "ja": "『キングダム』『生徒会にも穴はある！』などライトノベル原作やアニメ化作品を豊富に揃える中国語日漫サイト。週間推薦・鮮花・新書ランキングとコメント対応。",
+        "ko": "《킹덤》《학생회에도 구멍은 있다!》 등 라이트 노벨 원작과 애니화 작품을 중심으로 주간 추천·꽃·신작 랭킹 및 원사이트 댓글을 지원하는 일본 만화 번역 사이트다."
       }
     }
   },
-  "version": "0.1.22",
+  "version": "0.1.23",
   "localizedDescriptions": {
-    "zh-Hans": "哔哩漫画侧重日本漫画中文汉化版，书目以轻小说改编漫画及已动画化作品较为集中。",
-    "zh-Hant": "嗶哩漫畫側重日本漫畫中文漢化版，書目以輕小說改編漫畫及已動畫化作品較為集中。",
-    "en": "BiliManga focuses on Chinese translations of Japanese manga, with a catalogue concentrated on light-novel adaptations and series with anime counterparts.",
-    "ja": "BiliManga は日本漫画の中国語翻訳版を中心とし、ライトノベル原作のコミカライズやアニメ化作品のラインナップが充実している。",
-    "ko": "빌리망가는 일본 만화의 중국어 번역판을 중심으로 하며, 라이트 노벨 원작 코믹스와 애니메이션화 작품이 다수 수록되어 있다."
+    "zh-Hans": "侧重日本漫画中文汉化的站点（如《王者天下》《学生会也有洞！》），尤以轻小说改编与已动画化作品为多，设周荐榜、周鲜花榜与新书榜并附章节评论。",
+    "zh-Hant": "側重日本漫畫中文漢化的站點（如《王者天下》《學生會也有洞！》），尤以輕小說改編與已動畫化作品為多，設週薦榜、週鮮花榜與新書榜並附章節評論。",
+    "en": "Chinese Japanese-manga hub concentrated on light-novel adaptations and anime tie-ins (e.g., Kingdom, Seitokai ni mo Ana wa Aru!), featuring weekly recommendation/flower/new-book charts and comments.",
+    "ja": "『キングダム』『生徒会にも穴はある！』などライトノベル原作やアニメ化作品を豊富に揃える中国語日漫サイト。週間推薦・鮮花・新書ランキングとコメント対応。",
+    "ko": "《킹덤》《학생회에도 구멍은 있다!》 등 라이트 노벨 원작과 애니화 작품을 중심으로 주간 추천·꽃·신작 랭킹 및 원사이트 댓글을 지원하는 일본 만화 번역 사이트다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hant",
     "texts": {
       "description": {
-        "zh-Hans": "哔哩漫画侧重日本漫画中文汉化版，书目以轻小说改编漫画及已动画化作品较为集中。",
-        "zh-Hant": "嗶哩漫畫側重日本漫畫中文漢化版，書目以輕小說改編漫畫及已動畫化作品較為集中。",
-        "en": "BiliManga focuses on Chinese translations of Japanese manga, with a catalogue concentrated on light-novel adaptations and series with anime counterparts.",
-        "ja": "BiliManga は日本漫画の中国語翻訳版を中心とし、ライトノベル原作のコミカライズやアニメ化作品のラインナップが充実している。",
-        "ko": "빌리망가는 일본 만화의 중국어 번역판을 중심으로 하며, 라이트 노벨 원작 코믹스와 애니메이션화 작품이 다수 수록되어 있다."
+        "zh-Hans": "侧重日本漫画中文汉化的站点（如《王者天下》《学生会也有洞！》），尤以轻小说改编与已动画化作品为多，设周荐榜、周鲜花榜与新书榜并附章节评论。",
+        "zh-Hant": "側重日本漫畫中文漢化的站點（如《王者天下》《學生會也有洞！》），尤以輕小說改編與已動畫化作品為多，設週薦榜、週鮮花榜與新書榜並附章節評論。",
+        "en": "Chinese Japanese-manga hub concentrated on light-novel adaptations and anime tie-ins (e.g., Kingdom, Seitokai ni mo Ana wa Aru!), featuring weekly recommendation/flower/new-book charts and comments.",
+        "ja": "『キングダム』『生徒会にも穴はある！』などライトノベル原作やアニメ化作品を豊富に揃える中国語日漫サイト。週間推薦・鮮花・新書ランキングとコメント対応。",
+        "ko": "《킹덤》《학생회에도 구멍은 있다!》 등 라이트 노벨 원작과 애니화 작품을 중심으로 주간 추천·꽃·신작 랭킹 및 원사이트 댓글을 지원하는 일본 만화 번역 사이트다."
       }
     }
   }

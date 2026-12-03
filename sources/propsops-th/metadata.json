@@ -1,5 +1,5 @@
 {
-  "version": "0.1.2",
+  "version": "0.1.3",
   "author": "Koma source contributors",
   "nsfw": false,
   "contentRating": "safe",
@@ -200,11 +200,11 @@
         "ko": "최신순"
       },
       "source.description": {
-        "zh-Hans": "Props&Ops 是泰国角色扮演社群的摄影档案，收录漫展比赛、同好合影及手工道具照片。",
-        "zh-Hant": "Props&Ops 是泰國角色扮演社群的攝影檔案，收錄動漫展比賽、同好合照及手工道具照片。",
-        "en": "Props&Ops is a Thai cosplay community archive of convention contests, group portraits and handmade props.",
-        "ja": "Props&Opsはタイのコスプレコミュニティによる写真アーカイブで、イベントのコンテスト、集合写真、自作小道具の写真を収録する。",
-        "ko": "Props&Ops는 태국 코스프레 커뮤니티의 사진 아카이브로, 행사 경연과 단체 사진, 수제 소품 사진을 수록한다."
+        "zh-Hans": "泰国角色扮演社群摄影档案网站，收录泰国漫展 Cosplay 赛事、同好合影与手工铠甲道具制作专题照片。",
+        "zh-Hant": "泰國角色扮演社群攝影檔案網站，收錄泰國漫展 Cosplay 賽事、同好合影與手工鎧甲道具製作專題照片。",
+        "en": "Thai cosplay community photo archive documenting local convention competitions, group shoots, and handmade armor and prop craftsmanship.",
+        "ja": "タイのコスプレコミュニティによる写真アーカイブ。国内イベントのコンテスト、合わせ写真、造形小道具の記録を収録する。",
+        "ko": "태국 코스프레 커뮤니티의 사진 아카이브로, 현지 행사 경연과 단체 사진, 수제 소품·갑주 제작 기록을 수록한다."
       },
       "status.ongoing": {
         "zh-Hans": "连载中",
@@ -291,19 +291,19 @@
         "ko": "Props&Ops 태국 코스프레 사진"
       },
       "description": {
-        "zh-Hans": "Props&Ops 是泰国角色扮演社群的摄影档案，收录漫展比赛、同好合影及手工道具照片。",
-        "zh-Hant": "Props&Ops 是泰國角色扮演社群的攝影檔案，收錄動漫展比賽、同好合照及手工道具照片。",
-        "en": "Props&Ops is a Thai cosplay community archive of convention contests, group portraits and handmade props.",
-        "ja": "Props&Opsはタイのコスプレコミュニティによる写真アーカイブで、イベントのコンテスト、集合写真、自作小道具の写真を収録する。",
-        "ko": "Props&Ops는 태국 코스프레 커뮤니티의 사진 아카이브로, 행사 경연과 단체 사진, 수제 소품 사진을 수록한다."
+        "zh-Hans": "泰国角色扮演社群摄影档案网站，收录泰国漫展 Cosplay 赛事、同好合影与手工铠甲道具制作专题照片。",
+        "zh-Hant": "泰國角色扮演社群攝影檔案網站，收錄泰國漫展 Cosplay 賽事、同好合影與手工鎧甲道具製作專題照片。",
+        "en": "Thai cosplay community photo archive documenting local convention competitions, group shoots, and handmade armor and prop craftsmanship.",
+        "ja": "タイのコスプレコミュニティによる写真アーカイブ。国内イベントのコンテスト、合わせ写真、造形小道具の記録を収録する。",
+        "ko": "태국 코스프레 커뮤니티의 사진 아카이브로, 현지 행사 경연과 단체 사진, 수제 소품·갑주 제작 기록을 수록한다."
       }
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "Props&Ops 是泰国角色扮演社群的摄影档案，收录漫展比赛、同好合影及手工道具照片。",
-    "zh-Hant": "Props&Ops 是泰國角色扮演社群的攝影檔案，收錄動漫展比賽、同好合照及手工道具照片。",
-    "en": "Props&Ops is a Thai cosplay community archive of convention contests, group portraits and handmade props.",
-    "ja": "Props&Opsはタイのコスプレコミュニティによる写真アーカイブで、イベントのコンテスト、集合写真、自作小道具の写真を収録する。",
-    "ko": "Props&Ops는 태국 코스프레 커뮤니티의 사진 아카이브로, 행사 경연과 단체 사진, 수제 소품 사진을 수록한다."
+    "zh-Hans": "泰国角色扮演社群摄影档案网站，收录泰国漫展 Cosplay 赛事、同好合影与手工铠甲道具制作专题照片。",
+    "zh-Hant": "泰國角色扮演社群攝影檔案網站，收錄泰國漫展 Cosplay 賽事、同好合影與手工鎧甲道具製作專題照片。",
+    "en": "Thai cosplay community photo archive documenting local convention competitions, group shoots, and handmade armor and prop craftsmanship.",
+    "ja": "タイのコスプレコミュニティによる写真アーカイブ。国内イベントのコンテスト、合わせ写真、造形小道具の記録を収録する。",
+    "ko": "태국 코스프레 커뮤니티의 사진 아카이브로, 현지 행사 경연과 단체 사진, 수제 소품·갑주 제작 기록을 수록한다."
   }
 }

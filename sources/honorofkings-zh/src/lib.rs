@@ -9,7 +9,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "《王者荣耀》世界观体验站是腾讯的官方中文设定网站，刊载以游戏角色及其背景为主题的漫画短篇与连载。",
+    description: "腾讯《王者荣耀》官方中文世界观设定站，刊载围绕游戏英雄人物与阵营背景展开的官方漫画短篇与连载。",
     content_rating: "unknown",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

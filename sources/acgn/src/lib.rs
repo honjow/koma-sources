@@ -27,7 +27,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "動漫戲說的繁體中文書庫涵蓋連載漫畫、高畫質單行本專欄，以及插畫集與四格漫畫，題材包括冒險、科幻、戀愛及推理。",
+    description: "繁體中文綜合性漫畫書庫，涵蓋連載長篇、高清單行本專欄、畫集與四格漫畫，題材細分至機戰、競技、推理與美食。",
     content_rating: "safe",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

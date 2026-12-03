@@ -12,11 +12,11 @@ const WEB: &[u8] = b"https://3hentai.net";
 const SOURCE_INFO: SourceInfo = SourceInfo {
     id: "com.hentai3.zh.koma",
     name: "3Hentai",
-    version: "0.1.12",
+    version: "0.1.13",
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "成人漫畫圖庫3Hentai的中文分區，主要收錄同人社團與個人繪師創作的成人向漫畫。",
+    description: "多語種成人漫畫圖庫的中文漢化分區，主要收錄同人社團與個人畫師創作的中文譯本及原創成人短篇。",
     content_rating: "adult",
 };
 koma_source_sdk::koma_source_buffers! {payload:1048000,http_out:MAX,body:MAX,http_req:32768,scratch:8192,}

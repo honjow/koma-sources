@@ -16,32 +16,32 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "NOYACG 是繁体中文漫画与同人志社区，收录独立原创作品和以动漫、游戏为题材的二次创作。",
-        "zh-Hant": "NOYACG 是繁體中文漫畫與同人誌社群，收錄獨立原創作品和以動漫、遊戲為題材的二次創作。",
-        "en": "NOYACG is a Traditional Chinese comics and dōjinshi community that catalogs independent original works and fan comics based on anime, manga, and games.",
-        "ja": "NOYACGは繁体字中国語の漫画・同人誌コミュニティで、独立系の創作漫画と、アニメ・漫画・ゲームを題材とする二次創作を収録する。",
-        "ko": "NOYACG는 번체 중국어 만화 및 동인지 커뮤니티로, 독립 창작물과 애니메이션·만화·게임을 소재로 한 2차 창작물을 수록한다."
+        "zh-Hans": "繁体中文漫画与同人志分享社区，区分全年龄、成人与综合专区，收录独立原创与二次创作；受保护内容须登录原站账号访问。",
+        "zh-Hant": "繁體中文漫畫與同人誌分享社群，區分全年齡、成人與綜合專區，收錄獨立原創與二次創作；受保護內容須登入原站帳號存取。",
+        "en": "Traditional Chinese comics and dōjinshi community split across all-ages, adult, and general shelves, covering originals and parodies; protected items require site login.",
+        "ja": "全年齢・成人向け・総合区分を備えた繁体字中国語の漫画・同人誌コミュニティ。保護済み作品はサイトへのログインが必要。",
+        "ko": "전체이용가·성인·종합 서고로 나뉜 번체 중국어 만화 및 동인지 커뮤니티로 창작물과 2차 창작물을 다루며, 보호 작품은 로그인이 필요하다."
       }
     }
   },
-  "version": "0.1.19",
+  "version": "0.1.20",
   "localizedDescriptions": {
-    "zh-Hans": "NOYACG 是繁体中文漫画与同人志社区，收录独立原创作品和以动漫、游戏为题材的二次创作。",
-    "zh-Hant": "NOYACG 是繁體中文漫畫與同人誌社群，收錄獨立原創作品和以動漫、遊戲為題材的二次創作。",
-    "en": "NOYACG is a Traditional Chinese comics and dōjinshi community that catalogs independent original works and fan comics based on anime, manga, and games.",
-    "ja": "NOYACGは繁体字中国語の漫画・同人誌コミュニティで、独立系の創作漫画と、アニメ・漫画・ゲームを題材とする二次創作を収録する。",
-    "ko": "NOYACG는 번체 중국어 만화 및 동인지 커뮤니티로, 독립 창작물과 애니메이션·만화·게임을 소재로 한 2차 창작물을 수록한다."
+    "zh-Hans": "繁体中文漫画与同人志分享社区，区分全年龄、成人与综合专区，收录独立原创与二次创作；受保护内容须登录原站账号访问。",
+    "zh-Hant": "繁體中文漫畫與同人誌分享社群，區分全年齡、成人與綜合專區，收錄獨立原創與二次創作；受保護內容須登入原站帳號存取。",
+    "en": "Traditional Chinese comics and dōjinshi community split across all-ages, adult, and general shelves, covering originals and parodies; protected items require site login.",
+    "ja": "全年齢・成人向け・総合区分を備えた繁体字中国語の漫画・同人誌コミュニティ。保護済み作品はサイトへのログインが必要。",
+    "ko": "전체이용가·성인·종합 서고로 나뉜 번체 중국어 만화 및 동인지 커뮤니티로 창작물과 2차 창작물을 다루며, 보호 작품은 로그인이 필요하다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hant",
     "texts": {
       "description": {
-        "zh-Hans": "NOYACG 是繁体中文漫画与同人志社区，收录独立原创作品和以动漫、游戏为题材的二次创作。",
-        "zh-Hant": "NOYACG 是繁體中文漫畫與同人誌社群，收錄獨立原創作品和以動漫、遊戲為題材的二次創作。",
-        "en": "NOYACG is a Traditional Chinese comics and dōjinshi community that catalogs independent original works and fan comics based on anime, manga, and games.",
-        "ja": "NOYACGは繁体字中国語の漫画・同人誌コミュニティで、独立系の創作漫画と、アニメ・漫画・ゲームを題材とする二次創作を収録する。",
-        "ko": "NOYACG는 번체 중국어 만화 및 동인지 커뮤니티로, 독립 창작물과 애니메이션·만화·게임을 소재로 한 2차 창작물을 수록한다."
+        "zh-Hans": "繁体中文漫画与同人志分享社区，区分全年龄、成人与综合专区，收录独立原创与二次创作；受保护内容须登录原站账号访问。",
+        "zh-Hant": "繁體中文漫畫與同人誌分享社群，區分全年齡、成人與綜合專區，收錄獨立原創與二次創作；受保護內容須登入原站帳號存取。",
+        "en": "Traditional Chinese comics and dōjinshi community split across all-ages, adult, and general shelves, covering originals and parodies; protected items require site login.",
+        "ja": "全年齢・成人向け・総合区分を備えた繁体字中国語の漫画・同人誌コミュニティ。保護済み作品はサイトへのログインが必要。",
+        "ko": "전체이용가·성인·종합 서고로 나뉜 번체 중국어 만화 및 동인지 커뮤니티로 창작물과 2차 창작물을 다루며, 보호 작품은 로그인이 필요하다."
       }
     }
   }

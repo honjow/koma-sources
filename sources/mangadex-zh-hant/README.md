@@ -2,27 +2,7 @@
 
 ## 书源简介
 
-多语言漫画平台 MangaDex 的繁体中文分区，收录社区上传的繁体中文译本，并标注各章节的译组。
-
-獨立源 `org.mangadex.zh-hant.koma`，API 0.2，內容語言 zh-Hant，提供方 API 語言 `zh-hk`。其他語言源 ID 保持獨立；無別名或遷移。提供方語言元數據不保證每張圖像的書寫系統。實現/許可和原官方圖標歸屬保留在 NOTICE/LICENSE；圖標字節/背景/遮罩不變。
-
-列表 關注較多 是全時段 followedCount，不是 30 天熱度或用量。搜尋/列表要求有可用提供方語言章節並預設 safe/suggestive 標題。原本地化標題/別名/摘要回退和實際逐標題分級保持。完整自有源流分頁、UUID/語言/總數/重複檢查和整操作邊界保持；外部和零頁章節保持省略；不可用章節預設隱藏。null/小數/零章節和卷元數據不用序號猜測替換。
-
-`thumbnailQuality_zh-hk` 遵循固定 Keiyoushi 949dea252eb8e867b7b40834a26e13088764ff55：original（預設宿主值 `original`，編碼上游空後綴）、medium `.512.jpg`、low `.256.jpg`。列表/搜尋/詳情只把所選發布後綴追加到實際封面檔名。缺失/未知設定保留原封面。
-
-`dataSaverV5_zh-hk` 預設 false。只有顯式 true 選擇實際 `chapter.dataSaver` 檔名和 `/data-saver/`；否則原有序 `chapter.data` 和 `/data/` 保持。get_pages 仍校驗完整自有源流和聲明頁計數；穩定頁 ID 攜帶原章節 UUID/索引。每個圖像請求仍做其既有新鮮普通 at-home GET 並按索引解析所選質量。所選和原檔案集都保留安全檔名、容量和重複守衛；不猜檔名。
-
-圖像 HTTPS 宿主保持 uploads.mangadex.org 或實際描述符提供的 mangadex.network 子域。封面請求保持綁定同一漫畫 UUID。無 token、Cookie 處理、統計 POST、認證/重試回退、新宿主授權或 App/樣式變化。標準構建：`bash build.sh --source mangadex-zh-hant`。運行時/crate/包版本對齊到 0.1.10。
-
-`altTitlesInDesc_zh-hk` 預設 false，只被漫畫詳情描述消費。顯式 true 追加固定參考 `Alternative titles:` 塊：擴展語言或原語言羅馬化映射，每個映射恰好一個非空值，提供方順序，不排序/去重。共享 SDK 純文本助手解碼一次 JSON Unicode 和 HTML 實體同時保留字面標記；原基礎描述保留。缺失/false 保持先前描述字節、標題回退和所有其他欄位不變。標題優先順序和最終章節文字有下面獨立的設定。
-
-`usePort443_zh-hk`（僅使用 HTTPS 埠 443）預設 false。沿固定 Keiyoushi 949dea 的實際消費者，只在顯式開啟時給 at-home 伺服器查詢追加 `?forcePort443=true`；預設請求原樣。圖片 URL、頁 ID/序和校驗仍取真實回應，不向 URL 硬寫埠，不改其它 API、封面、認證、網路、逾時或重試。中文圖片請求重用同一 descriptor/settings 合約。
-
-`tryUsingFirstVolumeCover_zh-hk` 預設 false。顯式 true 遵循固定參考的按卷排序批量 `/cover` 查詢，為每個返回的漫畫選擇與其原語言 locale 相關的第一張封面。搜尋/列表/詳情在應用既有封面質量後綴前消費它。缺失 locale、無匹配封面、不安全檔名或可選 HTTP/解析失敗保留原封面。預設請求和封面 URL 保持不變；不重寫章節/頁/身分或 Library 數據。既有 library 封面需要其普通顯式刷新。共享提供方實現是 `sources/mangadex/first_volume_cover.rs`。
-
-`originalLanguage_zh-hk` 是固定原出版語言多選（日/中/韓），預設空。只過濾公開列表/搜尋請求；中文同時包含 `zh` 和 `zh-hk`。它不選擇翻譯章節語言、不重寫 ID 或 Library 標題，也不過濾精確詳情/章節/圖像恢復。缺失/空選擇保留先前請求和輸出。
-
-`contentRating_zh-hk` 遵循固定四選項內容分級多選；缺失設定預設 `["safe","suggestive"]`，保留先前列表/搜尋請求和守衛。顯式選擇只提供那些 API 查詢值並接受其已知返回分級。顯式空選擇省略這個 API 篩選，如同參考；未知/缺失分級數據仍被拒絕。精確詳情、完整章節源流（包括其既有全分級查詢）、頁、圖像權限、ID 和既有 Library 數據不受影響。不添加帳號/登入或權限繞過。
+多语言社区漫画平台的繁体中文分区，收录译者与汉化组上传的中译作品，并按章节标注译组。
 
 ## 完結卷章說明
 

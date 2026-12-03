@@ -21,7 +21,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "all",
     author: "Koma",
-    description: "CosplayTele is a cosplay photography archive themed around anime, manga, and video game characters, covering both standard shoots and adult photo sets.",
+    description: "Cosplay photography archive themed around anime, manga, and video game characters, featuring both standard costume shoots and adult photo sets.",
     content_rating: "nsfw",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

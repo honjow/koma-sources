@@ -34,11 +34,11 @@
     "defaultLocale": "en",
     "messages": {
       "source.description": {
-        "zh-Hans": "独立漫画自出版平台 NamiComi 的欧洲西班牙语书目，收录创作者发布的作品，部分作品另有其他语种版本。",
-        "zh-Hant": "獨立漫畫自出版平台 NamiComi 的歐洲西班牙語書目，收錄創作者發表的作品，部分作品另有其他語言版本。",
-        "en": "The European Spanish catalog of NamiComi, a platform for self-published comics. It lists works published by their creators, some of which also have editions in other languages.",
-        "ja": "漫画の自主出版プラットフォームNamiComiの欧州スペイン語作品一覧。作者が公開した漫画を収録し、一部の作品には他言語版もある。",
-        "ko": "만화 자가 출판 플랫폼 NamiComi의 유럽 스페인어 작품 목록이다. 창작자가 직접 공개한 만화를 수록하며, 일부 작품은 다른 언어로도 발행된다."
+        "zh-Hans": "独立漫画自出版平台的欧洲西班牙语书目，收录创作者公开发表的作品，部分作品另有其他语种版本并设有作品评论区。",
+        "zh-Hant": "獨立漫畫自出版平台的歐洲西班牙語書目，收錄創作者公開發表的作品，部分作品另有其他語種版本並設有作品評論區。",
+        "en": "European Spanish catalog on a self-publishing comics platform, listing creator-published works with multilingual editions available for some titles, with site comments.",
+        "ja": "漫画自主出版プラットフォームの欧州スペイン語作品一覧。作家が公開した漫画を収録し、多言語版のある作品も含む、サイトコメントに対応。",
+        "ko": "만화 자가 출판 플랫폼의 유럽 스페인어 목록으로, 창작자가 직접 공개한 작품과 일부 다국어 판본을 수록한며 원사이트 댓글을 지원한다."
       },
       "listing.popular": {
         "zh-Hans": "热门漫画",
@@ -497,11 +497,11 @@
         "ko": "NamiComi"
       },
       "description": {
-        "zh-Hans": "独立漫画自出版平台 NamiComi 的欧洲西班牙语书目，收录创作者发布的作品，部分作品另有其他语种版本。",
-        "zh-Hant": "獨立漫畫自出版平台 NamiComi 的歐洲西班牙語書目，收錄創作者發表的作品，部分作品另有其他語言版本。",
-        "en": "The European Spanish catalog of NamiComi, a platform for self-published comics. It lists works published by their creators, some of which also have editions in other languages.",
-        "ja": "漫画の自主出版プラットフォームNamiComiの欧州スペイン語作品一覧。作者が公開した漫画を収録し、一部の作品には他言語版もある。",
-        "ko": "만화 자가 출판 플랫폼 NamiComi의 유럽 스페인어 작품 목록이다. 창작자가 직접 공개한 만화를 수록하며, 일부 작품은 다른 언어로도 발행된다."
+        "zh-Hans": "独立漫画自出版平台的欧洲西班牙语书目，收录创作者公开发表的作品，部分作品另有其他语种版本并设有作品评论区。",
+        "zh-Hant": "獨立漫畫自出版平台的歐洲西班牙語書目，收錄創作者公開發表的作品，部分作品另有其他語種版本並設有作品評論區。",
+        "en": "European Spanish catalog on a self-publishing comics platform, listing creator-published works with multilingual editions available for some titles, with site comments.",
+        "ja": "漫画自主出版プラットフォームの欧州スペイン語作品一覧。作家が公開した漫画を収録し、多言語版のある作品も含む、サイトコメントに対応。",
+        "ko": "만화 자가 출판 플랫폼의 유럽 스페인어 목록으로, 창작자가 직접 공개한 작품과 일부 다국어 판본을 수록한며 원사이트 댓글을 지원한다."
       },
       "author": {
         "zh-Hans": "Koma 书源贡献者",
@@ -512,12 +512,12 @@
       }
     }
   },
-  "version": "0.1.4",
+  "version": "0.1.5",
   "localizedDescriptions": {
-    "zh-Hans": "独立漫画自出版平台 NamiComi 的欧洲西班牙语书目，收录创作者发布的作品，部分作品另有其他语种版本。",
-    "zh-Hant": "獨立漫畫自出版平台 NamiComi 的歐洲西班牙語書目，收錄創作者發表的作品，部分作品另有其他語言版本。",
-    "en": "The European Spanish catalog of NamiComi, a platform for self-published comics. It lists works published by their creators, some of which also have editions in other languages.",
-    "ja": "漫画の自主出版プラットフォームNamiComiの欧州スペイン語作品一覧。作者が公開した漫画を収録し、一部の作品には他言語版もある。",
-    "ko": "만화 자가 출판 플랫폼 NamiComi의 유럽 스페인어 작품 목록이다. 창작자가 직접 공개한 만화를 수록하며, 일부 작품은 다른 언어로도 발행된다."
+    "zh-Hans": "独立漫画自出版平台的欧洲西班牙语书目，收录创作者公开发表的作品，部分作品另有其他语种版本并设有作品评论区。",
+    "zh-Hant": "獨立漫畫自出版平台的歐洲西班牙語書目，收錄創作者公開發表的作品，部分作品另有其他語種版本並設有作品評論區。",
+    "en": "European Spanish catalog on a self-publishing comics platform, listing creator-published works with multilingual editions available for some titles, with site comments.",
+    "ja": "漫画自主出版プラットフォームの欧州スペイン語作品一覧。作家が公開した漫画を収録し、多言語版のある作品も含む、サイトコメントに対応。",
+    "ko": "만화 자가 출판 플랫폼의 유럽 스페인어 목록으로, 창작자가 직접 공개한 작품과 일부 다국어 판본을 수록한며 원사이트 댓글을 지원한다."
   }
 }

@@ -6,7 +6,7 @@ use koma_source_sdk::{
 };
 type E = &'static str;
 const MAX: usize = 1048576;
-const SOURCE_INFO:SourceInfo=SourceInfo{id:"com.iqiyi.koma",name:"Iqiyi",version:env!("CARGO_PKG_VERSION"),api_version:"0.2",language:"zh-Hans",author:"Koma",description: "叭嗒漫畫是愛奇藝旗下的中文漫畫品牌，刊載由網路小說改編的全彩連載，題材涵蓋修仙、都會戀愛和懸疑。",content_rating:"safe"};
+const SOURCE_INFO:SourceInfo=SourceInfo{id:"com.iqiyi.koma",name:"Iqiyi",version:env!("CARGO_PKG_VERSION"),api_version:"0.2",language:"zh-Hans",author:"Koma",description: "愛奇藝旗下中文數位漫畫品牌，刊載網路小說改編的全彩長篇條漫，涵蓋修仙、都市戀愛與懸疑題材，付費章節須原站授權。",content_rating:"safe"};
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {
     search: true,
     manga_detail: true,

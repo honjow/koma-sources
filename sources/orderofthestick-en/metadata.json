@@ -2,7 +2,7 @@
   "id": "com.giantitp.oots.en.koma",
   "sourceId": "com.giantitp.oots.en.koma",
   "name": "The Order of the Stick",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "language": "en",
   "homepage": "https://www.giantitp.com",
   "nsfw": false,
@@ -17,11 +17,11 @@
     "ko": "The Order of the Stick"
   },
   "localizedDescriptions": {
-    "zh-Hans": "《The Order of the Stick》是 Rich Burlew 创作的英语奇幻网络漫画。作品以火柴人画风呈现一支冒险队伍的经历，并以《龙与地下城》的规则和惯例构成叙事与幽默。",
-    "zh-Hant": "《The Order of the Stick》是 Rich Burlew 創作的英語奇幻網路漫畫。作品以火柴人畫風呈現一支冒險隊伍的經歷，並以《龍與地下城》的規則和慣例構成敘事與幽默。",
-    "en": "The Order of the Stick is an English-language fantasy webcomic by Rich Burlew. It follows a party of adventurers drawn as stick figures and draws much of its humor from the rules and conventions of Dungeons & Dragons.",
-    "ja": "『The Order of the Stick』は、Rich Burlewによる英語のファンタジーウェブ漫画。棒人間で描かれた冒険者一行を主人公とし、『ダンジョンズ＆ドラゴンズ』のルールや慣習を題材にしている。",
-    "ko": "《The Order of the Stick》은 리치 벌루가 창작한 영어 판타지 웹 만화다. 막대인간으로 그린 모험가 일행을 주인공으로 삼고, 《던전 앤 드래곤》의 규칙과 관습을 이야기와 유머에 활용한다."
+    "zh-Hans": "Rich Burlew 创作的英语火柴人奇幻吐槽网络漫画，以《龙与地下城》桌游规则和职业惯例为叙事与笑点核心连载至今。",
+    "zh-Hant": "Rich Burlew 創作的英語火柴人奇幻吐槽網路漫畫，以《龍與地下城》桌遊規則和職業慣例為敘事與笑點核心連載至今。",
+    "en": "Long-running English stick-figure fantasy webcomic by Rich Burlew whose story and humor revolve around Dungeons & Dragons tabletop rules and tropes.",
+    "ja": "リッチ・バーリューによる英語の棒人間ファンタジーウェブ漫画。『ダンジョンズ＆ドラゴンズ』のルールやTRPGのお約束を題材にした冒険譚と風刺が続く。",
+    "ko": "리치 벌루가 연재 중인 영어 막대인간 판타지 웹만화로, 《던전 앤 드래곤》 테이블탑 규칙과 클리셰를 서사와 유머의 축으로 삼는다."
   },
   "presentation": {
     "version": 1,
@@ -34,11 +34,11 @@
         "ko": "The Order of the Stick"
       },
       "description": {
-        "zh-Hans": "《The Order of the Stick》是 Rich Burlew 创作的英语奇幻网络漫画。作品以火柴人画风呈现一支冒险队伍的经历，并以《龙与地下城》的规则和惯例构成叙事与幽默。",
-        "zh-Hant": "《The Order of the Stick》是 Rich Burlew 創作的英語奇幻網路漫畫。作品以火柴人畫風呈現一支冒險隊伍的經歷，並以《龍與地下城》的規則和慣例構成敘事與幽默。",
-        "en": "The Order of the Stick is an English-language fantasy webcomic by Rich Burlew. It follows a party of adventurers drawn as stick figures and draws much of its humor from the rules and conventions of Dungeons & Dragons.",
-        "ja": "『The Order of the Stick』は、Rich Burlewによる英語のファンタジーウェブ漫画。棒人間で描かれた冒険者一行を主人公とし、『ダンジョンズ＆ドラゴンズ』のルールや慣習を題材にしている。",
-        "ko": "《The Order of the Stick》은 리치 벌루가 창작한 영어 판타지 웹 만화다. 막대인간으로 그린 모험가 일행을 주인공으로 삼고, 《던전 앤 드래곤》의 규칙과 관습을 이야기와 유머에 활용한다."
+        "zh-Hans": "Rich Burlew 创作的英语火柴人奇幻吐槽网络漫画，以《龙与地下城》桌游规则和职业惯例为叙事与笑点核心连载至今。",
+        "zh-Hant": "Rich Burlew 創作的英語火柴人奇幻吐槽網路漫畫，以《龍與地下城》桌遊規則和職業慣例為敘事與笑點核心連載至今。",
+        "en": "Long-running English stick-figure fantasy webcomic by Rich Burlew whose story and humor revolve around Dungeons & Dragons tabletop rules and tropes.",
+        "ja": "リッチ・バーリューによる英語の棒人間ファンタジーウェブ漫画。『ダンジョンズ＆ドラゴンズ』のルールやTRPGのお約束を題材にした冒険譚と風刺が続く。",
+        "ko": "리치 벌루가 연재 중인 영어 막대인간 판타지 웹만화로, 《던전 앤 드래곤》 테이블탑 규칙과 클리셰를 서사와 유머의 축으로 삼는다."
       }
     }
   },
@@ -54,11 +54,11 @@
         "ko": "The Order of the Stick"
       },
       "source.description": {
-        "zh-Hans": "《The Order of the Stick》是 Rich Burlew 创作的英语奇幻网络漫画。作品以火柴人画风呈现一支冒险队伍的经历，并以《龙与地下城》的规则和惯例构成叙事与幽默。",
-        "zh-Hant": "《The Order of the Stick》是 Rich Burlew 創作的英語奇幻網路漫畫。作品以火柴人畫風呈現一支冒險隊伍的經歷，並以《龍與地下城》的規則和慣例構成敘事與幽默。",
-        "en": "The Order of the Stick is an English-language fantasy webcomic by Rich Burlew. It follows a party of adventurers drawn as stick figures and draws much of its humor from the rules and conventions of Dungeons & Dragons.",
-        "ja": "『The Order of the Stick』は、Rich Burlewによる英語のファンタジーウェブ漫画。棒人間で描かれた冒険者一行を主人公とし、『ダンジョンズ＆ドラゴンズ』のルールや慣習を題材にしている。",
-        "ko": "《The Order of the Stick》은 리치 벌루가 창작한 영어 판타지 웹 만화다. 막대인간으로 그린 모험가 일행을 주인공으로 삼고, 《던전 앤 드래곤》의 규칙과 관습을 이야기와 유머에 활용한다."
+        "zh-Hans": "Rich Burlew 创作的英语火柴人奇幻吐槽网络漫画，以《龙与地下城》桌游规则和职业惯例为叙事与笑点核心连载至今。",
+        "zh-Hant": "Rich Burlew 創作的英語火柴人奇幻吐槽網路漫畫，以《龍與地下城》桌遊規則和職業慣例為敘事與笑點核心連載至今。",
+        "en": "Long-running English stick-figure fantasy webcomic by Rich Burlew whose story and humor revolve around Dungeons & Dragons tabletop rules and tropes.",
+        "ja": "リッチ・バーリューによる英語の棒人間ファンタジーウェブ漫画。『ダンジョンズ＆ドラゴンズ』のルールやTRPGのお約束を題材にした冒険譚と風刺が続く。",
+        "ko": "리치 벌루가 연재 중인 영어 막대인간 판타지 웹만화로, 《던전 앤 드래곤》 테이블탑 규칙과 클리셰를 서사와 유머의 축으로 삼는다."
       }
     }
   },

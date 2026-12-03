@@ -47,31 +47,31 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "哔咔漫画刊载中国原创修真、奇幻与恋爱长篇连载，并收录日本漫画与韩国条漫的中文译本。",
-        "zh-Hant": "嗶咔漫畫刊載中國原創修真、奇幻與戀愛長篇連載，並收錄日本漫畫與韓國條漫的中文譯本。",
-        "en": "BikaManhua catalogues original Chinese cultivation, fantasy, and romance serials alongside Chinese translations of Japanese manga and Korean webtoons.",
-        "ja": "BikaManhua は中国オリジナルの修真・ファンタジー・恋愛長期連載に加え、日本漫画と韓国ウェブトゥーンの中国語翻訳版を掲載している。",
-        "ko": "비카만화는 중국 오리지널 수선·판타지·로맨스 장편 연재작과 함께 일본 만화 및 한국 웹툰의 중국어 번역본을 수록한다."
+        "zh-Hans": "同名网页漫画站（m.bikamanhua.com，区分于客户端社区版哔咔），按题材、人气与更新整理国产修真奇幻长篇及日韩漫画中文译本。",
+        "zh-Hant": "同名網頁漫畫站（m.bikamanhua.com，區分於用戶端社群版嗶咔），按題材、人氣與更新整理國產修真奇幻長篇及日韓漫畫中文譯本。",
+        "en": "Same-named web portal (m.bikamanhua.com, distinct from the PicaComic app community) indexing Chinese cultivation/fantasy serials alongside Japanese and Korean manga translations.",
+        "ja": "同名ウェブ漫画サイト（m.bikamanhua.com、PicaComicコミュニティとは別サービス）。中国修真ファンタジー長編と日韓作品の翻訳を扱う。",
+        "ko": "동명 웹 만화 사이트(m.bikamanhua.com, 피카코믹 앱 커뮤니티와 별도)로 중국 수선·판타지 장편 및 한·일 만화 번역본을 제공한다."
       }
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "哔咔漫画刊载中国原创修真、奇幻与恋爱长篇连载，并收录日本漫画与韩国条漫的中文译本。",
-    "zh-Hant": "嗶咔漫畫刊載中國原創修真、奇幻與戀愛長篇連載，並收錄日本漫畫與韓國條漫的中文譯本。",
-    "en": "BikaManhua catalogues original Chinese cultivation, fantasy, and romance serials alongside Chinese translations of Japanese manga and Korean webtoons.",
-    "ja": "BikaManhua は中国オリジナルの修真・ファンタジー・恋愛長期連載に加え、日本漫画と韓国ウェブトゥーンの中国語翻訳版を掲載している。",
-    "ko": "비카만화는 중국 오리지널 수선·판타지·로맨스 장편 연재작과 함께 일본 만화 및 한국 웹툰의 중국어 번역본을 수록한다."
+    "zh-Hans": "同名网页漫画站（m.bikamanhua.com，区分于客户端社区版哔咔），按题材、人气与更新整理国产修真奇幻长篇及日韩漫画中文译本。",
+    "zh-Hant": "同名網頁漫畫站（m.bikamanhua.com，區分於用戶端社群版嗶咔），按題材、人氣與更新整理國產修真奇幻長篇及日韓漫畫中文譯本。",
+    "en": "Same-named web portal (m.bikamanhua.com, distinct from the PicaComic app community) indexing Chinese cultivation/fantasy serials alongside Japanese and Korean manga translations.",
+    "ja": "同名ウェブ漫画サイト（m.bikamanhua.com、PicaComicコミュニティとは別サービス）。中国修真ファンタジー長編と日韓作品の翻訳を扱う。",
+    "ko": "동명 웹 만화 사이트(m.bikamanhua.com, 피카코믹 앱 커뮤니티와 별도)로 중국 수선·판타지 장편 및 한·일 만화 번역본을 제공한다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hant",
     "texts": {
       "description": {
-        "zh-Hans": "哔咔漫画刊载中国原创修真、奇幻与恋爱长篇连载，并收录日本漫画与韩国条漫的中文译本。",
-        "zh-Hant": "嗶咔漫畫刊載中國原創修真、奇幻與戀愛長篇連載，並收錄日本漫畫與韓國條漫的中文譯本。",
-        "en": "BikaManhua catalogues original Chinese cultivation, fantasy, and romance serials alongside Chinese translations of Japanese manga and Korean webtoons.",
-        "ja": "BikaManhua は中国オリジナルの修真・ファンタジー・恋愛長期連載に加え、日本漫画と韓国ウェブトゥーンの中国語翻訳版を掲載している。",
-        "ko": "비카만화는 중국 오리지널 수선·판타지·로맨스 장편 연재작과 함께 일본 만화 및 한국 웹툰의 중국어 번역본을 수록한다."
+        "zh-Hans": "同名网页漫画站（m.bikamanhua.com，区分于客户端社区版哔咔），按题材、人气与更新整理国产修真奇幻长篇及日韩漫画中文译本。",
+        "zh-Hant": "同名網頁漫畫站（m.bikamanhua.com，區分於用戶端社群版嗶咔），按題材、人氣與更新整理國產修真奇幻長篇及日韓漫畫中文譯本。",
+        "en": "Same-named web portal (m.bikamanhua.com, distinct from the PicaComic app community) indexing Chinese cultivation/fantasy serials alongside Japanese and Korean manga translations.",
+        "ja": "同名ウェブ漫画サイト（m.bikamanhua.com、PicaComicコミュニティとは別サービス）。中国修真ファンタジー長編と日韓作品の翻訳を扱う。",
+        "ko": "동명 웹 만화 사이트(m.bikamanhua.com, 피카코믹 앱 커뮤니티와 별도)로 중국 수선·판타지 장편 및 한·일 만화 번역본을 제공한다."
       }
     }
   }

@@ -29,32 +29,32 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "92漫画（九二漫画）的中文目录以日本漫画译本为主，包含连载分话、单行本与番外篇，书库内含成人向作品。",
-        "zh-Hant": "92漫畫（九二漫畫）的中文目錄以日本漫畫譯本為主，包含連載分話、單行本與番外篇，書庫內含成人向作品。",
-        "en": "92Manhua (JiuermanHua) focuses on Chinese translations of Japanese manga across serialized chapters, tankōbon volumes, and bonus stories, including adult titles.",
-        "ja": "92漫画（九二漫画）は日本漫画の中国語翻訳版を中心に連載話・単行本・番外編を収録し、成人向け作品も含む。",
-        "ko": "92만화는 일본 만화의 중국어 번역판을 중심으로 연재 회차·단행본·번외편을 제공하며 성인용 작품도 수록한다."
+        "zh-Hans": "按少年、少女、青年等读者分类整理的中文日本漫画目录，分别列出连载分话、单行本与番外篇（书库包含成人向作品）。",
+        "zh-Hant": "按少年、少女、青年等讀者分類整理的中文日本漫畫目錄，分別列出連載分話、單行本與番外篇（書庫包含成人向作品）。",
+        "en": "Chinese Japanese-manga catalog organized by shōnen, shōjo, and seinen demographics, separating serial chapters, tankōbon volumes, and bonus extras (adult titles included).",
+        "ja": "少年・少女・青年など読者層別に日本漫画の中国語訳を整理し、連載話・単行本・番外編を個別に並べる目録（成人向け含む）。",
+        "ko": "소년·소녀·청년 등 독자층별로 일본 만화 중국어 번역본을 분류해 연재 회차·단행본·번외편을 나누어 수록하는 목록이다(성인용 포함)."
       }
     }
   },
-  "version": "0.1.18",
+  "version": "0.1.19",
   "localizedDescriptions": {
-    "zh-Hans": "92漫画（九二漫画）的中文目录以日本漫画译本为主，包含连载分话、单行本与番外篇，书库内含成人向作品。",
-    "zh-Hant": "92漫畫（九二漫畫）的中文目錄以日本漫畫譯本為主，包含連載分話、單行本與番外篇，書庫內含成人向作品。",
-    "en": "92Manhua (JiuermanHua) focuses on Chinese translations of Japanese manga across serialized chapters, tankōbon volumes, and bonus stories, including adult titles.",
-    "ja": "92漫画（九二漫画）は日本漫画の中国語翻訳版を中心に連載話・単行本・番外編を収録し、成人向け作品も含む。",
-    "ko": "92만화는 일본 만화의 중국어 번역판을 중심으로 연재 회차·단행본·번외편을 제공하며 성인용 작품도 수록한다."
+    "zh-Hans": "按少年、少女、青年等读者分类整理的中文日本漫画目录，分别列出连载分话、单行本与番外篇（书库包含成人向作品）。",
+    "zh-Hant": "按少年、少女、青年等讀者分類整理的中文日本漫畫目錄，分別列出連載分話、單行本與番外篇（書庫包含成人向作品）。",
+    "en": "Chinese Japanese-manga catalog organized by shōnen, shōjo, and seinen demographics, separating serial chapters, tankōbon volumes, and bonus extras (adult titles included).",
+    "ja": "少年・少女・青年など読者層別に日本漫画の中国語訳を整理し、連載話・単行本・番外編を個別に並べる目録（成人向け含む）。",
+    "ko": "소년·소녀·청년 등 독자층별로 일본 만화 중국어 번역본을 분류해 연재 회차·단행본·번외편을 나누어 수록하는 목록이다(성인용 포함)."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hant",
     "texts": {
       "description": {
-        "zh-Hans": "92漫画（九二漫画）的中文目录以日本漫画译本为主，包含连载分话、单行本与番外篇，书库内含成人向作品。",
-        "zh-Hant": "92漫畫（九二漫畫）的中文目錄以日本漫畫譯本為主，包含連載分話、單行本與番外篇，書庫內含成人向作品。",
-        "en": "92Manhua (JiuermanHua) focuses on Chinese translations of Japanese manga across serialized chapters, tankōbon volumes, and bonus stories, including adult titles.",
-        "ja": "92漫画（九二漫画）は日本漫画の中国語翻訳版を中心に連載話・単行本・番外編を収録し、成人向け作品も含む。",
-        "ko": "92만화는 일본 만화의 중국어 번역판을 중심으로 연재 회차·단행본·번외편을 제공하며 성인용 작품도 수록한다."
+        "zh-Hans": "按少年、少女、青年等读者分类整理的中文日本漫画目录，分别列出连载分话、单行本与番外篇（书库包含成人向作品）。",
+        "zh-Hant": "按少年、少女、青年等讀者分類整理的中文日本漫畫目錄，分別列出連載分話、單行本與番外篇（書庫包含成人向作品）。",
+        "en": "Chinese Japanese-manga catalog organized by shōnen, shōjo, and seinen demographics, separating serial chapters, tankōbon volumes, and bonus extras (adult titles included).",
+        "ja": "少年・少女・青年など読者層別に日本漫画の中国語訳を整理し、連載話・単行本・番外編を個別に並べる目録（成人向け含む）。",
+        "ko": "소년·소녀·청년 등 독자층별로 일본 만화 중국어 번역본을 분류해 연재 회차·단행본·번외편을 나누어 수록하는 목록이다(성인용 포함)."
       }
     }
   }

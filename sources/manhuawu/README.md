@@ -2,11 +2,7 @@
 
 ## 书源简介
 
-漫画屋以中文网络漫画为主，收录修仙、玄幻及穿越题材的长篇连载作品。
-
-**v0.1.20 栏目与搜索。** 栏目直接进入原目录。关键词入口沿原实现处理，get_filters 返回空列表。
-
-源身份 `com.manhuawu.koma`，主页 `https://www.mhua5.com/`；参考 Keiyoushi 固定 revision `10f06eb833af5990bc5470c84c5e93edc159ad4e` 的 Manhuawu / MCCMSWeb / KeiSource，Apache-2.0。源级分级为 SAFE，单部作品的内容分级未知。标准构建：`bash build.sh --source manhuawu`，最低宿主版本 1.4.2。
+专注国产中文网络漫画的站点，按题材汇集修仙、玄幻及穿越逆袭题材的长篇连载作品。
 
 ## 身份和目录
 

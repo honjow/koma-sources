@@ -2,15 +2,7 @@
 
 ## 书源简介
 
-六漫画刊载中国都市异能与玄幻网络连载，以及日本异世界漫画中文译本（部分下架作品仅余标题，整体标为成人向）。
-
-规范源 `com.sixmh.koma`，中文内容，按当前 Keiyoushi 元数据为 NSFW；实测用量未知。实现参考：Keiyoushi extensions-source `10f06eb833af5990bc5470c84c5e93edc159ad4e` 的 SixMH.kt/Crypto.kt 与 MCCMSWeb.kt/config（上游 Apache-2.0）。源合同与有限原生验收边界分别记录如下。
-
-热门/最新使用规范公开 PC HTML 路由；详情/目录保留规范 href ID 和目录顺序。章节编号/日期保持未知。搜索沿固定 MCCMS 参考移动端请求合同 `/search/{query}/{page}`。源对 JSON 解码后的查询做百分号编码，保留目录 ID，识别站点的显式空结果，对未知或挑战响应显式失败而不是返回假空列表。可选筛选/设置/登录为 false。缺失/含糊/溢出/验证码/错误结构显式失败。
-
-章节参数含 Base64 IV+密文；RustCrypto aes 0.8.4/cbc 0.1.2 解密元数据 URL JSON，带严格填充/UTF8/完整 JSON 校验。图像字节从不变换；无 JS、会话、挑战、账号或付费墙路径。父级 PC User-Agent 和省略 Referer/Origin 是初始公开合同，不是拒绝重试。AES/CBC 许可为 MIT OR Apache-2.0，版本/校验和已锁定。
-
-有限日志只含静态阶段/操作/错误标签和数字 HTTP 状态；无 URL、查询、标题、cookie 或内容。
+专注中国都市异能、玄幻长篇与日本异世界漫画译本的中文网站（部分早期下架作品仅余标题，整站按成人向分级处理）。
 
 ## 有限原生验收（197，2026-10-10）
 

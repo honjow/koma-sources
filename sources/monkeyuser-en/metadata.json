@@ -2,7 +2,7 @@
   "id": "com.monkeyuser.en.koma",
   "sourceId": "com.monkeyuser.en.koma",
   "name": "MonkeyUser",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "language": "en",
   "homepage": "https://www.monkeyuser.com",
   "author": "Koma source contributors",
@@ -266,11 +266,11 @@
         "ko": "만화"
       },
       "source.description": {
-        "zh-Hans": "MonkeyUser 是以软件开发为主题的英文网络短篇漫画，题材包括编程、技术团队协作和科技行业。",
-        "zh-Hant": "MonkeyUser 是以軟體開發為主題的英文網路短篇漫畫，題材包括程式設計、技術團隊協作與科技產業。",
-        "en": "MonkeyUser is an English-language webcomic that satirizes programming, software teams, and the technology industry in short strips.",
-        "ja": "MonkeyUserは、プログラミングや開発チーム、テクノロジー業界を風刺する英語の短編ウェブ漫画である。",
-        "ko": "MonkeyUser는 프로그래밍과 개발팀의 협업, 기술 업계를 풍자하는 영어 단편 웹만화다."
+        "zh-Hans": "围绕软件开发、程序员日常、技术团队协作与科技行业文化展开的英语短篇讽刺漫画站。",
+        "zh-Hant": "圍繞軟體開發、工程師日常、技術團隊協作與科技產業文化展開的英語短篇諷刺漫畫站。",
+        "en": "English-language satirical webcomic site focusing on software engineering, programming quirks, tech teams, and industry culture.",
+        "ja": "ソフトウェア開発やエンジニアの日常、開発チームの協働、テック業界の慣習を風刺する英語の短編ウェブ漫画サイト。",
+        "ko": "소프트웨어 개발과 개발자의 일상, 기술 팀 협업, IT 업계 문화를 풍자하는 영어 단편 웹만화 사이트다."
       }
     },
     "version": 1
@@ -287,11 +287,11 @@
         "ko": "MonkeyUser"
       },
       "description": {
-        "zh-Hans": "MonkeyUser 是以软件开发为主题的英文网络短篇漫画，题材包括编程、技术团队协作和科技行业。",
-        "zh-Hant": "MonkeyUser 是以軟體開發為主題的英文網路短篇漫畫，題材包括程式設計、技術團隊協作與科技產業。",
-        "en": "MonkeyUser is an English-language webcomic that satirizes programming, software teams, and the technology industry in short strips.",
-        "ja": "MonkeyUserは、プログラミングや開発チーム、テクノロジー業界を風刺する英語の短編ウェブ漫画である。",
-        "ko": "MonkeyUser는 프로그래밍과 개발팀의 협업, 기술 업계를 풍자하는 영어 단편 웹만화다."
+        "zh-Hans": "围绕软件开发、程序员日常、技术团队协作与科技行业文化展开的英语短篇讽刺漫画站。",
+        "zh-Hant": "圍繞軟體開發、工程師日常、技術團隊協作與科技產業文化展開的英語短篇諷刺漫畫站。",
+        "en": "English-language satirical webcomic site focusing on software engineering, programming quirks, tech teams, and industry culture.",
+        "ja": "ソフトウェア開発やエンジニアの日常、開発チームの協働、テック業界の慣習を風刺する英語の短編ウェブ漫画サイト。",
+        "ko": "소프트웨어 개발과 개발자의 일상, 기술 팀 협업, IT 업계 문화를 풍자하는 영어 단편 웹만화 사이트다."
       }
     }
   },
@@ -323,10 +323,10 @@
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "MonkeyUser 是以软件开发为主题的英文网络短篇漫画，题材包括编程、技术团队协作和科技行业。",
-    "zh-Hant": "MonkeyUser 是以軟體開發為主題的英文網路短篇漫畫，題材包括程式設計、技術團隊協作與科技產業。",
-    "en": "MonkeyUser is an English-language webcomic that satirizes programming, software teams, and the technology industry in short strips.",
-    "ja": "MonkeyUserは、プログラミングや開発チーム、テクノロジー業界を風刺する英語の短編ウェブ漫画である。",
-    "ko": "MonkeyUser는 프로그래밍과 개발팀의 협업, 기술 업계를 풍자하는 영어 단편 웹만화다."
+    "zh-Hans": "围绕软件开发、程序员日常、技术团队协作与科技行业文化展开的英语短篇讽刺漫画站。",
+    "zh-Hant": "圍繞軟體開發、工程師日常、技術團隊協作與科技產業文化展開的英語短篇諷刺漫畫站。",
+    "en": "English-language satirical webcomic site focusing on software engineering, programming quirks, tech teams, and industry culture.",
+    "ja": "ソフトウェア開発やエンジニアの日常、開発チームの協働、テック業界の慣習を風刺する英語の短編ウェブ漫画サイト。",
+    "ko": "소프트웨어 개발과 개발자의 일상, 기술 팀 협업, IT 업계 문화를 풍자하는 영어 단편 웹만화 사이트다."
   }
 }

@@ -2,7 +2,7 @@
   "id": "com.harpygee.en.koma",
   "sourceId": "com.harpygee.en.koma",
   "name": "Harpy Gee",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "language": "en",
   "homepage": "https://www.harpygee.com",
   "author": "Koma source contributors",
@@ -39,11 +39,11 @@
         "ko": "Harpy Gee"
       },
       "description": {
-        "zh-Hans": "《Harpy Gee》是布里安娜·德鲁哈德创作的英文奇幻网络漫画，讲述一名精灵少女在小镇的冒险。",
-        "zh-Hant": "《Harpy Gee》是布里安娜·德魯哈德創作的英文奇幻網路漫畫，講述一名精靈少女在小鎮的冒險。",
-        "en": "Harpy Gee is an English-language fantasy webcomic by Brianne Drouhard about a young elf and her adventures in a small town.",
-        "ja": "『Harpy Gee』はブリアン・ドルーハードによる英語のファンタジーウェブ漫画で、小さな町を舞台にエルフの少女の冒険を描く。",
-        "ko": "《Harpy Gee》는 브리앤 드루하드의 영어 판타지 웹만화로, 작은 마을을 배경으로 엘프 소녀의 모험을 그린다."
+        "zh-Hans": "布里安娜·德鲁哈德创作的英语奇幻网络漫画，讲述魔法小镇上一名精灵少女的奇遇日常。",
+        "zh-Hant": "布里安娜·德魯哈德創作的英語奇幻網路漫畫，講述魔法小鎮上一名精靈少女的奇遇日常。",
+        "en": "English-language fantasy webcomic by Brianne Drouhard following a young elf's misadventures in a quirky magical town.",
+        "ja": "ブリアン・ドルーハードによる英語のファンタジーウェブ漫画。魔法の息づく小さな町を舞台にエルフの少女の冒険を描く。",
+        "ko": "브리앤 드루하드의 영어 판타지 웹만화로, 마법이 깃든 작은 마을에서 벌어지는 엘프 소녀의 모험을 그린다."
       }
     }
   },
@@ -248,11 +248,11 @@
         "ko": "휴재 중"
       },
       "source.description": {
-        "zh-Hans": "《Harpy Gee》是布里安娜·德鲁哈德创作的英文奇幻网络漫画，讲述一名精灵少女在小镇的冒险。",
-        "zh-Hant": "《Harpy Gee》是布里安娜·德魯哈德創作的英文奇幻網路漫畫，講述一名精靈少女在小鎮的冒險。",
-        "en": "Harpy Gee is an English-language fantasy webcomic by Brianne Drouhard about a young elf and her adventures in a small town.",
-        "ja": "『Harpy Gee』はブリアン・ドルーハードによる英語のファンタジーウェブ漫画で、小さな町を舞台にエルフの少女の冒険を描く。",
-        "ko": "《Harpy Gee》는 브리앤 드루하드의 영어 판타지 웹만화로, 작은 마을을 배경으로 엘프 소녀의 모험을 그린다."
+        "zh-Hans": "布里安娜·德鲁哈德创作的英语奇幻网络漫画，讲述魔法小镇上一名精灵少女的奇遇日常。",
+        "zh-Hant": "布里安娜·德魯哈德創作的英語奇幻網路漫畫，講述魔法小鎮上一名精靈少女的奇遇日常。",
+        "en": "English-language fantasy webcomic by Brianne Drouhard following a young elf's misadventures in a quirky magical town.",
+        "ja": "ブリアン・ドルーハードによる英語のファンタジーウェブ漫画。魔法の息づく小さな町を舞台にエルフの少女の冒険を描く。",
+        "ko": "브리앤 드루하드의 영어 판타지 웹만화로, 마법이 깃든 작은 마을에서 벌어지는 엘프 소녀의 모험을 그린다."
       }
     }
   },
@@ -273,10 +273,10 @@
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "《Harpy Gee》是布里安娜·德鲁哈德创作的英文奇幻网络漫画，讲述一名精灵少女在小镇的冒险。",
-    "zh-Hant": "《Harpy Gee》是布里安娜·德魯哈德創作的英文奇幻網路漫畫，講述一名精靈少女在小鎮的冒險。",
-    "en": "Harpy Gee is an English-language fantasy webcomic by Brianne Drouhard about a young elf and her adventures in a small town.",
-    "ja": "『Harpy Gee』はブリアン・ドルーハードによる英語のファンタジーウェブ漫画で、小さな町を舞台にエルフの少女の冒険を描く。",
-    "ko": "《Harpy Gee》는 브리앤 드루하드의 영어 판타지 웹만화로, 작은 마을을 배경으로 엘프 소녀의 모험을 그린다."
+    "zh-Hans": "布里安娜·德鲁哈德创作的英语奇幻网络漫画，讲述魔法小镇上一名精灵少女的奇遇日常。",
+    "zh-Hant": "布里安娜·德魯哈德創作的英語奇幻網路漫畫，講述魔法小鎮上一名精靈少女的奇遇日常。",
+    "en": "English-language fantasy webcomic by Brianne Drouhard following a young elf's misadventures in a quirky magical town.",
+    "ja": "ブリアン・ドルーハードによる英語のファンタジーウェブ漫画。魔法の息づく小さな町を舞台にエルフの少女の冒険を描く。",
+    "ko": "브리앤 드루하드의 영어 판타지 웹만화로, 마법이 깃든 작은 마을에서 벌어지는 엘프 소녀의 모험을 그린다."
   }
 }

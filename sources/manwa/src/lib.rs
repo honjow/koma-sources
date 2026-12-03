@@ -75,7 +75,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "漫蛙（Manwa）的中文书库收录韩国耽美、百合与女性向恋爱条漫译本，并刊载部分日本短篇漫画。",
+    description: "中文女性向与耽美条漫书库（支持多图源线路切换），收录韩国耽美、百合与女性向恋爱条漫译本及部分日本短篇漫画。",
     content_rating: "unknown",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

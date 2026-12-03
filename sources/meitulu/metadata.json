@@ -4,15 +4,15 @@
     "defaultLocale": "zh-Hans",
     "texts": {
       "description": {
-        "zh-Hans": "美图录是中文写真图库，收录中国内地、港台及日韩的摄影机构和模特写真，包含成人内容。",
-        "zh-Hant": "美圖錄是中文寫真圖庫，收錄中國大陸、港臺及日韓的攝影機構和模特兒寫真，包含成人內容。",
-        "en": "Meitulu is a Chinese-language photo archive featuring studio and model photo sets from mainland China, Hong Kong, Taiwan, Japan and Korea. It includes adult material.",
-        "ja": "美図録は中国語の写真アーカイブ。中国本土、香港、台湾、日本、韓国の撮影スタジオやモデルの写真集を扱い、成人向け作品も含む。",
-        "ko": "메이투루는 중국어 사진 아카이브로, 중국 본토와 홍콩, 대만, 일본, 한국의 스튜디오 및 모델 화보를 수록하며 성인 콘텐츠를 포함한다."
+        "zh-Hans": "按中国内地、港台（如台湾 Beautyleg）与日韩摄影机构编号归档的中文模特写真图库，条目标注图集张数与尺寸，包含成人内容。",
+        "zh-Hant": "按中國內地、港台（如台灣 Beautyleg）與日韓攝影機構編號歸檔的中文模特寫真圖庫，條目標註圖集張數與尺寸，包含成人內容。",
+        "en": "Chinese model photography archive indexed by agency and issue code across Mainland China, Hong Kong/Taiwan (including Beautyleg), Japan, and Korea, noting image count and resolution (includes adult sets).",
+        "ja": "中国本土・香港・台湾（Beautyleg等）・日韓の撮影スタジオと番号で整理された中国語モデル写真アーカイブ。枚数や解像度を明記（成人向けを含む）。",
+        "ko": "중국 본토·홍콩·대만(Beautyleg 등)·한일 촬영 스튜디오와 번호별로 정리한 중국어 모델 화보 아카이브로, 장수와 해상도를 표기하며 성인 화보를 포함한다."
       }
     }
   },
-  "version": "0.1.5",
+  "version": "0.1.6",
   "icon": "icon.png",
   "homepage": "https://www.meitulu.me/",
   "minAppVersion": "1.5.5",
@@ -25,11 +25,11 @@
     "ko": "메이투루"
   },
   "localizedDescriptions": {
-    "zh-Hans": "美图录是中文写真图库，收录中国内地、港台及日韩的摄影机构和模特写真，包含成人内容。",
-    "zh-Hant": "美圖錄是中文寫真圖庫，收錄中國大陸、港臺及日韓的攝影機構和模特兒寫真，包含成人內容。",
-    "en": "Meitulu is a Chinese-language photo archive featuring studio and model photo sets from mainland China, Hong Kong, Taiwan, Japan and Korea. It includes adult material.",
-    "ja": "美図録は中国語の写真アーカイブ。中国本土、香港、台湾、日本、韓国の撮影スタジオやモデルの写真集を扱い、成人向け作品も含む。",
-    "ko": "메이투루는 중국어 사진 아카이브로, 중국 본토와 홍콩, 대만, 일본, 한국의 스튜디오 및 모델 화보를 수록하며 성인 콘텐츠를 포함한다."
+    "zh-Hans": "按中国内地、港台（如台湾 Beautyleg）与日韩摄影机构编号归档的中文模特写真图库，条目标注图集张数与尺寸，包含成人内容。",
+    "zh-Hant": "按中國內地、港台（如台灣 Beautyleg）與日韓攝影機構編號歸檔的中文模特寫真圖庫，條目標註圖集張數與尺寸，包含成人內容。",
+    "en": "Chinese model photography archive indexed by agency and issue code across Mainland China, Hong Kong/Taiwan (including Beautyleg), Japan, and Korea, noting image count and resolution (includes adult sets).",
+    "ja": "中国本土・香港・台湾（Beautyleg等）・日韓の撮影スタジオと番号で整理された中国語モデル写真アーカイブ。枚数や解像度を明記（成人向けを含む）。",
+    "ko": "중국 본토·홍콩·대만(Beautyleg 등)·한일 촬영 스튜디오와 번호별로 정리한 중국어 모델 화보 아카이브로, 장수와 해상도를 표기하며 성인 화보를 포함한다."
   },
   "localization": {
     "version": 1,
@@ -148,11 +148,11 @@
         "ko": "메이투루"
       },
       "source.description": {
-        "zh-Hans": "美图录是中文写真图库，收录中国内地、港台及日韩的摄影机构和模特写真，包含成人内容。",
-        "zh-Hant": "美圖錄是中文寫真圖庫，收錄中國大陸、港臺及日韓的攝影機構和模特兒寫真，包含成人內容。",
-        "en": "Meitulu is a Chinese-language photo archive featuring studio and model photo sets from mainland China, Hong Kong, Taiwan, Japan and Korea. It includes adult material.",
-        "ja": "美図録は中国語の写真アーカイブ。中国本土、香港、台湾、日本、韓国の撮影スタジオやモデルの写真集を扱い、成人向け作品も含む。",
-        "ko": "메이투루는 중국어 사진 아카이브로, 중국 본토와 홍콩, 대만, 일본, 한국의 스튜디오 및 모델 화보를 수록하며 성인 콘텐츠를 포함한다."
+        "zh-Hans": "按中国内地、港台（如台湾 Beautyleg）与日韩摄影机构编号归档的中文模特写真图库，条目标注图集张数与尺寸，包含成人内容。",
+        "zh-Hant": "按中國內地、港台（如台灣 Beautyleg）與日韓攝影機構編號歸檔的中文模特寫真圖庫，條目標註圖集張數與尺寸，包含成人內容。",
+        "en": "Chinese model photography archive indexed by agency and issue code across Mainland China, Hong Kong/Taiwan (including Beautyleg), Japan, and Korea, noting image count and resolution (includes adult sets).",
+        "ja": "中国本土・香港・台湾（Beautyleg等）・日韓の撮影スタジオと番号で整理された中国語モデル写真アーカイブ。枚数や解像度を明記（成人向けを含む）。",
+        "ko": "중국 본토·홍콩·대만(Beautyleg 등)·한일 촬영 스튜디오와 번호별로 정리한 중국어 모델 화보 아카이브로, 장수와 해상도를 표기하며 성인 화보를 포함한다."
       },
       "filter.tag": {
         "zh-Hans": "主题标签",

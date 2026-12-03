@@ -64,7 +64,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "90漫畫網匯集日本漫畫單行本與獨立短篇，並收錄韓國條漫與國產連載的中文版本，題材涵蓋戀愛、冒險與科幻，含成人向作品。",
+    description: "按日本、大陸、港台與歐美地區及點擊更新編排的中文漫畫網，匯集日漫單行本、韓漫與國產連載（書庫包含成人向作品）。",
     content_rating: "nsfw",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

@@ -1,5 +1,5 @@
 {
-  "version": "0.1.4",
+  "version": "0.1.5",
   "icon": "icon.png",
   "homepage": "https://weebcentral.com",
   "requestLimits": [
@@ -25,11 +25,11 @@
         "ko": "Weeb Central (영어)"
       },
       "source.description": {
-        "zh-Hans": "Weeb Central 提供英语漫画目录，以日本漫画英译本为主，并收录中国与韩国的全彩网络漫画译作，含部分成人向作品。",
-        "zh-Hant": "Weeb Central 提供英語漫畫目錄，以日本漫畫英譯本為主，並收錄中國與韓國的全彩網路漫畫譯作，含部分成人向作品。",
-        "en": "Weeb Central is an English manga library focused on translated Japanese manga alongside full-color Chinese and Korean webtoons, including adult titles.",
-        "ja": "Weeb Central は日本漫画の英語翻訳版を主力とし、中国・韓国のフルカラーウェブトゥーン訳も掲載しており、成人向け作品を含む。",
-        "ko": "Weeb Central은 일본 만화 영어 번역본을 중심으로 중국·한국 풀컬러 웹툰 번역작도 수록하며 일부 성인용 작품을 포함한다."
+        "zh-Hans": "英语综合性漫画书库，主力收录日本漫画（如《王者天下》）英译本，并附关联作品、别称与外部追踪资料，兼含中韩条漫与部分成人向作品。",
+        "zh-Hant": "英語綜合性漫畫書庫，主力收錄日本漫畫（如《王者天下》）英譯本，並附關聯作品、別稱與外部追蹤資料，兼含中韓條漫與部分成人向作品。",
+        "en": "English manga library anchored on Japanese manga (such as Kingdom) with related-series, alias, and tracker links alongside Chinese/Korean webtoons (includes adult titles).",
+        "ja": "『キングダム』など日本漫画の英訳を軸に、関連作品・別名・トラッカー情報も備える英語総合書庫。中韓ウェブトゥーンや成人向け作品も収録。",
+        "ko": "《킹덤》 등 일본 만화 영어 번역본을 중심으로 관련작·이명·트래커 정보를 함께 제공하며 중·한 웹툰과 일부 성인용 작품도 수록하는 영어 서고다."
       },
       "listing.popular": {
         "zh-Hans": "热门",
@@ -563,19 +563,19 @@
     "defaultLocale": "en",
     "texts": {
       "description": {
-        "zh-Hans": "Weeb Central 提供英语漫画目录，以日本漫画英译本为主，并收录中国与韩国的全彩网络漫画译作，含部分成人向作品。",
-        "zh-Hant": "Weeb Central 提供英語漫畫目錄，以日本漫畫英譯本為主，並收錄中國與韓國的全彩網路漫畫譯作，含部分成人向作品。",
-        "en": "Weeb Central is an English manga library focused on translated Japanese manga alongside full-color Chinese and Korean webtoons, including adult titles.",
-        "ja": "Weeb Central は日本漫画の英語翻訳版を主力とし、中国・韓国のフルカラーウェブトゥーン訳も掲載しており、成人向け作品を含む。",
-        "ko": "Weeb Central은 일본 만화 영어 번역본을 중심으로 중국·한국 풀컬러 웹툰 번역작도 수록하며 일부 성인용 작품을 포함한다."
+        "zh-Hans": "英语综合性漫画书库，主力收录日本漫画（如《王者天下》）英译本，并附关联作品、别称与外部追踪资料，兼含中韩条漫与部分成人向作品。",
+        "zh-Hant": "英語綜合性漫畫書庫，主力收錄日本漫畫（如《王者天下》）英譯本，並附關聯作品、別稱與外部追蹤資料，兼含中韓條漫與部分成人向作品。",
+        "en": "English manga library anchored on Japanese manga (such as Kingdom) with related-series, alias, and tracker links alongside Chinese/Korean webtoons (includes adult titles).",
+        "ja": "『キングダム』など日本漫画の英訳を軸に、関連作品・別名・トラッカー情報も備える英語総合書庫。中韓ウェブトゥーンや成人向け作品も収録。",
+        "ko": "《킹덤》 등 일본 만화 영어 번역본을 중심으로 관련작·이명·트래커 정보를 함께 제공하며 중·한 웹툰과 일부 성인용 작품도 수록하는 영어 서고다."
       }
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "Weeb Central 提供英语漫画目录，以日本漫画英译本为主，并收录中国与韩国的全彩网络漫画译作，含部分成人向作品。",
-    "zh-Hant": "Weeb Central 提供英語漫畫目錄，以日本漫畫英譯本為主，並收錄中國與韓國的全彩網路漫畫譯作，含部分成人向作品。",
-    "en": "Weeb Central is an English manga library focused on translated Japanese manga alongside full-color Chinese and Korean webtoons, including adult titles.",
-    "ja": "Weeb Central は日本漫画の英語翻訳版を主力とし、中国・韓国のフルカラーウェブトゥーン訳も掲載しており、成人向け作品を含む。",
-    "ko": "Weeb Central은 일본 만화 영어 번역본을 중심으로 중국·한국 풀컬러 웹툰 번역작도 수록하며 일부 성인용 작품을 포함한다."
+    "zh-Hans": "英语综合性漫画书库，主力收录日本漫画（如《王者天下》）英译本，并附关联作品、别称与外部追踪资料，兼含中韩条漫与部分成人向作品。",
+    "zh-Hant": "英語綜合性漫畫書庫，主力收錄日本漫畫（如《王者天下》）英譯本，並附關聯作品、別稱與外部追蹤資料，兼含中韓條漫與部分成人向作品。",
+    "en": "English manga library anchored on Japanese manga (such as Kingdom) with related-series, alias, and tracker links alongside Chinese/Korean webtoons (includes adult titles).",
+    "ja": "『キングダム』など日本漫画の英訳を軸に、関連作品・別名・トラッカー情報も備える英語総合書庫。中韓ウェブトゥーンや成人向け作品も収録。",
+    "ko": "《킹덤》 등 일본 만화 영어 번역본을 중심으로 관련작·이명·트래커 정보를 함께 제공하며 중·한 웹툰과 일부 성인용 작품도 수록하는 영어 서고다."
   }
 }

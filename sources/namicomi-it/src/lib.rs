@@ -19,7 +19,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "it",
     author: "Koma source contributors",
-    description: "The Italian catalog of NamiComi, a platform for self-published comics. It lists works published by their creators, some of which also have editions in other languages.",
+    description: "Italian catalog on a self-publishing comics platform, listing creator-published works with multilingual editions available for some titles, with site comments.",
     content_rating: "safe",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

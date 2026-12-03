@@ -135,32 +135,32 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "包子漫画的繁体中文目录收录中国长篇网络漫画、韩国连载条漫与日本漫画单行本，涵盖连载及完结作品。",
-        "zh-Hant": "包子漫畫的繁體中文目錄收錄中國長篇網路漫畫、韓國連載條漫與日本漫畫單行本，涵蓋連載及完結作品。",
-        "en": "BaoziMH offers a Traditional Chinese manga library spanning long-form Chinese webcomics, Korean serialized webtoons, and Japanese manga tankōbon across ongoing and completed series.",
-        "ja": "包子漫画（BaoziMH）は中国の長期連載ウェブコミック、韓国ウェブトゥーン、日本の漫画単行本を収録する繁体字中国語ライブラリで、連載中および完結済み作品を扱う。",
-        "ko": "바오즈만화(BaoziMH)는 중국 장편 웹코믹, 한국 연재 웹툰, 일본 만화 단행본을 아우르는 번체 중국어 만화 라이브러리로 연재작과 완결작을 모두 수록한다."
+        "zh-Hans": "繁体中文综合漫画目录，按国漫、韩漫与日漫分区，汇集《武炼巅峰》《大奉打更人》《仙逆》等长篇玄幻、全彩条漫与日漫单行本。",
+        "zh-Hant": "繁體中文綜合漫畫目錄，按國漫、韓漫與日漫分區，匯集《武煉巔峰》《大奉打更人》《仙逆》等長篇玄幻、全彩條漫與日漫單行本。",
+        "en": "Traditional Chinese comic catalog segmented by Chinese, Korean, and Japanese regions, gathering Martial Peak, Guardians of the Dafeng, and Japanese tankōbon.",
+        "ja": "中国・韓国・日本別に分類された繁体字中国語総合漫画目録。『武煉巔峰』『大奉打更人』などの長編玄幻やカラー縦読み、日本単行本を網羅する。",
+        "ko": "중국·한국·일본 섹션으로 나뉜 번체 중국어 종합 만화 목록으로, 《무련전봉》《대봉타경인》《선역》 같은 장편 현환물과 컬러 웹툰, 일본 단행본을 수록한다."
       }
     }
   },
-  "version": "0.1.41",
+  "version": "0.1.42",
   "localizedDescriptions": {
-    "zh-Hans": "包子漫画的繁体中文目录收录中国长篇网络漫画、韩国连载条漫与日本漫画单行本，涵盖连载及完结作品。",
-    "zh-Hant": "包子漫畫的繁體中文目錄收錄中國長篇網路漫畫、韓國連載條漫與日本漫畫單行本，涵蓋連載及完結作品。",
-    "en": "BaoziMH offers a Traditional Chinese manga library spanning long-form Chinese webcomics, Korean serialized webtoons, and Japanese manga tankōbon across ongoing and completed series.",
-    "ja": "包子漫画（BaoziMH）は中国の長期連載ウェブコミック、韓国ウェブトゥーン、日本の漫画単行本を収録する繁体字中国語ライブラリで、連載中および完結済み作品を扱う。",
-    "ko": "바오즈만화(BaoziMH)는 중국 장편 웹코믹, 한국 연재 웹툰, 일본 만화 단행본을 아우르는 번체 중국어 만화 라이브러리로 연재작과 완결작을 모두 수록한다."
+    "zh-Hans": "繁体中文综合漫画目录，按国漫、韩漫与日漫分区，汇集《武炼巅峰》《大奉打更人》《仙逆》等长篇玄幻、全彩条漫与日漫单行本。",
+    "zh-Hant": "繁體中文綜合漫畫目錄，按國漫、韓漫與日漫分區，匯集《武煉巔峰》《大奉打更人》《仙逆》等長篇玄幻、全彩條漫與日漫單行本。",
+    "en": "Traditional Chinese comic catalog segmented by Chinese, Korean, and Japanese regions, gathering Martial Peak, Guardians of the Dafeng, and Japanese tankōbon.",
+    "ja": "中国・韓国・日本別に分類された繁体字中国語総合漫画目録。『武煉巔峰』『大奉打更人』などの長編玄幻やカラー縦読み、日本単行本を網羅する。",
+    "ko": "중국·한국·일본 섹션으로 나뉜 번체 중국어 종합 만화 목록으로, 《무련전봉》《대봉타경인》《선역》 같은 장편 현환물과 컬러 웹툰, 일본 단행본을 수록한다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hant",
     "texts": {
       "description": {
-        "zh-Hans": "包子漫画的繁体中文目录收录中国长篇网络漫画、韩国连载条漫与日本漫画单行本，涵盖连载及完结作品。",
-        "zh-Hant": "包子漫畫的繁體中文目錄收錄中國長篇網路漫畫、韓國連載條漫與日本漫畫單行本，涵蓋連載及完結作品。",
-        "en": "BaoziMH offers a Traditional Chinese manga library spanning long-form Chinese webcomics, Korean serialized webtoons, and Japanese manga tankōbon across ongoing and completed series.",
-        "ja": "包子漫画（BaoziMH）は中国の長期連載ウェブコミック、韓国ウェブトゥーン、日本の漫画単行本を収録する繁体字中国語ライブラリで、連載中および完結済み作品を扱う。",
-        "ko": "바오즈만화(BaoziMH)는 중국 장편 웹코믹, 한국 연재 웹툰, 일본 만화 단행본을 아우르는 번체 중국어 만화 라이브러리로 연재작과 완결작을 모두 수록한다."
+        "zh-Hans": "繁体中文综合漫画目录，按国漫、韩漫与日漫分区，汇集《武炼巅峰》《大奉打更人》《仙逆》等长篇玄幻、全彩条漫与日漫单行本。",
+        "zh-Hant": "繁體中文綜合漫畫目錄，按國漫、韓漫與日漫分區，匯集《武煉巔峰》《大奉打更人》《仙逆》等長篇玄幻、全彩條漫與日漫單行本。",
+        "en": "Traditional Chinese comic catalog segmented by Chinese, Korean, and Japanese regions, gathering Martial Peak, Guardians of the Dafeng, and Japanese tankōbon.",
+        "ja": "中国・韓国・日本別に分類された繁体字中国語総合漫画目録。『武煉巔峰』『大奉打更人』などの長編玄幻やカラー縦読み、日本単行本を網羅する。",
+        "ko": "중국·한국·일본 섹션으로 나뉜 번체 중국어 종합 만화 목록으로, 《무련전봉》《대봉타경인》《선역》 같은 장편 현환물과 컬러 웹툰, 일본 단행본을 수록한다."
       }
     }
   }

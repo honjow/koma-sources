@@ -1,5 +1,5 @@
 {
-  "version": "0.1.9",
+  "version": "0.1.10",
   "homepage": "https://m.hipmh.com",
   "localizedNames": {
     "zh-Hans": "嬉皮漫画",
@@ -21,11 +21,11 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "嬉皮漫画的中文成人向书库收录中国玄幻连载、韩国武侠条漫及日本漫画译本，包含多部长篇连载。",
-        "zh-Hant": "嬉皮漫畫的中文成人向書庫收錄中國玄幻連載、韓國武俠條漫及日本漫畫譯本，包含多部長篇連載。",
-        "en": "XipiManhua maintains an adult-rated Chinese library covering Chinese xuanhuan serials alongside translations of Korean martial-arts webtoons and Japanese manga.",
-        "ja": "嬉皮漫画は中国の玄幻連載、韓国の武侠ウェブトゥーン、日本漫画の中国語訳を収める成人向け区分の漫画ライブラリである。",
-        "ko": "시 피만화(XipiManhua)는 중국 현환 연재작, 한국 무협 웹툰, 일본 만화 번역본을 수록한 성인 등급 중국어 만화 서고다."
+        "zh-Hans": "中文成人向综合漫画书库，同时收录《一人之下》等国产长篇与《剑尊归来》《某天成为魔神》等韩国武侠、重生条漫及日漫译本。",
+        "zh-Hant": "中文成人向綜合漫畫書庫，同時收錄《一人之下》等國產長篇與《劍尊歸來》《某天成為魔神》等韓國武俠、重生條漫及日漫譯本。",
+        "en": "Adult-rated Chinese manga library mixing domestic hits like Under One Person with Korean martial-arts webtoons like Return of the Mount Hua Sect and Japanese translations.",
+        "ja": "『一人之下』などの中国連載と『剣尊帰来』など韓国武侠ウェブトゥーン、日本漫画の中国語訳を収める成人向け区分ライブラリ。",
+        "ko": "《일인지하》 등 중국 장편과 《화산귀환》 같은 한국 무협 웹툰, 일본 만화 번역본을 함께 수록한 성인 등급 중국어 만화 서고다."
       }
     }
   },
@@ -34,19 +34,19 @@
     "defaultLocale": "zh-Hant",
     "texts": {
       "description": {
-        "zh-Hans": "嬉皮漫画的中文成人向书库收录中国玄幻连载、韩国武侠条漫及日本漫画译本，包含多部长篇连载。",
-        "zh-Hant": "嬉皮漫畫的中文成人向書庫收錄中國玄幻連載、韓國武俠條漫及日本漫畫譯本，包含多部長篇連載。",
-        "en": "XipiManhua maintains an adult-rated Chinese library covering Chinese xuanhuan serials alongside translations of Korean martial-arts webtoons and Japanese manga.",
-        "ja": "嬉皮漫画は中国の玄幻連載、韓国の武侠ウェブトゥーン、日本漫画の中国語訳を収める成人向け区分の漫画ライブラリである。",
-        "ko": "시 피만화(XipiManhua)는 중국 현환 연재작, 한국 무협 웹툰, 일본 만화 번역본을 수록한 성인 등급 중국어 만화 서고다."
+        "zh-Hans": "中文成人向综合漫画书库，同时收录《一人之下》等国产长篇与《剑尊归来》《某天成为魔神》等韩国武侠、重生条漫及日漫译本。",
+        "zh-Hant": "中文成人向綜合漫畫書庫，同時收錄《一人之下》等國產長篇與《劍尊歸來》《某天成為魔神》等韓國武俠、重生條漫及日漫譯本。",
+        "en": "Adult-rated Chinese manga library mixing domestic hits like Under One Person with Korean martial-arts webtoons like Return of the Mount Hua Sect and Japanese translations.",
+        "ja": "『一人之下』などの中国連載と『剣尊帰来』など韓国武侠ウェブトゥーン、日本漫画の中国語訳を収める成人向け区分ライブラリ。",
+        "ko": "《일인지하》 등 중국 장편과 《화산귀환》 같은 한국 무협 웹툰, 일본 만화 번역본을 함께 수록한 성인 등급 중국어 만화 서고다."
       }
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "嬉皮漫画的中文成人向书库收录中国玄幻连载、韩国武侠条漫及日本漫画译本，包含多部长篇连载。",
-    "zh-Hant": "嬉皮漫畫的中文成人向書庫收錄中國玄幻連載、韓國武俠條漫及日本漫畫譯本，包含多部長篇連載。",
-    "en": "XipiManhua maintains an adult-rated Chinese library covering Chinese xuanhuan serials alongside translations of Korean martial-arts webtoons and Japanese manga.",
-    "ja": "嬉皮漫画は中国の玄幻連載、韓国の武侠ウェブトゥーン、日本漫画の中国語訳を収める成人向け区分の漫画ライブラリである。",
-    "ko": "시 피만화(XipiManhua)는 중국 현환 연재작, 한국 무협 웹툰, 일본 만화 번역본을 수록한 성인 등급 중국어 만화 서고다."
+    "zh-Hans": "中文成人向综合漫画书库，同时收录《一人之下》等国产长篇与《剑尊归来》《某天成为魔神》等韩国武侠、重生条漫及日漫译本。",
+    "zh-Hant": "中文成人向綜合漫畫書庫，同時收錄《一人之下》等國產長篇與《劍尊歸來》《某天成為魔神》等韓國武俠、重生條漫及日漫譯本。",
+    "en": "Adult-rated Chinese manga library mixing domestic hits like Under One Person with Korean martial-arts webtoons like Return of the Mount Hua Sect and Japanese translations.",
+    "ja": "『一人之下』などの中国連載と『剣尊帰来』など韓国武侠ウェブトゥーン、日本漫画の中国語訳を収める成人向け区分ライブラリ。",
+    "ko": "《일인지하》 등 중국 장편과 《화산귀환》 같은 한국 무협 웹툰, 일본 만화 번역본을 함께 수록한 성인 등급 중국어 만화 서고다."
   }
 }

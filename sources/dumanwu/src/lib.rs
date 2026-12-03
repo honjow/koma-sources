@@ -48,7 +48,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "讀漫屋專注中文國產網路漫畫，書目包含大量網路小說改編的玄幻、修仙與都市長篇連載及完結作品。",
+    description: "專注中文國產網路漫畫的連載站點，主打《萬渣朝凰》《我家大師兄腦子有坑》《我真沒想重生啊》等熱門網文改編與玄幻重生作品。",
     content_rating: "safe",
 };
 

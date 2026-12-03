@@ -10,32 +10,32 @@
     "defaultLocale": "zh-Hans",
     "messages": {
       "source.description": {
-        "zh-Hans": "HentaiHand 的中文成人漫画书目包含全彩漫画与无对白短篇，作品以独立图册形式刊载。",
-        "zh-Hant": "HentaiHand 的中文成人漫畫書目包含全彩漫畫與無對白短篇，作品以獨立圖冊形式刊載。",
-        "en": "HentaiHand’s Chinese-language adult comics catalogue includes full-color manga and wordless shorts, published as individual albums.",
-        "ja": "HentaiHandの中国語版は成人向けのフルカラー漫画や台詞のない短編を収録し、作品を個別のアルバムとして掲載する。",
-        "ko": "HentaiHand의 중국어 성인 만화 목록에는 풀컬러 만화와 대사 없는 단편이 포함되며, 작품은 개별 앨범으로 게시된다."
+        "zh-Hans": "中文成人漫画与图册书库，兼收全彩成人漫画与无对白短篇作品，以单册独立图集形式刊载。",
+        "zh-Hant": "中文成人漫畫與圖冊書庫，兼收全彩成人漫畫與無對白短篇作品，以單冊獨立圖集形式刊載。",
+        "en": "Chinese-language adult comics and artbook archive containing full-color stories and wordless shorts organized as individual albums.",
+        "ja": "中国語成人向け漫画・画集ライブラリ。フルカラー漫画や台詞なしの短編作品を個別の単冊アルバムとして収録する。",
+        "ko": "중국어 성인 만화 및 화보집 라이브러리로, 풀컬러 성인 만화와 무대사 단편을 개별 앨범 형태로 수록한다."
       }
     }
   },
-  "version": "0.1.8",
+  "version": "0.1.9",
   "localizedDescriptions": {
-    "zh-Hans": "HentaiHand 的中文成人漫画书目包含全彩漫画与无对白短篇，作品以独立图册形式刊载。",
-    "zh-Hant": "HentaiHand 的中文成人漫畫書目包含全彩漫畫與無對白短篇，作品以獨立圖冊形式刊載。",
-    "en": "HentaiHand’s Chinese-language adult comics catalogue includes full-color manga and wordless shorts, published as individual albums.",
-    "ja": "HentaiHandの中国語版は成人向けのフルカラー漫画や台詞のない短編を収録し、作品を個別のアルバムとして掲載する。",
-    "ko": "HentaiHand의 중국어 성인 만화 목록에는 풀컬러 만화와 대사 없는 단편이 포함되며, 작품은 개별 앨범으로 게시된다."
+    "zh-Hans": "中文成人漫画与图册书库，兼收全彩成人漫画与无对白短篇作品，以单册独立图集形式刊载。",
+    "zh-Hant": "中文成人漫畫與圖冊書庫，兼收全彩成人漫畫與無對白短篇作品，以單冊獨立圖集形式刊載。",
+    "en": "Chinese-language adult comics and artbook archive containing full-color stories and wordless shorts organized as individual albums.",
+    "ja": "中国語成人向け漫画・画集ライブラリ。フルカラー漫画や台詞なしの短編作品を個別の単冊アルバムとして収録する。",
+    "ko": "중국어 성인 만화 및 화보집 라이브러리로, 풀컬러 성인 만화와 무대사 단편을 개별 앨범 형태로 수록한다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hans",
     "texts": {
       "description": {
-        "zh-Hans": "HentaiHand 的中文成人漫画书目包含全彩漫画与无对白短篇，作品以独立图册形式刊载。",
-        "zh-Hant": "HentaiHand 的中文成人漫畫書目包含全彩漫畫與無對白短篇，作品以獨立圖冊形式刊載。",
-        "en": "HentaiHand’s Chinese-language adult comics catalogue includes full-color manga and wordless shorts, published as individual albums.",
-        "ja": "HentaiHandの中国語版は成人向けのフルカラー漫画や台詞のない短編を収録し、作品を個別のアルバムとして掲載する。",
-        "ko": "HentaiHand의 중국어 성인 만화 목록에는 풀컬러 만화와 대사 없는 단편이 포함되며, 작품은 개별 앨범으로 게시된다."
+        "zh-Hans": "中文成人漫画与图册书库，兼收全彩成人漫画与无对白短篇作品，以单册独立图集形式刊载。",
+        "zh-Hant": "中文成人漫畫與圖冊書庫，兼收全彩成人漫畫與無對白短篇作品，以單冊獨立圖集形式刊載。",
+        "en": "Chinese-language adult comics and artbook archive containing full-color stories and wordless shorts organized as individual albums.",
+        "ja": "中国語成人向け漫画・画集ライブラリ。フルカラー漫画や台詞なしの短編作品を個別の単冊アルバムとして収録する。",
+        "ko": "중국어 성인 만화 및 화보집 라이브러리로, 풀컬러 성인 만화와 무대사 단편을 개별 앨범 형태로 수록한다."
       }
     }
   }

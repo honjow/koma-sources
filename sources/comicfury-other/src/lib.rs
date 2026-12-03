@@ -5,7 +5,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     language: "all",
     version: env!("CARGO_PKG_VERSION"),
     api_version: "0.2",
-    description: "Comic Fury is an independent webcomic hosting community. Its Other Languages section lists comics published on sites managed by their creators.",
+    description: "Other-languages section of an independent webcomic hosting community, indexing series hosted on creator-run sites.",
     author: "Koma source contributors",
     content_rating: "unknown",
 };

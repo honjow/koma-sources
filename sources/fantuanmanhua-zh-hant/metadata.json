@@ -1,5 +1,5 @@
 {
-  "version": "0.1.4",
+  "version": "0.1.5",
   "author": "Koma source contributors",
   "nsfw": false,
   "contentRating": "suggestive",
@@ -200,11 +200,11 @@
         "ko": "최신순"
       },
       "source.description": {
-        "zh-Hans": "饭团漫画是繁体中文原创漫画平台，刊载校园恋爱、悬疑恐怖等题材的连载与短篇。",
-        "zh-Hant": "飯糰漫畫是繁體中文原創漫畫平台，刊載校園戀愛、懸疑恐怖等題材的連載與短篇。",
-        "en": "Fàntuán is a platform for original Traditional Chinese comics, with serials and short works in genres including school romance and horror.",
-        "ja": "飯糰漫畫は繁体字中国語のオリジナル漫画プラットフォームで、学園恋愛やサスペンス、ホラーの連載と短編を掲載する。",
-        "ko": "판퇀 만화는 번체 중국어 창작 만화 플랫폼으로, 학원 로맨스와 미스터리, 공포 등의 연재작과 단편을 게재한다."
+        "zh-Hans": "繁体中文原创漫画平台，刊载《奶奶回来了！》《要不要考虑喜欢我》等校园恋爱与悬疑恐怖作品（本源仅提供原站匿名免费章节）。",
+        "zh-Hant": "繁體中文原創漫畫平台，刊載《奶奶回來了！》《要不要考慮喜歡我》等校園戀愛與懸疑恐怖作品（本源僅提供原站匿名免費章節）。",
+        "en": "Traditional Chinese original comics platform featuring school romance and horror series such as Grandma Is Back! (only anonymously free chapters are exposed).",
+        "ja": "繁体字中国語のオリジナル漫画サイト。『奶奶回來了！』などの学園恋愛やホラー作品を掲載し、本ソースは無料の公開話のみを収録する。",
+        "ko": "번체 중국어 오리지널 만화 플랫폼으로, 《奶奶回來了！》 같은 학원 로맨스와 공포 작품을 수록하며 비로그인 무료 회차만 제공한다."
       },
       "status.ongoing": {
         "zh-Hans": "连载中",
@@ -284,19 +284,19 @@
         "ko": "판퇀 만화"
       },
       "description": {
-        "zh-Hans": "饭团漫画是繁体中文原创漫画平台，刊载校园恋爱、悬疑恐怖等题材的连载与短篇。",
-        "zh-Hant": "飯糰漫畫是繁體中文原創漫畫平台，刊載校園戀愛、懸疑恐怖等題材的連載與短篇。",
-        "en": "Fàntuán is a platform for original Traditional Chinese comics, with serials and short works in genres including school romance and horror.",
-        "ja": "飯糰漫畫は繁体字中国語のオリジナル漫画プラットフォームで、学園恋愛やサスペンス、ホラーの連載と短編を掲載する。",
-        "ko": "판퇀 만화는 번체 중국어 창작 만화 플랫폼으로, 학원 로맨스와 미스터리, 공포 등의 연재작과 단편을 게재한다."
+        "zh-Hans": "繁体中文原创漫画平台，刊载《奶奶回来了！》《要不要考虑喜欢我》等校园恋爱与悬疑恐怖作品（本源仅提供原站匿名免费章节）。",
+        "zh-Hant": "繁體中文原創漫畫平台，刊載《奶奶回來了！》《要不要考慮喜歡我》等校園戀愛與懸疑恐怖作品（本源僅提供原站匿名免費章節）。",
+        "en": "Traditional Chinese original comics platform featuring school romance and horror series such as Grandma Is Back! (only anonymously free chapters are exposed).",
+        "ja": "繁体字中国語のオリジナル漫画サイト。『奶奶回來了！』などの学園恋愛やホラー作品を掲載し、本ソースは無料の公開話のみを収録する。",
+        "ko": "번체 중국어 오리지널 만화 플랫폼으로, 《奶奶回來了！》 같은 학원 로맨스와 공포 작품을 수록하며 비로그인 무료 회차만 제공한다."
       }
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "饭团漫画是繁体中文原创漫画平台，刊载校园恋爱、悬疑恐怖等题材的连载与短篇。",
-    "zh-Hant": "飯糰漫畫是繁體中文原創漫畫平台，刊載校園戀愛、懸疑恐怖等題材的連載與短篇。",
-    "en": "Fàntuán is a platform for original Traditional Chinese comics, with serials and short works in genres including school romance and horror.",
-    "ja": "飯糰漫畫は繁体字中国語のオリジナル漫画プラットフォームで、学園恋愛やサスペンス、ホラーの連載と短編を掲載する。",
-    "ko": "판퇀 만화는 번체 중국어 창작 만화 플랫폼으로, 학원 로맨스와 미스터리, 공포 등의 연재작과 단편을 게재한다."
+    "zh-Hans": "繁体中文原创漫画平台，刊载《奶奶回来了！》《要不要考虑喜欢我》等校园恋爱与悬疑恐怖作品（本源仅提供原站匿名免费章节）。",
+    "zh-Hant": "繁體中文原創漫畫平台，刊載《奶奶回來了！》《要不要考慮喜歡我》等校園戀愛與懸疑恐怖作品（本源僅提供原站匿名免費章節）。",
+    "en": "Traditional Chinese original comics platform featuring school romance and horror series such as Grandma Is Back! (only anonymously free chapters are exposed).",
+    "ja": "繁体字中国語のオリジナル漫画サイト。『奶奶回來了！』などの学園恋愛やホラー作品を掲載し、本ソースは無料の公開話のみを収録する。",
+    "ko": "번체 중국어 오리지널 만화 플랫폼으로, 《奶奶回來了！》 같은 학원 로맨스와 공포 작품을 수록하며 비로그인 무료 회차만 제공한다."
   }
 }

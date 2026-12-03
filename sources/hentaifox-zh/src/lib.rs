@@ -18,7 +18,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "HentaiFox 的中文书目以日本成人同人志和短篇漫画译本为主，作品标题常附原作或社团名称。",
+    description: "英文成人图库的中文汉化书目，以日本成人同人志及短篇漫画译本为主，条目标题常附原作作品或社团名称。",
     content_rating: "nsfw",
 };
 #[allow(dead_code)]

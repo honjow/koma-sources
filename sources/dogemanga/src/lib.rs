@@ -26,7 +26,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "漫畫狗（DogeManga）的繁體中文目錄收錄亞洲漫畫及其譯本，部分作品同時提供逐話連載、分卷單行本及不同版本。",
+    description: "繁體中文亞洲漫畫目錄，亮點在於同一作品下會並列逐話連載、分卷單行本與多版本分卷目錄。",
     content_rating: "nsfw",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

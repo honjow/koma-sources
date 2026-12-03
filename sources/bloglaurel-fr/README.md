@@ -1,6 +1,6 @@
 # Le blog de Laurel
 
-Le blog de Laurel 是法国漫画家 Laurel 自 2003 年起撰写的个人博客。她的漫画《Comme convenu》描写一家电子游戏工作室的创办过程，《Californid》描写一个法国家庭在加利福尼亚州的生活。
+法国漫画家 Laurel 自 2003 年运营的法语个人漫画博客，刊载电子游戏创业纪实《Comme convenu》及旅美家庭生活漫画《Californid》。
 
 ## 移植前的源码对照
 

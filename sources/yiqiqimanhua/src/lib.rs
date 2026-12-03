@@ -44,7 +44,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     language: "zh",
     author: "Koma",
     description:
-        "177漫畫（YiQiQi）為中文成人漫畫與圖集站點，收錄中日文成人漫畫、全彩 CG 插畫集與無對白畫集。",
+        "老牌中文成人漫畫與圖集站點，收錄中日雙語成人漫畫、全彩 CG 插畫集與無對白畫集，按六大官方分區瀏覽。",
     content_rating: "nsfw",
 };
 const SOURCE_CAPS: SourceCapabilities = SourceCapabilities {

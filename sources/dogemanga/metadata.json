@@ -1,22 +1,22 @@
 {
-  "version": "0.1.8",
+  "version": "0.1.9",
   "localizedDescriptions": {
-    "zh-Hans": "漫画狗（DogeManga）的繁体中文目录收录亚洲漫画及其译本，部分作品同时提供逐话连载、分卷单行本及不同版本。",
-    "zh-Hant": "漫畫狗（DogeManga）的繁體中文目錄收錄亞洲漫畫及其譯本，部分作品同時提供逐話連載、分卷單行本及不同版本。",
-    "en": "DogeManga offers a Traditional Chinese catalog of Asian comics and translations, often archiving both serialized chapters, tankōbon volumes, and alternate editions side by side.",
-    "ja": "漫画狗（DogeManga）はアジア圏の漫画と翻訳版を収める繁体字中国語カタログで、同一作品について雑誌連載話・単行本・別バージョンを併記することがある。",
-    "ko": "만화구(DogeManga)는 아시아 만화와 번역본을 다루는 번체 중국어 디렉터리로, 한 작품에 대해 연재 회차·단행본·다른 판본을 함께 수록하기도 한다."
+    "zh-Hans": "繁体中文亚洲漫画目录，亮点在于同一作品下会并列逐话连载、分卷单行本与多版本分卷目录。",
+    "zh-Hant": "繁體中文亞洲漫畫目錄，亮點在於同一作品下會並列逐話連載、分卷單行本與多版本分卷目錄。",
+    "en": "Traditional Chinese Asian manga catalog notable for organizing serialized chapters, collected tankōbon volumes, and alternate editions separately under one work.",
+    "ja": "アジア圏の漫画を扱う繁体字中国語カタログ。同一作品内で雑誌連載話、単行本、別バージョンを並列整理して収録するのが特徴。",
+    "ko": "아시아 만화를 수록하는 번체 중국어 디렉터리로, 한 작품 아래 연재 회차와 단행본, 여러 판본을 나란히 정리해 두는 것이 특징이다."
   },
   "presentation": {
     "version": 1,
     "defaultLocale": "zh-Hant",
     "texts": {
       "description": {
-        "zh-Hans": "漫画狗（DogeManga）的繁体中文目录收录亚洲漫画及其译本，部分作品同时提供逐话连载、分卷单行本及不同版本。",
-        "zh-Hant": "漫畫狗（DogeManga）的繁體中文目錄收錄亞洲漫畫及其譯本，部分作品同時提供逐話連載、分卷單行本及不同版本。",
-        "en": "DogeManga offers a Traditional Chinese catalog of Asian comics and translations, often archiving both serialized chapters, tankōbon volumes, and alternate editions side by side.",
-        "ja": "漫画狗（DogeManga）はアジア圏の漫画と翻訳版を収める繁体字中国語カタログで、同一作品について雑誌連載話・単行本・別バージョンを併記することがある。",
-        "ko": "만화구(DogeManga)는 아시아 만화와 번역본을 다루는 번체 중국어 디렉터리로, 한 작품에 대해 연재 회차·단행본·다른 판본을 함께 수록하기도 한다."
+        "zh-Hans": "繁体中文亚洲漫画目录，亮点在于同一作品下会并列逐话连载、分卷单行本与多版本分卷目录。",
+        "zh-Hant": "繁體中文亞洲漫畫目錄，亮點在於同一作品下會並列逐話連載、分卷單行本與多版本分卷目錄。",
+        "en": "Traditional Chinese Asian manga catalog notable for organizing serialized chapters, collected tankōbon volumes, and alternate editions separately under one work.",
+        "ja": "アジア圏の漫画を扱う繁体字中国語カタログ。同一作品内で雑誌連載話、単行本、別バージョンを並列整理して収録するのが特徴。",
+        "ko": "아시아 만화를 수록하는 번체 중국어 디렉터리로, 한 작품 아래 연재 회차와 단행본, 여러 판본을 나란히 정리해 두는 것이 특징이다."
       }
     }
   },
@@ -41,11 +41,11 @@
     "defaultLocale": "zh-Hant",
     "messages": {
       "source.description": {
-        "zh-Hans": "漫画狗（DogeManga）的繁体中文目录收录亚洲漫画及其译本，部分作品同时提供逐话连载、分卷单行本及不同版本。",
-        "zh-Hant": "漫畫狗（DogeManga）的繁體中文目錄收錄亞洲漫畫及其譯本，部分作品同時提供逐話連載、分卷單行本及不同版本。",
-        "en": "DogeManga offers a Traditional Chinese catalog of Asian comics and translations, often archiving both serialized chapters, tankōbon volumes, and alternate editions side by side.",
-        "ja": "漫画狗（DogeManga）はアジア圏の漫画と翻訳版を収める繁体字中国語カタログで、同一作品について雑誌連載話・単行本・別バージョンを併記することがある。",
-        "ko": "만화구(DogeManga)는 아시아 만화와 번역본을 다루는 번체 중국어 디렉터리로, 한 작품에 대해 연재 회차·단행본·다른 판본을 함께 수록하기도 한다."
+        "zh-Hans": "繁体中文亚洲漫画目录，亮点在于同一作品下会并列逐话连载、分卷单行本与多版本分卷目录。",
+        "zh-Hant": "繁體中文亞洲漫畫目錄，亮點在於同一作品下會並列逐話連載、分卷單行本與多版本分卷目錄。",
+        "en": "Traditional Chinese Asian manga catalog notable for organizing serialized chapters, collected tankōbon volumes, and alternate editions separately under one work.",
+        "ja": "アジア圏の漫画を扱う繁体字中国語カタログ。同一作品内で雑誌連載話、単行本、別バージョンを並列整理して収録するのが特徴。",
+        "ko": "아시아 만화를 수록하는 번체 중국어 디렉터리로, 한 작품 아래 연재 회차와 단행본, 여러 판본을 나란히 정리해 두는 것이 특징이다."
       }
     }
   }

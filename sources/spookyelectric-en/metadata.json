@@ -4,27 +4,27 @@
     "defaultLocale": "en",
     "texts": {
       "description": {
-        "zh-Hans": "SpookyElectric 的北美角色扮演摄影作品集，收录动漫展现场肖像及另行策划的主题摄影组照。",
-        "zh-Hant": "SpookyElectric 的北美角色扮演攝影作品集，收錄動漫展現場肖像及另行策劃的主題攝影組照。",
-        "en": "SpookyElectric’s North American cosplay portfolio includes portraits taken at anime conventions and separate themed photo shoots.",
-        "ja": "SpookyElectricによる北米のコスプレ写真作品集。アニメコンベンションの会場で撮影したポートレートと、テーマ別の撮影企画を収録する。",
-        "ko": "SpookyElectric의 북미 코스프레 사진 포트폴리오로, 애니메이션 컨벤션 현장 인물 사진과 별도로 기획한 주제별 사진 시리즈를 수록한다."
+        "zh-Hans": "北美动漫展角色扮演摄影作品集，并列展会现场抓拍与单独策划的角色主题外景套图。",
+        "zh-Hant": "北美動漫展角色扮演攝影作品集，並列展會現場抓拍與單獨策劃的角色主題外景套圖。",
+        "en": "North American cosplay photography portfolio combining anime convention floor portraits with staged themed photo shoots.",
+        "ja": "北米アニメコンベンションの会場スナップと個別に企画されたテーマ別コスプレ撮影セットを並べて収める写真ポートフォリオ。",
+        "ko": "북미 애니메이션 컨벤션 현장 인물 사진과 별도로 기획된 테마 화보 세트를 함께 수록한 코스프레 포트폴리오다."
       }
     }
   },
   "localizedDescriptions": {
-    "zh-Hans": "SpookyElectric 的北美角色扮演摄影作品集，收录动漫展现场肖像及另行策划的主题摄影组照。",
-    "zh-Hant": "SpookyElectric 的北美角色扮演攝影作品集，收錄動漫展現場肖像及另行策劃的主題攝影組照。",
-    "en": "SpookyElectric’s North American cosplay portfolio includes portraits taken at anime conventions and separate themed photo shoots.",
-    "ja": "SpookyElectricによる北米のコスプレ写真作品集。アニメコンベンションの会場で撮影したポートレートと、テーマ別の撮影企画を収録する。",
-    "ko": "SpookyElectric의 북미 코스프레 사진 포트폴리오로, 애니메이션 컨벤션 현장 인물 사진과 별도로 기획한 주제별 사진 시리즈를 수록한다."
+    "zh-Hans": "北美动漫展角色扮演摄影作品集，并列展会现场抓拍与单独策划的角色主题外景套图。",
+    "zh-Hant": "北美動漫展角色扮演攝影作品集，並列展會現場抓拍與單獨策劃的角色主題外景套圖。",
+    "en": "North American cosplay photography portfolio combining anime convention floor portraits with staged themed photo shoots.",
+    "ja": "北米アニメコンベンションの会場スナップと個別に企画されたテーマ別コスプレ撮影セットを並べて収める写真ポートフォリオ。",
+    "ko": "북미 애니메이션 컨벤션 현장 인물 사진과 별도로 기획된 테마 화보 세트를 함께 수록한 코스프레 포트폴리오다."
   },
   "id": "com.spookyelectric.en.koma",
   "name": "SpookyElectric",
   "homepage": "https://epii.info/anime/",
   "language": "en",
   "author": "Koma source contributors",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "nsfw": false,
   "contentRating": "suggestive",
   "minAppVersion": "1.5.5",
@@ -234,11 +234,11 @@
         "ko": "SpookyElectric"
       },
       "source.description": {
-        "zh-Hans": "SpookyElectric 的北美角色扮演摄影作品集，收录动漫展现场肖像及另行策划的主题摄影组照。",
-        "zh-Hant": "SpookyElectric 的北美角色扮演攝影作品集，收錄動漫展現場肖像及另行策劃的主題攝影組照。",
-        "en": "SpookyElectric’s North American cosplay portfolio includes portraits taken at anime conventions and separate themed photo shoots.",
-        "ja": "SpookyElectricによる北米のコスプレ写真作品集。アニメコンベンションの会場で撮影したポートレートと、テーマ別の撮影企画を収録する。",
-        "ko": "SpookyElectric의 북미 코스프레 사진 포트폴리오로, 애니메이션 컨벤션 현장 인물 사진과 별도로 기획한 주제별 사진 시리즈를 수록한다."
+        "zh-Hans": "北美动漫展角色扮演摄影作品集，并列展会现场抓拍与单独策划的角色主题外景套图。",
+        "zh-Hant": "北美動漫展角色扮演攝影作品集，並列展會現場抓拍與單獨策劃的角色主題外景套圖。",
+        "en": "North American cosplay photography portfolio combining anime convention floor portraits with staged themed photo shoots.",
+        "ja": "北米アニメコンベンションの会場スナップと個別に企画されたテーマ別コスプレ撮影セットを並べて収める写真ポートフォリオ。",
+        "ko": "북미 애니메이션 컨벤션 현장 인물 사진과 별도로 기획된 테마 화보 세트를 함께 수록한 코스프레 포트폴리오다."
       }
     }
   },

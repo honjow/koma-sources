@@ -57,7 +57,7 @@ const SOURCE_INFO: SourceInfo = SourceInfo {
     api_version: "0.2",
     language: "zh",
     author: "Koma",
-    description: "漫畫1234（一二三四）收錄中國長篇漫畫及日本、韓國與歐美漫畫中文譯本，並設四格與同人漫畫專區。",
+    description: "綜合性中文漫畫站點，匯集國產長篇網路漫畫與日本、韓國、歐美漫畫譯本，並單獨設有四格與同人漫畫專區。",
     content_rating: "safe",
 };
 

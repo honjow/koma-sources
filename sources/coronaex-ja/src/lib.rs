@@ -24,7 +24,7 @@ use port::Result;
 static ALLOCATOR: dlmalloc::GlobalDlmalloc = dlmalloc::GlobalDlmalloc;
 
 const SITE: &str = "https://to-corona-ex.com/";
-const DESCRIPTION: &str = "Corona EX is a Japanese web manga platform operated by TO Books. Its serials include Kusunoki Senpai no Fushigi na Engeibu and manga adaptations of novels published by TO Books.";
+const DESCRIPTION: &str = "Official Japanese web manga platform operated by publisher TO Books, featuring original serials and comic adaptations of its light novels.";
 const SOURCE_INFO: SourceInfo = SourceInfo {
     id: "com.coronaex.ja.koma",
     name: "コロナEX",
