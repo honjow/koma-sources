@@ -431,6 +431,9 @@ dinosaurcomics-en|dinosaurcomics-en|false|1.5.5
 dashasenhaus-es|dashasenhaus-es|false|1.5.5
 sarahburrini-de|sarahburrini-de|false|1.5.5
 freefall-en|freefall-en|false|1.5.5
+bloglaurel-fr|bloglaurel-fr|false|1.5.5
+willtirando-pt-br|willtirando-pt-br|false|1.5.5
+bichinhosdejardim-pt-br|bichinhosdejardim-pt-br|false|1.5.5
 '
 
 SOURCE_APP_VERSION_RE='^(0|[1-9][0-9]{0,8})\.(0|[1-9][0-9]{0,8})\.(0|[1-9][0-9]{0,8})$'

@@ -416,5 +416,8 @@ members = [
   "sources/dashasenhaus-es",
   "sources/sarahburrini-de",
   "sources/freefall-en",
+  "sources/bloglaurel-fr",
+  "sources/willtirando-pt-br",
+  "sources/bichinhosdejardim-pt-br",
   "image-processors/coronaex-tiles",
 ]
