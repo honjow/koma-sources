@@ -2,6 +2,8 @@
 
 为 [Koma 阅读器](https://github.com/honjow/Koma) 提供可独立安装、更新的漫画书源。Koma 不内置书源；请只添加你信任的订阅。
 
+[查看完整书源目录](sources/README.md)
+
 持续更新订阅地址：
 
 ~~~text
