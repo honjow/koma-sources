@@ -757,7 +757,16 @@ fn run_get_pages(req: &[u8]) -> u32 {
             return write_error("get_pages", c, m);
         }
     };
-    let imgs = match Selection::new(d.0, b"section.reader-images img") {
+    // The site's new reader identifies its stream by data-reader-images.
+    // Choose one container so a page with both layouts cannot duplicate pages.
+    let selector: &[u8] = match html_select(d.0, b"section[data-reader-images]") {
+        Ok(stream) => {
+            let _stream = Doc(stream);
+            b"section[data-reader-images] img.reading-image[data-page]"
+        }
+        Err(_) => b"section.reader-images img",
+    };
+    let imgs = match Selection::new(d.0, selector) {
         Ok(x) => x,
         Err(m) => return write_error("get_pages", "parse_error", m),
     };

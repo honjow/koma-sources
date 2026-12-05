@@ -1,0 +1,8 @@
+{
+  "sourceId": "com.guazimanhua.koma",
+  "releases": {
+    "0.1.19": [
+      "适配原站新版阅读页，修复章节正文图片无法加载。"
+    ]
+  }
+}
