@@ -11,6 +11,9 @@ use koma_source_sdk::source::{SourceCapabilities, SourceInfo};
 use koma_source_sdk::chapters::{Chapter, ChapterNumber, ChapterPage, ChapterPlacement, ChapterResponse, ChapterResult, GroupedChapters};
 use koma_source_sdk::source_protocol as noy_json;
 use koma_source_sdk::plain_text::decode_json_content;
+
+mod browse;
+mod comments;
 use koma_source_sdk::{FetchError, fetch_error_code};
 
 const BASE_URL: &[u8] = b"https://noymanga.com";
@@ -118,32 +121,15 @@ fn fetch_post_form(url: &[u8], body: &[u8], req: &[u8]) -> Result<usize, FetchEr
     fetch_with_request(req_len)
 }
 
-fn parse_usize(bytes: &[u8], default: usize) -> usize {
-    if bytes.is_empty() {
-        return default;
-    }
-    let mut n = 0usize;
-    for &b in bytes {
-        if b < b'0' || b > b'9' {
-            return default;
-        }
-        n = n * 10 + (b - b'0') as usize;
-    }
-    if n == 0 {
-        default
-    } else {
-        n
-    }
-}
-
 fn request_page(req: &[u8]) -> usize {
-    if let Some(n) = extract_json_number(req, b"page") {
-        return parse_usize(n, 1);
+    let args = json_object_member(req, b"args").unwrap_or(req);
+    if json_object_member(args, b"page").is_some() {
+        return koma_source_sdk::json_utils::request_page_number(req);
     }
-    if let Some(c) = extract_json_string(req, b"cursor") {
-        return parse_usize(c, 1);
-    }
-    1
+    extract_json_string(args, b"cursor")
+        .and_then(|raw| noy_uint(raw).ok())
+        .filter(|page| *page > 0)
+        .unwrap_or(1)
 }
 
 fn extract_balanced(data: &[u8], start: usize, open: u8, close: u8) -> Option<&[u8]> {
@@ -258,95 +244,94 @@ fn write_json_string_value(payload: &mut [u8], c: &mut usize, bytes: &[u8]) -> b
         && write_bytes(payload, c, b"\"")
 }
 
-fn write_tags_from_array(payload: &mut [u8], c: &mut usize, arr: &[u8], written: &mut usize) -> bool {
-    let mut pos = 0usize;
+fn visit_tag_array(arr: &[u8], visit: &mut impl FnMut(&[u8]) -> bool) -> bool {
+    let mut pos = 0;
     while pos < arr.len() {
-        while pos < arr.len() && matches!(arr[pos], b' ' | b'\t' | b'\n' | b'\r' | b',') {
+        while pos < arr.len() && (arr[pos].is_ascii_whitespace() || arr[pos] == b',') {
             pos += 1;
         }
-        if pos >= arr.len() || arr[pos] != b'"' {
+        if arr.get(pos) != Some(&b'"') {
             break;
         }
         pos += 1;
         let start = pos;
-        while pos < arr.len() {
-            if arr[pos] == b'\\' {
-                pos += 2;
-                continue;
-            }
-            if arr[pos] == b'"' {
-                break;
-            }
-            pos += 1;
+        while pos < arr.len() && arr[pos] != b'"' {
+            pos += if arr[pos] == b'\\' { 2 } else { 1 };
         }
-        if pos <= arr.len() {
-            if *written > 0 && !write_bytes(payload, c, b",") {
-                return false;
-            }
-            if !write_json_string_value(payload, c, &arr[start..pos]) {
-                return false;
-            }
-            *written += 1;
+        if pos >= arr.len() || !visit(&arr[start..pos]) {
+            return false;
         }
         pos += 1;
-        if *written >= 32 {
-            break;
+    }
+    true
+}
+
+// Legacy fields separate labels with spaces. Array entries keep their internal spaces.
+fn visit_tag_string(value: &[u8], visit: &mut impl FnMut(&[u8]) -> bool) -> bool {
+    let mut start = 0;
+    let mut pos = 0;
+    while pos <= value.len() {
+        let escaped_space = value.get(pos..pos.saturating_add(6)) == Some(b"\\u0020");
+        if pos == value.len() || value.get(pos) == Some(&b' ') || escaped_space {
+            if start < pos && !visit(&value[start..pos]) {
+                return false;
+            }
+            if pos == value.len() { break; }
+            pos += if escaped_space { 6 } else { 1 };
+            start = pos;
+        } else {
+            pos += if value[pos] == b'\\' && pos + 1 < value.len() { 2 } else { 1 };
         }
     }
     true
 }
 
-// The legacy DTO joins several names in one space-delimited string; v4
-// arrays already contain individual names. Preserve spaces inside array items.
-fn write_tags_from_string(payload: &mut [u8], c: &mut usize, value: &[u8], written: &mut usize) -> bool {
-    let mut start = 0usize;
-    let mut pos = 0usize;
-    while pos <= value.len() {
-        let escaped_space = value.get(pos..pos.saturating_add(6)) == Some(b"\\u0020");
-        let separator = pos == value.len() || value.get(pos) == Some(&b' ') || escaped_space;
-        if separator {
-            if start < pos {
-                if *written > 0 && !write_bytes(payload, c, b",") { return false; }
-                if !write_json_string_value(payload, c, &value[start..pos]) { return false; }
-                *written += 1;
-            }
-            if pos == value.len() { break; }
-            pos += if escaped_space { 6 } else { 1 };
-            start = pos;
-        } else if value[pos] == b'\\' && pos + 1 < value.len() {
-            // A literal backslash must not turn the following u0020 into a separator.
-            pos += 2;
+fn visit_tags(obj: &[u8], keys: &[&[u8]], mut visit: impl FnMut(&[u8]) -> bool) -> bool {
+    for key in keys {
+        let keep_going = if let Some(arr) = extract_array_for_key(obj, key) {
+            visit_tag_array(arr, &mut visit)
+        } else if let Some(value) = extract_json_string(obj, key) {
+            visit_tag_string(value, &mut visit)
         } else {
-            pos += 1;
-        }
+            true
+        };
+        if !keep_going { return false; }
     }
     true
 }
 
 fn write_tags(payload: &mut [u8], c: &mut usize, obj: &[u8]) -> bool {
     let mut written = 0usize;
-    for key in [b"tags" as &[u8], b"pname", b"otag", b"Otag", b"ptag", b"Ptag"] {
-        if let Some(arr) = extract_array_for_key(obj, key) {
-            if !write_tags_from_array(payload, c, arr, &mut written) {
-                return false;
-            }
-        } else if let Some(s) = extract_json_string(obj, key) {
-            if !write_tags_from_string(payload, c, s, &mut written) {
-                return false;
-            }
+    for key in [b"tags".as_slice(), b"pname", b"otag", b"Otag", b"ptag", b"Ptag"] {
+        let mut limit = 32usize.saturating_sub(written).max(1);
+        let mut succeeded = true;
+        let mut write_tag = |tag: &[u8]| {
+            succeeded = (written == 0 || write_bytes(payload, c, b","))
+                && write_json_string_value(payload, c, tag);
+            written += 1;
+            succeeded
+        };
+        if let Some(array) = extract_array_for_key(obj, key) {
+            visit_tag_array(array, &mut |tag| {
+                limit -= 1;
+                write_tag(tag) && limit != 0
+            });
+        } else if let Some(value) = extract_json_string(obj, key) {
+            visit_tag_string(value, &mut write_tag);
         }
+        if !succeeded { return false; }
     }
     true
 }
 
-fn write_manga_card(payload: &mut [u8], c: &mut usize, obj: &[u8], source_tag: &[u8]) -> bool {
+fn write_manga_card(payload: &mut [u8], c: &mut usize, obj: &[u8], source_tag: &[u8], req: &[u8]) -> bool {
     let id = match id_from_manga(obj) {
         Some(v) if !v.is_empty() => v,
         _ => return true,
     };
     let title = title_from_manga(obj, id);
     let author = author_from_manga(obj);
-    write_bytes(payload, c, br#"{"id":"manga:"#)
+    if !(write_bytes(payload, c, br#"{"id":"manga:"#)
         && append_json_escaped(payload, c, id)
         && write_bytes(payload, c, br#"","title":""#)
         && append_json_unescaped_then_escaped(payload, c, title)
@@ -362,12 +347,23 @@ fn write_manga_card(payload: &mut [u8], c: &mut usize, obj: &[u8], source_tag: &
         && append_json_unescaped_then_escaped(payload, c, desc_from_manga(obj))
         && write_bytes(payload, c, br#"","sourceTags":["#)
         && write_json_string_value(payload, c, source_tag)
-        && write_bytes(payload, c, br#"]}"#)
+        && write_bytes(payload, c, b"]")) {
+        return false;
+    }
+    browse::append_card_info(payload, c, obj, author, req);
+    write_bytes(payload, c, b"}")
 }
 
-fn write_manga_list_response(operation: &str, json: &[u8], array_key: &[u8], page: usize, source_tag: &[u8]) -> u32 {
-    if contains_bytes(json, br#""status":"login""#) {
-        return write_error(operation, "auth_required", "site returned login status");
+fn write_manga_list_response(
+    operation: &str,
+    json: &[u8],
+    array_key: &[u8],
+    page: Option<usize>,
+    source_tag: &[u8],
+    req: &[u8],
+) -> u32 {
+    if let Err((code, message)) = noy_check_body(json) {
+        return write_error(operation, code, message);
     }
     let items = match extract_array_for_key(json, array_key)
         .or_else(|| extract_array_for_key(json, b"data"))
@@ -392,7 +388,7 @@ fn write_manga_list_response(operation: &str, json: &[u8], array_key: &[u8], pag
             break;
         }
         let before = c;
-        if !write_manga_card(payload, &mut c, obj, source_tag) {
+        if !write_manga_card(payload, &mut c, obj, source_tag, req) {
             return write_error(operation, "internal_error", "payload overflow");
         }
         if c == before {
@@ -403,19 +399,17 @@ fn write_manga_list_response(operation: &str, json: &[u8], array_key: &[u8], pag
         }
         written += 1;
     }
-    let total = extract_json_number(json, b"count")
-        .or_else(|| extract_json_number(json, b"len"))
-        .map(|v| parse_usize(v, 0))
-        .unwrap_or(0);
-    let has_more = if total > 0 {
-        page * written < total
-    } else {
-        written > 0
-    };
+    const PAGE_SIZE: usize = 20;
+    let total = [b"count".as_slice(), b"len"].iter().find_map(|key| {
+        noy_member(json, key).ok().flatten().and_then(|raw| noy_uint(raw).ok())
+    });
+    let has_more = page.is_some_and(|page| {
+        written > 0 && total.map_or(written >= PAGE_SIZE, |total| page.saturating_mul(PAGE_SIZE) < total)
+    });
     let ok = write_bytes(payload, &mut c, br#"],"page":{"nextCursor":"#)
         && if has_more {
             write_bytes(payload, &mut c, b"\"")
-                && write_usize(payload, &mut c, page + 1)
+                && write_usize(payload, &mut c, page.unwrap_or(1).saturating_add(1))
                 && write_bytes(payload, &mut c, b"\"")
         } else {
             write_bytes(payload, &mut c, b"null")
@@ -482,54 +476,7 @@ fn run_search(req: &[u8]) -> u32 {
             return write_error("search", c, m);
         }
     };
-    write_manga_list_response("search", body_slice(len), b"data", page, b"search")
-}
-
-fn fetch_leaderboard(operation: &str, page: usize, typ: &[u8], req: &[u8]) -> u32 {
-    let body = scratch_b();
-    let mut bc = 0usize;
-    if !(write_bytes(body, &mut bc, b"type=")
-        && write_url_encoded(body, &mut bc, typ)
-        && write_bytes(body, &mut bc, b"&page=")
-        && write_usize(body, &mut bc, page))
-    {
-        return write_error(operation, "internal_error", "body overflow");
-    }
-    let url_len = match build_url(b"/api/readLeaderboard") {
-        Some(n) => n,
-        None => return write_error(operation, "internal_error", "url overflow"),
-    };
-    let len = match fetch_post_form(scratch_a_slice(url_len), scratch_b_slice(bc), req) {
-        Ok(n) => n,
-        Err(e) => {
-            let (c, m) = fetch_error_code(e);
-            return write_error(operation, c, m);
-        }
-    };
-    write_manga_list_response(operation, body_slice(len), b"info", page, b"popular")
-}
-
-fn fetch_latest(operation: &str, page: usize, req: &[u8]) -> u32 {
-    let body = scratch_b();
-    let mut bc = 0usize;
-    if !(write_bytes(body, &mut bc, b"page=")
-        && write_usize(body, &mut bc, page)
-        && write_bytes(body, &mut bc, b"&sort=new"))
-    {
-        return write_error(operation, "internal_error", "body overflow");
-    }
-    let url_len = match build_url(b"/api/b1/booklist") {
-        Some(n) => n,
-        None => return write_error(operation, "internal_error", "url overflow"),
-    };
-    let len = match fetch_post_form(scratch_a_slice(url_len), scratch_b_slice(bc), req) {
-        Ok(n) => n,
-        Err(e) => {
-            let (c, m) = fetch_error_code(e);
-            return write_error(operation, c, m);
-        }
-    };
-    write_manga_list_response(operation, body_slice(len), b"info", page, b"latest")
+    write_manga_list_response("search", body_slice(len), b"data", Some(page), b"search", req)
 }
 
 fn manga_id_value<'a>(id: &'a [u8]) -> Option<&'a [u8]> {
@@ -1041,12 +988,6 @@ fn run_get_pages(req:&[u8])->u32 {
     }
 }
 
-fn run_get_listings(_req: &[u8]) -> u32 {
-    const LISTINGS: &str = r#"{"listings":[{"id":"popular","name":"热门","kind":"popular","supportsFilters":false},{"id":"latest","name":"最新","kind":"latest","supportsFilters":false}]}"#;
-    payload_buf()[..LISTINGS.len()].copy_from_slice(LISTINGS.as_bytes());
-    write_success_payload("get_listings", LISTINGS.len())
-}
-
 // Fixed NoyAcg preference: only the popular navigation consumes this value.
 // Explicit day/week/month listings retain their original override and request contract.
 fn popular_type(req: &[u8]) -> &'static [u8] {
@@ -1060,20 +1001,9 @@ fn popular_type(req: &[u8]) -> &'static [u8] {
 }
 
 fn run_get_settings(_req: &[u8]) -> u32 {
-    const SETTINGS: &str = r#"{"settings":[{"id":"POPULAR_MANGAS","name":"热门漫画显示内容","kind":"select","default":"day","options":[{"value":"day","label":"日阅读榜"},{"value":"week","label":"周阅读榜"},{"value":"month","label":"月阅读榜"}]},{"id":"ADULT","name":"漫画内容类型","kind":"select","default":"both","options":[{"value":"false","label":"仅显示全年龄内容"},{"value":"true","label":"仅显示成人内容"},{"value":"both","label":"显示所有内容"}]}]}"#;
+    const SETTINGS: &str = r#"{"settings":[{"id":"POPULAR_MANGAS","name":"阅读榜周期","kind":"select","default":"day","options":[{"value":"day","label":"日阅读榜"},{"value":"week","label":"周阅读榜"},{"value":"month","label":"月阅读榜"}]},{"id":"ADULT","name":"漫画内容类型","kind":"select","default":"both","options":[{"value":"false","label":"仅显示全年龄内容"},{"value":"true","label":"仅显示成人内容"},{"value":"both","label":"显示所有内容"}]}]}"#;
     payload_buf()[..SETTINGS.len()].copy_from_slice(SETTINGS.as_bytes());
     write_success_payload("get_settings", SETTINGS.len())
-}
-
-fn run_get_manga_list(req: &[u8]) -> u32 {
-    let page = request_page(req);
-    let listing = extract_json_string(req, b"listingId").unwrap_or(b"latest");
-    if listing == b"popular" || listing == b"day" || listing == b"week" || listing == b"month" {
-        let typ = if listing == b"popular" { popular_type(req) } else { listing };
-        fetch_leaderboard("get_manga_list", page, typ, req)
-    } else {
-        fetch_latest("get_manga_list", page, req)
-    }
 }
 
 fn run_get_filters(_req: &[u8]) -> u32 {
@@ -1163,7 +1093,7 @@ pub extern "C" fn koma_source_get_listings(req_ptr: u32, req_len: u32) -> u32 {
         None => return write_error("get_listings", "invalid_request", "empty request"),
     };
     log_info(b"noyacg get_listings");
-    run_get_listings(req)
+    browse::listings(req)
 }
 
 #[no_mangle]
@@ -1173,7 +1103,7 @@ pub extern "C" fn koma_source_get_manga_list(req_ptr: u32, req_len: u32) -> u32 
         None => return write_error("get_manga_list", "invalid_request", "empty request"),
     };
     log_info(b"noyacg get_manga_list");
-    run_get_manga_list(req)
+    browse::manga_list(req)
 }
 
 #[no_mangle]
