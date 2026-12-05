@@ -1,0 +1,8 @@
+{
+  "sourceId": "com.mitaku.koma",
+  "releases": {
+    "0.1.3": [
+      "修复浏览 Mitaku 时遇到 Cloudflare 验证却未自动弹出验证窗口的问题。"
+    ]
+  }
+}

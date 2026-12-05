@@ -19,6 +19,8 @@ ID `com.mitaku.koma`，language=all，version=0.1.0，API0.2，nsfw=true/content
 
 ## 验证与边界
 
+`doc` 沿用 `port_support::request`。当宿主在 403 响应明确标记 `challenge_required` 时，源直接返回该错误。`web-session-origins.json` 只声明实际返回挑战的 `https://mitaku.net`，供 Koma 在当前操作中打开人工验证半模态。普通 403 继续按访问拒绝处理。
+
 代表作：Hana Bunny – Bela Dimitrescu，搜索词 `Hana Bunny`。最终包运行info、五语UI、列表分页/搜索/筛选、详情/完整页表和get_image_request，至少封面+前三张原图直连HTTP200并解码，原页表独立HTML比对；记录见dist/wave-31/verification.json。图标见ASSET_SOURCES.md；本轮未操作设备、不提交推送。
 
 两Hunter仅通过新masonry_hunter.rs复用协议，各自BASE/IMAGE_HOST/METADATA及身份独立，不改已有来源。Mitaku为独立协议文件，不改变kiutaku/xiutaku的历史图片路由。完整保护已有eighteenmanhua/miwumh与根注册WIP；sources/README.md不改。
